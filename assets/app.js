@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', function () {
 /* Cookie consent + consent-gated Google Analytics (GDPR) */
 (function () {
   'use strict';
-  var GA_ID = 'G-M0NYM1FT9H';
+  var GA_ID = 'G-PCKKWSNNDC';
   var KEY = 'ad_cookie_consent_v1';
 
   function loadGA() {
