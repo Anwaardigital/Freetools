@@ -129,7 +129,7 @@ onReady(function () {
   if (!isHome || (!favGrid && !recentGrid)) return;
 
   function cardForSlug(slug) {
-    var a = document.querySelector('.tool-card[href="tools/' + slug + '.html"]');
+    var a = document.querySelector('.tool-card[href$="/' + slug + '.html"]');
     if (!a) return null;
     var c = a.cloneNode(true);
     var st = c.querySelector('.fav-star');

@@ -26,9 +26,9 @@ function refreshHearts(slug) {
 var STR = {
 en: {
   navHome:'Home', navTools:'All Tools', navAbout:'About', navFaq:'FAQ', navBlog:'Blog', navContact:'Contact', navPrivacy:'Privacy',
-  heroTitle:'90 Free Online Tools',
+  heroTitle:'91 Free Online Tools',
   heroSub:'PDF, image, text, calculators, security, color & developer tools — free forever. No signup. Everything runs privately in your browser.',
-  searchPh:'Search 90 tools... e.g. pdf, qr, password',
+  searchPh:'Search 91 tools... e.g. pdf, qr, password',
   featuredTitle:'Featured Tools', featuredSub:'Our most-loved tools — picked for you',
   openBtn:'Open',
   favTitle:'Your Favorites', favSub:'Tools you starred — saved on this device',
@@ -38,7 +38,7 @@ en: {
   nlPh:'Your email address', nlBtn:'Subscribe', nlDone:'Email saved on this device — email updates are coming soon!',
   ytTitle:'Our YouTube Channels', ytSub:'Learn, laugh and explore — subscribe for new videos every week',
   ytSubscribe:'Subscribe', footYouTube:'YouTube',
-  footTag:'90 free online tools. No signup — everything runs in your browser.',
+  footTag:'91 free online tools. No signup — everything runs in your browser.',
   footPopular:'Popular', footSite:'Site', footReq:'Request a Tool', footPrivacy:'Privacy Policy',
   useBadge:function (n) { return '' + n + ' tool uses on this device'; }
 },
@@ -113,8 +113,9 @@ var FEATURED = [
   'color-picker', 'images-to-pdf'
 ];
 
+function toolUrl(slug) { var p = location.pathname.split('/')[1]; return (p === 'ar' || p === 'hi' || p === 'ur' || p === 'tr' || p === 'fa' ? '/' + p : '') + '/tools/' + slug + '.html'; }
 function featCard(slug) {
-  var src = document.querySelector('.tool-card[href="tools/' + slug + '.html"]');
+  var src = document.querySelector('.tool-card[href$="/' + slug + '.html"]');
   if (!src) return null;
   var ticonEl = src.querySelector('.ticon'); var iconHtml = ticonEl ? ticonEl.innerHTML : '';
   var name = src.querySelector('h3').textContent;
@@ -145,7 +146,7 @@ function featCard(slug) {
 
   var open = document.createElement('a');
   open.className = 'feat-open';
-  open.href = 'tools/' + slug + '.html';
+  open.href = toolUrl(slug);
   var osp = document.createElement('span');
   osp.setAttribute('data-i18n', 'openBtn');
   osp.textContent = 'Open';
@@ -157,7 +158,7 @@ function featCard(slug) {
   card.appendChild(h);
   card.appendChild(p);
   card.appendChild(open);
-  card.addEventListener('click', function () { location.href = 'tools/' + slug + '.html'; });
+  card.addEventListener('click', function () { location.href = toolUrl(slug); });
   return card;
 }
 
