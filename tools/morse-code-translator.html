@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morse Code Translator and Decoder Online | FreeTools</title>
+<meta name="description" content="Translate text to Morse code and decode Morse back to text — live, free, with beeps, flash, practice mode and a tap key. Everything runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Morse Code Translator and Decoder Online | FreeTools">
+<meta property="og:description" content="Translate text to Morse code and decode Morse back to text — live, free, with beeps, flash, practice mode and a tap key. Everything runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.mc-sub{color:var(--muted);font-size:13px;margin:4px 0 0}
+.mc-counts{font-size:13px;color:var(--muted);margin:12px 0 0}
+.mc-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.mc-keypad{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.mc-keypad .btn{padding:10px 16px}
+.mc-slider-row{display:grid;grid-template-columns:220px 1fr 90px;gap:12px;align-items:center;margin:10px 0}
+.mc-slider-row label{font-weight:600;font-size:14px}
+.mc-slider-row output{font-size:14px;text-align:right}
+.mc-flash{width:100%;height:64px;background:#0f172a;border-radius:10px;margin:14px 0 4px;transition:background .05s}
+.mc-flash.on{background:#facc15;box-shadow:0 0 24px rgba(250,204,21,.8)}
+.mc-strip{display:flex;flex-wrap:wrap;align-items:center;gap:0;background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:12px;min-height:44px;margin-top:10px}
+.mc-bar{display:inline-block;height:18px;background:#2563eb;border-radius:3px;vertical-align:middle}
+.mc-bar.dot{width:9px}
+.mc-bar.dash{width:27px}
+.mc-gap{display:inline-block;width:12px}
+.mc-wgap{display:inline-block;width:26px}
+.mc-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.mc-chip{border:1px solid var(--border);background:#fff;border-radius:8px;padding:4px 10px;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,Consolas,monospace}
+.mc-chip:hover{border-color:var(--primary)}
+.mc-chip.playing{background:#2563eb;color:#fff;border-color:#2563eb}
+.mc-tapkey{width:100%;padding:22px;border-radius:12px;border:2px solid var(--primary);background:#eff6ff;color:var(--primary);font-size:18px;font-weight:800;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+.mc-tapkey:active{background:#dbeafe}
+.mc-table{width:100%;border-collapse:collapse;margin:12px 0}
+.mc-table th,.mc-table td{border:1px solid var(--border);padding:8px 10px;text-align:left;font-size:14px}
+.mc-table th{background:#f8fafc}
+.mc-table td code,.mc-ref td code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.mc-ref{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin:12px 0}
+.mc-ref div{border:1px solid var(--border);border-radius:8px;padding:8px;text-align:center;font-size:13px}
+.mc-ref b{display:block;font-size:15px}
+.mc-ref code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.mc-recent-item{border:1px solid var(--border);border-radius:10px;padding:12px;margin-top:10px}
+.mc-recent-item .mc-recent-text{font-weight:700}
+.mc-recent-item .mc-recent-morse{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--muted);word-break:break-all}
+.mc-section{margin:28px 0}
+.mc-section h3{margin:18px 0 6px;font-size:18px}
+@media(max-width:700px){.mc-slider-row{grid-template-columns:1fr;gap:2px}.mc-slider-row output{text-align:left}}
+body.dark .mc-strip{background:#0f172a}
+body.dark .mc-chip{background:#0f172a;color:#f1f5f9}
+body.dark .mc-table th{background:#0f172a}
+body.dark .mc-tapkey{background:#1e3a8a;color:#bfdbfe}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Morse Code Translator and Decoder",
+      "url": "https://freetools.anwaardigital.com/tools/morse-code-translator.html",
+      "description": "Translate text to Morse code and decode Morse back to text — live, free, with beeps, flash, practice mode and a tap key. Everything runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is this Morse code translator free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Converting, decoding, copying, downloading and playback are all free, with no sign-up and no limits." } },
+        { "@type": "Question", "name": "How do I convert text to Morse code?", "acceptedAnswer": { "@type": "Answer", "text": "Type your words in the Text box and the Morse code appears instantly in the Morse box. Press Text to Morse to save the result to Recent conversions." } },
+        { "@type": "Question", "name": "How do I decode Morse code?", "acceptedAnswer": { "@type": "Answer", "text": "Paste dots and dashes into the Morse box and the text appears in the Text box. Use a slash (/) or a double space between words, and a single space between letters." } },
+        { "@type": "Question", "name": "What does the slash in Morse code mean?", "acceptedAnswer": { "@type": "Answer", "text": "The slash marks the gap between words. It is a spacing marker, not a letter." } },
+        { "@type": "Question", "name": "Can I hear the Morse code?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Press Play beeps to hear the signal. The speed slider sets the pace from 5 to 30 words per minute, and the tone slider sets the pitch from 400 to 900 Hz." } },
+        { "@type": "Question", "name": "What is the flash option for?", "acceptedAnswer": { "@type": "Answer", "text": "It lights a box in time with each dot and dash, like a signal lamp. It suits quiet rooms and visual learners, and it still runs when beep audio is not available." } },
+        { "@type": "Question", "name": "Which characters are supported?", "acceptedAnswer": { "@type": "Answer", "text": "All English letters A to Z, the digits 0 to 9, and common punctuation such as period, comma, question mark, apostrophe, exclamation mark, slash, brackets, ampersand, colon, semicolon, equals, plus, hyphen, underscore, quotation mark, dollar sign and at sign." } },
+        { "@type": "Question", "name": "What happens to unsupported characters?", "acceptedAnswer": { "@type": "Answer", "text": "They are skipped during conversion, and the tool tells you how many were skipped, including while you type. Unknown Morse groups decode as question marks." } },
+        { "@type": "Question", "name": "What is Farnsworth spacing?", "acceptedAnswer": { "@type": "Answer", "text": "Farnsworth spacing keeps each letter at full character speed but stretches the gaps between letters and words, which makes learning easier." } },
+        { "@type": "Question", "name": "How does practice mode work?", "acceptedAnswer": { "@type": "Answer", "text": "Choose a practice category or enter a custom word of up to 40 characters, play it, listen to the beeps, type what you heard, then press Check answer. Your score is kept while you practice, and missed letters collect under Weak characters." } },
+        { "@type": "Question", "name": "Can I change the beep tone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The tone slider sets the beep pitch from 400 to 900 Hz for playback, practice and WAV downloads. A lower tone sounds softer, and a higher tone stands out better in a noisy room." } },
+        { "@type": "Question", "name": "What is SOS in Morse code?", "acceptedAnswer": { "@type": "Answer", "text": "SOS is three dots, three dashes and three dots, written as ... --- ... . It is the international distress signal, sent as one continuous signal without letter gaps." } },
+        { "@type": "Question", "name": "Does the translator convert while I type?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Typing in the Text box fills the Morse box, and typing dots and dashes in the Morse box fills the Text box. The Text to Morse and Morse to text buttons still work, and pressing one adds the result to Recent conversions." } },
+        { "@type": "Question", "name": "How does the tap key decide between dots and dashes?", "acceptedAnswer": { "@type": "Answer", "text": "The key measures how long you hold it against the timing unit at the selected character speed. A press under two timing units becomes a dot, and a press of two units or more becomes a dash. A pause ends the letter and a longer pause ends the word." } },
+        { "@type": "Question", "name": "What does the share link contain?", "acceptedAnswer": { "@type": "Answer", "text": "Copy share link builds an address with your text stored after the hash mark. Browsers do not send that part of the address to the website, but anyone who receives the full link can read the message." } },
+        { "@type": "Question", "name": "Can my phone vibrate the Morse signal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, where the device and browser support vibration. Turn on Vibrate the signal and press Play beeps, and the phone pulses in time with the dots and dashes. If vibration is not supported, the beeps still play and the flash option still shows the signal." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Text Tools / Morse Code Translator</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true" viewBox="0 0 48 48"><g fill="#2563eb"><circle cx="6" cy="24" r="4"/><circle cx="16" cy="24" r="4"/><circle cx="26" cy="24" r="4"/><rect x="34" y="20" width="12" height="8" rx="2"/></g></svg> Morse Code Translator</h1><p>Turn words into dots and dashes, decode Morse back to text, hear the signal, and practice sending with a tap key. Free, unlimited, private — works entirely in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+
+<div class="tool-box" id="tool-root" data-tool="morse-code-translator">
+<div class="field"><label for="mc-text">Text</label><textarea id="mc-text" rows="4" placeholder="Type text here, for example: SOS or Hello World"></textarea></div>
+<div class="field"><label for="mc-morse">Morse code</label><textarea id="mc-morse" rows="4" placeholder="Morse code appears here. Use dots, dashes, spaces, and / between words."></textarea>
+<div class="mc-keypad">
+<button class="btn secondary" type="button" id="mc-key-dot" title="Insert dot">Dot (.)</button>
+<button class="btn secondary" type="button" id="mc-key-dash" title="Insert dash">Dash (-)</button>
+<button class="btn secondary" type="button" id="mc-key-space" title="Letter space">Space</button>
+<button class="btn secondary" type="button" id="mc-key-word" title="Word gap">Word gap (/)</button>
+<button class="btn secondary" type="button" id="mc-key-del" title="Delete last character">Delete</button>
+<button class="btn secondary" type="button" id="mc-key-clear" title="Clear Morse box">Clear</button>
+</div>
+</div>
+<p class="mc-sub">Conversion is live: typing in either box updates the other. The buttons below add the result to Recent conversions.</p>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-to-morse">Text to Morse</button>
+<button class="btn" type="button" id="mc-to-text">Morse to text</button>
+<button class="btn secondary" type="button" id="mc-copy-morse">Copy Morse</button>
+<button class="btn secondary" type="button" id="mc-copy-text">Copy text</button>
+<button class="btn secondary" type="button" id="mc-copy-both">Copy both</button>
+<button class="btn secondary" type="button" id="mc-share">Share result</button>
+<button class="btn secondary" type="button" id="mc-share-link">Copy share link</button>
+<button class="btn secondary" type="button" id="mc-download">Download Morse</button>
+<button class="btn secondary" type="button" id="mc-reset">Reset defaults</button>
+</div>
+<p class="mc-counts" id="mc-counts">Text characters without spaces: 0. Words: 0. Morse symbols: 0. Morse groups: 0.</p>
+<p class="mc-status" id="mc-status" aria-live="polite"></p>
+
+<div class="mc-section">
+<h2>Recent conversions</h2>
+<p class="mc-sub">Your latest results on this page, newest first. Nothing here leaves your browser.</p>
+<div id="mc-recent"><p class="mc-sub">No conversions yet. Convert text or Morse and it will appear here.</p></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="mc-clear-recent">Clear recent</button></div>
+</div>
+
+<div class="mc-section">
+<h2>Listen to the Morse code</h2>
+<div class="mc-slider-row"><label for="mc-speed">Character speed</label><input type="range" id="mc-speed" min="5" max="30" step="1" value="15"><output id="mc-speed-out">15 WPM</output></div>
+<div class="mc-slider-row"><label for="mc-spacing">Spacing speed (Farnsworth)</label><input type="range" id="mc-spacing" min="5" max="30" step="1" value="15"><output id="mc-spacing-out">15 WPM</output></div>
+<p class="mc-sub">Lower spacing speed stretches the gaps between letters and words while letters stay at character speed.</p>
+<div class="mc-slider-row"><label for="mc-tone">Beep tone</label><input type="range" id="mc-tone" min="400" max="900" step="10" value="600"><output id="mc-tone-out">600 Hz</output></div>
+<p class="mc-sub">Lower tones sound softer. Higher tones stand out better in a noisy room.</p>
+<div class="mc-slider-row"><label for="mc-volume">Volume</label><input type="range" id="mc-volume" min="0" max="100" step="5" value="50"><output id="mc-volume-out">50%</output></div>
+<p class="mc-sub">Volume applies to playback, practice, and the WAV download.</p>
+<div class="checks">
+<label><input type="checkbox" id="mc-flash-chk"> Flash the signal</label>
+<label><input type="checkbox" id="mc-repeat-chk"> Repeat playback</label>
+<label><input type="checkbox" id="mc-vibrate-chk"> Vibrate the signal</label>
+</div>
+<p class="mc-sub"><strong>Flash the signal:</strong> light the box below in time with each dot and dash, like a signal lamp. <strong>Repeat playback:</strong> play the signal again until you press Stop. <strong>Vibrate the signal:</strong> pulse a supported phone in time with the dots and dashes.</p>
+<div class="mc-flash" id="mc-flash" aria-hidden="true"></div>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-play">Play beeps</button>
+<button class="btn secondary" type="button" id="mc-stop">Stop</button>
+<button class="btn secondary" type="button" id="mc-wav">Download WAV</button>
+</div>
+<p class="mc-counts" id="mc-duration">Estimated audio duration: 0.00 seconds</p>
+<p class="mc-sub">Timing strip: bars are drawn to scale, long bars are dashes and short bars are dots. Select a character to hear it on its own.</p>
+<div class="mc-strip" id="mc-strip"></div>
+<div class="mc-chips" id="mc-chips"></div>
+</div>
+
+<div class="mc-section">
+<h2>Practice listening</h2>
+<p class="mc-sub">Choose a category or enter your own practice text. Play the item, type what you heard, then press Enter or Check answer. Your score is kept while you practice. Missed letters and numbers collect below, and the drill practices them.</p>
+<div class="row">
+<div class="field"><label for="mc-practice-cat">Practice category</label><select id="mc-practice-cat"><option value="mixed">Mixed words</option><option value="numbers">Numbers &amp; call signs</option><option value="weak">Weak characters</option></select></div>
+<div class="field"><label for="mc-practice-custom">Custom practice word or phrase</label><input type="text" id="mc-practice-custom" maxlength="40" placeholder="Up to 40 characters"></div>
+</div>
+<p class="mc-sub">Use letters, numbers, spaces, and common punctuation, up to 40 characters. The text is cleared after playback starts so you decode by ear.</p>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-practice-play">Play a practice word</button>
+<button class="btn secondary" type="button" id="mc-practice-replay">Replay</button>
+<button class="btn secondary" type="button" id="mc-practice-custom-btn">Hear custom practice</button>
+<button class="btn secondary" type="button" id="mc-practice-drill">Drill weak characters</button>
+<button class="btn secondary" type="button" id="mc-practice-reset">Reset score</button>
+</div>
+<div class="field" style="margin-top:14px"><label for="mc-practice-heard">What did you hear?</label><input type="text" id="mc-practice-heard" placeholder="Type what you heard"></div>
+<div class="btn-row"><button class="btn" type="button" id="mc-practice-check">Check answer</button></div>
+<p class="mc-counts" id="mc-practice-score">Score: 0 correct out of 0</p>
+<p class="mc-counts" id="mc-practice-weak">Weak characters: none yet. Characters you miss in practice will appear here.</p>
+<p class="mc-status" id="mc-practice-status" aria-live="polite"></p>
+</div>
+
+<div class="mc-section">
+<h2>Send Morse with the tap key</h2>
+<p class="mc-sub">Hold the key for a dash and tap it for a dot. A pause ends the letter and a longer pause ends the word. Timing follows the character speed slider above, and the decoded text builds as you send. You can also focus the key and use the space bar.</p>
+<button class="mc-tapkey" type="button" id="mc-tapkey">Hold to send</button>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="mc-tap-drill">Start sending drill</button>
+<button class="btn secondary" type="button" id="mc-tap-check">Check sending</button>
+<button class="btn secondary" type="button" id="mc-tap-use">Use sent Morse</button>
+<button class="btn secondary" type="button" id="mc-tap-clear">Clear sending</button>
+</div>
+<p class="mc-counts" id="mc-tap-letter">Current letter: none yet</p>
+<p class="mc-counts" id="mc-tap-sent">Sent text: nothing yet</p>
+<p class="mc-counts" id="mc-tap-target">Sending drill target: none. Start a drill to practice a word.</p>
+<p class="mc-status" id="mc-tap-status" aria-live="polite"></p>
+</div>
+
+<div class="mc-section">
+<h2>Morse reference</h2>
+<p class="mc-sub">Letters, numbers, and punctuation with their dot and dash patterns.</p>
+<div class="mc-ref" id="mc-ref-grid"></div>
+</div>
+</div>
+
+<div class="howto"><h2>How to use the Morse Code Translator</h2><ol>
+<li>Write words in the <strong>Text</strong> box. Letters, numbers, and common punctuation are supported.</li>
+<li>The Morse appears as you type, with a slash marking the gap between words. Press <strong>Text to Morse</strong> to add the result to Recent conversions.</li>
+<li>Type or paste Morse code into the <strong>Morse</strong> box and the text appears as you type. The keypad under the box inserts dots, dashes, spaces, and word gaps.</li>
+<li>Use <strong>Copy Morse</strong> or <strong>Copy text</strong> for one side, <strong>Copy both</strong> for the text and Morse together, or <strong>Share result</strong> to send the pair through your device share options. <strong>Download Morse</strong> saves the code as a text file.</li>
+<li>Recent conversions keeps your latest results on the page, each with copy buttons for the text and the Morse. Press <strong>Clear recent</strong> to empty the list.</li>
+<li>Press <strong>Play beeps</strong> to hear the signal. Move the character speed slider to change the pace, lower the spacing speed to stretch the gaps between letters while learning, and set the tone slider to a pitch that suits your ears. The estimated audio duration updates with the Morse and speed settings.</li>
+<li>Press <strong>Download WAV</strong> to save the beeps as an audio file at the selected tone. WAV downloads are limited to three minutes of audio, so shorten the message or raise the speed if it runs longer.</li>
+<li>In <strong>Practice listening</strong>, choose Mixed words, Numbers &amp; call signs, or Weak characters, or enter a custom word or phrase of up to 40 characters. Play the item, type what you heard, then press Enter or Check answer to build your score. Missed letters and numbers collect under Weak characters, and Reset score clears the score and weak list.</li>
+<li>Turn on the flash option to light the signal box in time with each dot and dash, then press <strong>Stop</strong> whenever you are done. Stop silences the beeps at once.</li>
+<li><strong>Copy share link</strong> builds an address with your text after the hash mark, ready to send to a friend. Anyone with the full link can read the message.</li>
+<li>The timing strip under the player draws the signal to scale. Select a character to hear it alone, or watch the strip follow during playback. Volume, repeat, and vibration options sit with the other player settings.</li>
+<li>In <strong>Send Morse with the tap key</strong>, hold the key for a dash and tap for a dot. Start a sending drill, key the target word, and press Check sending for an accuracy score.</li>
+<li>Press <strong>Reset defaults</strong> to clear the text, Morse, results, messages, and tap-key sending, and to restore the default speeds and tone.</li>
+</ol></div>
+
+<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75">
+<h2 style="margin-top:0">Complete Guide to Morse Code</h2>
+
+<h3>What this Morse translator does</h3>
+<p>This page turns ordinary written words into Morse code and reads Morse code back into words. In Morse, every letter, digit, and common punctuation mark has its own pattern of short and long signals — dots and dashes. Telegraph operators once sent those signals as electric pulses along wires, and radio operators later sent them as tones and flashes of light. The same patterns are still taught to radio amateurs, scouts, and puzzle lovers today.</p>
+<p>Both directions live on one page. Type a message and the Morse shows up with a slash between words, so the spacing stays clear. Paste Morse from somewhere else and the decoder reads it back, including Morse that uses wide gaps instead of slashes between words.</p>
+
+<h3>How Morse timing works</h3>
+<p>Morse is built from a single time unit. A dot lasts one unit, a dash lasts three units, the gap between symbols inside a letter is one unit, the gap between letters is three units, and the gap between words is seven units. Those ratios are what make the code readable at any speed, because the listener judges lengths relative to each other rather than by the clock.</p>
+<p>The spacing slider applies Farnsworth timing: letters keep their character speed while the gaps between letters and words stretch. Set spacing speed lower than character speed when letters blur together, then raise it as recognition improves.</p>
+<p>The tone slider sets the beep pitch between 400 and 900 Hz. Many operators settle near 600 Hz, but ears differ: a lower tone can feel gentler on small speakers, while a higher tone is easier to pick out over room noise. The same tone is used for practice beeps and WAV downloads, so what you practice with is what you save.</p>
+<p>The estimated audio duration under the playback controls uses the same timing schedule as playback and WAV downloads. Changing the Morse, character speed, or spacing speed updates the estimate, which helps you judge a long message before you play or save it. WAV downloads are limited to three minutes of audio, so shorten the message or raise the speed if the estimate runs longer.</p>
+<p>Playback speed on this page is set in words per minute, the standard measure for Morse. The speed is based on the word PARIS, which takes fifty units including its trailing gap. At 15 words per minute, one unit lasts about 80 milliseconds, which is comfortable for learners. Experienced operators often read at 20 to 30 words per minute.</p>
+
+<h3>Word spacing and the slash</h3>
+<p>In written Morse, a slash separates words, as in .... . .-.. .-.. --- / .-- --- .-. .-.. -.. for HELLO WORLD. The slash is not itself a letter; it simply marks the longer seven-unit pause so the reader knows where one word ends and the next begins. Without it, a long message becomes one unbroken string that is hard to read.</p>
+<p>The decoder accepts both styles. If you paste Morse with slashes, each slash starts a new word. If you paste Morse with double spaces between words, those wider gaps are also treated as word breaks. Single spaces separate letters within a word, which matches how most Morse is written.</p>
+
+<h3>Characters the translator supports</h3>
+<p>All twenty-six English letters and the ten digits are supported, along with common punctuation: period, comma, question mark, apostrophe, exclamation mark, slash, brackets, ampersand, colon, semicolon, equals sign, plus, hyphen, underscore, quotation mark, dollar sign, and the at sign. Uppercase and lowercase input give the same result, because Morse has no letter case.</p>
+<p>Characters outside that set, such as accented letters or symbols like the hash sign, have no standard Morse pattern in this table. The converter skips them and tells you how many were skipped, so a missing character never disappears silently. When decoding, an unrecognized group of dots and dashes is shown as a question mark in the text.</p>
+
+<h3>Morse alphabet and number chart</h3>
+<p>The chart below lists every letter and digit the translator uses. Each pattern is the same pattern the converter produces, so you can check a conversion by hand or learn the set in order. Short patterns belong to frequent letters such as E and T. Digit patterns all use five symbols, which keeps numbers distinct from letters even when a message mixes both.</p>
+<h4>Letters A to Z</h4>
+<table class="mc-table">
+<tr><th>Letter</th><th>Morse</th><th>Letter</th><th>Morse</th></tr>
+<tr><td>A</td><td><code>.-</code></td><td>N</td><td><code>-.</code></td></tr>
+<tr><td>B</td><td><code>-...</code></td><td>O</td><td><code>---</code></td></tr>
+<tr><td>C</td><td><code>-.-.</code></td><td>P</td><td><code>.--.</code></td></tr>
+<tr><td>D</td><td><code>-..</code></td><td>Q</td><td><code>--.-</code></td></tr>
+<tr><td>E</td><td><code>.</code></td><td>R</td><td><code>.-.</code></td></tr>
+<tr><td>F</td><td><code>..-.</code></td><td>S</td><td><code>...</code></td></tr>
+<tr><td>G</td><td><code>--.</code></td><td>T</td><td><code>-</code></td></tr>
+<tr><td>H</td><td><code>....</code></td><td>U</td><td><code>..-</code></td></tr>
+<tr><td>I</td><td><code>..</code></td><td>V</td><td><code>...-</code></td></tr>
+<tr><td>J</td><td><code>.---</code></td><td>W</td><td><code>.--</code></td></tr>
+<tr><td>K</td><td><code>-.-</code></td><td>X</td><td><code>-..-</code></td></tr>
+<tr><td>L</td><td><code>.-..</code></td><td>Y</td><td><code>-.--</code></td></tr>
+<tr><td>M</td><td><code>--</code></td><td>Z</td><td><code>--..</code></td></tr>
+</table>
+<h4>Numbers 0 to 9</h4>
+<table class="mc-table">
+<tr><th>Number</th><th>Morse</th><th>Number</th><th>Morse</th></tr>
+<tr><td>0</td><td><code>-----</code></td><td>5</td><td><code>.....</code></td></tr>
+<tr><td>1</td><td><code>.----</code></td><td>6</td><td><code>-....</code></td></tr>
+<tr><td>2</td><td><code>..---</code></td><td>7</td><td><code>--...</code></td></tr>
+<tr><td>3</td><td><code>...--</code></td><td>8</td><td><code>---..</code></td></tr>
+<tr><td>4</td><td><code>....-</code></td><td>9</td><td><code>----.</code></td></tr>
+</table>
+<p>Reading the digit chart in order shows the pattern behind it. From 1 to 5, dots replace the dashes one at a time. From 6 to 9 and then 0, dashes take over in the same steady order. That regularity makes digits easier to learn as a family than as ten separate facts, and it explains why confusing a digit with a short letter is a spacing problem more often than a memory problem. A digit always carries five symbols, so a four-symbol group cannot be a digit.</p>
+
+<h3>Worked examples</h3>
+<p>Each example in this table was checked against the chart. Type any of them into the Text box and convert to see the same result, then decode the Morse back to confirm the round trip. The slash in HELLO WORLD marks the word gap. It is spacing, not a letter, and the decoder treats it the same way.</p>
+<table class="mc-table">
+<tr><th>Text</th><th>Morse</th></tr>
+<tr><td>SOS</td><td><code>... --- ...</code></td></tr>
+<tr><td>HELLO WORLD</td><td><code>.... . .-.. .-.. --- / .-- --- .-. .-.. -..</code></td></tr>
+<tr><td>CQ</td><td><code>-.-. --.-</code></td></tr>
+<tr><td>73</td><td><code>--... ...--</code></td></tr>
+<tr><td>PARIS</td><td><code>.--. .- .-. .. ...</code></td></tr>
+<tr><td>HI!</td><td><code>.... .. -.-.--</code></td></tr>
+<tr><td>2026</td><td><code>..--- ----- ..--- -....</code></td></tr>
+</table>
+
+<h3>Timing at common speeds</h3>
+<p>Speed in words per minute sets the length of one unit. The unit in milliseconds is 1200 divided by the speed. A dot lasts one unit, a dash and a letter gap last three units, and a word gap lasts seven units. The table gives those lengths at five common speeds, using the same ratios the beep player uses when spacing speed matches character speed.</p>
+<table class="mc-table">
+<tr><th>Speed</th><th>Dot</th><th>Dash</th><th>Letter gap</th><th>Word gap</th></tr>
+<tr><td>5 WPM</td><td>240 ms</td><td>720 ms</td><td>720 ms</td><td>1680 ms</td></tr>
+<tr><td>10 WPM</td><td>120 ms</td><td>360 ms</td><td>360 ms</td><td>840 ms</td></tr>
+<tr><td>15 WPM</td><td>80 ms</td><td>240 ms</td><td>240 ms</td><td>560 ms</td></tr>
+<tr><td>20 WPM</td><td>60 ms</td><td>180 ms</td><td>180 ms</td><td>420 ms</td></tr>
+<tr><td>30 WPM</td><td>40 ms</td><td>120 ms</td><td>120 ms</td><td>280 ms</td></tr>
+</table>
+<p>At 5 words per minute a single dot lasts 240 milliseconds, which gives a new listener time to name each letter. At 30 words per minute the same dot lasts 40 milliseconds, and recognition has to come from the whole sound of the letter. Farnsworth spacing separates those two demands: character speed can stay brisk so letter sounds stay clear, while spacing speed stretches the gaps. The duration estimate on this page follows the same schedule, so the number you see matches the beeps you hear and the WAV file you download.</p>
+
+<h3>Prosigns: signals sent without letter gaps</h3>
+<p>Radio operators also use prosigns. A prosign joins two or three letters into one signal with no letter gap between them. Written out, the pattern is the letter patterns run together. SOS is the best-known example. It is sent as one continuous signal, not as three separate letters with pauses.</p>
+<table class="mc-table">
+<tr><th>Prosign</th><th>Letters</th><th>Run-together pattern</th><th>Meaning</th></tr>
+<tr><td>SOS</td><td>SOS</td><td><code>...---...</code></td><td>Distress signal</td></tr>
+<tr><td>AR</td><td>AR</td><td><code>.-.-.</code></td><td>End of message</td></tr>
+<tr><td>SK</td><td>SK</td><td><code>...-.-</code></td><td>End of contact</td></tr>
+<tr><td>BT</td><td>BT</td><td><code>-...-</code></td><td>Break between parts of a message</td></tr>
+<tr><td>KN</td><td>KN</td><td><code>-.--.</code></td><td>Go ahead, named station only</td></tr>
+<tr><td>AS</td><td>AS</td><td><code>.-...</code></td><td>Wait or stand by</td></tr>
+</table>
+<p>This translator encodes letters with normal letter gaps, so typing AR produces the two letter patterns with a space between them rather than the run-together prosign pattern. When decoding, a run-together pattern is read as one group. Some of those groups match punctuation patterns, and others have no entry in the letter table and decode as a question mark. Use the prosign table to interpret those signals by hand, and keep letter gaps in ordinary messages so the decoder can read them.</p>
+
+<h3>Learning Morse with the beep player</h3>
+<p>Hearing Morse is the fastest way to learn it, because trained operators recognize whole letter sounds rather than counting dots and dashes. Start at a slow speed, play single words, and say each letter aloud as its pattern finishes. The reference grid under the player lets you check any pattern you miss.</p>
+<p>The flash option helps visual learners and anyone practicing in a quiet room. The box lights for the full length of each dot and dash, mirroring how signal lamps were used at sea. The flash also runs when beep audio is not available, so the signal can still be followed by eye. Combining sound and light for a few minutes a day builds recognition quickly.</p>
+
+<h3>Reading the timing strip</h3>
+<p>The timing strip draws your Morse signal to scale: a dot is one unit wide, a dash is three, and the gaps between letters and words are wider still. Each character also appears as a labeled chip under the strip. Selecting a chip plays that character alone, which helps when two letters sound alike. During full playback the current character lights up, so your eyes and ears follow the same rhythm. The strip uses the same speed and spacing settings as the beeps, so Farnsworth spacing shows up as longer gaps between letters.</p>
+
+<h3>Sending Morse with the tap key</h3>
+<p>The tap key turns press length into code. At the selected character speed, one timing unit is 1,200 divided by the words per minute, so at 15 WPM a unit is 80 milliseconds. A press under two units counts as a dot, and a press of two units or more counts as a dash. When you pause, the letter closes after about three units and the word closes after about seven, matching standard Morse timing. The readout shows the letter forming under your finger and the text sent so far. The sending drill picks a target word, and Check sending compares your text character by character and reports how many matched. Steady rhythm matters more than speed: aim for dashes about three times as long as your dots.</p>
+
+<h3>Copying and downloading results</h3>
+<p>Copy Morse puts the dot and dash text on your clipboard, ready to paste into a message, a puzzle, or a document. Copy text does the same for the decoded words. Copy both places the text and its Morse on the clipboard together, with the Morse on the second line, which suits notes and puzzle answers. Share result opens the share options on devices that offer them and copies the pair instead where sharing is not available. The count line under the buttons shows text characters without spaces, words, Morse symbols, and Morse groups, and it updates as you type or convert. Download Morse saves the code, trimmed of leading and trailing spaces, as a plain text file named morse-code.txt, keeping the slashes and inner spacing as shown.</p>
+<p>Downloads are created on your device, so the file appears even without an internet connection once the page has loaded. Nothing you type is sent to a server at any point.</p>
+
+<h3>Recent conversions and weak character drills</h3>
+<p>Conversions are added to Recent conversions, newest first, skipping a repeat of the conversion just made, with copy buttons for both the text and the Morse. The list holds the latest eight results while the page stays open, which makes it easy to reuse an earlier message without typing it again. Press Clear recent when you want to empty the list. Nothing in the list leaves your browser.</p>
+<p>Practice can use mixed words, numbers and call signs, weak characters, or a custom word or short phrase of up to 40 characters that you enter yourself. Practice keeps track of the letters and numbers you miss. They appear under Weak characters with a count, and Drill weak characters plays short groups built from them. Short focused drills on two or three weak characters give those characters extra practice. When no weak characters are listed yet, the drill falls back to a random practice word. Reset score clears the score and the weak list when you want a fresh start.</p>
+
+<h3>Common uses</h3>
+<ul>
+<li><strong>Learning and practice:</strong> hear letters and words at a comfortable speed while following the reference grid.</li>
+<li><strong>Puzzles and games:</strong> encode clues, treasure hunt messages, and secret notes for friends.</li>
+<li><strong>Radio hobby:</strong> check call signs and standard abbreviations before sending them on air.</li>
+<li><strong>Teaching:</strong> show students how early telegraph and radio messages were sent and received.</li>
+<li><strong>Accessibility practice:</strong> use the flash signal where sound is not suitable.</li>
+</ul>
+
+<h3>Common mistakes</h3>
+<ul>
+<li><strong>Missing letter gaps:</strong> Morse needs a space between letters. Running patterns together changes the meaning completely.</li>
+<li><strong>Confusing similar patterns:</strong> S is three dots and H is four dots. Slow playback makes the difference easier to hear.</li>
+<li><strong>Expecting letter case:</strong> decoded text comes back in uppercase because Morse carries no case information.</li>
+<li><strong>Typing unsupported symbols:</strong> characters without a Morse pattern are skipped, and the tool reports how many were dropped.</li>
+</ul>
+
+<h3>Limits of this translator</h3>
+<p>The translator uses the international Morse alphabet. Some languages have extra letters with their own patterns, and those are not included here. Prosigns, the special run-together signals used by radio operators, are not separate entries in the table. The encoder writes letters with normal gaps, and a run-together prosign pattern sent to the decoder may match a punctuation pattern or decode as a question mark, so interpret prosigns with the prosign table on this page.</p>
+<p>Playback uses your device speakers or headphones and the browser audio system. Very long messages take a while to play at slow speeds; press Stop at any time to silence the beeps at once. The flash box is a simple visual aid and does not control any real lamp or torch.</p>
+
+<h3>Privacy</h3>
+<p>Conversion, playback, and downloads all run locally in your browser. Your text and Morse code are never uploaded, and nothing is shared unless you share it yourself, for example with Share result or a share link. Recent conversions, custom practice text, and weak characters are kept only in this page while it stays open. Reset defaults clears that page state and restores the default speeds and tone. The page works on phones, tablets, and desktop computers without an account.</p>
+
+<h3>A short history of Morse code</h3>
+<p>Morse code grew out of the electric telegraph work of Samuel Morse and Alfred Vail in the 1830s and 1840s. Early telegraph lines could only send pulses of current, so letters had to become patterns of short and long pulses that an operator could hear and write down. The code spread along railway lines and undersea cables, then moved into radio, where it remained a working language for ships and amateurs for more than a century.</p>
+<p>The patterns were designed around English letter frequency. Common letters received short codes, with E as a single dot and T as a single dash, while rare letters such as Q received longer patterns. That economy kept messages fast when every pulse cost time and money.</p>
+
+<h3>SOS and other famous signals</h3>
+<p>SOS, three dots, three dashes, and three dots, became the international distress signal in the early twentieth century. It was chosen because the pattern is simple, unmistakable, and hard to confuse with ordinary traffic. It is sent as one continuous signal without letter gaps, which makes it stand out even through noise and weak reception.</p>
+<p>Other well-known signals include CQ, a general call to any station, and short abbreviations that radio operators still use. Many end with the letter Q or use number codes to save time. Practicing these patterns with the beep player builds the listening skill that real operators rely on.</p>
+
+<h3>Reading Morse by ear</h3>
+<p>Skilled operators do not count dots and dashes. They hear each letter as a single sound shape, the way a reader sees whole words rather than individual letters. Learning works best when the character speed stays fairly brisk while gaps between letters start longer, so each sound shape forms clearly before the next arrives. That method is often called Farnsworth timing.</p>
+<p>On this page, set the speed slider to a pace where letters feel distinct, play short words, and write down what you hear before checking the text. Raise the speed a little each session. Five focused minutes a day usually beats one long weekly session, because recognition is a habit that builds with repetition.</p>
+
+<h3>Morse in puzzles and games</h3>
+<p>Morse appears often in escape rooms, treasure hunts, and puzzle hunts because it looks mysterious while staying fair to solve. A clue written in dots and dashes forces solvers to slow down and decode carefully, and the slash word gaps keep longer messages readable. Encoding a short phrase for friends takes moments with this translator.</p>
+<p>For puzzle design, keep messages short and avoid rare punctuation. Letters and numbers decode cleanly, while long strings of symbols frustrate solvers. Testing your clue by decoding it back with this tool catches spacing mistakes before anyone else sees it.</p>
+
+<h3>Writing Morse by hand</h3>
+<p>Handwritten Morse needs clear spacing more than beautiful dots. Write each letter pattern, leave a clear gap, and use a slash between words. Many beginners squeeze letters together until patterns merge, which changes the meaning. Reading your own writing back with the decoder is a quick accuracy check.</p>
+<p>Dots can be written as small filled circles or short marks, and dashes as clear horizontal lines at least twice as long. Consistency matters more than style. In typed Morse, the period and hyphen characters serve as dot and dash, which is the form this translator produces and accepts.</p>
+
+<h3>Morse and accessibility</h3>
+<p>Morse has long served people who cannot use ordinary keyboards or speech. Switch-based Morse input lets a user send letters with one or two switches, and the flash playback on this page mirrors signal lamp communication for people who cannot hear beeps. The simple timing structure makes Morse adaptable to many input and output methods.</p>
+<p>The reference grid supports learners who prefer to see patterns while listening. Combining the flash, the beeps, and the written patterns gives three routes into the same skill, and learners can lean on whichever route works best for them.</p>
+
+<h3>Setting up a practice session</h3>
+<p>A good practice session has a clear target, such as recognizing five letters by sound. Type those letters as short words, play them at a comfortable speed, and write what you hear before checking. The reference grid stays visible for quick confirmation, and the flash option can run alongside the beeps until the sounds stand on their own.</p>
+<p>Keep sessions short and frequent. Ten minutes of listening with full attention builds recognition faster than an hour of distracted playback. End each session by decoding one unknown word, because success on fresh material proves the skill is transferring beyond memorized examples.</p>
+
+<h3>Common abbreviations</h3>
+<p>Radio operators use short abbreviations to save time. CQ calls any station, DE means from, and K invites a reply. Number codes such as 73, meaning best regards, travel well because digits have clear five-symbol patterns. Learning a handful of these makes real Morse traffic far easier to follow.</p>
+<p>This translator converts abbreviations letter by letter, which is exactly how they are sent. Type CQ or 73 to hear their patterns, then practice recognizing them inside longer messages. Context does the rest: a call sign followed by CQ DE is a standard opening that experienced ears catch at once.</p>
+
+<h3>Morse in emergencies</h3>
+<p>Morse remains a recognized distress method because it works with almost any signaling tool: a radio tone, a torch, a whistle, or taps on a pipe. The SOS pattern is short enough to send under stress and distinctive enough to recognize through noise. Knowing the pattern by sound and by flash is a small skill with real value.</p>
+<p>Flash practice on this page mirrors torch signaling. Three short flashes, three long flashes, and three short flashes repeat with pauses between groups. Practicing the rhythm visually helps anyone who may need to signal without sound, and the beep player teaches the same rhythm by ear.</p>
+
+<h3>From telegraph keys to keyboards</h3>
+<p>Early operators sent Morse with a hand key, tapping out dots and dashes with precise timing. Skill showed in the rhythm, and experienced listeners could recognize an operator by their sending style. Modern sending uses electronic keyers and keyboards, but the timing ratios remain the same ones this translator plays.</p>
+<p>Typing text into this page and hearing it played back closes the loop between writing and listening. Learners who type a message, listen without looking, and then decode it back are practicing the same cycle telegraph operators used, with the reference grid standing in for a patient instructor.</p>
+
+<h3>Practicing with call signs</h3>
+<p>Amateur radio call signs mix letters and numbers, which makes them ideal practice material. A call sign such as G4XYZ exercises letters, a digit, and rhythm changes inside one short group. Type a few call signs, play them at a steady speed, and write what you hear. The mix exposes weak characters faster than plain words do.</p>
+<p>Numbers deserve special attention because each digit uses five symbols. Confusing 6 with B is common early on, because 6 adds one dot to the B pattern, and 9 and 0 differ by a single symbol at the end. Slowing the playback for digit practice, then returning to normal speed, builds reliable recognition without frustration.</p>
+
+<h3>Keeping a practice log</h3>
+<p>A simple log turns practice into progress. Note the date, the speed, and the words or call signs you decoded correctly. Downloading the Morse for a session gives you material to revisit later at a higher speed. Over weeks, the log shows speed rising and errors falling, which keeps motivation steady.</p>
+<p>Review mistakes by pattern rather than by word. If S and H keep swapping, drill those two letters against each other until the extra dot becomes obvious. Targeted drills fix weak spots faster than general practice, and the reference grid keeps the correct patterns in view. The weak character list on this page does that tracking for you while you practice.</p>
+
+<h3>Morse beyond radio</h3>
+<p>Morse patterns appear in jewelry, tattoos, and design as a quiet way to carry a word or date. Converting a name or a short phrase here gives the exact pattern to hand to a designer or engraver. Checking the pattern by decoding it back prevents the embarrassment of a permanent mistake.</p>
+<p>The code also turns up in film, music, and games as a hidden layer for attentive audiences. Recognizing a few common patterns, such as SOS or the rhythm of a call sign, adds pleasure to those moments. A translator like this one makes creating and checking such details straightforward.</p>
+
+<h3>Checking your work</h3>
+<p>Every conversion deserves a quick reverse check. After encoding a message, decode the result back and compare it with the original words. The round trip catches dropped characters and spacing slips at once, because any error shows up as a changed word. The tool reports skipped characters during encoding, so a clean round trip with no warnings means the Morse is faithful.</p>
+<p>For messages you plan to send or publish, also play the beeps once through. Listening reveals rhythm problems that the eye skips, such as a dash typed where a dot belongs. A message that survives encoding, decoding, and listening is ready to share.</p>
+
+<h3>One habit that speeds learning</h3>
+<p>Write each decoded word down before checking it against the text. Committing to an answer on paper exposes exactly which letters still confuse you, while silent checking lets errors slip past unnoticed. The reference grid then becomes a marking key rather than a crutch, and progress shows up as fewer corrections each week. Small honest checks like this build real listening skill faster than long passive playback sessions.</p>
+</div>
+
+<div class="faq"><h2>FAQ</h2>
+<details><summary>Is this Morse code translator free?</summary><p>Yes. Converting, decoding, copying, downloading, and playback are all free with no sign-up.</p></details>
+<details><summary>How do I convert text to Morse code?</summary><p>Type your words in the Text box and press Text to Morse. The dots and dashes appear in the Morse box.</p></details>
+<details><summary>How do I decode Morse code?</summary><p>Paste dots and dashes into the Morse box and press Morse to text. Use a slash or a double space between words.</p></details>
+<details><summary>What does the slash in Morse code mean?</summary><p>The slash marks the gap between words. It is a spacing marker, not a letter.</p></details>
+<details><summary>Can I hear the Morse code?</summary><p>Yes. Press Play beeps to hear the signal. The speed slider sets the pace from 5 to 30 words per minute.</p></details>
+<details><summary>What is the flash option for?</summary><p>It lights a box in time with each dot and dash, like a signal lamp. It suits quiet rooms and visual learners, and it still runs if beep audio is not available.</p></details>
+<details><summary>Which characters are supported?</summary><p>All English letters, digits, and common punctuation such as periods, commas, question marks, and brackets.</p></details>
+<details><summary>What happens to unsupported characters?</summary><p>They are skipped during conversion, and the tool tells you how many were skipped, including while you type. Unknown Morse groups decode as question marks.</p></details>
+<details><summary>What is Farnsworth spacing?</summary><p>Farnsworth spacing keeps each letter at full character speed but stretches the gaps between letters and words, which makes learning easier.</p></details>
+<details><summary>How does practice mode work?</summary><p>Choose a practice category or enter a custom word or short phrase of up to 40 characters, play it, listen to the beeps, type what you heard, then press Enter or Check answer. The tool keeps your score as you practice, and Reset score clears it.</p></details>
+<details><summary>Can I change the beep tone?</summary><p>Yes. The tone slider sets the beep pitch from 400 to 900 Hz for playback, practice, and WAV downloads. A lower tone sounds softer, and a higher tone stands out better in a noisy room. WAV downloads are limited to three minutes of audio, so shorten long messages or raise the speed before downloading.</p></details>
+<details><summary>What is SOS in Morse code?</summary><p>SOS is three dots, three dashes, and three dots, written as ... --- ... . The distress signal is sent as one continuous signal without letter gaps. This translator plays SOS as three letter groups with normal gaps between them.</p></details>
+<details><summary>Does the translator convert while I type?</summary><p>Yes. Typing in the Text box fills the Morse box, and typing dots and dashes in the Morse box fills the Text box. The Text to Morse and Morse to text buttons still work, and pressing one adds the result to Recent conversions.</p></details>
+<details><summary>How does the tap key decide between dots and dashes?</summary><p>The key measures how long you hold it against the timing unit at the selected character speed. A press under two timing units becomes a dot, and a press of two units or more becomes a dash. A pause ends the letter, and a longer pause ends the word, so the decoded text builds while you send. The sending drill compares your text with a target word and reports an accuracy score.</p></details>
+<details><summary>What does the share link contain?</summary><p>Copy share link builds an address with your text stored after the hash mark. Browsers do not send that part of the address to the website, but anyone who receives the full link can read the message, so check the text before sending it.</p></details>
+<details><summary>Can my phone vibrate the Morse signal?</summary><p>Yes, where the device and browser support vibration. Turn on Vibrate the signal and press Play beeps, and the phone pulses in time with the dots and dashes. If vibration is not supported, the beeps still play where audio is available, and the flash option still shows the signal.</p></details>
+</div>
+
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./base64.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-base64"/></svg></div><h3>Base64 Encoder / Decoder</h3><p>Encode text to Base64 or decode it back to readable text.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a></div></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+(function(){
+'use strict';
+function $(id){return document.getElementById(id);}
+
+/* ---------- Morse table ---------- */
+var MORSE={'A':'.-','B':'-...','C':'-.-.','D':'-..','E':'.','F':'..-.','G':'--.','H':'....','I':'..','J':'.---','K':'-.-','L':'.-..','M':'--','N':'-.','O':'---','P':'.--.','Q':'--.-','R':'.-.','S':'...','T':'-','U':'..-','V':'...-','W':'.--','X':'-..-','Y':'-.--','Z':'--..','0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.','.':'.-.-.-',',':'--..--','?':'..--..',"'":'.----.','!':'-.-.--','/':'-..-.','(':'-.--.',')':'-.--.-','&':'.-...',':':'---...',';':'-.-.-.','=':'-...-','+':'.-.-.','-':'-....-','_':'..--.-','"':'.-..-.','$':'...-..-','@':'.--.-.'};
+var REV={};var _k;for(_k in MORSE){REV[MORSE[_k]]=_k;}
+
+function encodeText(text){
+  var out=[],skipped=0,i,ch,up=text.toUpperCase();
+  for(i=0;i<up.length;i++){
+    ch=up[i];
+    if(ch===' '){out.push('/');}
+    else if(MORSE[ch]){out.push(MORSE[ch]);}
+    else if(ch==='\n'||ch==='\r'||ch==='\t'){out.push('/');}
+    else{skipped++;}
+  }
+  return {morse:out.join(' '),skipped:skipped};
+}
+function decodeMorse(morse){
+  var s=morse;
+  var words=s.split(/\s*\/\s*|\s{2,}/),out=[],w,g,parts,j;
+  for(w=0;w<words.length;w++){
+    if(!words[w].trim()){continue;}
+    parts=words[w].trim().split(/\s+/);
+    for(j=0;j<parts.length;j++){
+      g=parts[j];
+      out.push(REV[g]||'?');
+    }
+    out.push(' ');
+  }
+  return out.join('').replace(/\s+$/,'');
+}
+
+/* ---------- Elements ---------- */
+var textEl=$('mc-text'),morseEl=$('mc-morse'),statusEl=$('mc-status');
+var syncing=false;
+
+function setStatus(msg){statusEl.textContent=msg||'';}
+function skippedNote(n){
+  if(n>0){setStatus('Skipped '+n+' unsupported character'+(n===1?'':'s')+' with no Morse pattern.');}
+  else{setStatus('');}
+}
+
+/* ---------- Counters + strip + duration ---------- */
+function updateCounts(){
+  var t=textEl.value,m=morseEl.value;
+  var chars=t.replace(/\s/g,'').length;
+  var words=t.trim()?t.trim().split(/\s+/).length:0;
+  var symbols=(m.match(/[.-]/g)||[]).length;
+  var groups=m.replace(/\//g,' ').trim()?m.replace(/\//g,' ').trim().split(/\s+/).length:0;
+  $('mc-counts').textContent='Text characters without spaces: '+chars+'. Words: '+words+'. Morse symbols: '+symbols+'. Morse groups: '+groups+'.';
+  updateDuration();
+  renderStrip();
+}
+function morseTokens(){
+  var s=morseEl.value.replace(/\s{2,}/g,' / ').replace(/\s*\/\s*/g,' / ').trim();
+  return s?s.split(' '):[];
+}
+function renderStrip(){
+  var strip=$('mc-strip'),chips=$('mc-chips');
+  strip.innerHTML='';chips.innerHTML='';
+  var toks=morseTokens(),i,j,t,ch,code,bar,gap;
+  if(!toks.length){strip.innerHTML='<span style="color:var(--muted);font-size:13px">The timing strip appears here once there is Morse code to show.</span>';return;}
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){gap=document.createElement('span');gap.className='mc-wgap';strip.appendChild(gap);continue;}
+    for(j=0;j<t.length;j++){
+      bar=document.createElement('span');
+      bar.className='mc-bar '+(t[j]==='-'?'dash':'dot');
+      strip.appendChild(bar);
+    }
+    if(i<toks.length-1&&toks[i+1]!=='/'){gap=document.createElement('span');gap.className='mc-gap';strip.appendChild(gap);}
+  }
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){continue;}
+    ch=REV[t]||'?';
+    code=t;
+    (function(ch,code){
+      var b=document.createElement('button');
+      b.type='button';b.className='mc-chip';b.textContent=ch+'  '+code;
+      b.title='Play '+ch+' alone';
+      b.addEventListener('click',function(){playMorse(code,{single:true});});
+      chips.appendChild(b);
+    })(ch,code);
+  }
+}
+
+/* ---------- Live sync ---------- */
+function textToMorseLive(){
+  if(syncing){return;}
+  syncing=true;
+  var r=encodeText(textEl.value);
+  morseEl.value=r.morse;
+  skippedNote(r.skipped);
+  syncing=false;
+  updateCounts();
+}
+function morseToTextLive(){
+  if(syncing){return;}
+  syncing=true;
+  textEl.value=decodeMorse(morseEl.value);
+  setStatus('');
+  syncing=false;
+  updateCounts();
+}
+textEl.addEventListener('input',textToMorseLive);
+morseEl.addEventListener('input',morseToTextLive);
+
+/* ---------- Keypad ---------- */
+function keypadInsert(s){
+  var pos=morseEl.selectionStart||morseEl.value.length;
+  morseEl.value=morseEl.value.slice(0,pos)+s+morseEl.value.slice(morseEl.selectionEnd||pos);
+  morseEl.focus();
+  morseEl.selectionStart=morseEl.selectionEnd=pos+s.length;
+  morseToTextLive();
+}
+$('mc-key-dot').addEventListener('click',function(){keypadInsert('.');});
+$('mc-key-dash').addEventListener('click',function(){keypadInsert('-');});
+$('mc-key-space').addEventListener('click',function(){keypadInsert(' ');});
+$('mc-key-word').addEventListener('click',function(){keypadInsert(' / ');});
+$('mc-key-del').addEventListener('click',function(){
+  if(morseEl.value.length){morseEl.value=morseEl.value.slice(0,-1);morseToTextLive();}
+});
+$('mc-key-clear').addEventListener('click',function(){
+  morseEl.value='';morseToTextLive();
+});
+
+/* ---------- Copy / share / download ---------- */
+function copyText(str,msg){
+  function done(){setStatus(msg);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(str).then(done,function(){fallbackCopy(str);done();});
+  }else{fallbackCopy(str);done();}
+}
+function fallbackCopy(str){
+  var ta=document.createElement('textarea');
+  ta.value=str;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  ta.remove();
+}
+function downloadFile(name,content,type){
+  var blob=new Blob([content],{type:type||'text/plain'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+}
+
+/* ---------- Recent conversions ---------- */
+var recent=[];
+function addRecent(){
+  var t=textEl.value.trim(),m=morseEl.value.trim();
+  if(!t||!m){setStatus('Type some text first, then convert it.');return;}
+  if(recent.length&&recent[0].text===t&&recent[0].morse===m){return;}
+  recent.unshift({text:t,morse:m});
+  if(recent.length>8){recent.length=8;}
+  renderRecent();
+}
+function renderRecent(){
+  var box=$('mc-recent');box.innerHTML='';
+  if(!recent.length){box.innerHTML='<p class="mc-sub">No conversions yet. Convert text or Morse and it will appear here.</p>';return;}
+  recent.forEach(function(item){
+    var d=document.createElement('div');d.className='mc-recent-item';
+    var t=document.createElement('div');t.className='mc-recent-text';t.textContent=item.text;
+    var mo=document.createElement('div');mo.className='mc-recent-morse';mo.textContent=item.morse;
+    var row=document.createElement('div');row.className='btn-row';
+    var b1=document.createElement('button');b1.type='button';b1.className='btn secondary';b1.textContent='Copy text';
+    b1.addEventListener('click',function(){copyText(item.text,'Text copied.');});
+    var b2=document.createElement('button');b2.type='button';b2.className='btn secondary';b2.textContent='Copy Morse';
+    b2.addEventListener('click',function(){copyText(item.morse,'Morse copied.');});
+    row.appendChild(b1);row.appendChild(b2);
+    d.appendChild(t);d.appendChild(mo);d.appendChild(row);
+    box.appendChild(d);
+  });
+}
+$('mc-clear-recent').addEventListener('click',function(){recent=[];renderRecent();setStatus('Recent conversions cleared.');});
+
+/* ---------- Action buttons ---------- */
+$('mc-to-morse').addEventListener('click',function(){
+  var r=encodeText(textEl.value);
+  morseEl.value=r.morse;skippedNote(r.skipped);updateCounts();addRecent();
+});
+$('mc-to-text').addEventListener('click',function(){
+  textEl.value=decodeMorse(morseEl.value);setStatus('');updateCounts();addRecent();
+});
+$('mc-copy-morse').addEventListener('click',function(){copyText(morseEl.value,'Morse copied.');});
+$('mc-copy-text').addEventListener('click',function(){copyText(textEl.value,'Text copied.');});
+$('mc-copy-both').addEventListener('click',function(){copyText(textEl.value+'\n'+morseEl.value,'Text and Morse copied.');});
+$('mc-share').addEventListener('click',function(){
+  var pair=textEl.value+'\n'+morseEl.value;
+  if(navigator.share){
+    navigator.share({title:'Morse Code Translator',text:pair}).catch(function(){});
+  }else{
+    copyText(pair,'Sharing is not available here — text and Morse copied instead.');
+  }
+});
+$('mc-share-link').addEventListener('click',function(){
+  var link=location.origin+location.pathname+'#text='+encodeURIComponent(textEl.value);
+  copyText(link,'Share link copied.');
+});
+$('mc-download').addEventListener('click',function(){
+  downloadFile('morse-code.txt',morseEl.value.trim());
+  setStatus('Morse saved as morse-code.txt.');
+});
+
+/* ---------- Reference grid ---------- */
+(function buildRef(){
+  var grid=$('mc-ref-grid');
+  var order='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,?\'!/()&:;=+-_"$@'.split('');
+  order.forEach(function(ch){
+    var d=document.createElement('div');
+    var b=document.createElement('b');b.textContent=ch;
+    var c=document.createElement('code');c.textContent=MORSE[ch];
+    d.appendChild(b);d.appendChild(c);
+    grid.appendChild(d);
+  });
+})();
+
+/* ---------- Audio engine ---------- */
+var audioCtx=null,masterGain=null,playToken=0,flashTimers=[],chipTimers=[];
+function unitMs(){return 1200/parseFloat($('mc-speed').value);}
+function gapUnitMs(){return 1200/parseFloat($('mc-spacing').value);}
+function toneHz(){return parseFloat($('mc-tone').value);}
+function volumeFrac(){return parseFloat($('mc-volume').value)/100;}
+function ensureCtx(){
+  if(!audioCtx){
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){return null;}
+    audioCtx=new AC();
+  }
+  if(audioCtx.state==='suspended'){audioCtx.resume();}
+  return audioCtx;
+}
+/* Build a schedule of {tone:boolean, ms:number} events from a Morse string. */
+function buildEvents(morseStr){
+  var u=unitMs(),g=gapUnitMs(),ev=[];
+  var s=morseStr.replace(/\s{2,}/g,' / ').replace(/\s*\/\s*/g,' / ').trim();
+  if(!s){return ev;}
+  var toks=s.split(' '),i,j,t;
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){
+      ev.push({tone:false,ms:4*g});
+      continue;
+    }
+    for(j=0;j<t.length;j++){
+      if(t[j]!=='.'&&t[j]!=='-'){continue;}
+      ev.push({tone:true,ms:(t[j]==='-'?3*u:u)});
+      ev.push({tone:false,ms:u});
+    }
+    if(i<toks.length-1&&toks[i+1]!=='/'){
+      ev.push({tone:false,ms:Math.max(0,3*g-u)});
+    }
+  }
+  while(ev.length&&!ev[ev.length-1].tone){ev.pop();}
+  return ev;
+}
+function eventsTotalMs(ev){
+  var total=0,i;for(i=0;i<ev.length;i++){total+=ev[i].ms;}
+  return total;
+}
+function updateDuration(){
+  var total=eventsTotalMs(buildEvents(morseEl.value));
+  $('mc-duration').textContent='Estimated audio duration: '+(total/1000).toFixed(2)+' seconds';
+}
+function clearFlashTimers(){
+  flashTimers.forEach(function(id){clearTimeout(id);});
+  chipTimers.forEach(function(id){clearTimeout(id);});
+  flashTimers=[];chipTimers=[];
+  $('mc-flash').classList.remove('on');
+  var chips=document.querySelectorAll('#mc-chips .mc-chip.playing');
+  chips.forEach(function(c){c.classList.remove('playing');});
+}
+function stopPlayback(){
+  playToken++;
+  clearFlashTimers();
+  if(masterGain){try{masterGain.disconnect();}catch(e){} masterGain=null;}
+  if(navigator.vibrate){try{navigator.vibrate(0);}catch(e){}}
+}
+function playMorse(morseStr,opts){
+  opts=opts||{};
+  var ev=buildEvents(morseStr);
+  if(!ev.length){setStatus('Nothing to play — type some text first.');return;}
+  stopPlayback();
+  var ctx=ensureCtx();
+  if(!ctx){setStatus('Audio is not available in this browser.');return;}
+  var token=++playToken;
+  var total=eventsTotalMs(ev);
+  masterGain=ctx.createGain();
+  masterGain.gain.value=volumeFrac()*0.5;
+  masterGain.connect(ctx.destination);
+  var freq=toneHz(),t0=ctx.currentTime+0.06,offset=0,i,e;
+  var flashOn=$('mc-flash-chk').checked;
+  var vibOn=$('mc-vibrate-chk').checked;
+  var vibPattern=[],vibTotal=0;
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#mc-chips .mc-chip'));
+  var letterIdx=-1;
+  for(i=0;i<ev.length;i++){
+    e=ev[i];
+    if(e.tone){
+      (function(start,dur){
+        var osc=ctx.createOscillator(),gn=ctx.createGain();
+        osc.type='sine';osc.frequency.value=freq;
+        gn.gain.setValueAtTime(0.0001,start);
+        gn.gain.linearRampToValueAtTime(1,start+0.006);
+        gn.gain.setValueAtTime(1,start+Math.max(0.006,dur/1000-0.006));
+        gn.gain.linearRampToValueAtTime(0.0001,start+dur/1000);
+        osc.connect(gn);gn.connect(masterGain);
+        osc.start(start);osc.stop(start+dur/1000+0.03);
+      })(t0+offset/1000,e.ms);
+      if(flashOn){
+        (function(at,dur){
+          flashTimers.push(setTimeout(function(){
+            if(token!==playToken){return;}
+            $('mc-flash').classList.add('on');
+            flashTimers.push(setTimeout(function(){
+              if(token!==playToken){return;}
+              $('mc-flash').classList.remove('on');
+            },dur));
+          },at));
+        })(offset,e.ms);
+      }
+      if(vibOn&&vibTotal<30000){vibPattern.push(Math.round(e.ms));vibTotal+=e.ms;}
+    }else{
+      if(vibOn&&vibPattern.length&&vibTotal<30000){vibPattern.push(Math.round(e.ms));vibTotal+=e.ms;}
+    }
+    offset+=e.ms;
+  }
+  if(vibOn&&vibPattern.length&&navigator.vibrate){
+    try{navigator.vibrate(vibPattern);}catch(err){}
+  }
+  /* Highlight chips during full playback (skip for single-character plays). */
+  if(!opts.single&&chips.length){
+    var toks=morseTokens(),acc=0,ci=0,evIdx=0;
+    var u=unitMs(),g=gapUnitMs();
+    for(ci=0;ci<toks.length;ci++){
+      if(toks[ci]==='/'){acc+=4*g;continue;}
+      (function(start,chip){
+        chipTimers.push(setTimeout(function(){
+          if(token!==playToken){return;}
+          chip.classList.add('playing');
+          chipTimers.push(setTimeout(function(){chip.classList.remove('playing');},Math.max(120,start+0)));
+        },start));
+      })(acc,chips[ci]);
+      acc+=toks[ci].length*2*u+Math.max(0,3*g-u);
+      evIdx++;
+    }
+  }
+  setTimeout(function(){
+    if(token!==playToken){return;}
+    clearFlashTimers();
+    if($('mc-repeat-chk').checked&&!opts.single){
+      playMorse(morseStr,{});
+    }else if(opts.onDone){
+      opts.onDone();
+    }
+  },total+80);
+}
+$('mc-play').addEventListener('click',function(){
+  if(!morseEl.value.trim()){setStatus('Nothing to play — type some text first.');return;}
+  playMorse(morseEl.value,{});
+});
+$('mc-stop').addEventListener('click',function(){stopPlayback();setStatus('Playback stopped.');});
+
+/* ---------- WAV download ---------- */
+$('mc-wav').addEventListener('click',function(){
+  var ev=buildEvents(morseEl.value);
+  var total=eventsTotalMs(ev);
+  if(!ev.length){setStatus('Nothing to save — type some text first.');return;}
+  if(total>180000){setStatus('Audio is longer than 3 minutes. Shorten the message or raise the speed before downloading.');return;}
+  var sr=22050,freq=toneHz(),vol=volumeFrac()*0.6;
+  var n=Math.floor(total/1000*sr);
+  var data=new Int16Array(n),pos=0,i,j,s,phase=0,step=2*Math.PI*freq/sr;
+  for(i=0;i<ev.length;i++){
+    var len=Math.floor(ev[i].ms/1000*sr);
+    for(j=0;j<len&&pos<n;j++){
+      if(ev[i].tone){
+        var fade=Math.min(1,Math.min(j, len-j)/ (0.005*sr) );
+        s=Math.sin(phase)*vol*fade;
+        phase+=step;
+      }else{s=0;}
+      data[pos++]=Math.max(-32768,Math.min(32767,Math.round(s*32767)));
+    }
+  }
+  var buf=new ArrayBuffer(44+n*2),v=new DataView(buf);
+  function wstr(o,st){for(var k=0;k<st.length;k++){v.setUint8(o+k,st.charCodeAt(k));}}
+  wstr(0,'RIFF');v.setUint32(4,36+n*2,true);wstr(8,'WAVE');wstr(12,'fmt ');
+  v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);
+  wstr(36,'data');v.setUint32(40,n*2,true);
+  for(i=0;i<n;i++){v.setInt16(44+i*2,data[i],true);}
+  var blob=new Blob([buf],{type:'audio/wav'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='morse-code.wav';
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+  setStatus('WAV file downloaded.');
+});
+
+/* ---------- Sliders ---------- */
+function bindSlider(id,outId,fmt){
+  var el=$(id),out=$(outId);
+  function upd(){out.textContent=fmt(parseFloat(el.value));updateDuration();}
+  el.addEventListener('input',upd);
+  upd();
+}
+bindSlider('mc-speed','mc-speed-out',function(v){return v+' WPM';});
+bindSlider('mc-spacing','mc-spacing-out',function(v){return v+' WPM';});
+bindSlider('mc-tone','mc-tone-out',function(v){return v+' Hz';});
+bindSlider('mc-volume','mc-volume-out',function(v){return v+'%';});
+
+/* ---------- Practice listening ---------- */
+var MIXED=['HELLO','WORLD','MORSE','RADIO','SIGNAL','PRACTICE','LEARN','CODE','LIGHT','SOUND','FRIEND','SECRET','BRAVO','OCEAN','TIGER','APPLE','MUSIC','TRAVEL','GARDEN','WINTER','HAPPY','SMILE','RIVER','CLOUD','STORM','PEACE','BIRD','STAR','MOON','NIGHT'];
+var NUMBERS=['73','2026','88','123','45','99','2024','7','100','555','G4XYZ','K2ABC','CQ','DE','599','1000'];
+var practiceTarget='',scoreCorrect=0,scoreTotal=0,weakMap={};
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function weakList(){
+  var keys=Object.keys(weakMap);
+  keys.sort(function(a,b){return weakMap[b]-weakMap[a];});
+  return keys;
+}
+function updatePracticeUI(){
+  $('mc-practice-score').textContent='Score: '+scoreCorrect+' correct out of '+scoreTotal;
+  var keys=weakList();
+  $('mc-practice-weak').textContent=keys.length?('Weak characters: '+keys.map(function(k){return k+' ('+weakMap[k]+')';}).join(', ')):'Weak characters: none yet. Characters you miss in practice will appear here.';
+}
+function playPracticeItem(word){
+  practiceTarget=word.toUpperCase();
+  $('mc-practice-heard').value='';
+  $('mc-practice-status').textContent='Listening… type what you heard, then press Check answer.';
+  playMorse(encodeText(practiceTarget).morse,{});
+}
+$('mc-practice-play').addEventListener('click',function(){
+  var cat=$('mc-practice-cat').value,word;
+  if(cat==='numbers'){word=pick(NUMBERS);}
+  else if(cat==='weak'){
+    var keys=weakList();
+    word=keys.length?pick(MIXED):pick(MIXED);
+    if(keys.length){word=keys.slice(0,3).join('');}
+  }else{word=pick(MIXED);}
+  playPracticeItem(word);
+});
+$('mc-practice-replay').addEventListener('click',function(){
+  if(!practiceTarget){$('mc-practice-status').textContent='Play a practice word first.';return;}
+  playMorse(encodeText(practiceTarget).morse,{});
+});
+$('mc-practice-custom-btn').addEventListener('click',function(){
+  var w=$('mc-practice-custom').value.trim().toUpperCase();
+  if(!w){$('mc-practice-status').textContent='Enter a custom word or phrase first (up to 40 characters).';return;}
+  playPracticeItem(w);
+  $('mc-practice-custom').value='';
+});
+$('mc-practice-drill').addEventListener('click',function(){
+  var keys=weakList();
+  var word=keys.length?keys.slice(0,3).join(''):pick(MIXED);
+  playPracticeItem(word);
+  $('mc-practice-status').textContent=keys.length?('Drilling weak characters: '+keys.slice(0,3).join(', ')):'No weak characters yet — playing a random word instead.';
+});
+function checkPractice(){
+  var heard=$('mc-practice-heard').value.trim().toUpperCase();
+  if(!practiceTarget){$('mc-practice-status').textContent='Play a practice word first.';return;}
+  if(!heard){$('mc-practice-status').textContent='Type what you heard first.';return;}
+  scoreTotal++;
+  if(heard===practiceTarget){
+    scoreCorrect++;
+    $('mc-practice-status').textContent='Correct! "'+practiceTarget+'" — well done.';
+  }else{
+    $('mc-practice-status').textContent='Not quite — the word was "'+practiceTarget+'". You heard: "'+heard+'".';
+    var max=Math.max(heard.length,practiceTarget.length),i;
+    for(i=0;i<max;i++){
+      var a=heard[i]||'',b=practiceTarget[i]||'';
+      if(a!==b&&b&&b!==' '){weakMap[b]=(weakMap[b]||0)+1;}
+    }
+  }
+  updatePracticeUI();
+}
+$('mc-practice-check').addEventListener('click',checkPractice);
+$('mc-practice-heard').addEventListener('keydown',function(e){
+  if(e.key==='Enter'){e.preventDefault();checkPractice();}
+});
+$('mc-practice-reset').addEventListener('click',function(){
+  scoreCorrect=0;scoreTotal=0;weakMap={};practiceTarget='';
+  updatePracticeUI();
+  $('mc-practice-status').textContent = 'Score and weak characters cleared.';
+});
+
+/* ---------- Tap key ---------- */
+var tapPattern='',tapSent='',tapDrill='',tapDownAt=0,tapLetterTimer=null,tapWordTimer=null,tapKeyDown=false;
+function tapUnit(){return 1200/parseFloat($('mc-speed').value);}
+function tapUpdate(){
+  $('mc-tap-letter').textContent='Current letter: '+(tapPattern?tapPattern:'none yet');
+  $('mc-tap-sent').textContent='Sent text: '+(tapSent?tapSent:'nothing yet');
+  $('mc-tap-target').textContent=tapDrill?('Sending drill target: '+tapDrill):'Sending drill target: none. Start a drill to practice a word.';
+}
+function tapCloseLetter(){
+  if(!tapPattern){return;}
+  var ch=REV[tapPattern]||'?';
+  tapSent+=ch;
+  tapPattern='';
+  tapUpdate();
+}
+function tapCloseWord(){
+  tapCloseLetter();
+  if(tapSent&&tapSent[tapSent.length-1]!==' '){tapSent+=' ';}
+  tapUpdate();
+}
+function tapPressStart(){
+  if(tapKeyDown){return;}
+  tapKeyDown=true;
+  tapDownAt=Date.now();
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+}
+function tapPressEnd(){
+  if(!tapKeyDown){return;}
+  tapKeyDown=false;
+  var dur=Date.now()-tapDownAt,u=tapUnit();
+  tapPattern+=dur<2*u?'.':'-';
+  tapUpdate();
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapLetterTimer=setTimeout(tapCloseLetter,3*u);
+  tapWordTimer=setTimeout(tapCloseWord,7*u);
+}
+var tapBtn=$('mc-tapkey');
+tapBtn.addEventListener('pointerdown',function(e){e.preventDefault();tapPressStart();});
+tapBtn.addEventListener('pointerup',function(e){e.preventDefault();tapPressEnd();});
+tapBtn.addEventListener('pointerleave',function(){if(tapKeyDown){tapPressEnd();}});
+tapBtn.addEventListener('contextmenu',function(e){e.preventDefault();});
+tapBtn.addEventListener('keydown',function(e){
+  if(e.key===' '||e.key==='Spacebar'){e.preventDefault();tapPressStart();}
+});
+tapBtn.addEventListener('keyup',function(e){
+  if(e.key===' '||e.key==='Spacebar'){e.preventDefault();tapPressEnd();}
+});
+$('mc-tap-drill').addEventListener('click',function(){
+  tapDrill=pick(MIXED);
+  tapSent='';tapPattern='';
+  tapUpdate();
+  $('mc-tap-status').textContent='Drill started. Key the word "'+tapDrill+'" with the tap key.';
+});
+$('mc-tap-check').addEventListener('click',function(){
+  if(!tapDrill){$('mc-tap-status').textContent='Start a sending drill first.';return;}
+  tapCloseLetter();
+  var sent=tapSent.trim(),target=tapDrill,i,match=0;
+  for(i=0;i<Math.min(sent.length,target.length);i++){if(sent[i]===target[i]){match++;}}
+  $('mc-tap-status').textContent='You sent '+match+' of '+target.length+' characters correctly. Sent: "'+sent+'". Target: "'+target+'".';
+});
+$('mc-tap-use').addEventListener('click',function(){
+  tapCloseLetter();
+  var sent=tapSent.trim();
+  if(!sent){$('mc-tap-status').textContent='Nothing sent yet — use the tap key first.';return;}
+  textEl.value=sent;
+  textToMorseLive();
+  $('mc-tap-status').textContent = 'Sent text moved into the Text box.';
+});
+$('mc-tap-clear').addEventListener('click',function(){
+  tapSent='';tapPattern='';tapDrill='';
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapUpdate();
+  $('mc-tap-status').textContent = 'Sending cleared.';
+});
+
+/* ---------- Reset defaults ---------- */
+$('mc-reset').addEventListener('click',function(){
+  stopPlayback();
+  textEl.value='';morseEl.value='';
+  recent=[];renderRecent();
+  scoreCorrect=0;scoreTotal=0;weakMap={};practiceTarget='';
+  $('mc-practice-heard').value='';$('mc-practice-custom').value='';
+  updatePracticeUI();
+  $('mc-practice-status').textContent='';
+  tapSent='';tapPattern='';tapDrill='';
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapUpdate();
+  $('mc-tap-status').textContent='';
+  $('mc-speed').value=15;$('mc-spacing').value=15;$('mc-tone').value=600;$('mc-volume').value=50;
+  $('mc-speed-out').textContent='15 WPM';$('mc-spacing-out').textContent='15 WPM';
+  $('mc-tone-out').textContent='600 Hz';$('mc-volume-out').textContent='50%';
+  $('mc-flash-chk').checked=false;$('mc-repeat-chk').checked=false;$('mc-vibrate-chk').checked=false;
+  setStatus('Defaults restored.');
+  updateCounts();
+});
+
+/* ---------- Init: share-link hash + first render ---------- */
+(function init(){
+  var h=location.hash||'';
+  if(h.indexOf('#text=')===0){
+    try{
+      var v=decodeURIComponent(h.slice(6));
+      if(v){textEl.value=v;}
+    }catch(e){}
+  }
+  if(textEl.value){textToMorseLive();}else{updateCounts();}
+  updatePracticeUI();
+  tapUpdate();
+})();
+})();
+</script>
+</body></html>

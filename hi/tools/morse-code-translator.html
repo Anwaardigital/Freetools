@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मोर्स कोड ट्रांसलेटर और डिकोडर ऑनलाइन | मुफ़्त प्राइवेसी टूल्स</title>
+<meta name="description" content="टेक्स्ट को मोर्स कोड में बदलें और मोर्स कोड को वापस टेक्स्ट में डिकोड करें — लाइव, मुफ़्त, बीप, फ़्लैश, अभ्यास मोड और टैप की के साथ। सब कुछ आपके ब्राउज़र में चलता है।">
+<meta property="og:type" content="website">
+<meta property="og:title" content="मोर्स कोड ट्रांसलेटर और डिकोडर ऑनलाइन | मुफ़्त प्राइवेसी टूल्स">
+<meta property="og:description" content="टेक्स्ट को मोर्स कोड में बदलें और मोर्स कोड को वापस टेक्स्ट में डिकोड करें — लाइव, मुफ़्त, बीप, फ़्लैश, अभ्यास मोड और टैप की के साथ। सब कुछ आपके ब्राउज़र में चलता है।">
+<meta property="og:url" content="https://freetools.anwaardigital.com/hi/tools/morse-code-translator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/hi/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.mc-sub{color:var(--muted);font-size:13px;margin:4px 0 0}
+.mc-counts{font-size:13px;color:var(--muted);margin:12px 0 0}
+.mc-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.mc-keypad{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.mc-keypad .btn{padding:10px 16px}
+.mc-slider-row{display:grid;grid-template-columns:220px 1fr 90px;gap:12px;align-items:center;margin:10px 0}
+.mc-slider-row label{font-weight:600;font-size:14px}
+.mc-slider-row output{font-size:14px;text-align:right}
+.mc-flash{width:100%;height:64px;background:#0f172a;border-radius:10px;margin:14px 0 4px;transition:background .05s}
+.mc-flash.on{background:#facc15;box-shadow:0 0 24px rgba(250,204,21,.8)}
+.mc-strip{display:flex;flex-wrap:wrap;align-items:center;gap:0;background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:12px;min-height:44px;margin-top:10px}
+.mc-bar{display:inline-block;height:18px;background:#2563eb;border-radius:3px;vertical-align:middle}
+.mc-bar.dot{width:9px}
+.mc-bar.dash{width:27px}
+.mc-gap{display:inline-block;width:12px}
+.mc-wgap{display:inline-block;width:26px}
+.mc-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.mc-chip{border:1px solid var(--border);background:#fff;border-radius:8px;padding:4px 10px;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,Consolas,monospace}
+.mc-chip:hover{border-color:var(--primary)}
+.mc-chip.playing{background:#2563eb;color:#fff;border-color:#2563eb}
+.mc-tapkey{width:100%;padding:22px;border-radius:12px;border:2px solid var(--primary);background:#eff6ff;color:var(--primary);font-size:18px;font-weight:800;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+.mc-tapkey:active{background:#dbeafe}
+.mc-table{width:100%;border-collapse:collapse;margin:12px 0}
+.mc-table th,.mc-table td{border:1px solid var(--border);padding:8px 10px;text-align:left;font-size:14px}
+.mc-table th{background:#f8fafc}
+.mc-table td code,.mc-ref td code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.mc-ref{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin:12px 0}
+.mc-ref div{border:1px solid var(--border);border-radius:8px;padding:8px;text-align:center;font-size:13px}
+.mc-ref b{display:block;font-size:15px}
+.mc-ref code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.mc-recent-item{border:1px solid var(--border);border-radius:10px;padding:12px;margin-top:10px}
+.mc-recent-item .mc-recent-text{font-weight:700}
+.mc-recent-item .mc-recent-morse{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--muted);word-break:break-all}
+.mc-section{margin:28px 0}
+.mc-section h3{margin:18px 0 6px;font-size:18px}
+@media(max-width:700px){.mc-slider-row{grid-template-columns:1fr;gap:2px}.mc-slider-row output{text-align:left}}
+body.dark .mc-strip{background:#0f172a}
+body.dark .mc-chip{background:#0f172a;color:#f1f5f9}
+body.dark .mc-table th{background:#0f172a}
+body.dark .mc-tapkey{background:#1e3a8a;color:#bfdbfe}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "मोर्स कोड ट्रांसलेटर और डिकोडर",
+      "url": "https://freetools.anwaardigital.com/hi/tools/morse-code-translator.html",
+      "description": "टेक्स्ट को मोर्स कोड में बदलें और मोर्स कोड को वापस टेक्स्ट में डिकोड करें — लाइव, मुफ़्त, बीप, फ़्लैश, अभ्यास मोड और टैप की के साथ। सब कुछ आपके ब्राउज़र में चलता है।",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": "hi",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "क्या यह मोर्स कोड ट्रांसलेटर मुफ़्त है?", "acceptedAnswer": { "@type": "Answer", "text": "हाँ। बदलना, डिकोड करना, कॉपी करना, डाउनलोड करना और बजाना — सब कुछ मुफ़्त है, बिना साइनअप और बिना किसी सीमा के।" } },
+        { "@type": "Question", "name": "टेक्स्ट को मोर्स कोड में कैसे बदलें?", "acceptedAnswer": { "@type": "Answer", "text": "अपने शब्द टेक्स्ट बॉक्स में टाइप करें और मोर्स कोड तुरंत मोर्स बॉक्स में दिख जाएगा। परिणाम को हाल के रूपांतरणों में सहेजने के लिए टेक्स्ट से मोर्स दबाएँ।" } },
+        { "@type": "Question", "name": "मोर्स कोड को कैसे डिकोड करें?", "acceptedAnswer": { "@type": "Answer", "text": "मोर्स बॉक्स में डॉट और डैश पेस्ट करें और टेक्स्ट टेक्स्ट बॉक्स में दिख जाएगा। शब्दों के बीच स्लैश (/) या डबल स्पेस इस्तेमाल करें, और अक्षरों के बीच एक स्पेस।" } },
+        { "@type": "Question", "name": "मोर्स कोड में स्लैश का क्या मतलब है?", "acceptedAnswer": { "@type": "Answer", "text": "स्लैश शब्दों के बीच के अंतराल को दिखाता है। यह एक स्पेस का निशान है, कोई अक्षर नहीं।" } },
+        { "@type": "Question", "name": "क्या मैं मोर्स कोड सुन सकता हूँ?", "acceptedAnswer": { "@type": "Answer", "text": "हाँ। सिग्नल सुनने के लिए बीप बजाएँ दबाएँ। गति स्लाइडर से रफ़्तार 5 से 30 शब्द प्रति मिनट तक सेट होती है, और टोन स्लाइडर से पिच 400 से 900 Hz तक सेट होती है।" } },
+        { "@type": "Question", "name": "फ़्लैश विकल्प किस लिए है?", "acceptedAnswer": { "@type": "Answer", "text": "यह हर डॉट और डैश के साथ एक बॉक्स जलाता है, जैसे सिग्नल लैंप। यह शांत कमरों और देखकर सीखने वालों के लिए अच्छा है, और जब बीप ऑडियो उपलब्ध न हो तब भी चलता है।" } },
+        { "@type": "Question", "name": "कौन से अक्षर समर्थित हैं?", "acceptedAnswer": { "@type": "Answer", "text": "अंग्रेज़ी के सभी अक्षर A से Z, अंक 0 से 9, और आम विराम चिह्न जैसे पीरियड, कॉमा, प्रश्न चिह्न, एपॉस्ट्रफ़ी, विस्मयादिबोधक चिह्न, स्लैश, कोष्ठक, एम्परसैंड, कोलन, सेमीकोलन, बराबर, प्लस, हाइफ़न, अंडरस्कोर, उद्धरण चिह्न, डॉलर चिह्न और @ चिह्न।" } },
+        { "@type": "Question", "name": "असमर्थित अक्षरों का क्या होता है?", "acceptedAnswer": { "@type": "Answer", "text": "रूपांतरण के दौरान वे छोड़ दिए जाते हैं, और टूल बताता है कि कितने छोड़े गए — टाइप करते समय भी। अज्ञात मोर्स समूह प्रश्न चिह्न के रूप में डिकोड होते हैं।" } },
+        { "@type": "Question", "name": "फ़ार्न्सवर्थ स्पेसिंग क्या है?", "acceptedAnswer": { "@type": "Answer", "text": "फ़ार्न्सवर्थ स्पेसिंग में हर अक्षर अपनी पूरी गति पर रहता है, लेकिन अक्षरों और शब्दों के बीच का अंतराल बढ़ जाता है, जिससे सीखना आसान हो जाता है।" } },
+        { "@type": "Question", "name": "अभ्यास मोड कैसे काम करता है?", "acceptedAnswer": { "@type": "Answer", "text": "एक अभ्यास श्रेणी चुनें या 40 अक्षर तक का कस्टम शब्द डालें, उसे बजाएँ, बीप सुनें, जो सुना वह टाइप करें, फिर उत्तर जाँचें दबाएँ। अभ्यास के दौरान आपका स्कोर बना रहता है, और छूटे अक्षर कमज़ोर अक्षरों में जमा होते हैं।" } },
+        { "@type": "Question", "name": "क्या मैं बीप टोन बदल सकता हूँ?", "acceptedAnswer": { "@type": "Answer", "text": "हाँ। टोन स्लाइडर से बीप की पिच 400 से 900 Hz तक सेट होती है — प्लेबैक, अभ्यास और WAV डाउनलोड के लिए। कम टोन नरम लगती है, और ऊँची टोन शोर वाले कमरे में बेहतर सुनाई देती है।" } },
+        { "@type": "Question", "name": "मोर्स कोड में SOS क्या है?", "acceptedAnswer": { "@type": "Answer", "text": "SOS तीन डॉट, तीन डैश और तीन डॉट हैं, जो ... --- ... लिखा जाता है। यह अंतरराष्ट्रीय संकट संकेत है, जो बिना अक्षर अंतराल के एक लगातार सिग्नल के रूप में भेजा जाता है।" } },
+        { "@type": "Question", "name": "क्या ट्रांसलेटर टाइप करते ही बदलता है?", "acceptedAnswer": { "@type": "Answer", "text": "हाँ। टेक्स्ट बॉक्स में टाइप करते ही मोर्स बॉक्स भर जाता है, और मोर्स बॉक्स में डॉट-डैश टाइप करते ही टेक्स्ट बॉक्स भर जाता है। टेक्स्ट से मोर्स और मोर्स से टेक्स्ट बटन भी काम करते हैं, और किसी एक को दबाने से परिणाम हाल के रूपांतरणों में जुड़ जाता है।" } },
+        { "@type": "Question", "name": "टैप की डॉट और डैश में फर्क कैसे करती है?", "acceptedAnswer": { "@type": "Answer", "text": "की मापती है कि आपने चुनी हुई अक्षर गति पर टाइमिंग यूनिट के मुकाबले उसे कितनी देर दबाए रखा। दो टाइमिंग यूनिट से कम दबाने पर डॉट बनता है, और दो या ज़्यादा यूनिट दबाने पर डैश बनता है। रुकने से अक्षर पूरा होता है और लंबे रुकने से शब्द पूरा होता है।" } },
+        { "@type": "Question", "name": "शेयर लिंक में क्या होता है?", "acceptedAnswer": { "@type": "Answer", "text": "शेयर लिंक कॉपी करें से एक पता बनता है जिसमें आपका टेक्स्ट हैश चिह्न के बाद सहेजा होता है। ब्राउज़र पते का वह हिस्सा वेबसाइट को नहीं भेजते, लेकिन जिसे पूरा लिंक मिलेगा वह संदेश पढ़ सकता है।" } },
+        { "@type": "Question", "name": "क्या मेरा फ़ोन मोर्स सिग्नल पर वाइब्रेट कर सकता है?", "acceptedAnswer": { "@type": "Answer", "text": "हाँ, जहाँ डिवाइस और ब्राउज़र वाइब्रेशन को सपोर्ट करते हैं। सिग्नल वाइब्रेट करें चालू करें और बीप बजाएँ दबाएँ, तो फ़ोन डॉट और डैश के साथ स्पंदित होगा। अगर वाइब्रेशन सपोर्ट नहीं है, तो भी बीप बजती है और फ़्लैश विकल्प सिग्नल दिखाता है।" } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> मुफ़्त प्राइवेसी टूल्स</a>
+<button class="nav-toggle" aria-label="मेनू" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../privacy.html">प्राइवेसी</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">होम</a> / टेक्स्ट टूल / मोर्स कोड ट्रांसलेटर</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true" viewBox="0 0 48 48"><g fill="#2563eb"><circle cx="6" cy="24" r="4"/><circle cx="16" cy="24" r="4"/><circle cx="26" cy="24" r="4"/><rect x="34" y="20" width="12" height="8" rx="2"/></g></svg> मोर्स कोड ट्रांसलेटर</h1><p>शब्दों को डॉट और डैश में बदलें, मोर्स को वापस टेक्स्ट में डिकोड करें, सिग्नल सुनें और टैप की से भेजने का अभ्यास करें। मुफ़्त, असीमित, निजी — पूरी तरह आपके ब्राउज़र में चलता है।</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+
+<div class="tool-box" id="tool-root" data-tool="morse-code-translator">
+<div class="field"><label for="mc-text">टेक्स्ट</label><textarea id="mc-text" rows="4" placeholder="यहाँ टेक्स्ट टाइप करें, जैसे: SOS या Hello World"></textarea></div>
+<div class="field"><label for="mc-morse">मोर्स कोड</label><textarea id="mc-morse" rows="4" placeholder="मोर्स कोड यहाँ दिखेगा। डॉट, डैश, स्पेस और शब्दों के बीच / इस्तेमाल करें।"></textarea>
+<div class="mc-keypad">
+<button class="btn secondary" type="button" id="mc-key-dot" title="डॉट डालें">डॉट (.)</button>
+<button class="btn secondary" type="button" id="mc-key-dash" title="डैश डालें">डैश (-)</button>
+<button class="btn secondary" type="button" id="mc-key-space" title="अक्षर स्पेस">स्पेस</button>
+<button class="btn secondary" type="button" id="mc-key-word" title="शब्द अंतराल">शब्द अंतराल (/)</button>
+<button class="btn secondary" type="button" id="mc-key-del" title="आखिरी अक्षर हटाएँ">हटाएँ</button>
+<button class="btn secondary" type="button" id="mc-key-clear" title="मोर्स बॉक्स साफ़ करें">साफ़ करें</button>
+</div>
+</div>
+<p class="mc-sub">रूपांतरण लाइव है: किसी भी बॉक्स में टाइप करते ही दूसरा अपडेट हो जाता है। नीचे दिए बटन परिणाम को हाल के रूपांतरणों में जोड़ते हैं।</p>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-to-morse">टेक्स्ट से मोर्स</button>
+<button class="btn" type="button" id="mc-to-text">मोर्स से टेक्स्ट</button>
+<button class="btn secondary" type="button" id="mc-copy-morse">मोर्स कॉपी करें</button>
+<button class="btn secondary" type="button" id="mc-copy-text">टेक्स्ट कॉपी करें</button>
+<button class="btn secondary" type="button" id="mc-copy-both">दोनों कॉपी करें</button>
+<button class="btn secondary" type="button" id="mc-share">परिणाम साझा करें</button>
+<button class="btn secondary" type="button" id="mc-share-link">शेयर लिंक कॉपी करें</button>
+<button class="btn secondary" type="button" id="mc-download">मोर्स डाउनलोड करें</button>
+<button class="btn secondary" type="button" id="mc-reset">डिफ़ॉल्ट रीसेट करें</button>
+</div>
+<p class="mc-counts" id="mc-counts">बिना स्पेस के टेक्स्ट अक्षर: 0। शब्द: 0। मोर्स चिह्न: 0। मोर्स समूह: 0।</p>
+<p class="mc-status" id="mc-status" aria-live="polite"></p>
+
+<div class="mc-section">
+<h2>हाल के रूपांतरण</h2>
+<p class="mc-sub">इस पेज पर आपके ताज़ा परिणाम, नए पहले। यहाँ से कुछ भी आपके ब्राउज़र से बाहर नहीं जाता।</p>
+<div id="mc-recent"><p class="mc-sub">अभी कोई रूपांतरण नहीं। टेक्स्ट या मोर्स बदलें और वह यहाँ दिखेगा।</p></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="mc-clear-recent">हाल के साफ़ करें</button></div>
+</div>
+
+<div class="mc-section">
+<h2>मोर्स कोड सुनें</h2>
+<div class="mc-slider-row"><label for="mc-speed">अक्षर गति</label><input type="range" id="mc-speed" min="5" max="30" step="1" value="15"><output id="mc-speed-out">15 WPM</output></div>
+<div class="mc-slider-row"><label for="mc-spacing">अंतराल गति (फ़ार्न्सवर्थ)</label><input type="range" id="mc-spacing" min="5" max="30" step="1" value="15"><output id="mc-spacing-out">15 WPM</output></div>
+<p class="mc-sub">कम अंतराल गति अक्षरों के बीच और शब्दों के बीच की दूरी बढ़ाती है, जबकि अक्षर अपनी गति पर रहते हैं।</p>
+<div class="mc-slider-row"><label for="mc-tone">बीप टोन</label><input type="range" id="mc-tone" min="400" max="900" step="10" value="600"><output id="mc-tone-out">600 Hz</output></div>
+<p class="mc-sub">कम टोन नरम लगती है। ऊँची टोन शोर वाले कमरे में बेहतर सुनाई देती है।</p>
+<div class="mc-slider-row"><label for="mc-volume">आवाज़</label><input type="range" id="mc-volume" min="0" max="100" step="5" value="50"><output id="mc-volume-out">50%</output></div>
+<p class="mc-sub">आवाज़ प्लेबैक, अभ्यास और WAV डाउनलोड पर लागू होती है।</p>
+<div class="checks">
+<label><input type="checkbox" id="mc-flash-chk"> सिग्नल फ़्लैश करें</label>
+<label><input type="checkbox" id="mc-repeat-chk"> प्लेबैक दोहराएँ</label>
+<label><input type="checkbox" id="mc-vibrate-chk"> सिग्नल वाइब्रेट करें</label>
+</div>
+<p class="mc-sub"><strong>सिग्नल फ़्लैश करें:</strong> नीचे दिए बॉक्स को हर डॉट और डैश के साथ जलाएँ, जैसे सिग्नल लैंप। <strong>प्लेबैक दोहराएँ:</strong> सिग्नल को तब तक दोबारा बजाएँ जब तक आप रोकें न दबाएँ। <strong>सिग्नल वाइब्रेट करें:</strong> सपोर्ट करने वाले फ़ोन को डॉट और डैश के साथ स्पंदित करें।</p>
+<div class="mc-flash" id="mc-flash" aria-hidden="true"></div>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-play">बीप बजाएँ</button>
+<button class="btn secondary" type="button" id="mc-stop">रोकें</button>
+<button class="btn secondary" type="button" id="mc-wav">WAV डाउनलोड करें</button>
+</div>
+<p class="mc-counts" id="mc-duration">अनुमानित ऑडियो अवधि: 0.00 सेकंड</p>
+<p class="mc-sub">टाइमिंग स्ट्रिप: बार पैमाने के अनुसार बने हैं, लंबे बार डैश हैं और छोटे बार डॉट हैं। किसी अक्षर को अकेले सुनने के लिए उसे चुनें।</p>
+<div class="mc-strip" id="mc-strip"></div>
+<div class="mc-chips" id="mc-chips"></div>
+</div>
+
+<div class="mc-section">
+<h2>सुनने का अभ्यास</h2>
+<p class="mc-sub">एक श्रेणी चुनें या अपना अभ्यास टेक्स्ट डालें। आइटम बजाएँ, जो सुना वह टाइप करें, फिर एंटर या उत्तर जाँचें दबाएँ। अभ्यास के दौरान आपका स्कोर बना रहता है। छूटे अक्षर और नंबर नीचे जमा होते हैं, और ड्रिल उन पर अभ्यास कराती है।</p>
+<div class="row">
+<div class="field"><label for="mc-practice-cat">अभ्यास श्रेणी</label><select id="mc-practice-cat"><option value="mixed">मिले-जुले शब्द</option><option value="numbers">नंबर और कॉल साइन</option><option value="weak">कमज़ोर अक्षर</option></select></div>
+<div class="field"><label for="mc-practice-custom">कस्टम अभ्यास शब्द या वाक्यांश</label><input type="text" id="mc-practice-custom" maxlength="40" placeholder="40 अक्षर तक"></div>
+</div>
+<p class="mc-sub">अक्षर, नंबर, स्पेस और आम विराम चिह्न इस्तेमाल करें, 40 अक्षर तक। प्लेबैक शुरू होने के बाद टेक्स्ट साफ़ हो जाता है ताकि आप कान से डिकोड करें।</p>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-practice-play">अभ्यास शब्द बजाएँ</button>
+<button class="btn secondary" type="button" id="mc-practice-replay">फिर से बजाएँ</button>
+<button class="btn secondary" type="button" id="mc-practice-custom-btn">कस्टम अभ्यास सुनें</button>
+<button class="btn secondary" type="button" id="mc-practice-drill">कमज़ोर अक्षरों का अभ्यास</button>
+<button class="btn secondary" type="button" id="mc-practice-reset">स्कोर रीसेट करें</button>
+</div>
+<div class="field" style="margin-top:14px"><label for="mc-practice-heard">आपने क्या सुना?</label><input type="text" id="mc-practice-heard" placeholder="जो सुना वह टाइप करें"></div>
+<div class="btn-row"><button class="btn" type="button" id="mc-practice-check">उत्तर जाँचें</button></div>
+<p class="mc-counts" id="mc-practice-score">स्कोर: 0 में से 0 सही</p>
+<p class="mc-counts" id="mc-practice-weak">कमज़ोर अक्षर: अभी कोई नहीं। अभ्यास में छूटे अक्षर यहाँ दिखेंगे।</p>
+<p class="mc-status" id="mc-practice-status" aria-live="polite"></p>
+</div>
+
+<div class="mc-section">
+<h2>टैप की से मोर्स भेजें</h2>
+<p class="mc-sub">डैश के लिए की दबाए रखें और डॉट के लिए टैप करें। रुकने से अक्षर पूरा होता है और लंबे रुकने से शब्द पूरा होता है। टाइमिंग ऊपर दिए अक्षर गति स्लाइडर का पालन करती है, और भेजते समय डिकोड किया टेक्स्ट बनता जाता है। आप की पर फ़ोकस करके स्पेस बार भी इस्तेमाल कर सकते हैं।</p>
+<button class="mc-tapkey" type="button" id="mc-tapkey">भेजने के लिए दबाए रखें</button>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="mc-tap-drill">भेजने का अभ्यास शुरू करें</button>
+<button class="btn secondary" type="button" id="mc-tap-check">भेजा हुआ जाँचें</button>
+<button class="btn secondary" type="button" id="mc-tap-use">भेजे मोर्स का इस्तेमाल करें</button>
+<button class="btn secondary" type="button" id="mc-tap-clear">भेजा हुआ साफ़ करें</button>
+</div>
+<p class="mc-counts" id="mc-tap-letter">वर्तमान अक्षर: अभी कोई नहीं</p>
+<p class="mc-counts" id="mc-tap-sent">भेजा टेक्स्ट: अभी कुछ नहीं</p>
+<p class="mc-counts" id="mc-tap-target">भेजने के अभ्यास का लक्ष्य: कोई नहीं। किसी शब्द का अभ्यास करने के लिए ड्रिल शुरू करें।</p>
+<p class="mc-status" id="mc-tap-status" aria-live="polite"></p>
+</div>
+
+<div class="mc-section">
+<h2>मोर्स संदर्भ</h2>
+<p class="mc-sub">अक्षर, नंबर और विराम चिह्न उनके डॉट और डैश पैटर्न के साथ।</p>
+<div class="mc-ref" id="mc-ref-grid"></div>
+</div>
+</div>
+
+<div class="howto"><h2>मोर्स कोड ट्रांसलेटर का उपयोग कैसे करें</h2><ol>
+<li><strong>टेक्स्ट</strong> बॉक्स में शब्द लिखें। अक्षर, नंबर और आम विराम चिह्न समर्थित हैं।</li>
+<li>टाइप करते ही मोर्स दिख जाता है, जिसमें शब्दों के बीच के अंतराल पर स्लैश होता है। परिणाम को हाल के रूपांतरणों में जोड़ने के लिए <strong>टेक्स्ट से मोर्स</strong> दबाएँ।</li>
+<li><strong>मोर्स</strong> बॉक्स में मोर्स कोड टाइप या पेस्ट करें और टाइप करते ही टेक्स्ट दिख जाएगा। बॉक्स के नीचे दिया कीपैड डॉट, डैश, स्पेस और शब्द अंतराल डालता है।</li>
+<li>एक तरफ़ के लिए <strong>मोर्स कॉपी करें</strong> या <strong>टेक्स्ट कॉपी करें</strong> इस्तेमाल करें, टेक्स्ट और मोर्स एक साथ के लिए <strong>दोनों कॉपी करें</strong>, या जोड़ी भेजने के लिए <strong>परिणाम साझा करें</strong> से अपने डिवाइस के शेयर विकल्प इस्तेमाल करें। <strong>मोर्स डाउनलोड करें</strong> से कोड टेक्स्ट फ़ाइल के रूप में सहेजा जाता है।</li>
+<li>हाल के रूपांतरण आपके ताज़ा परिणाम पेज पर रखता है, जिनमें टेक्स्ट और मोर्स के लिए कॉपी बटन होते हैं। सूची खाली करने के लिए <strong>हाल के साफ़ करें</strong> दबाएँ।</li>
+<li>सिग्नल सुनने के लिए <strong>बीप बजाएँ</strong> दबाएँ। रफ़्तार बदलने के लिए अक्षर गति स्लाइडर घुमाएँ, सीखते समय अक्षरों के बीच का अंतराल बढ़ाने के लिए अंतराल गति कम करें, और अपने कानों के अनुसार पिच के लिए टोन स्लाइडर सेट करें। अनुमानित ऑडियो अवधि मोर्स और गति सेटिंग के साथ अपडेट होती है।</li>
+<li>चुनी हुई टोन पर बीप को ऑडियो फ़ाइल के रूप में सहेजने के लिए <strong>WAV डाउनलोड करें</strong> दबाएँ। WAV डाउनलोड तीन मिनट के ऑडियो तक सीमित है, इसलिए अगर वह लंबा हो तो संदेश छोटा करें या गति बढ़ाएँ।</li>
+<li><strong>सुनने का अभ्यास</strong> में मिले-जुले शब्द, नंबर और कॉल साइन, या कमज़ोर अक्षर चुनें, या 40 अक्षर तक का कस्टम शब्द या वाक्यांश डालें। आइटम बजाएँ, जो सुना वह टाइप करें, फिर एंटर या उत्तर जाँचें दबाकर अपना स्कोर बनाएँ। छूटे अक्षर और नंबर कमज़ोर अक्षरों में जमा होते हैं, और स्कोर रीसेट करें से स्कोर और कमज़ोर सूची साफ़ हो जाती है।</li>
+<li>हर डॉट और डैश के साथ सिग्नल बॉक्स जलाने के लिए फ़्लैश विकल्प चालू करें, फिर काम पूरा होने पर <strong>रोकें</strong> दबाएँ। रोकें से बीप तुरंत बंद हो जाती है।</li>
+<li><strong>शेयर लिंक कॉपी करें</strong> से एक पता बनता है जिसमें आपका टेक्स्ट हैश चिह्न के बाद होता है, जिसे दोस्त को भेजा जा सकता है। जिसे पूरा लिंक मिलेगा वह संदेश पढ़ सकता है।</li>
+<li>प्लेयर के नीचे दी टाइमिंग स्ट्रिप सिग्नल को पैमाने के अनुसार बनाती है। किसी अक्षर को अकेले सुनने के लिए उसे चुनें, या प्लेबैक के दौरान स्ट्रिप को चलते देखें। आवाज़, दोहराव और वाइब्रेशन के विकल्प अन्य प्लेयर सेटिंग के साथ ही हैं।</li>
+<li><strong>टैप की से मोर्स भेजें</strong> में डैश के लिए की दबाए रखें और डॉट के लिए टैप करें। भेजने की ड्रिल शुरू करें, लक्ष्य शब्द भेजें, और सटीकता स्कोर के लिए भेजा हुआ जाँचें दबाएँ।</li>
+<li>टेक्स्ट, मोर्स, परिणाम, संदेश और टैप-की से भेजा हुआ साफ़ करने और डिफ़ॉल्ट गति और टोन बहाल करने के लिए <strong>डिफ़ॉल्ट रीसेट करें</strong> दबाएँ।</li>
+</ol></div>
+
+<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75">
+<h2 style="margin-top:0">मोर्स कोड की पूरी गाइड</h2>
+
+<h3>यह मोर्स ट्रांसलेटर क्या करता है</h3>
+<p>यह पेज आम लिखे शब्दों को मोर्स कोड में बदलता है और मोर्स कोड को वापस शब्दों में पढ़ता है। मोर्स में हर अक्षर, अंक और आम विराम चिह्न का अपना पैटर्न होता है — छोटे और लंबे सिग्नल, यानी डॉट और डैश। टेलीग्राफ़ ऑपरेटर कभी इन सिग्नलों को तारों पर बिजली की धड़कनों के रूप में भेजते थे, और रेडियो ऑपरेटर बाद में उन्हें टोन और प्रकाश की चमक के रूप में भेजने लगे। यही पैटर्न आज भी रेडियो शौकीनों, स्काउट्स और पहेली प्रेमियों को सिखाए जाते हैं।</p>
+<p>दोनों दिशाएँ एक ही पेज पर हैं। संदेश टाइप करें और मोर्स शब्दों के बीच स्लैश के साथ दिखेगा, जिससे स्पेस साफ़ रहती है। कहीं और से मोर्स पेस्ट करें और डिकोडर उसे वापस पढ़ लेगा — वह मोर्स भी जिसमें शब्दों के बीच स्लैश की जगह चौड़े अंतराल हैं।</p>
+
+<h3>मोर्स टाइमिंग कैसे काम करती है</h3>
+<p>मोर्स एक ही समय इकाई से बना है। एक डॉट एक इकाई का होता है, एक डैश तीन इकाई का, अक्षर के भीतर चिह्नों के बीच का अंतराल एक इकाई का, अक्षरों के बीच का अंतराल तीन इकाई का, और शब्दों के बीच का अंतराल सात इकाई का होता है। यही अनुपात कोड को किसी भी गति पर पढ़ने योग्य बनाते हैं, क्योंकि सुनने वाला लंबाई को घड़ी से नहीं, बल्कि एक-दूसरे के मुकाबले आँकता है।</p>
+<p>अंतराल स्लाइडर फ़ार्न्सवर्थ टाइमिंग लागू करता है: अक्षर अपनी अक्षर गति पर रहते हैं जबकि अक्षरों और शब्दों के बीच का अंतराल बढ़ जाता है। जब अक्षर आपस में घुलने लगें तो अंतराल गति को अक्षर गति से कम रखें, फिर पहचान सुधरने पर उसे बढ़ाएँ।</p>
+<p>टोन स्लाइडर बीप की पिच 400 से 900 Hz के बीच सेट करता है। कई ऑपरेटर 600 Hz के आसपास रुकते हैं, लेकिन कान अलग-अलग होते हैं: कम टोन छोटे स्पीकर पर नरम लग सकती है, जबकि ऊँची टोन कमरे के शोर में आसानी से पहचानी जाती है। अभ्यास बीप और WAV डाउनलोड में वही टोन इस्तेमाल होती है, इसलिए जिससे आप अभ्यास करते हैं वही आप सहेजते हैं।</p>
+<p>प्लेबैक नियंत्रणों के नीचे दी अनुमानित ऑडियो अवधि प्लेबैक और WAV डाउनलोड जैसी ही टाइमिंग अनुसूची इस्तेमाल करती है। मोर्स, अक्षर गति या अंतराल गति बदलने से अनुमान अपडेट होता है, जिससे आप बजाने या सहेजने से पहले लंबे संदेश का अंदाज़ा लगा सकते हैं। WAV डाउनलोड तीन मिनट के ऑडियो तक सीमित है, इसलिए अगर अनुमान ज़्यादा हो तो संदेश छोटा करें या गति बढ़ाएँ।</p>
+<p>इस पेज पर प्लेबैक गति शब्द प्रति मिनट में सेट होती है, जो मोर्स का मानक माप है। गति PARIS शब्द पर आधारित है, जिसमें पीछे का अंतराल मिलाकर पचास इकाई लगती हैं। 15 शब्द प्रति मिनट पर एक इकाई लगभग 80 मिलीसेकंड की होती है, जो सीखने वालों के लिए आरामदायक है। अनुभवी ऑपरेटर अक्सर 20 से 30 शब्द प्रति मिनट पर पढ़ते हैं।</p>
+
+<h3>शब्दों के बीच स्पेस और स्लैश</h3>
+<p>लिखे हुए मोर्स में स्लैश शब्दों को अलग करता है, जैसे HELLO WORLD के लिए .... . .-.. .-.. --- / .-- --- .-. .-.. -..। स्लैश खुद कोई अक्षर नहीं है; यह सिर्फ़ लंबे सात-इकाई वाले विराम को दिखाता है ताकि पढ़ने वाला जान सके कि एक शब्द कहाँ खत्म होता है और अगला कहाँ शुरू होता है। इसके बिना लंबा संदेश एक अटूट पंक्ति बन जाता है जिसे पढ़ना मुश्किल होता है।</p>
+<p>डिकोडर दोनों शैलियाँ स्वीकार करता है। अगर आप स्लैश वाला मोर्स पेस्ट करें तो हर स्लैश से नया शब्द शुरू होता है। अगर आप शब्दों के बीच डबल स्पेस वाला मोर्स पेस्ट करें तो वे चौड़े अंतराल भी शब्द विराम माने जाते हैं। एक स्पेस शब्द के भीतर अक्षरों को अलग करता है, जो ज़्यादातर मोर्स लिखने के तरीके से मेल खाता है।</p>
+
+<h3>ट्रांसलेटर किन अक्षरों को सपोर्ट करता है</h3>
+<p>अंग्रेज़ी के सभी छब्बीस अक्षर और दस अंक समर्थित हैं, साथ ही आम विराम चिह्न: पीरियड, कॉमा, प्रश्न चिह्न, एपॉस्ट्रफ़ी, विस्मयादिबोधक चिह्न, स्लैश, कोष्ठक, एम्परसैंड, कोलन, सेमीकोलन, बराबर चिह्न, प्लस, हाइफ़न, अंडरस्कोर, उद्धरण चिह्न, डॉलर चिह्न और @ चिह्न। बड़े और छोटे अक्षर से एक ही परिणाम मिलता है, क्योंकि मोर्स में अक्षरों का केस नहीं होता।</p>
+<p>इस समूह से बाहर के अक्षर, जैसे एक्सेंट वाले अक्षर या हैश जैसे चिह्न, का इस तालिका में कोई मानक मोर्स पैटर्न नहीं है। कन्वर्टर उन्हें छोड़ देता है और बताता है कि कितने छोड़े गए, ताकि कोई अक्षर चुपचाप गायब न हो। डिकोड करते समय डॉट और डैश का अज्ञात समूह टेक्स्ट में प्रश्न चिह्न के रूप में दिखाया जाता है।</p>
+
+<h3>मोर्स वर्णमाला और नंबर चार्ट</h3>
+<p>नीचे दिया चार्ट हर अक्षर और अंक बताता है जो ट्रांसलेटर इस्तेमाल करता है। हर पैटर्न वही है जो कन्वर्टर बनाता है, इसलिए आप रूपांतरण को हाथ से जाँच सकते हैं या सेट को क्रम से सीख सकते हैं। छोटे पैटर्न E और T जैसे बार-बार आने वाले अक्षरों के हैं। अंकों के पैटर्न में पाँचों चिह्न होते हैं, जिससे संदेश में अक्षर और अंक मिले होने पर भी नंबर अलग रहते हैं।</p>
+<h4>अक्षर A से Z</h4>
+<table class="mc-table">
+<tr><th>अक्षर</th><th>मोर्स</th><th>अक्षर</th><th>मोर्स</th></tr>
+<tr><td>A</td><td><code>.-</code></td><td>N</td><td><code>-.</code></td></tr>
+<tr><td>B</td><td><code>-...</code></td><td>O</td><td><code>---</code></td></tr>
+<tr><td>C</td><td><code>-.-.</code></td><td>P</td><td><code>.--.</code></td></tr>
+<tr><td>D</td><td><code>-..</code></td><td>Q</td><td><code>--.-</code></td></tr>
+<tr><td>E</td><td><code>.</code></td><td>R</td><td><code>.-.</code></td></tr>
+<tr><td>F</td><td><code>..-.</code></td><td>S</td><td><code>...</code></td></tr>
+<tr><td>G</td><td><code>--.</code></td><td>T</td><td><code>-</code></td></tr>
+<tr><td>H</td><td><code>....</code></td><td>U</td><td><code>..-</code></td></tr>
+<tr><td>I</td><td><code>..</code></td><td>V</td><td><code>...-</code></td></tr>
+<tr><td>J</td><td><code>.---</code></td><td>W</td><td><code>.--</code></td></tr>
+<tr><td>K</td><td><code>-.-</code></td><td>X</td><td><code>-..-</code></td></tr>
+<tr><td>L</td><td><code>.-..</code></td><td>Y</td><td><code>-.--</code></td></tr>
+<tr><td>M</td><td><code>--</code></td><td>Z</td><td><code>--..</code></td></tr>
+</table>
+<h4>नंबर 0 से 9</h4>
+<table class="mc-table">
+<tr><th>नंबर</th><th>मोर्स</th><th>नंबर</th><th>मोर्स</th></tr>
+<tr><td>0</td><td><code>-----</code></td><td>5</td><td><code>.....</code></td></tr>
+<tr><td>1</td><td><code>.----</code></td><td>6</td><td><code>-....</code></td></tr>
+<tr><td>2</td><td><code>..---</code></td><td>7</td><td><code>--...</code></td></tr>
+<tr><td>3</td><td><code>...--</code></td><td>8</td><td><code>---..</code></td></tr>
+<tr><td>4</td><td><code>....-</code></td><td>9</td><td><code>----.</code></td></tr>
+</table>
+<p>अंकों का चार्ट क्रम से पढ़ने पर उसके पीछे का पैटर्न दिखता है। 1 से 5 तक डॉट एक-एक करके डैश की जगह लेते हैं। 6 से 9 और फिर 0 तक डैश उसी स्थिर क्रम में आ जाते हैं। यह नियमितता अंकों को दस अलग तथ्यों के बजाय एक परिवार के रूप में सीखना आसान बनाती है, और यह समझाती है कि किसी अंक को छोटे अक्षर से भ्रमित करना याददाश्त की बजाय अक्सर स्पेस की समस्या होती है। एक अंक में हमेशा पाँच चिह्न होते हैं, इसलिए चार चिह्नों का समूह अंक नहीं हो सकता।</p>
+
+<h3>हल किए गए उदाहरण</h3>
+<p>इस तालिका का हर उदाहरण चार्ट से जाँचकर लिखा गया है। इनमें से कोई भी टेक्स्ट बॉक्स में टाइप करें और बदलकर वही परिणाम देखें, फिर मोर्स को वापस डिकोड करके राउंड ट्रिप की पुष्टि करें। HELLO WORLD में स्लैश शब्द अंतराल को दिखाता है। यह स्पेस है, कोई अक्षर नहीं, और डिकोडर इसे उसी तरह मानता है।</p>
+<table class="mc-table">
+<tr><th>टेक्स्ट</th><th>मोर्स</th></tr>
+<tr><td>SOS</td><td><code>... --- ...</code></td></tr>
+<tr><td>HELLO WORLD</td><td><code>.... . .-.. .-.. --- / .-- --- .-. .-.. -..</code></td></tr>
+<tr><td>CQ</td><td><code>-.-. --.-</code></td></tr>
+<tr><td>73</td><td><code>--... ...--</code></td></tr>
+<tr><td>PARIS</td><td><code>.--. .- .-. .. ...</code></td></tr>
+<tr><td>HI!</td><td><code>.... .. -.-.--</code></td></tr>
+<tr><td>2026</td><td><code>..--- ----- ..--- -....</code></td></tr>
+</table>
+
+<h3>आम गतियों पर टाइमिंग</h3>
+<p>शब्द प्रति मिनट में गति एक इकाई की लंबाई तय करती है। मिलीसेकंड में इकाई 1200 को गति से भाग देकर मिलती है। एक डॉट एक इकाई का होता है, एक डैश और एक अक्षर अंतराल तीन इकाई के होते हैं, और एक शब्द अंतराल सात इकाई का होता है। तालिका पाँच आम गतियों पर वे लंबाइयाँ देती है, जिसमें वही अनुपात हैं जो बीप प्लेयर इस्तेमाल करता है जब अंतराल गति अक्षर गति से मेल खाती है।</p>
+<table class="mc-table">
+<tr><th>गति</th><th>डॉट</th><th>डैश</th><th>अक्षर अंतराल</th><th>शब्द अंतराल</th></tr>
+<tr><td>5 WPM</td><td>240 ms</td><td>720 ms</td><td>720 ms</td><td>1680 ms</td></tr>
+<tr><td>10 WPM</td><td>120 ms</td><td>360 ms</td><td>360 ms</td><td>840 ms</td></tr>
+<tr><td>15 WPM</td><td>80 ms</td><td>240 ms</td><td>240 ms</td><td>560 ms</td></tr>
+<tr><td>20 WPM</td><td>60 ms</td><td>180 ms</td><td>180 ms</td><td>420 ms</td></tr>
+<tr><td>30 WPM</td><td>40 ms</td><td>120 ms</td><td>120 ms</td><td>280 ms</td></tr>
+</table>
+<p>5 शब्द प्रति मिनट पर एक डॉट 240 मिलीसेकंड का होता है, जिससे नए सुनने वाले को हर अक्षर का नाम लेने का समय मिलता है। 30 शब्द प्रति मिनट पर वही डॉट 40 मिलीसेकंड का होता है, और पहचान अक्षर की पूरी आवाज़ से आनी चाहिए। फ़ार्न्सवर्थ स्पेसिंग इन दो ज़रूरतों को अलग करती है: अक्षर गति तेज़ रह सकती है ताकि अक्षरों की आवाज़ साफ़ रहे, जबकि अंतराल गति अंतराल बढ़ाती है। इस पेज पर अवधि का अनुमान उसी अनुसूची का पालन करता है, इसलिए जो संख्या आप देखते हैं वह उन बीप से मेल खाती है जो आप सुनते हैं और उस WAV फ़ाइल से जो आप डाउनलोड करते हैं।</p>
+
+<h3>प्रोसाइन: बिना अक्षर अंतराल के भेजे जाने वाले सिग्नल</h3>
+<p>रेडियो ऑपरेटर प्रोसाइन भी इस्तेमाल करते हैं। प्रोसाइन दो या तीन अक्षरों को बिना अक्षर अंतराल के एक सिग्नल में जोड़ देता है। लिखने पर पैटर्न अक्षर पैटर्नों को एक साथ चलाकर बनता है। SOS सबसे प्रसिद्ध उदाहरण है। यह तीन अलग अक्षरों के रूप में विराम के साथ नहीं, बल्कि एक लगातार सिग्नल के रूप में भेजा जाता है।</p>
+<table class="mc-table">
+<tr><th>प्रोसाइन</th><th>अक्षर</th><th>जुड़ा हुआ पैटर्न</th><th>अर्थ</th></tr>
+<tr><td>SOS</td><td>SOS</td><td><code>...---...</code></td><td>संकट संकेत</td></tr>
+<tr><td>AR</td><td>AR</td><td><code>.-.-.</code></td><td>संदेश का अंत</td></tr>
+<tr><td>SK</td><td>SK</td><td><code>...-.-</code></td><td>संपर्क का अंत</td></tr>
+<tr><td>BT</td><td>BT</td><td><code>-...-</code></td><td>संदेश के भागों के बीच विराम</td></tr>
+<tr><td>KN</td><td>KN</td><td><code>-.--.</code></td><td>आगे बढ़ें, केवल नामित स्टेशन</td></tr>
+<tr><td>AS</td><td>AS</td><td><code>.-...</code></td><td>रुकें या प्रतीक्षा करें</td></tr>
+</table>
+<p>यह ट्रांसलेटर अक्षरों को सामान्य अक्षर अंतराल के साथ एनकोड करता है, इसलिए AR टाइप करने से जुड़े हुए प्रोसाइन पैटर्न की बजाय दो अक्षर पैटर्न बीच में स्पेस के साथ बनते हैं। डिकोड करते समय जुड़ा हुआ पैटर्न एक समूह के रूप में पढ़ा जाता है। उनमें से कुछ समूह विराम चिह्न पैटर्न से मेल खाते हैं, और कुछ का अक्षर तालिका में कोई स्थान नहीं है और वे प्रश्न चिह्न के रूप में डिकोड होते हैं। उन सिग्नलों को हाथ से समझने के लिए प्रोसाइन तालिका इस्तेमाल करें, और सामान्य संदेशों में अक्षर अंतराल बनाए रखें ताकि डिकोडर उन्हें पढ़ सके।</p>
+
+<h3>बीप प्लेयर से मोर्स सीखना</h3>
+<p>मोर्स सुनना उसे सीखने का सबसे तेज़ तरीका है, क्योंकि प्रशिक्षित ऑपरेटर डॉट और डैश गिनने की बजाय पूरे अक्षर की आवाज़ पहचानते हैं। धीमी गति से शुरू करें, एकल शब्द बजाएँ, और हर अक्षर का पैटर्न पूरा होते ही उसे ज़ोर से बोलें। प्लेयर के नीचे दिया संदर्भ ग्रिड छूटा हुआ कोई भी पैटर्न जाँचने देता है।</p>
+<p>फ़्लैश विकल्प देखकर सीखने वालों और शांत कमरे में अभ्यास करने वालों की मदद करता है। बॉक्स हर डॉट और डैश की पूरी लंबाई तक जलता है, जैसे समुद्र में सिग्नल लैंप इस्तेमाल होते थे। फ़्लैश बीप ऑडियो न होने पर भी चलता है, इसलिए सिग्नल आँखों से भी देखा जा सकता है। रोज़ कुछ मिनट आवाज़ और रोशनी को मिलाने से पहचान तेज़ी से बनती है।</p>
+
+<h3>टाइमिंग स्ट्रिप पढ़ना</h3>
+<p>टाइमिंग स्ट्रिप आपके मोर्स सिग्नल को पैमाने के अनुसार बनाती है: एक डॉट एक इकाई चौड़ा होता है, एक डैश तीन इकाई का, और अक्षरों और शब्दों के बीच के अंतराल और भी चौड़े होते हैं। हर अक्षर स्ट्रिप के नीचे लेबल वाले चिप के रूप में भी दिखता है। चिप चुनने से वह अक्षर अकेला बजता है, जो तब मदद करता है जब दो अक्षर एक जैसे लगें। पूरे प्लेबैक के दौरान वर्तमान अक्षर जल उठता है, इसलिए आपकी आँखें और कान एक ही लय का पालन करते हैं। स्ट्रिप बीप जैसी ही गति और अंतराल सेटिंग इस्तेमाल करती है, इसलिए फ़ार्न्सवर्थ स्पेसिंग अक्षरों के बीच लंबे अंतराल के रूप में दिखती है।</p>
+
+<h3>टैप की से मोर्स भेजना</h3>
+<p>टैप की दबाने की लंबाई को कोड में बदल देती है। चुनी हुई अक्षर गति पर एक टाइमिंग यूनिट 1,200 को शब्द प्रति मिनट से भाग देकर मिलती है, इसलिए 15 WPM पर एक इकाई 80 मिलीसेकंड की होती है। दो इकाई से कम दबाने पर डॉट गिना जाता है, और दो या ज़्यादा इकाई दबाने पर डैश गिना जाता है। रुकने पर अक्षर लगभग तीन इकाई बाद पूरा होता है और शब्द लगभग सात इकाई बाद पूरा होता है, जो मानक मोर्स टाइमिंग से मेल खाता है। रीडआउट दिखाता है कि आपकी उँगली के नीचे अक्षर बन रहा है और अब तक क्या टेक्स्ट भेजा गया है। भेजने की ड्रिल एक लक्ष्य शब्द चुनती है, और भेजा हुआ जाँचें आपके टेक्स्ट की अक्षर दर अक्षर तुलना करता है और बताता है कि कितने मेल खाए। स्थिर लय गति से ज़्यादा मायने रखती है: डैश को अपने डॉट से लगभग तीन गुना लंबा रखने का लक्ष्य रखें।</p>
+
+<h3>परिणाम कॉपी और डाउनलोड करना</h3>
+<p>मोर्स कॉपी करें से डॉट और डैश वाला टेक्स्ट आपके क्लिपबोर्ड पर आ जाता है, जो संदेश, पहेली या दस्तावेज़ में पेस्ट करने के लिए तैयार होता है। टेक्स्ट कॉपी करें डिकोड किए शब्दों के लिए वही करता है। दोनों कॉपी करें से टेक्स्ट और उसका मोर्स एक साथ क्लिपबोर्ड पर आते हैं, जिसमें मोर्स दूसरी लाइन पर होता है, जो नोट्स और पहेली के उत्तरों के लिए अच्छा है। परिणाम साझा करें उन डिवाइस पर शेयर विकल्प खोलता है जहाँ वे उपलब्ध हैं, और जहाँ साझा करना उपलब्ध नहीं है वहाँ जोड़ी कॉपी कर देता है। बटनों के नीचे की गिनती लाइन बिना स्पेस के टेक्स्ट अक्षर, शब्द, मोर्स चिह्न और मोर्स समूह दिखाती है, और टाइप या बदलते समय अपडेट होती है। मोर्स डाउनलोड करें से कोड आगे-पीछे के स्पेस हटाकर morse-code.txt नाम की सादी टेक्स्ट फ़ाइल के रूप में सहेजा जाता है, जिसमें स्लैश और भीतरी स्पेस जैसे दिखाए गए वैसे ही रहते हैं।</p>
+<p>डाउनलोड आपके डिवाइस पर बनते हैं, इसलिए पेज लोड हो जाने के बाद इंटरनेट कनेक्शन के बिना भी फ़ाइल मिल जाती है। आप जो कुछ भी टाइप करते हैं वह कभी किसी सर्वर को नहीं भेजा जाता।</p>
+
+<h3>हाल के रूपांतरण और कमज़ोर अक्षर अभ्यास</h3>
+<p>रूपांतरण हाल के रूपांतरणों में जुड़ते हैं, नए पहले, और अभी किया गया रूपांतरण दोहराया नहीं जाता; टेक्स्ट और मोर्स दोनों के लिए कॉपी बटन होते हैं। सूची पेज खुला रहते हुए ताज़ा आठ परिणाम रखती है, जिससे पहले का संदेश बिना दोबारा टाइप किए फिर से इस्तेमाल करना आसान हो जाता है। सूची खाली करने के लिए हाल के साफ़ करें दबाएँ। सूची से कुछ भी आपके ब्राउज़र से बाहर नहीं जाता।</p>
+<p>अभ्यास में मिले-जुले शब्द, नंबर और कॉल साइन, कमज़ोर अक्षर, या 40 अक्षर तक का कस्टम शब्द या छोटा वाक्यांश इस्तेमाल हो सकता है जो आप खुद डालते हैं। अभ्यास उन अक्षरों और नंबरों का हिसाब रखता है जो आपसे छूटते हैं। वे गिनती के साथ कमज़ोर अक्षरों में दिखते हैं, और कमज़ोर अक्षरों का अभ्यास उनसे बने छोटे समूह बजाता है। दो या तीन कमज़ोर अक्षरों पर छोटे केंद्रित अभ्यास उन अक्षरों को अतिरिक्त अभ्यास देते हैं। जब अभी कोई कमज़ोर अक्षर सूची में नहीं है, तो ड्रिल एक यादृच्छिक अभ्यास शब्द पर वापस जाती है। स्कोर रीसेट करें से स्कोर और कमज़ोर सूची साफ़ हो जाती है जब आप नई शुरुआत चाहते हैं।</p>
+
+<h3>आम उपयोग</h3>
+<ul>
+<li><strong>सीखना और अभ्यास:</strong> संदर्भ ग्रिड का पालन करते हुए आरामदायक गति पर अक्षर और शब्द सुनें।</li>
+<li><strong>पहेलियाँ और खेल:</strong> दोस्तों के लिए संकेत, खज़ाना खोज संदेश और गुप्त नोट एनकोड करें।</li>
+<li><strong>रेडियो शौक:</strong> प्रसारण से पहले कॉल साइन और मानक संक्षेप जाँचें।</li>
+<li><strong>पढ़ाना:</strong> छात्रों को दिखाएँ कि शुरुआती टेलीग्राफ़ और रेडियो संदेश कैसे भेजे और प्राप्त किए जाते थे।</li>
+<li><strong>पहुँच अभ्यास:</strong> जहाँ आवाज़ उपयुक्त न हो वहाँ फ़्लैश सिग्नल इस्तेमाल करें।</li>
+</ul>
+
+<h3>आम गलतियाँ</h3>
+<ul>
+<li><strong>अक्षर अंतराल छूटना:</strong> मोर्स में अक्षरों के बीच स्पेस चाहिए। पैटर्नों को एक साथ चलाने से अर्थ पूरी तरह बदल जाता है।</li>
+<li><strong>मिलते-जुलते पैटर्न भ्रमित करना:</strong> S तीन डॉट है और H चार डॉट है। धीमा प्लेबैक फर्क सुनना आसान बनाता है।</li>
+<li><strong>अक्षर केस की उम्मीद करना:</strong> डिकोड किया टेक्स्ट बड़े अक्षरों में वापस आता है क्योंकि मोर्स में केस की जानकारी नहीं होती।</li>
+<li><strong>असमर्थित चिह्न टाइप करना:</strong> जिन अक्षरों का मोर्स पैटर्न नहीं है वे छोड़ दिए जाते हैं, और टूल बताता है कि कितने छोड़े गए।</li>
+</ul>
+
+<h3>इस ट्रांसलेटर की सीमाएँ</h3>
+<p>ट्रांसलेटर अंतरराष्ट्रीय मोर्स वर्णमाला इस्तेमाल करता है। कुछ भाषाओं में अपने पैटर्न वाले अतिरिक्त अक्षर होते हैं, और वे यहाँ शामिल नहीं हैं। प्रोसाइन, जो रेडियो ऑपरेटरों द्वारा इस्तेमाल किए जाने वाले विशेष जुड़े हुए सिग्नल हैं, तालिका में अलग प्रविष्टियाँ नहीं हैं। एनकोडर अक्षरों को सामान्य अंतराल के साथ लिखता है, और डिकोडर को भेजा गया जुड़ा हुआ प्रोसाइन पैटर्न किसी विराम चिह्न पैटर्न से मेल खा सकता है या प्रश्न चिह्न के रूप में डिकोड हो सकता है, इसलिए प्रोसाइन को इस पेज की प्रोसाइन तालिका से समझें।</p>
+<p>प्लेबैक आपके डिवाइस के स्पीकर या हेडफ़ोन और ब्राउज़र ऑडियो सिस्टम इस्तेमाल करता है। बहुत लंबे संदेश धीमी गति पर बजने में समय लेते हैं; बीप तुरंत बंद करने के लिए कभी भी रोकें दबाएँ। फ़्लैश बॉक्स एक साधारण दृश्य सहायता है और किसी असली लैंप या टॉर्च को नियंत्रित नहीं करता।</p>
+
+<h3>प्राइवेसी</h3>
+<p>रूपांतरण, प्लेबैक और डाउनलोड सब आपके ब्राउज़र में स्थानीय रूप से चलते हैं। आपका टेक्स्ट और मोर्स कोड कभी अपलोड नहीं होते, और कुछ भी साझा नहीं होता जब तक आप खुद साझा न करें — जैसे परिणाम साझा करें या शेयर लिंक से। हाल के रूपांतरण, कस्टम अभ्यास टेक्स्ट और कमज़ोर अक्षर सिर्फ़ इस पेज में रखे जाते हैं जब तक यह खुला रहता है। डिफ़ॉल्ट रीसेट करें से पेज की वह स्थिति साफ़ हो जाती है और डिफ़ॉल्ट गति और टोन बहाल हो जाती हैं। यह पेज बिना खाते के फ़ोन, टैबलेट और डेस्कटॉप कंप्यूटर पर काम करता है।</p>
+
+<h3>मोर्स कोड का संक्षिप्त इतिहास</h3>
+<p>मोर्स कोड 1830 और 1840 के दशक में सैमुअल मोर्स और अल्फ्रेड वेल के इलेक्ट्रिक टेलीग्राफ़ कार्य से निकला। शुरुआती टेलीग्राफ़ लाइनें सिर्फ़ करंट की धड़कनें भेज सकती थीं, इसलिए अक्षरों को छोटी और लंबी धड़कनों के पैटर्न बनना पड़ा जिन्हें ऑपरेटर सुनकर लिख सके। कोड रेलवे लाइनों और समुद्र के नीचे के केबलों के साथ फैला, फिर रेडियो में गया, जहाँ यह जहाज़ों और शौकीनों के लिए एक सदी से ज़्यादा समय तक कामकाजी भाषा बना रहा।</p>
+<p>पैटर्न अंग्रेज़ी अक्षर आवृत्ति के आसपास बनाए गए थे। आम अक्षरों को छोटे कोड मिले — E एक डॉट और T एक डैश — जबकि Q जैसे दुर्लभ अक्षरों को लंबे पैटर्न मिले। इस किफ़ायत ने संदेशों को तेज़ रखा जब हर धड़कन में समय और पैसा लगता था।</p>
+
+<h3>SOS और अन्य प्रसिद्ध सिग्नल</h3>
+<p>SOS, तीन डॉट, तीन डैश और तीन डॉट, बीसवीं सदी की शुरुआत में अंतरराष्ट्रीय संकट संकेत बन गया। इसे इसलिए चुना गया क्योंकि पैटर्न सरल, अचूक और आम ट्रैफ़िक से भ्रमित करना मुश्किल है। यह बिना अक्षर अंतराल के एक लगातार सिग्नल के रूप में भेजा जाता है, जिससे यह शोर और कमज़ोर रिसेप्शन में भी अलग दिखता है।</p>
+<p>अन्य प्रसिद्ध सिग्नलों में CQ शामिल है, जो किसी भी स्टेशन को सामान्य कॉल है, और छोटे संक्षेप जो रेडियो ऑपरेटर आज भी इस्तेमाल करते हैं। कई Q अक्षर से खत्म होते हैं या समय बचाने के लिए नंबर कोड इस्तेमाल करते हैं। बीप प्लेयर से इन पैटर्नों का अभ्यास सुनने की वह कुशलता बनाता है जिस पर असली ऑपरेटर भरोसा करते हैं।</p>
+
+<h3>कान से मोर्स पढ़ना</h3>
+<p>कुशल ऑपरेटर डॉट और डैश नहीं गिनते। वे हर अक्षर को एक ही ध्वनि आकार के रूप में सुनते हैं, जैसे पाठक अलग अक्षरों की बजाय पूरे शब्द देखता है। सीखना तब सबसे अच्छा काम करता है जब अक्षर गति काफ़ी तेज़ रहती है जबकि अक्षरों के बीच का अंतराल लंबा शुरू होता है, ताकि हर ध्वनि आकार अगले के आने से पहले साफ़ बन जाए। उस तरीके को अक्सर फ़ार्न्सवर्थ टाइमिंग कहा जाता है।</p>
+<p>इस पेज पर गति स्लाइडर को उस रफ़्तार पर सेट करें जहाँ अक्षर अलग लगें, छोटे शब्द बजाएँ, और टेक्स्ट जाँचने से पहले जो सुना वह लिख लें। हर सत्र में गति थोड़ी बढ़ाएँ। रोज़ पाँच केंद्रित मिनट आमतौर पर एक लंबे साप्ताहिक सत्र से बेहतर होते हैं, क्योंकि पहचान एक आदत है जो दोहराव से बनती है।</p>
+
+<h3>पहेलियों और खेलों में मोर्स</h3>
+<p>मोर्स एस्केप रूम, खज़ाना खोज और पहेली खोज में अक्सर दिखता है क्योंकि यह रहस्यमय लगता है फिर भी हल करना उचित रहता है। डॉट और डैश में लिखा संकेत हल करने वालों को धीमा करके ध्यान से डिकोड करने पर मजबूर करता है, और स्लैश वाले शब्द अंतराल लंबे संदेशों को पढ़ने योग्य रखते हैं। इस ट्रांसलेटर से दोस्तों के लिए छोटा वाक्यांश एनकोड करने में पल भर लगता है।</p>
+<p>पहेली डिज़ाइन के लिए संदेश छोटे रखें और दुर्लभ विराम चिह्नों से बचें। अक्षर और नंबर साफ़ डिकोड होते हैं, जबकि चिह्नों की लंबी पंक्तियाँ हल करने वालों को निराश करती हैं। अपने संकेत को इस टूल से वापस डिकोड करके जाँचने से किसी और के देखने से पहले स्पेस की गलतियाँ पकड़ी जाती हैं।</p>
+
+<h3>हाथ से मोर्स लिखना</h3>
+<p>हाथ से लिखे मोर्स में सुंदर डॉट से ज़्यादा साफ़ स्पेस चाहिए। हर अक्षर का पैटर्न लिखें, साफ़ अंतराल छोड़ें, और शब्दों के बीच स्लैश इस्तेमाल करें। कई शुरुआती अक्षरों को तब तक सटाते हैं जब तक पैटर्न मिल न जाएँ, जिससे अर्थ बदल जाता है। अपने लेखन को डिकोडर से वापस पढ़ना सटीकता की तेज़ जाँच है।</p>
+<p>डॉट छोटे भरे हुए गोले या छोटे निशान के रूप में लिखे जा सकते हैं, और डैश कम से कम दोगुनी लंबी साफ़ क्षैतिज रेखाओं के रूप में। शैली से ज़्यादा निरंतरता मायने रखती है। टाइप किए मोर्स में पीरियड और हाइफ़न अक्षर डॉट और डैश का काम करते हैं, जो वह रूप है जो यह ट्रांसलेटर बनाता और स्वीकार करता है।</p>
+
+<h3>मोर्स और पहुँच</h3>
+<p>मोर्स लंबे समय से उन लोगों की सेवा करता है जो आम कीबोर्ड या भाषण इस्तेमाल नहीं कर सकते। स्विच-आधारित मोर्स इनपुट उपयोगकर्ता को एक या दो स्विच से अक्षर भेजने देता है, और इस पेज पर फ़्लैश प्लेबैक उन लोगों के लिए सिग्नल लैंप संचार को दर्शाता है जो बीप नहीं सुन सकते। सरल टाइमिंग संरचना मोर्स को कई इनपुट और आउटपुट तरीकों के अनुकूल बनाती है।</p>
+<p>संदर्भ ग्रिड उन सीखने वालों का साथ देता है जो सुनते समय पैटर्न देखना पसंद करते हैं। फ़्लैश, बीप और लिखे पैटर्न को मिलाने से उसी कौशल तक तीन रास्ते मिलते हैं, और सीखने वाले जिस रास्ते पर चाहें भरोसा कर सकते हैं।</p>
+
+<h3>अभ्यास सत्र तैयार करना</h3>
+<p>अच्छे अभ्यास सत्र का स्पष्ट लक्ष्य होता है, जैसे आवाज़ से पाँच अक्षर पहचानना। उन अक्षरों को छोटे शब्दों के रूप में टाइप करें, आरामदायक गति पर बजाएँ, और जाँचने से पहले जो सुना वह लिख लें। संदर्भ ग्रिड तेज़ पुष्टि के लिए दिखता रहता है, और फ़्लैश विकल्प बीप के साथ तब तक चल सकता है जब तक आवाज़ें खुद खड़ी न हो जाएँ।</p>
+<p>सत्र छोटे और बार-बार रखें। पूरे ध्यान से दस मिनट सुनना एक घंटे के बिखरे प्लेबैक से तेज़ पहचान बनाता है। हर सत्र का अंत एक अनजान शब्द डिकोड करके करें, क्योंकि नई सामग्री पर सफलता साबित करती है कि कौशल याद किए उदाहरणों से आगे बढ़ रहा है।</p>
+
+<h3>आम संक्षेप</h3>
+<p>रेडियो ऑपरेटर समय बचाने के लिए छोटे संक्षेप इस्तेमाल करते हैं। CQ किसी भी स्टेशन को बुलाता है, DE का मतलब है 'से', और K उत्तर का निमंत्रण देता है। 73 जैसे नंबर कोड, जिसका मतलब है शुभकामनाएँ, अच्छी तरह चलते हैं क्योंकि अंकों के पाँच-चिह्न वाले साफ़ पैटर्न होते हैं। इनमें से कुछ सीखने से असली मोर्स ट्रैफ़िक को समझना काफ़ी आसान हो जाता है।</p>
+<p>यह ट्रांसलेटर संक्षेपों को अक्षर दर अक्षर बदलता है, जो ठीक वैसे ही है जैसे वे भेजे जाते हैं। उनके पैटर्न सुनने के लिए CQ या 73 टाइप करें, फिर लंबे संदेशों में उन्हें पहचानने का अभ्यास करें। संदर्भ बाकी काम करता है: CQ DE के बाद कॉल साइन एक मानक शुरुआत है जिसे अनुभवी कान तुरंत पकड़ लेते हैं।</p>
+
+<h3>आपात स्थिति में मोर्स</h3>
+<p>मोर्स एक मान्यता प्राप्त संकट विधि बनी हुई है क्योंकि यह लगभग किसी भी सिग्नल उपकरण से काम करती है: रेडियो टोन, टॉर्च, सीटी या पाइप पर थपथपाहट। SOS पैटर्न तनाव में भेजने के लिए काफी छोटा और शोर में पहचानने के लिए काफी अलग है। पैटर्न को आवाज़ और फ़्लैश से जानना एक छोटा कौशल है जिसका असली मूल्य है।</p>
+<p>इस पेज पर फ़्लैश अभ्यास टॉर्च सिग्नलिंग को दर्शाता है। तीन छोटी चमक, तीन लंबी चमक और तीन छोटी चमक समूहों के बीच विराम के साथ दोहराई जाती हैं। लय का दृश्य अभ्यास उन सभी की मदद करता है जिन्हें बिना आवाज़ के सिग्नल देना पड़ सकता है, और बीप प्लेयर कान से वही लय सिखाता है।</p>
+
+<h3>टेलीग्राफ़ की से कीबोर्ड तक</h3>
+<p>शुरुआती ऑपरेटर हाथ की की से मोर्स भेजते थे, सटीक टाइमिंग से डॉट और डैश बजाते थे। कौशल लय में दिखता था, और अनुभवी सुनने वाले भेजने की शैली से ऑपरेटर को पहचान सकते थे। आधुनिक भेजने में इलेक्ट्रॉनिक कीयर और कीबोर्ड इस्तेमाल होते हैं, लेकिन टाइमिंग अनुपात वही हैं जो यह ट्रांसलेटर बजाता है।</p>
+<p>इस पेज में टेक्स्ट टाइप करके उसे वापस बजते सुनना लिखने और सुनने के बीच का चक्र पूरा करता है। जो सीखने वाले संदेश टाइप करते हैं, बिना देखे सुनते हैं, और फिर उसे वापस डिकोड करते हैं, वे वही चक्र अभ्यास कर रहे हैं जो टेलीग्राफ़ ऑपरेटर इस्तेमाल करते थे — संदर्भ ग्रिड एक धैर्यवान प्रशिक्षक की जगह लेता है।</p>
+
+<h3>कॉल साइन से अभ्यास</h3>
+<p>शौकिया रेडियो कॉल साइन अक्षर और नंबर मिलाते हैं, जिससे वे आदर्श अभ्यास सामग्री बनते हैं। G4XYZ जैसा कॉल साइन एक छोटे समूह में अक्षर, एक अंक और लय परिवर्तन का अभ्यास कराता है। कुछ कॉल साइन टाइप करें, स्थिर गति पर बजाएँ, और जो सुना वह लिखें। यह मिश्रण सादे शब्दों की तुलना में कमज़ोर अक्षरों को तेज़ी से उजागर करता है।</p>
+<p>नंबरों पर विशेष ध्यान देना चाहिए क्योंकि हर अंक पाँच चिह्न इस्तेमाल करता है। शुरुआत में 6 को B से भ्रमित करना आम है, क्योंकि 6 में B पैटर्न में एक डॉट जुड़ता है, और 9 और 0 अंत में एक चिह्न से अलग होते हैं। अंक अभ्यास के लिए प्लेबैक धीमा करना, फिर सामान्य गति पर लौटना, बिना निराशा के भरोसेमंद पहचान बनाता है।</p>
+
+<h3>अभ्यास लॉग रखना</h3>
+<p>एक साधारण लॉग अभ्यास को प्रगति में बदल देता है। तारीख, गति और सही डिकोड किए शब्द या कॉल साइन नोट करें। सत्र का मोर्स डाउनलोड करने से बाद में ऊँची गति पर फिर से देखने की सामग्री मिलती है। हफ़्तों में लॉग दिखाता है कि गति बढ़ रही है और गलतियाँ घट रही हैं, जिससे प्रेरणा बनी रहती है।</p>
+<p>गलतियों की समीक्षा शब्द की बजाय पैटर्न से करें। अगर S और H आपस में बदलते रहते हैं, तो उन दो अक्षरों का एक-दूसरे के खिलाफ अभ्यास करें जब तक अतिरिक्त डॉट साफ़ न हो जाए। लक्षित ड्रिल सामान्य अभ्यास से तेज़ कमज़ोर जगहें ठीक करती हैं, और संदर्भ ग्रिड सही पैटर्न दिखाता रहता है। इस पेज की कमज़ोर अक्षर सूची अभ्यास के दौरान वह ट्रैकिंग आपके लिए करती है।</p>
+
+<h3>रेडियो से आगे मोर्स</h3>
+<p>मोर्स पैटर्न गहनों, टैटू और डिज़ाइन में किसी शब्द या तारीख को चुपचाप साथ रखने के तरीके के रूप में दिखते हैं। यहाँ नाम या छोटा वाक्यांश बदलने से डिज़ाइनर या उत्कीर्णक को देने के लिए सटीक पैटर्न मिलता है। पैटर्न को वापस डिकोड करके जाँचने से स्थायी गलती की शर्मिंदगी से बचा जा सकता है।</p>
+<p>कोड फ़िल्म, संगीत और खेलों में ध्यान देने वाले दर्शकों के लिए छिपी परत के रूप में भी दिखता है। SOS या कॉल साइन की लय जैसे कुछ आम पैटर्न पहचानने से उन पलों में आनंद बढ़ता है। ऐसा ट्रांसलेटर उन विवरणों को बनाना और जाँचना आसान बनाता है।</p>
+
+<h3>अपना काम जाँचना</h3>
+<p>हर रूपांतरण की तेज़ उलटी जाँच होनी चाहिए। संदेश एनकोड करने के बाद परिणाम को वापस डिकोड करें और मूल शब्दों से तुलना करें। राउंड ट्रिप छूटे अक्षर और स्पेस की चूक एक साथ पकड़ता है, क्योंकि कोई भी गलती बदले हुए शब्द के रूप में दिखती है। टूल एनकोडिंग के दौरान छोड़े गए अक्षरों की रिपोर्ट करता है, इसलिए बिना चेतावनी वाला साफ़ राउंड ट्रिप मतलब है कि मोर्स सही है।</p>
+<p>जिन संदेशों को आप भेजने या प्रकाशित करने की योजना बनाते हैं, उन्हें एक बार बीप बजाकर भी सुनें। सुनने से लय की समस्याएँ पता चलती हैं जो आँख छोड़ देती है, जैसे जहाँ डॉट होना चाहिए वहाँ डैश टाइप हो गया हो। जो संदेश एनकोडिंग, डिकोडिंग और सुनने से बच जाता है वह साझा करने के लिए तैयार है।</p>
+
+<h3>एक आदत जो सीखना तेज़ करती है</h3>
+<p>टेक्स्ट से जाँचने से पहले हर डिकोड किया शब्द लिख लें। कागज़ पर उत्तर लिखने से ठीक पता चलता है कि कौन से अक्षर अभी भी भ्रमित करते हैं, जबकि चुपचाप जाँचने से गलतियाँ बिना देखे निकल जाती हैं। तब संदर्भ ग्रिड सहारे की बजाय अंकन कुंजी बन जाता है, और प्रगति हर हफ़्ते कम सुधार के रूप में दिखती है। ऐसी छोटी ईमानदार जाँचें लंबे निष्क्रिय प्लेबैक सत्रों से तेज़ असली सुनने का कौशल बनाती हैं।</p>
+</div>
+
+<div class="faq"><h2>अक्सर पूछे जाने वाले प्रश्न</h2>
+<details><summary>क्या यह मोर्स कोड ट्रांसलेटर मुफ़्त है?</summary><p>हाँ। बदलना, डिकोड करना, कॉपी करना, डाउनलोड करना और बजाना — सब कुछ मुफ़्त है, बिना साइनअप के।</p></details>
+<details><summary>टेक्स्ट को मोर्स कोड में कैसे बदलें?</summary><p>अपने शब्द टेक्स्ट बॉक्स में टाइप करें और टेक्स्ट से मोर्स दबाएँ। डॉट और डैश मोर्स बॉक्स में दिख जाएँगे।</p></details>
+<details><summary>मोर्स कोड को कैसे डिकोड करें?</summary><p>मोर्स बॉक्स में डॉट और डैश पेस्ट करें और मोर्स से टेक्स्ट दबाएँ। शब्दों के बीच स्लैश या डबल स्पेस इस्तेमाल करें।</p></details>
+<details><summary>मोर्स कोड में स्लैश का क्या मतलब है?</summary><p>स्लैश शब्दों के बीच के अंतराल को दिखाता है। यह एक स्पेस का निशान है, कोई अक्षर नहीं।</p></details>
+<details><summary>क्या मैं मोर्स कोड सुन सकता हूँ?</summary><p>हाँ। सिग्नल सुनने के लिए बीप बजाएँ दबाएँ। गति स्लाइडर से रफ़्तार 5 से 30 शब्द प्रति मिनट तक सेट होती है।</p></details>
+<details><summary>फ़्लैश विकल्प किस लिए है?</summary><p>यह हर डॉट और डैश के साथ एक बॉक्स जलाता है, जैसे सिग्नल लैंप। यह शांत कमरों और देखकर सीखने वालों के लिए अच्छा है, और बीप ऑडियो न होने पर भी चलता है।</p></details>
+<details><summary>कौन से अक्षर समर्थित हैं?</summary><p>अंग्रेज़ी के सभी अक्षर, अंक और आम विराम चिह्न जैसे पीरियड, कॉमा, प्रश्न चिह्न और कोष्ठक।</p></details>
+<details><summary>असमर्थित अक्षरों का क्या होता है?</summary><p>रूपांतरण के दौरान वे छोड़ दिए जाते हैं, और टूल बताता है कि कितने छोड़े गए — टाइप करते समय भी। अज्ञात मोर्स समूह प्रश्न चिह्न के रूप में डिकोड होते हैं।</p></details>
+<details><summary>फ़ार्न्सवर्थ स्पेसिंग क्या है?</summary><p>फ़ार्न्सवर्थ स्पेसिंग में हर अक्षर अपनी पूरी गति पर रहता है, लेकिन अक्षरों और शब्दों के बीच का अंतराल बढ़ जाता है, जिससे सीखना आसान हो जाता है।</p></details>
+<details><summary>अभ्यास मोड कैसे काम करता है?</summary><p>एक अभ्यास श्रेणी चुनें या 40 अक्षर तक का कस्टम शब्द या छोटा वाक्यांश डालें, उसे बजाएँ, बीप सुनें, जो सुना वह टाइप करें, फिर एंटर या उत्तर जाँचें दबाएँ। टूल अभ्यास के दौरान आपका स्कोर रखता है, और स्कोर रीसेट करें से वह साफ़ हो जाता है।</p></details>
+<details><summary>क्या मैं बीप टोन बदल सकता हूँ?</summary><p>हाँ। टोन स्लाइडर से बीप की पिच 400 से 900 Hz तक सेट होती है — प्लेबैक, अभ्यास और WAV डाउनलोड के लिए। कम टोन नरम लगती है, और ऊँची टोन शोर वाले कमरे में बेहतर सुनाई देती है। WAV डाउनलोड तीन मिनट के ऑडियो तक सीमित है, इसलिए डाउनलोड से पहले लंबे संदेश छोटे करें या गति बढ़ाएँ।</p></details>
+<details><summary>मोर्स कोड में SOS क्या है?</summary><p>SOS तीन डॉट, तीन डैश और तीन डॉट हैं, जो ... --- ... लिखा जाता है। संकट संकेत बिना अक्षर अंतराल के एक लगातार सिग्नल के रूप में भेजा जाता है। यह ट्रांसलेटर SOS को सामान्य अंतराल के साथ तीन अक्षर समूहों के रूप में बजाता है।</p></details>
+<details><summary>क्या ट्रांसलेटर टाइप करते ही बदलता है?</summary><p>हाँ। टेक्स्ट बॉक्स में टाइप करते ही मोर्स बॉक्स भर जाता है, और मोर्स बॉक्स में डॉट-डैश टाइप करते ही टेक्स्ट बॉक्स भर जाता है। टेक्स्ट से मोर्स और मोर्स से टेक्स्ट बटन भी काम करते हैं, और किसी एक को दबाने से परिणाम हाल के रूपांतरणों में जुड़ जाता है।</p></details>
+<details><summary>टैप की डॉट और डैश में फर्क कैसे करती है?</summary><p>की मापती है कि आपने चुनी हुई अक्षर गति पर टाइमिंग यूनिट के मुकाबले उसे कितनी देर दबाए रखा। दो टाइमिंग यूनिट से कम दबाने पर डॉट बनता है, और दो या ज़्यादा यूनिट दबाने पर डैश बनता है। रुकने से अक्षर पूरा होता है और लंबे रुकने से शब्द पूरा होता है, इसलिए भेजते समय डिकोड किया टेक्स्ट बनता जाता है। भेजने की ड्रिल आपके टेक्स्ट की लक्ष्य शब्द से तुलना करती है और सटीकता स्कोर बताती है।</p></details>
+<details><summary>शेयर लिंक में क्या होता है?</summary><p>शेयर लिंक कॉपी करें से एक पता बनता है जिसमें आपका टेक्स्ट हैश चिह्न के बाद सहेजा होता है। ब्राउज़र पते का वह हिस्सा वेबसाइट को नहीं भेजते, लेकिन जिसे पूरा लिंक मिलेगा वह संदेश पढ़ सकता है, इसलिए भेजने से पहले टेक्स्ट जाँच लें।</p></details>
+<details><summary>क्या मेरा फ़ोन मोर्स सिग्नल पर वाइब्रेट कर सकता है?</summary><p>हाँ, जहाँ डिवाइस और ब्राउज़र वाइब्रेशन को सपोर्ट करते हैं। सिग्नल वाइब्रेट करें चालू करें और बीप बजाएँ दबाएँ, तो फ़ोन डॉट और डैश के साथ स्पंदित होगा। अगर वाइब्रेशन सपोर्ट नहीं है, तो भी जहाँ ऑडियो उपलब्ध है वहाँ बीप बजती है, और फ़्लैश विकल्प सिग्नल दिखाता है।</p></details>
+</div>
+
+<div class="related"><h2>संबंधित टूल</h2><div class="grid"><a class="tool-card" href="./base64.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-base64"/></svg></div><h3>Base64 एनकोडर / डिकोडर</h3><p>टेक्स्ट को Base64 में एनकोड करें या वापस पढ़ने योग्य टेक्स्ट में डिकोड करें।</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>टेक्स्ट केस कन्वर्टर</h3><p>टेक्स्ट को बड़े अक्षर, छोटे अक्षर, टाइटल केस और अन्य में बदलें।</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>अक्षर काउंटर</h3><p>लाइव अक्षर, लाइन और बिना स्पेस की गिनती।</p></a></div></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> मुफ़्त प्राइवेसी टूल्स</h4><p>91 मुफ़्त ऑनलाइन टूल। बिना साइनअप और बिना ट्रैकिंग — सब कुछ आपके ब्राउज़र में चलता है।</p></div>
+<div><h4>लोकप्रिय</h4><a href="./image-compressor.html">इमेज कंप्रेसर</a><a href="./word-counter.html">शब्द काउंटर</a><a href="./password-generator.html">पासवर्ड जनरेटर</a><a href="./pdf-merger.html">PDF मर्जर</a><a href="./age-calculator.html">आयु कैलकुलेटर</a></div>
+<div><h4>साइट</h4><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../request.html">टूल का अनुरोध करें</a><a href="../privacy.html">प्राइवेसी</a><a href="../terms.html">उपयोग की शर्तें</a><a href="../disclaimer.html">अस्वीकरण</a></div>
+</div>
+<div class="foot-note">© 2026 मुफ़्त प्राइवेसी टूल्स — सभी टूल 100% आपके ब्राउज़र में चलते हैं।<br>द्वारा विकसित <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="ऊपर जाएँ" title="ऊपर जाएँ"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+(function(){
+'use strict';
+function $(id){return document.getElementById(id);}
+
+/* ---------- Morse table ---------- */
+var MORSE={'A':'.-','B':'-...','C':'-.-.','D':'-..','E':'.','F':'..-.','G':'--.','H':'....','I':'..','J':'.---','K':'-.-','L':'.-..','M':'--','N':'-.','O':'---','P':'.--.','Q':'--.-','R':'.-.','S':'...','T':'-','U':'..-','V':'...-','W':'.--','X':'-..-','Y':'-.--','Z':'--..','0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.','.':'.-.-.-',',':'--..--','?':'..--..',"'":'.----.','!':'-.-.--','/':'-..-.','(':'-.--.',')':'-.--.-','&':'.-...',':':'---...',';':'-.-.-.','=':'-...-','+':'.-.-.','-':'-....-','_':'..--.-','"':'.-..-.','$':'...-..-','@':'.--.-.'};
+var REV={};var _k;for(_k in MORSE){REV[MORSE[_k]]=_k;}
+
+function encodeText(text){
+  var out=[],skipped=0,i,ch,up=text.toUpperCase();
+  for(i=0;i<up.length;i++){
+    ch=up[i];
+    if(ch===' '){out.push('/');}
+    else if(MORSE[ch]){out.push(MORSE[ch]);}
+    else if(ch==='\n'||ch==='\r'||ch==='\t'){out.push('/');}
+    else{skipped++;}
+  }
+  return {morse:out.join(' '),skipped:skipped};
+}
+function decodeMorse(morse){
+  var s=morse;
+  var words=s.split(/\s*\/\s*|\s{2,}/),out=[],w,g,parts,j;
+  for(w=0;w<words.length;w++){
+    if(!words[w].trim()){continue;}
+    parts=words[w].trim().split(/\s+/);
+    for(j=0;j<parts.length;j++){
+      g=parts[j];
+      out.push(REV[g]||'?');
+    }
+    out.push(' ');
+  }
+  return out.join('').replace(/\s+$/,'');
+}
+
+/* ---------- Elements ---------- */
+var textEl=$('mc-text'),morseEl=$('mc-morse'),statusEl=$('mc-status');
+var syncing=false;
+
+function setStatus(msg){statusEl.textContent=msg||'';}
+function skippedNote(n){
+  if(n>0){setStatus('बिना मोर्स पैटर्न वाले '+n+' असमर्थित अक्षर छोड़े गए।');}
+  else{setStatus('');}
+}
+
+/* ---------- Counters + strip + duration ---------- */
+function updateCounts(){
+  var t=textEl.value,m=morseEl.value;
+  var chars=t.replace(/\s/g,'').length;
+  var words=t.trim()?t.trim().split(/\s+/).length:0;
+  var symbols=(m.match(/[.-]/g)||[]).length;
+  var groups=m.replace(/\//g,' ').trim()?m.replace(/\//g,' ').trim().split(/\s+/).length:0;
+  $('mc-counts').textContent='बिना स्पेस के टेक्स्ट अक्षर: '+chars+'। शब्द: '+words+'। मोर्स चिह्न: '+symbols+'। मोर्स समूह: '+groups+'।';
+  updateDuration();
+  renderStrip();
+}
+function morseTokens(){
+  var s=morseEl.value.replace(/\s{2,}/g,' / ').replace(/\s*\/\s*/g,' / ').trim();
+  return s?s.split(' '):[];
+}
+function renderStrip(){
+  var strip=$('mc-strip'),chips=$('mc-chips');
+  strip.innerHTML='';chips.innerHTML='';
+  var toks=morseTokens(),i,j,t,ch,code,bar,gap;
+  if(!toks.length){strip.innerHTML='<span style="color:var(--muted);font-size:13px">टाइमिंग स्ट्रिप यहाँ दिखेगी जब दिखाने के लिए मोर्स कोड होगा।</span>';return;}
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){gap=document.createElement('span');gap.className='mc-wgap';strip.appendChild(gap);continue;}
+    for(j=0;j<t.length;j++){
+      bar=document.createElement('span');
+      bar.className='mc-bar '+(t[j]==='-'?'dash':'dot');
+      strip.appendChild(bar);
+    }
+    if(i<toks.length-1&&toks[i+1]!=='/'){gap=document.createElement('span');gap.className='mc-gap';strip.appendChild(gap);}
+  }
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){continue;}
+    ch=REV[t]||'?';
+    code=t;
+    (function(ch,code){
+      var b=document.createElement('button');
+      b.type='button';b.className='mc-chip';b.textContent=ch+'  '+code;
+      b.title=ch+' को अकेले बजाएँ';
+      b.addEventListener('click',function(){playMorse(code,{single:true});});
+      chips.appendChild(b);
+    })(ch,code);
+  }
+}
+
+/* ---------- Live sync ---------- */
+function textToMorseLive(){
+  if(syncing){return;}
+  syncing=true;
+  var r=encodeText(textEl.value);
+  morseEl.value=r.morse;
+  skippedNote(r.skipped);
+  syncing=false;
+  updateCounts();
+}
+function morseToTextLive(){
+  if(syncing){return;}
+  syncing=true;
+  textEl.value=decodeMorse(morseEl.value);
+  setStatus('');
+  syncing=false;
+  updateCounts();
+}
+textEl.addEventListener('input',textToMorseLive);
+morseEl.addEventListener('input',morseToTextLive);
+
+/* ---------- Keypad ---------- */
+function keypadInsert(s){
+  var pos=morseEl.selectionStart||morseEl.value.length;
+  morseEl.value=morseEl.value.slice(0,pos)+s+morseEl.value.slice(morseEl.selectionEnd||pos);
+  morseEl.focus();
+  morseEl.selectionStart=morseEl.selectionEnd=pos+s.length;
+  morseToTextLive();
+}
+$('mc-key-dot').addEventListener('click',function(){keypadInsert('.');});
+$('mc-key-dash').addEventListener('click',function(){keypadInsert('-');});
+$('mc-key-space').addEventListener('click',function(){keypadInsert(' ');});
+$('mc-key-word').addEventListener('click',function(){keypadInsert(' / ');});
+$('mc-key-del').addEventListener('click',function(){
+  if(morseEl.value.length){morseEl.value=morseEl.value.slice(0,-1);morseToTextLive();}
+});
+$('mc-key-clear').addEventListener('click',function(){
+  morseEl.value='';morseToTextLive();
+});
+
+/* ---------- Copy / share / download ---------- */
+function copyText(str,msg){
+  function done(){setStatus(msg);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(str).then(done,function(){fallbackCopy(str);done();});
+  }else{fallbackCopy(str);done();}
+}
+function fallbackCopy(str){
+  var ta=document.createElement('textarea');
+  ta.value=str;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  ta.remove();
+}
+function downloadFile(name,content,type){
+  var blob=new Blob([content],{type:type||'text/plain'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+}
+
+/* ---------- Recent conversions ---------- */
+var recent=[];
+function addRecent(){
+  var t=textEl.value.trim(),m=morseEl.value.trim();
+  if(!t||!m){setStatus('पहले कुछ टेक्स्ट टाइप करें, फिर बदलें।');return;}
+  if(recent.length&&recent[0].text===t&&recent[0].morse===m){return;}
+  recent.unshift({text:t,morse:m});
+  if(recent.length>8){recent.length=8;}
+  renderRecent();
+}
+function renderRecent(){
+  var box=$('mc-recent');box.innerHTML='';
+  if(!recent.length){box.innerHTML='<p class="mc-sub">अभी कोई रूपांतरण नहीं। टेक्स्ट या मोर्स बदलें और वह यहाँ दिखेगा।</p>';return;}
+  recent.forEach(function(item){
+    var d=document.createElement('div');d.className='mc-recent-item';
+    var t=document.createElement('div');t.className='mc-recent-text';t.textContent=item.text;
+    var mo=document.createElement('div');mo.className='mc-recent-morse';mo.textContent=item.morse;
+    var row=document.createElement('div');row.className='btn-row';
+    var b1=document.createElement('button');b1.type='button';b1.className='btn secondary';b1.textContent='टेक्स्ट कॉपी करें';
+    b1.addEventListener('click',function(){copyText(item.text,'टेक्स्ट कॉपी हो गया।');});
+    var b2=document.createElement('button');b2.type='button';b2.className='btn secondary';b2.textContent='मोर्स कॉपी करें';
+    b2.addEventListener('click',function(){copyText(item.morse,'मोर्स कॉपी हो गया।');});
+    row.appendChild(b1);row.appendChild(b2);
+    d.appendChild(t);d.appendChild(mo);d.appendChild(row);
+    box.appendChild(d);
+  });
+}
+$('mc-clear-recent').addEventListener('click',function(){recent=[];renderRecent();setStatus('हाल के रूपांतरण साफ़ कर दिए गए।');});
+
+/* ---------- Action buttons ---------- */
+$('mc-to-morse').addEventListener('click',function(){
+  var r=encodeText(textEl.value);
+  morseEl.value=r.morse;skippedNote(r.skipped);updateCounts();addRecent();
+});
+$('mc-to-text').addEventListener('click',function(){
+  textEl.value=decodeMorse(morseEl.value);setStatus('');updateCounts();addRecent();
+});
+$('mc-copy-morse').addEventListener('click',function(){copyText(morseEl.value,'मोर्स कॉपी हो गया।');});
+$('mc-copy-text').addEventListener('click',function(){copyText(textEl.value,'टेक्स्ट कॉपी हो गया।');});
+$('mc-copy-both').addEventListener('click',function(){copyText(textEl.value+'\n'+morseEl.value,'टेक्स्ट और मोर्स कॉपी हो गए।');});
+$('mc-share').addEventListener('click',function(){
+  var pair=textEl.value+'\n'+morseEl.value;
+  if(navigator.share){
+    navigator.share({title:'मोर्स कोड ट्रांसलेटर',text:pair}).catch(function(){});
+  }else{
+    copyText(pair,'यहाँ साझा करना उपलब्ध नहीं है — टेक्स्ट और मोर्स कॉपी कर लिए गए।');
+  }
+});
+$('mc-share-link').addEventListener('click',function(){
+  var link=location.origin+location.pathname+'#text='+encodeURIComponent(textEl.value);
+  copyText(link,'शेयर लिंक कॉपी हो गया।');
+});
+$('mc-download').addEventListener('click',function(){
+  downloadFile('morse-code.txt',morseEl.value.trim());
+  setStatus('मोर्स morse-code.txt के रूप में सहेजा गया।');
+});
+
+/* ---------- Reference grid ---------- */
+(function buildRef(){
+  var grid=$('mc-ref-grid');
+  var order='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,?\'!/()&:;=+-_"$@'.split('');
+  order.forEach(function(ch){
+    var d=document.createElement('div');
+    var b=document.createElement('b');b.textContent=ch;
+    var c=document.createElement('code');c.textContent=MORSE[ch];
+    d.appendChild(b);d.appendChild(c);
+    grid.appendChild(d);
+  });
+})();
+
+/* ---------- Audio engine ---------- */
+var audioCtx=null,masterGain=null,playToken=0,flashTimers=[],chipTimers=[];
+function unitMs(){return 1200/parseFloat($('mc-speed').value);}
+function gapUnitMs(){return 1200/parseFloat($('mc-spacing').value);}
+function toneHz(){return parseFloat($('mc-tone').value);}
+function volumeFrac(){return parseFloat($('mc-volume').value)/100;}
+function ensureCtx(){
+  if(!audioCtx){
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){return null;}
+    audioCtx=new AC();
+  }
+  if(audioCtx.state==='suspended'){audioCtx.resume();}
+  return audioCtx;
+}
+/* Build a schedule of {tone:boolean, ms:number} events from a Morse string. */
+function buildEvents(morseStr){
+  var u=unitMs(),g=gapUnitMs(),ev=[];
+  var s=morseStr.replace(/\s{2,}/g,' / ').replace(/\s*\/\s*/g,' / ').trim();
+  if(!s){return ev;}
+  var toks=s.split(' '),i,j,t;
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){
+      ev.push({tone:false,ms:4*g});
+      continue;
+    }
+    for(j=0;j<t.length;j++){
+      if(t[j]!=='.'&&t[j]!=='-'){continue;}
+      ev.push({tone:true,ms:(t[j]==='-'?3*u:u)});
+      ev.push({tone:false,ms:u});
+    }
+    if(i<toks.length-1&&toks[i+1]!=='/'){
+      ev.push({tone:false,ms:Math.max(0,3*g-u)});
+    }
+  }
+  while(ev.length&&!ev[ev.length-1].tone){ev.pop();}
+  return ev;
+}
+function eventsTotalMs(ev){
+  var total=0,i;for(i=0;i<ev.length;i++){total+=ev[i].ms;}
+  return total;
+}
+function updateDuration(){
+  var total=eventsTotalMs(buildEvents(morseEl.value));
+  $('mc-duration').textContent='अनुमानित ऑडियो अवधि: '+(total/1000).toFixed(2)+' सेकंड';
+}
+function clearFlashTimers(){
+  flashTimers.forEach(function(id){clearTimeout(id);});
+  chipTimers.forEach(function(id){clearTimeout(id);});
+  flashTimers=[];chipTimers=[];
+  $('mc-flash').classList.remove('on');
+  var chips=document.querySelectorAll('#mc-chips .mc-chip.playing');
+  chips.forEach(function(c){c.classList.remove('playing');});
+}
+function stopPlayback(){
+  playToken++;
+  clearFlashTimers();
+  if(masterGain){try{masterGain.disconnect();}catch(e){} masterGain=null;}
+  if(navigator.vibrate){try{navigator.vibrate(0);}catch(e){}}
+}
+function playMorse(morseStr,opts){
+  opts=opts||{};
+  var ev=buildEvents(morseStr);
+  if(!ev.length){setStatus('बजाने के लिए कुछ नहीं — पहले कुछ टेक्स्ट टाइप करें।');return;}
+  stopPlayback();
+  var ctx=ensureCtx();
+  if(!ctx){setStatus('इस ब्राउज़र में ऑडियो उपलब्ध नहीं है।');return;}
+  var token=++playToken;
+  var total=eventsTotalMs(ev);
+  masterGain=ctx.createGain();
+  masterGain.gain.value=volumeFrac()*0.5;
+  masterGain.connect(ctx.destination);
+  var freq=toneHz(),t0=ctx.currentTime+0.06,offset=0,i,e;
+  var flashOn=$('mc-flash-chk').checked;
+  var vibOn=$('mc-vibrate-chk').checked;
+  var vibPattern=[],vibTotal=0;
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#mc-chips .mc-chip'));
+  var letterIdx=-1;
+  for(i=0;i<ev.length;i++){
+    e=ev[i];
+    if(e.tone){
+      (function(start,dur){
+        var osc=ctx.createOscillator(),gn=ctx.createGain();
+        osc.type='sine';osc.frequency.value=freq;
+        gn.gain.setValueAtTime(0.0001,start);
+        gn.gain.linearRampToValueAtTime(1,start+0.006);
+        gn.gain.setValueAtTime(1,start+Math.max(0.006,dur/1000-0.006));
+        gn.gain.linearRampToValueAtTime(0.0001,start+dur/1000);
+        osc.connect(gn);gn.connect(masterGain);
+        osc.start(start);osc.stop(start+dur/1000+0.03);
+      })(t0+offset/1000,e.ms);
+      if(flashOn){
+        (function(at,dur){
+          flashTimers.push(setTimeout(function(){
+            if(token!==playToken){return;}
+            $('mc-flash').classList.add('on');
+            flashTimers.push(setTimeout(function(){
+              if(token!==playToken){return;}
+              $('mc-flash').classList.remove('on');
+            },dur));
+          },at));
+        })(offset,e.ms);
+      }
+      if(vibOn&&vibTotal<30000){vibPattern.push(Math.round(e.ms));vibTotal+=e.ms;}
+    }else{
+      if(vibOn&&vibPattern.length&&vibTotal<30000){vibPattern.push(Math.round(e.ms));vibTotal+=e.ms;}
+    }
+    offset+=e.ms;
+  }
+  if(vibOn&&vibPattern.length&&navigator.vibrate){
+    try{navigator.vibrate(vibPattern);}catch(err){}
+  }
+  /* Highlight chips during full playback (skip for single-character plays). */
+  if(!opts.single&&chips.length){
+    var toks=morseTokens(),acc=0,ci=0,evIdx=0;
+    var u=unitMs(),g=gapUnitMs();
+    for(ci=0;ci<toks.length;ci++){
+      if(toks[ci]==='/'){acc+=4*g;continue;}
+      (function(start,chip){
+        chipTimers.push(setTimeout(function(){
+          if(token!==playToken){return;}
+          chip.classList.add('playing');
+          chipTimers.push(setTimeout(function(){chip.classList.remove('playing');},Math.max(120,start+0)));
+        },start));
+      })(acc,chips[ci]);
+      acc+=toks[ci].length*2*u+Math.max(0,3*g-u);
+      evIdx++;
+    }
+  }
+  setTimeout(function(){
+    if(token!==playToken){return;}
+    clearFlashTimers();
+    if($('mc-repeat-chk').checked&&!opts.single){
+      playMorse(morseStr,{});
+    }else if(opts.onDone){
+      opts.onDone();
+    }
+  },total+80);
+}
+$('mc-play').addEventListener('click',function(){
+  if(!morseEl.value.trim()){setStatus('बजाने के लिए कुछ नहीं — पहले कुछ टेक्स्ट टाइप करें।');return;}
+  playMorse(morseEl.value,{});
+});
+$('mc-stop').addEventListener('click',function(){stopPlayback();setStatus('प्लेबैक रोक दिया गया।');});
+
+/* ---------- WAV download ---------- */
+$('mc-wav').addEventListener('click',function(){
+  var ev=buildEvents(morseEl.value);
+  var total=eventsTotalMs(ev);
+  if(!ev.length){setStatus('सहेजने के लिए कुछ नहीं — पहले कुछ टेक्स्ट टाइप करें।');return;}
+  if(total>180000){setStatus('ऑडियो 3 मिनट से लंबा है। डाउनलोड से पहले संदेश छोटा करें या गति बढ़ाएँ।');return;}
+  var sr=22050,freq=toneHz(),vol=volumeFrac()*0.6;
+  var n=Math.floor(total/1000*sr);
+  var data=new Int16Array(n),pos=0,i,j,s,phase=0,step=2*Math.PI*freq/sr;
+  for(i=0;i<ev.length;i++){
+    var len=Math.floor(ev[i].ms/1000*sr);
+    for(j=0;j<len&&pos<n;j++){
+      if(ev[i].tone){
+        var fade=Math.min(1,Math.min(j, len-j)/ (0.005*sr) );
+        s=Math.sin(phase)*vol*fade;
+        phase+=step;
+      }else{s=0;}
+      data[pos++]=Math.max(-32768,Math.min(32767,Math.round(s*32767)));
+    }
+  }
+  var buf=new ArrayBuffer(44+n*2),v=new DataView(buf);
+  function wstr(o,st){for(var k=0;k<st.length;k++){v.setUint8(o+k,st.charCodeAt(k));}}
+  wstr(0,'RIFF');v.setUint32(4,36+n*2,true);wstr(8,'WAVE');wstr(12,'fmt ');
+  v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);
+  wstr(36,'data');v.setUint32(40,n*2,true);
+  for(i=0;i<n;i++){v.setInt16(44+i*2,data[i],true);}
+  var blob=new Blob([buf],{type:'audio/wav'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='morse-code.wav';
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+  setStatus('WAV फ़ाइल डाउनलोड हो गई।');
+});
+
+/* ---------- Sliders ---------- */
+function bindSlider(id,outId,fmt){
+  var el=$(id),out=$(outId);
+  function upd(){out.textContent=fmt(parseFloat(el.value));updateDuration();}
+  el.addEventListener('input',upd);
+  upd();
+}
+bindSlider('mc-speed','mc-speed-out',function(v){return v+' WPM';});
+bindSlider('mc-spacing','mc-spacing-out',function(v){return v+' WPM';});
+bindSlider('mc-tone','mc-tone-out',function(v){return v+' Hz';});
+bindSlider('mc-volume','mc-volume-out',function(v){return v+'%';});
+
+/* ---------- Practice listening ---------- */
+var MIXED=['HELLO','WORLD','MORSE','RADIO','SIGNAL','PRACTICE','LEARN','CODE','LIGHT','SOUND','FRIEND','SECRET','BRAVO','OCEAN','TIGER','APPLE','MUSIC','TRAVEL','GARDEN','WINTER','HAPPY','SMILE','RIVER','CLOUD','STORM','PEACE','BIRD','STAR','MOON','NIGHT'];
+var NUMBERS=['73','2026','88','123','45','99','2024','7','100','555','G4XYZ','K2ABC','CQ','DE','599','1000'];
+var practiceTarget='',scoreCorrect=0,scoreTotal=0,weakMap={};
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function weakList(){
+  var keys=Object.keys(weakMap);
+  keys.sort(function(a,b){return weakMap[b]-weakMap[a];});
+  return keys;
+}
+function updatePracticeUI(){
+  $('mc-practice-score').textContent='स्कोर: '+scoreTotal+' में से '+scoreCorrect+' सही';
+  var keys=weakList();
+  $('mc-practice-weak').textContent=keys.length?('कमज़ोर अक्षर: '+keys.map(function(k){return k+' ('+weakMap[k]+')';}).join(', ')):'कमज़ोर अक्षर: अभी कोई नहीं। अभ्यास में छूटे अक्षर यहाँ दिखेंगे।';
+}
+function playPracticeItem(word){
+  practiceTarget=word.toUpperCase();
+  $('mc-practice-heard').value='';
+  $('mc-practice-status').textContent='सुन रहे हैं… जो सुना वह टाइप करें, फिर उत्तर जाँचें दबाएँ।';
+  playMorse(encodeText(practiceTarget).morse,{});
+}
+$('mc-practice-play').addEventListener('click',function(){
+  var cat=$('mc-practice-cat').value,word;
+  if(cat==='numbers'){word=pick(NUMBERS);}
+  else if(cat==='weak'){
+    var keys=weakList();
+    word=keys.length?pick(MIXED):pick(MIXED);
+    if(keys.length){word=keys.slice(0,3).join('');}
+  }else{word=pick(MIXED);}
+  playPracticeItem(word);
+});
+$('mc-practice-replay').addEventListener('click',function(){
+  if(!practiceTarget){$('mc-practice-status').textContent='पहले एक अभ्यास शब्द बजाएँ।';return;}
+  playMorse(encodeText(practiceTarget).morse,{});
+});
+$('mc-practice-custom-btn').addEventListener('click',function(){
+  var w=$('mc-practice-custom').value.trim().toUpperCase();
+  if(!w){$('mc-practice-status').textContent='पहले एक कस्टम शब्द या वाक्यांश डालें (40 अक्षर तक)।';return;}
+  playPracticeItem(w);
+  $('mc-practice-custom').value='';
+});
+$('mc-practice-drill').addEventListener('click',function(){
+  var keys=weakList();
+  var word=keys.length?keys.slice(0,3).join(''):pick(MIXED);
+  playPracticeItem(word);
+  $('mc-practice-status').textContent=keys.length?('कमज़ोर अक्षरों का अभ्यास: '+keys.slice(0,3).join(', ')):'अभी कोई कमज़ोर अक्षर नहीं — इसके बजाय एक यादृच्छिक शब्द बजाया जा रहा है।';
+});
+function checkPractice(){
+  var heard=$('mc-practice-heard').value.trim().toUpperCase();
+  if(!practiceTarget){$('mc-practice-status').textContent='पहले एक अभ्यास शब्द बजाएँ।';return;}
+  if(!heard){$('mc-practice-status').textContent='पहले जो सुना वह टाइप करें।';return;}
+  scoreTotal++;
+  if(heard===practiceTarget){
+    scoreCorrect++;
+    $('mc-practice-status').textContent='सही! "'+practiceTarget+'" — बहुत बढ़िया।';
+  }else{
+    $('mc-practice-status').textContent='बिल्कुल सही नहीं — शब्द "'+practiceTarget+'" था। आपने सुना: "'+heard+'"।';
+    var max=Math.max(heard.length,practiceTarget.length),i;
+    for(i=0;i<max;i++){
+      var a=heard[i]||'',b=practiceTarget[i]||'';
+      if(a!==b&&b&&b!==' '){weakMap[b]=(weakMap[b]||0)+1;}
+    }
+  }
+  updatePracticeUI();
+}
+$('mc-practice-check').addEventListener('click',checkPractice);
+$('mc-practice-heard').addEventListener('keydown',function(e){
+  if(e.key==='Enter'){e.preventDefault();checkPractice();}
+});
+$('mc-practice-reset').addEventListener('click',function(){
+  scoreCorrect=0;scoreTotal=0;weakMap={};practiceTarget='';
+  updatePracticeUI();
+  $('mc-practice-status').textContent = 'स्कोर और कमज़ोर अक्षर साफ़ कर दिए गए।';
+});
+
+/* ---------- Tap key ---------- */
+var tapPattern='',tapSent='',tapDrill='',tapDownAt=0,tapLetterTimer=null,tapWordTimer=null,tapKeyDown=false;
+function tapUnit(){return 1200/parseFloat($('mc-speed').value);}
+function tapUpdate(){
+  $('mc-tap-letter').textContent='वर्तमान अक्षर: '+(tapPattern?tapPattern:'अभी कोई नहीं');
+  $('mc-tap-sent').textContent='भेजा टेक्स्ट: '+(tapSent?tapSent:'अभी कुछ नहीं');
+  $('mc-tap-target').textContent=tapDrill?('भेजने के अभ्यास का लक्ष्य: '+tapDrill):'भेजने के अभ्यास का लक्ष्य: कोई नहीं। किसी शब्द का अभ्यास करने के लिए ड्रिल शुरू करें।';
+}
+function tapCloseLetter(){
+  if(!tapPattern){return;}
+  var ch=REV[tapPattern]||'?';
+  tapSent+=ch;
+  tapPattern='';
+  tapUpdate();
+}
+function tapCloseWord(){
+  tapCloseLetter();
+  if(tapSent&&tapSent[tapSent.length-1]!==' '){tapSent+=' ';}
+  tapUpdate();
+}
+function tapPressStart(){
+  if(tapKeyDown){return;}
+  tapKeyDown=true;
+  tapDownAt=Date.now();
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+}
+function tapPressEnd(){
+  if(!tapKeyDown){return;}
+  tapKeyDown=false;
+  var dur=Date.now()-tapDownAt,u=tapUnit();
+  tapPattern+=dur<2*u?'.':'-';
+  tapUpdate();
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapLetterTimer=setTimeout(tapCloseLetter,3*u);
+  tapWordTimer=setTimeout(tapCloseWord,7*u);
+}
+var tapBtn=$('mc-tapkey');
+tapBtn.addEventListener('pointerdown',function(e){e.preventDefault();tapPressStart();});
+tapBtn.addEventListener('pointerup',function(e){e.preventDefault();tapPressEnd();});
+tapBtn.addEventListener('pointerleave',function(){if(tapKeyDown){tapPressEnd();}});
+tapBtn.addEventListener('contextmenu',function(e){e.preventDefault();});
+tapBtn.addEventListener('keydown',function(e){
+  if(e.key===' '||e.key==='Spacebar'){e.preventDefault();tapPressStart();}
+});
+tapBtn.addEventListener('keyup',function(e){
+  if(e.key===' '||e.key==='Spacebar'){e.preventDefault();tapPressEnd();}
+});
+$('mc-tap-drill').addEventListener('click',function(){
+  tapDrill=pick(MIXED);
+  tapSent='';tapPattern='';
+  tapUpdate();
+  $('mc-tap-status').textContent='ड्रिल शुरू हो गई। टैप की से "'+tapDrill+'" शब्द भेजें।';
+});
+$('mc-tap-check').addEventListener('click',function(){
+  if(!tapDrill){$('mc-tap-status').textContent='पहले भेजने की ड्रिल शुरू करें।';return;}
+  tapCloseLetter();
+  var sent=tapSent.trim(),target=tapDrill,i,match=0;
+  for(i=0;i<Math.min(sent.length,target.length);i++){if(sent[i]===target[i]){match++;}}
+  $('mc-tap-status').textContent='आपने '+target.length+' में से '+match+' अक्षर सही भेजे। भेजा: "'+sent+'"। लक्ष्य: "'+target+'"।';
+});
+$('mc-tap-use').addEventListener('click',function(){
+  tapCloseLetter();
+  var sent=tapSent.trim();
+  if(!sent){$('mc-tap-status').textContent='अभी कुछ नहीं भेजा — पहले टैप की इस्तेमाल करें।';return;}
+  textEl.value=sent;
+  textToMorseLive();
+  $('mc-tap-status').textContent = 'भेजा टेक्स्ट टेक्स्ट बॉक्स में डाल दिया गया।';
+});
+$('mc-tap-clear').addEventListener('click',function(){
+  tapSent='';tapPattern='';tapDrill='';
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapUpdate();
+  $('mc-tap-status').textContent = 'भेजा हुआ साफ़ कर दिया गया।';
+});
+
+/* ---------- Reset defaults ---------- */
+$('mc-reset').addEventListener('click',function(){
+  stopPlayback();
+  textEl.value='';morseEl.value='';
+  recent=[];renderRecent();
+  scoreCorrect=0;scoreTotal=0;weakMap={};practiceTarget='';
+  $('mc-practice-heard').value='';$('mc-practice-custom').value='';
+  updatePracticeUI();
+  $('mc-practice-status').textContent='';
+  tapSent='';tapPattern='';tapDrill='';
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapUpdate();
+  $('mc-tap-status').textContent='';
+  $('mc-speed').value=15;$('mc-spacing').value=15;$('mc-tone').value=600;$('mc-volume').value=50;
+  $('mc-speed-out').textContent='15 WPM';$('mc-spacing-out').textContent='15 WPM';
+  $('mc-tone-out').textContent='600 Hz';$('mc-volume-out').textContent='50%';
+  $('mc-flash-chk').checked=false;$('mc-repeat-chk').checked=false;$('mc-vibrate-chk').checked=false;
+  setStatus('डिफ़ॉल्ट बहाल कर दिए गए।');
+  updateCounts();
+});
+
+/* ---------- Init: share-link hash + first render ---------- */
+(function init(){
+  var h=location.hash||'';
+  if(h.indexOf('#text=')===0){
+    try{
+      var v=decodeURIComponent(h.slice(6));
+      if(v){textEl.value=v;}
+    }catch(e){}
+  }
+  if(textEl.value){textToMorseLive();}else{updateCounts();}
+  updatePracticeUI();
+  tapUpdate();
+})();
+})();
+</script>
+<script>
+/* HI pages: Hindi language menu (العربية current + English link), dark-mode
+   label, tool action labels, useBadge, cookie banner. muft63.js and i18n9.js
+   are NOT loaded on HI pages, so the featured carousel is built here too
+   (same logic as the site's own muft63.js carousel). */
+(function () {
+  'use strict';
+  var HI = {
+    darkLabel: 'डार्क मोड', lightLabel: 'लाइट मोड', darkTitle: 'डार्क मोड बदलें',
+    waChat: 'व्हाट्सऐप पर चैट करें', favAction: 'पसंदीदा', rateAction: 'इस टूल को रेट करें',
+    shareAction: 'साझा करें', shareOn: '{name} पर साझा करें', rateYour: 'आपकी रेटिंग: {n}/5',
+    useBadge: 'इस डिवाइस पर {n} टूल उपयोग', openBtn: 'खोलें', allCat: 'सभी'
+  };
+  function lsGet(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+  function onReady(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  function enCounterpart() {
+    var p = window.location.pathname;
+    if (p.indexOf('/hi/tools/') !== -1) return '../../tools/' + p.split('/hi/tools/')[1];
+    return '../index.html';
+  }
+  function arCounterpart() {
+    var p = window.location.pathname;
+    if (p.indexOf('/hi/tools/') !== -1) return '../ar/tools/' + p.split('/hi/tools/')[1];
+    return '../index.html';
+  }
+  function injectStyles() {
+    if (document.getElementById('lang9StyleHi')) return;
+    var st = document.createElement('style'); st.id = 'lang9StyleHi';
+    st.textContent = '.lang9-wrap{position:relative;display:inline-flex;align-items:center}' +
+      '.lang9-btn{cursor:pointer;border:1px solid var(--border,#dbe2ea);background:var(--card,#fff);color:var(--ink,#0f172a);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;line-height:1}' +
+      '.lang9-menu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;min-width:170px;margin:0;padding:6px 0;list-style:none;background:var(--card,#fff);border:1px solid var(--border,#dbe2ea);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.15);z-index:100;display:none}' +
+      '.lang9-menu.open{display:block}' +
+      '.lang9-menu button{display:block;width:100%;text-align:start;background:none;border:0;cursor:pointer;padding:9px 14px;font-size:14px;color:var(--ink,#0f172a)}' +
+      '.lang9-menu button:hover{background:var(--bg,#f1f5f9)}' +
+      '.lang9-menu button.on{font-weight:800}' +
+      '.lang9-menu a{display:block;text-decoration:none;padding:9px 14px;font-size:14px;color:var(--ink,#0f172a)}' +
+      '.lang9-menu a:hover{background:var(--bg,#f1f5f9)}';
+    document.head.appendChild(st);
+  }
+  function buildSwitcher() {
+    if (document.getElementById('lang9Wrap')) return;
+    var headerWrap = document.querySelector('.site-header .wrap');
+    if (!headerWrap) return;
+    injectStyles();
+    var wrap = document.createElement('span');
+    wrap.className = 'lang9-wrap'; wrap.id = 'lang9Wrap';
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.id = 'langBtn9'; btn.className = 'lang9-btn';
+    btn.setAttribute('aria-haspopup', 'listbox'); btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', 'भाषा'); btn.textContent = 'हिन्दी';
+    var menu = document.createElement('ul');
+    menu.className = 'lang9-menu'; menu.id = 'langMenu9'; menu.setAttribute('role', 'listbox');
+    var li1 = document.createElement('li');
+    var cur = document.createElement('button');
+    cur.type = 'button'; cur.className = 'on'; cur.textContent = 'हिन्दी';
+    cur.setAttribute('role', 'option');
+    cur.addEventListener('click', function () { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    li1.appendChild(cur); menu.appendChild(li1);
+    var li2 = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = enCounterpart(); a.textContent = 'English'; a.setAttribute('role', 'option');
+    li2.appendChild(a); menu.appendChild(li2);
+    var li3 = document.createElement('li');
+    var b = document.createElement('a');
+    b.href = arCounterpart(); b.textContent = 'العربية'; b.setAttribute('role', 'option');
+    li3.appendChild(b); menu.appendChild(li3);
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
+    wrap.appendChild(btn); wrap.appendChild(menu);
+    var navToggle = headerWrap.querySelector('.nav-toggle');
+    if (navToggle) headerWrap.insertBefore(wrap, navToggle);
+    else headerWrap.appendChild(wrap);
+  }
+  var FEATURED = ['background-remover', 'qr-generator', 'image-compressor', 'password-generator',
+    'pdf-merger', 'word-counter', 'link-shortener', 'age-calculator',
+    'color-picker', 'images-to-pdf'];
+  function featCardHi(slug) {
+    var src = document.querySelector('.tool-card[href$="/' + slug + '.html"]');
+    if (!src) return null;
+    var ticonEl = src.querySelector('.ticon'); var iconHtml = ticonEl ? ticonEl.innerHTML : '';
+    var name = src.querySelector('h3').textContent;
+    var desc = src.querySelector('p').textContent;
+    var card = document.createElement('div');
+    card.className = 'feat-card'; card.setAttribute('data-slug', slug);
+    var ic = document.createElement('div'); ic.className = 'feat-icon'; ic.innerHTML = iconHtml;
+    var h = document.createElement('h3'); h.textContent = name;
+    var p = document.createElement('p'); p.textContent = desc;
+    var open = document.createElement('a'); open.className = 'feat-open'; open.href = '/hi/tools/' + slug + '.html';
+    var osp = document.createElement('span'); osp.textContent = HI.openBtn;
+    open.appendChild(osp); open.appendChild(document.createTextNode(' ›'));
+    card.appendChild(ic); card.appendChild(h); card.appendChild(p); card.appendChild(open);
+    card.addEventListener('click', function () { location.href = '/hi/tools/' + slug + '.html'; });
+    return card;
+  }
+  function initCarouselHi() {
+    var car = document.getElementById('featCarousel');
+    if (!car) return;
+    FEATURED.forEach(function (s) { var c = featCardHi(s); if (c) car.appendChild(c); });
+    FEATURED.forEach(function (s) { var c = featCardHi(s); if (c) car.appendChild(c); });
+    var SPEED = 40, paused = false, resumeT = null, last = 0;
+    function tick(now) {
+      if (!paused && !document.hidden) {
+        if (last) {
+          car.scrollLeft += (now - last) / 1000 * SPEED;
+          var half = car.scrollWidth / 2;
+          if (half > 0 && car.scrollLeft >= half - 4) car.scrollLeft -= half;
+        }
+        last = now;
+      } else { last = 0; }
+      if (window.requestAnimationFrame) window.requestAnimationFrame(tick);
+    }
+    function pause() { paused = true; }
+    function resume() { paused = false; }
+    function scheduleResume(ms) { clearTimeout(resumeT); resumeT = setTimeout(resume, ms); }
+    car.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') pause(); });
+    car.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') resume(); });
+    car.addEventListener('touchstart', pause, { passive: true });
+    car.addEventListener('touchend', function () { scheduleResume(2500); });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) resume(); });
+    var pv = document.getElementById('carPrev'), nx = document.getElementById('carNext');
+    if (pv) pv.addEventListener('click', function () { pause(); car.scrollBy({ left: -280, behavior: 'smooth' }); scheduleResume(4000); });
+    if (nx) nx.addEventListener('click', function () { pause(); car.scrollBy({ left: 280, behavior: 'smooth' }); scheduleResume(4000); });
+    if (window.requestAnimationFrame) window.requestAnimationFrame(tick);
+  }
+/* HI widget dictionary: English strings rendered by shared assets/tools.js
+   (and the rating thanks message from features.js) -> Arabic.
+   Applied ONLY to #tool-root (plus .tool-hero .rate-msg) by the inline HI
+   block on AR tool pages. Shared assets are never modified. Select option
+   values are preserved (value attribute set to the original English text)
+   so tools whose logic compares select values keep working. */
+var WIDGET_HI = [
+['Click to choose files (or drag & drop here)', 'फ़ाइलें चुनने के लिए क्लिक करें (या यहाँ ड्रैग करके छोड़ें)'],
+['Copied!', 'कॉपी हो गया!'],
+['Error: ', 'त्रुटि: '],
+['Error loading tool: ', 'टूल लोड करने में त्रुटि: '],
+['Could not load PDF engine (internet needed once).', 'PDF इंजन लोड नहीं हो सका (एक बार इंटरनेट ज़रूरी है)।'],
+['Could not load QR engine (internet needed once).', 'QR इंजन लोड नहीं हो सका (एक बार इंटरनेट ज़रूरी है)।'],
+['Could not load QR reader (internet needed once).', 'QR रीडर लोड नहीं हो सका (एक बार इंटरनेट ज़रूरी है)।'],
+['Select 2+ PDF files to merge (in order)', 'मर्ज करने के लिए 2 या ज़्यादा PDF फ़ाइलें चुनें (क्रम में)'],
+['Merge PDFs', 'PDF मर्ज करें'],
+['Please select at least 2 PDF files.', 'कृपया कम से कम 2 PDF फ़ाइलें चुनें।'],
+['Merging...', 'मर्ज हो रहा है...'],
+['Done! merged.pdf downloaded (', 'हो गया! merged.pdf डाउनलोड हो गया ('],
+['Done! split.pdf downloaded.', 'हो गया! split.pdf डाउनलोड हो गया।'],
+['Done! images.pdf downloaded (', 'हो गया! images.pdf डाउनलोड हो गया ('],
+['Done! ', 'हो गया! '],
+['Select a PDF file', 'PDF फ़ाइल चुनें'],
+['Pages to extract', 'निकालने वाले पृष्ठ'],
+['e.g. 1-3, 5, 7-9', 'जैसे 1-3, 5, 7-9'],
+['Split / Extract Pages', 'पृष्ठ अलग करें / निकालें'],
+['Select a PDF first.', 'पहले PDF चुनें।'],
+['Working...', 'काम हो रहा है...'],
+['No valid pages. This PDF has ', 'कोई मान्य पृष्ठ नहीं। इस PDF में हैं '],
+[' pages).', ' पृष्ठ)।'],
+[' pages.', ' पृष्ठ।'],
+['Select a PDF to compress', 'कंप्रेस करने के लिए PDF चुनें'],
+['Compress PDF', 'PDF कंप्रेस करें'],
+['Compressing...', 'कंप्रेस हो रहा है...'],
+['Saved ', 'बचाए '],
+['% smaller).', '% छोटा)।'],
+['File was already optimized.', 'फ़ाइल पहले से ही ऑप्टिमाइज़ थी।'],
+[' compressed.pdf downloaded.', ' compressed.pdf डाउनलोड हो गया।'],
+['Extracted text will appear here...', 'निकाला गया टेक्स्ट यहाँ दिखेगा...'],
+['Extracting text...', 'पाठ निकाला जा रहा है...'],
+['--- Page ', '--- पृष्ठ '],
+['Copy Text', 'टेक्स्ट कॉपी करें'],
+['Download .txt', '.txt डाउनलोड करें'],
+['Select images (JPG/PNG) — in page order', 'तस्वीरें चुनें (JPG/PNG) — पृष्ठों के क्रम में'],
+['Create PDF', 'PDF बनाएँ'],
+['Select at least one image.', 'कम से कम एक तस्वीर चुनें।'],
+['Creating PDF...', 'PDF बन रहा है...'],
+['Rebuilds the PDF with object streams to shrink file size. Best on PDFs with lots of metadata/structure.', 'PDF को ऑब्जेक्ट स्ट्रीम के साथ दोबारा बनाकर फ़ाइल का साइज़ घटाता है। ज़्यादा मेटाडेटा/संरचना वाले PDF पर सबसे अच्छा काम करता है।'],
+['Select an image', 'तस्वीर चुनें'],
+['Original: ', 'मूल: '],
+['Quality (1-100)', 'क्वालिटी (1-100)'],
+['Compress & Download JPG', 'कंप्रेस करके JPG डाउनलोड करें'],
+['Compress & Download WebP', 'कंप्रेस करके WebP डाउनलोड करें'],
+['Width (px)', 'चौड़ाई (px)'],
+['Height (px)', 'ऊँचाई (px)'],
+[' Keep aspect ratio', ' आस्पेक्ट रेशियो बनाए रखें'],
+['Resize & Download', 'रिसाइज़ करके डाउनलोड करें'],
+['Convert to', 'इसमें बदलें'],
+['Convert & Download', 'बदलकर डाउनलोड करें'],
+['Removes solid white / light backgrounds (great for logos & product shots). For complex photos use a dedicated AI tool.', 'सॉलिड सफ़ेद / हल्के बैकग्राउंड हटाता है (लोगो और प्रोडक्ट फ़ोटो के लिए बढ़िया)। जटिल फ़ोटो के लिए कोई खास AI टूल इस्तेमाल करें।'],
+['Tolerance (0-150)', 'टॉलरेंस (0-150)'],
+['Remove Background', 'बैकग्राउंड हटाएँ'],
+['Download PNG', 'PNG डाउनलोड करें'],
+['Crop & Download', 'क्रॉप करके डाउनलोड करें'],
+['Rotate 90°', '90° घुमाएँ'],
+['Rotate 180°', '180° घुमाएँ'],
+['Flip Horizontal', 'हॉरिज़ॉन्टल फ़्लिप करें'],
+['Flip Vertical', 'वर्टिकल फ़्लिप करें'],
+['Download', 'डाउनलोड करें'],
+['Filter', 'फ़िल्टर'],
+['Grayscale', 'ग्रेस्केल'],
+['Sepia', 'सेपिया'],
+['Invert', 'इन्वर्ट'],
+['High Contrast', 'हाई कंट्रास्ट'],
+['Blur', 'ब्लर'],
+['Vintage', 'विंटेज'],
+['Apply Filter', 'फ़िल्टर लगाएँ'],
+['Reset', 'रीसेट करें'],
+['Upload the PNGs to your site root as favicon-16.png etc., or convert to .ico with any converter.', 'PNG फ़ाइलों को अपनी साइट के रूट में favicon-16.png आदि नाम से अपलोड करें, या किसी भी कन्वर्टर से .ico में बदलें।'],
+['Generate Favicons', 'फ़ेविकॉन बनाएँ'],
+['Text / URL', 'टेक्स्ट / URL'],
+['Size (px)', 'साइज़ (px)'],
+['Generate QR Code', 'QR कोड बनाएँ'],
+['Select an image containing a QR code', 'QR कोड वाली तस्वीर चुनें'],
+['Reading...', 'पढ़ा जा रहा है...'],
+['QR content:', 'QR सामग्री:'],
+['Copy', 'कॉपी करें'],
+['No QR code found in this image.', 'इस तस्वीर में कोई QR कोड नहीं मिला।'],
+['Paste or type your text here...', 'अपना टेक्स्ट यहाँ पेस्ट करें या टाइप करें...'],
+['Result...', 'परिणाम...'],
+['Copy Result', 'परिणाम कॉपी करें'],
+['Type or paste text...', 'टेक्स्ट टाइप करें या पेस्ट करें...'],
+['Words', 'शब्द'],
+['Characters', 'अक्षर'],
+['No spaces', 'बिना स्पेस'],
+['Sentences', 'वाक्य'],
+['Paragraphs', 'पैराग्राफ़'],
+['Reading time', 'पढ़ने का समय'],
+[' min', ' मिनट'],
+[' characters  •  ', ' अक्षर  • '],
+[' without spaces  •  ', ' बिना स्पेस के  • '],
+[' lines', ' पंक्तियाँ'],
+['Type text...', 'टेक्स्ट टाइप करें...'],
+['UPPERCASE', 'बड़े अक्षर'],
+['lowercase', 'छोटे अक्षर'],
+['Title Case', 'टाइटल केस'],
+['Sentence case', 'वाक्य केस'],
+['aLtErNaTiNg', 'एकांतर केस'],
+['Case sensitive', 'केस सेंसिटिव'],
+['Trim whitespace', 'खाली जगह हटाएँ'],
+['Paste lines (one per line)...', 'लाइनें पेस्ट करें (हर लाइन अलग)...'],
+['Remove Duplicates', 'डुप्लिकेट हटाएँ'],
+['Sort A-Z', 'A-Z क्रम में लगाएँ'],
+['Reverse Lines', 'लाइनें उल्टा करें'],
+['Generated text...', 'बनाया गया टेक्स्ट...'],
+['Generate', 'बनाएँ'],
+['Reverse Text', 'टेक्स्ट उल्टा करें'],
+['Reverse Words', 'शब्द उल्टा करें'],
+['Flip Lines', 'लाइनें पलटें'],
+['Paste messy text...', 'बिखरा हुआ टेक्स्ट पेस्ट करें...'],
+['Clean Up', 'साफ़ करें'],
+['Remove ALL Spaces', 'सभी स्पेस हटाएँ'],
+['Single Line', 'एक लाइन'],
+['Type or paste...', 'टाइप करें या पेस्ट करें...'],
+['Encode → Base64', 'Base64 में एनकोड करें'],
+['Decode Base64 →', 'Base64 से डिकोड करें'],
+['Error: invalid Base64', 'त्रुटि: अमान्य Base64'],
+['Type or paste URL/text...', 'URL/टेक्स्ट टाइप करें या पेस्ट करें...'],
+['Encode URL', 'URL एनकोड करें'],
+['Decode URL', 'URL डिकोड करें'],
+['Error: invalid encoding', 'त्रुटि: अमान्य एनकोडिंग'],
+['Paste JSON here...', 'JSON यहाँ पेस्ट करें...'],
+['Format / Beautify', 'फ़ॉर्मेट / सुंदर बनाएँ'],
+['Invalid JSON: ', 'अमान्य JSON: '],
+['Minify', 'मिनिफ़ाई करें'],
+['Validate', 'जाँचें'],
+['Valid JSON ✓', 'मान्य JSON ✓'],
+['Calculate', 'गणना करें'],
+['Your birth date', 'आपकी जन्म तिथि'],
+['Calculate Age', 'आयु निकालें'],
+['Pick a date.', 'तारीख चुनें।'],
+['Pick a date & time.', 'तारीख और समय चुनें।'],
+['Pick both dates.', 'दोनों तारीखें चुनें।'],
+[' days total • next birthday in ', ' दिन कुल • अगला जन्मदिन '],
+[' years, ', ' वर्ष, '],
+[' months, ', ' महीने, '],
+[' weeks • ', ' सप्ताह • '],
+[' months • ', ' महीने • '],
+[' years', ' वर्ष'],
+[' days', ' दिन'],
+['Weight (kg)', 'वज़न (kg)'],
+['Height (cm)', 'ऊँचाई (cm)'],
+['Calculate BMI', 'BMI निकालें'],
+['BMI: ', 'BMI: '],
+['Category: ', 'श्रेणी: '],
+['Underweight', 'कम वज़न'],
+['Normal weight', 'सामान्य वज़न'],
+['Overweight', 'अधिक वज़न'],
+['Obese', 'मोटापा'],
+['Loan amount', 'लोन राशि'],
+['Interest % / year', 'ब्याज % / वर्ष'],
+['Years', 'वर्ष'],
+['Calculate EMI', 'EMI निकालें'],
+['Monthly payment: ', 'मासिक भुगतान: '],
+['Total payable: ', 'कुल देय राशि: '],
+[' • Total interest: ', ' • कुल ब्याज: '],
+['Mode', 'मोड'],
+['What is X% of Y?', 'Y का X% कितना है?'],
+['X is what % of Y?', 'Y का X कितने % है?'],
+['Increase X by Y%', 'X में Y% बढ़ाएँ'],
+['Decrease X by Y%', 'X में Y% घटाएँ'],
+['Bill amount', 'बिल राशि'],
+['Tip %', 'टिप %'],
+['People', 'लोग'],
+['Tip: ', 'टिप: '],
+[' • Total: ', ' • कुल: '],
+['Per person: ', 'प्रति व्यक्ति: '],
+['Original price', 'मूल कीमत'],
+['Discount %', 'छूट %'],
+['You pay: ', 'आप भुगतान करते हैं: '],
+['You save: ', 'आप बचाते हैं: '],
+['Amount', 'राशि'],
+['From', 'से'],
+['To', 'तक'],
+['Uses indicative static rates. For exact transfers check your bank.', 'संकेतात्मक स्थिर दरों का उपयोग करता है। सटीक ट्रांसफ़र के लिए अपना बैंक जाँचें।'],
+['Convert', 'बदलें'],
+['Category', 'श्रेणी'],
+['Value', 'मान'],
+['Length', 'लंबाई'],
+['Weight', 'वज़न'],
+['Temperature', 'तापमान'],
+['Volume', 'आयतन'],
+['Speed', 'गति'],
+['Data', 'डेटा'],
+['Celsius', 'सेल्सियस'],
+['Fahrenheit', 'फ़ारेनहाइट'],
+['Kelvin', 'केल्विन'],
+['Date & time', 'तारीख और समय'],
+['From zone', 'से क्षेत्र'],
+['To zone', 'तक क्षेत्र'],
+['Start date', 'शुरुआती तारीख'],
+['End date', 'अंतिम तारीख'],
+['Uppercase', 'बड़े अक्षर'],
+['Lowercase', 'छोटे अक्षर'],
+['Digits', 'अंक'],
+['Symbols', 'चिह्न'],
+['Generate Password', 'पासवर्ड बनाएँ'],
+['Select at least one character set.', 'कम से कम एक अक्षर समूह चुनें।'],
+['Type text to hash...', 'हैश करने के लिए टेक्स्ट टाइप करें...'],
+['Generate Hashes', 'हैश बनाएँ'],
+['Simple checksum:', 'सरल चेकसम:'],
+['Hashes are computed locally in your browser — your text never leaves your device.', 'हैश आपके ब्राउज़र में स्थानीय रूप से बनते हैं — आपका टेक्स्ट कभी आपके डिवाइस से बाहर नहीं जाता।'],
+['Min', 'न्यूनतम'],
+['Max', 'अधिकतम'],
+['Count', 'संख्या'],
+[' Unique numbers', ' अनोखे नंबर'],
+['Range too small for ', 'के लिए रेंज बहुत छोटी है '],
+[' unique numbers.', ' अनोखे नंबर।'],
+['Flip Coin', 'सिक्का उछालें'],
+['HEADS!', 'चित!'],
+['TAILS!', 'पट!'],
+['  —  Heads: ', ' —  चित: '],
+[' • Tails: ', ' • पट: '],
+['Heads', 'चित'],
+['Tails', 'पट'],
+['Dice', 'पासा'],
+['Sides', 'फलक'],
+['Roll', 'फेंकें'],
+['Pick a color', 'रंग चुनें'],
+['Copy HEX', 'HEX कॉपी करें'],
+['HEX → RGB', 'HEX → RGB'],
+['HEX to RGB', 'HEX से RGB'],
+['Invalid HEX.', 'अमान्य HEX।'],
+['RGB to HEX', 'RGB से HEX'],
+['Generate Palette', 'पैलेट बनाएँ'],
+['Click any color to copy its HEX code.', 'किसी भी रंग पर क्लिक करके उसका HEX कोड कॉपी करें।'],
+['Color 1', 'रंग 1'],
+['Color 2', 'रंग 2'],
+['Angle', 'कोण'],
+['Copy CSS', 'CSS कॉपी करें'],
+['Sample Text', 'नमूना टेक्स्ट'],
+['Contrast ratio: ', 'कंट्रास्ट अनुपात: '],
+['WCAG AA (normal text): ', 'WCAG AA (सामान्य टेक्स्ट): '],
+['PASS', 'पास'],
+['FAIL', 'फ़ेल'],
+['Text color', 'टेक्स्ट रंग'],
+['Background', 'बैकग्राउंड'],
+['Paste HTML...', 'HTML पेस्ट करें...'],
+['Encode HTML', 'HTML एनकोड करें'],
+['Decode HTML', 'HTML डिकोड करें'],
+['Paste CSS...', 'CSS पेस्ट करें...'],
+['Minify CSS', 'CSS मिनिफ़ाई करें'],
+['Beautify CSS', 'CSS सुंदर बनाएँ'],
+['Paste JavaScript...', 'JavaScript पेस्ट करें...'],
+['Minify JS (basic)', 'JS मिनिफ़ाई करें (बेसिक)'],
+['Basic whitespace/comment minifier. For production builds use Terser or esbuild.', 'बेसिक व्हाइटस्पेस/कमेंट मिनिफ़ायर। प्रोडक्शन बिल्ड के लिए Terser या esbuild इस्तेमाल करें।'],
+['How many', 'कितने'],
+['Generate UUIDs', 'UUID बनाएँ'],
+['Copy All', 'सभी कॉपी करें'],
+['Unix timestamp → date', 'Unix टाइमस्टैम्प → तारीख'],
+['e.g. 1728566400', 'जैसे 1728566400'],
+['To Date', 'तारीख में बदलें'],
+['Invalid timestamp.', 'अमान्य टाइमस्टैम्प।'],
+['Local:', 'स्थानीय:'],
+['Date → timestamp', 'तारीख → टाइमस्टैम्प'],
+['To Timestamp', 'टाइमस्टैम्प में बदलें'],
+['Seconds:', 'सेकंड:'],
+['Milliseconds:', 'मिलीसेकंड:'],
+['Current Timestamp', 'वर्तमान टाइमस्टैम्प'],
+['Now (seconds):', 'अभी (सेकंड में):'],
+['Long URL', 'लंबा URL'],
+['Shorten Link', 'लिंक छोटा करें'],
+['Please paste a URL first.', 'कृपया पहले URL पेस्ट करें।'],
+['Shortening...', 'छोटा हो रहा है...'],
+['Could not reach the shortening service. Check your internet and try again.', 'छोटा करने वाली सेवा तक नहीं पहुँच सके। अपना इंटरनेट जाँचें और फिर से कोशिश करें।'],
+['Your short link:', 'आपका छोटा लिंक:'],
+['Copy Link', 'लिंक कॉपी करें'],
+['Note: uses the free da.gd / is.gd service over HTTPS.', 'नोट: मुफ़्त da.gd / is.gd सेवा HTTPS पर इस्तेमाल होती है।'],
+['Type your password...', 'अपना पासवर्ड टाइप करें...'],
+['Show', 'दिखाएँ'],
+['Hide', 'छिपाएँ'],
+['Password', 'पासवर्ड'],
+['How to improve', 'कैसे सुधारें'],
+['less than a second', 'एक सेकंड से भी कम'],
+[' seconds', ' सेकंड'],
+[' minutes', ' मिनट'],
+[' hours', ' घंटे'],
+['Weak', 'कमज़ोर'],
+['Fair', 'ठीक-ठाक'],
+['Good', 'अच्छा'],
+['Strong', 'मज़बूत'],
+['centuries', 'शताब्दियाँ'],
+[' — ', ' — '],
+['Estimated time to crack: ', 'क्रैक होने का अनुमानित समय: '],
+[' (10 billion guesses/sec).', ' (10 अरब अनुमान/सेकंड)।'],
+['Make it at least 12 characters long (16+ is better).', 'कम से कम 12 अक्षरों का बनाएँ (16+ बेहतर है)।'],
+['Add uppercase letters.', 'बड़े अक्षर जोड़ें।'],
+['Add lowercase letters.', 'छोटे अक्षर जोड़ें।'],
+['Add numbers.', 'अंक जोड़ें।'],
+['Add symbols like !@#$%.', '!@#$% जैसे चिह्न जोड़ें।'],
+['Avoid repeating the same character 3+ times.', 'एक ही अक्षर 3 या ज़्यादा बार दोहराने से बचें।'],
+['Avoid common patterns and dictionary words.', 'आम पैटर्न और डिक्शनरी शब्दों से बचें।'],
+['Great! This looks like a strong password. Use a unique one per site.', 'बहुत बढ़िया! यह मज़बूत पासवर्ड लगता है। हर साइट के लिए अलग पासवर्ड इस्तेमाल करें।'],
+['Checked 100% locally in your browser — your password is never sent anywhere.', '100% आपके ब्राउज़र में स्थानीय रूप से जाँचा गया — आपका पासवर्ड कभी कहीं नहीं भेजा जाता।'],
+['IP address or domain — e.g. 8.8.8.8', 'IP पता या डोमेन — जैसे 8.8.8.8'],
+['IP or domain', 'IP या डोमेन'],
+['IP address', 'IP पता'],
+['City', 'शहर'],
+['Region', 'क्षेत्र'],
+['Country', 'देश'],
+['ISP / Org', 'ISP / संगठन'],
+['Timezone', 'समय क्षेत्र'],
+['Latitude / Longitude', 'अक्षांश / देशांतर'],
+['Looking up…', 'खोजा जा रहा है…'],
+['Lookup failed: ', 'खोज विफल रही: '],
+['Could not reach the lookup service. Check your internet and try again.', 'खोज सेवा तक नहीं पहुँच सके। अपना इंटरनेट जाँचें और फिर से कोशिश करें।'],
+['Look Up', 'खोजें'],
+['Enter an IP address or domain first.', 'पहले IP पता या डोमेन डालें।'],
+['My IP', 'मेरा IP'],
+['Uses the free ipapi.co geolocation API. Locations are approximate (ISP level).', 'मुफ़्त ipapi.co जियोलोकेशन API इस्तेमाल होती है। स्थान अनुमानित होते हैं (ISP स्तर पर)।'],
+['Website URL', 'वेबसाइट URL'],
+['Strict-Transport-Security (HSTS)', 'Strict-Transport-Security (HSTS)'],
+['Forces browsers to use HTTPS only. Protects against protocol-downgrade attacks.', 'ब्राउज़र को सिर्फ़ HTTPS इस्तेमाल करने पर मजबूर करता है। प्रोटोकॉल डाउनग्रेड हमलों से बचाता है।'],
+['Content-Security-Policy (CSP)', 'Content-Security-Policy (CSP)'],
+['Controls which scripts, styles and resources may load. Key defense against XSS attacks.', 'नियंत्रित करता है कि कौन सी स्क्रिप्ट, स्टाइल और रिसोर्स लोड हो सकते हैं। XSS हमलों के ख़िलाफ़ मुख्य बचाव।'],
+['X-Frame-Options', 'X-Frame-Options'],
+['Prevents the page being embedded in iframes — stops clickjacking attacks.', 'पेज को iframe में एम्बेड होने से रोकता है — क्लिकजैकिंग हमलों को रोकता है।'],
+['X-Content-Type-Options', 'X-Content-Type-Options'],
+['Stops browsers "sniffing" file types — set to nosniff.', 'ब्राउज़र को फ़ाइल टाइप का अनुमान लगाने से रोकता है — nosniff पर सेट करें।'],
+['Referrer-Policy', 'Referrer-Policy'],
+['Controls how much referrer info is sent when users click away.', 'नियंत्रित करता है कि उपयोगकर्ता के कहीं और क्लिक करने पर कितनी रेफ़रर जानकारी भेजी जाए।'],
+['Permissions-Policy', 'Permissions-Policy'],
+['Restricts powerful browser features (camera, mic, geolocation).', 'शक्तिशाली ब्राउज़र सुविधाओं (कैमरा, माइक, जियोलोकेशन) पर पाबंदी लगाता है।'],
+['Pass: ', 'पास: '],
+['Fail: ', 'फ़ेल: '],
+['Score: ', 'स्कोर: '],
+[' security headers present.', ' सुरक्षा हेडर मौजूद हैं।'],
+['For a deeper automated scan, also try securityheaders.com.', 'गहरी ऑटोमेटेड जाँच के लिए securityheaders.com भी आज़माएँ।'],
+['Check Headers', 'हेडर जाँचें'],
+['Enter a website URL first.', 'पहले वेबसाइट URL डालें।'],
+['Fetching headers…', 'हेडर लाए जा रहे हैं…'],
+['No headers returned. The site may block this check — try securityheaders.com instead.', 'कोई हेडर वापस नहीं आया। साइट इस जाँच को ब्लॉक कर सकती है — इसके बजाय securityheaders.com आज़माएँ।'],
+['Could not reach the header service. Check your internet and try again.', 'हेडर सेवा तक नहीं पहुँच सके। अपना इंटरनेट जाँचें और फिर से कोशिश करें।'],
+['Header fetch uses the free hackertarget.com API. Explanations are educational — this is a defensive learning tool.', 'हेडर लाने के लिए मुफ़्त hackertarget.com API इस्तेमाल होती है। व्याख्याएँ शिक्षाप्रद हैं — यह एक रक्षात्मक सीखने का टूल है।'],
+['URL to analyze', 'विश्लेषण के लिए URL'],
+['Paste the suspicious URL here…', 'संदिग्ध URL यहाँ पेस्ट करें…'],
+['Check URL', 'URL जाँचें'],
+['That does not look like a valid URL.', 'यह मान्य URL नहीं लगता।'],
+['Uses HTTPS (encrypted connection).', 'HTTPS इस्तेमाल करता है (एन्क्रिप्टेड कनेक्शन)।'],
+['No HTTPS — data is sent unencrypted.', 'HTTPS नहीं है — डेटा बिना एन्क्रिप्शन के भेजा जाता है।'],
+['Host is a raw IP address instead of a domain name.', 'होस्ट डोमेन नाम के बजाय सीधा IP पता है।'],
+['Host is a domain name, not a raw IP.', 'होस्ट डोमेन नाम है, सीधा IP नहीं।'],
+['Many subdomains (', 'कई सबडोमेन ('],
+[' parts) — a common phishing trick.', ' भाग) — यह एक आम फ़िशिंग चाल है।'],
+['Subdomain depth looks normal.', 'सबडोमेन की गहराई सामान्य लगती है।'],
+['Uses a top-level domain often abused by scammers.', 'ऐसा टॉप-लेवल डोमेन इस्तेमाल करता है जिसका स्कैमर अक्सर दुरुपयोग करते हैं।'],
+['Top-level domain is not on the high-risk list.', 'टॉप-लेवल डोमेन ज़्यादा जोखिम वाली सूची में नहीं है।'],
+['Contains "@" — everything before it can be fake.', '@ शामिल है — इससे पहले का सब कुछ नकली हो सकता है।'],
+['No "@" trick in the URL.', 'URL में @ वाली कोई चाल नहीं है।'],
+['Brand-like words combined with hyphens (e.g. "paypal-secure-login").', 'हाइफ़न के साथ ब्रांड जैसे शब्द (जैसे “paypal-secure-login”)।'],
+['No brand-imitating hyphen pattern detected.', 'ब्रांड की नकल वाला कोई हाइफ़न पैटर्न नहीं मिला।'],
+['URL shortener hides the real destination.', 'URL शॉर्टनर असली मंज़िल छिपाता है।'],
+['Not a known URL shortener.', 'यह कोई जाना-पहचाना URL शॉर्टनर नहीं है।'],
+['Very long URL (', 'बहुत लंबा URL ('],
+[' chars) — can hide the true domain.', ' अक्षर) — असली डोमेन छिपा सकता है।'],
+['URL length looks normal.', 'URL की लंबाई सामान्य लगती है।'],
+['Contains non-Latin characters — possible homograph attack.', 'गैर-लैटिन अक्षर शामिल हैं — होमोग्राफ़ हमले की संभावना।'],
+['No suspicious non-Latin characters.', 'कोई संदिग्ध गैर-लैटिन अक्षर नहीं हैं।'],
+['Numbers mixed into a sensitive-looking domain.', 'संवेदनशील लगने वाले डोमेन में अंक मिले हुए हैं।'],
+['Looks Safe', 'सुरक्षित लगता है'],
+['Suspicious', 'संदिग्ध'],
+['Dangerous', 'खतरनाक'],
+['Warning: ', 'चेतावनी: '],
+[' risk)', ' जोखिम)'],
+[' risk', ' जोखिम'],
+['Type', 'प्रकार'],
+['Width', 'चौड़ाई'],
+['Height', 'ऊँचाई'],
+['https://example.com or any text', 'https://example.com या कोई भी टेक्स्ट'],
+['Disclaimer: this is a first-pass heuristic check only and cannot guarantee a site is legitimate. When in doubt, never enter passwords or payment details.', 'अस्वीकरण: यह सिर्फ़ पहली नज़र की अनुमानित जाँच है और यह गारंटी नहीं दे सकती कि कोई साइट असली है। शक हो तो कभी पासवर्ड या भुगतान विवरण न डालें।'],
+['Analysis runs 100% locally in your browser — the URL is never sent anywhere.', 'विश्लेषण 100% आपके ब्राउज़र में स्थानीय रूप से चलता है — URL कभी कहीं नहीं भेजा जाता।'],
+['Thanks! You rated this tool ', 'धन्यवाद! इस टूल को आपकी रेटिंग: '],
+['Your rating: ', 'आपकी रेटिंग: '],
+['Add to favorites', 'पसंदीदा में जोड़ें'],
+['Toggle dark mode', 'डार्क मोड बदलें'],
+];
+/* Single words that also appear inside composite result strings (so they
+   need fragment replacement, not just exact-node replacement). */
+var WIDGET_FRAG_WORDS = { 'Weak': 1, 'Fair': 1, 'Good': 1, 'Strong': 1,
+  'centuries': 1, 'Underweight': 1, 'Overweight': 1, 'Obese': 1,
+  'Suspicious': 1, 'Dangerous': 1, 'Heads': 1, 'Tails': 1 };
+
+/* ---- HI widget translation (tools.js output) ---- */
+(function () {
+  var EXACT = {};
+  WIDGET_HI.forEach(function (p) { if (p[0] !== p[1]) EXACT[p[0]] = p[1]; });
+  var PAIRS = WIDGET_HI.filter(function (p) { return p[0] !== p[1]; });
+  PAIRS.sort(function (a, b) { return b[0].length - a[0].length; });
+  function isFrag(en) {
+    if (WIDGET_FRAG_WORDS[en]) return true;
+    return /[^A-Za-z]/.test(en);
+  }
+  function translateString(v) {
+    if (EXACT[v] !== undefined) return EXACT[v];
+    var t = v, changed = false;
+    for (var i = 0; i < PAIRS.length; i++) {
+      var en = PAIRS[i][0];
+      if (!isFrag(en)) continue;
+      if (t.indexOf(en) !== -1) { t = t.split(en).join(PAIRS[i][1]); changed = true; }
+    }
+    return changed ? t : v;
+  }
+  function translateNode(node) {
+    var v = node.nodeValue;
+    var tr = v.trim();
+    if (tr && EXACT[tr] !== undefined) { node.nodeValue = v.replace(tr, EXACT[tr]); return; }
+    if (!v || v.indexOf(' ') === -1 && !EXACT[v]) {
+      if (EXACT[v] !== undefined) node.nodeValue = EXACT[v];
+      return;
+    }
+    /* Skip the QR-reader echo node (user data, not UI text). */
+    var par = node.parentNode;
+    if (par && par.className && par.className.indexOf('big') !== -1) {
+      var prev = par.previousElementSibling;
+      if (prev && (prev.textContent.indexOf('QR content') !== -1 || prev.textContent.indexOf('QR सामग्री') !== -1)) return;
+    }
+    /* Skip link text (URLs) and textarea default text (user-editable samples). */
+    if (par && par.tagName === 'A') return;
+    if (par && par.tagName === 'TEXTAREA') return;
+    /* Preserve select-option values so value-compared tools keep working. */
+    if (par && par.tagName === 'OPTION' && EXACT[v] !== undefined && !par.hasAttribute('value')) {
+      par.setAttribute('value', v);
+    }
+    var nv = translateString(v);
+    if (nv !== v) node.nodeValue = nv;
+  }
+  function translateAttrs(el) {
+    var ph = el.getAttribute && el.getAttribute('placeholder');
+    if (ph && EXACT[ph] !== undefined) el.setAttribute('placeholder', EXACT[ph]);
+    var ti = el.getAttribute && el.getAttribute('title');
+    if (ti && EXACT[ti] !== undefined) el.setAttribute('title', EXACT[ti]);
+    var al = el.getAttribute && el.getAttribute('aria-label');
+    if (al && EXACT[al] !== undefined) el.setAttribute('aria-label', EXACT[al]);
+  }
+  function translateTree(root) {
+    if (!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(translateNode);
+    var els = root.querySelectorAll ? root.querySelectorAll('input,textarea,select,button,a') : [];
+    for (var i = 0; i < els.length; i++) translateAttrs(els[i]);
+    translateAttrs(root);
+  }
+  function translateHeroRate() {
+    var rm = document.querySelector('.tool-hero .rate-msg');
+    if (!rm) return;
+    var walker = document.createTreeWalker(rm, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(function (tn) {
+      var nv = translateString(tn.nodeValue);
+      if (nv !== tn.nodeValue) tn.nodeValue = nv;
+    });
+  }
+  function translatePdfTextValue() {
+    var root = document.getElementById('tool-root');
+    if (!root || root.getAttribute('data-tool') !== 'pdf-to-text') return;
+    var ta = root.querySelector('textarea');
+    if (!ta) return;
+    var v = ta.value;
+    if (!v) return;
+    var nv = v.split('Extracting text...').join('पाठ निकाला जा रहा है...')
+      .split('Error: ').join('त्रुटि: ')
+      .split('--- Page ').join('--- पृष्ठ ');
+    if (nv !== v) ta.value = nv;
+  }
+  var busy = false;
+  function runAll() {
+    if (busy) return; busy = true;
+    try {
+      translateTree(document.getElementById('tool-root'));
+      translateHeroRate();
+      translatePdfTextValue();
+    } catch (e) {}
+    busy = false;
+  }
+  function initWidgetHi() {
+    runAll();
+    var root = document.getElementById('tool-root');
+    if (root && window.MutationObserver) {
+      var mo = new MutationObserver(function () { runAll(); });
+      mo.observe(root, { childList: true, subtree: true, characterData: true });
+    }
+    var rm = document.querySelector('.tool-hero .rate-msg');
+    if (rm && window.MutationObserver) {
+      var mo2 = new MutationObserver(function () { translateHeroRate(); });
+      mo2.observe(rm, { childList: true, subtree: true, characterData: true });
+    }
+    /* pdf-to-text writes system text into a textarea value (no DOM
+       mutation fires), so poll that one readonly output only. */
+    var rootEl = document.getElementById('tool-root');
+    if (rootEl && rootEl.getAttribute('data-tool') === 'pdf-to-text') {
+      setInterval(translatePdfTextValue, 800);
+    }
+  }
+  window.__initWidgetHi = initWidgetHi;
+})();
+
+  onReady(function () {
+    buildSwitcher();
+    var dark = document.getElementById('darkToggle');
+    if (dark) {
+      var setLabel = function () { dark.textContent = document.body.classList.contains('dark') ? HI.lightLabel : HI.darkLabel; };
+      dark.title = HI.darkTitle; dark.setAttribute('aria-label', HI.darkTitle);
+      setLabel();
+      dark.addEventListener('click', function () { setTimeout(setLabel, 0); });
+    }
+    var badge = document.getElementById('useBadge');
+    if (badge) badge.textContent = HI.useBadge.replace('{n}', lsGet('fpt_usage', 0));
+    var chips = document.querySelectorAll('#catChips .chip');
+    if (chips.length && chips[0].textContent === 'All') chips[0].textContent = HI.allCat;
+    document.querySelectorAll('.tool-actions .action-label').forEach(function (lab) {
+      var t = lab.textContent;
+      if (t === 'Favorite') lab.textContent = HI.favAction;
+      else if (t === 'Rate this tool') lab.textContent = HI.rateAction;
+      else if (t === 'Share') lab.textContent = HI.shareAction;
+    });
+    var star = document.querySelector('.tool-hero .fav-star');
+    if (star) { star.title = HI.favAction; star.setAttribute('aria-label', HI.favAction); }
+    document.querySelectorAll('.tool-hero .share-btn').forEach(function (a) {
+      var t = a.getAttribute('title') || a.getAttribute('aria-label') || '';
+      var m = /Share on (.+)$/.exec(t);
+      if (m) { var nt = HI.shareOn.replace('{name}', m[1]); a.title = nt; a.setAttribute('aria-label', nt); }
+    });
+    var rateMsg = document.querySelector('.tool-hero .rate-msg');
+    var rootEl = document.getElementById('tool-root');
+    if (rateMsg && rootEl) {
+      var ratings = lsGet('fpt_ratings', {});
+      var my = ratings[rootEl.getAttribute('data-tool')] || 0;
+      if (my) rateMsg.textContent = HI.rateYour.replace('{n}', my);
+    }
+    document.querySelectorAll('.fav-star').forEach(function (s) { s.title = HI.favAction; s.setAttribute('aria-label', HI.favAction); });
+    var wa = document.getElementById('wa-float-btn');
+    if (wa) { wa.title = HI.waChat; wa.setAttribute('aria-label', HI.waChat); }
+    var ban = document.getElementById('adCookieBanner');
+    if (ban) {
+      var sp = ban.querySelector('span');
+      if (sp) sp.textContent = 'हम विज़िट को समझने और अपनी साइट को बेहतर बनाने के लिए एनालिटिक्स कुकीज़ (Google Analytics) का उपयोग करते हैं। एनालिटिक्स कुकीज़ की अनुमति देने के लिए स्वीकार करें या अस्वीकार करें।';
+      var acc = document.getElementById('adCookieAccept'); if (acc) acc.textContent = 'स्वीकार करें';
+      var dec = document.getElementById('adCookieDecline'); if (dec) dec.textContent = 'अस्वीकार करें';
+    }
+    initCarouselHi();
+    if (window.__initWidgetHi) window.__initWidgetHi();
+  });
+})();
+</script>
+</body></html>

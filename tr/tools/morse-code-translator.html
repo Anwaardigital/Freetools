@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mors Kodu Çevirici ve Çözücü | Ücretsiz Gizlilik Araçları</title>
+<meta name="description" content="Metni Mors koduna çevirin ve Mors kodunu tekrar metne çözün — canlı ve ücretsiz; bip sesleri, flaş, alıştırma modu ve dokunma tuşu ile. Her şey tarayıcınızda çalışır.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mors Kodu Çevirici ve Çözücü | Ücretsiz Gizlilik Araçları">
+<meta property="og:description" content="Metni Mors koduna çevirin ve Mors kodunu tekrar metne çözün — canlı ve ücretsiz; bip sesleri, flaş, alıştırma modu ve dokunma tuşu ile. Her şey tarayıcınızda çalışır.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/morse-code-translator.html">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/morse-code-translator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/morse-code-translator.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.mc-sub{color:var(--muted);font-size:13px;margin:4px 0 0}
+.mc-counts{font-size:13px;color:var(--muted);margin:12px 0 0}
+.mc-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.mc-keypad{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.mc-keypad .btn{padding:10px 16px}
+.mc-slider-row{display:grid;grid-template-columns:220px 1fr 90px;gap:12px;align-items:center;margin:10px 0}
+.mc-slider-row label{font-weight:600;font-size:14px}
+.mc-slider-row output{font-size:14px;text-align:right}
+.mc-flash{width:100%;height:64px;background:#0f172a;border-radius:10px;margin:14px 0 4px;transition:background .05s}
+.mc-flash.on{background:#facc15;box-shadow:0 0 24px rgba(250,204,21,.8)}
+.mc-strip{display:flex;flex-wrap:wrap;align-items:center;gap:0;background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:12px;min-height:44px;margin-top:10px}
+.mc-bar{display:inline-block;height:18px;background:#2563eb;border-radius:3px;vertical-align:middle}
+.mc-bar.dot{width:9px}
+.mc-bar.dash{width:27px}
+.mc-gap{display:inline-block;width:12px}
+.mc-wgap{display:inline-block;width:26px}
+.mc-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.mc-chip{border:1px solid var(--border);background:#fff;border-radius:8px;padding:4px 10px;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,Consolas,monospace}
+.mc-chip:hover{border-color:var(--primary)}
+.mc-chip.playing{background:#2563eb;color:#fff;border-color:#2563eb}
+.mc-tapkey{width:100%;padding:22px;border-radius:12px;border:2px solid var(--primary);background:#eff6ff;color:var(--primary);font-size:18px;font-weight:800;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+.mc-tapkey:active{background:#dbeafe}
+.mc-table{width:100%;border-collapse:collapse;margin:12px 0}
+.mc-table th,.mc-table td{border:1px solid var(--border);padding:8px 10px;text-align:left;font-size:14px}
+.mc-table th{background:#f8fafc}
+.mc-table td code,.mc-ref td code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.mc-ref{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin:12px 0}
+.mc-ref div{border:1px solid var(--border);border-radius:8px;padding:8px;text-align:center;font-size:13px}
+.mc-ref b{display:block;font-size:15px}
+.mc-ref code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.mc-recent-item{border:1px solid var(--border);border-radius:10px;padding:12px;margin-top:10px}
+.mc-recent-item .mc-recent-text{font-weight:700}
+.mc-recent-item .mc-recent-morse{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--muted);word-break:break-all}
+.mc-section{margin:28px 0}
+.mc-section h3{margin:18px 0 6px;font-size:18px}
+@media(max-width:700px){.mc-slider-row{grid-template-columns:1fr;gap:2px}.mc-slider-row output{text-align:left}}
+body.dark .mc-strip{background:#0f172a}
+body.dark .mc-chip{background:#0f172a;color:#f1f5f9}
+body.dark .mc-table th{background:#0f172a}
+body.dark .mc-tapkey{background:#1e3a8a;color:#bfdbfe}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Mors Kodu Çevirici ve Çözücü",
+      "url": "https://freetools.anwaardigital.com/tr/tools/morse-code-translator.html",
+      "description": "Metni Mors koduna çevirin ve Mors kodunu tekrar metne çözün — canlı ve ücretsiz; bip sesleri, flaş, alıştırma modu ve dokunma tuşu ile. Her şey tarayıcınızda çalışır.",
+      "inLanguage": "tr",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Bu Mors kodu çevirici ücretsiz mi?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Dönüştürme, çözümleme, kopyalama, indirme ve oynatmanın tamamı kayıt olmadan ve sınırsız ücretsizdir." } },
+        { "@type": "Question", "name": "Metni Mors koduna nasıl dönüştürürüm?", "acceptedAnswer": { "@type": "Answer", "text": "Kelimelerinizi Metin kutusuna yazın; Mors kodu Mors kutusunda anında görünür. Sonucu Son dönüşümlere kaydetmek için Metni Mors'a Çevir düğmesine basın." } },
+        { "@type": "Question", "name": "Mors kodu nasıl çözülür?", "acceptedAnswer": { "@type": "Answer", "text": "Nokta ve çizgileri Mors kutusuna yapıştırın; metin Metin kutusunda görünür. Kelimeler arasında eğik çizgi (/) veya çift boşluk, harfler arasında tek boşluk kullanın." } },
+        { "@type": "Question", "name": "Mors kodundaki eğik çizgi ne anlama gelir?", "acceptedAnswer": { "@type": "Answer", "text": "Eğik çizgi kelimeler arasındaki boşluğu işaretler. Bir boşluk işaretidir, harf değildir." } },
+        { "@type": "Question", "name": "Mors kodunu duyabilir miyim?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Sinyali duymak için Bip seslerini çal düğmesine basın. Hız kaydırıcısı tempoyu dakikada 5 ila 30 kelime arasında ayarlar ve ton kaydırıcısı perdeyi 400 ila 900 Hz arasında ayarlar." } },
+        { "@type": "Question", "name": "Flaş seçeneği ne işe yarar?", "acceptedAnswer": { "@type": "Answer", "text": "Her nokta ve çizgiyle aynı anda bir kutuyu, bir sinyal lambası gibi aydınlatır. Sessiz odalara ve görsel öğrenenlere uygundur ve bip sesi yoksa bile çalışır." } },
+        { "@type": "Question", "name": "Hangi karakterler desteklenir?", "acceptedAnswer": { "@type": "Answer", "text": "A'dan Z'ye tüm İngilizce harfler, 0'dan 9'a rakamlar ve nokta, virgül, soru işareti, kesme işareti, ünlem işareti, eğik çizgi, parantezler, ve işareti, iki nokta üst üste, noktalı virgül, eşittir, artı, tire, alt çizgi, tırnak işareti, dolar işareti ve et işareti gibi yaygın noktalama işaretleri." } },
+        { "@type": "Question", "name": "Desteklenmeyen karakterlere ne olur?", "acceptedAnswer": { "@type": "Answer", "text": "Dönüştürme sırasında atlanırlar ve araç, yazarken de dahil olmak üzere kaç tanesinin atlandığını söyler. Bilinmeyen Mors grupları soru işareti olarak çözülür." } },
+        { "@type": "Question", "name": "Farnsworth boşluğu nedir?", "acceptedAnswer": { "@type": "Answer", "text": "Farnsworth boşluğu her harfi tam karakter hızında tutar ancak harfler ve kelimeler arasındaki boşlukları uzatır; bu da öğrenmeyi kolaylaştırır." } },
+        { "@type": "Question", "name": "Alıştırma modu nasıl çalışır?", "acceptedAnswer": { "@type": "Answer", "text": "Bir alıştırma kategorisi seçin veya en fazla 40 karakterlik özel bir kelime girin, çalın, bipleri dinleyin, duyduğunuzu yazın, ardından Cevabı kontrol et düğmesine basın. Puanınız alıştırma yaparken saklanır ve kaçırdığınız harfler Zayıf karakterler altında toplanır." } },
+        { "@type": "Question", "name": "Bip tonunu değiştirebilir miyim?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Ton kaydırıcısı bip perdesini oynatma, alıştırma ve WAV indirmeleri için 400 ila 900 Hz arasında ayarlar. Düşük ton daha yumuşak duyulur ve yüksek ton gürültülü bir odada daha iyi öne çıkar." } },
+        { "@type": "Question", "name": "Mors kodunda SOS nedir?", "acceptedAnswer": { "@type": "Answer", "text": "SOS üç nokta, üç çizgi ve üç noktadır; ... --- ... olarak yazılır. Harf boşluğu olmadan tek bir sürekli sinyal olarak gönderilen uluslararası tehlike sinyalidir." } },
+        { "@type": "Question", "name": "Çevirici ben yazarken dönüştürür mü?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Metin kutusuna yazmak Mors kutusunu doldurur ve Mors kutusuna nokta ve çizgi yazmak Metin kutusunu doldurur. Metni Mors'a Çevir ve Mors'u Metne Çevir düğmeleri çalışmaya devam eder ve birine basmak sonucu Son dönüşümlere ekler." } },
+        { "@type": "Question", "name": "Dokunma tuşu nokta ile çizgi arasında nasıl karar verir?", "acceptedAnswer": { "@type": "Answer", "text": "Tuş, seçilen karakter hızındaki zaman birimine göre ne kadar süre basılı tuttuğunuzu ölçer. İki zaman biriminden kısa bir basma nokta, iki birim veya daha uzun bir basma çizgi olur. Bir duraklama harfi, daha uzun bir duraklama kelimeyi bitirir." } },
+        { "@type": "Question", "name": "Paylaşım bağlantısı ne içerir?", "acceptedAnswer": { "@type": "Answer", "text": "Paylaşım bağlantısını kopyala, metninizin kare işaretinden sonra saklandığı bir adres oluşturur. Tarayıcılar adresin bu bölümünü web sitesine göndermez, ancak tam bağlantıyı alan herkes mesajı okuyabilir." } },
+        { "@type": "Question", "name": "Telefonum Mors sinyalini titreştirebilir mi?", "acceptedAnswer": { "@type": "Answer", "text": "Evet, cihaz ve tarayıcı titreşimi destekliyorsa. Sinyali titreşimle hissettir seçeneğini açıp Bip seslerini çal düğmesine basın; telefon nokta ve çizgilerle aynı anda titreşir. Titreşim desteklenmiyorsa bipler yine çalar ve flaş seçeneği sinyali yine gösterir." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menü" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Ana Sayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sık Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">İletişim</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Ana Sayfa</a> / Metin Araçları / Mors Kodu Çevirici</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true" viewBox="0 0 48 48"><g fill="#2563eb"><circle cx="6" cy="24" r="4"/><circle cx="16" cy="24" r="4"/><circle cx="26" cy="24" r="4"/><rect x="34" y="20" width="12" height="8" rx="2"/></g></svg> Mors Kodu Çevirici</h1><p>Kelimeleri nokta ve çizgilere dönüştürün, Mors kodunu tekrar metne çözün, sinyali dinleyin ve dokunma tuşuyla gönderme alıştırması yapın. Ücretsiz, sınırsız ve gizli — tamamen tarayıcınızda çalışır.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+
+<div class="tool-box" id="tool-root" data-tool="morse-code-translator">
+<div class="field"><label for="mc-text">Metin</label><textarea id="mc-text" rows="4" placeholder="Metninizi buraya yazın, örneğin: SOS veya Merhaba"></textarea></div>
+<div class="field"><label for="mc-morse">Mors kodu</label><textarea id="mc-morse" rows="4" placeholder="Mors kodu burada görünür. Nokta, çizgi, boşluk ve kelimeler arasında / kullanın."></textarea>
+<div class="mc-keypad">
+<button class="btn secondary" type="button" id="mc-key-dot" title="Nokta ekle">Nokta (.)</button>
+<button class="btn secondary" type="button" id="mc-key-dash" title="Çizgi ekle">Çizgi (-)</button>
+<button class="btn secondary" type="button" id="mc-key-space" title="Harf boşluğu">Boşluk</button>
+<button class="btn secondary" type="button" id="mc-key-word" title="Kelime boşluğu">Kelime boşluğu (/)</button>
+<button class="btn secondary" type="button" id="mc-key-del" title="Son karakteri sil">Sil</button>
+<button class="btn secondary" type="button" id="mc-key-clear" title="Mors kutusunu temizle">Temizle</button>
+</div>
+</div>
+<p class="mc-sub">Dönüşüm canlıdır: iki kutudan birine yazmak diğerini günceller. Aşağıdaki düğmeler sonucu Son dönüşümlere ekler.</p>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-to-morse">Metni Mors'a Çevir</button>
+<button class="btn" type="button" id="mc-to-text">Mors'u Metne Çevir</button>
+<button class="btn secondary" type="button" id="mc-copy-morse">Mors'u Kopyala</button>
+<button class="btn secondary" type="button" id="mc-copy-text">Metni Kopyala</button>
+<button class="btn secondary" type="button" id="mc-copy-both">İkisini Kopyala</button>
+<button class="btn secondary" type="button" id="mc-share">Sonucu Paylaş</button>
+<button class="btn secondary" type="button" id="mc-share-link">Paylaşım Bağlantısını Kopyala</button>
+<button class="btn secondary" type="button" id="mc-download">Mors'u İndir</button>
+<button class="btn secondary" type="button" id="mc-reset">Varsayılanlara Sıfırla</button>
+</div>
+<p class="mc-counts" id="mc-counts">Boşluksuz metin karakteri: 0. Kelime: 0. Mors sembolü: 0. Mors grubu: 0.</p>
+<p class="mc-status" id="mc-status" aria-live="polite"></p>
+
+<div class="mc-section">
+<h2>Son dönüşümler</h2>
+<p class="mc-sub">Bu sayfadaki en son sonuçlarınız, en yenisi önce. Buradaki hiçbir şey tarayıcınızdan çıkmaz.</p>
+<div id="mc-recent"><p class="mc-sub">Henüz dönüşüm yok. Metin veya Mors dönüştürün, burada görünecek.</p></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="mc-clear-recent">Son dönüşümleri temizle</button></div>
+</div>
+
+<div class="mc-section">
+<h2>Mors kodunu dinleyin</h2>
+<div class="mc-slider-row"><label for="mc-speed">Karakter hızı</label><input type="range" id="mc-speed" min="5" max="30" step="1" value="15"><output id="mc-speed-out">15 WPM</output></div>
+<div class="mc-slider-row"><label for="mc-spacing">Boşluk hızı (Farnsworth)</label><input type="range" id="mc-spacing" min="5" max="30" step="1" value="15"><output id="mc-spacing-out">15 WPM</output></div>
+<p class="mc-sub">Daha düşük boşluk hızı, harfler karakter hızında kalırken harfler ve kelimeler arasındaki boşlukları uzatır.</p>
+<div class="mc-slider-row"><label for="mc-tone">Bip tonu</label><input type="range" id="mc-tone" min="400" max="900" step="10" value="600"><output id="mc-tone-out">600 Hz</output></div>
+<p class="mc-sub">Düşük tonlar daha yumuşak duyulur. Yüksek tonlar gürültülü bir odada daha iyi duyulur.</p>
+<div class="mc-slider-row"><label for="mc-volume">Ses düzeyi</label><input type="range" id="mc-volume" min="0" max="100" step="5" value="50"><output id="mc-volume-out">50%</output></div>
+<p class="mc-sub">Ses düzeyi oynatma, alıştırma ve WAV indirme için geçerlidir.</p>
+<div class="checks">
+<label><input type="checkbox" id="mc-flash-chk"> Sinyali flaşla göster</label>
+<label><input type="checkbox" id="mc-repeat-chk"> Oynatmayı tekrarla</label>
+<label><input type="checkbox" id="mc-vibrate-chk"> Sinyali titreşimle hissettir</label>
+</div>
+<p class="mc-sub"><strong>Sinyali flaşla göster:</strong> aşağıdaki kutuyu her nokta ve çizgiyle aynı anda, bir sinyal lambası gibi aydınlatır. <strong>Oynatmayı tekrarla:</strong> Durdur'a basana kadar sinyali tekrar çalar. <strong>Sinyali titreşimle hissettir:</strong> desteklenen bir telefonu nokta ve çizgilerle aynı anda titreştirir.</p>
+<div class="mc-flash" id="mc-flash" aria-hidden="true"></div>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-play">Bip seslerini çal</button>
+<button class="btn secondary" type="button" id="mc-stop">Durdur</button>
+<button class="btn secondary" type="button" id="mc-wav">WAV indir</button>
+</div>
+<p class="mc-counts" id="mc-duration">Tahmini ses süresi: 0.00 saniye</p>
+<p class="mc-sub">Zaman çizelgesi: çubuklar ölçekli çizilir; uzun çubuklar çizgi, kısa çubuklar noktadır. Tek başına duymak için bir karakter seçin.</p>
+<div class="mc-strip" id="mc-strip"></div>
+<div class="mc-chips" id="mc-chips"></div>
+</div>
+
+<div class="mc-section">
+<h2>Dinleme alıştırması</h2>
+<p class="mc-sub">Bir kategori seçin veya kendi alıştırma metninizi girin. Öğeyi çalın, duyduğunuzu yazın, ardından Enter'a veya Cevabı kontrol et düğmesine basın. Alıştırma yaparken puanınız saklanır. Kaçırdığınız harf ve rakamlar aşağıda toplanır ve alıştırma onları çalıştırır.</p>
+<div class="row">
+<div class="field"><label for="mc-practice-cat">Alıştırma kategorisi</label><select id="mc-practice-cat"><option value="mixed">Karışık kelimeler</option><option value="numbers">Rakamlar ve çağrı işaretleri</option><option value="weak">Zayıf karakterler</option></select></div>
+<div class="field"><label for="mc-practice-custom">Özel alıştırma kelimesi veya cümlesi</label><input type="text" id="mc-practice-custom" maxlength="40" placeholder="En fazla 40 karakter"></div>
+</div>
+<p class="mc-sub">Harf, rakam, boşluk ve yaygın noktalama işaretleri kullanın; en fazla 40 karakter. Metin, oynatma başladıktan sonra temizlenir, böylece kulaktan çözersiniz.</p>
+<div class="btn-row">
+<button class="btn" type="button" id="mc-practice-play">Alıştırma kelimesi çal</button>
+<button class="btn secondary" type="button" id="mc-practice-replay">Tekrar çal</button>
+<button class="btn secondary" type="button" id="mc-practice-custom-btn">Özel alıştırmayı dinle</button>
+<button class="btn secondary" type="button" id="mc-practice-drill">Zayıf karakterleri çalıştır</button>
+<button class="btn secondary" type="button" id="mc-practice-reset">Puanı sıfırla</button>
+</div>
+<div class="field" style="margin-top:14px"><label for="mc-practice-heard">Ne duydunuz?</label><input type="text" id="mc-practice-heard" placeholder="Duyduğunuzu yazın"></div>
+<div class="btn-row"><button class="btn" type="button" id="mc-practice-check">Cevabı kontrol et</button></div>
+<p class="mc-counts" id="mc-practice-score">Puan: 0 soruda 0 doğru</p>
+<p class="mc-counts" id="mc-practice-weak">Zayıf karakterler: henüz yok. Alıştırmada kaçırdığınız karakterler burada görünecek.</p>
+<p class="mc-status" id="mc-practice-status" aria-live="polite"></p>
+</div>
+
+<div class="mc-section">
+<h2>Dokunma tuşuyla Mors gönderin</h2>
+<p class="mc-sub">Çizgi için tuşu basılı tutun, nokta için dokunun. Bir duraklama harfi, daha uzun bir duraklama kelimeyi bitirir. Zamanlama yukarıdaki karakter hızı kaydırıcısını izler ve çözülen metin gönderdikçe oluşur. Tuşa odaklanıp boşluk çubuğunu da kullanabilirsiniz.</p>
+<button class="mc-tapkey" type="button" id="mc-tapkey">Göndermek için basılı tutun</button>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="mc-tap-drill">Gönderme alıştırması başlat</button>
+<button class="btn secondary" type="button" id="mc-tap-check">Gönderimi kontrol et</button>
+<button class="btn secondary" type="button" id="mc-tap-use">Gönderilen Mors'u kullan</button>
+<button class="btn secondary" type="button" id="mc-tap-clear">Gönderimi temizle</button>
+</div>
+<p class="mc-counts" id="mc-tap-letter">Geçerli harf: henüz yok</p>
+<p class="mc-counts" id="mc-tap-sent">Gönderilen metin: henüz yok</p>
+<p class="mc-counts" id="mc-tap-target">Gönderme alıştırma hedefi: yok. Bir kelime alıştırması için alıştırma başlatın.</p>
+<p class="mc-status" id="mc-tap-status" aria-live="polite"></p>
+</div>
+
+<div class="mc-section">
+<h2>Mors referansı</h2>
+<p class="mc-sub">Nokta ve çizgi kalıplarıyla harfler, rakamlar ve noktalama işaretleri.</p>
+<div class="mc-ref" id="mc-ref-grid"></div>
+</div>
+</div>
+
+<div class="howto"><h2>Mors Kodu Çevirici nasıl kullanılır</h2><ol>
+<li><strong>Metin</strong> kutusuna kelimeler yazın. Harfler, rakamlar ve yaygın noktalama işaretleri desteklenir.</li>
+<li>Mors yazdıkça görünür; eğik çizgi kelimeler arasındaki boşluğu işaretler. Sonucu Son dönüşümlere eklemek için <strong>Metni Mors'a Çevir</strong> düğmesine basın.</li>
+<li>Mors kodunu <strong>Mors</strong> kutusuna yazın veya yapıştırın; metin yazdıkça görünür. Kutunun altındaki tuş takımı nokta, çizgi, boşluk ve kelime boşluğu ekler.</li>
+<li>Bir taraf için <strong>Mors'u Kopyala</strong> veya <strong>Metni Kopyala</strong>, metin ve Mors birlikte için <strong>İkisini Kopyala</strong> ya da çifti cihazınızın paylaşım seçenekleriyle göndermek için <strong>Sonucu Paylaş</strong> düğmesini kullanın. <strong>Mors'u İndir</strong>, kodu bir metin dosyası olarak kaydeder.</li>
+<li>Son dönüşümler, en son sonuçlarınızı sayfada tutar; her birinde metin ve Mors için kopyalama düğmeleri bulunur. Listeyi boşaltmak için <strong>Son dönüşümleri temizle</strong> düğmesine basın.</li>
+<li>Sinyali duymak için <strong>Bip seslerini çal</strong> düğmesine basın. Tempoyu değiştirmek için karakter hızı kaydırıcısını hareket ettirin, öğrenirken harfler arasındaki boşlukları uzatmak için boşluk hızını düşürün ve ton kaydırıcısını kulaklarınıza uyan bir perdeye ayarlayın. Tahmini ses süresi, Mors ve hız ayarlarıyla birlikte güncellenir.</li>
+<li>Bipleri seçilen tonda bir ses dosyası olarak kaydetmek için <strong>WAV indir</strong> düğmesine basın. WAV indirmeleri üç dakikalık sesle sınırlıdır; bu nedenle daha uzun sürerse mesajı kısaltın veya hızı artırın.</li>
+<li><strong>Dinleme alıştırması</strong> bölümünde Karışık kelimeler, Rakamlar ve çağrı işaretleri veya Zayıf karakterler seçeneklerinden birini seçin ya da en fazla 40 karakterlik özel bir kelime veya cümle girin. Öğeyi çalın, duyduğunuzu yazın, ardından puanınızı oluşturmak için Enter'a veya Cevabı kontrol et düğmesine basın. Kaçırdığınız harf ve rakamlar Zayıf karakterler altında toplanır; Puanı sıfırla, puanı ve zayıf listeyi temizler.</li>
+<li>Sinyal kutusunu her nokta ve çizgiyle aynı anda aydınlatmak için flaş seçeneğini açın, ardından işiniz bittiğinde <strong>Durdur</strong> düğmesine basın. Durdur, bipleri hemen susturur.</li>
+<li><strong>Paylaşım bağlantısını kopyala</strong>, metninizin kare işaretinden sonra yer aldığı bir adres oluşturur; bir arkadaşınıza göndermeye hazırdır. Tam bağlantıya sahip herkes mesajı okuyabilir.</li>
+<li>Çaların altındaki zaman çizelgesi sinyali ölçekli çizer. Tek başına duymak için bir karakter seçin veya oynatma sırasında çizelgeyi izleyin. Ses düzeyi, tekrar ve titreşim seçenekleri diğer çalar ayarlarıyla birlikte bulunur.</li>
+<li><strong>Dokunma tuşuyla Mors gönderin</strong> bölümünde çizgi için tuşu basılı tutun, nokta için dokunun. Bir gönderme alıştırması başlatın, hedef kelimeyi girin ve doğruluk puanı için Gönderimi kontrol et düğmesine basın.</li>
+<li>Metni, Mors'u, sonuçları, mesajları ve dokunma tuşu gönderimini temizlemek ve varsayılan hızları ve tonu geri yüklemek için <strong>Varsayılanlara sıfırla</strong> düğmesine basın.</li>
+</ol></div>
+
+<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75">
+<h2 style="margin-top:0">Mors Kodu Tam Rehberi</h2>
+
+<h3>Bu Mors çevirici ne yapar</h3>
+<p>Bu sayfa sıradan yazılı kelimeleri Mors koduna dönüştürür ve Mors kodunu tekrar kelimelere çevirir. Mors alfabesinde her harf, rakam ve yaygın noktalama işaretinin kendine ait kısa ve uzun sinyal kalıbı vardır — noktalar ve çizgiler. Telgraf operatörleri bu sinyalleri bir zamanlar teller boyunca elektrik darbeleri olarak gönderirdi; radyo operatörleri ise daha sonra bunları tonlar ve ışık parlamaları olarak gönderdi. Aynı kalıplar bugün hâlâ radyo amatörlerine, izcilere ve bulmaca meraklılarına öğretiliyor.</p>
+<p>Her iki yön de tek sayfada. Bir mesaj yazın, Mors kodu kelimeler arasında eğik çizgiyle görünür, böylece boşluklar net kalır. Başka bir yerden Mors yapıştırın; çözücü, kelimeler arasında eğik çizgi yerine geniş boşluk kullanan Mors'u da okur.</p>
+
+<h3>Mors zamanlaması nasıl çalışır</h3>
+<p>Mors tek bir zaman birimi üzerine kuruludur. Nokta bir birim, çizgi üç birim sürer; bir harf içindeki semboller arası boşluk bir birim, harfler arası boşluk üç birim, kelimeler arası boşluk yedi birimdir. Bu oranlar, kodu her hızda okunabilir kılar; çünkü dinleyici uzunlukları saate göre değil, birbirlerine göre değerlendirir.</p>
+<p>Boşluk kaydırıcısı Farnsworth zamanlaması uygular: harfler karakter hızını korurken harfler ve kelimeler arasındaki boşluklar uzar. Harfler birbirine karıştığında boşluk hızını karakter hızından düşük ayarlayın, tanıma iyileştikçe yükseltin.</p>
+<p>Ton kaydırıcısı bip sesinin perdesini 400 ile 900 Hz arasında ayarlar. Birçok operatör 600 Hz civarında karar kılar, ancak kulaklar farklıdır: düşük ton küçük hoparlörlerde daha yumuşak gelebilirken yüksek ton oda gürültüsünde daha kolay seçilir. Alıştırma bipleri ve WAV indirmeleri için aynı ton kullanılır; yani alıştığınız ses, kaydettiğiniz sestir.</p>
+<p>Oynatma denetimlerinin altındaki tahmini ses süresi, oynatma ve WAV indirmeleriyle aynı zaman çizelgesini kullanır. Mors kodunu, karakter hızını veya boşluk hızını değiştirmek tahmini günceller; bu, uzun bir mesajı çalmadan veya kaydetmeden önce değerlendirmenize yardımcı olur. WAV indirmeleri üç dakikalık sesle sınırlıdır; tahmin daha uzun çıkarsa mesajı kısaltın veya hızı artırın.</p>
+<p>Bu sayfadaki oynatma hızı, Mors için standart ölçü olan dakikadaki kelime sayısıyla ayarlanır. Hız, sonundaki boşluk dahil elli birim süren PARIS kelimesine dayanır. Dakikada 15 kelimede bir birim yaklaşık 80 milisaniye sürer; bu, öğrenenler için rahat bir hızdır. Deneyimli operatörler genellikle dakikada 20 ila 30 kelime hızında okur.</p>
+
+<h3>Kelime boşluğu ve eğik çizgi</h3>
+<p>Yazılı Mors'ta eğik çizgi kelimeleri ayırır; örneğin HELLO WORLD için .... . .-.. .-.. --- / .-- --- .-. .-.. -... Eğik çizgi kendisi bir harf değildir; yalnızca daha uzun yedi birimlik duraklamayı işaretler, böylece okuyucu bir kelimenin nerede bitip diğerinin nerede başladığını bilir. O olmadan uzun bir mesaj, okunması zor tek parça bir diziye dönüşür.</p>
+<p>Çözücü her iki biçimi de kabul eder. Eğik çizgili Mors yapıştırırsanız her eğik çizgi yeni bir kelime başlatır. Kelimeler arasında çift boşluklu Mors yapıştırırsanız bu daha geniş boşluklar da kelime sonu sayılır. Tek boşluklar bir kelime içindeki harfleri ayırır; bu, çoğu Mors yazımıyla aynıdır.</p>
+
+<h3>Çeviricinin desteklediği karakterler</h3>
+<p>İngiliz alfabesindeki yirmi altı harfin ve on rakamın tamamı, yaygın noktalama işaretleriyle birlikte desteklenir: nokta, virgül, soru işareti, kesme işareti, ünlem işareti, eğik çizgi, parantezler, ve işareti, iki nokta üst üste, noktalı virgül, eşittir işareti, artı, tire, alt çizgi, tırnak işareti, dolar işareti ve et işareti. Büyük ve küçük harf girişi aynı sonucu verir; çünkü Mors'ta harf büyüklüğü yoktur.</p>
+<p>Bu kümenin dışındaki karakterlerin, örneğin aksanlı harflerin veya diyez işareti gibi sembollerin bu tabloda standart bir Mors kalıbı yoktur. Dönüştürücü onları atlar ve kaç tanesinin atlandığını söyler; böylece eksik bir karakter asla sessizce kaybolmaz. Çözümleme sırasında tanınmayan bir nokta ve çizgi grubu metinde soru işareti olarak gösterilir.</p>
+
+<h3>Mors alfabesi ve rakam tablosu</h3>
+<p>Aşağıdaki tablo, çeviricinin kullandığı her harfi ve rakamı listeler. Her kalıp, dönüştürücünün ürettiği kalıpla aynıdır; böylece bir dönüşümü elle kontrol edebilir veya kümeyi sırayla öğrenebilirsiniz. Kısa kalıplar E ve T gibi sık kullanılan harflere aittir. Rakam kalıplarının hepsi beş sembol kullanır; bu, bir mesaj ikisini karıştırsa bile rakamları harflerden ayırt edilebilir kılar.</p>
+<h4>A'dan Z'ye harfler</h4>
+<table class="mc-table">
+<tr><th>Harf</th><th>Mors</th><th>Harf</th><th>Mors</th></tr>
+<tr><td>A</td><td><code>.-</code></td><td>N</td><td><code>-.</code></td></tr>
+<tr><td>B</td><td><code>-...</code></td><td>O</td><td><code>---</code></td></tr>
+<tr><td>C</td><td><code>-.-.</code></td><td>P</td><td><code>.--.</code></td></tr>
+<tr><td>D</td><td><code>-..</code></td><td>Q</td><td><code>--.-</code></td></tr>
+<tr><td>E</td><td><code>.</code></td><td>R</td><td><code>.-.</code></td></tr>
+<tr><td>F</td><td><code>..-.</code></td><td>S</td><td><code>...</code></td></tr>
+<tr><td>G</td><td><code>--.</code></td><td>T</td><td><code>-</code></td></tr>
+<tr><td>H</td><td><code>....</code></td><td>U</td><td><code>..-</code></td></tr>
+<tr><td>I</td><td><code>..</code></td><td>V</td><td><code>...-</code></td></tr>
+<tr><td>J</td><td><code>.---</code></td><td>W</td><td><code>.--</code></td></tr>
+<tr><td>K</td><td><code>-.-</code></td><td>X</td><td><code>-..-</code></td></tr>
+<tr><td>L</td><td><code>.-..</code></td><td>Y</td><td><code>-.--</code></td></tr>
+<tr><td>M</td><td><code>--</code></td><td>Z</td><td><code>--..</code></td></tr>
+</table>
+<h4>0'dan 9'a rakamlar</h4>
+<table class="mc-table">
+<tr><th>Rakam</th><th>Mors</th><th>Rakam</th><th>Mors</th></tr>
+<tr><td>0</td><td><code>-----</code></td><td>5</td><td><code>.....</code></td></tr>
+<tr><td>1</td><td><code>.----</code></td><td>6</td><td><code>-....</code></td></tr>
+<tr><td>2</td><td><code>..---</code></td><td>7</td><td><code>--...</code></td></tr>
+<tr><td>3</td><td><code>...--</code></td><td>8</td><td><code>---..</code></td></tr>
+<tr><td>4</td><td><code>....-</code></td><td>9</td><td><code>----.</code></td></tr>
+</table>
+<p>Rakam tablosunu sırayla okumak arkasındaki kalıbı gösterir. 1'den 5'e kadar noktalar çizgilerin yerini birer birer alır. 6'dan 9'a ve ardından 0'a kadar çizgiler aynı düzenli sırayla devralır. Bu düzenlilik, rakamları on ayrı bilgi olarak değil, bir aile olarak öğrenmeyi kolaylaştırır ve bir rakamı kısa bir harfle karıştırmanın çoğunlukla bir hafıza sorunu değil, bir boşluk sorunu olduğunu açıklar. Bir rakam her zaman beş sembol taşır; bu nedenle dört sembollü bir grup rakam olamaz.</p>
+
+<h3>Çözümlü örnekler</h3>
+<p>Bu tablodaki her örnek tabloyla karşılaştırılarak kontrol edildi. Bunlardan herhangi birini Metin kutusuna yazıp dönüştürerek aynı sonucu görün, ardından Mors'u geri çözerek gidiş-dönüşü doğrulayın. HELLO WORLD içindeki eğik çizgi kelime boşluğunu işaretler. Bu bir boşluktur, harf değildir ve çözücü de onu aynı şekilde ele alır.</p>
+<table class="mc-table">
+<tr><th>Metin</th><th>Mors</th></tr>
+<tr><td>SOS</td><td><code>... --- ...</code></td></tr>
+<tr><td>HELLO WORLD</td><td><code>.... . .-.. .-.. --- / .-- --- .-. .-.. -..</code></td></tr>
+<tr><td>CQ</td><td><code>-.-. --.-</code></td></tr>
+<tr><td>73</td><td><code>--... ...--</code></td></tr>
+<tr><td>PARIS</td><td><code>.--. .- .-. .. ...</code></td></tr>
+<tr><td>HI!</td><td><code>.... .. -.-.--</code></td></tr>
+<tr><td>2026</td><td><code>..--- ----- ..--- -....</code></td></tr>
+</table>
+
+<h3>Yaygın hızlarda zamanlama</h3>
+<p>Dakikadaki kelime cinsinden hız, bir birimin uzunluğunu belirler. Milisaniye cinsinden birim, 1200'ün hıza bölünmesiyle bulunur. Nokta bir birim, çizgi ve harf boşluğu üç birim, kelime boşluğu yedi birim sürer. Tablo bu uzunlukları beş yaygın hızda verir ve boşluk hızı karakter hızıyla eşleştiğinde bip çalarla aynı oranları kullanır.</p>
+<table class="mc-table">
+<tr><th>Hız</th><th>Nokta</th><th>Çizgi</th><th>Harf boşluğu</th><th>Kelime boşluğu</th></tr>
+<tr><td>5 WPM</td><td>240 ms</td><td>720 ms</td><td>720 ms</td><td>1680 ms</td></tr>
+<tr><td>10 WPM</td><td>120 ms</td><td>360 ms</td><td>360 ms</td><td>840 ms</td></tr>
+<tr><td>15 WPM</td><td>80 ms</td><td>240 ms</td><td>240 ms</td><td>560 ms</td></tr>
+<tr><td>20 WPM</td><td>60 ms</td><td>180 ms</td><td>180 ms</td><td>420 ms</td></tr>
+<tr><td>30 WPM</td><td>40 ms</td><td>120 ms</td><td>120 ms</td><td>280 ms</td></tr>
+</table>
+<p>Dakikada 5 kelimede tek bir nokta 240 milisaniye sürer; bu, yeni bir dinleyiciye her harfi adlandırma süresi verir. Dakikada 30 kelimede aynı nokta 40 milisaniye sürer ve tanıma, harfin bütün sesinden gelmek zorundadır. Farnsworth boşluğu bu iki gereksinimi ayırır: harf sesleri net kalsın diye karakter hızı canlı kalabilirken boşluk hızı araları uzatır. Bu sayfadaki süre tahmini aynı çizelgeyi izler; bu nedenle gördüğünüz sayı, duyduğunuz bipler ve indirdiğiniz WAV dosyasıyla eşleşir.</p>
+
+<h3>İşaretler: harf boşluğu olmadan gönderilen sinyaller</h3>
+<p>Radyo operatörleri ayrıca işaretler kullanır. Bir işaret, iki veya üç harfi aralarında harf boşluğu olmadan tek bir sinyale birleştirir. Yazıldığında kalıp, harf kalıplarının bitişik yazılmış hâlidir. SOS en bilinen örnektir. Üç ayrı harf olarak duraklamalarla değil, tek bir sürekli sinyal olarak gönderilir.</p>
+<table class="mc-table">
+<tr><th>İşaret</th><th>Harfler</th><th>Bitişik kalıp</th><th>Anlamı</th></tr>
+<tr><td>SOS</td><td>SOS</td><td><code>...---...</code></td><td>Tehlike sinyali</td></tr>
+<tr><td>AR</td><td>AR</td><td><code>.-.-.</code></td><td>Mesaj sonu</td></tr>
+<tr><td>SK</td><td>SK</td><td><code>...-.-</code></td><td>Bağlantı sonu</td></tr>
+<tr><td>BT</td><td>BT</td><td><code>-...-</code></td><td>Mesajın bölümleri arasında ara</td></tr>
+<tr><td>KN</td><td>KN</td><td><code>-.--.</code></td><td>Devam edin, yalnızca adı geçen istasyon</td></tr>
+<tr><td>AS</td><td>AS</td><td><code>.-...</code></td><td>Bekleyin</td></tr>
+</table>
+<p>Bu çevirici harfleri normal harf boşluklarıyla kodlar; bu nedenle AR yazmak, bitişik işaret kalıbı yerine iki harf kalıbını aralarında boşlukla üretir. Çözümleme sırasında bitişik bir kalıp tek bir grup olarak okunur. Bu grupların bazıları noktalama kalıplarıyla eşleşir, bazılarının harf tablosunda karşılığı yoktur ve soru işareti olarak çözülür. Bu sinyalleri elle yorumlamak için işaret tablosunu kullanın ve çözücünün okuyabilmesi için sıradan mesajlarda harf boşluklarını koruyun.</p>
+
+<h3>Bip çalarla Mors öğrenmek</h3>
+<p>Mors'u duymak onu öğrenmenin en hızlı yoludur; çünkü eğitimli operatörler nokta ve çizgileri saymak yerine bütün harf seslerini tanır. Yavaş bir hızla başlayın, tek kelimeler çalın ve her harfin kalıbı biterken harfi sesli söyleyin. Çaların altındaki referans tablosu, kaçırdığınız kalıpları kontrol etmenizi sağlar.</p>
+<p>Flaş seçeneği görsel öğrenenlere ve sessiz bir odada alıştırma yapanlara yardımcı olur. Kutu her nokta ve çizginin tam süresi boyunca aydınlanır; bu, sinyal lambalarının denizde nasıl kullanıldığını yansıtır. Flaş, bip sesi olmadığında da çalışır; böylece sinyal gözle izlenebilir. Günde birkaç dakika ses ve ışığı birleştirmek tanımayı hızla geliştirir.</p>
+
+<h3>Zaman çizelgesini okumak</h3>
+<p>Zaman çizelgesi Mors sinyalinizi ölçekli çizer: nokta bir birim, çizgi üç birim genişliğindedir; harf ve kelime aralarındaki boşluklar daha da geniştir. Her karakter, çizelgenin altında etiketli bir fiş olarak da görünür. Bir fiş seçmek o karakteri tek başına çalar; bu, iki harf birbirine benzediğinde yardımcı olur. Tam oynatma sırasında geçerli karakter aydınlanır; böylece gözleriniz ve kulaklarınız aynı ritmi izler. Çizelge, biplerle aynı hız ve boşluk ayarlarını kullanır; bu nedenle Farnsworth boşluğu harfler arasında daha uzun aralar olarak görünür.</p>
+
+<h3>Dokunma tuşuyla Mors göndermek</h3>
+<p>Dokunma tuşu basma süresini koda dönüştürür. Seçilen karakter hızında bir zaman birimi, 1200'ün dakikadaki kelime sayısına bölünmesidir; yani 15 WPM'de bir birim 80 milisaniyedir. İki birimden kısa bir basma nokta, iki birim veya daha uzun bir basma çizgi sayılır. Durakladığınızda harf yaklaşık üç birim sonra, kelime yaklaşık yedi birim sonra kapanır; bu, standart Mors zamanlamasıyla eşleşir. Gösterge, parmağınızın altında oluşan harfi ve şimdiye kadar gönderilen metni gösterir. Gönderme alıştırması bir hedef kelime seçer ve Gönderimi kontrol et, metninizi karakter karakter karşılaştırıp kaç tanesinin eşleştiğini bildirir. Düzenli ritim hızdan daha önemlidir: çizgilerinizi noktalarınızın yaklaşık üç katı uzunlukta tutmayı hedefleyin.</p>
+
+<h3>Sonuçları kopyalamak ve indirmek</h3>
+<p>Mors'u Kopyala, nokta ve çizgi metnini panonuza koyar; bir mesaja, bulmacaya veya belgeye yapıştırmaya hazırdır. Metni Kopyala, çözülen kelimeler için aynısını yapar. İkisini Kopyala, metni ve Mors'unu birlikte panoya koyar; Mors ikinci satırda yer alır; bu, notlar ve bulmaca cevapları için uygundur. Sonucu Paylaş, paylaşım sunan cihazlarda paylaşım seçeneklerini açar; paylaşımın olmadığı yerlerde çifti kopyalar. Düğmelerin altındaki sayım satırı boşluksuz metin karakterini, kelimeyi, Mors sembolünü ve Mors grubunu gösterir ve siz yazdıkça veya dönüştürdükçe güncellenir. Mors'u İndir, kodu baştaki ve sondaki boşluklar kırpılmış olarak morse-code.txt adlı düz bir metin dosyası olarak kaydeder; eğik çizgileri ve iç boşlukları gösterildiği gibi korur.</p>
+<p>İndirmeler cihazınızda oluşturulur; bu nedenle sayfa yüklendikten sonra dosya internet bağlantısı olmadan da görünür. Yazdığınız hiçbir şey hiçbir noktada bir sunucuya gönderilmez.</p>
+
+<h3>Son dönüşümler ve zayıf karakter alıştırmaları</h3>
+<p>Dönüşümler, Son dönüşümlere en yenisi önce eklenir; az önce yapılan dönüşümün tekrarı atlanır ve hem metin hem de Mors için kopyalama düğmeleri bulunur. Liste, sayfa açık kaldığı sürece en son sekiz sonucu tutar; bu, daha önceki bir mesajı yeniden yazmadan kullanmayı kolaylaştırır. Listeyi boşaltmak istediğinizde Son dönüşümleri temizle düğmesine basın. Listedeki hiçbir şey tarayıcınızdan çıkmaz.</p>
+<p>Alıştırma karışık kelimeler, rakamlar ve çağrı işaretleri, zayıf karakterler veya kendiniz girdiğiniz en fazla 40 karakterlik özel bir kelime ya da kısa cümle kullanabilir. Alıştırma, kaçırdığınız harf ve rakamları izler. Bunlar sayılarıyla birlikte Zayıf karakterler altında görünür ve Zayıf karakterleri çalıştır, onlardan oluşan kısa gruplar çalar. İki veya üç zayıf karakter üzerine kısa odaklı alıştırmalar bu karakterlere fazladan pratik sağlar. Henüz zayıf karakter listelenmediğinde alıştırma rastgele bir alıştırma kelimesine döner. Puanı sıfırla, yeni bir başlangıç istediğinizde puanı ve zayıf listeyi temizler.</p>
+
+<h3>Yaygın kullanımlar</h3>
+<ul>
+<li><strong>Öğrenme ve alıştırma:</strong> referans tablosunu izlerken harfleri ve kelimeleri rahat bir hızda dinleyin.</li>
+<li><strong>Bulmacalar ve oyunlar:</strong> ipuçlarını, hazine avı mesajlarını ve arkadaşlarınız için gizli notları kodlayın.</li>
+<li><strong>Radyo hobisi:</strong> çağrı işaretlerini ve standart kısaltmaları yayına göndermeden önce kontrol edin.</li>
+<li><strong>Öğretim:</strong> öğrencilere ilk telgraf ve radyo mesajlarının nasıl gönderilip alındığını gösterin.</li>
+<li><strong>Erişilebilirlik alıştırması:</strong> sesin uygun olmadığı yerlerde flaş sinyalini kullanın.</li>
+</ul>
+
+<h3>Yaygın hatalar</h3>
+<ul>
+<li><strong>Eksik harf boşlukları:</strong> Mors harfler arasında boşluk gerektirir. Kalıpları bitişik yazmak anlamı tamamen değiştirir.</li>
+<li><strong>Benzer kalıpları karıştırmak:</strong> S üç nokta, H dört noktadır. Yavaş oynatma farkı duymayı kolaylaştırır.</li>
+<li><strong>Harf büyüklüğü beklemek:</strong> çözülen metin büyük harfle döner; çünkü Mors harf büyüklüğü bilgisi taşımaz.</li>
+<li><strong>Desteklenmeyen semboller yazmak:</strong> Mors kalıbı olmayan karakterler atlanır ve araç kaç tanesinin atıldığını bildirir.</li>
+</ul>
+
+<h3>Bu çeviricinin sınırları</h3>
+<p>Çevirici uluslararası Mors alfabesini kullanır. Bazı dillerin kendi kalıplarına sahip ek harfleri vardır ve bunlar burada yer almaz. Radyo operatörlerinin kullandığı özel bitişik sinyaller olan işaretler, tabloda ayrı girişler değildir. Kodlayıcı harfleri normal boşluklarla yazar ve çözücüye gönderilen bitişik bir işaret kalıbı bir noktalama kalıbıyla eşleşebilir veya soru işareti olarak çözülebilir; bu nedenle işaretleri bu sayfadaki işaret tablosuyla yorumlayın.</p>
+<p>Oynatma, cihazınızın hoparlörlerini veya kulaklıklarını ve tarayıcı ses sistemini kullanır. Çok uzun mesajların yavaş hızlarda çalınması biraz sürer; bipleri hemen susturmak için istediğiniz zaman Durdur'a basın. Flaş kutusu basit bir görsel yardımcıdır ve gerçek bir lamba veya el fenerini kontrol etmez.</p>
+
+<h3>Gizlilik</h3>
+<p>Dönüşüm, oynatma ve indirmelerin tamamı tarayıcınızda yerel olarak çalışır. Metniniz ve Mors kodunuz asla yüklenmez ve Sonucu Paylaş veya bir paylaşım bağlantısıyla kendiniz paylaşmadıkça hiçbir şey paylaşılmaz. Son dönüşümler, özel alıştırma metni ve zayıf karakterler yalnızca bu sayfa açıkken saklanır. Varsayılanlara sıfırla, sayfa durumunu temizler ve varsayılan hızları ve tonu geri yükler. Sayfa, hesap olmadan telefonlarda, tabletlerde ve masaüstü bilgisayarlarda çalışır.</p>
+
+<h3>Mors kodunun kısa tarihi</h3>
+<p>Mors kodu, 1830'lar ve 1840'larda Samuel Morse ve Alfred Vail'in elektrikli telgraf çalışmalarından doğdu. İlk telgraf hatları yalnızca akım darbeleri gönderebiliyordu; bu nedenle harflerin, bir operatörün duyup yazabileceği kısa ve uzun darbe kalıplarına dönüşmesi gerekiyordu. Kod demiryolu hatları ve denizaltı kabloları boyunca yayıldı, ardından radyoya geçti ve bir yüzyıldan uzun süre gemiler ve amatörler için çalışan bir dil olarak kaldı.</p>
+<p>Kalıplar İngilizce harf sıklığına göre tasarlandı. Yaygın harfler kısa kodlar aldı; E tek nokta, T tek çizgi olurken Q gibi nadir harfler daha uzun kalıplar aldı. Bu tutumluluk, her darbenin zaman ve para maliyeti olduğu dönemlerde mesajları hızlı tuttu.</p>
+
+<h3>SOS ve diğer ünlü sinyaller</h3>
+<p>Üç nokta, üç çizgi ve üç noktadan oluşan SOS, yirminci yüzyılın başlarında uluslararası tehlike sinyali oldu. Kalıp basit, kolay tanınır ve sıradan trafikle karıştırılması zor olduğu için seçildi. Harf boşluğu olmadan tek bir sürekli sinyal olarak gönderilir; bu, gürültü ve zayıf alımda bile öne çıkmasını sağlar.</p>
+<p>Diğer tanınmış sinyaller arasında herhangi bir istasyona genel çağrı olan CQ ve radyo operatörlerinin hâlâ kullandığı kısa kısaltmalar yer alır. Birçoğu Q harfiyle biter veya zaman kazanmak için rakam kodları kullanır. Bu kalıpları bip çalarla alıştırmak, gerçek operatörlerin dayandığı dinleme becerisini geliştirir.</p>
+
+<h3>Mors'u kulaktan okumak</h3>
+<p>Usta operatörler nokta ve çizgileri saymaz. Her harfi, bir okuyucunun tek tek harfler yerine bütün kelimeleri görmesi gibi, tek bir ses biçimi olarak duyarlar. Öğrenme, karakter hızı oldukça canlı kalırken harfler arasındaki boşluklar daha uzun başladığında en iyi sonucu verir; böylece her ses biçimi, bir sonraki gelmeden önce netleşir. Bu yönteme genellikle Farnsworth zamanlaması denir.</p>
+<p>Bu sayfada hız kaydırıcısını harflerin belirgin hissedildiği bir hıza ayarlayın, kısa kelimeler çalın ve metni kontrol etmeden önce duyduğunuzu yazın. Her oturumda hızı biraz artırın. Günde beş odaklı dakika, genellikle haftada bir uzun oturumdan daha etkilidir; çünkü tanıma tekrarla gelişen bir alışkanlıktır.</p>
+
+<h3>Bulmacalarda ve oyunlarda Mors</h3>
+<p>Mors, gizemli görünürken çözmesi adil kaldığı için kaçış odalarında, hazine avlarında ve bulmaca avlarında sıkça görülür. Nokta ve çizgilerle yazılmış bir ipucu, çözenleri yavaşlayıp dikkatle çözmeye zorlar ve eğik çizgiyle ayrılan kelime boşlukları daha uzun mesajları okunabilir tutar. Arkadaşlarınız için kısa bir cümleyi kodlamak bu çeviriciyle birkaç saniye sürer.</p>
+<p>Bulmaca tasarımı için mesajları kısa tutun ve nadir noktalama işaretlerinden kaçının. Harfler ve rakamlar temiz çözülürken uzun sembol dizileri çözenleri yorar. İpucunuzu bu araçla geri çözerek test etmek, boşluk hatalarını başkası görmeden yakalar.</p>
+
+<h3>Mors'u elle yazmak</h3>
+<p>El yazısı Mors, güzel noktalardan çok net boşluk gerektirir. Her harf kalıbını yazın, net bir boşluk bırakın ve kelimeler arasında eğik çizgi kullanın. Birçok yeni başlayan harfleri kalıplar birleşene kadar sıkıştırır; bu da anlamı değiştirir. Kendi yazınızı çözücüyle geri okumak hızlı bir doğruluk kontrolüdür.</p>
+<p>Noktalar küçük dolu daireler veya kısa işaretler, çizgiler ise en az iki kat uzunlukta net yatay çizgiler olarak yazılabilir. Tutarlılık tarzdan daha önemlidir. Yazılı Mors'ta nokta ve tire karakterleri nokta ve çizgi işlevi görür; bu, çeviricinin ürettiği ve kabul ettiği biçimdir.</p>
+
+<h3>Mors ve erişilebilirlik</h3>
+<p>Mors, uzun zamandır sıradan klavye veya konuşma kullanamayan insanlara hizmet eder. Anahtar tabanlı Mors girişi, kullanıcının bir veya iki anahtarla harf göndermesini sağlar ve bu sayfadaki flaş oynatma, bip seslerini duyamayan insanlar için sinyal lambası iletişimini yansıtır. Basit zamanlama yapısı, Mors'u birçok giriş ve çıkış yöntemine uyarlanabilir kılar.</p>
+<p>Referans tablosu, dinlerken kalıpları görmeyi tercih eden öğrenenleri destekler. Flaş, bip sesleri ve yazılı kalıpları birleştirmek aynı beceriye giden üç yol sunar ve öğrenenler kendileri için en iyi işleyen yola yaslanabilir.</p>
+
+<h3>Alıştırma oturumu düzenlemek</h3>
+<p>İyi bir alıştırma oturumunun, beş harfi sesle tanımak gibi net bir hedefi vardır. Bu harfleri kısa kelimeler olarak yazın, rahat bir hızda çalın ve kontrol etmeden önce duyduğunuzu yazın. Referans tablosu hızlı doğrulama için görünür kalır ve flaş seçeneği, sesler kendi başına durana kadar biplerle birlikte çalışabilir.</p>
+<p>Oturumları kısa ve sık tutun. Tam dikkatle on dakika dinlemek, tanımayı bir saatlik dalgın oynatmadan daha hızlı geliştirir. Her oturumu bilinmeyen bir kelimeyi çözerek bitirin; çünkü yeni materyaldeki başarı, becerinin ezberlenmiş örneklerin ötesine geçtiğini kanıtlar.</p>
+
+<h3>Yaygın kısaltmalar</h3>
+<p>Radyo operatörleri zaman kazanmak için kısa kısaltmalar kullanır. CQ herhangi bir istasyonu çağırır, DE 'den' anlamına gelir ve K yanıt davet eder. En iyi dilekler anlamına gelen 73 gibi rakam kodları, rakamların net beş sembollü kalıpları olduğu için iyi aktarılır. Bunlardan bir avuç öğrenmek, gerçek Mors trafiğini takip etmeyi çok kolaylaştırır.</p>
+<p>Bu çevirici kısaltmaları harf harf dönüştürür; bu, tam olarak gönderildikleri biçimdir. Kalıplarını duymak için CQ veya 73 yazın, ardından daha uzun mesajların içinde onları tanımaya çalışın. Gerisini bağlam halleder: CQ DE ile izlenen bir çağrı işareti, deneyimli kulakların hemen yakaladığı standart bir açılıştır.</p>
+
+<h3>Acil durumlarda Mors</h3>
+<p>Mors, neredeyse her sinyal aracıyla çalıştığı için tanınmış bir tehlike yöntemi olarak kalır: bir radyo tonu, bir el feneri, bir düdük veya boruya vurma. SOS kalıbı stres altında gönderilecek kadar kısa ve gürültü içinde tanınacak kadar belirgindir. Kalıbı sesle ve flaşla bilmek, gerçek değeri olan küçük bir beceridir.</p>
+<p>Bu sayfadaki flaş alıştırması, el feneri sinyalini yansıtır. Üç kısa flaş, üç uzun flaş ve üç kısa flaş, gruplar arasında duraklamalarla tekrarlanır. Ritmi görsel olarak alıştırmak, ses olmadan sinyal vermesi gerekebilecek herkese yardımcı olur ve bip çalar aynı ritmi kulaktan öğretir.</p>
+
+<h3>Telgraf tuşlarından klavyelere</h3>
+<p>İlk operatörler Mors'u bir el tuşuyla, nokta ve çizgileri hassas zamanlamayla vurarak gönderirdi. Beceri ritimde belli olurdu ve deneyimli dinleyiciler bir operatörü gönderme tarzından tanıyabilirdi. Modern gönderim elektronik anahtarlayıcılar ve klavyeler kullanır, ancak zamanlama oranları bu çeviricinin çaldığı oranlarla aynıdır.</p>
+<p>Bu sayfaya metin yazıp geri çalındığını duymak, yazma ve dinleme arasındaki döngüyü kapatır. Bir mesajı yazıp bakmadan dinleyen ve ardından geri çözen öğrenenler, telgraf operatörlerinin kullandığı döngünün aynısını alışıyor; referans tablosu ise sabırlı bir eğitmenin yerini tutar.</p>
+
+<h3>Çağrı işaretleriyle alıştırma</h3>
+<p>Amatör radyo çağrı işaretleri harf ve rakamları karıştırır; bu da onları ideal alıştırma malzemesi yapar. G4XYZ gibi bir çağrı işareti, tek bir kısa grup içinde harfleri, bir rakamı ve ritim değişikliklerini çalıştırır. Birkaç çağrı işareti yazın, sabit bir hızda çalın ve duyduğunuzu yazın. Bu karışım, zayıf karakterleri sade kelimelerden daha hızlı ortaya çıkarır.</p>
+<p>Rakamlar özel dikkat gerektirir; çünkü her rakam beş sembol kullanır. 6 ile B'yi karıştırmak başlarda yaygındır; çünkü 6, B kalıbına bir nokta ekler ve 9 ile 0 sondaki tek bir sembolle ayrılır. Rakam alıştırması için oynatmayı yavaşlatıp ardından normal hıza dönmek, hayal kırıklığı olmadan güvenilir tanıma geliştirir.</p>
+
+<h3>Alıştırma günlüğü tutmak</h3>
+<p>Basit bir günlük, alıştırmayı ilerlemeye dönüştürür. Tarihi, hızı ve doğru çözdüğünüz kelimeleri veya çağrı işaretlerini not edin. Bir oturumun Mors'unu indirmek, daha sonra daha yüksek hızda yeniden ziyaret edeceğiniz materyal verir. Haftalar içinde günlük, hızın arttığını ve hataların azaldığını gösterir; bu da motivasyonu dengede tutar.</p>
+<p>Hataları kelimeye göre değil, kalıba göre gözden geçirin. S ve H sürekli karışıyorsa, fazladan nokta belirginleşene kadar bu iki harfi birbirine karşı çalıştırın. Hedefli alıştırmalar zayıf noktaları genel alıştırmadan daha hızlı düzeltir ve referans tablosu doğru kalıpları görünür tutar. Bu sayfadaki zayıf karakter listesi, siz alıştırma yaparken bu takibi sizin için yapar.</p>
+
+<h3>Radyonun ötesinde Mors</h3>
+<p>Mors kalıpları takılarda, dövmelerde ve tasarımda bir kelimeyi veya tarihi sessizce taşımanın bir yolu olarak görünür. Burada bir adı veya kısa bir cümleyi dönüştürmek, bir tasarımcıya veya oymacıya verilecek tam kalıbı verir. Kalıbı geri çözerek kontrol etmek, kalıcı bir hatanın utancını önler.</p>
+<p>Kod ayrıca film, müzik ve oyunlarda dikkatli izleyiciler için gizli bir katman olarak görünür. SOS veya bir çağrı işaretinin ritmi gibi birkaç yaygın kalıbı tanımak, bu anlara keyif katar. Bunun gibi bir çevirici, bu tür ayrıntıları oluşturmayı ve kontrol etmeyi kolaylaştırır.</p>
+
+<h3>Çalışmanızı kontrol etmek</h3>
+<p>Her dönüşüm hızlı bir ters kontrolü hak eder. Bir mesajı kodladıktan sonra sonucu geri çözün ve özgün kelimelerle karşılaştırın. Gidiş-dönüş, düşen karakterleri ve boşluk hatalarını bir anda yakalar; çünkü herhangi bir hata değişmiş bir kelime olarak görünür. Araç, kodlama sırasında atlanan karakterleri bildirir; bu nedenle uyarısız temiz bir gidiş-dönüş, Mors'un sadık olduğu anlamına gelir.</p>
+<p>Göndermeyi veya yayımlamayı planladığınız mesajlar için bipleri bir kez baştan sona dinleyin. Dinlemek, nokta olması gereken yere çizgi yazılması gibi gözün atladığı ritim sorunlarını ortaya çıkarır. Kodlama, çözümleme ve dinlemeden sağ çıkan bir mesaj paylaşmaya hazırdır.</p>
+
+<h3>Öğrenmeyi hızlandıran bir alışkanlık</h3>
+<p>Çözdüğünüz her kelimeyi metinle karşılaştırmadan önce yazın. Bir cevaba kâğıt üzerinde bağlanmak, hangi harflerin sizi hâlâ karıştırdığını tam olarak ortaya çıkarır; sessiz kontrol ise hataların fark edilmeden geçmesine izin verir. Referans tablosu o zaman bir koltuk değneği değil, bir işaret anahtarı olur ve ilerleme her hafta daha az düzeltme olarak görünür. Bunun gibi küçük dürüst kontroller, gerçek dinleme becerisini uzun pasif oynatma oturumlarından daha hızlı geliştirir.</p>
+</div>
+
+<div class="faq"><h2>Sık Sorulan Sorular</h2>
+<details><summary>Bu Mors kodu çevirici ücretsiz mi?</summary><p>Evet. Dönüştürme, çözümleme, kopyalama, indirme ve oynatmanın tamamı kayıt olmadan ücretsizdir.</p></details>
+<details><summary>Metni Mors koduna nasıl dönüştürürüm?</summary><p>Kelimelerinizi Metin kutusuna yazın ve Metni Mors'a Çevir düğmesine basın. Noktalar ve çizgiler Mors kutusunda görünür.</p></details>
+<details><summary>Mors kodu nasıl çözülür?</summary><p>Nokta ve çizgileri Mors kutusuna yapıştırın ve Mors'u Metne Çevir düğmesine basın. Kelimeler arasında eğik çizgi veya çift boşluk kullanın.</p></details>
+<details><summary>Mors kodundaki eğik çizgi ne anlama gelir?</summary><p>Eğik çizgi kelimeler arasındaki boşluğu işaretler. Bir boşluk işaretidir, harf değildir.</p></details>
+<details><summary>Mors kodunu duyabilir miyim?</summary><p>Evet. Sinyali duymak için Bip seslerini çal düğmesine basın. Hız kaydırıcısı tempoyu dakikada 5 ila 30 kelime arasında ayarlar.</p></details>
+<details><summary>Flaş seçeneği ne işe yarar?</summary><p>Her nokta ve çizgiyle aynı anda bir kutuyu, bir sinyal lambası gibi aydınlatır. Sessiz odalara ve görsel öğrenenlere uygundur ve bip sesi yoksa bile çalışır.</p></details>
+<details><summary>Hangi karakterler desteklenir?</summary><p>Tüm İngilizce harfler, rakamlar ve nokta, virgül, soru işareti ve parantez gibi yaygın noktalama işaretleri.</p></details>
+<details><summary>Desteklenmeyen karakterlere ne olur?</summary><p>Dönüştürme sırasında atlanırlar ve araç, yazarken de dahil olmak üzere kaç tanesinin atlandığını söyler. Bilinmeyen Mors grupları soru işareti olarak çözülür.</p></details>
+<details><summary>Farnsworth boşluğu nedir?</summary><p>Farnsworth boşluğu her harfi tam karakter hızında tutar ancak harfler ve kelimeler arasındaki boşlukları uzatır; bu da öğrenmeyi kolaylaştırır.</p></details>
+<details><summary>Alıştırma modu nasıl çalışır?</summary><p>Bir alıştırma kategorisi seçin veya en fazla 40 karakterlik özel bir kelime ya da kısa cümle girin, çalın, bipleri dinleyin, duyduğunuzu yazın, ardından Enter'a veya Cevabı kontrol et düğmesine basın. Araç, alıştırma yaparken puanınızı tutar ve Puanı sıfırla bunu temizler.</p></details>
+<details><summary>Bip tonunu değiştirebilir miyim?</summary><p>Evet. Ton kaydırıcısı bip perdesini oynatma, alıştırma ve WAV indirmeleri için 400 ila 900 Hz arasında ayarlar. Düşük ton daha yumuşak duyulur ve yüksek ton gürültülü bir odada daha iyi öne çıkar. WAV indirmeleri üç dakikalık sesle sınırlıdır; bu nedenle indirmeden önce uzun mesajları kısaltın veya hızı artırın.</p></details>
+<details><summary>Mors kodunda SOS nedir?</summary><p>SOS üç nokta, üç çizgi ve üç noktadır; ... --- ... olarak yazılır. Tehlike sinyali harf boşluğu olmadan tek bir sürekli sinyal olarak gönderilir. Bu çevirici SOS'u aralarında normal boşluklar olan üç harf grubu olarak çalar.</p></details>
+<details><summary>Çevirici ben yazarken dönüştürür mü?</summary><p>Evet. Metin kutusuna yazmak Mors kutusunu doldurur ve Mors kutusuna nokta ve çizgi yazmak Metin kutusunu doldurur. Metni Mors'a Çevir ve Mors'u Metne Çevir düğmeleri çalışmaya devam eder ve birine basmak sonucu Son dönüşümlere ekler.</p></details>
+<details><summary>Dokunma tuşu nokta ile çizgi arasında nasıl karar verir?</summary><p>Tuş, seçilen karakter hızındaki zaman birimine göre ne kadar süre basılı tuttuğunuzu ölçer. İki zaman biriminden kısa bir basma nokta, iki birim veya daha uzun bir basma çizgi olur. Bir duraklama harfi, daha uzun bir duraklama kelimeyi bitirir; böylece çözülen metin siz gönderirken oluşur. Gönderme alıştırması metninizi bir hedef kelimeyle karşılaştırır ve bir doğruluk puanı bildirir.</p></details>
+<details><summary>Paylaşım bağlantısı ne içerir?</summary><p>Paylaşım bağlantısını kopyala, metninizin kare işaretinden sonra saklandığı bir adres oluşturur. Tarayıcılar adresin bu bölümünü web sitesine göndermez, ancak tam bağlantıyı alan herkes mesajı okuyabilir; bu nedenle göndermeden önce metni kontrol edin.</p></details>
+<details><summary>Telefonum Mors sinyalini titreştirebilir mi?</summary><p>Evet, cihaz ve tarayıcı titreşimi destekliyorsa. Sinyali titreşimle hissettir seçeneğini açıp Bip seslerini çal düğmesine basın; telefon nokta ve çizgilerle aynı anda titreşir. Titreşim desteklenmiyorsa bipler sesin olduğu yerde yine çalar ve flaş seçeneği sinyali yine gösterir.</p></details>
+</div>
+
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./base64.html" data-search="Base64 Kodlayıcı / Kod Çözücü Metni Base64'e kodlayın veya okunabilir metne geri çözün. base64 encoder"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-base64"/></svg></div><h3>Base64 Kodlayıcı / Kod Çözücü</h3><p>Metni Base64'e kodlayın veya okunabilir metne geri çözün.</p></a><a class="tool-card" href="./case-converter.html" data-search="Metin Büyük/Küçük Harf Dönüştürücü Metni BÜYÜK HARF, küçük harf, Başlık Biçimi ve daha fazlasına dönüştürün. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Metin Büyük/Küçük Harf Dönüştürücü</h3><p>Metni BÜYÜK HARF, küçük harf, Başlık Biçimi ve daha fazlasına dönüştürün.</p></a><a class="tool-card" href="./character-counter.html" data-search="Karakter Sayacı Canlı karakter, satır ve boşluksuz sayım. character counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Karakter Sayacı</h3><p>Canlı karakter, satır ve boşluksuz sayım.</p></a></div></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>91 ücretsiz çevrimiçi araç. Kayıt yok, izleme yok — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html">Görsel Sıkıştırıcı</a><a href="./word-counter.html">Kelime Sayacı</a><a href="./password-generator.html">Şifre Oluşturucu</a><a href="./pdf-merger.html">PDF Birleştirici</a><a href="./age-calculator.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Ana Sayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sık Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">İletişim</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — Tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan: <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script>
+/* TR pages: Turkish language menu (Türkçe current + English/Arabic/Hindi/Urdu links), dark-mode
+   label, tool action labels, useBadge, cookie banner. muft63.js and i18n9.js
+   are NOT loaded on TR pages, so the featured carousel is built here too
+   (same logic as the site's own muft63.js carousel). */
+(function () {
+  'use strict';
+  var TR = {
+    darkLabel: 'Koyu Mod', lightLabel: 'Açık Mod', darkTitle: 'Koyu modu değiştir',
+    waChat: 'WhatsApp ile sohbet edin', favAction: 'Favori', rateAction: 'Bu araca puan ver',
+    shareAction: 'Paylaş', shareOn: '{name} üzerinden paylaş', rateYour: 'Puanınız: {n}/5',
+    useBadge: 'Bu cihazda {n} araç kullanımı', openBtn: 'Aç', allCat: 'Tümü'
+  };
+  function lsGet(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+  function onReady(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  function enCounterpart() {
+    var p = window.location.pathname;
+    var m = p.match(/^(.*\/Freetools\/)tr\/((tools\/)?[^\/]+\.html)$/);
+    if (m) return m[1] + m[2];
+    if (p.indexOf('/tr/tools/') !== -1) return '../../tools/' + p.split('/tr/tools/')[1];
+    return '../index.html';
+  }
+  function arCounterpart() {
+    var p = window.location.pathname;
+    var m = p.match(/^(.*\/Freetools\/)tr\/((tools\/)?[^\/]+\.html)$/);
+    if (m) return m[1] + 'ar/' + m[2];
+    if (p.indexOf('/tr/tools/') !== -1) return '../../ar/tools/' + p.split('/tr/tools/')[1];
+    return '../../ar/index.html';
+  }
+  function hiCounterpart() {
+    var p = window.location.pathname;
+    var m = p.match(/^(.*\/Freetools\/)tr\/((tools\/)?[^\/]+\.html)$/);
+    if (m) return m[1] + 'hi/' + m[2];
+    if (p.indexOf('/tr/tools/') !== -1) return '../../hi/tools/' + p.split('/tr/tools/')[1];
+    return '../../hi/index.html';
+  }
+  function urCounterpart() {
+    var p = window.location.pathname;
+    var m = p.match(/^(.*\/Freetools\/)tr\/((tools\/)?[^\/]+\.html)$/);
+    if (m) return m[1] + 'ur/' + m[2];
+    if (p.indexOf('/tr/tools/') !== -1) return '../../ur/tools/' + p.split('/tr/tools/')[1];
+    return '../../ur/index.html';
+  }
+  function injectStyles() {
+    if (document.getElementById('lang9StyleTr')) return;
+    var st = document.createElement('style'); st.id = 'lang9StyleTr';
+    st.textContent = '.lang9-wrap{position:relative;display:inline-flex;align-items:center}' +
+      '.lang9-btn{cursor:pointer;border:1px solid var(--border,#dbe2ea);background:var(--card,#fff);color:var(--ink,#0f172a);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;line-height:1}' +
+      '.lang9-menu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;min-width:170px;margin:0;padding:6px 0;list-style:none;background:var(--card,#fff);border:1px solid var(--border,#dbe2ea);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.15);z-index:100;display:none}' +
+      '.lang9-menu.open{display:block}' +
+      '.lang9-menu button{display:block;width:100%;text-align:start;background:none;border:0;cursor:pointer;padding:9px 14px;font-size:14px;color:var(--ink,#0f172a)}' +
+      '.lang9-menu button:hover{background:var(--bg,#f1f5f9)}' +
+      '.lang9-menu button.on{font-weight:800}' +
+      '.lang9-menu a{display:block;text-decoration:none;padding:9px 14px;font-size:14px;color:var(--ink,#0f172a)}' +
+      '.lang9-menu a:hover{background:var(--bg,#f1f5f9)}';
+    document.head.appendChild(st);
+  }
+  function buildSwitcher() {
+    if (document.getElementById('lang9Wrap')) return;
+    var headerWrap = document.querySelector('.site-header .wrap');
+    if (!headerWrap) return;
+    injectStyles();
+    var wrap = document.createElement('span');
+    wrap.className = 'lang9-wrap'; wrap.id = 'lang9Wrap';
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.id = 'langBtn9'; btn.className = 'lang9-btn';
+    btn.setAttribute('aria-haspopup', 'listbox'); btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', 'Dil'); btn.textContent = 'Türkçe';
+    var menu = document.createElement('ul');
+    menu.className = 'lang9-menu'; menu.id = 'langMenu9'; menu.setAttribute('role', 'listbox');
+    var li1 = document.createElement('li');
+    var cur = document.createElement('button');
+    cur.type = 'button'; cur.className = 'on'; cur.textContent = 'Türkçe';
+    cur.setAttribute('role', 'option');
+    cur.addEventListener('click', function () { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    li1.appendChild(cur); menu.appendChild(li1);
+    var li2 = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = enCounterpart(); a.textContent = 'English'; a.setAttribute('role', 'option');
+    li2.appendChild(a); menu.appendChild(li2);
+    var li3 = document.createElement('li');
+    var b = document.createElement('a');
+    b.href = arCounterpart(); b.textContent = 'Arabic'; b.setAttribute('role', 'option');
+    li3.appendChild(b); menu.appendChild(li3);
+    var li4 = document.createElement('li');
+    var c = document.createElement('a');
+    c.href = hiCounterpart(); c.textContent = 'Hindi'; c.setAttribute('role', 'option');
+    li4.appendChild(c); menu.appendChild(li4);
+    var li5 = document.createElement('li');
+    var d = document.createElement('a');
+    d.href = urCounterpart(); d.textContent = 'Urdu'; d.setAttribute('role', 'option');
+    li5.appendChild(d); menu.appendChild(li5);
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
+    wrap.appendChild(btn); wrap.appendChild(menu);
+    var navToggle = headerWrap.querySelector('.nav-toggle');
+    if (navToggle) headerWrap.insertBefore(wrap, navToggle);
+    else headerWrap.appendChild(wrap);
+  }
+  var FEATURED = ['background-remover', 'qr-generator', 'image-compressor', 'password-generator',
+    'pdf-merger', 'word-counter', 'link-shortener', 'age-calculator',
+    'color-picker', 'images-to-pdf'];
+  function featCardTr(slug) {
+    var src = document.querySelector('.tool-card[href$="/' + slug + '.html"]');
+    if (!src) return null;
+    var ticonEl = src.querySelector('.ticon'); var iconHtml = ticonEl ? ticonEl.innerHTML : '';
+    var name = src.querySelector('h3').textContent;
+    var desc = src.querySelector('p').textContent;
+    var card = document.createElement('div');
+    card.className = 'feat-card'; card.setAttribute('data-slug', slug);
+    var ic = document.createElement('div'); ic.className = 'feat-icon'; ic.innerHTML = iconHtml;
+    var h = document.createElement('h3'); h.textContent = name;
+    var p = document.createElement('p'); p.textContent = desc;
+    var open = document.createElement('a'); open.className = 'feat-open'; open.href = '/tr/tools/' + slug + '.html';
+    var osp = document.createElement('span'); osp.textContent = TR.openBtn;
+    open.appendChild(osp); open.appendChild(document.createTextNode(' ›'));
+    card.appendChild(ic); card.appendChild(h); card.appendChild(p); card.appendChild(open);
+    card.addEventListener('click', function () { location.href = '/tr/tools/' + slug + '.html'; });
+    return card;
+  }
+  function initCarouselTr() {
+    var car = document.getElementById('featCarousel');
+    if (!car) return;
+    FEATURED.forEach(function (s) { var c = featCardTr(s); if (c) car.appendChild(c); });
+    FEATURED.forEach(function (s) { var c = featCardTr(s); if (c) car.appendChild(c); });
+    var SPEED = 40, paused = false, resumeT = null, last = 0;
+    function tick(now) {
+      if (!paused && !document.hidden) {
+        if (last) {
+          car.scrollLeft += (now - last) / 1000 * SPEED;
+          var half = car.scrollWidth / 2;
+          if (half > 0 && car.scrollLeft >= half - 4) car.scrollLeft -= half;
+        }
+        last = now;
+      } else { last = 0; }
+      if (window.requestAnimationFrame) window.requestAnimationFrame(tick);
+    }
+    function pause() { paused = true; }
+    function resume() { paused = false; }
+    function scheduleResume(ms) { clearTimeout(resumeT); resumeT = setTimeout(resume, ms); }
+    car.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') pause(); });
+    car.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') resume(); });
+    car.addEventListener('touchstart', pause, { passive: true });
+    car.addEventListener('touchend', function () { scheduleResume(2500); });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) resume(); });
+    var pv = document.getElementById('carPrev'), nx = document.getElementById('carNext');
+    if (pv) pv.addEventListener('click', function () { pause(); car.scrollBy({ left: -280, behavior: 'smooth' }); scheduleResume(4000); });
+    if (nx) nx.addEventListener('click', function () { pause(); car.scrollBy({ left: 280, behavior: 'smooth' }); scheduleResume(4000); });
+    if (window.requestAnimationFrame) window.requestAnimationFrame(tick);
+  }
+/* TR widget dictionary: English strings rendered by shared assets/tools.js
+   (and the rating thanks message from features.js) -> Turkish.
+   Applied ONLY to #tool-root (plus .tool-hero .rate-msg) by the inline TR
+   block on TR tool pages. Shared assets are never modified. Select option
+   values are preserved (value attribute set to the original English text)
+   so tools whose logic compares select values keep working. */
+var WIDGET_TR = [
+['Click to choose files (or drag & drop here)', 'Dosya seçmek için tıklayın (veya buraya sürükleyip bırakın)'],
+['Copied!', 'Kopyalandı!'],
+['Error: ', 'Hata: '],
+['Error loading tool: ', 'Araç yüklenirken hata: '],
+['Could not load PDF engine (internet needed once).', 'PDF motoru yüklenemedi (bir kez internet gerekir).'],
+['Could not load QR engine (internet needed once).', 'QR motoru yüklenemedi (bir kez internet gerekir).'],
+['Could not load QR reader (internet needed once).', 'QR okuyucu yüklenemedi (bir kez internet gerekir).'],
+['Select 2+ PDF files to merge (in order)', 'Birleştirmek için 2 veya daha fazla PDF dosyası seçin (sırayla)'],
+['Merge PDFs', 'PDF\'leri Birleştir'],
+['Please select at least 2 PDF files.', 'Lütfen en az 2 PDF dosyası seçin.'],
+['Merging...', 'Birleştiriliyor...'],
+['Done! merged.pdf downloaded (', 'Bitti! merged.pdf indirildi ('],
+['Done! split.pdf downloaded.', 'Bitti! split.pdf indirildi.'],
+['Done! images.pdf downloaded (', 'Bitti! images.pdf indirildi ('],
+['Done! ', 'Bitti! '],
+['Select a PDF file', 'Bir PDF dosyası seçin'],
+['Pages to extract', 'Çıkarılacak sayfalar'],
+['e.g. 1-3, 5, 7-9', 'örn. 1-3, 5, 7-9'],
+['Split / Extract Pages', 'Böl / Sayfaları Çıkar'],
+['Select a PDF first.', 'Önce bir PDF seçin.'],
+['Working...', 'Çalışılıyor...'],
+['No valid pages. This PDF has ', 'Geçerli sayfa yok. Bu PDF\'de '],
+[' pages).', ' sayfa var).'],
+[' pages.', ' sayfa.'],
+['Select a PDF to compress', 'Sıkıştırmak için bir PDF seçin'],
+['Compress PDF', 'PDF\'yi Sıkıştır'],
+['Compressing...', 'Sıkıştırılıyor...'],
+['Saved ', 'Tasarruf: '],
+['% smaller).', ' % daha küçük).'],
+['File was already optimized.', 'Dosya zaten optimize edilmişti.'],
+[' compressed.pdf downloaded.', ' compressed.pdf indirildi.'],
+['Extracted text will appear here...', 'Çıkarılan metin burada görünecek...'],
+['Extracting text...', 'Metin çıkarılıyor...'],
+['--- Page ', '--- Sayfa '],
+['Copy Text', 'Metni Kopyala'],
+['Download .txt', '.txt İndir'],
+['Select images (JPG/PNG) — in page order', 'Görsel seçin (JPG/PNG) — sayfa sırasına göre'],
+['Create PDF', 'PDF Oluştur'],
+['Select at least one image.', 'En az bir görsel seçin.'],
+['Creating PDF...', 'PDF oluşturuluyor...'],
+['Rebuilds the PDF with object streams to shrink file size. Best on PDFs with lots of metadata/structure.', 'Dosya boyutunu küçültmek için PDF\'yi nesne akışlarıyla yeniden oluşturur. Çok fazla meta veri/yapı içeren PDF\'lerde en iyisidir.'],
+['Select an image', 'Bir görsel seçin'],
+['Original: ', 'Orijinal: '],
+['Quality (1-100)', 'Kalite (1-100)'],
+['Compress & Download JPG', 'Sıkıştır ve JPG İndir'],
+['Compress & Download WebP', 'Sıkıştır ve WebP İndir'],
+['Width (px)', 'Genişlik (px)'],
+['Height (px)', 'Yükseklik (px)'],
+[' Keep aspect ratio', ' En boy oranını koru'],
+['Resize & Download', 'Yeniden Boyutlandır ve İndir'],
+['Convert to', 'Şuna dönüştür'],
+['Convert & Download', 'Dönüştür ve İndir'],
+['Removes solid white / light backgrounds (great for logos & product shots). For complex photos use a dedicated AI tool.', 'Katı beyaz / açık arka planları kaldırır (logolar ve ürün fotoğrafları için idealdir). Karmaşık fotoğraflar için özel bir yapay zekâ aracı kullanın.'],
+['Tolerance (0-150)', 'Tolerans (0-150)'],
+['Remove Background', 'Arka Planı Kaldır'],
+['Download PNG', 'PNG İndir'],
+['Crop & Download', 'Kırp ve İndir'],
+['Rotate 90°', '90° Döndür'],
+['Rotate 180°', '180° Döndür'],
+['Flip Horizontal', 'Yatay Çevir'],
+['Flip Vertical', 'Dikey Çevir'],
+['Download', 'İndir'],
+['Filter', 'Filtre'],
+['Grayscale', 'Gri Tonlama'],
+['Sepia', 'Sepya'],
+['Invert', 'Renkleri Ters Çevir'],
+['High Contrast', 'Yüksek Kontrast'],
+['Blur', 'Bulanıklaştır'],
+['Vintage', 'Vintage'],
+['Apply Filter', 'Filtreyi Uygula'],
+['Reset', 'Sıfırla'],
+['Upload the PNGs to your site root as favicon-16.png etc., or convert to .ico with any converter.', 'PNG\'leri sitenizin kök dizinine favicon-16.png vb. adlarla yükleyin veya herhangi bir dönüştürücüyle .ico\'ya çevirin.'],
+['Generate Favicons', 'Favicon\'lar Oluştur'],
+['Text / URL', 'Metin / URL'],
+['Size (px)', 'Boyut (px)'],
+['Generate QR Code', 'QR Kodu Oluştur'],
+['Select an image containing a QR code', 'QR kodu içeren bir görsel seçin'],
+['Reading...', 'Okunuyor...'],
+['QR content:', 'QR içeriği:'],
+['Copy', 'Kopyala'],
+['No QR code found in this image.', 'Bu görselde QR kodu bulunamadı.'],
+['Paste or type your text here...', 'Metninizi buraya yapıştırın veya yazın...'],
+['Result...', 'Sonuç...'],
+['Copy Result', 'Sonucu Kopyala'],
+['Type or paste text...', 'Metin yazın veya yapıştırın...'],
+['Words', 'Kelimeler'],
+['Characters', 'Karakterler'],
+['No spaces', 'Boşluksuz'],
+['Sentences', 'Cümleler'],
+['Paragraphs', 'Paragraflar'],
+['Reading time', 'Okuma süresi'],
+[' min', ' dk'],
+[' characters  •  ', ' karakter • '],
+[' without spaces  •  ', ' boşluksuz • '],
+[' lines', ' satır'],
+['Type text...', 'Metin yazın...'],
+['UPPERCASE', 'BÜYÜK HARF'],
+['lowercase', 'küçük harf'],
+['Title Case', 'Başlık Biçimi'],
+['Sentence case', 'Cümle biçimi'],
+['aLtErNaTiNg', 'DeĞiŞkEn'],
+['Case sensitive', 'Büyük/küçük harf duyarlı'],
+['Trim whitespace', 'Boşlukları kırp'],
+['Paste lines (one per line)...', 'Satırları yapıştırın (satır başına bir tane)...'],
+['Remove Duplicates', 'Yinelenenleri Kaldır'],
+['Sort A-Z', 'A-Z Sırala'],
+['Reverse Lines', 'Satırları Ters Çevir'],
+['Generated text...', 'Oluşturulan metin...'],
+['Generate', 'Oluştur'],
+['Reverse Text', 'Metni Ters Çevir'],
+['Reverse Words', 'Kelimeleri Ters Çevir'],
+['Flip Lines', 'Satırları Çevir'],
+['Paste messy text...', 'Dağınık metni yapıştırın...'],
+['Clean Up', 'Temizle'],
+['Remove ALL Spaces', 'TÜM Boşlukları Kaldır'],
+['Single Line', 'Tek Satır'],
+['Type or paste...', 'Yazın veya yapıştırın...'],
+['Encode → Base64', 'Base64\'e Kodla'],
+['Decode Base64 →', 'Base64\'ten Çöz'],
+['Error: invalid Base64', 'Hata: geçersiz Base64'],
+['Type or paste URL/text...', 'URL/metin yazın veya yapıştırın...'],
+['Encode URL', 'URL Kodla'],
+['Decode URL', 'URL Çöz'],
+['Error: invalid encoding', 'Hata: geçersiz kodlama'],
+['Paste JSON here...', 'JSON\'yi buraya yapıştırın...'],
+['Format / Beautify', 'Biçimlendir / Güzelleştir'],
+['Invalid JSON: ', 'Geçersiz JSON: '],
+['Minify', 'Küçült'],
+['Validate', 'Doğrula'],
+['Valid JSON ✓', 'Geçerli JSON ✓'],
+['Calculate', 'Hesapla'],
+['Your birth date', 'Doğum tarihiniz'],
+['Calculate Age', 'Yaş Hesapla'],
+['Pick a date.', 'Bir tarih seçin.'],
+['Pick a date & time.', 'Bir tarih ve saat seçin.'],
+['Pick both dates.', 'Her iki tarihi de seçin.'],
+[' days total • next birthday in ', ' gün toplam • sonraki doğum gününe '],
+[' years, ', ' yıl, '],
+[' months, ', ' ay, '],
+[' weeks • ', ' hafta • '],
+[' months • ', ' ay • '],
+[' years', ' yıl'],
+[' days', ' gün'],
+['Weight (kg)', 'Ağırlık (kg)'],
+['Height (cm)', 'Boy (cm)'],
+['Calculate BMI', 'BMI Hesapla'],
+['BMI: ', 'BMI: '],
+['Category: ', 'Kategori: '],
+['Underweight', 'Zayıf'],
+['Normal weight', 'Normal kilo'],
+['Overweight', 'Fazla kilo'],
+['Obese', 'Obez'],
+['Loan amount', 'Kredi tutarı'],
+['Interest % / year', 'Faiz % / yıl'],
+['Years', 'Yıl'],
+['Calculate EMI', 'EMI Hesapla'],
+['Monthly payment: ', 'Aylık ödeme: '],
+['Total payable: ', 'Toplam ödenecek: '],
+[' • Total interest: ', ' • Toplam faiz: '],
+['Mode', 'Mod'],
+['What is X% of Y?', 'Y\'nin %X\'i kaçtır?'],
+['X is what % of Y?', 'X, Y\'nin yüzde kaçıdır?'],
+['Increase X by Y%', 'X\'i %Y artır'],
+['Decrease X by Y%', 'X\'i %Y azalt'],
+['Bill amount', 'Hesap tutarı'],
+['Tip %', 'Bahşiş %'],
+['People', 'Kişi'],
+['Tip: ', 'Bahşiş: '],
+[' • Total: ', ' • Toplam: '],
+['Per person: ', 'Kişi başı: '],
+['Original price', 'Orijinal fiyat'],
+['Discount %', 'İndirim %'],
+['You pay: ', 'Ödersiniz: '],
+['You save: ', 'Tasarruf edersiniz: '],
+['Amount', 'Tutar'],
+['From', 'Kaynak'],
+['To', 'Hedef'],
+['Uses indicative static rates. For exact transfers check your bank.', 'Gösterge niteliğinde sabit kurlar kullanır. Kesin transferler için bankanızı kontrol edin.'],
+['Convert', 'Dönüştür'],
+['Category', 'Kategori'],
+['Value', 'Değer'],
+['Length', 'Uzunluk'],
+['Weight', 'Ağırlık'],
+['Temperature', 'Sıcaklık'],
+['Volume', 'Hacim'],
+['Speed', 'Hız'],
+['Data', 'Veri'],
+['Celsius', 'Santigrat'],
+['Fahrenheit', 'Fahrenheit'],
+['Kelvin', 'Kelvin'],
+['Date & time', 'Tarih ve saat'],
+['From zone', 'Kaynak bölge'],
+['To zone', 'Hedef bölge'],
+['Start date', 'Başlangıç tarihi'],
+['End date', 'Bitiş tarihi'],
+['Uppercase', 'Büyük harf'],
+['Lowercase', 'Küçük harf'],
+['Digits', 'Rakamlar'],
+['Symbols', 'Semboller'],
+['Generate Password', 'Şifre Oluştur'],
+['Select at least one character set.', 'En az bir karakter kümesi seçin.'],
+['Type text to hash...', 'Hash\'lemek için metin yazın...'],
+['Generate Hashes', 'Hash\'ler Oluştur'],
+['Simple checksum:', 'Basit sağlama toplamı:'],
+['Hashes are computed locally in your browser — your text never leaves your device.', 'Hash\'ler tarayıcınızda yerel olarak hesaplanır — metniniz cihazınızdan asla ayrılmaz.'],
+['Min', 'En az'],
+['Max', 'En çok'],
+['Count', 'Adet'],
+[' Unique numbers', ' benzersiz sayı'],
+['Range too small for ', 'Aralık çok küçük: '],
+[' unique numbers.', ' benzersiz sayı için.'],
+['Flip Coin', 'Yazı Tura At'],
+['HEADS!', 'YAZI!'],
+['TAILS!', 'TURA!'],
+['  —  Heads: ', ' — Yazı: '],
+[' • Tails: ', ' • Tura: '],
+['Heads', 'Yazı'],
+['Tails', 'Tura'],
+['Dice', 'Zar'],
+['Sides', 'Yüz'],
+['Roll', 'At'],
+['Pick a color', 'Bir renk seçin'],
+['Copy HEX', 'HEX\'i Kopyala'],
+['HEX → RGB', 'HEX → RGB'],
+['HEX to RGB', 'HEX\'ten RGB\'ye'],
+['Invalid HEX.', 'Geçersiz HEX.'],
+['RGB to HEX', 'RGB\'den HEX\'e'],
+['Generate Palette', 'Palet Oluştur'],
+['Click any color to copy its HEX code.', 'HEX kodunu kopyalamak için herhangi bir renge tıklayın.'],
+['Color 1', 'Renk 1'],
+['Color 2', 'Renk 2'],
+['Angle', 'Açı'],
+['Copy CSS', 'CSS\'yi Kopyala'],
+['Sample Text', 'Örnek Metin'],
+['Contrast ratio: ', 'Kontrast oranı: '],
+['WCAG AA (normal text): ', 'WCAG AA (normal metin): '],
+['PASS', 'GEÇTİ'],
+['FAIL', 'KALDI'],
+['Text color', 'Metin rengi'],
+['Background', 'Arka plan'],
+['Paste HTML...', 'HTML yapıştırın...'],
+['Encode HTML', 'HTML Kodla'],
+['Decode HTML', 'HTML Çöz'],
+['Paste CSS...', 'CSS yapıştırın...'],
+['Minify CSS', 'CSS Küçült'],
+['Beautify CSS', 'CSS Güzelleştir'],
+['Paste JavaScript...', 'JavaScript yapıştırın...'],
+['Minify JS (basic)', 'JS Küçült (temel)'],
+['Basic whitespace/comment minifier. For production builds use Terser or esbuild.', 'Temel boşluk/yorum küçültücü. Üretim derlemeleri için Terser veya esbuild kullanın.'],
+['How many', 'Kaç tane'],
+['Generate UUIDs', 'UUID\'ler Oluştur'],
+['Copy All', 'Tümünü Kopyala'],
+['Unix timestamp → date', 'Unix zaman damgası → tarih'],
+['e.g. 1728566400', 'örn. 1728566400'],
+['To Date', 'Tarihe Çevir'],
+['Invalid timestamp.', 'Geçersiz zaman damgası.'],
+['Local:', 'Yerel:'],
+['Date → timestamp', 'Tarih → zaman damgası'],
+['To Timestamp', 'Zaman Damgasına Çevir'],
+['Seconds:', 'Saniye:'],
+['Milliseconds:', 'Milisaniye:'],
+['Current Timestamp', 'Geçerli Zaman Damgası'],
+['Now (seconds):', 'Şimdi (saniye):'],
+['Long URL', 'Uzun URL'],
+['Shorten Link', 'Bağlantıyı Kısalt'],
+['Please paste a URL first.', 'Önce bir URL yapıştırın.'],
+['Shortening...', 'Kısaltılıyor...'],
+['Could not reach the shortening service. Check your internet and try again.', 'Kısaltma hizmetine ulaşılamadı. İnternetinizi kontrol edip yeniden deneyin.'],
+['Your short link:', 'Kısa bağlantınız:'],
+['Copy Link', 'Bağlantıyı Kopyala'],
+['Note: uses the free da.gd / is.gd service over HTTPS.', 'Not: HTTPS üzerinden ücretsiz da.gd / is.gd hizmetini kullanır.'],
+['Type your password...', 'Şifrenizi yazın...'],
+['Show', 'Göster'],
+['Hide', 'Gizle'],
+['Password', 'Şifre'],
+['How to improve', 'Nasıl iyileştirilir'],
+['less than a second', 'bir saniyeden az'],
+[' seconds', ' saniye'],
+[' minutes', ' dakika'],
+[' hours', ' saat'],
+['Weak', 'Zayıf'],
+['Fair', 'Orta'],
+['Good', 'İyi'],
+['Strong', 'Güçlü'],
+['centuries', 'yüzyıl'],
+[' — ', ' — '],
+['Estimated time to crack: ', 'Kırılma tahmini süresi: '],
+[' (10 billion guesses/sec).', ' (saniyede 10 milyar tahmin).'],
+['Make it at least 12 characters long (16+ is better).', 'En az 12 karakter uzunluğunda yapın (16+ daha iyidir).'],
+['Add uppercase letters.', 'Büyük harf ekleyin.'],
+['Add lowercase letters.', 'Küçük harf ekleyin.'],
+['Add numbers.', 'Rakam ekleyin.'],
+['Add symbols like !@#$%.', '!@#$% gibi semboller ekleyin.'],
+['Avoid repeating the same character 3+ times.', 'Aynı karakteri 3 veya daha fazla kez tekrarlamaktan kaçının.'],
+['Avoid common patterns and dictionary words.', 'Yaygın kalıplardan ve sözlük kelimelerinden kaçının.'],
+['Great! This looks like a strong password. Use a unique one per site.', 'Harika! Bu güçlü bir şifre gibi görünüyor. Her site için benzersiz bir şifre kullanın.'],
+['Checked 100% locally in your browser — your password is never sent anywhere.', '%100 tarayıcınızda yerel olarak kontrol edilir — şifreniz asla hiçbir yere gönderilmez.'],
+['IP address or domain — e.g. 8.8.8.8', 'IP adresi veya alan adı — örn. 8.8.8.8'],
+['IP or domain', 'IP veya alan adı'],
+['IP address', 'IP adresi'],
+['City', 'Şehir'],
+['Region', 'Bölge'],
+['Country', 'Ülke'],
+['ISP / Org', 'ISS / Kuruluş'],
+['Timezone', 'Saat dilimi'],
+['Latitude / Longitude', 'Enlem / Boylam'],
+['Looking up…', 'Aranıyor…'],
+['Lookup failed: ', 'Arama başarısız: '],
+['Could not reach the lookup service. Check your internet and try again.', 'Arama hizmetine ulaşılamadı. İnternetinizi kontrol edip yeniden deneyin.'],
+['Look Up', 'Ara'],
+['Enter an IP address or domain first.', 'Önce bir IP adresi veya alan adı girin.'],
+['My IP', 'IP\'m'],
+['Uses the free ipapi.co geolocation API. Locations are approximate (ISP level).', 'Ücretsiz ipapi.co coğrafi konum API\'sini kullanır. Konumlar yaklaşıktır (ISS düzeyinde).'],
+['Website URL', 'Web sitesi URL\'si'],
+['Strict-Transport-Security (HSTS)', 'Strict-Transport-Security (HSTS)'],
+['Forces browsers to use HTTPS only. Protects against protocol-downgrade attacks.', 'Tarayıcıları yalnızca HTTPS kullanmaya zorlar. Protokol düşürme saldırılarına karşı korur.'],
+['Content-Security-Policy (CSP)', 'Content-Security-Policy (CSP)'],
+['Controls which scripts, styles and resources may load. Key defense against XSS attacks.', 'Hangi komut dosyalarının, stillerin ve kaynakların yüklenebileceğini denetler. XSS saldırılarına karşı temel savunmadır.'],
+['X-Frame-Options', 'X-Frame-Options'],
+['Prevents the page being embedded in iframes — stops clickjacking attacks.', 'Sayfanın iframe\'lere gömülmesini engeller — tıklama korsanlığı saldırılarını durdurur.'],
+['X-Content-Type-Options', 'X-Content-Type-Options'],
+['Stops browsers "sniffing" file types — set to nosniff.', 'Tarayıcıların dosya türlerini "tahmin etmesini" engeller — nosniff olarak ayarlayın.'],
+['Referrer-Policy', 'Referrer-Policy'],
+['Controls how much referrer info is sent when users click away.', 'Kullanıcılar başka yere tıkladığında ne kadar yönlendiren bilgisi gönderileceğini denetler.'],
+['Permissions-Policy', 'Permissions-Policy'],
+['Restricts powerful browser features (camera, mic, geolocation).', 'Güçlü tarayıcı özelliklerini (kamera, mikrofon, coğrafi konum) kısıtlar.'],
+['Pass: ', 'Geçti: '],
+['Fail: ', 'Kaldı: '],
+['Score: ', 'Puan: '],
+[' security headers present.', ' güvenlik başlığı mevcut.'],
+['For a deeper automated scan, also try securityheaders.com.', 'Daha derin bir otomatik tarama için securityheaders.com\'u da deneyin.'],
+['Check Headers', 'Başlıkları Kontrol Et'],
+['Enter a website URL first.', 'Önce bir web sitesi URL\'si girin.'],
+['Fetching headers…', 'Başlıklar alınıyor…'],
+['No headers returned. The site may block this check — try securityheaders.com instead.', 'Başlık döndürülmedi. Site bu kontrolü engelliyor olabilir — bunun yerine securityheaders.com\'u deneyin.'],
+['Could not reach the header service. Check your internet and try again.', 'Başlık hizmetine ulaşılamadı. İnternetinizi kontrol edip yeniden deneyin.'],
+['Header fetch uses the free hackertarget.com API. Explanations are educational — this is a defensive learning tool.', 'Başlık alma, ücretsiz hackertarget.com API\'sini kullanır. Açıklamalar eğitimseldir — bu savunma amaçlı bir öğrenme aracıdır.'],
+['URL to analyze', 'Analiz edilecek URL'],
+['Paste the suspicious URL here…', 'Şüpheli URL\'yi buraya yapıştırın…'],
+['Check URL', 'URL\'yi Kontrol Et'],
+['That does not look like a valid URL.', 'Bu geçerli bir URL gibi görünmüyor.'],
+['Uses HTTPS (encrypted connection).', 'HTTPS kullanır (şifreli bağlantı).'],
+['No HTTPS — data is sent unencrypted.', 'HTTPS yok — veriler şifresiz gönderilir.'],
+['Host is a raw IP address instead of a domain name.', 'Ana bilgisayar, bir alan adı yerine ham bir IP adresidir.'],
+['Host is a domain name, not a raw IP.', 'Ana bilgisayar ham bir IP değil, bir alan adıdır.'],
+['Many subdomains (', 'Birçok alt alan adı ('],
+[' parts) — a common phishing trick.', ' bölüm) — yaygın bir kimlik avı hilesi.'],
+['Subdomain depth looks normal.', 'Alt alan adı derinliği normal görünüyor.'],
+['Uses a top-level domain often abused by scammers.', 'Dolandırıcılar tarafından sıkça kötüye kullanılan bir üst düzey alan adı kullanır.'],
+['Top-level domain is not on the high-risk list.', 'Üst düzey alan adı yüksek risk listesinde değil.'],
+['Contains "@" — everything before it can be fake.', '"@" içeriyor — öncesindeki her şey sahte olabilir.'],
+['No "@" trick in the URL.', 'URL\'de "@" hilesi yok.'],
+['Brand-like words combined with hyphens (e.g. "paypal-secure-login").', 'Tirelerle birleştirilmiş marka benzeri kelimeler (örn. "paypal-secure-login").'],
+['No brand-imitating hyphen pattern detected.', 'Marka taklidi tire kalıbı tespit edilmedi.'],
+['URL shortener hides the real destination.', 'URL kısaltıcı gerçek hedefi gizler.'],
+['Not a known URL shortener.', 'Bilinen bir URL kısaltıcı değil.'],
+['Very long URL (', 'Çok uzun URL ('],
+[' chars) — can hide the true domain.', ' karakter) — gerçek alan adını gizleyebilir.'],
+['URL length looks normal.', 'URL uzunluğu normal görünüyor.'],
+['Contains non-Latin characters — possible homograph attack.', 'Latin olmayan karakterler içeriyor — olası homograf saldırısı.'],
+['No suspicious non-Latin characters.', 'Şüpheli Latin olmayan karakter yok.'],
+['Numbers mixed into a sensitive-looking domain.', 'Hassas görünümlü bir alan adına karıştırılmış rakamlar.'],
+['Looks Safe', 'Güvenli Görünüyor'],
+['Suspicious', 'Şüpheli'],
+['Dangerous', 'Tehlikeli'],
+['Warning: ', 'Uyarı: '],
+[' risk)', ' risk)'],
+[' risk', ' risk'],
+['Type', 'Tür'],
+['Width', 'Genişlik'],
+['Height', 'Yükseklik'],
+['https://example.com or any text', 'https://example.com veya herhangi bir metin'],
+['Disclaimer: this is a first-pass heuristic check only and cannot guarantee a site is legitimate. When in doubt, never enter passwords or payment details.', 'Sorumluluk reddi: bu yalnızca ilk geçiş sezgisel bir kontroldür ve bir sitenin meşru olduğunu garanti edemez. Şüpheniz varsa asla şifre veya ödeme bilgisi girmeyin.'],
+['Analysis runs 100% locally in your browser — the URL is never sent anywhere.', 'Analiz %100 tarayıcınızda yerel olarak çalışır — URL asla hiçbir yere gönderilmez.'],
+['Thanks! You rated this tool ', 'Teşekkürler! Bu araca puan verdiniz '],
+['Your rating: ', 'Puanınız: '],
+['Add to favorites', 'Favorilere ekle'],
+['Toggle dark mode', 'Koyu modu değiştir']
+];
+/* Single words that also appear inside composite result strings (so they
+   need fragment replacement, not just exact-node replacement). */
+var WIDGET_FRAG_WORDS = { 'Weak': 1, 'Fair': 1, 'Good': 1, 'Strong': 1,
+  'centuries': 1, 'Underweight': 1, 'Overweight': 1, 'Obese': 1,
+  'Suspicious': 1, 'Dangerous': 1, 'Heads': 1, 'Tails': 1 };
+
+/* ---- TR widget translation (tools.js output) ---- */
+(function () {
+  var EXACT = {};
+  WIDGET_TR.forEach(function (p) { if (p[0] !== p[1]) EXACT[p[0]] = p[1]; });
+  var PAIRS = WIDGET_TR.filter(function (p) { return p[0] !== p[1]; });
+  PAIRS.sort(function (a, b) { return b[0].length - a[0].length; });
+  function isFrag(en) {
+    if (WIDGET_FRAG_WORDS[en]) return true;
+    return /[^A-Za-z]/.test(en);
+  }
+  function translateString(v) {
+    if (EXACT[v] !== undefined) return EXACT[v];
+    var t = v, changed = false;
+    for (var i = 0; i < PAIRS.length; i++) {
+      var en = PAIRS[i][0];
+      if (!isFrag(en)) continue;
+      if (t.indexOf(en) !== -1) { t = t.split(en).join(PAIRS[i][1]); changed = true; }
+    }
+    return changed ? t : v;
+  }
+  function translateNode(node) {
+    var v = node.nodeValue;
+    var tr = v.trim();
+    if (tr && EXACT[tr] !== undefined) { node.nodeValue = v.replace(tr, EXACT[tr]); return; }
+    if (!v || v.indexOf(' ') === -1 && !EXACT[v]) {
+      if (EXACT[v] !== undefined) node.nodeValue = EXACT[v];
+      return;
+    }
+    /* Skip the QR-reader echo node (user data, not UI text). */
+    var par = node.parentNode;
+    if (par && par.className && par.className.indexOf('big') !== -1) {
+      var prev = par.previousElementSibling;
+      if (prev && (prev.textContent.indexOf('QR content') !== -1 || prev.textContent.indexOf('içerik') !== -1)) return;
+    }
+    /* Skip link text (URLs) and textarea default text (user-editable samples). */
+    if (par && par.tagName === 'A') return;
+    if (par && par.tagName === 'TEXTAREA') return;
+    /* Preserve select-option values so value-compared tools keep working. */
+    if (par && par.tagName === 'OPTION' && EXACT[v] !== undefined && !par.hasAttribute('value')) {
+      par.setAttribute('value', v);
+    }
+    var nv = translateString(v);
+    if (nv !== v) node.nodeValue = nv;
+  }
+  function translateAttrs(el) {
+    var ph = el.getAttribute && el.getAttribute('placeholder');
+    if (ph && EXACT[ph] !== undefined) el.setAttribute('placeholder', EXACT[ph]);
+    var ti = el.getAttribute && el.getAttribute('title');
+    if (ti && EXACT[ti] !== undefined) el.setAttribute('title', EXACT[ti]);
+    var al = el.getAttribute && el.getAttribute('aria-label');
+    if (al && EXACT[al] !== undefined) el.setAttribute('aria-label', EXACT[al]);
+  }
+  function translateTree(root) {
+    if (!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(translateNode);
+    var els = root.querySelectorAll ? root.querySelectorAll('input,textarea,select,button,a') : [];
+    for (var i = 0; i < els.length; i++) translateAttrs(els[i]);
+    translateAttrs(root);
+  }
+  function translateHeroRate() {
+    var rm = document.querySelector('.tool-hero .rate-msg');
+    if (!rm) return;
+    var walker = document.createTreeWalker(rm, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(function (tn) {
+      var nv = translateString(tn.nodeValue);
+      if (nv !== tn.nodeValue) tn.nodeValue = nv;
+    });
+  }
+  function translatePdfTextValue() {
+    var root = document.getElementById('tool-root');
+    if (!root || root.getAttribute('data-tool') !== 'pdf-to-text') return;
+    var ta = root.querySelector('textarea');
+    if (!ta) return;
+    var v = ta.value;
+    if (!v) return;
+    var nv = v.split('Extracting text...').join('Metin çıkarılıyor...')
+      .split('Error: ').join('Hata: ')
+      .split('--- Page ').join('--- Sayfa ');
+    if (nv !== v) ta.value = nv;
+  }
+  var busy = false;
+  function runAll() {
+    if (busy) return; busy = true;
+    try {
+      translateTree(document.getElementById('tool-root'));
+      translateHeroRate();
+      translatePdfTextValue();
+    } catch (e) {}
+    busy = false;
+  }
+  function initWidgetTr() {
+    runAll();
+    var root = document.getElementById('tool-root');
+    if (root && window.MutationObserver) {
+      var mo = new MutationObserver(function () { runAll(); });
+      mo.observe(root, { childList: true, subtree: true, characterData: true });
+    }
+    var rm = document.querySelector('.tool-hero .rate-msg');
+    if (rm && window.MutationObserver) {
+      var mo2 = new MutationObserver(function () { translateHeroRate(); });
+      mo2.observe(rm, { childList: true, subtree: true, characterData: true });
+    }
+    /* pdf-to-text writes system text into a textarea value (no DOM
+       mutation fires), so poll that one readonly output only. */
+    var rootEl = document.getElementById('tool-root');
+    if (rootEl && rootEl.getAttribute('data-tool') === 'pdf-to-text') {
+      setInterval(translatePdfTextValue, 800);
+    }
+  }
+  window.__initWidgetTr = initWidgetTr;
+})();
+
+  onReady(function () {
+    buildSwitcher();
+    var dark = document.getElementById('darkToggle');
+    if (dark) {
+      var setLabel = function () { dark.textContent = document.body.classList.contains('dark') ? TR.lightLabel : TR.darkLabel; };
+      dark.title = TR.darkTitle; dark.setAttribute('aria-label', TR.darkTitle);
+      setLabel();
+      dark.addEventListener('click', function () { setTimeout(setLabel, 0); });
+    }
+    var badge = document.getElementById('useBadge');
+    if (badge) badge.textContent = TR.useBadge.replace('{n}', lsGet('fpt_usage', 0));
+    var chips = document.querySelectorAll('#catChips .chip');
+    if (chips.length && chips[0].textContent === 'All') chips[0].textContent = TR.allCat;
+    document.querySelectorAll('.tool-actions .action-label').forEach(function (lab) {
+      var t = lab.textContent;
+      if (t === 'Favorite') lab.textContent = TR.favAction;
+      else if (t === 'Rate this tool') lab.textContent = TR.rateAction;
+      else if (t === 'Share') lab.textContent = TR.shareAction;
+    });
+    var star = document.querySelector('.tool-hero .fav-star');
+    if (star) { star.title = TR.favAction; star.setAttribute('aria-label', TR.favAction); }
+    document.querySelectorAll('.tool-hero .share-btn').forEach(function (a) {
+      var t = a.getAttribute('title') || a.getAttribute('aria-label') || '';
+      var m = /Share on (.+)$/.exec(t);
+      if (m) { var nt = TR.shareOn.replace('{name}', m[1]); a.title = nt; a.setAttribute('aria-label', nt); }
+    });
+    var rateMsg = document.querySelector('.tool-hero .rate-msg');
+    var rootEl = document.getElementById('tool-root');
+    if (rateMsg && rootEl) {
+      var ratings = lsGet('fpt_ratings', {});
+      var my = ratings[rootEl.getAttribute('data-tool')] || 0;
+      if (my) rateMsg.textContent = TR.rateYour.replace('{n}', my);
+    }
+    document.querySelectorAll('.fav-star').forEach(function (s) { s.title = TR.favAction; s.setAttribute('aria-label', TR.favAction); });
+    var wa = document.getElementById('wa-float-btn');
+    if (wa) { wa.title = TR.waChat; wa.setAttribute('aria-label', TR.waChat); }
+    var ban = document.getElementById('adCookieBanner');
+    if (ban) {
+      var sp = ban.querySelector('span');
+      if (sp) sp.textContent = 'Ziyaretleri anlamak ve sitemizi iyileştirmek için analiz (Google Analytics) çerezleri kullanıyoruz. Analitik çerezlere izin vermek için kabul edin veya reddedin.';
+      var acc = document.getElementById('adCookieAccept'); if (acc) acc.textContent = 'Kabul et';
+      var dec = document.getElementById('adCookieDecline'); if (dec) dec.textContent = 'Reddet';
+    }
+    initCarouselTr();
+    if (window.__initWidgetTr) window.__initWidgetTr();
+  });
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Yukarı dön" title="Yukarı dön"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+(function(){
+'use strict';
+function $(id){return document.getElementById(id);}
+
+/* ---------- Morse table ---------- */
+var MORSE={'A':'.-','B':'-...','C':'-.-.','D':'-..','E':'.','F':'..-.','G':'--.','H':'....','I':'..','J':'.---','K':'-.-','L':'.-..','M':'--','N':'-.','O':'---','P':'.--.','Q':'--.-','R':'.-.','S':'...','T':'-','U':'..-','V':'...-','W':'.--','X':'-..-','Y':'-.--','Z':'--..','0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.','.':'.-.-.-',',':'--..--','?':'..--..',"'":'.----.','!':'-.-.--','/':'-..-.','(':'-.--.',')':'-.--.-','&':'.-...',':':'---...',';':'-.-.-.','=':'-...-','+':'.-.-.','-':'-....-','_':'..--.-','"':'.-..-.','$':'...-..-','@':'.--.-.'};
+var REV={};var _k;for(_k in MORSE){REV[MORSE[_k]]=_k;}
+
+function encodeText(text){
+  var out=[],skipped=0,i,ch,up=text.toUpperCase();
+  for(i=0;i<up.length;i++){
+    ch=up[i];
+    if(ch===' '){out.push('/');}
+    else if(MORSE[ch]){out.push(MORSE[ch]);}
+    else if(ch==='\n'||ch==='\r'||ch==='\t'){out.push('/');}
+    else{skipped++;}
+  }
+  return {morse:out.join(' '),skipped:skipped};
+}
+function decodeMorse(morse){
+  var s=morse;
+  var words=s.split(/\s*\/\s*|\s{2,}/),out=[],w,g,parts,j;
+  for(w=0;w<words.length;w++){
+    if(!words[w].trim()){continue;}
+    parts=words[w].trim().split(/\s+/);
+    for(j=0;j<parts.length;j++){
+      g=parts[j];
+      out.push(REV[g]||'?');
+    }
+    out.push(' ');
+  }
+  return out.join('').replace(/\s+$/,'');
+}
+
+/* ---------- Elements ---------- */
+var textEl=$('mc-text'),morseEl=$('mc-morse'),statusEl=$('mc-status');
+var syncing=false;
+
+function setStatus(msg){statusEl.textContent=msg||'';}
+function skippedNote(n){
+  if(n>0){setStatus('Mors kalıbı olmayan '+n+' desteklenmeyen karakter atlandı.');}
+  else{setStatus('');}
+}
+
+/* ---------- Counters + strip + duration ---------- */
+function updateCounts(){
+  var t=textEl.value,m=morseEl.value;
+  var chars=t.replace(/\s/g,'').length;
+  var words=t.trim()?t.trim().split(/\s+/).length:0;
+  var symbols=(m.match(/[.-]/g)||[]).length;
+  var groups=m.replace(/\//g,' ').trim()?m.replace(/\//g,' ').trim().split(/\s+/).length:0;
+  $('mc-counts').textContent='Boşluksuz metin karakteri: '+chars+'. Kelime: '+words+'. Mors sembolü: '+symbols+'. Mors grubu: '+groups+'.';
+  updateDuration();
+  renderStrip();
+}
+function morseTokens(){
+  var s=morseEl.value.replace(/\s{2,}/g,' / ').replace(/\s*\/\s*/g,' / ').trim();
+  return s?s.split(' '):[];
+}
+function renderStrip(){
+  var strip=$('mc-strip'),chips=$('mc-chips');
+  strip.innerHTML='';chips.innerHTML='';
+  var toks=morseTokens(),i,j,t,ch,code,bar,gap;
+  if(!toks.length){strip.innerHTML='<span style="color:var(--muted);font-size:13px">Zaman çizelgesi, gösterilecek Mors kodu olduğunda burada görünür.</span>';return;}
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){gap=document.createElement('span');gap.className='mc-wgap';strip.appendChild(gap);continue;}
+    for(j=0;j<t.length;j++){
+      bar=document.createElement('span');
+      bar.className='mc-bar '+(t[j]==='-'?'dash':'dot');
+      strip.appendChild(bar);
+    }
+    if(i<toks.length-1&&toks[i+1]!=='/'){gap=document.createElement('span');gap.className='mc-gap';strip.appendChild(gap);}
+  }
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){continue;}
+    ch=REV[t]||'?';
+    code=t;
+    (function(ch,code){
+      var b=document.createElement('button');
+      b.type='button';b.className='mc-chip';b.textContent=ch+'  '+code;
+      b.title='Tek başına çal: '+ch;
+      b.addEventListener('click',function(){playMorse(code,{single:true});});
+      chips.appendChild(b);
+    })(ch,code);
+  }
+}
+
+/* ---------- Live sync ---------- */
+function textToMorseLive(){
+  if(syncing){return;}
+  syncing=true;
+  var r=encodeText(textEl.value);
+  morseEl.value=r.morse;
+  skippedNote(r.skipped);
+  syncing=false;
+  updateCounts();
+}
+function morseToTextLive(){
+  if(syncing){return;}
+  syncing=true;
+  textEl.value=decodeMorse(morseEl.value);
+  setStatus('');
+  syncing=false;
+  updateCounts();
+}
+textEl.addEventListener('input',textToMorseLive);
+morseEl.addEventListener('input',morseToTextLive);
+
+/* ---------- Keypad ---------- */
+function keypadInsert(s){
+  var pos=morseEl.selectionStart||morseEl.value.length;
+  morseEl.value=morseEl.value.slice(0,pos)+s+morseEl.value.slice(morseEl.selectionEnd||pos);
+  morseEl.focus();
+  morseEl.selectionStart=morseEl.selectionEnd=pos+s.length;
+  morseToTextLive();
+}
+$('mc-key-dot').addEventListener('click',function(){keypadInsert('.');});
+$('mc-key-dash').addEventListener('click',function(){keypadInsert('-');});
+$('mc-key-space').addEventListener('click',function(){keypadInsert(' ');});
+$('mc-key-word').addEventListener('click',function(){keypadInsert(' / ');});
+$('mc-key-del').addEventListener('click',function(){
+  if(morseEl.value.length){morseEl.value=morseEl.value.slice(0,-1);morseToTextLive();}
+});
+$('mc-key-clear').addEventListener('click',function(){
+  morseEl.value='';morseToTextLive();
+});
+
+/* ---------- Copy / share / download ---------- */
+function copyText(str,msg){
+  function done(){setStatus(msg);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(str).then(done,function(){fallbackCopy(str);done();});
+  }else{fallbackCopy(str);done();}
+}
+function fallbackCopy(str){
+  var ta=document.createElement('textarea');
+  ta.value=str;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  ta.remove();
+}
+function downloadFile(name,content,type){
+  var blob=new Blob([content],{type:type||'text/plain'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+}
+
+/* ---------- Son dönüşümler ---------- */
+var recent=[];
+function addRecent(){
+  var t=textEl.value.trim(),m=morseEl.value.trim();
+  if(!t||!m){setStatus('Önce biraz metin yazın, sonra dönüştürün.');return;}
+  if(recent.length&&recent[0].text===t&&recent[0].morse===m){return;}
+  recent.unshift({text:t,morse:m});
+  if(recent.length>8){recent.length=8;}
+  renderRecent();
+}
+function renderRecent(){
+  var box=$('mc-recent');box.innerHTML='';
+  if(!recent.length){box.innerHTML='<p class="mc-sub">Henüz dönüşüm yok. Metin veya Mors dönüştürün, burada görünecek.</p>';return;}
+  recent.forEach(function(item){
+    var d=document.createElement('div');d.className='mc-recent-item';
+    var t=document.createElement('div');t.className='mc-recent-text';t.textContent=item.text;
+    var mo=document.createElement('div');mo.className='mc-recent-morse';mo.textContent=item.morse;
+    var row=document.createElement('div');row.className='btn-row';
+    var b1=document.createElement('button');b1.type='button';b1.className='btn secondary';b1.textContent='Metni Kopyala';
+    b1.addEventListener('click',function(){copyText(item.text,'Metin kopyalandı.');});
+    var b2=document.createElement('button');b2.type='button';b2.className='btn secondary';b2.textContent="Mors'u Kopyala";
+    b2.addEventListener('click',function(){copyText(item.morse,"Mors kopyalandı.");});
+    row.appendChild(b1);row.appendChild(b2);
+    d.appendChild(t);d.appendChild(mo);d.appendChild(row);
+    box.appendChild(d);
+  });
+}
+$('mc-clear-recent').addEventListener('click',function(){recent=[];renderRecent();setStatus('Son dönüşümler temizlendi.');});
+
+/* ---------- Action buttons ---------- */
+$('mc-to-morse').addEventListener('click',function(){
+  var r=encodeText(textEl.value);
+  morseEl.value=r.morse;skippedNote(r.skipped);updateCounts();addRecent();
+});
+$('mc-to-text').addEventListener('click',function(){
+  textEl.value=decodeMorse(morseEl.value);setStatus('');updateCounts();addRecent();
+});
+$('mc-copy-morse').addEventListener('click',function(){copyText(morseEl.value,"Mors kopyalandı.");});
+$('mc-copy-text').addEventListener('click',function(){copyText(textEl.value,'Metin kopyalandı.');});
+$('mc-copy-both').addEventListener('click',function(){copyText(textEl.value+'\n'+morseEl.value,'Metin ve Mors kopyalandı.');});
+$('mc-share').addEventListener('click',function(){
+  var pair=textEl.value+'\n'+morseEl.value;
+  if(navigator.share){
+    navigator.share({title:'Mors Kodu Çevirici',text:pair}).catch(function(){});
+  }else{
+    copyText(pair,'Paylaşım burada kullanılamıyor — metin ve Mors bunun yerine kopyalandı.');
+  }
+});
+$('mc-share-link').addEventListener('click',function(){
+  var link=location.origin+location.pathname+'#text='+encodeURIComponent(textEl.value);
+  copyText(link,'Paylaşım bağlantısı kopyalandı.');
+});
+$('mc-download').addEventListener('click',function(){
+  downloadFile('morse-code.txt',morseEl.value.trim());
+  setStatus("Mors, morse-code.txt olarak kaydedildi.");
+});
+
+/* ---------- Reference grid ---------- */
+(function buildRef(){
+  var grid=$('mc-ref-grid');
+  var order='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,?\'!/()&:;=+-_"$@'.split('');
+  order.forEach(function(ch){
+    var d=document.createElement('div');
+    var b=document.createElement('b');b.textContent=ch;
+    var c=document.createElement('code');c.textContent=MORSE[ch];
+    d.appendChild(b);d.appendChild(c);
+    grid.appendChild(d);
+  });
+})();
+
+/* ---------- Audio engine ---------- */
+var audioCtx=null,masterGain=null,playToken=0,flashTimers=[],chipTimers=[];
+function unitMs(){return 1200/parseFloat($('mc-speed').value);}
+function gapUnitMs(){return 1200/parseFloat($('mc-spacing').value);}
+function toneHz(){return parseFloat($('mc-tone').value);}
+function volumeFrac(){return parseFloat($('mc-volume').value)/100;}
+function ensureCtx(){
+  if(!audioCtx){
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){return null;}
+    audioCtx=new AC();
+  }
+  if(audioCtx.state==='suspended'){audioCtx.resume();}
+  return audioCtx;
+}
+/* Build a schedule of {tone:boolean, ms:number} events from a Morse string. */
+function buildEvents(morseStr){
+  var u=unitMs(),g=gapUnitMs(),ev=[];
+  var s=morseStr.replace(/\s{2,}/g,' / ').replace(/\s*\/\s*/g,' / ').trim();
+  if(!s){return ev;}
+  var toks=s.split(' '),i,j,t;
+  for(i=0;i<toks.length;i++){
+    t=toks[i];
+    if(t==='/'){
+      ev.push({tone:false,ms:4*g});
+      continue;
+    }
+    for(j=0;j<t.length;j++){
+      if(t[j]!=='.'&&t[j]!=='-'){continue;}
+      ev.push({tone:true,ms:(t[j]==='-'?3*u:u)});
+      ev.push({tone:false,ms:u});
+    }
+    if(i<toks.length-1&&toks[i+1]!=='/'){
+      ev.push({tone:false,ms:Math.max(0,3*g-u)});
+    }
+  }
+  while(ev.length&&!ev[ev.length-1].tone){ev.pop();}
+  return ev;
+}
+function eventsTotalMs(ev){
+  var total=0,i;for(i=0;i<ev.length;i++){total+=ev[i].ms;}
+  return total;
+}
+function updateDuration(){
+  var total=eventsTotalMs(buildEvents(morseEl.value));
+  $('mc-duration').textContent='Tahmini ses süresi: '+(total/1000).toFixed(2)+' saniye';
+}
+function clearFlashTimers(){
+  flashTimers.forEach(function(id){clearTimeout(id);});
+  chipTimers.forEach(function(id){clearTimeout(id);});
+  flashTimers=[];chipTimers=[];
+  $('mc-flash').classList.remove('on');
+  var chips=document.querySelectorAll('#mc-chips .mc-chip.playing');
+  chips.forEach(function(c){c.classList.remove('playing');});
+}
+function stopPlayback(){
+  playToken++;
+  clearFlashTimers();
+  if(masterGain){try{masterGain.disconnect();}catch(e){} masterGain=null;}
+  if(navigator.vibrate){try{navigator.vibrate(0);}catch(e){}}
+}
+function playMorse(morseStr,opts){
+  opts=opts||{};
+  var ev=buildEvents(morseStr);
+  if(!ev.length){setStatus('Çalınacak bir şey yok — önce biraz metin yazın.');return;}
+  stopPlayback();
+  var ctx=ensureCtx();
+  if(!ctx){setStatus('Ses bu tarayıcıda kullanılamıyor.');return;}
+  var token=++playToken;
+  var total=eventsTotalMs(ev);
+  masterGain=ctx.createGain();
+  masterGain.gain.value=volumeFrac()*0.5;
+  masterGain.connect(ctx.destination);
+  var freq=toneHz(),t0=ctx.currentTime+0.06,offset=0,i,e;
+  var flashOn=$('mc-flash-chk').checked;
+  var vibOn=$('mc-vibrate-chk').checked;
+  var vibPattern=[],vibTotal=0;
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#mc-chips .mc-chip'));
+  var letterIdx=-1;
+  for(i=0;i<ev.length;i++){
+    e=ev[i];
+    if(e.tone){
+      (function(start,dur){
+        var osc=ctx.createOscillator(),gn=ctx.createGain();
+        osc.type='sine';osc.frequency.value=freq;
+        gn.gain.setValueAtTime(0.0001,start);
+        gn.gain.linearRampToValueAtTime(1,start+0.006);
+        gn.gain.setValueAtTime(1,start+Math.max(0.006,dur/1000-0.006));
+        gn.gain.linearRampToValueAtTime(0.0001,start+dur/1000);
+        osc.connect(gn);gn.connect(masterGain);
+        osc.start(start);osc.stop(start+dur/1000+0.03);
+      })(t0+offset/1000,e.ms);
+      if(flashOn){
+        (function(at,dur){
+          flashTimers.push(setTimeout(function(){
+            if(token!==playToken){return;}
+            $('mc-flash').classList.add('on');
+            flashTimers.push(setTimeout(function(){
+              if(token!==playToken){return;}
+              $('mc-flash').classList.remove('on');
+            },dur));
+          },at));
+        })(offset,e.ms);
+      }
+      if(vibOn&&vibTotal<30000){vibPattern.push(Math.round(e.ms));vibTotal+=e.ms;}
+    }else{
+      if(vibOn&&vibPattern.length&&vibTotal<30000){vibPattern.push(Math.round(e.ms));vibTotal+=e.ms;}
+    }
+    offset+=e.ms;
+  }
+  if(vibOn&&vibPattern.length&&navigator.vibrate){
+    try{navigator.vibrate(vibPattern);}catch(err){}
+  }
+  /* Highlight chips during full playback (skip for single-character plays). */
+  if(!opts.single&&chips.length){
+    var toks=morseTokens(),acc=0,ci=0,evIdx=0;
+    var u=unitMs(),g=gapUnitMs();
+    for(ci=0;ci<toks.length;ci++){
+      if(toks[ci]==='/'){acc+=4*g;continue;}
+      (function(start,chip){
+        chipTimers.push(setTimeout(function(){
+          if(token!==playToken){return;}
+          chip.classList.add('playing');
+          chipTimers.push(setTimeout(function(){chip.classList.remove('playing');},Math.max(120,start+0)));
+        },start));
+      })(acc,chips[ci]);
+      acc+=toks[ci].length*2*u+Math.max(0,3*g-u);
+      evIdx++;
+    }
+  }
+  setTimeout(function(){
+    if(token!==playToken){return;}
+    clearFlashTimers();
+    if($('mc-repeat-chk').checked&&!opts.single){
+      playMorse(morseStr,{});
+    }else if(opts.onDone){
+      opts.onDone();
+    }
+  },total+80);
+}
+$('mc-play').addEventListener('click',function(){
+  if(!morseEl.value.trim()){setStatus('Çalınacak bir şey yok — önce biraz metin yazın.');return;}
+  playMorse(morseEl.value,{});
+});
+$('mc-stop').addEventListener('click',function(){stopPlayback();setStatus('Oynatma durduruldu.');});
+
+/* ---------- WAV download ---------- */
+$('mc-wav').addEventListener('click',function(){
+  var ev=buildEvents(morseEl.value);
+  var total=eventsTotalMs(ev);
+  if(!ev.length){setStatus('Kaydedilecek bir şey yok — önce biraz metin yazın.');return;}
+  if(total>180000){setStatus('Ses 3 dakikadan uzun. İndirmeden önce mesajı kısaltın veya hızı artırın.');return;}
+  var sr=22050,freq=toneHz(),vol=volumeFrac()*0.6;
+  var n=Math.floor(total/1000*sr);
+  var data=new Int16Array(n),pos=0,i,j,s,phase=0,step=2*Math.PI*freq/sr;
+  for(i=0;i<ev.length;i++){
+    var len=Math.floor(ev[i].ms/1000*sr);
+    for(j=0;j<len&&pos<n;j++){
+      if(ev[i].tone){
+        var fade=Math.min(1,Math.min(j, len-j)/ (0.005*sr) );
+        s=Math.sin(phase)*vol*fade;
+        phase+=step;
+      }else{s=0;}
+      data[pos++]=Math.max(-32768,Math.min(32767,Math.round(s*32767)));
+    }
+  }
+  var buf=new ArrayBuffer(44+n*2),v=new DataView(buf);
+  function wstr(o,st){for(var k=0;k<st.length;k++){v.setUint8(o+k,st.charCodeAt(k));}}
+  wstr(0,'RIFF');v.setUint32(4,36+n*2,true);wstr(8,'WAVE');wstr(12,'fmt ');
+  v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);
+  wstr(36,'data');v.setUint32(40,n*2,true);
+  for(i=0;i<n;i++){v.setInt16(44+i*2,data[i],true);}
+  var blob=new Blob([buf],{type:'audio/wav'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='morse-code.wav';
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);
+  setStatus('WAV dosyası indirildi.');
+});
+
+/* ---------- Sliders ---------- */
+function bindSlider(id,outId,fmt){
+  var el=$(id),out=$(outId);
+  function upd(){out.textContent=fmt(parseFloat(el.value));updateDuration();}
+  el.addEventListener('input',upd);
+  upd();
+}
+bindSlider('mc-speed','mc-speed-out',function(v){return v+' WPM';});
+bindSlider('mc-spacing','mc-spacing-out',function(v){return v+' WPM';});
+bindSlider('mc-tone','mc-tone-out',function(v){return v+' Hz';});
+bindSlider('mc-volume','mc-volume-out',function(v){return v+'%';});
+
+/* ---------- Dinleme alıştırması ---------- */
+var MIXED=['HELLO','WORLD','MORSE','RADIO','SIGNAL','PRACTICE','LEARN','CODE','LIGHT','SOUND','FRIEND','SECRET','BRAVO','OCEAN','TIGER','APPLE','MUSIC','TRAVEL','GARDEN','WINTER','HAPPY','SMILE','RIVER','CLOUD','STORM','PEACE','BIRD','STAR','MOON','NIGHT'];
+var NUMBERS=['73','2026','88','123','45','99','2024','7','100','555','G4XYZ','K2ABC','CQ','DE','599','1000'];
+var practiceTarget='',scoreCorrect=0,scoreTotal=0,weakMap={};
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function weakList(){
+  var keys=Object.keys(weakMap);
+  keys.sort(function(a,b){return weakMap[b]-weakMap[a];});
+  return keys;
+}
+function updatePracticeUI(){
+  $('mc-practice-score').textContent='Puan: '+scoreTotal+' soruda '+scoreCorrect+' doğru';
+  var keys=weakList();
+  $('mc-practice-weak').textContent=keys.length?('Zayıf karakterler: '+keys.map(function(k){return k+' ('+weakMap[k]+')';}).join(', ')):'Zayıf karakterler: henüz yok. Alıştırmada kaçırdığınız karakterler burada görünecek.';
+}
+function playPracticeItem(word){
+  practiceTarget=word.toUpperCase();
+  $('mc-practice-heard').value='';
+  $('mc-practice-status').textContent='Dinleniyor… duyduğunuzu yazın, ardından Cevabı kontrol et düğmesine basın.';
+  playMorse(encodeText(practiceTarget).morse,{});
+}
+$('mc-practice-play').addEventListener('click',function(){
+  var cat=$('mc-practice-cat').value,word;
+  if(cat==='numbers'){word=pick(NUMBERS);}
+  else if(cat==='weak'){
+    var keys=weakList();
+    word=keys.length?pick(MIXED):pick(MIXED);
+    if(keys.length){word=keys.slice(0,3).join('');}
+  }else{word=pick(MIXED);}
+  playPracticeItem(word);
+});
+$('mc-practice-replay').addEventListener('click',function(){
+  if(!practiceTarget){$('mc-practice-status').textContent='Önce bir alıştırma kelimesi çalın.';return;}
+  playMorse(encodeText(practiceTarget).morse,{});
+});
+$('mc-practice-custom-btn').addEventListener('click',function(){
+  var w=$('mc-practice-custom').value.trim().toUpperCase();
+  if(!w){$('mc-practice-status').textContent='Önce özel bir kelime veya cümle girin (en fazla 40 karakter).';return;}
+  playPracticeItem(w);
+  $('mc-practice-custom').value='';
+});
+$('mc-practice-drill').addEventListener('click',function(){
+  var keys=weakList();
+  var word=keys.length?keys.slice(0,3).join(''):pick(MIXED);
+  playPracticeItem(word);
+  $('mc-practice-status').textContent=keys.length?('Zayıf karakterler çalışılıyor: '+keys.slice(0,3).join(', ')):'Henüz zayıf karakter yok — bunun yerine rastgele bir kelime çalınıyor.';
+});
+function checkPractice(){
+  var heard=$('mc-practice-heard').value.trim().toUpperCase();
+  if(!practiceTarget){$('mc-practice-status').textContent='Önce bir alıştırma kelimesi çalın.';return;}
+  if(!heard){$('mc-practice-status').textContent='Önce duyduğunuzu yazın.';return;}
+  scoreTotal++;
+  if(heard===practiceTarget){
+    scoreCorrect++;
+    $('mc-practice-status').textContent='Doğru! "'+practiceTarget+'" — aferin.';
+  }else{
+    $('mc-practice-status').textContent='Tam değil — kelime "'+practiceTarget+'" idi. Duyduğunuz: "'+heard+'".';
+    var max=Math.max(heard.length,practiceTarget.length),i;
+    for(i=0;i<max;i++){
+      var a=heard[i]||'',b=practiceTarget[i]||'';
+      if(a!==b&&b&&b!==' '){weakMap[b]=(weakMap[b]||0)+1;}
+    }
+  }
+  updatePracticeUI();
+}
+$('mc-practice-check').addEventListener('click',checkPractice);
+$('mc-practice-heard').addEventListener('keydown',function(e){
+  if(e.key==='Enter'){e.preventDefault();checkPractice();}
+});
+$('mc-practice-reset').addEventListener('click',function(){
+  scoreCorrect=0;scoreTotal=0;weakMap={};practiceTarget='';
+  updatePracticeUI();
+  $('mc-practice-status').textContent = 'Puan ve zayıf karakterler temizlendi.';
+});
+
+/* ---------- Tap key ---------- */
+var tapPattern='',tapSent='',tapDrill='',tapDownAt=0,tapLetterTimer=null,tapWordTimer=null,tapKeyDown=false;
+function tapUnit(){return 1200/parseFloat($('mc-speed').value);}
+function tapUpdate(){
+  $('mc-tap-letter').textContent='Geçerli harf: '+(tapPattern?tapPattern:'henüz yok');
+  $('mc-tap-sent').textContent='Gönderilen metin: '+(tapSent?tapSent:'henüz yok');
+  $('mc-tap-target').textContent=tapDrill?('Gönderme alıştırma hedefi: '+tapDrill):'Gönderme alıştırma hedefi: yok. Bir kelime alıştırması için alıştırma başlatın.';
+}
+function tapCloseLetter(){
+  if(!tapPattern){return;}
+  var ch=REV[tapPattern]||'?';
+  tapSent+=ch;
+  tapPattern='';
+  tapUpdate();
+}
+function tapCloseWord(){
+  tapCloseLetter();
+  if(tapSent&&tapSent[tapSent.length-1]!==' '){tapSent+=' ';}
+  tapUpdate();
+}
+function tapPressStart(){
+  if(tapKeyDown){return;}
+  tapKeyDown=true;
+  tapDownAt=Date.now();
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+}
+function tapPressEnd(){
+  if(!tapKeyDown){return;}
+  tapKeyDown=false;
+  var dur=Date.now()-tapDownAt,u=tapUnit();
+  tapPattern+=dur<2*u?'.':'-';
+  tapUpdate();
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapLetterTimer=setTimeout(tapCloseLetter,3*u);
+  tapWordTimer=setTimeout(tapCloseWord,7*u);
+}
+var tapBtn=$('mc-tapkey');
+tapBtn.addEventListener('pointerdown',function(e){e.preventDefault();tapPressStart();});
+tapBtn.addEventListener('pointerup',function(e){e.preventDefault();tapPressEnd();});
+tapBtn.addEventListener('pointerleave',function(){if(tapKeyDown){tapPressEnd();}});
+tapBtn.addEventListener('contextmenu',function(e){e.preventDefault();});
+tapBtn.addEventListener('keydown',function(e){
+  if(e.key===' '||e.key==='Spacebar'){e.preventDefault();tapPressStart();}
+});
+tapBtn.addEventListener('keyup',function(e){
+  if(e.key===' '||e.key==='Spacebar'){e.preventDefault();tapPressEnd();}
+});
+$('mc-tap-drill').addEventListener('click',function(){
+  tapDrill=pick(MIXED);
+  tapSent='';tapPattern='';
+  tapUpdate();
+  $('mc-tap-status').textContent='Alıştırma başladı. "'+tapDrill+'" kelimesini dokunma tuşuyla girin.';
+});
+$('mc-tap-check').addEventListener('click',function(){
+  if(!tapDrill){$('mc-tap-status').textContent='Önce bir gönderme alıştırması başlatın.';return;}
+  tapCloseLetter();
+  var sent=tapSent.trim(),target=tapDrill,i,match=0;
+  for(i=0;i<Math.min(sent.length,target.length);i++){if(sent[i]===target[i]){match++;}}
+  $('mc-tap-status').textContent=''+target.length+' karakterden '+match+' tanesini doğru gönderdiniz. Gönderilen: "'+sent+'". Hedef: "'+target+'".';
+});
+$('mc-tap-use').addEventListener('click',function(){
+  tapCloseLetter();
+  var sent=tapSent.trim();
+  if(!sent){$('mc-tap-status').textContent='Henüz bir şey gönderilmedi — önce dokunma tuşunu kullanın.';return;}
+  textEl.value=sent;
+  textToMorseLive();
+  $('mc-tap-status').textContent = 'Gönderilen metin Metin kutusuna taşındı.';
+});
+$('mc-tap-clear').addEventListener('click',function(){
+  tapSent='';tapPattern='';tapDrill='';
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapUpdate();
+  $('mc-tap-status').textContent = 'Gönderim temizlendi.';
+});
+
+/* ---------- Varsayılanlara sıfırla ---------- */
+$('mc-reset').addEventListener('click',function(){
+  stopPlayback();
+  textEl.value='';morseEl.value='';
+  recent=[];renderRecent();
+  scoreCorrect=0;scoreTotal=0;weakMap={};practiceTarget='';
+  $('mc-practice-heard').value='';$('mc-practice-custom').value='';
+  updatePracticeUI();
+  $('mc-practice-status').textContent='';
+  tapSent='';tapPattern='';tapDrill='';
+  clearTimeout(tapLetterTimer);clearTimeout(tapWordTimer);
+  tapUpdate();
+  $('mc-tap-status').textContent='';
+  $('mc-speed').value=15;$('mc-spacing').value=15;$('mc-tone').value=600;$('mc-volume').value=50;
+  $('mc-speed-out').textContent='15 WPM';$('mc-spacing-out').textContent='15 WPM';
+  $('mc-tone-out').textContent='600 Hz';$('mc-volume-out').textContent='50%';
+  $('mc-flash-chk').checked=false;$('mc-repeat-chk').checked=false;$('mc-vibrate-chk').checked=false;
+  setStatus('Varsayılanlar geri yüklendi.');
+  updateCounts();
+});
+
+/* ---------- Init: share-link hash + first render ---------- */
+(function init(){
+  var h=location.hash||'';
+  if(h.indexOf('#text=')===0){
+    try{
+      var v=decodeURIComponent(h.slice(6));
+      if(v){textEl.value=v;}
+    }catch(e){}
+  }
+  if(textEl.value){textToMorseLive();}else{updateCounts();}
+  updatePracticeUI();
+  tapUpdate();
+})();
+})();
+</script>
+</body></html>
