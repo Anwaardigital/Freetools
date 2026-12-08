@@ -172,7 +172,7 @@
     'pdf-merger', 'word-counter', 'link-shortener', 'age-calculator',
     'color-picker', 'images-to-pdf'];
   function featCardTr(slug) {
-    var src = document.querySelector('.tool-card[href="tools/' + slug + '.html"]');
+    var src = document.querySelector('.tool-card[href$="/' + slug + '.html"]');
     if (!src) return null;
     var ticonEl = src.querySelector('.ticon'); var iconHtml = ticonEl ? ticonEl.innerHTML : '';
     var name = src.querySelector('h3').textContent;
@@ -182,11 +182,11 @@
     var ic = document.createElement('div'); ic.className = 'feat-icon'; ic.innerHTML = iconHtml;
     var h = document.createElement('h3'); h.textContent = name;
     var p = document.createElement('p'); p.textContent = desc;
-    var open = document.createElement('a'); open.className = 'feat-open'; open.href = 'tools/' + slug + '.html';
+    var open = document.createElement('a'); open.className = 'feat-open'; open.href = '/tr/tools/' + slug + '.html';
     var osp = document.createElement('span'); osp.textContent = TR.openBtn;
     open.appendChild(osp); open.appendChild(document.createTextNode(' ›'));
     card.appendChild(ic); card.appendChild(h); card.appendChild(p); card.appendChild(open);
-    card.addEventListener('click', function () { location.href = 'tools/' + slug + '.html'; });
+    card.addEventListener('click', function () { location.href = '/tr/tools/' + slug + '.html'; });
     return card;
   }
   function initCarouselTr() {
