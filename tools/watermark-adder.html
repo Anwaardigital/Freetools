@@ -59,7 +59,7 @@
           "name": "Is it really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks added by us. The only watermark on the result is the text you type yourself."
           }
         },
         {
@@ -67,7 +67,7 @@
           "name": "Is my data private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Absolutely. The image is drawn on a canvas inside your browser and the watermark is added there. Your photo is never uploaded to any server, and closing the page discards it."
           }
         },
         {
@@ -75,7 +75,7 @@
           "name": "What should my watermark say?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your name, brand or website. Keep it short — one or two words read best on a photo."
+            "text": "Your name, brand, shop name or website — whatever helps a viewer find you again. Keep it short: one to three words, or one short web address, read best on a photo."
           }
         },
         {
@@ -83,7 +83,71 @@
           "name": "Will the watermark stop theft?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It discourages casual copying, but a determined person can crop or cover it. Put it somewhere visible but not over the main subject, and keep your original files safe."
+            "text": "It discourages casual copying and makes the owner obvious, but a determined person can crop a corner, cover the text or edit it out. Treat it as a signature and a deterrent, not as a lock, and keep your original files safe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which format is downloaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A PNG file at the same width and height as your original image. PNG keeps the text edges sharp, but the file can be larger than a JPG, so compress it afterwards if you need a small file for a website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add a logo image instead of text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This tool adds text only — it draws your words in bold white letters with a dark outline so they stay readable on light and dark photos. If your logo is mainly a name, typing that name gives a clean, consistent result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which position is best?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bottom right is the classic choice and stays out of the way of most subjects. Use the centre at low opacity for preview or proof images you do not want reused, and avoid corners that are likely to be cropped out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What opacity should I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Around 0.4 to 0.6 suits most photos: clearly readable, but not louder than the picture. Go lower, near 0.25, for a large centre watermark, and higher, near 0.8, for a small corner signature on a busy background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I watermark many photos at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This tool handles one image at a time, which keeps it simple and private. Use the same text, position, opacity and size for each photo so a whole set looks consistent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it change my original photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your original file on your device is never modified. The tool creates a separate watermarked PNG, so you always keep a clean copy for printing, editing or proving ownership."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I remove a watermark with this tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — this tool only adds your own watermark. That is exactly why you should keep the clean original: once a watermark is baked into an image, removing it cleanly is difficult."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It runs in the browser on phones, tablets and computers, with no app to install. On a small screen, zoom into the preview before downloading so you can judge the size and opacity properly."
           }
         }
       ]
@@ -103,10 +167,48 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-watermark-adder"/></svg> Watermark Adder</h1><p>Add a text watermark to your photos to protect them. Set the text, position, size and opacity.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="watermark-adder"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Upload a photo from your device.</li><li>Type your watermark text — your name or brand.</li><li>Pick the position, size and opacity.</li><li>Click “Download Watermarked PNG”.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What should my watermark say?</summary><p>Your name, brand or website. Keep it short — one or two words read best on a photo.</p></details><details><summary>Will the watermark stop theft?</summary><p>It discourages casual copying, but a determined person can crop or cover it. Put it somewhere visible but not over the main subject, and keep your original files safe.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Watermarks</h2><p>A watermark is a quiet signature on your photo: it says who made it, and it makes casual copying pointless. The best watermarks are readable but not loud — your name or brand in white with a dark outline, placed in a corner or across the middle at low opacity. Too faint and it is useless; too strong and it ruins the photo. This tool adds a text watermark in your browser: pick the words, the position, the size and the opacity, then download the PNG. Your original photo is never changed or uploaded.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./image-to-text.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Image to Text (OCR)</h3><p>Extract text from any image or photo with OCR. Upload an image and copy the text.</p></a><a class="tool-card" href="./meme-maker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-meme-maker"/></svg></div><h3>Meme Maker</h3><p>Make memes in seconds: upload an image, add top and bottom text, download the PNG.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Select one image from your device — a photo, product picture or screenshot in a format your browser can open, such as JPG or PNG.</li><li>Wait for the preview and the controls to appear below the image.</li><li>Type your watermark text, for example your name, your brand, your shop name or your website address. Keep it short.</li><li>Choose a position: bottom right, bottom left, top right, top left, centre or bottom centre.</li><li>Set the opacity between 0.1 and 1. Start near 0.5, then raise it if the text is hard to read or lower it if it shouts over the photo.</li><li>Set the text size between 12 and 120. The preview updates as you change it, and the size scales with the width of your image.</li><li>Check the preview carefully: the words should be readable at normal viewing size, but they should not cover faces, the product or other important detail.</li><li>Click “Download Watermarked PNG” and save the new file. It keeps the original image dimensions and gets “-watermarked” added to its name.</li><li>Keep your clean original in a separate folder, and repeat the same steps for the next photo — this tool works on one image at a time.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks added by us. The only watermark on the result is the text you type yourself.</p></details><details><summary>Is my data private?</summary><p>Absolutely. The image is drawn on a canvas inside your browser and the watermark is added there. Your photo is never uploaded to any server, and closing the page discards it.</p></details><details><summary>What should my watermark say?</summary><p>Your name, brand, shop name or website — whatever helps a viewer find you again. Keep it short: one to three words, or one short web address, read best on a photo.</p></details><details><summary>Will the watermark stop theft?</summary><p>It discourages casual copying and makes the owner obvious, but a determined person can crop a corner, cover the text or edit it out. Treat it as a signature and a deterrent, not as a lock, and keep your original files safe.</p></details><details><summary>Which format is downloaded?</summary><p>A PNG file at the same width and height as your original image. PNG keeps the text edges sharp, but the file can be larger than a JPG, so compress it afterwards if you need a small file for a website.</p></details><details><summary>Can I add a logo image instead of text?</summary><p>This tool adds text only — it draws your words in bold white letters with a dark outline so they stay readable on light and dark photos. If your logo is mainly a name, typing that name gives a clean, consistent result.</p></details><details><summary>Which position is best?</summary><p>Bottom right is the classic choice and stays out of the way of most subjects. Use the centre at low opacity for preview or proof images you do not want reused, and avoid corners that are likely to be cropped out.</p></details><details><summary>What opacity should I use?</summary><p>Around 0.4 to 0.6 suits most photos: clearly readable, but not louder than the picture. Go lower, near 0.25, for a large centre watermark, and higher, near 0.8, for a small corner signature on a busy background.</p></details><details><summary>Can I watermark many photos at once?</summary><p>This tool handles one image at a time, which keeps it simple and private. Use the same text, position, opacity and size for each photo so a whole set looks consistent.</p></details><details><summary>Does it change my original photo?</summary><p>No. Your original file on your device is never modified. The tool creates a separate watermarked PNG, so you always keep a clean copy for printing, editing or proving ownership.</p></details><details><summary>Can I remove a watermark with this tool?</summary><p>No — this tool only adds your own watermark. That is exactly why you should keep the clean original: once a watermark is baked into an image, removing it cleanly is difficult.</p></details><details><summary>Does it work on a phone?</summary><p>Yes. It runs in the browser on phones, tablets and computers, with no app to install. On a small screen, zoom into the preview before downloading so you can judge the size and opacity properly.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Watermark Adder — Complete Guide</h2>
+<h3>What is a watermark?</h3>
+<p>A watermark is a visible mark placed on an image to say who made it or who owns it. On paper, watermarks have been pressed into banknotes and documents for centuries; on a photo, the same idea becomes a name, a brand or a website written across the picture, usually half-transparent so the photo still shows through. It is a quiet signature: anyone who sees the image, wherever it travels, can see whose work it is.</p>
+<p>That travelling is the point. Photos get saved, forwarded, reposted and screenshotted far from the page where you published them, and captions and credits are the first things to be lost. A watermark travels inside the image itself, so your name survives the journey. It will not make copying impossible, but it makes honest reuse easy to credit and dishonest reuse easy to spot.</p>
+<h3>Text watermarks and logo watermarks</h3>
+<p>Watermarks come in two common forms. A logo watermark places your graphic mark on the image, while a text watermark writes your name or website in letters. Text is simpler and often more useful: it can be read at small sizes, it tells a stranger exactly where to find you, and it looks the same on every photo without needing a transparent logo file prepared in advance.</p>
+<p>This tool makes text watermarks. Your words are drawn in bold white letters with a dark outline, a combination chosen because it stays readable on bright skies, dark shadows and busy backgrounds alike. If your brand is known by its name — as most shops, photographers and creators are — a clean text signature does the job of a logo with none of the preparation.</p>
+<h3>Choosing the right watermark text</h3>
+<p>Short beats clever. One to three words, or one short website address, can be read in a glance even when the photo is shrunk to a thumbnail in a feed. Long sentences force you to use tiny letters or cover half the picture, and nobody reads them. “© Your Name”, “Your Shop” or “yourwebsite.com” all work; a full slogan usually does not.</p>
+<p>Use the same text everywhere. When every photo carries the identical name in the identical style, people start recognising your work before they read the words, and a copied photo still advertises you. Decide once — name, brand or website — and resist changing it from photo to photo. Consistency is what turns a watermark from a label into a brand.</p>
+<h3>Position: corners, centre and bottom centre</h3>
+<p>This tool offers six positions: bottom right, bottom left, top right, top left, centre and bottom centre. Corners are the polite choice for finished work you want people to enjoy: the signature sits in the margin of the scene and rarely fights with the subject. Bottom right is the long-standing convention, like a painter signing a canvas, and viewers look there instinctively.</p>
+<p>The centre is the protective choice. A large, faint name across the middle cannot be cropped away without destroying the picture, which is why photographers use it on proofs and previews that clients have not paid for yet. Bottom centre suits wide banners and product shots where both bottom corners are busy. Whichever you choose, keep the text off faces, eyes and the product itself — a watermark over the subject annoys honest viewers more than it stops thieves.</p>
+<table><thead><tr><th>Position</th><th>Best for</th><th>Watch out for</th></tr></thead><tbody><tr><td>Bottom right</td><td>Finished photos, portfolios, social posts</td><td>Easy to crop off</td></tr><tr><td>Bottom left / top corners</td><td>Photos with a busy bottom-right corner</td><td>May clash with skies or headlines</td></tr><tr><td>Centre</td><td>Proofs, previews, unpaid client work</td><td>Distracting if too strong</td></tr><tr><td>Bottom centre</td><td>Banners, wide product photos</td><td>Can cover captions or prices</td></tr></tbody></table>
+<h3>Opacity, explained</h3>
+<p>Opacity controls how solid the text looks, from 0.1, barely a ghost, to 1, fully solid white. The default 0.5 is a sensible middle: the words are clearly readable, yet the photo remains the main event. As a rule, the larger the watermark, the lower the opacity should be — a big centre name at 0.25 protects the image without hiding it, while a small corner signature can afford 0.7 or 0.8 because it occupies so little space.</p>
+<p>Judge opacity on the actual photo, not in the abstract. White text at 0.5 disappears on a bright sky and shouts on a dark background, which is why this tool adds a dark outline around the letters: the outline keeps the words legible in both cases. If you have to squint to read your own name at normal size, raise the opacity; if your eye goes to the text before the subject, lower it.</p>
+<h3>Size and readability</h3>
+<p>The size setting runs from 12 to 120, with 36 as the starting point, and it scales with the width of your image — so the same setting looks proportionally similar on a small screenshot and a large camera photo. That scaling matters because photos are viewed at many sizes: full screen on a computer, half screen in a feed, and as a tiny thumbnail in search results. A watermark that is elegant at full size but invisible as a thumbnail is doing only half its job.</p>
+<p>Aim for readable, not dominant. As a practical test, shrink the preview in your mind to the size of a postage stamp: you should still be able to tell that a name is there, even if you cannot read every letter. Very long text at a large size can also run wider than the image, so if your words are long, reduce the size or shorten the text until the whole signature fits comfortably inside the frame.</p>
+<h3>Watermarks for product photos and online shops</h3>
+<p>Sellers feel image theft more than most: a competitor lifts your product photo, lists the same item cheaper, and your photography ends up selling their stock. A watermark with your shop name or website across product photos makes that trick obvious and unappealing, and when a happy customer shares your photo, your shop name shares with it — free advertising in every forward and repost.</p>
+<p>Keep shop watermarks tidy and identical across the catalogue. Use the same position and opacity on every listing so the shop looks like one brand, keep the text away from the product itself so buyers can judge colour and detail, and never watermark over size charts or labels that customers need to read. For marketplace listings, check the platform rules first, as some marketplaces restrict text on main listing images.</p>
+<h3>Photographers, portfolios and client proofs</h3>
+<p>For photographers, the watermark does two different jobs. On portfolio and social media work, a discreet corner signature builds your name: every share carries your credit into rooms you will never enter. On client proofs — the preview gallery sent before payment — a stronger centre watermark protects the work itself, because a proof that can be screenshotted cleanly is a proof that may never be paid for.</p>
+<p>Match the strength to the situation, and tell clients what to expect: proofs carry a visible mark, delivered finals are clean or carry only the small signature you agreed. That one sentence of expectation prevents most misunderstandings. Wedding, event and school photographers have used exactly this proof-and-final system for decades; the only change is that you can now apply the mark in seconds, in a browser, with no software to install.</p>
+<h3>Sharing on social media without losing credit</h3>
+<p>Social platforms strip captions, compress images and encourage saving and reposting, so a photo can end up on a dozen pages with your name nowhere near it. A watermark is the credit that cannot be separated from the picture by a copy-paste. It also helps when a post goes viral beyond your followers: new viewers who like the image can search the name written on it and find the original creator — you.</p>
+<p>Place the mark with the platform in mind. Stories and reels crop images to tall shapes, feeds crop to squares, and profile grids crop again, so a signature in the extreme corner may be cut off in some views. Keeping the text a little inside the frame, or using bottom centre for images you expect to be cropped, keeps your name visible in more of the shapes your photo will be squeezed into.</p>
+<h3>The honest limits of a watermark</h3>
+<p>A watermark discourages casual copying; it does not prevent determined theft. A corner signature can be cropped off in seconds. A centre mark can be covered, blurred or, with modern editing and AI tools, removed surprisingly well. Screenshots ignore the file entirely. Anyone who promises that a watermark makes an image theft-proof is selling something, and believing it can leave your best work exposed.</p>
+<p>So use the watermark as one layer, not the whole defence. Publish web-sized versions rather than full-resolution originals, keep the clean master files private, and rely on the visible name to make ownership obvious when a copy surfaces. In practice, most copying is lazy, not determined: people reuse the easiest image they find, and a photo that clearly carries someone else's name is rarely the easiest choice.</p>
+<h3>Originals, copyright and proving ownership</h3>
+<p>Your strongest proof of ownership is not the watermark — it is the clean original file that only you have, ideally the full-resolution version straight from the camera, kept with its date and any earlier drafts. If a dispute ever arises, producing a larger, cleaner original than the copy in question settles the matter far better than pointing at a signature, because only the creator holds that file.</p>
+<p>Build a simple habit: one folder for originals that never gets shared, and watermarked copies made from them for publishing. Never overwrite the original with the watermarked version, and keep a backup somewhere separate. Copyright in most countries belongs to the creator automatically when the photo is taken, but rights you cannot prove are hard to enforce — the archived original is your evidence, and the watermark is the signpost that leads people back to you.</p>
+<h3>Privacy and how this tool works</h3>
+<p>Everything happens on your own device. When you select an image, your browser draws it onto a canvas, writes your text over it in the position, size and opacity you chose, and turns the result into a PNG file for download — named after your image with “-watermarked” added, at the original dimensions. The photo is never uploaded, there is no account, and closing the page throws the working copy away.</p>
+<p>That privacy matters because the photos people most want to protect are often the ones they least want to hand to a stranger's server: unreleased product shots, client work, family pictures. It also means the tool works the same on a phone, a tablet or a computer, one image at a time, as many times as you like. Add your signature, download the copy, keep the original safe — and let your name travel with your work.</p>
 </div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./image-to-text.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Image to Text (OCR)</h3><p>Extract text from any image or photo with OCR. Upload an image and copy the text.</p></a><a class="tool-card" href="./meme-maker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-meme-maker"/></svg></div><h3>Meme Maker</h3><p>Make memes in seconds: upload an image, add top and bottom text, download the PNG.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>
 <footer class="site-footer"><div class="wrap">

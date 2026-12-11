@@ -54,38 +54,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your file never leaves your device. The reading and building libraries are downloaded once from a CDN the first time you use the tool; the conversion itself happens locally in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will the layout stay the same?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No — only the text is carried over. Layout, images and tables are not preserved. The result is a clean, editable document, not a visual copy."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "My PDF is a scanned photo — why is it empty?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Scanned PDFs have no text inside, only pictures of pages. Use the Image to Text (OCR) tool on those pages first, then paste the text into Word."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Is the PDF to Word converter free?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes. Converting is completely free, with no sign-up, no page limit and no watermark. You can convert as many documents as you need, whenever you need them."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Is my PDF uploaded to a server?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No. Your file never leaves your device. The reading and building libraries are downloaded once from a CDN the first time you use the tool, and the conversion itself happens locally in your browser."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Will the layout stay exactly the same?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No — only the text is carried over. Layout, images, tables, colours and fonts are not preserved. The result is a clean, editable document, not a visual copy, which suits editing far better than a frozen picture of the page."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "My PDF is a scanned photo — why is the result empty?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Scanned PDFs contain pictures of pages, not text, so there is nothing to extract. Use our Image to Text (OCR) tool on those pages first to recognise the words, then paste the recognised text into Word."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Which PDFs convert best?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "PDFs created from text — reports, articles, forms, e-books and documents exported from Word or a browser. The cleaner the original text layer, the cleaner the Word document you get back."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What happens to tables and columns?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Table structure and multi-column layout are not preserved; the words arrive as lines of text in reading order. For simple tables you can re-select the lines in Word and convert text to table; complex financial tables need manual rebuilding."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Does it work with Urdu, Arabic or Hindi PDFs?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Text in these scripts is extracted when the PDF contains a real text layer, but right-to-left order and joined letter shapes can come out jumbled, because PDF stores positioned glyphs rather than logical text. Always proofread such documents carefully after conversion."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Can I convert a password-protected PDF?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Not directly. If you know the password, first remove it with our PDF Unlock tool, then convert the unlocked file here. This converter cannot open encrypted PDFs on its own."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "How many pages can I convert?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "There is no set page limit. Very long documents simply take longer and use more browser memory; if a huge file stalls, split it into parts and convert each part separately."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Can I open the result without Microsoft Word?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes. The .docx format opens in LibreOffice Writer (free), Google Docs, Apple Pages and most mobile office apps, as well as Microsoft Word itself."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Why is some text garbled or in the wrong order?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Some PDFs store text as positioned fragments, decorative fonts without proper encoding, or columns read across instead of down. The converter groups fragments into lines by position, which works for most documents but cannot fix a broken text layer."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Does converting change my original PDF?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No. The original file on your device is only read, never modified. You receive a new .docx file alongside it, so you can compare, retry or keep both versions safely."
+                      }
+              }
       ]
     }
   ]
@@ -103,9 +167,49 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg> PDF to Word</h1><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="pdf-to-word"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Select a PDF file from your device.</li><li>Click “Convert to Word (.docx)”.</li><li>Wait while each page is read.</li><li>Download the Word file and open it to edit.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Your file never leaves your device. The reading and building libraries are downloaded once from a CDN the first time you use the tool; the conversion itself happens locally in your browser.</p></details><details><summary>Will the layout stay the same?</summary><p>No — only the text is carried over. Layout, images and tables are not preserved. The result is a clean, editable document, not a visual copy.</p></details><details><summary>My PDF is a scanned photo — why is it empty?</summary><p>Scanned PDFs have no text inside, only pictures of pages. Use the Image to Text (OCR) tool on those pages first, then paste the text into Word.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to PDF to Word</h2><p>A PDF is made to look the same everywhere, which is exactly why it is hard to edit. This tool reads the text from each page of your PDF and rebuilds it as a real Word document you can edit, search and print. It carries the words across — not the layout, images or tables — so the result is clean and simple rather than a perfect copy. It works best on PDFs made from text, like reports, forms and articles. For scanned pages, use OCR first to read the text out of the images.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-to-pdf.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word to PDF</h3><p>Turn a Word (.docx) document into a clean PDF you can share anywhere.</p></a><a class="tool-card" href="./pdf-unlock.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Unlock</h3><p>Remove the password from a protected PDF you own, and download the unlocked file.</p></a><a class="tool-card" href="./image-to-text.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Image to Text (OCR)</h3><p>Extract text from any image or photo with OCR. Upload an image and copy the text.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Click the box above and select the PDF file from your device. Only .pdf files are accepted.</li><li>Check the file name shown under the box, so you know you picked the right document before converting.</li><li>Press “Convert to Word (.docx)”. The first use downloads the reading and building libraries once; later conversions start faster.</li><li>Watch the status line as each page is read — it reports “Reading page X of Y” so you can follow progress on long documents.</li><li>Wait for “Building Word file…” and then the download. The Word file keeps your PDF's name, with the extension changed to .docx.</li><li>Open the .docx in Microsoft Word, LibreOffice, Google Docs or any compatible editor to confirm the text arrived complete.</li><li>Fix headings, spacing and any lines that joined or split oddly, then apply your own styles for a clean final document.</li><li>If the result is empty, your PDF is probably a scanned photo — run those pages through our Image to Text (OCR) tool instead.</li><li>Save the edited document under a new name, and keep the original PDF until you are sure nothing important was missed.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the PDF to Word converter free?</summary><p>Yes. Converting is completely free, with no sign-up, no page limit and no watermark. You can convert as many documents as you need, whenever you need them.</p></details><details><summary>Is my PDF uploaded to a server?</summary><p>No. Your file never leaves your device. The reading and building libraries are downloaded once from a CDN the first time you use the tool, and the conversion itself happens locally in your browser.</p></details><details><summary>Will the layout stay exactly the same?</summary><p>No — only the text is carried over. Layout, images, tables, colours and fonts are not preserved. The result is a clean, editable document, not a visual copy, which suits editing far better than a frozen picture of the page.</p></details><details><summary>My PDF is a scanned photo — why is the result empty?</summary><p>Scanned PDFs contain pictures of pages, not text, so there is nothing to extract. Use our Image to Text (OCR) tool on those pages first to recognise the words, then paste the recognised text into Word.</p></details><details><summary>Which PDFs convert best?</summary><p>PDFs created from text — reports, articles, forms, e-books and documents exported from Word or a browser. The cleaner the original text layer, the cleaner the Word document you get back.</p></details><details><summary>What happens to tables and columns?</summary><p>Table structure and multi-column layout are not preserved; the words arrive as lines of text in reading order. For simple tables you can re-select the lines in Word and convert text to table; complex financial tables need manual rebuilding.</p></details><details><summary>Does it work with Urdu, Arabic or Hindi PDFs?</summary><p>Text in these scripts is extracted when the PDF contains a real text layer, but right-to-left order and joined letter shapes can come out jumbled, because PDF stores positioned glyphs rather than logical text. Always proofread such documents carefully after conversion.</p></details><details><summary>Can I convert a password-protected PDF?</summary><p>Not directly. If you know the password, first remove it with our PDF Unlock tool, then convert the unlocked file here. This converter cannot open encrypted PDFs on its own.</p></details><details><summary>How many pages can I convert?</summary><p>There is no set page limit. Very long documents simply take longer and use more browser memory; if a huge file stalls, split it into parts and convert each part separately.</p></details><details><summary>Can I open the result without Microsoft Word?</summary><p>Yes. The .docx format opens in LibreOffice Writer (free), Google Docs, Apple Pages and most mobile office apps, as well as Microsoft Word itself.</p></details><details><summary>Why is some text garbled or in the wrong order?</summary><p>Some PDFs store text as positioned fragments, decorative fonts without proper encoding, or columns read across instead of down. The converter groups fragments into lines by position, which works for most documents but cannot fix a broken text layer.</p></details><details><summary>Does converting change my original PDF?</summary><p>No. The original file on your device is only read, never modified. You receive a new .docx file alongside it, so you can compare, retry or keep both versions safely.</p></details></div>
+<div class="tool-guide"><h2>Complete Guide to PDF to Word</h2>
+<h3>Why convert a PDF to Word at all</h3>
+<p>A PDF is designed to look identical everywhere — same fonts, same layout, same page breaks on every screen and printer. That stability is exactly what makes it awkward to edit. When you need to update a report, reuse paragraphs, correct a form, translate a document or quote from an article, you need the words back in an editable form.</p>
+<p>Converting PDF to Word extracts the text from each page and rebuilds it as a genuine .docx document. You can then edit, search, restyle, translate and print it like any document you wrote yourself. The trade is deliberate: you gain full editability and give up the frozen visual layout.</p>
+<p>Students, teachers, office workers and writers meet this need weekly: a handout to annotate, a contract clause to reuse, a chapter to summarise, a CV received as PDF that must be updated. Retyping wastes an hour and introduces errors; converting recovers the text in seconds and lets you spend your time on the actual editing instead of transcription.</p>
+<h3>How this converter works</h3>
+<p>The tool uses Mozilla's pdf.js library — the same engine Firefox uses to display PDFs — to read the text layer of every page. Text fragments are grouped into lines by their vertical position, lines are ordered top to bottom, and a page break is inserted between pages. The docx library then builds a real Word document from those lines, entirely in your browser.</p>
+<p>Because everything runs locally, your document is never uploaded. The two libraries download once from a content delivery network on first use and are cached afterwards. Conversion speed depends on page count and your device; ordinary documents finish in seconds, and the status line shows each page as it is read.</p>
+<h3>What is preserved — and what is not</h3>
+<p>Preserved: the words themselves, in reading order, page by page, as selectable editable text. That includes headings, paragraphs, lists and captions as lines of text. For most editing purposes — rewriting, quoting, translating, reformatting — this is precisely what you need, without retyping a single page by hand.</p>
+<p>Not preserved: images, tables as structures, columns, colours, fonts, headers and footers as repeating elements, and exact spacing. The result is intentionally plain. Think of it as recovering the manuscript from the printed page: the content returns, the presentation becomes yours to rebuild with Word styles, which usually produces a cleaner document than the original.</p>
+<h3>Scanned PDFs and the OCR route</h3>
+<p>A scanned PDF is a photograph of pages wrapped in a PDF container. It may look like text to your eyes, but inside there are only pixels — no text layer for any converter to extract. That is why scanned documents produce an empty or near-empty Word file here, and it is not a fault in your file or the tool.</p>
+<p>The correct route is optical character recognition: our Image to Text (OCR) tool reads the picture of each page and recognises the words, in English and Urdu. Recognised text needs a quick proofread for similar-looking letters, after which it pastes cleanly into Word. A simple test tells you which kind of PDF you have: if you can select and copy a sentence in your PDF reader, it has a text layer and will convert here.</p>
+<h3>Tables, columns and forms</h3>
+<p>Tables are the hardest structure to recover, because a PDF records where each word sits, not that words belong to rows and columns. This converter delivers table contents as lines of text. In Word, selecting those lines and using Convert Text to Table often rebuilds simple tables in seconds; wide financial statements usually need manual arrangement.</p>
+<p>Multi-column pages, such as newspapers and academic papers, can interleave if the PDF stored lines across the page. Reading order is reconstructed by vertical position, which suits single-column documents best. Forms convert as their printed labels and any filled text, but not as fillable fields — expect to rebuild checkboxes and lines yourself if you need a working form again.</p>
+<h3>Urdu, Arabic, Hindi and right-to-left text</h3>
+<p>Scripts that join letters or read right to left — Urdu, Arabic, Persian — expose a deep PDF quirk: the file stores positioned glyph shapes, sometimes in visual rather than logical order. Extraction can therefore return reversed words, separated letters or lines in the wrong sequence, even though the PDF displays perfectly.</p>
+<p>Hindi and other Indic scripts can similarly split combined characters. None of this means the document is lost: extract what you can, proofread against the original page, and correct order where needed. For short passages, retyping from the visible PDF is sometimes faster. Always check names, numbers and religious text with particular care after any conversion.</p>
+<h3>Password-protected and restricted PDFs</h3>
+<p>If a PDF asks for a password to open, this converter cannot read it. When you know the password — your own documents, statements and certificates — remove the protection first with our PDF Unlock tool, then convert the unlocked copy here. Both steps run locally, so the document still never leaves your device.</p>
+<p>Some PDFs open freely but carry restrictions on copying or printing. A real text layer usually still extracts, because reading the page is permitted. Respect the document owner's rights either way: convert material you own, received legitimately, or are permitted to reuse, and do not redistribute other people's copyrighted work as your own.</p>
+<h3>Privacy for sensitive documents</h3>
+<p>PDFs are often the most sensitive files people handle: contracts, bank statements, medical reports, exam papers, identity documents and unpublished manuscripts. Upload-based converters ask you to send those to a stranger's server, where retention promises are hard to verify. This tool reads and rebuilds the document inside your browser instead.</p>
+<p>The only network activity is downloading the pdf.js and docx libraries once. Your file is not transmitted, stored or logged. That makes local conversion the responsible choice for anything confidential, and it also works on slow or expensive connections where uploading a large PDF would be painful.</p>
+<h3>Editing the result into a clean document</h3>
+<p>Treat the converted file as a first draft. Apply Word's heading styles to titles, let paragraphs reflow, delete stray page numbers and repeated headers that arrived as ordinary lines, and rejoin words that were hyphenated across lines in the PDF. Ten minutes of styling usually produces a document cleaner than the original export.</p>
+<p>Use Find and Replace for systematic fixes — double spaces, broken ligatures, repeated footer text. Check figures and dates against the original, because a single misread digit matters in contracts and accounts. Save your edited version under a new name so the raw conversion remains available for comparison.</p>
+<h3>Common problems and their fixes</h3>
+<p>Empty result: almost always a scanned PDF — use OCR. Garbled symbols: the PDF used a decorative font without proper text encoding; try copying text from the PDF reader to confirm, and consider OCR for those pages. Lines in wrong order: multi-column layout — rearrange manually or extract column by column from a cropped copy.</p>
+<p>Very large files may stall in browser memory; split the PDF into parts and convert each. If the download does not appear, check the browser's download bar and pop-up settings. Keeping the tab open until “Done” appears matters on long documents, because closing it stops the conversion mid-page.</p>
+<h3>PDF to Word compared with other routes</h3>
+<p>Copying and pasting from a PDF reader works for a paragraph but mangles line breaks and loses page structure across a whole document. Screenshots plus OCR suit scanned pages but introduce recognition errors on clean text PDFs. Professional desktop converters preserve layout better, at a price, and still struggle with scans.</p>
+<p>This tool occupies the practical middle: free, private, instant, and honest about carrying text rather than appearance. When the goal is editing words — the overwhelmingly common need — that is the right trade. When exact visual fidelity matters, keep the PDF as the presentation copy and edit the Word version as the working copy.</p>
+<h3>Good habits for document conversion</h3>
+<p>Keep the original PDF untouched as your reference and archive; convert a copy, edit the copy, and name versions clearly with dates. Verify converted numbers, names and quotations against the original before sending anything important. For documents you will reuse often, rebuild proper styles once and save a template.</p>
+<p>Finally, choose the right tool for the file in front of you: text PDFs here, scanned pages through OCR, protected files through PDF Unlock first, and Word back to PDF with our Word to PDF tool when the edited document must travel. That small workflow covers nearly every document task without uploading anything anywhere.</p>
+<p>A minute spent choosing correctly saves an hour of fixing the wrong conversion later.</p>
+<p>That is the whole point of converting locally and honestly.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-to-pdf.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word to PDF</h3><p>Turn a Word (.docx) document into a clean PDF you can share anywhere.</p></a><a class="tool-card" href="./pdf-unlock.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Unlock</h3><p>Remove the password from a protected PDF you own, and download the unlocked file.</p></a><a class="tool-card" href="./image-to-text.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Image to Text (OCR)</h3><p>Extract text from any image or photo with OCR. Upload an image and copy the text.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

@@ -56,34 +56,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this speech to text tool really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. Dictation is free with no signup and no word limit imposed by this site. You need a browser that supports live speech recognition — Chrome works best — and a microphone. Speak, watch the text appear, copy it, and use it wherever you like."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my voice private when I dictate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your voice is processed by your browser’s built-in speech recognition. In Chrome this sends audio to Google’s speech service to recognise it. Your recording is not stored on this site."
+            "text": "Your recording is not stored on this site, but be aware of how browsers work: in Chrome, audio is sent to Google's speech service to be recognised, then the text comes back to your screen. Do not dictate passwords, bank details or secrets you would not say to a cloud service."
           }
         },
         {
           "@type": "Question",
-          "name": "Which browser works best?",
+          "name": "Which browser works best for speech to text?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Chrome on desktop and Android. Other browsers may not support live speech recognition at all."
+            "text": "Chrome on desktop and Android is the reliable choice, because it includes the speech recognition this tool calls. Some other browsers expose the same feature, and some do not support it at all; if the tool tells you recognition is unsupported, switch to Chrome rather than fighting settings."
           }
         },
         {
           "@type": "Question",
-          "name": "Why are some words wrong?",
+          "name": "Which languages can I dictate in?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Background noise, mumbling and unusual names cause mistakes. Speak slowly in a quiet room, and say punctuation like “full stop” out loud if you need it."
+            "text": "The tool offers five choices: English (US), Urdu (Pakistan), English (UK), Hindi and Arabic. Pick the language you will actually speak before you start, because the recogniser listens for that language's sounds. Mixing languages mid-sentence usually produces errors in both, so dictate one language at a time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I upload an audio file instead of speaking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This tool is for live dictation through your microphone; it does not transcribe uploaded recordings, videos or voice notes. If you have a recording, play it aloud near the microphone in a quiet room as a workaround, or use a dedicated transcription service for long files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add punctuation while dictating?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In supported languages you can say commands such as full stop, comma, question mark or new line, and the recogniser may insert the symbol. Support varies by language and browser, so test it with one sentence first. Many people dictate freely and add punctuation while editing afterwards, which is often faster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are some words recognised wrongly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Background noise, mumbling, speaking too fast, a distant microphone and unusual names are the usual causes. The recogniser guesses the most likely words from sound, so similar-sounding words can swap places. Slow down slightly, move closer to the microphone, and correct names and numbers during your edit pass."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I dictate a long article or lecture notes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but work in sections. Dictate a few minutes at a time, stop, copy the text into your document, then continue. Browsers can pause recognition during long silences, and copying in sections protects your work if a tab crashes or the microphone permission is interrupted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit the text inside the box?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The result box is read-only while dictation is designed to fill it, so copy the text into your notes, document or message app and edit it there. That also keeps a safe copy. Use the Clear button here when you want an empty box for a fresh dictation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does speech to text work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not in Chrome, because recognition happens on Google's speech service rather than entirely on your device. If your connection drops, dictation may stop or fail to start. For important work, test your connection with a short sentence before dictating a long passage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I handle names, numbers and spellings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Expect to fix them by hand. Names of people and places, phone numbers, prices and technical terms are where recognisers guess most. Say numbers slowly and clearly, then check every figure in the copied text before sending. A quick proofread is part of dictation, not an optional extra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between speech to text and text to speech?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Speech to text turns your voice into written words, which is what this tool does. Text to speech does the reverse: it reads written text aloud in a computer voice. Creators often use both — dictate a script here, then listen to it read back to catch awkward sentences."
           }
         }
       ]
@@ -103,9 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-speech-to-text"/></svg> Speech to Text</h1><p>Speak and see your words typed live. Dictate notes, messages and drafts in English or Urdu.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="speech-to-text"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Pick your speaking language.</li><li>Click “Start Listening” and allow microphone access.</li><li>Speak clearly — your words appear as you talk.</li><li>Click “Stop”, then copy the text.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Your voice is processed by your browser’s built-in speech recognition. In Chrome this sends audio to Google’s speech service to recognise it. Your recording is not stored on this site.</p></details><details><summary>Which browser works best?</summary><p>Chrome on desktop and Android. Other browsers may not support live speech recognition at all.</p></details><details><summary>Why are some words wrong?</summary><p>Background noise, mumbling and unusual names cause mistakes. Speak slowly in a quiet room, and say punctuation like “full stop” out loud if you need it.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Speech to Text</h2><p>Speaking is three times faster than typing, which makes dictation perfect for first drafts, notes and messages when your hands are busy. The trick is to speak the way you write: full sentences, clear pauses, and punctuation said aloud. Start with a quiet room and a decent microphone — even a phone headset helps a lot. Dictate the rough draft, then edit it by keyboard; the combination is faster than either method alone. This tool uses your browser’s built-in recognition, so it works best in Chrome.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./text-to-speech.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-text-to-speech"/></svg></div><h3>Text to Speech (Urdu)</h3><p>Hear any text read aloud in Urdu or English. Adjust speed and pick a voice.</p></a><a class="tool-card" href="./script-timer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-script-timer"/></svg></div><h3>Script Timer</h3><p>Paste your video script and see how long it takes to speak — in English and Urdu voice-over time.</p></a><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Open this page in Chrome on desktop or Android, because live speech recognition works best there.</li><li>Choose your speaking language from the list: English (US), Urdu (Pakistan), English (UK), Hindi or Arabic.</li><li>Sit in a quiet room, keep the microphone close, and close windows or fans that add background noise.</li><li>Click Start Listening and allow microphone access when the browser asks for permission.</li><li>Speak clearly at a normal pace, in full sentences, with short pauses between ideas.</li><li>Watch your words appear in the box as you talk; half-finished words may correct themselves as you continue.</li><li>Say punctuation such as full stop or comma out loud if your language and browser support it, then check the result.</li><li>Click Stop when you finish, then press Copy Text and paste the text where you need it.</li><li>Edit the pasted text for names, numbers and mistakes, then press Clear here before dictating something new.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this speech to text tool really free?</summary><p>Yes. Dictation is free with no signup and no word limit imposed by this site. You need a browser that supports live speech recognition — Chrome works best — and a microphone. Speak, watch the text appear, copy it, and use it wherever you like.</p></details><details><summary>Is my voice private when I dictate?</summary><p>Your recording is not stored on this site, but be aware of how browsers work: in Chrome, audio is sent to Google's speech service to be recognised, then the text comes back to your screen. Do not dictate passwords, bank details or secrets you would not say to a cloud service.</p></details><details><summary>Which browser works best for speech to text?</summary><p>Chrome on desktop and Android is the reliable choice, because it includes the speech recognition this tool calls. Some other browsers expose the same feature, and some do not support it at all; if the tool tells you recognition is unsupported, switch to Chrome rather than fighting settings.</p></details><details><summary>Which languages can I dictate in?</summary><p>The tool offers five choices: English (US), Urdu (Pakistan), English (UK), Hindi and Arabic. Pick the language you will actually speak before you start, because the recogniser listens for that language's sounds. Mixing languages mid-sentence usually produces errors in both, so dictate one language at a time.</p></details><details><summary>Can I upload an audio file instead of speaking?</summary><p>No. This tool is for live dictation through your microphone; it does not transcribe uploaded recordings, videos or voice notes. If you have a recording, play it aloud near the microphone in a quiet room as a workaround, or use a dedicated transcription service for long files.</p></details><details><summary>How do I add punctuation while dictating?</summary><p>In supported languages you can say commands such as full stop, comma, question mark or new line, and the recogniser may insert the symbol. Support varies by language and browser, so test it with one sentence first. Many people dictate freely and add punctuation while editing afterwards, which is often faster.</p></details><details><summary>Why are some words recognised wrongly?</summary><p>Background noise, mumbling, speaking too fast, a distant microphone and unusual names are the usual causes. The recogniser guesses the most likely words from sound, so similar-sounding words can swap places. Slow down slightly, move closer to the microphone, and correct names and numbers during your edit pass.</p></details><details><summary>Can I dictate a long article or lecture notes?</summary><p>Yes, but work in sections. Dictate a few minutes at a time, stop, copy the text into your document, then continue. Browsers can pause recognition during long silences, and copying in sections protects your work if a tab crashes or the microphone permission is interrupted.</p></details><details><summary>Can I edit the text inside the box?</summary><p>The result box is read-only while dictation is designed to fill it, so copy the text into your notes, document or message app and edit it there. That also keeps a safe copy. Use the Clear button here when you want an empty box for a fresh dictation.</p></details><details><summary>Does speech to text work without internet?</summary><p>Usually not in Chrome, because recognition happens on Google's speech service rather than entirely on your device. If your connection drops, dictation may stop or fail to start. For important work, test your connection with a short sentence before dictating a long passage.</p></details><details><summary>How should I handle names, numbers and spellings?</summary><p>Expect to fix them by hand. Names of people and places, phone numbers, prices and technical terms are where recognisers guess most. Say numbers slowly and clearly, then check every figure in the copied text before sending. A quick proofread is part of dictation, not an optional extra.</p></details><details><summary>What is the difference between speech to text and text to speech?</summary><p>Speech to text turns your voice into written words, which is what this tool does. Text to speech does the reverse: it reads written text aloud in a computer voice. Creators often use both — dictate a script here, then listen to it read back to catch awkward sentences.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Speech to Text — Complete Guide</h2>
+<h3>What is speech to text?</h3>
+<p>Speech to text, also called dictation or voice typing, turns spoken words into written text automatically. Instead of pressing keys for every letter, you talk and the words appear on screen. Most people speak two to three times faster than they type, so dictation is a genuine shortcut for drafts, notes, messages and ideas captured before they vanish.</p>
+<p>This tool uses the speech recognition built into your browser. You choose a language, press Start Listening, allow the microphone, and speak. Interim words appear while you are still talking and settle into final text as each phrase completes. When you finish, one click copies everything so you can paste it anywhere.</p>
+<h3>How browser speech recognition works</h3>
+<p>Modern recognition does not match your voice against a dictionary one word at a time. It analyses the sound of whole phrases and predicts the most likely sequence of words, using context to choose between similar sounds. That is why speaking in full sentences works better than speaking single isolated words.</p>
+<p>In Chrome, the audio travels to Google's speech service, powerful models transcribe it, and the text returns to your browser almost instantly. The quality therefore depends on your microphone, your room, your connection and how clearly you speak — four things you control, which is good news for improving results.</p>
+<h3>Choosing the right language and accent</h3>
+<p>Always select the language you are about to speak. This tool offers English (US), English (UK), Urdu (Pakistan), Hindi and Arabic. The recogniser listens for the sounds and common words of the chosen language, so dictating Urdu while English is selected produces confident nonsense rather than a helpful error message.</p>
+<p>Accent matters less than it used to, but the closest match still wins: a British speaker usually does better with English (UK), an American with English (US). If results disappoint, try the other English variant for one test sentence and keep whichever understands you better. Avoid mixing languages inside one sentence.</p>
+<h3>Microphone and room setup</h3>
+<p>You do not need studio equipment. A phone headset, earbuds with a microphone, or a laptop microphone in a quiet room is enough for accurate everyday dictation. What matters is distance and noise: keep the microphone a hand's width from your mouth and turn off fans, televisions and open windows behind you.</p>
+<p>Echo is a quiet enemy. Bare walls and empty rooms bounce your voice back into the microphone, smearing the sound. Curtains, carpets and furniture absorb that echo. Before an important session, dictate one test sentence and read it back; thirty seconds of checking saves ten minutes of correcting a bad transcript.</p>
+<h3>Speaking technique that improves accuracy</h3>
+<p>Speak the way a newsreader speaks: clear, steady and slightly slower than conversation, with real pauses at commas and full stops. Do not shout — loud, clipped audio distorts. Finish each sentence before starting the next, because the recogniser uses the shape of the whole phrase to decide difficult words.</p>
+<p>Plan the sentence before you say it. Dictation punishes mid-sentence changes of mind, because the recogniser faithfully writes your false starts. A useful habit is to think in short paragraphs: say the paragraph, pause, glance at the text, then continue. The small pauses cost seconds and save heavy editing later.</p>
+<h3>Punctuation, paragraphs and formatting</h3>
+<p>Depending on language and browser, spoken commands such as full stop, comma, question mark and new line may insert punctuation for you. Test your setup first, because behaviour differs: in some languages the command words are written out literally instead of becoming symbols, and you will see that immediately in a test sentence.</p>
+<p>Many experienced dictators ignore punctuation while speaking and add it during a quick edit. That keeps the voice flowing naturally and often produces better sentences. Either way, plan a formatting pass: break the copied text into paragraphs, add headings if needed, and fix capital letters at sentence starts before you send or publish.</p>
+<h3>Worked example: dictating a short note</h3>
+<p>Suppose you need a message to a customer. You select your language, press Start Listening, and say: Assalamualaikum, your order is ready, please collect it tomorrow after four o'clock, thank you. The words appear as you speak, with the greeting perhaps spelled in an unexpected way that you will correct in seconds.</p>
+<p>You press Stop, copy the text into your messaging app, fix the greeting and the time format, and send. The whole job took under a minute — faster than typing on a phone keyboard, and your hands stayed free. Multiply that saving across notes, captions, scripts and first drafts, and dictation changes a working day.</p>
+<h3>Good uses for dictation</h3>
+<p>Dictation shines for first drafts: articles, video scripts, essays, emails and story ideas all benefit from being spoken before they are polished. Speaking also reveals awkward sentences, because your ear catches what your eye skips. Many writers dictate the rough version, then edit by keyboard into the final one.</p>
+<p>It is also an accessibility tool. People with injured hands, weak eyesight or typing difficulties can write at full speed by voice. Language learners use it as a pronunciation mirror: if the recogniser understands your Urdu, Hindi, Arabic or English sentence, a human listener probably will too.</p>
+<h3>Accuracy limits you should expect</h3>
+<p>No recogniser is perfect. Names, place names, brand names, numbers, dates and technical vocabulary are guessed most often, because they are rare in everyday speech. Homophones — words that sound alike — are chosen by context and sometimes chosen wrongly. Treat the transcript as a fast draft, never as a finished document.</p>
+<p>Accuracy also drops with overlapping voices, so this tool is not a meeting transcriber for a room full of people. One speaker, close to the microphone, in one language, is the situation it is built for. For interviews and lectures, record properly and use a service designed for multiple speakers and long audio.</p>
+<h3>Common mistakes and quick fixes</h3>
+<p>The most common mistake is dictating in the wrong selected language, followed by speaking from across the room while a fan blows into the microphone. Another is mumbling the ends of sentences, which is exactly where important words often sit. Each of these has a simple fix: check the language, move closer, quiet the room, finish your words.</p>
+<p>People also forget the edit pass and send raw transcripts with wrong names or numbers. Build the habit now: dictate, copy, proofread, then send. Finally, if recognition will not start, check that you allowed microphone permission and that no other app is holding the microphone; then reload the page and try again in Chrome.</p>
+<h3>Privacy: what happens to your voice</h3>
+<p>This site does not store your recording or your transcript. However, browser recognition is not magic happening only on your device: in Chrome, your audio is sent to Google's speech service for recognition and the text is returned. That is normal for voice typing, but you should know it before dictating sensitive material.</p>
+<p>Practical rule: dictate everyday writing freely, but type passwords, bank details, private addresses and confidential client information by hand. Revoke microphone permission in the browser when you are done if you share the computer. The Clear button empties the box here, and closing the tab removes the session entirely.</p>
+<h3>A short history of talking to computers</h3>
+<p>Speech recognition began as a laboratory dream in the 1950s, when machines could recognise a few spoken digits from one trained voice. For decades progress was slow: systems needed quiet rooms, expensive hardware and speakers who paused between every word, and they still made frequent mistakes.</p>
+<p>The breakthrough came when recognition moved to powerful cloud models trained on enormous amounts of speech. Suddenly a phone could understand natural sentences in many languages, including Urdu, Hindi and Arabic. The same technology now sits inside your browser, which is why a free page like this can turn your voice into text in seconds. Dictation is no longer specialist equipment for offices; it sits inside the phone in your pocket and the browser you already use every day, ready whenever typing is slow, tiring or simply impossible.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./text-to-speech.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-text-to-speech"/></svg></div><h3>Text to Speech (Urdu)</h3><p>Hear any text read aloud in Urdu or English. Adjust speed and pick a voice.</p></a><a class="tool-card" href="./script-timer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-script-timer"/></svg></div><h3>Script Timer</h3><p>Paste your video script and see how long it takes to speak — in English and Urdu voice-over time.</p></a><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

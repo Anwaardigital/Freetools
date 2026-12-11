@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Countdown Calculator — Days, Hours, Minutes &amp; Seconds Left | Free Privacy Tools</title>
+<meta name="description" content="Count down to any date and time live: days, hours, minutes and seconds remaining, with an optional progress bar. Also add or subtract days, weeks, months and years from any date. Free, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Countdown Calculator — Days, Hours, Minutes &amp; Seconds Left | Free Privacy Tools">
+<meta property="og:description" content="Count down to any date and time live: days, hours, minutes and seconds remaining, with an optional progress bar. Also add or subtract days, weeks, months and years from any date. Free, no signup.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/countdown-calculator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/countdown-calculator.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.cd-boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.cd-box{border:1px solid var(--border);border-radius:12px;padding:16px 6px;background:#f8fafc;text-align:center}
+body.dark .cd-box{background:#0f172a}
+.cd-box b{display:block;font-size:34px;color:#2563eb;line-height:1.1}
+.cd-box span{font-size:12px;color:var(--muted)}
+.cd-bar{height:14px;background:#e2e8f0;border-radius:7px;overflow:hidden;margin:10px 0}
+.cd-bar i{display:block;height:100%;background:#2563eb;border-radius:7px;transition:width .5s}
+.cd-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.cd-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.cd-tabs .btn.on{background:#1d4ed8}
+.cd-result{border:1px solid var(--border);border-radius:12px;padding:14px;margin:14px 0;background:#f8fafc;text-align:center}
+body.dark .cd-result{background:#0f172a}
+.cd-result b{font-size:22px;color:#2563eb;display:block}
+.cd-result span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+@media(max-width:560px){.cd-box b{font-size:24px}}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Countdown Calculator",
+      "url": "https://freetools.anwaardigital.com/tools/countdown-calculator.html",
+      "description": "Count down to any date and time live: days, hours, minutes and seconds remaining, with an optional progress bar. Also add or subtract days, weeks, months and years from any date. Free, no signup.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the countdown calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Live countdowns, the progress bar, shareable text and adding or subtracting durations are all free, with no sign-up and no limit on use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the countdown update by itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Once you pick a target, the days, hours, minutes and seconds update every second without refreshing the page. It uses your device clock, so make sure your clock is set correctly for an accurate countdown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when the countdown reaches zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The status line announces that the event has arrived, and the boxes start counting upward, showing how much time has passed since the target. That makes the same page useful after the event as a \"time since\" counter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the start date and progress bar for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you add the date the wait began — booking day, first day of term, the day you started a project — the bar shows what percentage of the total wait has already passed. Watching 40% become 41% is often more motivating than raw days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which time zone does the countdown use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your own. The target you pick is interpreted in your device time zone, and the countdown measures the real time remaining until that moment. If you share the text with someone in another country, remember their local time for the event may differ — share the date and time zone in words too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I count down to a time today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pick today’s date with a later time — a meeting, a match kickoff, the end of a shift — and the days box will show zero while hours, minutes and seconds tick down."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does adding months and years handle month ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calendar units follow the calendar: adding one month to 31 January lands in early March in most browsers’ date arithmetic (31 January plus one month rolls past February’s end). For deadlines where the exact day matters, double-check month-end results and consider counting in days instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I find a date 90 days from now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In the Add / Subtract tab, leave the starting date as now, enter 90, choose Days and Add, then calculate. You can also send the result into the countdown with one button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it account for daylight saving time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The countdown measures real elapsed time to the moment you picked, so clock changes are handled correctly: a day on which clocks spring forward genuinely has 23 hours, and the countdown reflects that. Adding days in the duration tab keeps the same local clock time, which is usually what deadlines want."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save or share a countdown link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool copies a shareable text message rather than a link, so you can paste it into any chat or post. Your dates are not stored on a server, which keeps them private but means there is no link to bookmark — keep the tab open or re-enter the date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far in the future can I count down to?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Years or decades ahead work fine — retirements, anniversaries, a child’s eighteenth birthday. The days box simply shows a large number, and the progress bar works over any span."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All counting and date arithmetic happen in your browser. No event names or dates are sent to a server, stored, or shared."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Date &amp; Time Tools / Countdown Calculator</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pomodoro-timer"/></svg> Countdown Calculator</h1><p>How long until the big day? Pick a target date and time and watch the countdown tick live in days, hours, minutes and seconds. Add a start date to see a progress bar, copy a shareable message for friends, or use the second tab to add and subtract durations from any date. Free and private — everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="countdown-calculator">
+
+<div class="cd-tabs"><button class="btn on" type="button" id="cd-tab-count">Countdown</button><button class="btn" type="button" id="cd-tab-dur">Add / Subtract Duration</button></div>
+<div id="cd-panel-count">
+<div class="row">
+<div class="field"><label for="cd-name">Event name (optional)</label><input type="text" id="cd-name" placeholder="e.g. My birthday"></div>
+<div class="field"><label for="cd-target">Target date &amp; time</label><input type="datetime-local" id="cd-target"></div>
+<div class="field"><label for="cd-start">Start date (optional, for progress bar)</label><input type="datetime-local" id="cd-start"></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="cd-go">Start countdown</button><button class="btn secondary" type="button" id="cd-copy">Copy shareable text</button></div>
+<div class="cd-boxes">
+<div class="cd-box"><b id="cd-d">0</b><span>Days</span></div>
+<div class="cd-box"><b id="cd-h">0</b><span>Hours</span></div>
+<div class="cd-box"><b id="cd-m">0</b><span>Minutes</span></div>
+<div class="cd-box"><b id="cd-s">0</b><span>Seconds</span></div>
+</div>
+<div id="cd-progress-wrap" style="display:none"><div class="cd-bar"><i id="cd-bar" style="width:0%"></i></div><p class="mc-counts" id="cd-progress-text"></p></div>
+</div>
+<div id="cd-panel-dur" style="display:none">
+<div class="row">
+<div class="field"><label for="cd-base">Starting date &amp; time</label><input type="datetime-local" id="cd-base"></div>
+<div class="field"><label for="cd-amount">Amount</label><input type="number" id="cd-amount" value="30" min="0" step="any"></div>
+<div class="field"><label for="cd-unit">Unit</label><select id="cd-unit"><option value="minutes">Minutes</option><option value="hours">Hours</option><option value="days" selected>Days</option><option value="weeks">Weeks</option><option value="months">Months</option><option value="years">Years</option></select></div>
+<div class="field"><label for="cd-dir">Direction</label><select id="cd-dir"><option value="1">Add</option><option value="-1">Subtract</option></select></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="cd-dur-go">Calculate date</button><button class="btn secondary" type="button" id="cd-dur-count">Count down to this date</button></div>
+<div class="cd-result"><b id="cd-dur-out">—</b><span id="cd-dur-detail"></span></div>
+</div>
+<p class="cd-status" id="cd-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Type an <strong>event name</strong> if you like — a birthday, an exam, a wedding, a product launch. It appears in the status line and in the shareable text.</li><li>Choose the <strong>target date and time</strong>. The countdown starts immediately and updates every second: days, hours, minutes and seconds remaining.</li><li>Optionally add a <strong>start date</strong> — for example the day you booked the trip or began studying. A progress bar then shows what percentage of the waiting time has already passed.</li><li>Press <strong>Copy shareable text</strong> to copy a ready-made message like "Only 12 days, 4 hours and 30 minutes left until…" and paste it into a chat, post or email.</li><li>If the target passes while the page is open, the boxes keep counting upward from zero and the status line tells you the event has arrived, so you can also see how long ago it was.</li><li>Need date arithmetic instead? Open the <strong>Add / Subtract Duration</strong> tab.</li><li>Pick a <strong>starting date and time</strong>, enter an amount, choose a unit — minutes, hours, days, weeks, months or years — and choose Add or Subtract.</li><li>Press <strong>Calculate date</strong> to see the resulting date and time with its weekday, written out in full.</li><li>Press <strong>Count down to this date</strong> to send that result straight into the countdown tab — handy for deadlines defined as "90 days from today".</li><li>Nothing is uploaded or saved. Your dates never leave your browser, and closing the page discards them.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the countdown calculator free?</summary><p>Yes. Live countdowns, the progress bar, shareable text and adding or subtracting durations are all free, with no sign-up and no limit on use.</p></details><details><summary>Does the countdown update by itself?</summary><p>Yes. Once you pick a target, the days, hours, minutes and seconds update every second without refreshing the page. It uses your device clock, so make sure your clock is set correctly for an accurate countdown.</p></details><details><summary>What happens when the countdown reaches zero?</summary><p>The status line announces that the event has arrived, and the boxes start counting upward, showing how much time has passed since the target. That makes the same page useful after the event as a &quot;time since&quot; counter.</p></details><details><summary>What is the start date and progress bar for?</summary><p>If you add the date the wait began — booking day, first day of term, the day you started a project — the bar shows what percentage of the total wait has already passed. Watching 40% become 41% is often more motivating than raw days.</p></details><details><summary>Which time zone does the countdown use?</summary><p>Your own. The target you pick is interpreted in your device time zone, and the countdown measures the real time remaining until that moment. If you share the text with someone in another country, remember their local time for the event may differ — share the date and time zone in words too.</p></details><details><summary>Can I count down to a time today?</summary><p>Yes. Pick today’s date with a later time — a meeting, a match kickoff, the end of a shift — and the days box will show zero while hours, minutes and seconds tick down.</p></details><details><summary>How does adding months and years handle month ends?</summary><p>Calendar units follow the calendar: adding one month to 31 January lands in early March in most browsers’ date arithmetic (31 January plus one month rolls past February’s end). For deadlines where the exact day matters, double-check month-end results and consider counting in days instead.</p></details><details><summary>Can I find a date 90 days from now?</summary><p>Yes. In the Add / Subtract tab, leave the starting date as now, enter 90, choose Days and Add, then calculate. You can also send the result into the countdown with one button.</p></details><details><summary>Does it account for daylight saving time?</summary><p>The countdown measures real elapsed time to the moment you picked, so clock changes are handled correctly: a day on which clocks spring forward genuinely has 23 hours, and the countdown reflects that. Adding days in the duration tab keeps the same local clock time, which is usually what deadlines want.</p></details><details><summary>Can I save or share a countdown link?</summary><p>The tool copies a shareable text message rather than a link, so you can paste it into any chat or post. Your dates are not stored on a server, which keeps them private but means there is no link to bookmark — keep the tab open or re-enter the date.</p></details><details><summary>How far in the future can I count down to?</summary><p>Years or decades ahead work fine — retirements, anniversaries, a child’s eighteenth birthday. The days box simply shows a large number, and the progress bar works over any span.</p></details><details><summary>Is my data uploaded anywhere?</summary><p>No. All counting and date arithmetic happen in your browser. No event names or dates are sent to a server, stored, or shared.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Countdown Calculator — Complete Guide</h2>
+<h3>What is a countdown calculator?</h3>
+<p>A countdown calculator answers one deceptively simple question: exactly how long is left until a chosen moment? You give it a target date and time, and it breaks the remaining span into days, hours, minutes and seconds, updating every second so you can watch time move. It sounds trivial until you try to do it by hand across month lengths, leap years and clock changes — then a tool earns its place.</p>
+<p>People count down to birthdays, weddings, exams, holidays, product launches, retirement, a baby’s due date, the end of a contract, the start of a match. In each case the number does emotional work: it turns a vague "soon" or "ages away" into something concrete you can plan around and share.</p>
+<p>This tool does the live countdown, adds an optional progress bar from a start date, copies a shareable message, and includes a second mode for adding or subtracting durations — minutes to years — from any date. Everything runs in your browser, using your own clock and time zone.</p>
+<h3>How the countdown math works</h3>
+<p>Under the hood, every date and time is a single number: milliseconds since a fixed point in 1970, the Unix epoch. The countdown subtracts the current number from the target number, giving the exact remaining span in milliseconds. That span is then divided into whole days of 86,400 seconds, whole hours, whole minutes, and the leftover seconds you see ticking.</p>
+<p>Because the arithmetic works on real elapsed time, it is automatically correct across month ends, leap days and daylight saving changes. A countdown across the spring clock change really does lose an hour, because that hour genuinely does not exist in local time. Hand-counting calendar squares would miss that; millisecond subtraction cannot.</p>
+<p>One consequence: the countdown is only as accurate as your device clock. Phones and computers normally sync their clocks to network time, so this is rarely an issue — but if your clock is manually set five minutes fast, your countdown reaches zero five minutes early.</p>
+<h3>Making waiting visible: the progress bar</h3>
+<p>Raw remaining time can feel static — 80 days left looks the same today and tomorrow. A progress bar fixes that by showing the fraction of the total wait that has already passed. Give the tool the start date (when you booked, enrolled, or began) and it divides elapsed time by total time to draw the bar and the percentage.</p>
+<p>Progress framing changes behaviour. Students revising for an exam, savers watching a deposit grow, and teams shipping a product all respond to "we are 63% of the way there" more than to "37 days remain". The bar turns waiting from a wall into a road already partly travelled.</p>
+<p>Choose the start date honestly. Picking a start far in the past makes the bar look comforting but meaningless; picking the real beginning — the day the wait actually started — keeps the percentage truthful and therefore motivating.</p>
+<h3>Countdowns for events and celebrations</h3>
+<p>For birthdays, weddings and holidays, the countdown is part of the fun. Families put the days remaining on the fridge; couples share the number in messages; children ask every morning and deserve a better answer than a guess. The shareable text button exists for exactly this: one tap copies a sentence with the days, hours and minutes left, ready for a family chat.</p>
+<p>Set the target to the moment that matters, not just the date. A wedding countdown to midnight at the start of the day feels different from one to the ceremony time; a holiday countdown to the flight’s departure builds more excitement than one to the calendar date. The tool accepts a time as well as a date for this reason.</p>
+<p>After the event, leave the page open: the counter runs upward and tells you how long ago the big moment was — useful for "one week since the wedding" messages and for settling friendly arguments about exactly when something happened.</p>
+<h3>Countdowns for deadlines and work</h3>
+<p>At work, a countdown is a planning instrument. Exam candidates divide remaining days by topics to cover; project teams work backward from a launch date; freelancers watch a delivery deadline approach in hours once days run out. Seeing "2 days, 3 hours" concentrates the mind in a way "Friday" does not.</p>
+<p>The duration tab supports the planning side: add 90 days to a contract start to find its end, subtract two weeks from a launch to find when marketing must begin, add six months to a purchase to find when a warranty expires. Then send the result into the countdown and watch it approach.</p>
+<p>A practical tip: set the target to the real deadline minus your personal buffer. If the submission closes at midnight but you want to be done by 6 p.m., count down to 6 p.m. The countdown then protects you instead of merely informing you.</p>
+<h3>Adding and subtracting durations</h3>
+<p>Date arithmetic has two families. Fixed units — minutes, hours, days, weeks — are exact spans of time: a day added is always 24 hours later in elapsed terms, though the local clock time stays the same across daylight saving changes in this tool’s calendar arithmetic. Calendar units — months and years — follow the calendar’s irregular shape: a month can be 28 to 31 days, and a year can include a leap day.</p>
+<p>That irregularity creates the classic edge case: 31 January plus one month. February has no 31st, so date arithmetic rolls into early March. Contracts and legal deadlines usually define their own rule for this (often "the last day of the month"), so for anything legally binding, verify month-end results against the document, not just the calculator.</p>
+<p>For most everyday questions — "what date is 45 days from now?", "when does this 18-month warranty end?", "what was the date 3 weeks before the incident?" — the duration tab answers instantly, with the weekday spelled out so you can spot weekends at a glance.</p>
+<h3>Time zones and sharing countdowns</h3>
+<p>A countdown is anchored to a moment, but people experience that moment in local times. A product launch at 9 a.m. in Karachi is 5 a.m. in London and midnight in New York. This tool interprets your target in your device’s time zone, which is correct for your own countdown — but when you share the text, include the time zone in words so readers elsewhere are not misled.</p>
+<p>If you are counting down to an event in another country — a match, a livestream, a call — convert the event time into your local time first, then enter that. Entering the foreign clock time as if it were local is the single most common countdown mistake, and it produces a counter that is wrong by exactly the time-zone difference.</p>
+<p>Travelling with a countdown open is fine: the target moment does not move, only your local clock display changes, and the remaining span stays correct.</p>
+<h3>Leap years, month lengths and other traps</h3>
+<p>The calendar is a negotiated settlement with astronomy, and it shows. Months alternate 31 and 30 days with February as the exception; leap years add a 29th of February roughly every four years, skipping most century years. Any hand calculation spanning February is suspect until checked.</p>
+<p>The countdown avoids these traps by working in elapsed milliseconds, and the duration tab uses the browser’s calendar engine, which knows every month length and leap rule. The one trap that remains is human: entering the wrong year. A countdown showing 400 days to a birthday next month means the year field is off by one — check it before sharing the screenshot.</p>
+<p>Similarly, midnight belongs to the start of a day, not the end. Counting down to "Saturday" with time 00:00 targets the first moment of Saturday, which is Friday night in feeling. If you mean Saturday evening, set the evening time explicitly.</p>
+<h3>Countdowns and motivation</h3>
+<p>Psychologists note that visible progress sustains effort better than distant rewards. A countdown with a progress bar gives both: the reward is dated, and the progress is visible. That is why streaks, savings thermometers and exam countdowns work — they convert willpower into feedback.</p>
+<p>Use the effect deliberately. Break a long wait into milestones and count down to the next one rather than the final day: the next mock exam, the next savings milestone, the next project checkpoint. Shorter countdowns finish, and finishing feels good, which fuels the next stretch.</p>
+<p>But respect the opposite case too. For anxious waits — medical results, a decision from an employer — a ticking seconds display can amplify stress. In those cases check the days occasionally and close the tab; the tool will still be right when you return.</p>
+<h3>Common mistakes to avoid</h3>
+<ul>
+<li><strong>Wrong year:</strong> the classic. If the days look about 365 too many or too few, check the year before anything else.</li>
+<li><strong>Midnight confusion:</strong> 00:00 is the start of the chosen day. For an evening event, set the evening time.</li>
+<li><strong>Foreign time entered as local:</strong> convert events in other time zones to your local time first.</li>
+<li><strong>Trusting a wrong device clock:</strong> the countdown follows your clock. Enable automatic time if seconds matter.</li>
+<li><strong>Month-end arithmetic for legal dates:</strong> 31 January plus one month rolls into March. Verify contract dates against the contract’s own rule.</li>
+<li><strong>Counting to the date instead of the moment:</strong> a flight, ceremony or deadline has a time. Use it.</li>
+</ul>
+<h3>Worked examples</h3>
+<p>Example one: an exam on 15 June at 9 a.m., revision started 1 April. Enter the exam as target and 1 April as start. In mid-May the boxes might read 31 days and some hours, while the bar shows roughly 60% of the revision period already gone — a clear signal of whether the remaining topics fit the remaining 40%.</p>
+<p>Example two: a 90-day return window from a purchase today. In the duration tab, add 90 days to now to find the last return date, then count down to it. The weekday in the result warns you if that date lands on a Sunday when the shop is shut — plan the trip for the Friday before.</p>
+<p>Example three: a warranty of 18 months from 31 August. Adding 18 months lands at the end of February in a later year, and the exact day depends on leap years. The calculator handles it; your job is only to note the date somewhere durable before the page closes.</p>
+<h3>Privacy and how this tool works</h3>
+<p>Everything runs in your browser. The countdown reads your device clock once per second, the progress bar is simple division, and the duration arithmetic uses the browser’s built-in calendar. No event names, dates or results are sent to a server, logged or stored — a countdown to a surprise party stays a surprise.</p>
+<p>Because nothing is saved, closing the page discards the countdown. That is deliberate: no account, no tracking, no list of your important dates sitting on someone else’s computer. Re-entering a date takes seconds when you return.</p>
+<p>Open it on any device, pick the moment, and watch the numbers move. The big day is coming either way — now you know exactly how fast.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./date-duration.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Date Duration Calculator</h3><p>Find the exact duration between two dates in years, months, weeks and days.</p></a><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate exact age in years, months and days from a date of birth, with next birthday countdown.</p></a><a class="tool-card" href="./pomodoro-timer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pomodoro-timer"/></svg></div><h3>Pomodoro Timer</h3><p>Focus in 25-minute sessions with short breaks, using the proven Pomodoro technique.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"defaultEvent": "your event", "passed": "{name} has arrived — the countdown reached zero.", "progress": "{p}% of the waiting time has passed.", "pickTarget": "Choose a target date and time first.", "running": "Counting down to {name} on {date}.", "share": "Only {d} days, {h} hours and {m} minutes left until {name} ({date})!", "sharePassed": "{name} was on {date}.", "copied": "Shareable text copied — paste it anywhere.", "copyFail": "Copy failed — select the text and copy it manually.", "pickBase": "Choose a starting date and enter an amount.", "units": {"minutes": "minutes", "hours": "hours", "days": "days", "weeks": "weeks", "months": "months", "years": "years"}, "added": "{n} {unit} after {date}", "subtracted": "{n} {unit} before {date}", "durDone": "Date calculated."};
+var LANG = document.documentElement.lang || 'en';
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('cd-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+var timer=null,targetMs=null;
+function pad(n){return (n<10?'0':'')+n;}
+function toLocalInput(d){
+  return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'+pad(d.getHours())+':'+pad(d.getMinutes());
+}
+function fmtDate(d){
+  try{return d.toLocaleString(LANG,{weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'});}
+  catch(e){return d.toString();}
+}
+function tick(){
+  if(targetMs===null)return;
+  var now=Date.now();
+  var diff=targetMs-now;
+  var past=diff<0;
+  var abs=Math.abs(diff);
+  var sec=Math.floor(abs/1000);
+  var d=Math.floor(sec/86400),h=Math.floor(sec%86400/3600),m=Math.floor(sec%3600/60),s=sec%60;
+  $('cd-d').textContent=d;$('cd-h').textContent=h;$('cd-m').textContent=m;$('cd-s').textContent=s;
+  var name=$('cd-name').value.trim()||S.defaultEvent;
+  if(past)status(S.passed.replace('{name}',name));
+  var startVal=$('cd-start').value;
+  if(startVal){
+    var startMs=new Date(startVal).getTime();
+    if(targetMs>startMs){
+      var pct=Math.max(0,Math.min(100,(now-startMs)/(targetMs-startMs)*100));
+      $('cd-progress-wrap').style.display='block';
+      $('cd-bar').style.width=pct.toFixed(1)+'%';
+      $('cd-progress-text').textContent=S.progress.replace('{p}',pct.toFixed(1));
+    }else{$('cd-progress-wrap').style.display='none';}
+  }else{$('cd-progress-wrap').style.display='none';}
+}
+function startCountdown(){
+  var v=$('cd-target').value;
+  if(!v){status(S.pickTarget,true);return;}
+  targetMs=new Date(v).getTime();
+  if(isNaN(targetMs)){status(S.pickTarget,true);return;}
+  if(timer)clearInterval(timer);
+  tick();
+  timer=setInterval(tick,1000);
+  var name=$('cd-name').value.trim()||S.defaultEvent;
+  if(targetMs>Date.now())status(S.running.replace('{name}',name).replace('{date}',fmtDate(new Date(targetMs))));
+}
+function shareText(){
+  if(targetMs===null){status(S.pickTarget,true);return;}
+  var name=$('cd-name').value.trim()||S.defaultEvent;
+  var diff=targetMs-Date.now();
+  var text;
+  if(diff<=0){text=S.sharePassed.replace('{name}',name).replace('{date}',fmtDate(new Date(targetMs)));}
+  else{
+    var sec=Math.floor(diff/1000);
+    var d=Math.floor(sec/86400),h=Math.floor(sec%86400/3600),m=Math.floor(sec%3600/60);
+    text=S.share.replace('{name}',name).replace('{d}',d).replace('{h}',h).replace('{m}',m).replace('{date}',fmtDate(new Date(targetMs)));
+  }
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+    ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    ta.remove();status(ok?S.copied:S.copyFail,!ok);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){status(S.copied);},fallback);
+  }else fallback();
+}
+function showTab(dur){
+  $('cd-tab-count').classList.toggle('on',!dur);
+  $('cd-tab-dur').classList.toggle('on',dur);
+  $('cd-panel-count').style.display=dur?'none':'block';
+  $('cd-panel-dur').style.display=dur?'block':'none';
+}
+function calcDuration(){
+  var baseVal=$('cd-base').value;
+  var amount=parseFloat($('cd-amount').value);
+  var unit=$('cd-unit').value;
+  var dir=parseInt($('cd-dir').value,10);
+  if(!baseVal||isNaN(amount)){status(S.pickBase,true);return null;}
+  var d=new Date(baseVal);
+  var n=amount*dir;
+  if(unit==='minutes')d.setMinutes(d.getMinutes()+n);
+  else if(unit==='hours')d.setHours(d.getHours()+n);
+  else if(unit==='days')d.setDate(d.getDate()+n);
+  else if(unit==='weeks')d.setDate(d.getDate()+n*7);
+  else if(unit==='months')d.setMonth(d.getMonth()+n);
+  else if(unit==='years')d.setFullYear(d.getFullYear()+n);
+  $('cd-dur-out').textContent=fmtDate(d);
+  var unitName=S.units[unit];
+  $('cd-dur-detail').textContent=(dir>0?S.added:S.subtracted).replace('{n}',amount).replace('{unit}',unitName).replace('{date}',fmtDate(new Date(baseVal)));
+  status(S.durDone);
+  return d;
+}
+$('cd-tab-count').addEventListener('click',function(){showTab(false);});
+$('cd-tab-dur').addEventListener('click',function(){showTab(true);});
+$('cd-go').addEventListener('click',startCountdown);
+$('cd-copy').addEventListener('click',shareText);
+$('cd-dur-go').addEventListener('click',calcDuration);
+$('cd-dur-count').addEventListener('click',function(){
+  var d=calcDuration();
+  if(!d)return;
+  $('cd-target').value=toLocalInput(d);
+  showTab(false);
+  startCountdown();
+});
+var now=new Date();
+var week=new Date(now.getTime()+7*86400000);
+$('cd-target').value=toLocalInput(week);
+$('cd-base').value=toLocalInput(now);
+startCountdown();
+})();
+
+</script>
+</body></html>

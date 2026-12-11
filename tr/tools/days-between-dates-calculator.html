@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ücretsiz Tarihler Arası Gün Hesaplayıcı — İş Günleri ve Haftalar | Ücretsiz Gizlilik Araçları</title>
+<meta name="description" content="İki tarih arasındaki gün sayısını tam hesaplayın: toplam gün, hafta ve gün, hafta sonları hariç iş günleri ve hafta günleriyle yıl-ay-gün dökümü. Ücretsiz, kayıtsız.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ücretsiz Tarihler Arası Gün Hesaplayıcı — İş Günleri ve Haftalar | Ücretsiz Gizlilik Araçları">
+<meta property="og:description" content="İki tarih arasındaki gün sayısını tam hesaplayın: toplam gün, hafta ve gün, hafta sonları hariç iş günleri ve hafta günleriyle yıl-ay-gün dökümü. Ücretsiz, kayıtsız.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/days-between-dates-calculator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+
+.db-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:16px 0}
+.db-stat{border:1px solid var(--border);border-radius:12px;padding:14px 8px;background:#f8fafc;text-align:center}
+body.dark .db-stat{background:#0f172a}
+.db-stat b{display:block;font-size:26px;color:#2563eb;line-height:1.15}
+.db-stat span{font-size:12px;color:var(--muted)}
+.db-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.db-detail{font-size:15px;margin:8px 0}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Tarihler Arası Gün Hesaplayıcı",
+      "url": "https://freetools.anwaardigital.com/tr/tools/days-between-dates-calculator.html",
+      "description": "İki tarih arasındaki gün sayısını tam hesaplayın: toplam gün, hafta ve gün, hafta sonları hariç iş günleri ve hafta günleriyle yıl-ay-gün dökümü. Ücretsiz, kayıtsız.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tarihler arası gün hesaplayıcı ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Toplam gün, haftalar, iş günleri, yıl-ay-gün dökümü ve sonuçları kopyalama hepsi ücretsizdir; kayıt gerekmez ve kullanım sınırı yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Günler nasıl sayılır — bitiş tarihi dahil mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Varsayılan olarak sonuç tarihler arasındaki farktır: 1 Ocak’tan 2 Ocak’a 1 gündür ve aynı tarih iki kez 0 olur. Hem ilk hem son günü saymak için \"Bitiş tarihini sayıma kat\" seçeneğini işaretleyin; bu bir ekler — insanların festival günlerini veya otel konaklamalarını sayma biçimi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İş günü olarak ne sayılır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hafta sonu seçeneği işaretliyken Cumartesi ve Pazar hariç Pazartesi’den Cuma’ya. Resmi tatiller çıkarılmaz, çünkü ülkeye ve bölgeye göre değişir — sözleşmeler veya teslim tahminleri için iş günü sayısı gerekiyorsa yerel tatillerinizi iş günü rakamından çıkarın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yıl-ay-gün dökümü bazen neden garip görünür?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ayların uzunlukları farklı olduğu için. Döküm yaş gibi çalışır: önce tam yıllar, sonra tam takvim ayları, sonra kalan günler. 31 Ocak’tan 28 Şubat’a bu yöntemle 0 yıl, 0 ay ve 28 gündür, çünkü 31 Ocak’tan tam takvim ayı 31 Şubat’ta biterdi; var olmayan bir tarih."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bununla birinin yaşını hesaplayabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Doğum tarihini başlangıç, bugünü (veya herhangi bir tarihi) bitiş koyun. Yıl-ay-gün dökümü o tarihteki tam yaşıdır ve toplam gün kaç gün yaşadığını söyler — 10.000 günde kutlanacak eğlenceli bir kilometre taşı."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bitiş tarihi başlangıç tarihinden önceyse ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hesaplayıcı yine çalışır: iki tarih arasındaki aralığı ölçer ve tarihlerin ters olduğuna dair notla pozitif sayı olarak gösterir. Kronolojik sırada istiyorsanız Tarihleri değiştir kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Artık yılları doğru ele alır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Hesaplama, artık yıllarda 29 Şubat ve yüzyıl kuralları dahil gerçek takvimi kullanır (2000 artık yıldı, 2100 olmayacak). Artık yılda Şubat’ı geçen aralıklar ek günü kendiliğinden içerir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tipik ayda veya yılda kaç iş günü vardır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tipik ayın yaklaşık 20 ile 23 iş günü, yılın resmi tatillerden önce yaklaşık 260 hafta günü vardır. O dönem için tam rakamı almak üzere burada herhangi bir ayın veya yılın ilk ve son gününü seçin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gelecekteki etkinliğe gün sayabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet — bugün başlayın, etkinlik tarihinde bitirin. Toplam gün, gün cinsinden geri sayımınızdır; saat ve saniyeyle canlı akan geri sayım için bunun yerine geri sayım hesaplayıcı kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El sayımım neden bir farklı olabilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neredeyse her zaman dahil et/çıkar sorusu. Hem ilk hem son günü dahil ederek takvim karelerini saymak, tarihler arasındaki farktan bir fazla verir. Durumunuzun neye ihtiyaç duyduğuna karar verin — otel geceleri farktır, festival günleri dahildir — ve onay kutusunu eşleşecek biçimde ayarlayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tarihler ne kadar uzak olabilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yüzyıllar iyi çalışır. Tarihsel aralıklar, soy ağacı soruları ve uzak gelecek tarihler hepsi iş günleri ve tam döküm dahil anında hesaplanır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerim bir yere yükleniyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Tüm hesaplama tarayıcınızda olur. Hiçbir tarih veya sonuç sunucuya gönderilmez, kaydedilmez veya paylaşılmaz."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / Tarih ve Saat Araçları / Tarihler Arası Gün Hesaplayıcı</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-date-duration"/></svg> Tarihler Arası Gün Hesaplayıcı</h1><p>İki tarih arasında kaç gün var? Başlangıç ve bitiş tarihi seçin ve gerekebilecek her biçimde tam yanıtı alın: toplam gün, hafta artı gün, hafta sonları hariç iş günleri, yıl-ay-gün dökümü ve her tarihin hafta günü. Ücretsiz ve gizli — her şey tarayıcınızda çalışır.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="days-between-dates-calculator">
+
+<div class="row">
+<div class="field"><label for="db-start">Başlangıç tarihi</label><input type="date" id="db-start"></div>
+<div class="field"><label for="db-end">Bitiş tarihi</label><input type="date" id="db-end"></div>
+</div>
+<div class="row">
+<div class="field"><label>Seçenekler</label><div class="checks">
+<label><input type="checkbox" id="db-include"> Bitiş tarihini sayıma kat</label>
+<label><input type="checkbox" id="db-weekend" checked> İş günlerinden hafta sonlarını çıkar</label>
+</div></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="db-go">Günleri hesapla</button><button class="btn secondary" type="button" id="db-swap">Tarihleri değiştir</button><button class="btn secondary" type="button" id="db-copy">Sonucu kopyala</button></div>
+<div id="db-results" style="display:none">
+<div class="db-stats">
+<div class="db-stat"><b id="db-total">0</b><span>Toplam gün</span></div>
+<div class="db-stat"><b id="db-weeks">0</b><span>Hafta + gün</span></div>
+<div class="db-stat"><b id="db-working">0</b><span>İş günleri</span></div>
+<div class="db-stat"><b id="db-ymd">0</b><span>Yıl / ay / gün</span></div>
+</div>
+<p class="db-detail" id="db-weekdays"></p>
+<p class="db-detail" id="db-age"></p>
+<p class="db-detail" id="db-extra"></p>
+</div>
+<p class="db-status" id="db-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li><strong>Başlangıç tarihini</strong> seçin — ölçtüğünüz dönemin ilk günü, doğum tarihi, sözleşme başlangıcı veya yolculuğu ayırttığınız gün gibi.</li><li><strong>Bitiş tarihini</strong> seçin. Sonuçlar hemen görünür ve iki tarihten birini değiştirdikçe güncellenir, böylece özgürce deneyebilirsiniz.</li><li>Önce <strong>Toplam günü</strong> okuyun: iki tarih arasındaki gece yarılarının tam sayısı. Pazartesi’den sonraki Pazartesi’ye 7 gündür.</li><li>Haftalarla düşünüyorsanız <strong>Hafta + günü</strong> denetleyin — gebelik haftaları, ihbar süreleri ve sprintlerle ölçülen proje planları için yararlıdır.</li><li>İş aralıkları için <strong>İş günlerini</strong> denetleyin. "Hafta sonlarını çıkar" işaretliyken Cumartesi ve Pazar dışarıda bırakılır; her günü saymak için işareti kaldırın.</li><li>Yaş biçiminde yanıtlar için <strong>Yıl / ay / gün</strong> dökümünü okuyun: biri kaç yaşında, kira ne kadar sürdü, uzun vadeli hedefe ne kadar var.</li><li>Kutuların altında iki tarihi <strong>hafta günleriyle</strong> yazılı görürsünüz, böylece hiçbirinin hafta sonuna veya tatile denk gelmediğini bir bakışta doğrulayabilirsiniz.</li><li>Hem ilk hem son gün sayılmalıyken <strong>Bitiş tarihini sayıma kat</strong> seçeneğini işaretleyin — örneğin otel geceleri ile yolculuk günleri veya Cuma’dan Pazar’a süren festival (3 gün dahil, aralarında 2 gün).</li><li>Çifti anında ters çevirmek için <strong>Tarihleri değiştir</strong>, tek satırlık özeti e-postaya, belgeye veya sohbete yapıştırmak için <strong>Sonucu kopyala</strong> kullanın.</li><li>Hiçbir şey yüklenmez veya kaydedilmez. Tarihleriniz tarayıcınızdan hiç çıkmaz.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Tarihler arası gün hesaplayıcı ücretsiz mi?</summary><p>Evet. Toplam gün, haftalar, iş günleri, yıl-ay-gün dökümü ve sonuçları kopyalama hepsi ücretsizdir; kayıt gerekmez ve kullanım sınırı yoktur.</p></details><details><summary>Günler nasıl sayılır — bitiş tarihi dahil mi?</summary><p>Varsayılan olarak sonuç tarihler arasındaki farktır: 1 Ocak’tan 2 Ocak’a 1 gündür ve aynı tarih iki kez 0 olur. Hem ilk hem son günü saymak için &quot;Bitiş tarihini sayıma kat&quot; seçeneğini işaretleyin; bu bir ekler — insanların festival günlerini veya otel konaklamalarını sayma biçimi.</p></details><details><summary>İş günü olarak ne sayılır?</summary><p>Hafta sonu seçeneği işaretliyken Cumartesi ve Pazar hariç Pazartesi’den Cuma’ya. Resmi tatiller çıkarılmaz, çünkü ülkeye ve bölgeye göre değişir — sözleşmeler veya teslim tahminleri için iş günü sayısı gerekiyorsa yerel tatillerinizi iş günü rakamından çıkarın.</p></details><details><summary>Yıl-ay-gün dökümü bazen neden garip görünür?</summary><p>Ayların uzunlukları farklı olduğu için. Döküm yaş gibi çalışır: önce tam yıllar, sonra tam takvim ayları, sonra kalan günler. 31 Ocak’tan 28 Şubat’a bu yöntemle 0 yıl, 0 ay ve 28 gündür, çünkü 31 Ocak’tan tam takvim ayı 31 Şubat’ta biterdi; var olmayan bir tarih.</p></details><details><summary>Bununla birinin yaşını hesaplayabilir miyim?</summary><p>Evet. Doğum tarihini başlangıç, bugünü (veya herhangi bir tarihi) bitiş koyun. Yıl-ay-gün dökümü o tarihteki tam yaşıdır ve toplam gün kaç gün yaşadığını söyler — 10.000 günde kutlanacak eğlenceli bir kilometre taşı.</p></details><details><summary>Bitiş tarihi başlangıç tarihinden önceyse ne olur?</summary><p>Hesaplayıcı yine çalışır: iki tarih arasındaki aralığı ölçer ve tarihlerin ters olduğuna dair notla pozitif sayı olarak gösterir. Kronolojik sırada istiyorsanız Tarihleri değiştir kullanın.</p></details><details><summary>Artık yılları doğru ele alır mı?</summary><p>Evet. Hesaplama, artık yıllarda 29 Şubat ve yüzyıl kuralları dahil gerçek takvimi kullanır (2000 artık yıldı, 2100 olmayacak). Artık yılda Şubat’ı geçen aralıklar ek günü kendiliğinden içerir.</p></details><details><summary>Tipik ayda veya yılda kaç iş günü vardır?</summary><p>Tipik ayın yaklaşık 20 ile 23 iş günü, yılın resmi tatillerden önce yaklaşık 260 hafta günü vardır. O dönem için tam rakamı almak üzere burada herhangi bir ayın veya yılın ilk ve son gününü seçin.</p></details><details><summary>Gelecekteki etkinliğe gün sayabilir miyim?</summary><p>Evet — bugün başlayın, etkinlik tarihinde bitirin. Toplam gün, gün cinsinden geri sayımınızdır; saat ve saniyeyle canlı akan geri sayım için bunun yerine geri sayım hesaplayıcı kullanın.</p></details><details><summary>El sayımım neden bir farklı olabilir?</summary><p>Neredeyse her zaman dahil et/çıkar sorusu. Hem ilk hem son günü dahil ederek takvim karelerini saymak, tarihler arasındaki farktan bir fazla verir. Durumunuzun neye ihtiyaç duyduğuna karar verin — otel geceleri farktır, festival günleri dahildir — ve onay kutusunu eşleşecek biçimde ayarlayın.</p></details><details><summary>Tarihler ne kadar uzak olabilir?</summary><p>Yüzyıllar iyi çalışır. Tarihsel aralıklar, soy ağacı soruları ve uzak gelecek tarihler hepsi iş günleri ve tam döküm dahil anında hesaplanır.</p></details><details><summary>Verilerim bir yere yükleniyor mu?</summary><p>Hayır. Tüm hesaplama tarayıcınızda olur. Hiçbir tarih veya sonuç sunucuya gönderilmez, kaydedilmez veya paylaşılmaz.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Tarihler Arası Gün Hesaplayıcı — Tam Kılavuz</h2>
+<h3>Tarihler arası gün hesaplayıcı nedir?</h3>
+<p>Tarihler arası gün hesaplayıcı iki takvim tarihi alır ve ne kadar uzak olduklarını tam söyler — toplam gün olarak, hafta ve kalan gün olarak, iş günü olarak ve yıl, ay ve gün yaş biçiminde. Her tarihin hafta gününü de adlandırır, çünkü "kaç gün" ve "haftanın hangi günü" genellikle birlikte sorulur.</p>
+<p>Soru basit görünür ve sürekli gereklidir: düğüne ne kadar var, kira ne kadar sürdü, bu projenin gerçekten kaç iş günü var, bu çocuk gün olarak kaç yaşında, o olaydan bu yana ne kadar oldu. Elle yanıtlamak 28 ile 31 gün arasındaki ay uzunluklarını ve artık yılları idare etmek demektir; hataların sızdığı yer tam orasıdır.</p>
+<p>Bu araç takvim aritmetiğini anında yapar ve yanıtın her yaygın biçimini birden gösterir; bitiş tarihini katma ve iş günü sayımından hafta sonlarını çıkarma seçenekleriyle. Her şey tarayıcınızda çalışır.</p>
+<h3>Fark ile dahil sayma</h3>
+<p>Bir eksik hatalarının en büyük tek kaynağı iki ucun da sayılıp sayılmadığıdır. Pazartesi ile sonraki Pazartesi arasındaki fark 7 gündür — yedi gece yarısı geçer. Ama Cuma, Cumartesi ve Pazar süren festival, kapladığı günleri saydığınızda 3 gün sürer. İki yanıt da doğrudur; farklı soruları yanıtlarlar.</p>
+<p>Otel konaklamaları farkı kullanır: Cuma giriş, Pazar çıkış yaparsınız ve yolculuğunuz 3 takvim gününe değse de 2 gece ödersiniz. Araba kiralama, donanım kiralama ve kütüphane ödünçleri genellikle aynı çalışır. Etkinlikler, kurslar ve "kutlama günleri" genellikle dahil sayılır.</p>
+<p>Bu hesaplayıcının seçimi gizlemek yerine "Bitiş tarihini sayıma kat" onay kutusuna sahip olmasının nedeni budur. Varsayılan kapalı matematiksel farkı verir; işaretlemek her rakama bir gün ekler, dahil saymayla eşleşir. Sayımınız başkasınınkinden tam bir farklı olduğunda neden neredeyse her zaman budur.</p>
+<h3>Hesaplama nasıl çalışır</h3>
+<p>Her tarih, telefonunuzun kullandığı takvimin aynısı olan ve geriye ileriye uzatılan proleptik Gregoryen takvimi kullanarak sabit başvuru noktasından gün sayımına çevrilir. İki sayımı çıkarmak aralarındaki tam gün sayısını verir; her ay uzunluğu ve artık gün zaten hesaba katılmıştır.</p>
+<p>Hafta ve gün o toplamı yediye bölmekten gelir: tam haftalar, kalan günler. İş günleri aralığı yürüyüp Pazartesi-Cuma günlerini sayarak hesaplanır; başlangıç tarihinin hafta gününün önemli olmasının nedeni budur — Pazartesi başlayan 10 günlük aralık, Cumartesi başlayan aynı aralıktan daha çok iş günü içerir.</p>
+<p>Yıl-ay-gün dökümü yaşın belirtilme biçimini taklit eder: başlangıç tarihinden tam yıllar, sonra tam takvim ayları, sonra kalan günler. Ay sınırlarının nereye düştüğüne bağlı tek rakamdır; aynı toplam güne sahip iki aralığın farklı dökülmesinin nedeni budur.</p>
+<h3>İş günleri, hafta sonları ve tatiller</h3>
+<p>İş günleri — Pazartesi’den Cuma’ya — iş zamanının para birimidir. Teslim tahminleri, ihbar süreleri, ödeme koşulları ve proje planları hepsi onlarla belirtilir, çünkü iki hafta sonunu geçen "10 günlük" iş gerçekten yalnızca altı iş günü çaba sunar.</p>
+<p>Bu hesaplayıcı hafta sonu seçeneği işaretliyken Cumartesi ve Pazar’ı çıkarır; varsayılan budur. Yapamadığı resmi tatilleri çıkarmaktır, çünkü ülkeye, bölgeye, dine ve yıla göre değişirler ve dürüst hiçbir araç sizinkileri tahmin etmemelidir. Aralığınız içindeki tatilleri sayın ve gerçek iş günü sayımı için iş günü rakamından çıkarın.</p>
+<p>İş günleriyle belirtilen son tarihlerin yönüne dikkat edin. Cuma’dan "5 iş günü içinde" genellikle sonraki Cuma demektir, Çarşamba değil — hafta sonu sayılmaz ama başlangıç günü kuralı değişir. Para veya sözleşmeler buna bağlı olduğunda kuralı öbür tarafla doğrulayın ve takvimde birlikte sayın.</p>
+<h3>Gün, ay ve yıl olarak yaş</h3>
+<p>Doğum tarihini başlangıç, bugünü bitiş koyun; bu hesaplayıcı yaş hesaplayıcı olur: döküm yaşın yıl, ay ve gününü, toplam gün yaşanan gün sayısını verir. 10.000 gün kilometre taşı — yaklaşık 27 yıl 5 ay — tam bu nedenle küçük bir internet kutlaması olmuştur.</p>
+<p>Yaş biçiminde dökümler doğum günlerinin ötesinde önemlidir. Kiralar, garantiler, abonelikler, istihdam uzunlukları ve "ne kadar süredir birlikteyiz" hepsi doğal olarak yıl ve ayla belirtilir ve kalan günler, yenileme veya yarar için tam yılın gerçekten geçip geçmediği gibi soruları karara bağlar.</p>
+<p>Bir uyarı: yasal yaş çoğu yargı alanında doğum gününün başlangıcında döner, bazılarında tam doğum saatinde. Yasal her şey için buradaki döküm kılavuzdur; yöneten kural ilgili yasa veya sözleşmedekidir.</p>
+<h3>Gün sayımlarıyla planlama</h3>
+<p>Gün sayımları belirsiz planları çizelgelere çevirir. 45 takvim günü ama yalnızca 31 iş günü olan proje 31 günlük çaba için personel gerektirir. Kalan günlere bölünen birikim hedefi günlük tutar verir. İş günü başına konulara bölünen çalışma planı ya sığar ya görünür biçimde sığmaz — ve bunu erken görmek amaçtır.</p>
+<p>İleriye olduğu gibi geriye de çalışın. Son tarihi bitiş, bugünü başlangıç girip ne kaldığını görün; sonra değiştirip rahat tampon bırakmak için işin ne zaman başlaması gerektiğini bulmak üzere başlangıç tarihleriyle deneyin. Hafta günü satırları planlanan başlangıç veya bitiş hafta sonuna denk geldiğinde sizi uyarır.</p>
+<p>Yinelenen ritimler için — her 30 günde kira, her 28 günde ilaç, her iki haftada bülten — aralığa bölünen toplam gün, mevsim veya yıla kaç döngünün sığdığını söyler; bu onlar için bütçelemenin ilk adımıdır.</p>
+<h3>Artık yıllar ve Gregoryen takvimi</h3>
+<p>Gregoryen takvimi, 400’e bölünemeyen yüzyıl yılları dışında dörde bölünebilen yıllarda artık gün, 29 Şubat ekler. Böylece 2000 artık yıldı, 1900 değildi ve 2100 olmayacak. Ortalama yıl 365.2425 gündür; tropikal yıla takvimin yaklaşık her 3.300 yılda bir gün sürükleneceği kadar yakındır.</p>
+<p>Gün sayımı için pratik etki basittir: artık yılda Şubat sonunu geçen aralıklar bir gün uzundur. 1 Mart 2027’den 1 Mart 2028’e "bir yıl" süren sözleşmeler 366 günü kapsar çünkü Şubat 2028’in 29 günü vardır — günlük oranlar ve faiz için önemli ayrıntı.</p>
+<p>Bir ülkenin Gregoryen takvimini benimsemesinden önceki tarihsel tarihler (örneğin Britanya ve kolonileri 1752’de) daha çok sürüklenen Jülyen takvimiyle kaydedildi. Bu hesaplayıcı her yerde Gregoryen kurallarını uygular; bu modern tarihler için doğru, eski tarihler için bilinen yaklaşıklıktır.</p>
+<h3>Haftalar, iki haftalar ve öbür birimler</h3>
+<p>Haftalar birçok insan ritminin doğal birimidir: gebelik haftalarla izlenir, ihbar süreleri haftalarla verilir, antrenman planları ve okul dönemleri haftalarla sürer. Buradaki hafta artı gün rakamı herhangi bir aralığı anında o dile çevirir — 100 gün 14 hafta 2 gündür; bu çoğu zaman ham toplamdan daha iyi iletişim kurar.</p>
+<p>İki hafta — on dört gece, iki hafta — birçok ülkede bordro ve kira döngülerinde yaşar. İki haftalar için toplam günü on dörde bölün veya hafta rakamını okuyup yarılayın. Benzer biçimde 30’a bölünen toplam gün kaba bütçeleme için ayları yaklaştırır, gerçi kesinlik önemli olduğunda yukarıdaki tam döküm daha iyidir.</p>
+<p>Sonuçların altındaki ek satır aralığı saat ve dakikaya da çevirir. Gerekenene kadar önemsiz görünür: saatlik donanım kiralama, belirli dakika süren işlem veya yalnızca on yılın yaklaşık 5.26 milyon dakika olduğunu bilmenin zevki.</p>
+<h3>Sözleşmeler, hukuk ve finansta tarihler</h3>
+<p>Gün sayımları yasal ve mali ağırlık taşır. Faiz gün başına birikir; zamanaşımı süreleri belirli gün sayısından sonra dolar; soğuma süreleri, vize kalışları ve sigorta kapsamı hepsi günle tanımlanır. Her durumda dahil-fark sorusu ve hafta sonu işlemi yanıtı değiştirebilir; belgelerin sayım yöntemini tanımlamasının nedeni budur.</p>
+<p>Yaygın kurallar şunları içerir: başlangıç gününü çıkarıp bitiş gününü katmak (olağan yasal kural); iki ucu ve bazen hafta sonlarını çıkararak açık günleri saymak; ve hafta sonlarıyla tatilleri çıkararak iş günleri. Bu hesaplayıcı ilk ikisini onay kutusuyla, üçüncüsünü hafta sonu seçeneği artı kendi tatil çıkarmanızla yeniden üretebilir.</p>
+<p>Onu karara varmak için değil denetlemek için kullanın. Son tarih önemliyse burada hesaplayın, sonra belgenin tanımına karşı doğrulayın — ve kuşku olduğunda bir gün erken davranın. Hiçbir hesaplayıcı sayma tartışmasıyla kaçırılan son tarihi kurtaramaz.</p>
+<h3>Kaçınılacak yaygın hatalar</h3>
+<ul>
+<li><strong>Bir eksik:</strong> iki ucun sayılıp sayılmadığına karar verin, sonra dahil onay kutusunu eşleşecek biçimde ayarlayın. Otel geceleri farktır; festival günleri dahildir.</li>
+<li><strong>Tatilleri unutmak:</strong> buradaki iş günleri yalnızca hafta sonlarını çıkarır. Gerçek iş günü sayımı için resmi tatillerinizi çıkarın.</li>
+<li><strong>Her ayı 30 gün sanmak:</strong> on iki 30 günlük ay 360 gün yapar, yıldan beş eksik. Uzun her şey için tam dökümü kullanın.</li>
+<li><strong>Artık günü görmezden gelmek:</strong> Şubat 2028, 2032 ve öbür artık yılları geçen aralıklar olağan yıllardaki aynı aralıktan bir gün uzundur.</li>
+<li><strong>Yanlış yıl yazmak:</strong> toplam yaklaşık 365 gün çok veya az görünüyorsa önce yıl alanlarını denetleyin.</li>
+<li><strong>Haftaları iş haftalarıyla karıştırmak:</strong> 4 takvim haftası 20 iş günü içerir, 28 değil. Çaba planlaması için iş günü kutusunu okuyun.</li>
+</ul>
+<h3>Çalışılmış örnekler</h3>
+<p>Örnek bir: 1 Mart 2024’ten 28 Şubat 2026’ya kira. Toplam gün 729 olur — iki yıl eksi bir gün, 2024 artık günü dahil — 1 yıl, 11 ay ve 27 gün olarak dökülür. Ona "iki yıl" diyen ev sahibi ile günleri sayan kiracı ikisi de neredeyse haklıdır; tam rakam depozito ve ihbar sorularını karara bağlar.</p>
+<p>Örnek iki: Pazartesi 5 Ocak 2026 başlayan, Cuma 13 Şubat 2026 biten proje. Bu 39 takvim günü, 5 hafta 4 gündür ama hafta sonları çıkarıldığında yalnızca 29 iş günüdür — plana ait sayı ve "yaklaşık altı hafta"nın kullanılabilir çabayı dörtte bir abarttığı uyarısı.</p>
+<p>Örnek üç: 14 Mayıs 2016 doğumlu çocuk, 11 Aralık 2026’da denetlendi. Döküm 10 yıl, 6 ay ve 27 gün okur ve toplam gün 3.863 olur. 4.000 gün kilometre taşı sonraki Nisan’a iner — tam bu hesaplayıcının bulmak için var olduğu tarih türü.</p>
+<h3>Gizlilik ve bu araç nasıl çalışır</h3>
+<p>Tüm hesaplama tarayıcınızda olur. Tarihler gün sayımlarına çevrilir, çıkarılır ve yerel olarak dökülür; hiçbir tarih veya sonuç sunucuya gönderilmez, kaydedilmez veya saklanmaz. Doğum tarihleri, sözleşme tarihleri ve yolculuk planları aygıtınızda kalır.</p>
+<p>Hiçbir şey kaydedilmediği için sayfayı kapatmak tarihleri siler. Bu bilerek böyledir: önemli tarihlerinizi anımsayan araç gizlilik yükümlülüğü olurdu ve iki tarihi yeniden girmek saniyeler sürer.</p>
+<p>İki tarihi seçin, yanıtın her biçimini birden okuyun ve özeti gitmesi gereken yere kopyalayın. Takvim karmaşıktır; günlerini saymak karmaşık olmamalıdır.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./date-duration.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Tarih Süresi Hesaplayıcı</h3><p>İki tarih arasındaki tam süreyi yıl, ay, hafta ve gün olarak bulun.</p></a><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Doğum tarihinden yıl, ay ve gün olarak tam yaşı hesaplayın, sonraki doğum günü geri sayımıyla.</p></a><a class="tool-card" href="./timestamp-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-timestamp-converter"/></svg></div><h3>Zaman Damgası Dönüştürücü</h3><p>Unix zaman damgalarını okunaklı tarihlere ve geri dönüştürün, saniye veya milisaniye olarak.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html.html">Resim Sıkıştırıcı</a><a href="./word-counter.html.html">Kelime Sayacı</a><a href="./password-generator.html.html">Şifre Oluşturucu</a><a href="./pdf-merger.html.html">PDF Birleştir</a><a href="./age-calculator.html.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"pickBoth": "Hem başlangıç hem bitiş tarihi seçin.", "done": "Hesaplandı.", "weeksFmt": "{w} hafta {d} gün", "ymdFmt": "{y} yıl {m} ay {d} gün", "weekdaysText": "Başlangıç: {start}. Bitiş: {end}.", "ageText": "Yaş biçiminde döküm: {y} yıl, {m} ay ve {d} gün — toplam {total} gün.", "extraText": "Aralık {weekend} hafta sonu günü, {hours} saat ve {minutes} dakika içerir.", "reversedNote": "Not: bitiş tarihi başlangıç tarihinden önceydi, bu yüzden aralık pozitif gün sayısı olarak gösteriliyor.", "copyText": "{start} ile {end} arası: {total} gün ({w} hafta ve {d} gün), {working} iş günü, {y} yıl {m} ay {dd} gün.", "copied": "Sonuç kopyalandı — her yere yapıştırın.", "copyFail": "Kopyalama başarısız — sonucu seçip elle kopyalayın."};
+var LANG = document.documentElement.lang || 'en';
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('db-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function parseDate(v){
+  var p=String(v||'').split('-');
+  if(p.length!==3)return null;
+  var d=new Date(Date.UTC(parseInt(p[0],10),parseInt(p[1],10)-1,parseInt(p[2],10)));
+  return isNaN(d.getTime())?null:d;
+}
+function fmtDate(d){
+  try{return d.toLocaleDateString(LANG,{timeZone:'UTC',weekday:'long',year:'numeric',month:'long',day:'numeric'});}
+  catch(e){return d.toISOString().slice(0,10);}
+}
+function weekday(d){
+  try{return d.toLocaleDateString(LANG,{timeZone:'UTC',weekday:'long'});}
+  catch(e){return '';}
+}
+function ymdDiff(a,b){
+  var y=b.getUTCFullYear()-a.getUTCFullYear();
+  var m=b.getUTCMonth()-a.getUTCMonth();
+  var d=b.getUTCDate()-a.getUTCDate();
+  if(d<0){
+    m--;
+    var prev=new Date(Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),0));
+    d+=prev.getUTCDate();
+  }
+  if(m<0){y--;m+=12;}
+  return {y:y,m:m,d:d};
+}
+var lastText='';
+function calc(){
+  var start=parseDate($('db-start').value);
+  var end=parseDate($('db-end').value);
+  if(!start||!end){status(S.pickBoth,true);return;}
+  var reversed=false;
+  var a=start,b=end;
+  if(b<a){var t=a;a=b;b=t;reversed=true;}
+  var include=$('db-include').checked;
+  var excludeWeekend=$('db-weekend').checked;
+  var total=Math.round((b-a)/86400000)+(include?1:0);
+  var weeks=Math.floor(total/7), remDays=total%7;
+  var working=0, weekendDays=0;
+  var cursor=new Date(a.getTime());
+  var limit=include?total:total;
+  for(var i=0;i<limit;i++){
+    var dow=cursor.getUTCDay();
+    if(dow===0||dow===6)weekendDays++;else working++;
+    cursor.setUTCDate(cursor.getUTCDate()+1);
+  }
+  if(!excludeWeekend)working=total;
+  var ymd=ymdDiff(a,b);
+  if(include){
+    var bInc=new Date(b.getTime()+86400000);
+    ymd=ymdDiff(a,bInc);
+  }
+  $('db-total').textContent=total.toLocaleString(LANG);
+  $('db-weeks').textContent=S.weeksFmt.replace('{w}',weeks).replace('{d}',remDays);
+  $('db-working').textContent=working.toLocaleString(LANG);
+  $('db-ymd').textContent=S.ymdFmt.replace('{y}',ymd.y).replace('{m}',ymd.m).replace('{d}',ymd.d);
+  $('db-weekdays').textContent=S.weekdaysText
+    .replace('{start}',fmtDate(start)).replace('{end}',fmtDate(end));
+  $('db-age').textContent=S.ageText
+    .replace('{y}',ymd.y).replace('{m}',ymd.m).replace('{d}',ymd.d)
+    .replace('{total}',total.toLocaleString(LANG));
+  var extra=S.extraText.replace('{weekend}',weekendDays.toLocaleString(LANG))
+    .replace('{hours}',(total*24).toLocaleString(LANG))
+    .replace('{minutes}',(total*24*60).toLocaleString(LANG));
+  if(reversed)extra+=' '+S.reversedNote;
+  $('db-extra').textContent=extra;
+  $('db-results').style.display='block';
+  lastText=S.copyText.replace('{start}',fmtDate(start)).replace('{end}',fmtDate(end))
+    .replace('{total}',total).replace('{w}',weeks).replace('{d}',remDays)
+    .replace('{working}',working)
+    .replace('{y}',ymd.y).replace('{m}',ymd.m).replace('{dd}',ymd.d);
+  status(S.done);
+}
+$('db-go').addEventListener('click',calc);
+['db-start','db-end','db-include','db-weekend'].forEach(function(id){
+  $(id).addEventListener('change',calc);
+});
+$('db-swap').addEventListener('click',function(){
+  var t=$('db-start').value;
+  $('db-start').value=$('db-end').value;
+  $('db-end').value=t;
+  calc();
+});
+$('db-copy').addEventListener('click',function(){
+  if(!lastText){status(S.pickBoth,true);return;}
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=lastText;document.body.appendChild(ta);
+    ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    ta.remove();status(ok?S.copied:S.copyFail,!ok);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(lastText).then(function(){status(S.copied);},fallback);
+  }else fallback();
+});
+var today=new Date();
+var in30=new Date(today.getTime()+30*86400000);
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+$('db-start').value=iso(today);
+$('db-end').value=iso(in30);
+calc();
+})();
+
+</script>
+</body></html>

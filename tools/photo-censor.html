@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Photo Censor — Pixelate, Blur or Black Out Parts of a Photo | Free Privacy Tools</title>
+<meta name="description" content="Hide faces, licence plates, documents and private details in a photo with a pixelate brush, blur brush or black bar. Free, no signup — the photo never leaves your device.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Photo Censor — Pixelate, Blur or Black Out Parts of a Photo | Free Privacy Tools">
+<meta property="og:description" content="Hide faces, licence plates, documents and private details in a photo with a pixelate brush, blur brush or black bar. Free, no signup — the photo never leaves your device.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/photo-censor.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/photo-censor.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/photo-censor.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/photo-censor.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/photo-censor.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.ft-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.ft-canvas{max-width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:repeating-conic-gradient(#e2e8f0 0% 25%,#fff 0% 50%) 0 0/20px 20px;touch-action:none;cursor:crosshair;display:none}
+.ft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.ft-grid .field{margin:0}
+.ft-val{font-weight:700;color:#2563eb}
+.ft-info{font-size:14px;color:var(--muted);margin:8px 0}
+input[type=range]{width:100%}
+body.dark .ft-canvas{background:repeating-conic-gradient(#1e293b 0% 25%,#0f172a 0% 50%) 0 0/20px 20px}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Photo Censor",
+      "url": "https://freetools.anwaardigital.com/tools/photo-censor.html",
+      "description": "Hide faces, licence plates, documents and private details in a photo with a pixelate brush, blur brush or black bar. Free, no signup — the photo never leaves your device.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the photo censor free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pixelating, blurring, black bars, undo and PNG/JPG download are all free, with no sign-up, no watermark and no limit on how many photos you censor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my photo uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The photo is opened and edited entirely in your browser. It is never sent to a server, stored or shared — important, because the whole point is that the hidden details stay private."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which censor style is safest: pixelate, blur or black bar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A solid bar is safest because the original pixels are completely replaced. Strong pixelation is also very safe. A light blur is the weakest: weak blurs of text and faces can sometimes be partly reversed with software, so use high strength or a solid bar for anything sensitive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the censored area be recovered afterwards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not from the downloaded file, as long as you used a solid bar or strong pixelation. The original pixels are destroyed in the exported image, not merely covered by a removable layer. Keep in mind the original photo on your device still exists unchanged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does censoring remove location data and EXIF metadata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in practice. The download is a newly drawn image, so camera EXIF data such as GPS location, device model and timestamps from the original file are not copied into it. That is a useful extra layer of privacy when sharing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What photo formats can I open and save?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can open the formats your browser displays, usually JPG, PNG, WebP and GIF stills. You can download as PNG (lossless, bigger file, best for screenshots) or JPG (smaller file, best for photos)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I censor a face properly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the brush with pixelate or a solid bar, make the brush wider than the face, and paint beyond the hairline and chin so no recognisable edge remains. Check ears, distinctive hair and clothing too — people are often recognised by more than the face."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I hide text in a screenshot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use rectangle mode with a solid bar and drag a block over each line of private text, extending slightly beyond the first and last characters. Solid bars are better than blur for text, because blurred letters can sometimes be guessed or enhanced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I undo a mistake?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Undo removes the last stroke or rectangle, step by step, for the last twenty actions. Reset returns to the original photo, and even that can be undone if you pressed it by accident."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the photo lose quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The censored areas change on purpose; the rest of the photo keeps its original resolution. PNG download is lossless. JPG download re-compresses the whole image slightly, which is normal for photos and keeps the file small."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The brush works with touch, and the page is designed for small screens. For small details, zoom the browser in first so your finger covers exactly what you intend to hide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I check before sharing a censored photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the downloaded file at full size and look at edges of censored areas, mirrors, windows, shadows, name badges, screens in the background and reflections in glasses or car paint. Most privacy leaks come from details nobody noticed, not from the main subject."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Image Tools / Photo Censor</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-background-remover"/></svg> Photo Censor</h1><p>Hide the parts of a photo that should not be shared: paint over faces, licence plates, house numbers, documents or chat screenshots with a pixelate brush, a blur brush or a solid black bar. Use the brush for freehand areas or rectangle mode for neat blocks, undo mistakes, and download the result as PNG or JPG. Everything happens locally in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="photo-censor">
+
+<div class="field"><label for="pc-file">Choose a photo</label><input type="file" id="pc-file" accept="image/*"></div>
+<p class="ft-info" id="pc-info">No photo loaded yet. Choose a photo above, then paint over the parts you want to hide.</p>
+<canvas class="ft-canvas" id="pc-canvas"></canvas>
+<div class="ft-grid">
+<div class="field"><label for="pc-mode">Censor style</label><select id="pc-mode"><option value="pixelate">Pixelate (mosaic)</option><option value="blur">Blur</option><option value="black">Solid bar</option></select></div>
+<div class="field"><label for="pc-shape">Tool shape</label><select id="pc-shape"><option value="brush">Brush (freehand)</option><option value="rect">Rectangle</option></select></div>
+<div class="field"><label for="pc-size">Brush size: <span class="ft-val" id="pc-size-val">60</span>px</label><input type="range" id="pc-size" min="10" max="300" step="5" value="60"></div>
+<div class="field"><label for="pc-strength">Strength (pixel / blur size): <span class="ft-val" id="pc-strength-val">16</span></label><input type="range" id="pc-strength" min="4" max="60" step="1" value="16"></div>
+<div class="field"><label for="pc-color">Bar colour</label><input type="color" id="pc-color" value="#000000"></div>
+<div class="field"><label for="pc-format">Download format</label><select id="pc-format"><option value="png">PNG</option><option value="jpeg">JPG</option></select></div>
+</div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="pc-undo">Undo</button>
+<button class="btn secondary" type="button" id="pc-reset">Reset photo</button>
+<button class="btn" type="button" id="pc-download">Download censored photo</button>
+</div>
+<p class="ft-status" id="pc-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Press <strong>Choose a photo</strong> and pick the image from your device. It opens locally in your browser and is never uploaded anywhere.</li><li>Pick a <strong>censor style</strong>: <strong>Pixelate</strong> turns the area into chunky mosaic blocks, <strong>Blur</strong> softens it, and <strong>Solid bar</strong> covers it with a flat colour.</li><li>Choose the <strong>tool shape</strong>. The <strong>brush</strong> paints freehand, which suits faces and irregular shapes; <strong>rectangle</strong> mode drags a neat block, which suits documents, plates and text lines.</li><li>Set the <strong>brush size</strong> so one stroke covers the target with a little margin. A bigger brush is faster and safer than several small strokes that might leave gaps.</li><li>Adjust <strong>strength</strong>: higher values make bigger mosaic blocks or a stronger blur. For faces and text, use a high strength — a weak blur can sometimes be reversed.</li><li>Paint directly on the photo with your mouse or finger. In rectangle mode, drag from one corner to the opposite corner and release to apply the censor.</li><li>If you cover too much or too little, press <strong>Undo</strong> to remove the last stroke, or <strong>Reset photo</strong> to start again from the original.</li><li>Zoom your browser in (Ctrl and +) if the detail you must hide is small, such as a line of text in a screenshot. Precision here prevents accidental leaks.</li><li>Choose <strong>PNG</strong> for screenshots and documents where sharp edges matter, or <strong>JPG</strong> for photos where a smaller file matters more.</li><li>Press <strong>Download censored photo</strong>, then open the downloaded file and inspect it at full size before sharing. Check edges, reflections and backgrounds for anything you missed.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the photo censor free?</summary><p>Yes. Pixelating, blurring, black bars, undo and PNG/JPG download are all free, with no sign-up, no watermark and no limit on how many photos you censor.</p></details><details><summary>Is my photo uploaded anywhere?</summary><p>No. The photo is opened and edited entirely in your browser. It is never sent to a server, stored or shared — important, because the whole point is that the hidden details stay private.</p></details><details><summary>Which censor style is safest: pixelate, blur or black bar?</summary><p>A solid bar is safest because the original pixels are completely replaced. Strong pixelation is also very safe. A light blur is the weakest: weak blurs of text and faces can sometimes be partly reversed with software, so use high strength or a solid bar for anything sensitive.</p></details><details><summary>Can the censored area be recovered afterwards?</summary><p>Not from the downloaded file, as long as you used a solid bar or strong pixelation. The original pixels are destroyed in the exported image, not merely covered by a removable layer. Keep in mind the original photo on your device still exists unchanged.</p></details><details><summary>Does censoring remove location data and EXIF metadata?</summary><p>Yes, in practice. The download is a newly drawn image, so camera EXIF data such as GPS location, device model and timestamps from the original file are not copied into it. That is a useful extra layer of privacy when sharing.</p></details><details><summary>What photo formats can I open and save?</summary><p>You can open the formats your browser displays, usually JPG, PNG, WebP and GIF stills. You can download as PNG (lossless, bigger file, best for screenshots) or JPG (smaller file, best for photos).</p></details><details><summary>How do I censor a face properly?</summary><p>Use the brush with pixelate or a solid bar, make the brush wider than the face, and paint beyond the hairline and chin so no recognisable edge remains. Check ears, distinctive hair and clothing too — people are often recognised by more than the face.</p></details><details><summary>How do I hide text in a screenshot?</summary><p>Use rectangle mode with a solid bar and drag a block over each line of private text, extending slightly beyond the first and last characters. Solid bars are better than blur for text, because blurred letters can sometimes be guessed or enhanced.</p></details><details><summary>Can I undo a mistake?</summary><p>Yes. Undo removes the last stroke or rectangle, step by step, for the last twenty actions. Reset returns to the original photo, and even that can be undone if you pressed it by accident.</p></details><details><summary>Will the photo lose quality?</summary><p>The censored areas change on purpose; the rest of the photo keeps its original resolution. PNG download is lossless. JPG download re-compresses the whole image slightly, which is normal for photos and keeps the file small.</p></details><details><summary>Does it work on a phone?</summary><p>Yes. The brush works with touch, and the page is designed for small screens. For small details, zoom the browser in first so your finger covers exactly what you intend to hide.</p></details><details><summary>What should I check before sharing a censored photo?</summary><p>Open the downloaded file at full size and look at edges of censored areas, mirrors, windows, shadows, name badges, screens in the background and reflections in glasses or car paint. Most privacy leaks come from details nobody noticed, not from the main subject.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Photo Censor — Complete Guide</h2>
+<h3>What a photo censor is for</h3>
+<p>A photo censor hides selected parts of an image before you share it. Faces of children or bystanders, licence plates, house numbers, identity documents, bank details in screenshots, private chat messages, medical letters — all of these appear in everyday photos, and all of them can cause real harm if they spread.</p>
+<p>This tool gives you three ways to hide them: a pixelate brush that turns an area into mosaic blocks, a blur brush that softens it, and a solid bar that replaces it with flat colour. You paint freehand or drag rectangles, undo mistakes, and download a clean PNG or JPG. The photo is processed on your device and never uploaded, which matters: sending a sensitive photo to a random website in order to hide its sensitive parts would defeat the purpose.</p>
+<p>Censoring is a small act with outsized value. It lets you share the story of a photo — the event, the product, the joke — without sharing the private details that happened to be in the frame.</p>
+<h3>Pixelate, blur or solid bar: choosing the style</h3>
+<p>Each style hides information differently. A solid bar destroys the original pixels completely and replaces them with one flat colour. Nothing underneath survives in the file, which makes it the safest choice for documents, account numbers, addresses and any text.</p>
+<p>Pixelation divides the area into large blocks, each filled with the average colour of that block. Faces and plates become unrecognisable while the photo still looks natural, which is why news broadcasts use it. The bigger the blocks, the safer it is; the strength slider controls block size, and for sensitive material you should push it high.</p>
+<p>Blur spreads each pixel into its neighbours. It looks gentle and photographic, but a light blur is the weakest protection: blurred text can sometimes be sharpened or guessed, and blurred faces can occasionally be matched by recognition software. If you blur, blur strongly — or better, use pixelate or a solid bar for anything that truly must stay hidden.</p>
+<h3>Brush mode: freehand censoring</h3>
+<p>The brush paints wherever your mouse or finger moves, applying the chosen style inside a circle. It is the right tool for faces, bodies, tattoos, logos on curved surfaces and any irregular shape that a rectangle would cover clumsily.</p>
+<p>Brush size matters more than precision. Choose a brush clearly wider than the target and paint with a margin beyond the edges: beyond the hairline, past the chin, wider than the plate. Gaps at the edge are the most common censoring failure, because a recognisable sliver of face or a readable half-letter is enough to leak the detail.</p>
+<p>Strokes are applied smoothly as you move, and each completed stroke is one undo step. If you miss a spot, paint over it again; applying pixelate or blur twice only makes the area safer. With a solid bar, a second pass simply extends the covered region.</p>
+<h3>Rectangle mode: neat blocks for documents and text</h3>
+<p>Rectangle mode is built for straight-edged targets: lines of text in screenshots, fields on identity documents, licence plates, house numbers, name badges and price labels. Drag from one corner to the opposite; a dashed outline previews the block, and releasing applies the censor exactly there.</p>
+<p>Extend the rectangle slightly beyond the content on all sides. Text often has ascenders, descenders and faint shadows that peek out from a too-tight box, and a single visible character can reveal a whole number's pattern. A margin of a few millimetres on screen costs nothing.</p>
+<p>For documents, work field by field rather than covering the whole page: hide the name, number, address and signature, and leave the document type visible if the point is to prove what the document is. Readers trust a partly visible document more than a fully blacked rectangle, and you reveal nothing private.</p>
+<h3>Strength: how much is enough?</h3>
+<p>The strength slider sets the mosaic block size for pixelate and the blur radius for blur. There is no universal safe number, because it depends on the size of the detail: a face occupying half the photo needs much bigger blocks than a distant face in a crowd.</p>
+<p>A practical test: after censoring, shrink the photo to thumbnail size and enlarge it again, and ask whether anything can still be read or recognised. If letters have visible shapes, if eyes or a mouth can be located, or if a plate's characters can be guessed, increase the strength and paint again.</p>
+<p>Remember that viewers can enhance images. Software can sharpen weak blur, and patient people can guess blurred words from context. When in doubt, choose the solid bar. It may look less elegant, but elegance is not the goal — privacy is.</p>
+<h3>Censoring faces and people</h3>
+<p>Faces are the most common censoring job: children in school photos, bystanders who never consented, patients, protesters, or anyone whose safety depends on not being recognised. Cover the whole head area, not just the eyes. The old newspaper trick of a thin bar over the eyes does not work — hair, ears, jaw shape and context identify people easily.</p>
+<p>Think beyond the face. Distinctive clothing, school uniforms, tattoos, name badges, a recognisable car or house behind the person, and even the photo's caption can identify them. Censor or crop those too when the risk is real.</p>
+<p>For group photos, censor each person who needs protection individually with the brush. It takes a minute longer than one big rectangle, but the photo remains pleasant to look at and the people who consented stay visible.</p>
+<h3>Censoring documents, screenshots and plates</h3>
+<p>Screenshots leak more than photos do: chat names, phone numbers, account balances, addresses, order numbers and notification banners at the top of the screen. Before sharing any screenshot, scan all four edges and the status bar, not just the main content.</p>
+<p>For identity documents, bank cards and letters, use solid bars in rectangle mode over every number and name. Partial hiding — showing the last four digits, for example — is a deliberate choice some services use, but only do it when you understand why those digits are safe to show. By default, hide the whole field.</p>
+<p>Licence plates deserve the same care. Cover the full plate including its country strip and any frame text from the dealer, which can reveal the city. A rectangle slightly larger than the plate is faster and safer than tracing its outline with the brush.</p>
+<h3>Metadata: the invisible leak</h3>
+<p>Photos carry hidden data called EXIF: GPS coordinates of where the photo was taken, the device model, and the exact time. Censoring the visible pixels does nothing about this hidden layer, and many people have revealed their home address through a photo whose visible content was perfectly safe.</p>
+<p>Because this tool draws your photo onto a canvas and exports a brand-new image, the original EXIF data is not copied into the download. The censored file carries the picture and essentially nothing else. That makes the download safer to share than the original even beyond the areas you painted over.</p>
+<p>Still, be thoughtful about context you add yourself: filenames, captions and the account you post from can locate you as surely as GPS data. Censoring is one layer of a sensible sharing habit, not the whole of it.</p>
+<h3>PNG or JPG: choosing the download format</h3>
+<p>PNG is lossless: every pixel outside the censored area is preserved exactly, edges of bars stay razor sharp, and text elsewhere in a screenshot remains crisp. The cost is file size, especially for large photos. Choose PNG for screenshots, documents and graphics.</p>
+<p>JPG compresses the image and produces a much smaller file, at the cost of slight softness around sharp edges. For ordinary photos shared on social media or messaging apps — which recompress uploads anyway — JPG is the practical choice and the quality difference is invisible.</p>
+<p>Either way, the censored areas themselves are equally destroyed in both formats. Format choice is about the rest of the photo's quality and size, never about how safe the hiding is.</p>
+<h3>Undo, reset and working safely</h3>
+<p>Every stroke and rectangle is remembered, and Undo steps back through the last twenty actions. That encourages a safe working style: censor generously first, then undo and redo more neatly if you covered too much. Covering too much is a cosmetic problem; covering too little is a privacy problem.</p>
+<p>Reset returns the canvas to the original photo in one press, and even a reset can be undone, so experimenting costs nothing. The original file on your device is never modified by any of this; only the downloaded copy carries your censoring.</p>
+<p>Work on a copy mentally as well as technically: keep the original in a private folder, and share only the downloaded censored file. Many leaks happen when someone attaches the wrong version from a downloads folder full of similar names.</p>
+<h3>Common mistakes that leak private details</h3>
+<p><strong>Bar over the eyes only:</strong> hair, ears and context still identify the person. Cover the whole head.</p>
+<p><strong>Weak blur on text:</strong> blurred letters can be guessed or enhanced. Use a solid bar for words and numbers.</p>
+<p><strong>Too-tight rectangles:</strong> character edges peek out. Extend every block beyond the content.</p>
+<p><strong>Forgetting reflections:</strong> mirrors, windows, sunglasses and car paint reflect faces and plates you thought were out of frame.</p>
+<p><strong>Ignoring the background:</strong> house numbers, street signs, screens and documents behind the subject leak location and identity.</p>
+<p><strong>Sharing the original by mistake:</strong> check the filename and open the exact file you are about to send, at full size.</p>
+<p><strong>Trusting the thumbnail:</strong> details invisible in a small preview are readable at full resolution. Inspect the download zoomed in.</p>
+<h3>Privacy: why local editing matters here</h3>
+<p>A censoring tool handles exactly the photos that must not leak. If such a tool uploaded your photo to a server, the sensitive original would exist on someone else's computer before you had hidden anything — the precise outcome you were trying to prevent.</p>
+<p>This tool therefore runs entirely in your browser. The photo is read from your device, painted on a canvas in the tab, and exported through your browser's download. No server sees the original, the censored version, or anything in between. Closing the tab discards the working copy.</p>
+<p>That local design also means no accounts, no queues and no limits: censor one photo or fifty, at full resolution, whenever you need. Privacy and convenience point the same way here.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./background-remover.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-background-remover"/></svg></div><h3>AI Background Remover</h3><p>Remove any photo background with real AI — works on real photos with colored, busy or outdoor backgrounds. 100% private, runs entirely in your browser. Free, unlimited, no signup.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./watermark-adder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-watermark-adder"/></svg></div><h3>Watermark Adder</h3><p>Add a text watermark to your photos to protect them. Set the text, position, size and opacity.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"choose": "Choose a photo", "noImage": "No photo loaded yet. Choose a photo above, then paint over the parts you want to hide.", "mode": "Censor style", "pixelate": "Pixelate (mosaic)", "blur": "Blur", "black": "Solid bar", "shape": "Tool shape", "brush": "Brush (freehand)", "rect": "Rectangle", "brushSize": "Brush size", "strength": "Strength (pixel / blur size)", "barColor": "Bar colour", "format": "Download format", "undo": "Undo", "reset": "Reset photo", "download": "Download censored photo", "info": "Photo: {w} × {h} pixels. Paint on the photo to censor it.", "loaded": "Photo loaded. Paint over anything you want to hide.", "badFile": "This file could not be opened as a photo. Try a JPG, PNG or WebP image.", "applied": "Censor applied. Keep painting, or download when you are done.", "tooSmall": "That rectangle was too small — drag a bigger area.", "noUndo": "Nothing to undo yet.", "undone": "Last stroke undone.", "resetDone": "Photo reset to the original. You can undo this too.", "noImageErr": "Choose a photo first.", "downloadFail": "The download could not be created in this browser.", "downloaded": "Censored photo downloaded. Check it once more before sharing."};
+function $(id){return document.getElementById(id);}
+var canvas=$('pc-canvas'), ctx=canvas.getContext('2d');
+var original=null, history=[], drawing=false, strokeSource=null, rectStart=null, lastPoint=null;
+function status(m,e){var s=$('pc-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function cloneCanvas(src){var c=document.createElement('canvas');c.width=src.width;c.height=src.height;c.getContext('2d').drawImage(src,0,0);return c;}
+$('pc-file').addEventListener('change',function(){
+  var f=this.files[0];if(!f)return;
+  var url=URL.createObjectURL(f), img=new Image();
+  img.onload=function(){
+    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+    ctx.drawImage(img,0,0);
+    original=cloneCanvas(canvas);history=[];canvas.style.display='block';
+    $('pc-info').textContent=S.info.replace('{w}',canvas.width).replace('{h}',canvas.height);
+    status(S.loaded);URL.revokeObjectURL(url);
+  };
+  img.onerror=function(){status(S.badFile,true);URL.revokeObjectURL(url);};
+  img.src=url;
+});
+$('pc-size').addEventListener('input',function(){$('pc-size-val').textContent=this.value;});
+$('pc-strength').addEventListener('input',function(){$('pc-strength-val').textContent=this.value;});
+function pos(ev){
+  var r=canvas.getBoundingClientRect();
+  return {x:(ev.clientX-r.left)*canvas.width/r.width, y:(ev.clientY-r.top)*canvas.height/r.height};
+}
+function applyEffect(x,y,w,h,shape){
+  var mode=$('pc-mode').value, strength=parseInt($('pc-strength').value)||16;
+  ctx.save();
+  ctx.beginPath();
+  if(shape==='circle'){ctx.arc(x+w/2,y+h/2,w/2,0,Math.PI*2);}
+  else{ctx.rect(x,y,w,h);}
+  ctx.clip();
+  if(mode==='black'){
+    ctx.fillStyle=$('pc-color').value;ctx.fillRect(x,y,w,h);
+  }else if(mode==='pixelate'){
+    var px=Math.max(2,Math.round(strength));
+    var sw=Math.max(1,Math.round(w/px)), sh=Math.max(1,Math.round(h/px));
+    var tmp=document.createElement('canvas');tmp.width=sw;tmp.height=sh;
+    tmp.getContext('2d').drawImage(strokeSource,x,y,w,h,0,0,sw,sh);
+    ctx.imageSmoothingEnabled=false;
+    ctx.drawImage(tmp,0,0,sw,sh,x,y,w,h);
+    ctx.imageSmoothingEnabled=true;
+  }else{
+    ctx.filter='blur('+strength+'px)';
+    var pad=strength*2;
+    ctx.drawImage(strokeSource,x-pad,y-pad,w+pad*2,h+pad*2,x-pad,y-pad,w+pad*2,h+pad*2);
+    ctx.filter='none';
+  }
+  ctx.restore();
+}
+function brushAt(p){
+  var size=parseInt($('pc-size').value)||60;
+  var scale=canvas.width/Math.max(1,canvas.getBoundingClientRect().width);
+  var d=size*scale;
+  applyEffect(p.x-d/2,p.y-d/2,d,d,'circle');
+}
+canvas.addEventListener('pointerdown',function(ev){
+  if(!original)return;
+  ev.preventDefault();canvas.setPointerCapture(ev.pointerId);
+  history.push(cloneCanvas(canvas));if(history.length>20)history.shift();
+  strokeSource=cloneCanvas(canvas);drawing=true;lastPoint=pos(ev);
+  if($('pc-shape').value==='rect'){rectStart=lastPoint;}
+  else brushAt(lastPoint);
+});
+canvas.addEventListener('pointermove',function(ev){
+  if(!drawing)return;
+  var p=pos(ev);
+  if($('pc-shape').value==='rect'){
+    ctx.drawImage(strokeSource,0,0);
+    ctx.save();ctx.strokeStyle='#2563eb';ctx.lineWidth=Math.max(2,canvas.width/400);
+    ctx.setLineDash([8,6]);
+    ctx.strokeRect(rectStart.x,rectStart.y,p.x-rectStart.x,p.y-rectStart.y);
+    ctx.restore();
+  }else{
+    var dist=Math.hypot(p.x-lastPoint.x,p.y-lastPoint.y);
+    var size=parseInt($('pc-size').value)||60;
+    var scale=canvas.width/Math.max(1,canvas.getBoundingClientRect().width);
+    var step=Math.max(2,size*scale/4);
+    var n=Math.max(1,Math.floor(dist/step));
+    for(var i=1;i<=n;i++){brushAt({x:lastPoint.x+(p.x-lastPoint.x)*i/n,y:lastPoint.y+(p.y-lastPoint.y)*i/n});}
+    lastPoint=p;
+  }
+});
+function endStroke(ev){
+  if(!drawing)return;drawing=false;
+  if($('pc-shape').value==='rect'&&rectStart){
+    var p=pos(ev);
+    var x=Math.min(rectStart.x,p.x),y=Math.min(rectStart.y,p.y);
+    var w=Math.abs(p.x-rectStart.x),h=Math.abs(p.y-rectStart.y);
+    ctx.drawImage(strokeSource,0,0);
+    if(w>3&&h>3){applyEffect(x,y,w,h,'rect');status(S.applied);}
+    else{history.pop();status(S.tooSmall,true);}
+    rectStart=null;
+  }else status(S.applied);
+}
+canvas.addEventListener('pointerup',endStroke);
+canvas.addEventListener('pointercancel',function(){drawing=false;});
+$('pc-undo').addEventListener('click',function(){
+  if(!history.length){status(S.noUndo,true);return;}
+  ctx.drawImage(history.pop(),0,0);status(S.undone);
+});
+$('pc-reset').addEventListener('click',function(){
+  if(!original){status(S.noImageErr,true);return;}
+  history.push(cloneCanvas(canvas));ctx.drawImage(original,0,0);status(S.resetDone);
+});
+$('pc-download').addEventListener('click',function(){
+  if(!original){status(S.noImageErr,true);return;}
+  var fmt=$('pc-format').value;
+  var out=canvas;
+  if(fmt==='jpeg'){
+    out=document.createElement('canvas');out.width=canvas.width;out.height=canvas.height;
+    var o=out.getContext('2d');o.fillStyle='#ffffff';o.fillRect(0,0,out.width,out.height);o.drawImage(canvas,0,0);
+  }
+  out.toBlob(function(b){
+    if(!b){status(S.downloadFail,true);return;}
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);
+    a.download='censored-photo.'+(fmt==='jpeg'?'jpg':'png');
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    status(S.downloaded);
+  },'image/'+fmt,0.92);
+});
+})();
+
+</script>
+</body></html>

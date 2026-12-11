@@ -56,26 +56,82 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the PDF unlock tool really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. Unlocking and downloading are free, with no sign-up, no watermark and no page limit set by this site. Very large files can still be slow because your own device does the work."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my PDF uploaded to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "No. The file is opened and rebuilt inside your browser, so the document and its password are not sent to us. The PDF libraries the page needs are loaded as code, but your file stays on your device."
           }
         },
         {
           "@type": "Question",
-          "name": "I forgot the password — can this tool guess it?",
+          "name": "I forgot the password. Can this tool guess or crack it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. This tool removes a password you already know. It cannot crack or guess a forgotten password."
+            "text": "No. This tool only removes a password you already know and can type correctly. It does not guess, brute-force or recover forgotten passwords, so ask the sender or issuer for the password or a fresh copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which password should I enter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the password that opens the document when you read it. Some PDFs also have an owner password that controls printing and copying, but this tool asks for the password you normally type to open the file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the text still be selectable and searchable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Each page is saved as an image inside the new PDF, so text selection, copying and searching are lost. Keep the original if you need selectable text, or run the unlocked copy through OCR afterwards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to links, bookmarks and form fields?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are not carried into the unlocked copy, because the pages become pictures of the original pages. Links will not be clickable and form fields will not be fillable, so check the result before you share it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the quality or file size change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pages are rendered at one and a half times their normal size and saved as JPEG images, which is clear for reading and normal printing. The file may become larger or smaller than the original, and very small print can look slightly softer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I unlock several PDFs at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the tool handles one PDF at a time. Finish and check the first download, then select the next file and repeat the same steps with that file’s own password."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does unlocking change or delete my original file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The original stays exactly where it was, with its password still on it. The tool creates a separate downloaded copy, so you can keep the protected original as your backup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it say the password is wrong or show an error?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The usual causes are a typing mistake, capital letters, an extra space, or the wrong keyboard layout. A damaged file or an unusual encryption type can also fail. Reopen the original to confirm the password, then try again."
           }
         },
         {
@@ -83,7 +139,15 @@
           "name": "Is it legal to unlock a PDF?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only unlock files you own or have permission to unlock — your own documents, or files the owner allowed you to open. Do not unlock other people’s protected files."
+            "text": "Only unlock files you own or have clear permission to open, such as your own bank statement or a document the sender allows you to use. Do not remove protection from other people’s files without their permission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it works in a modern phone browser with no app to install. For a long or large PDF a computer is usually faster and easier, because rendering many pages uses memory and battery."
           }
         }
       ]
@@ -103,9 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-unlock"/></svg> PDF Unlock</h1><p>Remove the password from a protected PDF you own, and download the unlocked file.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="pdf-unlock"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Select the locked PDF file.</li><li>Enter the password you know.</li><li>Click “Unlock PDF”.</li><li>Download the unlocked file.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>I forgot the password — can this tool guess it?</summary><p>No. This tool removes a password you already know. It cannot crack or guess a forgotten password.</p></details><details><summary>Is it legal to unlock a PDF?</summary><p>Only unlock files you own or have permission to unlock — your own documents, or files the owner allowed you to open. Do not unlock other people’s protected files.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Unlocking PDFs</h2><p>PDF passwords are useful until you need the file yourself and the password prompt appears for the tenth time. If you know the password, unlocking is simple: this tool opens the file with your password and saves a copy without it. That copy opens anywhere, prints, and can be merged or split like any normal PDF. The tool cannot guess a password you forgot, and it should only be used on files you own or have permission to open. Keep the unlocked copy safe — without the password, anyone who gets the file can open it.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF to Word</h3><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></a><a class="tool-card" href="./word-to-pdf.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word to PDF</h3><p>Turn a Word (.docx) document into a clean PDF you can share anywhere.</p></a><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document and arrange them in any order you choose. Useful for joining contracts, reports or scanned pages into a single file. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Keep the original file safe and work on a copy, so you can start again if anything goes wrong.</li><li>Click the upload area and select the password-protected PDF from your phone or computer. Only one file is processed at a time.</li><li>Check that the file name shown under the box is the document you meant to open.</li><li>Type the password you already know for this PDF. Check capital letters, spaces and your keyboard language, because passwords are case-sensitive.</li><li>Click “Unlock PDF” and wait while each page is opened and rendered. A long document can take a little while, so keep the tab open.</li><li>Watch the status line. It tells you which page is being rendered and reports any error, such as a wrong password.</li><li>When the status says the job is done, the unlocked copy downloads automatically with “-unlocked” added to the file name.</li><li>Open the downloaded copy and check the page count, the first and last pages, and any page with small print or a table.</li><li>Store the unlocked copy somewhere private, or rename it clearly. Without a password, anyone who receives the file can open it.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the PDF unlock tool really free?</summary><p>Yes. Unlocking and downloading are free, with no sign-up, no watermark and no page limit set by this site. Very large files can still be slow because your own device does the work.</p></details><details><summary>Is my PDF uploaded to a server?</summary><p>No. The file is opened and rebuilt inside your browser, so the document and its password are not sent to us. The PDF libraries the page needs are loaded as code, but your file stays on your device.</p></details><details><summary>I forgot the password. Can this tool guess or crack it?</summary><p>No. This tool only removes a password you already know and can type correctly. It does not guess, brute-force or recover forgotten passwords, so ask the sender or issuer for the password or a fresh copy.</p></details><details><summary>Which password should I enter?</summary><p>Enter the password that opens the document when you read it. Some PDFs also have an owner password that controls printing and copying, but this tool asks for the password you normally type to open the file.</p></details><details><summary>Will the text still be selectable and searchable?</summary><p>No. Each page is saved as an image inside the new PDF, so text selection, copying and searching are lost. Keep the original if you need selectable text, or run the unlocked copy through OCR afterwards.</p></details><details><summary>What happens to links, bookmarks and form fields?</summary><p>They are not carried into the unlocked copy, because the pages become pictures of the original pages. Links will not be clickable and form fields will not be fillable, so check the result before you share it.</p></details><details><summary>Will the quality or file size change?</summary><p>Pages are rendered at one and a half times their normal size and saved as JPEG images, which is clear for reading and normal printing. The file may become larger or smaller than the original, and very small print can look slightly softer.</p></details><details><summary>Can I unlock several PDFs at once?</summary><p>No, the tool handles one PDF at a time. Finish and check the first download, then select the next file and repeat the same steps with that file’s own password.</p></details><details><summary>Does unlocking change or delete my original file?</summary><p>No. The original stays exactly where it was, with its password still on it. The tool creates a separate downloaded copy, so you can keep the protected original as your backup.</p></details><details><summary>Why does it say the password is wrong or show an error?</summary><p>The usual causes are a typing mistake, capital letters, an extra space, or the wrong keyboard layout. A damaged file or an unusual encryption type can also fail. Reopen the original to confirm the password, then try again.</p></details><details><summary>Is it legal to unlock a PDF?</summary><p>Only unlock files you own or have clear permission to open, such as your own bank statement or a document the sender allows you to use. Do not remove protection from other people’s files without their permission.</p></details><details><summary>Can I use this on my phone?</summary><p>Yes, it works in a modern phone browser with no app to install. For a long or large PDF a computer is usually faster and easier, because rendering many pages uses memory and battery.</p></details></div>
+<div class="tool-guide"><h2>PDF Unlock — Complete Guide</h2>
+<h3>What PDF unlocking actually does</h3>
+<p>A protected PDF asks for a password every time it is opened. That is sensible for a bank statement travelling by email, but it becomes a daily irritation when the file is yours, the password never changes, and you open it again and again for printing, filing or attaching to a form. Unlocking solves that one problem: you prove you know the password once, and you receive a copy that opens without asking again.</p>
+<p>This tool opens your file with the password you type, renders every page, and builds a brand-new PDF from those rendered pages. The new file has no password prompt. It is a copy, not a change to the original, and it downloads with “-unlocked” at the end of its name so the two files are easy to tell apart.</p>
+<h3>The two kinds of PDF password</h3>
+<p>PDFs can carry two different passwords, and confusing them causes most disappointment with unlock tools. The open password, sometimes called the user password, stops the file from being read at all until it is typed. The owner or permissions password allows reading but restricts actions such as printing, copying text or editing pages.</p>
+<p>This tool asks for the password you type to open and read the document, so it is made for files whose open password you know. If a file opens freely but will not print, that is a permissions restriction, which is a different situation. In that case the honest first step is to ask the owner for a printable copy rather than hunting for a way around their settings.</p>
+<h3>When unlocking is the right choice</h3>
+<p>Unlocking makes sense when the document is yours and the password has stopped protecting anything. Typical examples are your own payslips, utility bills, tax documents and bank statements, an e-book or course file you bought, and paperwork you must attach to applications where the receiving office cannot open a protected file. It also helps before merging several of your own documents into one archive.</p>
+<p>The test is simple: would you happily hand this file to the person who will receive the unlocked copy? If yes, unlocking saves everyone a password prompt. If the file still needs protection in transit, keep the password and send the password by a separate channel, such as a phone call, instead of in the same email.</p>
+<h3>Permission, ownership and the law</h3>
+<p>Knowing a password is not the same as having permission. A password may have been shared with you for one purpose, such as reading a contract, without any right to strip its protection and pass it on. The safe rule is to unlock only files you own, files you created, or files whose owner has clearly allowed you to open and reuse.</p>
+<p>Rules differ by country and by the kind of document, and this page is not legal advice. What is true everywhere is that removing protection from someone else’s confidential file, exam paper or paid publication can cause real harm and real trouble. When in doubt, ask the owner; a short message is cheaper than a dispute.</p>
+<h3>What changes in the unlocked copy</h3>
+<p>The most important change is easy to miss: the pages of the unlocked copy are images. They look like the original pages, and they read and print like them, but the words are no longer text that a computer can select, copy or search. The tool tells you this when the download finishes, and it is the price of the simple, private way the unlocking is done.</p>
+<p>For the same reason, clickable links, bookmarks, fillable form fields, comments and digital signatures do not survive into the copy. If you need any of those, keep working with the original, or unlock only to read and print. If you need searchable text from the unlocked copy, an OCR tool can read the page images and add a text layer afterwards.</p>
+<h3>Quality, page size and file size</h3>
+<p>Each page is rendered at one and a half times its displayed size and stored as a JPEG image. For ordinary reading, sharing and home or office printing, that is comfortably sharp. Very fine print, thin lines in technical drawings and small footnotes are where you may notice slight softness when you zoom in a long way.</p>
+<p>File size can move in either direction. A text-only original may grow, because pictures of pages take more room than text. A scanned original may shrink, because the pages are re-encoded. Neither change means anything is broken. Judge the result by opening it: check a dense page, a page with a table or stamp, and the last page before you rely on the copy.</p>
+<h3>Privacy: your file stays in your browser</h3>
+<p>Many online unlock services ask you to upload the very document you were protecting, together with its password, to a stranger’s server. This tool is built the other way round: the opening, rendering and rebuilding happen locally in your browser tab, and neither the file nor the password is sent to us. That is why a large file’s speed depends on your device, not on your internet connection.</p>
+<p>Local processing is not a licence to be careless. Use your own device where possible, avoid unlocking sensitive documents on a shared or public computer, and remember that the downloaded copy has no password at all. If the document is sensitive, store the unlocked copy in an encrypted folder or delete it once you have printed or sent what you needed.</p>
+<h3>A careful step-by-step workflow</h3>
+<p>Start by confirming the password on the original file itself; if it opens there, the same typing should work here. Then select the file, type the password slowly, and let the rendering finish without closing the tab or letting a phone screen lock mid-job on a long document. The status line counts the pages, so you can see progress.</p>
+<p>When the download arrives, open it before you do anything else. Count the pages against the original, glance at the first, middle and last pages, and zoom into the smallest print. Only then rename it, file it or send it. Keeping the protected original untouched means a bad result costs you nothing but a second attempt.</p>
+<h3>When unlocking fails: a troubleshooting list</h3>
+<p>A wrong-password error is usually a typing problem. Passwords distinguish capital and small letters, a trailing space copied from a message will break them, and a keyboard set to another language can produce different characters than the ones printed on the keys. Type the password into a plain note first if you need to see it, then paste it carefully without the trailing space.</p>
+<p>Other failures have other causes. A file that is damaged, only partly downloaded, or protected with an unusual or very new encryption method may refuse to open anywhere; test it in a normal PDF reader first. Extremely long documents can exhaust a phone’s memory while rendering, so try a computer, close other tabs, and split your work into one file at a time.</p>
+<h3>If you have truly forgotten the password</h3>
+<p>No honest browser tool can recover a forgotten PDF password, and any site promising instant cracking is asking you to upload a sensitive file for a result it probably cannot deliver. Modern PDF encryption is designed so that guessing is impractical. The realistic routes are human ones: check your password manager, search your email for the message that sent the password, or ask the bank, employer or sender to reissue the document.</p>
+<p>Many statement passwords follow a pattern the issuer explains, such as a date of birth or part of an account number, and the issuer’s help page will say so. Guessing patterns from your own details is your business; handing the file to a cracking service is not. Once you are back in, store the password in a password manager so the problem does not repeat.</p>
+<h3>After unlocking: naming, storing and sharing</h3>
+<p>Give the copy a name that says what it is, for example by keeping the “-unlocked” ending or adding the month and year. A folder full of files called “statement-final-2” helps nobody, and an unlocked file with an innocent name can be attached to the wrong email by mistake. Clear names are a small, real security habit.</p>
+<p>Think before sharing. The unlocked copy can be forwarded, copied and printed by anyone who receives it, forever. Send it only to the people who need it, prefer a link with an expiry over an attachment where you can, and never send an unlocked identity document to an address you have not verified. When the need passes, deleting spare copies is good housekeeping.</p>
+<h3>Alternatives worth considering first</h3>
+<p>Sometimes the best answer is not to unlock at all. If you open the file twice a year, a password manager that fills the password for you keeps the protection and removes the annoyance. If an office needs the document, ask whether they accept the protected file with the password given separately; many do, and that keeps the document safe in transit.</p>
+<p>If the issuer offers a setting to stop password-protecting your statements, weigh it carefully: convenient, but every future statement then travels unprotected. And if what you really need is editable text, unlocking is only step one, because the image pages will need OCR before a PDF-to-Word conversion can give you clean, editable paragraphs. Choosing the right end goal first saves doing the job twice.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF to Word</h3><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></a><a class="tool-card" href="./word-to-pdf.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word to PDF</h3><p>Turn a Word (.docx) document into a clean PDF you can share anywhere.</p></a><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document and arrange them in any order you choose. Useful for joining contracts, reports or scanned pages into a single file. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

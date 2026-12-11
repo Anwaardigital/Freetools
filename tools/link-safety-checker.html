@@ -54,38 +54,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can this tool guarantee a link is safe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. It checks the address for known warning signs — it does not open the link or scan the site behind it. A clean result means “no warning signs found”, not “definitely safe”."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a lookalike domain?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A fake address that looks like a real one — for example “faceb00k.com” with zeros, or “arnazon.com” with a swapped letter. Scammers use them to steal passwords."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Is the link safety checker free?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes. Checking links is completely free, with no sign-up, no limit on how many links you check, and no watermark or locked result. You can check every suspicious message you receive, as often as you like."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Is the link I paste uploaded anywhere?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No. The check runs entirely in your browser on the text of the link. The link is not sent to a server, not stored, and not shared — which also means checking a link here never alerts the scammer who sent it."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Can this tool guarantee that a link is safe?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No, and no honest tool can. It checks the address for known warning signs without opening the link. A clean result means no warning signs were found in the link text; the page behind it could still be dishonest, so stay careful with unexpected messages."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What is a lookalike domain?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "A fake address made to look like a real one, such as faceb00k.com with zeros instead of the letter o, or arnazon.com where “rn” imitates the letter “m”. Scammers register these names and copy the real site's design to steal passwords and card details."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Why are shortened links risky?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "A shortener like bit.ly or tinyurl.com hides the real destination behind a short code, so you cannot see where you will land before clicking. Short links are not always bad, but in an unexpected message they remove your best chance to judge the address first."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "The link starts with https — does that mean it is safe?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Not by itself. HTTPS only means the connection to that site is encrypted; it says nothing about who runs the site. A fake bank page can have HTTPS too. Always judge the domain name itself, not just the padlock."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What does the “@” sign in a link mean?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "In a web address, everything before an @ sign is treated as a username and ignored by the browser. So a link like https://yourbank.com@evil-site.com actually opens evil-site.com. This checker flags any @ in the link for exactly that reason."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Why does the checker warn about many subdomains?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Because scammers put a trusted name at the front, like login.yourbank.com.secure-check.xyz, hoping you read only the beginning. The real domain is the part just before the ending — secure-check.xyz in that example — and everything before it is decoration."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What is punycode (xn--)?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Punycode is how domain names in other alphabets are written in plain ASCII, and it starts with xn--. It is legitimate for real international sites, but scammers abuse it to register names that display like famous brands while being completely different addresses."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "I already clicked a suspicious link. What should I do?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Do not enter any password, code or card number on the page. Close the tab. If you did type a password, change it immediately from the official app or website, turn on two-step verification, and change the same password anywhere else you reused it."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Can I check a link from WhatsApp, SMS or email?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes — copy the link text from any app and paste it here. Long-press the message and copy the link address rather than tapping it. The checker works the same whatever app the link came from, including social media posts and QR-code results."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Does checking a link here tell the sender I checked it?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No. Nothing is opened and nothing is sent anywhere; the address is only read as text in your browser. The sender gets no notification, no read receipt and no visit, so checking first is always safer than clicking to see."
+                      }
+              }
       ]
     }
   ]
@@ -103,9 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-link-safety-checker"/></svg> Link Safety Checker</h1><p>Check a link before you click it. Flags shorteners, lookalike domains and suspicious patterns.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="link-safety-checker"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste the link you received.</li><li>Click “Check Link”.</li><li>Read the warnings: shortener, lookalike domain, strange characters.</li><li>If anything looks wrong, do not click — type the real site address yourself.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Can this tool guarantee a link is safe?</summary><p>No. It checks the address for known warning signs — it does not open the link or scan the site behind it. A clean result means “no warning signs found”, not “definitely safe”.</p></details><details><summary>What is a lookalike domain?</summary><p>A fake address that looks like a real one — for example “faceb00k.com” with zeros, or “arnazon.com” with a swapped letter. Scammers use them to steal passwords.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Checking Links</h2><p>Most scams start with one click. A message promises a prize, a job or a parcel, and the link goes to a copy of a real site that steals your password. Before you click any link you did not expect, check it: hover to see the real address, look for shortened links that hide the destination, and watch for lookalike spellings. This tool flags the common warning signs in seconds. The safest habit is simple — for banks, parcels and accounts, never use the link in a message; type the address yourself or open the official app.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./fake-follower-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Fake Follower Checker</h3><p>Spot fake followers and comment spam: paste a username or comment and check the warning signs.</p></a><a class="tool-card" href="./bio-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bio-generator"/></svg></div><h3>Bio Generator</h3><p>Write a short, sharp bio for Instagram, TikTok or YouTube from a few words about you.</p></a><a class="tool-card" href="./caption-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-caption-generator"/></svg></div><h3>Caption Generator</h3><p>Write scroll-stopping captions for Reels, Shorts and posts. Pick a tone, enter a topic, get captions instantly.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Copy the suspicious link from the message, email or post — long-press it and choose Copy link address instead of tapping it open.</li><li>Paste the full link into the box above. Do not shorten it or remove the beginning; the checker needs the complete address to judge it.</li><li>Press “Check This Link”. The result appears instantly, because the check runs on the link text itself inside your browser.</li><li>Read the first line: “Real destination domain”. This is the actual site the link leads to, no matter what the message around it claims.</li><li>Compare that domain letter by letter with the real company's address. One changed, added or swapped letter means it is a different site.</li><li>Read every warning sign listed with a ✗ mark, and the good signs marked ✓. A single serious warning is enough reason not to click.</li><li>Look at the decoded link shown under the result. Scammers hide words inside coded characters; decoding makes the real path readable.</li><li>If anything looks wrong, do not open the link at all. Type the company's real address yourself, or open its official app instead.</li><li>If the link looks clean but the message was unexpected, still go through the official app or website — a clean check is not a guarantee.</li><li>Warn the person who sent it if their account may have been hacked, and delete the message so nobody else in the family taps it by mistake.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the link safety checker free?</summary><p>Yes. Checking links is completely free, with no sign-up, no limit on how many links you check, and no watermark or locked result. You can check every suspicious message you receive, as often as you like.</p></details><details><summary>Is the link I paste uploaded anywhere?</summary><p>No. The check runs entirely in your browser on the text of the link. The link is not sent to a server, not stored, and not shared — which also means checking a link here never alerts the scammer who sent it.</p></details><details><summary>Can this tool guarantee that a link is safe?</summary><p>No, and no honest tool can. It checks the address for known warning signs without opening the link. A clean result means no warning signs were found in the link text; the page behind it could still be dishonest, so stay careful with unexpected messages.</p></details><details><summary>What is a lookalike domain?</summary><p>A fake address made to look like a real one, such as faceb00k.com with zeros instead of the letter o, or arnazon.com where “rn” imitates the letter “m”. Scammers register these names and copy the real site's design to steal passwords and card details.</p></details><details><summary>Why are shortened links risky?</summary><p>A shortener like bit.ly or tinyurl.com hides the real destination behind a short code, so you cannot see where you will land before clicking. Short links are not always bad, but in an unexpected message they remove your best chance to judge the address first.</p></details><details><summary>The link starts with https — does that mean it is safe?</summary><p>Not by itself. HTTPS only means the connection to that site is encrypted; it says nothing about who runs the site. A fake bank page can have HTTPS too. Always judge the domain name itself, not just the padlock.</p></details><details><summary>What does the “@” sign in a link mean?</summary><p>In a web address, everything before an @ sign is treated as a username and ignored by the browser. So a link like https://yourbank.com@evil-site.com actually opens evil-site.com. This checker flags any @ in the link for exactly that reason.</p></details><details><summary>Why does the checker warn about many subdomains?</summary><p>Because scammers put a trusted name at the front, like login.yourbank.com.secure-check.xyz, hoping you read only the beginning. The real domain is the part just before the ending — secure-check.xyz in that example — and everything before it is decoration.</p></details><details><summary>What is punycode (xn--)?</summary><p>Punycode is how domain names in other alphabets are written in plain ASCII, and it starts with xn--. It is legitimate for real international sites, but scammers abuse it to register names that display like famous brands while being completely different addresses.</p></details><details><summary>I already clicked a suspicious link. What should I do?</summary><p>Do not enter any password, code or card number on the page. Close the tab. If you did type a password, change it immediately from the official app or website, turn on two-step verification, and change the same password anywhere else you reused it.</p></details><details><summary>Can I check a link from WhatsApp, SMS or email?</summary><p>Yes — copy the link text from any app and paste it here. Long-press the message and copy the link address rather than tapping it. The checker works the same whatever app the link came from, including social media posts and QR-code results.</p></details><details><summary>Does checking a link here tell the sender I checked it?</summary><p>No. Nothing is opened and nothing is sent anywhere; the address is only read as text in your browser. The sender gets no notification, no read receipt and no visit, so checking first is always safer than clicking to see.</p></details></div>
+<div class="tool-guide"><h2>Complete Guide to Checking Links</h2>
+<h3>What a link safety checker actually does</h3>
+<p>Most online scams begin with a single tap. A message promises a prize, a parcel, a job or an urgent bank warning, and the link inside leads to a copy of a real website that quietly steals your password. A link safety checker gives you a pause before that tap: it reads the address itself and points out the warning signs that human eyes usually miss in a hurry.</p>
+<p>This tool examines the text of the link only. It does not open the page, download anything, or contact the site, so checking is completely safe even for a dangerous link. It reports the real destination domain, lists good signs and warning signs, and shows the decoded form of the link so hidden words become readable. Think of it as reading the envelope carefully before opening the letter.</p>
+<h3>The anatomy of a web address</h3>
+<p>Every link has parts, and scammers exploit the parts people ignore. Take https://login.example.com/account?ref=123. The https is the protocol, login.example.com is the host, /account is the path, and everything after the question mark is extra data. Of these, the host decides whose site you are really visiting, and within the host the most important piece is the registered domain — example.com — together with its ending, .com.</p>
+<p>Reading a link from the right side of the host is the key skill. In login.example.com.secure-verify.xyz, the real domain is secure-verify.xyz; the familiar words at the front are just subdomains the owner created for free. Once you learn to find the true domain first, most fake links become obvious within seconds, even before any tool confirms your suspicion.</p>
+<h3>HTTPS: necessary, but not proof of honesty</h3>
+<p>HTTPS means the connection between your browser and that website is encrypted, so nobody on the network can read what you send. That matters a great deal for passwords and payments, and a login page without HTTPS is a clear warning sign — this checker flags it. But encryption only protects the road; it says nothing about who is waiting at the end of it.</p>
+<p>Today, getting an HTTPS certificate is free and automatic, so fake sites have padlocks too. A copied bank page on a lookalike domain will happily show a padlock while stealing everything you type. Treat HTTPS as a minimum requirement, never as a badge of trust. The domain name, checked letter by letter, is what identifies the site.</p>
+<h3>Shortened links hide the destination</h3>
+<p>Link shorteners such as bit.ly, tinyurl.com, t.co and cutt.ly turn a long address into a short code. Businesses use them legitimately in posts and printed material, but in a message that arrives unexpectedly, a short link removes your ability to judge where you are going. The checker flags known shorteners so you know the destination is hidden rather than verified.</p>
+<p>A short link is not automatically a scam, and a long link is not automatically honest. The safe response to a shortened link in an unexpected message is simply not to use it: open the company's official app, or type its address yourself, and find the same information there. If the message was genuine, everything it mentions will also be visible inside your account.</p>
+<h3>Lookalike domains and punycode tricks</h3>
+<p>Lookalike domains imitate trusted names with small changes: zeros instead of the letter o, the pair “rn” pretending to be “m”, an extra letter, a missing letter, or a different ending such as .com.co or .online. At a glance on a phone screen, paypa1.com and paypal.com look almost identical, which is exactly why the trick works. Reading the domain slowly, letter by letter, defeats it.</p>
+<p>A related trick uses characters from other alphabets that look like Latin letters — for example a Cyrillic “а” that is not the English “a”. Browsers write such names in punycode, beginning with xn--, and this checker warns whenever it sees that pattern. Real international websites use punycode honestly, but in a message claiming to be your bank or a famous brand, it deserves deep suspicion.</p>
+<h3>Subdomains, the @ trick, and very long links</h3>
+<p>Subdomains are the words before the main domain, and the domain owner can create unlimited numbers of them for free. Scammers stack trusted words at the front — secure, login, verify, your bank's name — because people read links left to right and stop early. The checker warns when a host has unusually many parts, which is a classic shape for imitation login pages.</p>
+<p>The @ sign is another old trick: browsers ignore everything before @ in an address, treating it as a username. A link beginning https://www.yourbank.com@ can therefore lead anywhere. Extremely long links, often padded with random characters and tracking codes, serve the same purpose — burying the real domain where tired eyes will not reach. All three patterns are flagged here automatically.</p>
+<h3>Raw IP addresses and unusual domain endings</h3>
+<p>A normal website has a name; a link that points to a raw number address, such as http://185.220.14.9/login, skips the naming system entirely. Legitimate companies almost never send customers to a bare IP address, while scam and malware pages frequently live on them because they are cheap and disposable. The checker treats an IP host as a serious warning sign.</p>
+<p>Domain endings also carry a hint. Endings such as .xyz, .top, .click, .zip, .mov, .quest and .sbs are inexpensive and heavily abused for throwaway scam sites, so the checker asks for extra caution with them. That does not make every such site dishonest — but combined with an unexpected message and a request for money or a password, it is more than enough reason to walk away.</p>
+<h3>Warning signs in the message itself</h3>
+<p>The link is only half the picture; the message around it usually gives the scam away. Be suspicious of urgency (“your account closes today”), threats, unexpected prizes, parcel fees for deliveries you never ordered, and requests to move the conversation to another app. Banks and government offices do not ask for passwords, PINs or one-time codes by message — ever.</p>
+<p>Check the sender as carefully as the link. A display name can be copied in seconds, and even a friend's real account can be hacked and used to send scam links to everyone they know. If a message from someone you know suddenly asks for money, codes or urgent clicks, confirm through a different channel — a voice call settles it quickly and kindly.</p>
+<h3>If you already clicked or typed something</h3>
+<p>Clicking alone is usually not a disaster, especially if you closed the page without typing anything. The danger begins when information is entered. If you typed a password on a page you now doubt, change that password immediately using the official app or by typing the real address yourself — never through links in the suspicious message.</p>
+<p>Then turn on two-step verification for that account, and change the same password on every other site where you reused it, starting with email and banking. If you entered card details, call your bank using the number on the card and ask them to watch or replace it. Acting within the first hour prevents most losses, and there is no shame in it — these pages fool careful people every day.</p>
+<h3>Habits that keep you safe every day</h3>
+<p>The strongest protection is a simple rule: for banks, parcels, government services and accounts, never arrive through a link in a message. Open the official app, use your own bookmark, or type the address yourself. Genuine alerts will be waiting inside your account, and fake ones lose all their power when you refuse their doorway.</p>
+<p>Add two-step verification to important accounts, use a different password for email and banking than for everything else, and keep your phone and browser updated so known holes stay closed. Teach the same pause-and-check habit to parents and children: copy the link, check it here, read the real domain, and only then decide. Thirty seconds of suspicion is cheaper than any recovery.</p>
+<h3>The limits of any quick check</h3>
+<p>This checker applies heuristics — rules of thumb about how scam links usually look. That catches a large share of everyday phishing, but it cannot see the page behind the link, judge the company running it, or know whether a clean-looking site was hacked yesterday. A result with no warnings means the address shows no common warning signs, nothing more.</p>
+<p>For a deeper look at a link you truly need to evaluate, our Phishing URL Checker examines more signals, and your browser's own warnings should always be obeyed rather than clicked through. Above all, let context decide: an unexpected message asking for money, codes or passwords is guilty until proven innocent, whatever any single check reports.</p>
+<h3>Privacy: why checking here is safe</h3>
+<p>Checking a link by clicking it is the risky move; checking it here is not. The address you paste is analysed by code running in your own browser. It is not uploaded, not stored, not added to any list, and the site behind it is never contacted — so the scammer learns nothing and your device downloads nothing.</p>
+<p>That privacy also protects the links themselves. Password-reset links, private document links and account links contain secret tokens, and pasting them into random websites would hand those secrets away. Because this tool works locally, you can inspect even a sensitive link's structure without exposing it. When in doubt about any link, paste it here first and read the real destination before you decide.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./fake-follower-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Fake Follower Checker</h3><p>Spot fake followers and comment spam: paste a username or comment and check the warning signs.</p></a><a class="tool-card" href="./bio-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bio-generator"/></svg></div><h3>Bio Generator</h3><p>Write a short, sharp bio for Instagram, TikTok or YouTube from a few words about you.</p></a><a class="tool-card" href="./caption-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-caption-generator"/></svg></div><h3>Caption Generator</h3><p>Write scroll-stopping captions for Reels, Shorts and posts. Pick a tone, enter a topic, get captions instantly.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

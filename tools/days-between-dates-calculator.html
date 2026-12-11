@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Days Between Dates Calculator — Working Days &amp; Weeks | Free Privacy Tools</title>
+<meta name="description" content="Calculate the exact number of days between two dates: total days, weeks and days, working days excluding weekends, and a years-months-days breakdown with weekdays. Free, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Days Between Dates Calculator — Working Days &amp; Weeks | Free Privacy Tools">
+<meta property="og:description" content="Calculate the exact number of days between two dates: total days, weeks and days, working days excluding weekends, and a years-months-days breakdown with weekdays. Free, no signup.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/days-between-dates-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.db-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:16px 0}
+.db-stat{border:1px solid var(--border);border-radius:12px;padding:14px 8px;background:#f8fafc;text-align:center}
+body.dark .db-stat{background:#0f172a}
+.db-stat b{display:block;font-size:26px;color:#2563eb;line-height:1.15}
+.db-stat span{font-size:12px;color:var(--muted)}
+.db-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.db-detail{font-size:15px;margin:8px 0}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Days Between Dates Calculator",
+      "url": "https://freetools.anwaardigital.com/tools/days-between-dates-calculator.html",
+      "description": "Calculate the exact number of days between two dates: total days, weeks and days, working days excluding weekends, and a years-months-days breakdown with weekdays. Free, no signup.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the days between dates calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Total days, weeks, working days, the years-months-days breakdown and copying results are all free, with no sign-up and no limit on use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the days counted — is the end date included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By default the result is the difference between the dates: from 1 January to 2 January is 1 day, and the same date twice is 0. Tick \"Include the end date\" to count both the first and last day, which adds one — the way people count festival days or hotel stays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What counts as a working day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Monday to Friday, excluding Saturdays and Sundays when the weekend option is ticked. Public holidays are not subtracted, because they differ by country and region — subtract your local holidays from the working-day figure if you need a business-day count for contracts or delivery estimates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the years-months-days breakdown sometimes look odd?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because months have different lengths. The breakdown works like age: whole years first, then whole calendar months, then leftover days. From 31 January to 28 February is 0 years, 0 months and 28 days by this method, since a full calendar month from 31 January would end on 31 February, a date that does not exist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I calculate someone’s age with this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Put the birth date as the start and today (or any date) as the end. The years-months-days breakdown is exactly their age on that date, and total days tells you how many days they have lived — a fun milestone to celebrate at 10,000 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the end date is before the start date?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The calculator still works: it measures the span between the two dates and shows it as a positive number, with a note that the dates were reversed. Use Swap dates if you want them in chronological order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it handle leap years correctly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The calculation uses the real calendar, including 29 February in leap years and the century rules (2000 was a leap year, 2100 will not be). Spans crossing February in a leap year include the extra day automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many working days are in a typical month or year?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A typical month has about 20 to 23 working days, and a year about 260 weekdays before public holidays. Pick the first and last day of any month or year here to get the exact figure for that period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I count days until a future event?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — start today, end on the event date. Total days is your countdown in days; for a live ticking countdown with hours and seconds, use a countdown calculator instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why might my hand count differ by one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost always the include/exclude question. Counting squares on a calendar including both the first and last day gives one more than the difference between the dates. Decide which your situation needs — hotel nights are the difference, festival days are inclusive — and set the checkbox to match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far apart can the dates be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Centuries work fine. Historical spans, genealogy questions and far-future dates all calculate instantly, including working days and the full breakdown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All calculation happens in your browser. No dates or results are sent to a server, stored, or shared."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Date &amp; Time Tools / Days Between Dates Calculator</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-date-duration"/></svg> Days Between Dates Calculator</h1><p>How many days are there between two dates? Pick a start and an end date and get the exact answer every way you might need it: total days, weeks plus days, working days with weekends excluded, a years-months-days breakdown, and the weekday of each date. Free and private — everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="days-between-dates-calculator">
+
+<div class="row">
+<div class="field"><label for="db-start">Start date</label><input type="date" id="db-start"></div>
+<div class="field"><label for="db-end">End date</label><input type="date" id="db-end"></div>
+</div>
+<div class="row">
+<div class="field"><label>Options</label><div class="checks">
+<label><input type="checkbox" id="db-include"> Include the end date in the count</label>
+<label><input type="checkbox" id="db-weekend" checked> Exclude weekends from working days</label>
+</div></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="db-go">Calculate days</button><button class="btn secondary" type="button" id="db-swap">Swap dates</button><button class="btn secondary" type="button" id="db-copy">Copy result</button></div>
+<div id="db-results" style="display:none">
+<div class="db-stats">
+<div class="db-stat"><b id="db-total">0</b><span>Total days</span></div>
+<div class="db-stat"><b id="db-weeks">0</b><span>Weeks + days</span></div>
+<div class="db-stat"><b id="db-working">0</b><span>Working days</span></div>
+<div class="db-stat"><b id="db-ymd">0</b><span>Years / months / days</span></div>
+</div>
+<p class="db-detail" id="db-weekdays"></p>
+<p class="db-detail" id="db-age"></p>
+<p class="db-detail" id="db-extra"></p>
+</div>
+<p class="db-status" id="db-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Choose the <strong>start date</strong> — the first day of the period you are measuring, such as a birth date, a contract start, or the day you booked a trip.</li><li>Choose the <strong>end date</strong>. Results appear immediately and update whenever you change either date, so you can experiment freely.</li><li>Read <strong>Total days</strong> first: the exact number of midnights between the two dates. From Monday to the following Monday is 7 days.</li><li>Check <strong>Weeks + days</strong> if you think in weeks — useful for pregnancy weeks, notice periods, and project plans measured in sprints.</li><li>Check <strong>Working days</strong> for business spans. With "Exclude weekends" ticked, Saturdays and Sundays are left out; untick it to count every day.</li><li>Read the <strong>Years / months / days</strong> breakdown for age-style answers: how old someone is, how long a tenancy lasted, how long until a long-term goal.</li><li>Under the boxes you will see both dates written out with their <strong>weekdays</strong>, so you can confirm at a glance that neither lands on a weekend or holiday.</li><li>Tick <strong>Include the end date</strong> when both the first and last day should count — for example hotel nights versus days of a trip, or a festival running Friday to Sunday (3 days included, 2 days between).</li><li>Use <strong>Swap dates</strong> to reverse the pair instantly, and <strong>Copy result</strong> to paste a one-line summary into an email, document or chat.</li><li>Nothing is uploaded or saved. Your dates never leave your browser.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the days between dates calculator free?</summary><p>Yes. Total days, weeks, working days, the years-months-days breakdown and copying results are all free, with no sign-up and no limit on use.</p></details><details><summary>How are the days counted — is the end date included?</summary><p>By default the result is the difference between the dates: from 1 January to 2 January is 1 day, and the same date twice is 0. Tick &quot;Include the end date&quot; to count both the first and last day, which adds one — the way people count festival days or hotel stays.</p></details><details><summary>What counts as a working day?</summary><p>Monday to Friday, excluding Saturdays and Sundays when the weekend option is ticked. Public holidays are not subtracted, because they differ by country and region — subtract your local holidays from the working-day figure if you need a business-day count for contracts or delivery estimates.</p></details><details><summary>Why does the years-months-days breakdown sometimes look odd?</summary><p>Because months have different lengths. The breakdown works like age: whole years first, then whole calendar months, then leftover days. From 31 January to 28 February is 0 years, 0 months and 28 days by this method, since a full calendar month from 31 January would end on 31 February, a date that does not exist.</p></details><details><summary>Can I calculate someone’s age with this?</summary><p>Yes. Put the birth date as the start and today (or any date) as the end. The years-months-days breakdown is exactly their age on that date, and total days tells you how many days they have lived — a fun milestone to celebrate at 10,000 days.</p></details><details><summary>What if the end date is before the start date?</summary><p>The calculator still works: it measures the span between the two dates and shows it as a positive number, with a note that the dates were reversed. Use Swap dates if you want them in chronological order.</p></details><details><summary>Does it handle leap years correctly?</summary><p>Yes. The calculation uses the real calendar, including 29 February in leap years and the century rules (2000 was a leap year, 2100 will not be). Spans crossing February in a leap year include the extra day automatically.</p></details><details><summary>How many working days are in a typical month or year?</summary><p>A typical month has about 20 to 23 working days, and a year about 260 weekdays before public holidays. Pick the first and last day of any month or year here to get the exact figure for that period.</p></details><details><summary>Can I count days until a future event?</summary><p>Yes — start today, end on the event date. Total days is your countdown in days; for a live ticking countdown with hours and seconds, use a countdown calculator instead.</p></details><details><summary>Why might my hand count differ by one?</summary><p>Almost always the include/exclude question. Counting squares on a calendar including both the first and last day gives one more than the difference between the dates. Decide which your situation needs — hotel nights are the difference, festival days are inclusive — and set the checkbox to match.</p></details><details><summary>How far apart can the dates be?</summary><p>Centuries work fine. Historical spans, genealogy questions and far-future dates all calculate instantly, including working days and the full breakdown.</p></details><details><summary>Is my data uploaded anywhere?</summary><p>No. All calculation happens in your browser. No dates or results are sent to a server, stored, or shared.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Days Between Dates Calculator — Complete Guide</h2>
+<h3>What is a days between dates calculator?</h3>
+<p>A days between dates calculator takes two calendar dates and tells you exactly how far apart they are — in total days, in weeks and leftover days, in working days, and in the age-style form of years, months and days. It also names the weekday of each date, because "how many days" and "which day of the week" are usually asked together.</p>
+<p>The question sounds simple and is constantly needed: how long until the wedding, how long was the tenancy, how many working days does this project really have, how old is this child in days, how long has it been since that event. Answering by hand means juggling month lengths of 28 to 31 days and leap years, which is exactly where mistakes creep in.</p>
+<p>This tool does the calendar arithmetic instantly and shows every common form of the answer at once, with options to include the end date and to exclude weekends from the working-day count. Everything runs in your browser.</p>
+<h3>Difference versus inclusive counting</h3>
+<p>The single biggest source of off-by-one errors is whether both endpoints count. The difference between Monday and the following Monday is 7 days — seven midnights pass. But a festival running Friday, Saturday and Sunday lasts 3 days when you count the days it occupies. Both answers are correct; they answer different questions.</p>
+<p>Hotel stays use the difference: check in Friday, check out Sunday, and you pay for 2 nights, though your trip touches 3 calendar days. Car hire, equipment rental and library loans usually work the same way. Events, courses and "days of celebration" usually count inclusively.</p>
+<p>That is why this calculator has the "Include the end date" checkbox instead of hiding the choice. Default off gives the mathematical difference; ticking it adds one day to every figure, matching inclusive counting. When your count disagrees with someone else’s by exactly one, this is almost always why.</p>
+<h3>How the calculation works</h3>
+<p>Each date is converted to a count of days since a fixed reference point, using the proleptic Gregorian calendar — the same calendar your phone uses, extended backward and forward. Subtracting the two counts gives the exact number of days between them, with every month length and leap day already accounted for.</p>
+<p>Weeks and days come from dividing that total by seven: whole weeks, remainder days. Working days are counted by walking the span and tallying Monday-to-Friday days, which is why the weekday of the start date matters — a 10-day span starting on a Monday contains more working days than the same span starting on a Saturday.</p>
+<p>The years-months-days breakdown mimics how age is stated: whole years from the start date, then whole calendar months, then leftover days. It is the only figure that depends on where month boundaries fall, which is why two spans with the same total days can break down differently.</p>
+<h3>Working days, weekends and holidays</h3>
+<p>Working days — Monday to Friday — are the currency of business time. Delivery estimates, notice periods, payment terms and project plans are all quoted in them, because a "10-day" task spanning two weekends really offers only six working days of effort.</p>
+<p>This calculator excludes Saturdays and Sundays when the weekend option is ticked, which is the default. What it cannot do is subtract public holidays, because they vary by country, region, religion and year, and no honest tool should guess yours. Count the holidays inside your span and subtract them from the working-day figure for a true business-day count.</p>
+<p>Watch the direction of deadlines quoted in working days. "Within 5 working days" from a Friday usually means the following Friday, not Wednesday — the weekend does not count, but the starting day convention varies. When money or contracts depend on it, confirm the convention with the other party and count on the calendar together.</p>
+<h3>Age in days, months and years</h3>
+<p>Put a birth date as the start and today as the end, and this calculator becomes an age calculator: the breakdown gives years, months and days of age, and total days gives the number of days lived. The 10,000-day milestone — about 27 years and 5 months — has become a small internet celebration for exactly this reason.</p>
+<p>Age-style breakdowns matter beyond birthdays. Tenancies, warranties, subscriptions, employment lengths and "how long have we been together" are all naturally stated in years and months, and the leftover days settle questions like whether a full year has actually passed for a renewal or a benefit.</p>
+<p>One caution: legal age turns at the start of the birthday in most jurisdictions, sometimes at the exact birth time in others. For anything legal, the breakdown here is a guide; the governing rule is the one in the relevant law or contract.</p>
+<h3>Planning with day counts</h3>
+<p>Day counts turn vague plans into schedules. A project with 45 calendar days but only 31 working days needs staffing for 31 days of effort. A savings goal divided by days remaining gives a daily amount. A revision plan divided into topics per working day either fits or visibly does not — and seeing that early is the point.</p>
+<p>Work backward as well as forward. Enter the deadline as the end date and today as the start to see what remains; then swap and experiment with start dates to find when work must begin to leave a comfortable buffer. The weekday lines warn you when a planned start or finish lands on a weekend.</p>
+<p>For recurring rhythms — rent every 30 days, medication every 28 days, a newsletter every fortnight — total days divided by the interval tells you how many cycles fit in a season or a year, which is the first step in budgeting for them.</p>
+<h3>Leap years and the Gregorian calendar</h3>
+<p>The Gregorian calendar adds a leap day, 29 February, in years divisible by four, except century years not divisible by 400. So 2000 was a leap year, 1900 was not, and 2100 will not be. The average year is 365.2425 days, close enough to the tropical year that the calendar drifts by about a day every 3,300 years.</p>
+<p>For day counting, the practical effect is simple: spans crossing the end of February in a leap year are one day longer. Contracts that run "one year" from 1 March 2027 to 1 March 2028 span 366 days because February 2028 has 29 days — a detail that matters for daily rates and interest.</p>
+<p>Historical dates before a country adopted the Gregorian calendar (Britain and its colonies in 1752, for example) were recorded in the Julian calendar, which drifted further. This calculator applies Gregorian rules throughout, which is right for modern dates and a known approximation for ancient ones.</p>
+<h3>Weeks, fortnights and other units</h3>
+<p>Weeks are the natural unit for many human rhythms: pregnancy is tracked in weeks, notice periods are given in weeks, training plans and school terms run in weeks. The weeks-plus-days figure here converts any span into that language instantly — 100 days is 14 weeks and 2 days, which often communicates better than the raw total.</p>
+<p>A fortnight — fourteen nights, two weeks — survives in payroll and rental cycles in many countries. Divide total days by fourteen for fortnights, or read the weeks figure and halve it. Similarly, total days divided by 30 approximates months for rough budgeting, though the exact breakdown above is better when precision matters.</p>
+<p>The extra line under the results converts the span into hours and minutes as well. That sounds like trivia until you need it: equipment hire by the hour, a process that runs for a set number of minutes, or simply the pleasure of knowing a decade is about 5.26 million minutes.</p>
+<h3>Dates in contracts, law and finance</h3>
+<p>Day counts carry legal and financial weight. Interest accrues per day; limitation periods expire after a set number of days; cooling-off periods, visa stays and insurance cover are all defined in days. In each case the inclusive-versus-difference question and the treatment of weekends can change the answer, which is why documents define their counting method.</p>
+<p>Common conventions include: exclude the start day, include the end day (the usual legal rule); count clear days, excluding both endpoints and sometimes weekends; and business days, excluding weekends and holidays. This calculator can reproduce the first two with its checkbox and the third with the weekend option plus your own holiday subtraction.</p>
+<p>Use it to check, not to decide. If a deadline matters, calculate here, then confirm against the document’s definition — and when in doubt, act a day early. No calculator can rescue a deadline missed by an argument about counting.</p>
+<h3>Common mistakes to avoid</h3>
+<ul>
+<li><strong>Off by one:</strong> decide whether both endpoints count, then set the include checkbox to match. Hotel nights are the difference; festival days are inclusive.</li>
+<li><strong>Forgetting holidays:</strong> working days here exclude weekends only. Subtract your public holidays for a true business-day count.</li>
+<li><strong>Assuming every month is 30 days:</strong> twelve 30-day months make 360 days, five short of a year. Use the exact breakdown for anything long.</li>
+<li><strong>Ignoring leap day:</strong> spans crossing February 2028, 2032 and other leap years are a day longer than the same span in ordinary years.</li>
+<li><strong>Wrong year typed:</strong> if the total looks about 365 days too large or small, check the year fields first.</li>
+<li><strong>Confusing weeks with working weeks:</strong> 4 calendar weeks contain 20 working days, not 28. Read the working-days box for effort planning.</li>
+</ul>
+<h3>Worked examples</h3>
+<p>Example one: a tenancy from 1 March 2024 to 28 February 2026. Total days comes to 729 — two years minus a day, including the 2024 leap day — breaking down as 1 year, 11 months and 27 days. The landlord who calls it "two years" and the tenant counting days are both nearly right; the exact figure settles deposit and notice questions.</p>
+<p>Example two: a project starting Monday 5 January 2026, ending Friday 13 February 2026. That is 39 calendar days, 5 weeks and 4 days, but only 29 working days once weekends are excluded — the number that belongs in the plan, and a warning that "about six weeks" overstates the available effort by a quarter.</p>
+<p>Example three: a child born 14 May 2016, checked on 11 December 2026. The breakdown reads 10 years, 6 months and 27 days, and total days is 3,863. The 4,000-day milestone lands the following April — exactly the kind of date this calculator exists to find.</p>
+<h3>Privacy and how this tool works</h3>
+<p>All calculation happens in your browser. Dates are converted to day counts, subtracted, and broken down locally; no dates or results are sent to a server, logged or stored. Birth dates, contract dates and travel plans stay on your device.</p>
+<p>Because nothing is saved, closing the page discards the dates. That is deliberate: a tool that remembers your important dates would be a privacy liability, and re-entering two dates takes seconds.</p>
+<p>Pick the two dates, read every form of the answer at once, and copy the summary wherever it needs to go. The calendar is complicated; counting its days should not be.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./date-duration.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Date Duration Calculator</h3><p>Find the exact duration between two dates in years, months, weeks and days.</p></a><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate exact age in years, months and days from a date of birth, with next birthday countdown.</p></a><a class="tool-card" href="./timestamp-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-timestamp-converter"/></svg></div><h3>Timestamp Converter</h3><p>Convert Unix timestamps to readable dates and back, in seconds or milliseconds.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"pickBoth": "Choose both a start date and an end date.", "done": "Calculated.", "weeksFmt": "{w}w {d}d", "ymdFmt": "{y}y {m}m {d}d", "weekdaysText": "Start: {start}. End: {end}.", "ageText": "Age-style breakdown: {y} years, {m} months and {d} days — {total} days in total.", "extraText": "The span contains {weekend} weekend days, {hours} hours and {minutes} minutes.", "reversedNote": "Note: the end date was before the start date, so the span is shown as a positive number of days.", "copyText": "From {start} to {end}: {total} days ({w} weeks and {d} days), {working} working days, {y} years {m} months {dd} days.", "copied": "Result copied — paste it anywhere.", "copyFail": "Copy failed — select the result and copy it manually."};
+var LANG = document.documentElement.lang || 'en';
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('db-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function parseDate(v){
+  var p=String(v||'').split('-');
+  if(p.length!==3)return null;
+  var d=new Date(Date.UTC(parseInt(p[0],10),parseInt(p[1],10)-1,parseInt(p[2],10)));
+  return isNaN(d.getTime())?null:d;
+}
+function fmtDate(d){
+  try{return d.toLocaleDateString(LANG,{timeZone:'UTC',weekday:'long',year:'numeric',month:'long',day:'numeric'});}
+  catch(e){return d.toISOString().slice(0,10);}
+}
+function weekday(d){
+  try{return d.toLocaleDateString(LANG,{timeZone:'UTC',weekday:'long'});}
+  catch(e){return '';}
+}
+function ymdDiff(a,b){
+  var y=b.getUTCFullYear()-a.getUTCFullYear();
+  var m=b.getUTCMonth()-a.getUTCMonth();
+  var d=b.getUTCDate()-a.getUTCDate();
+  if(d<0){
+    m--;
+    var prev=new Date(Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),0));
+    d+=prev.getUTCDate();
+  }
+  if(m<0){y--;m+=12;}
+  return {y:y,m:m,d:d};
+}
+var lastText='';
+function calc(){
+  var start=parseDate($('db-start').value);
+  var end=parseDate($('db-end').value);
+  if(!start||!end){status(S.pickBoth,true);return;}
+  var reversed=false;
+  var a=start,b=end;
+  if(b<a){var t=a;a=b;b=t;reversed=true;}
+  var include=$('db-include').checked;
+  var excludeWeekend=$('db-weekend').checked;
+  var total=Math.round((b-a)/86400000)+(include?1:0);
+  var weeks=Math.floor(total/7), remDays=total%7;
+  var working=0, weekendDays=0;
+  var cursor=new Date(a.getTime());
+  var limit=include?total:total;
+  for(var i=0;i<limit;i++){
+    var dow=cursor.getUTCDay();
+    if(dow===0||dow===6)weekendDays++;else working++;
+    cursor.setUTCDate(cursor.getUTCDate()+1);
+  }
+  if(!excludeWeekend)working=total;
+  var ymd=ymdDiff(a,b);
+  if(include){
+    var bInc=new Date(b.getTime()+86400000);
+    ymd=ymdDiff(a,bInc);
+  }
+  $('db-total').textContent=total.toLocaleString(LANG);
+  $('db-weeks').textContent=S.weeksFmt.replace('{w}',weeks).replace('{d}',remDays);
+  $('db-working').textContent=working.toLocaleString(LANG);
+  $('db-ymd').textContent=S.ymdFmt.replace('{y}',ymd.y).replace('{m}',ymd.m).replace('{d}',ymd.d);
+  $('db-weekdays').textContent=S.weekdaysText
+    .replace('{start}',fmtDate(start)).replace('{end}',fmtDate(end));
+  $('db-age').textContent=S.ageText
+    .replace('{y}',ymd.y).replace('{m}',ymd.m).replace('{d}',ymd.d)
+    .replace('{total}',total.toLocaleString(LANG));
+  var extra=S.extraText.replace('{weekend}',weekendDays.toLocaleString(LANG))
+    .replace('{hours}',(total*24).toLocaleString(LANG))
+    .replace('{minutes}',(total*24*60).toLocaleString(LANG));
+  if(reversed)extra+=' '+S.reversedNote;
+  $('db-extra').textContent=extra;
+  $('db-results').style.display='block';
+  lastText=S.copyText.replace('{start}',fmtDate(start)).replace('{end}',fmtDate(end))
+    .replace('{total}',total).replace('{w}',weeks).replace('{d}',remDays)
+    .replace('{working}',working)
+    .replace('{y}',ymd.y).replace('{m}',ymd.m).replace('{dd}',ymd.d);
+  status(S.done);
+}
+$('db-go').addEventListener('click',calc);
+['db-start','db-end','db-include','db-weekend'].forEach(function(id){
+  $(id).addEventListener('change',calc);
+});
+$('db-swap').addEventListener('click',function(){
+  var t=$('db-start').value;
+  $('db-start').value=$('db-end').value;
+  $('db-end').value=t;
+  calc();
+});
+$('db-copy').addEventListener('click',function(){
+  if(!lastText){status(S.pickBoth,true);return;}
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=lastText;document.body.appendChild(ta);
+    ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    ta.remove();status(ok?S.copied:S.copyFail,!ok);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(lastText).then(function(){status(S.copied);},fallback);
+  }else fallback();
+});
+var today=new Date();
+var in30=new Date(today.getTime()+30*86400000);
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+$('db-start').value=iso(today);
+$('db-end').value=iso(in30);
+calc();
+})();
+
+</script>
+</body></html>

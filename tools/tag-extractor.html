@@ -56,26 +56,74 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the tag extractor really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. Extracting and copying tags is free, with no sign-up and no limit on how many times you use it. Paste text, extract, copy, and repeat as often as you need."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my text uploaded anywhere?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "No. The counting happens inside your browser. Your script, description or research notes are never sent to a server, stored or shared, so unpublished video ideas stay private."
           }
         },
         {
           "@type": "Question",
-          "name": "Should I copy a big channel’s tags?",
+          "name": "Can I paste a YouTube link and get that video’s tags?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use them to learn what a successful video targets — then write your own tags for your own video. Copying tags word for word does not copy the channel’s audience."
+            "text": "No. The tool cannot fetch a video page, and YouTube does not show a video’s tag list publicly. Paste text instead: the visible description, the title, or your own script, and the tool extracts the keywords from that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many tags does it extract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to fifteen. The tool counts the useful words in your text, removes common filler words, and returns the fifteen most frequent ones, each once, with a hash sign in front."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are words like “the” and “and” missing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Those are stopwords: small glue words that appear in every text and say nothing about the topic. Removing them leaves the words that actually describe the video, which are the only ones worth turning into tags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it extract phrases, or only single words?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only single words. A tag such as “chicken biryani recipe” is a phrase people search for, so join the strongest extracted words into two- and three-word phrases yourself before using them as video tags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is an important word missing from the results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It may appear only once while fifteen other words repeat more, it may be very short, or it may be written in a script the counter does not read. Repeat the topic naturally in the text, or simply add that tag by hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does the extractor understand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It reads English and other words written with Latin letters and numbers, including hyphens. Words written in Urdu, Arabic, Hindi or Persian script are not counted, so paste an English description or a transliteration for those videos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I copy a big channel’s tags exactly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use research to learn what a successful video is about, then write tags for your own video. Copying word for word does not copy the audience, and tags that describe someone else’s video can mislead viewers and the platform."
           }
         },
         {
@@ -83,7 +131,23 @@
           "name": "Do tags still matter on YouTube?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Less than they used to — the title, description and thumbnail matter more. But good tags still help the platform understand what your video is about."
+            "text": "Less than they once did. The title, description, thumbnail and the video itself matter more, and YouTube says tags mainly help with misspellings. Honest, relevant tags still do no harm and can help the platform place a new video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between tags and hashtags?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tags are hidden labels typed into the upload form to describe the video; viewers do not see them. Hashtags are visible, clickable words in the title or description, written with a hash sign, that group a video with others on the same topic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much text do I need for good results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least a full description or a few paragraphs. With only a title, every word appears once and the ranking means little. The more honest text about the topic you paste, the clearer the real keywords become."
           }
         }
       ]
@@ -103,9 +167,48 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-tag-extractor"/></svg> Tag Extractor</h1><p>Pull the tags out of any YouTube video or block of text. Paste a link or text and copy the tag list.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="tag-extractor"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste a YouTube video URL, or paste a block of text.</li><li>Click “Extract Tags”.</li><li>Review the tag list — duplicates are removed automatically.</li><li>Click “Copy Tags” and use them in your own video.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Should I copy a big channel’s tags?</summary><p>Use them to learn what a successful video targets — then write your own tags for your own video. Copying tags word for word does not copy the channel’s audience.</p></details><details><summary>Do tags still matter on YouTube?</summary><p>Less than they used to — the title, description and thumbnail matter more. But good tags still help the platform understand what your video is about.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Video Tags</h2><p>Tags are small labels that tell YouTube what your video is about. The best tags are the exact words people search for: your main topic, close variations of it, and the name of your niche. A video about biryani might use “biryani recipe”, “chicken biryani” and “easy biryani”. This tool pulls the tags from any video so you can see what others target. Use the list as research, then choose tags that honestly describe your own video — misleading tags hurt more than they help.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./video-seo-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-seo-checker"/></svg></div><h3>Video SEO Checker</h3><p>Check your video title and description against basic SEO rules before you publish.</p></a><a class="tool-card" href="./youtube-title-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-youtube-title-generator"/></svg></div><h3>YouTube Title Generator</h3><p>Get clickable YouTube title ideas from any topic. Click any title to copy it.</p></a><a class="tool-card" href="./hashtag-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hashtag-generator"/></svg></div><h3>Hashtag Generator</h3><p>Generate relevant hashtags for Instagram, YouTube, TikTok and Facebook from any topic. Copy them in one click.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Find the text that describes the video: your own title and description, your script, or the visible description text of a video you are researching.</li><li>Copy that text. A video link on its own is not enough, because the tool reads text you paste; it does not fetch a page or reveal hidden tags.</li><li>Paste the text into the big box. A few full sentences or a complete description give far better results than a title alone.</li><li>Click “Extract Tags” and wait a moment while the words are counted.</li><li>Read the result list: up to fifteen keywords, each shown with a hash sign, ordered with the most repeated useful words first.</li><li>Cross out any word that is repeated by accident, too general, or not honestly about the video.</li><li>Turn the best single words into search phrases yourself, for example by joining “biryani” and “recipe” into the tag “biryani recipe”.</li><li>Click “Copy Tags” to copy the list, then paste it into your notes or your video’s tag box and edit it there.</li><li>Before publishing, read the final tags once as a viewer would: every tag should describe this video, not the video you wish you had made.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the tag extractor really free?</summary><p>Yes. Extracting and copying tags is free, with no sign-up and no limit on how many times you use it. Paste text, extract, copy, and repeat as often as you need.</p></details><details><summary>Is my text uploaded anywhere?</summary><p>No. The counting happens inside your browser. Your script, description or research notes are never sent to a server, stored or shared, so unpublished video ideas stay private.</p></details><details><summary>Can I paste a YouTube link and get that video’s tags?</summary><p>No. The tool cannot fetch a video page, and YouTube does not show a video’s tag list publicly. Paste text instead: the visible description, the title, or your own script, and the tool extracts the keywords from that.</p></details><details><summary>How many tags does it extract?</summary><p>Up to fifteen. The tool counts the useful words in your text, removes common filler words, and returns the fifteen most frequent ones, each once, with a hash sign in front.</p></details><details><summary>Why are words like “the” and “and” missing?</summary><p>Those are stopwords: small glue words that appear in every text and say nothing about the topic. Removing them leaves the words that actually describe the video, which are the only ones worth turning into tags.</p></details><details><summary>Does it extract phrases, or only single words?</summary><p>Only single words. A tag such as “chicken biryani recipe” is a phrase people search for, so join the strongest extracted words into two- and three-word phrases yourself before using them as video tags.</p></details><details><summary>Why is an important word missing from the results?</summary><p>It may appear only once while fifteen other words repeat more, it may be very short, or it may be written in a script the counter does not read. Repeat the topic naturally in the text, or simply add that tag by hand.</p></details><details><summary>Which languages does the extractor understand?</summary><p>It reads English and other words written with Latin letters and numbers, including hyphens. Words written in Urdu, Arabic, Hindi or Persian script are not counted, so paste an English description or a transliteration for those videos.</p></details><details><summary>Should I copy a big channel’s tags exactly?</summary><p>Use research to learn what a successful video is about, then write tags for your own video. Copying word for word does not copy the audience, and tags that describe someone else’s video can mislead viewers and the platform.</p></details><details><summary>Do tags still matter on YouTube?</summary><p>Less than they once did. The title, description, thumbnail and the video itself matter more, and YouTube says tags mainly help with misspellings. Honest, relevant tags still do no harm and can help the platform place a new video.</p></details><details><summary>What is the difference between tags and hashtags?</summary><p>Tags are hidden labels typed into the upload form to describe the video; viewers do not see them. Hashtags are visible, clickable words in the title or description, written with a hash sign, that group a video with others on the same topic.</p></details><details><summary>How much text do I need for good results?</summary><p>At least a full description or a few paragraphs. With only a title, every word appears once and the ranking means little. The more honest text about the topic you paste, the clearer the real keywords become.</p></details></div>
+<div class="tool-guide"><h2>Tag Extractor — Complete Guide</h2>
+<h3>What a tag extractor does</h3>
+<p>Every video description is full of repeated words, and those repeats are a map of what the video is about. A tag extractor reads that text, counts the meaningful words, throws away the filler, and hands you the strongest keywords in order. Instead of guessing which words describe your video, you see the words your own text already insists on.</p>
+<p>This tool returns up to fifteen keywords with a hash sign in front of each, ready to copy. Treat the list as raw material, not a finished answer: you will delete a few, join some into phrases, and add the exact search phrase your viewers type. Five minutes of that editing is what turns a word count into good tags.</p>
+<h3>Tags, hashtags and keywords are three different things</h3>
+<p>Keywords are the words and phrases people type into search, and the words your title and description are built around. Tags are the hidden labels in YouTube’s upload form; viewers never see them, and they exist to give the platform extra context about the video, including common misspellings of its topic.</p>
+<p>Hashtags are public. Written with a hash sign in a title, description or caption, they are clickable and group your video or post with others using the same hashtag. This extractor shows its results with hash signs so they can be pasted as hashtags, but the same words, joined into phrases and without the hash, are what belong in a tag box. Knowing which box you are filling prevents most tagging mistakes.</p>
+<h3>Where to get text worth extracting</h3>
+<p>Your own material is the best source: the finished title, the full description you plan to publish, and the script or spoken outline of the video. Because the words repeat naturally in honest writing, the top of the list will be your real topic, and any surprise word near the top tells you the description is drifting onto another subject.</p>
+<p>For research, paste the visible title and description of a video in your niche that already performs well. You are not seeing its hidden tags, because YouTube does not publish them, but you are seeing the language its audience responded to. Note the topics and phrases, then write your own version for your own video.</p>
+<h3>How the counting works</h3>
+<p>The tool lowercases your text, splits it into words made of letters, numbers and hyphens, and counts how often each word appears. A built-in list of English stopwords — “the”, “and”, “of”, “you”, “with” and their cousins — is removed first, because those words top every count while describing nothing.</p>
+<p>What remains is ranked by frequency, and the top fifteen are shown. That simple method has a simple meaning: a word near the top is a word your text returns to. If the top words do not match the video you think you made, believe the count and fix the description, the title, or your idea of the topic.</p>
+<h3>Reading the results like an editor</h3>
+<p>Read the list from the top and ask three questions of each word. Is it truly about this video? Would a viewer ever search for it? Is it specific enough to mean something? “Recipe” passes the first two and fails the third on its own, while “biryani” passes all three. Keep the words that pass, and mark the general ones for joining into phrases.</p>
+<p>Watch for accidents. A brand name, a place mentioned in passing, or a word from a copied template can rank high without describing the video. Delete those without regret. A short list of honest tags beats fifteen tags padded with words that merely happened to repeat.</p>
+<h3>Turning keywords into tags people search for</h3>
+<p>Viewers rarely search one word. They search “chicken biryani recipe”, “easy biryani at home” or “biryani banane ka tarika”. So the most valuable editing step is joining your extracted words into the two- and three-word phrases a real person would type, starting with the exact phrase that names your topic.</p>
+<p>A practical set mixes levels: one exact phrase for the video itself, a few close variations, the wider topic, and your channel’s niche or series name. Add a common misspelling only if people genuinely mistype your topic. Every tag should be a phrase you would be pleased to be found by, because being found by the wrong search helps nobody.</p>
+<h3>How many tags, and how long</h3>
+<p>YouTube allows a generous amount of tag text, but filling the box is not the goal. A focused set that honestly covers the topic — often somewhere between five and fifteen tags for a normal video — is easier to keep relevant than a long list that wanders into neighbouring subjects. Relevance, not volume, is what the platform can use.</p>
+<p>Put the most important phrase first, not because order is magic, but because it forces you to decide what the video is. If you cannot choose a first tag, the video’s topic is not settled yet, and no extractor can settle it for you. That decision, made clearly, also improves the title and thumbnail.</p>
+<h3>Researching other channels without copying them</h3>
+<p>Studying successful videos in your niche is normal, healthy research. Their titles and descriptions show which topics have an audience, which words viewers use, and which promises earn a click. Extracting keywords from that visible text speeds up the reading and reveals the topic words at a glance.</p>
+<p>The line is honesty. Tags must describe your video, not borrow another video’s identity. Copying a famous channel’s name or an unrelated trending topic into your tags misleads viewers, can breach platform rules on misleading metadata, and brings the wrong audience, who leave quickly. Learn the language of your niche; write your own tags in it.</p>
+<h3>Language limits you should know about</h3>
+<p>The counter reads words written with Latin letters, numbers and hyphens. English works fully, and so does Roman Urdu or Roman Hindi, because those use Latin letters. Text written in Urdu, Arabic, Hindi or Persian script is not counted, and letters such as Turkish ş, ğ or ı can split a word into pieces.</p>
+<p>For a video in one of those languages, paste the English or Roman version of the description, extract the keywords, and then write the final tags in the language your audience actually searches in. Many viewers search in Roman Urdu even for Urdu videos, so a mix of Roman and Urdu-script tags, written by you, often matches real behaviour best.</p>
+<h3>Common mistakes that waste good tags</h3>
+<p>The classic mistakes are stuffing the box with every related word you can think of, tagging trending topics the video does not cover, using only broad one-word tags such as “video” or “viral”, and copying a competitor’s list unchanged. Each one tells the platform something untrue or useless about the video.</p>
+<p>A quieter mistake is repeating the same keyword unnaturally through the description to force it to the top of the count. The extractor will obediently rank it first, and human readers will find the description unreadable. Write for viewers first; the count is a check on your writing, not a target to game.</p>
+<h3>A worked example</h3>
+<p>Imagine a description for a home cooking video that mentions biryani nine times, chicken seven, recipe six, rice five, spices four and easy four, among many smaller words. The extractor returns those words near the top, in that order, after removing the filler. The list already reads like a summary of the video.</p>
+<p>Now edit. Join the words into “chicken biryani recipe”, “easy chicken biryani” and “biryani recipe at home”. Keep “biryani” and your series name, drop any word that only repeated by accident, and add the Roman Urdu phrase your audience uses if that fits your channel. The result is a small, honest tag set that no amount of guessing would have produced as quickly.</p>
+<h3>Privacy, and where tags fit in the whole job</h3>
+<p>Your text never leaves your browser. Scripts for unpublished videos, client descriptions and research notes are counted locally and discarded when you close the page. That makes the tool safe to use at the planning stage, when an idea is still yours alone.</p>
+<p>Finally, keep tags in their place. They are the smallest part of a video’s discoverability, behind the topic itself, the title, the thumbnail, the opening seconds and whether viewers stay. Use the extractor to describe the video accurately, then spend your remaining effort where it counts: making the next video better and its promise clearer.</p>
+<h3>Using extracted tags in titles and descriptions</h3>
+<p>Extracted tags do not belong in the tag box alone. The strongest phrase on your list is usually the phrase your title should carry too, because the title is what viewers read and trust first. Put the exact phrase near the start of the title, make it an honest promise, and leave the rest of the title for the reason this video is worth clicking. Descriptions benefit the same way: the first sentence should name the topic in the words viewers use, and your strong extracted words should each appear naturally at least once, never stuffed into every line. When title, description and tags all agree on the same topic, neither the viewer nor the platform has to guess.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./video-seo-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-seo-checker"/></svg></div><h3>Video SEO Checker</h3><p>Check your video title and description against basic SEO rules before you publish.</p></a><a class="tool-card" href="./youtube-title-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-youtube-title-generator"/></svg></div><h3>YouTube Title Generator</h3><p>Get clickable YouTube title ideas from any topic. Click any title to copy it.</p></a><a class="tool-card" href="./hashtag-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hashtag-generator"/></svg></div><h3>Hashtag Generator</h3><p>Generate relevant hashtags for Instagram, YouTube, TikTok and Facebook from any topic. Copy them in one click.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

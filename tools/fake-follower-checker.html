@@ -56,34 +56,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this fake follower checker really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. You can paste comments and check them as often as you like, with no signup and no limit. The tool runs in your browser, so checking a competitor, a creator you might hire or your own post costs nothing and leaves no account behind."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my data private when I paste comments here?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. The comments you paste are analysed locally in your browser and are never uploaded to a server. Nothing is stored after you close the tab, so you can safely examine comments from your own posts or from a client account you manage."
           }
         },
         {
           "@type": "Question",
-          "name": "Can this tool see a private account?",
+          "name": "Can this tool open or inspect a private account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It only checks the text you paste — it cannot open any account or see private profiles."
+            "text": "No. It cannot log in anywhere, open any profile or see private accounts. It only reads the comment text you paste into the box. That is deliberate: the check works on evidence you can already see publicly, without asking for passwords or access."
           }
         },
         {
           "@type": "Question",
-          "name": "Is this a guarantee?",
+          "name": "Does a bad result prove an account is fake?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It flags warning signs — empty bios, generic comments, odd follower patterns. A real account can look odd, and a fake one can look real. Treat the result as a hint, not a verdict."
+            "text": "No, and you should not treat it as proof. The tool flags warning signs in comment wording — repetition, links and spam phrases. A real account can attract spam comments from strangers, and a fake audience can be trained to look real. Use the result as a first filter, then inspect accounts yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What exactly does the checker look for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It looks for repeated identical comments, comments containing links, known spam phrases such as follow back or free followers, very generic one-word praise, and comments stuffed with four or more emojis. Each flagged line is listed with its reason so you can judge the evidence instead of trusting a bare score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the percentage in the result mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the share of your pasted comments that carried the strongest spam signals: repeats, links or spam phrases. Under 10% looks mostly genuine, 10% to 30% is mixed, and above 30% is likely spam-heavy. Generic and emoji-heavy comments are flagged in the list as extra warnings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I paste usernames or profile bios instead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — paste comments, one per line. The checks are designed for comment wording, so usernames or bios will not produce a meaningful result. If you want to judge usernames and bios, do that by eye: random letters and numbers, no photo and no posts are classic warning signs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many comments should I check for a fair result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least 20, and more is better. With only five comments, one repeated line swings the percentage wildly. Copy comments from two or three different posts if you can, because a single post may attract a spam wave that says nothing about the account's real audience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work for comments in other languages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partly. Repeated comments, links and emoji spam are detected in any language, because those checks do not depend on wording. The spam-phrase and generic-comment lists are in English, so Urdu, Arabic, Hindi, Turkish or Persian spam phrases may pass unflagged. Read the flagged list and apply your own judgement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My real fans write short comments. Will they be flagged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some may be listed as very generic, because real people also write nice or wow. That is why generic comments are warnings in the list rather than the core of the score. Judge the overall pattern: a healthy account mixes short praise with real sentences, questions and replies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do after a spam-heavy result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Slow down before paying, collaborating or following back. Open several commenting accounts and look for empty profiles, no posts, stolen-looking photos and following counts in the thousands. Check whether likes and comments match the follower count. If the evidence agrees, walk away or ask the creator to explain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do fake followers harm an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They never buy, watch or genuinely respond, so they dilute every post's engagement rate and teach the platform that followers ignore the content. Brands check engagement before paying, and accounts caught with padded audiences lose deals and trust. Real, smaller audiences are worth more than large fake ones."
           }
         }
       ]
@@ -103,9 +167,49 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-fake-follower-checker"/></svg> Fake Follower Checker</h1><p>Spot fake followers and comment spam: paste a username or comment and check the warning signs.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="fake-follower-checker"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste a username, profile bio or a suspicious comment.</li><li>Click “Check”.</li><li>Read the warning signs found in the text.</li><li>Use the result to decide before you follow, hire or buy.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Can this tool see a private account?</summary><p>No. It only checks the text you paste — it cannot open any account or see private profiles.</p></details><details><summary>Is this a guarantee?</summary><p>No. It flags warning signs — empty bios, generic comments, odd follower patterns. A real account can look odd, and a fake one can look real. Treat the result as a hint, not a verdict.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Fake Followers</h2><p>Fake followers are easy to buy and hard to spot at a glance — but they leave signs. A profile with 50,000 followers and 3 likes per post is not popular, it is padded. Comments like “nice pic” on every post, empty bios, and usernames that are random letters and numbers are all warnings. For creators, fake followers hurt twice: brands check engagement before paying, and the platform shows your posts to fewer real people when most followers never interact. Use this checker before you collaborate with anyone or pay for promotion.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./engagement-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-engagement-calculator"/></svg></div><h3>Engagement Rate Calculator</h3><p>Calculate the engagement rate of any post, Reel or video from likes, comments, shares and views.</p></a><a class="tool-card" href="./link-safety-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-link-safety-checker"/></svg></div><h3>Link Safety Checker</h3><p>Check a link before you click it. Flags shorteners, lookalike domains and suspicious patterns.</p></a><a class="tool-card" href="./bio-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bio-generator"/></svg></div><h3>Bio Generator</h3><p>Write a short, sharp bio for Instagram, TikTok or YouTube from a few words about you.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Open the post or profile whose comments you want to examine and copy a sample of its comments.</li><li>Paste the comments into the box, one comment on each line, without usernames or timestamps.</li><li>Use a fair sample — at least 20 comments if you can — rather than only the newest or strangest ones.</li><li>Click Check Comments and wait a moment while the tool scans every line you pasted.</li><li>Read the verdict and the percentage of comments that carried spam signals.</li><li>Check the counts: how many comments were repeated, how many contained links and how many used spam phrases.</li><li>Read the flagged comments list to see exactly which lines were marked and why.</li><li>Visit a few of the flagged accounts yourself and look for profile photos, real posts and normal following counts.</li><li>Decide using both pieces of evidence together before you follow, hire, collaborate with or pay the account.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this fake follower checker really free?</summary><p>Yes. You can paste comments and check them as often as you like, with no signup and no limit. The tool runs in your browser, so checking a competitor, a creator you might hire or your own post costs nothing and leaves no account behind.</p></details><details><summary>Is my data private when I paste comments here?</summary><p>Yes. The comments you paste are analysed locally in your browser and are never uploaded to a server. Nothing is stored after you close the tab, so you can safely examine comments from your own posts or from a client account you manage.</p></details><details><summary>Can this tool open or inspect a private account?</summary><p>No. It cannot log in anywhere, open any profile or see private accounts. It only reads the comment text you paste into the box. That is deliberate: the check works on evidence you can already see publicly, without asking for passwords or access.</p></details><details><summary>Does a bad result prove an account is fake?</summary><p>No, and you should not treat it as proof. The tool flags warning signs in comment wording — repetition, links and spam phrases. A real account can attract spam comments from strangers, and a fake audience can be trained to look real. Use the result as a first filter, then inspect accounts yourself.</p></details><details><summary>What exactly does the checker look for?</summary><p>It looks for repeated identical comments, comments containing links, known spam phrases such as follow back or free followers, very generic one-word praise, and comments stuffed with four or more emojis. Each flagged line is listed with its reason so you can judge the evidence instead of trusting a bare score.</p></details><details><summary>What does the percentage in the result mean?</summary><p>It is the share of your pasted comments that carried the strongest spam signals: repeats, links or spam phrases. Under 10% looks mostly genuine, 10% to 30% is mixed, and above 30% is likely spam-heavy. Generic and emoji-heavy comments are flagged in the list as extra warnings.</p></details><details><summary>Should I paste usernames or profile bios instead?</summary><p>No — paste comments, one per line. The checks are designed for comment wording, so usernames or bios will not produce a meaningful result. If you want to judge usernames and bios, do that by eye: random letters and numbers, no photo and no posts are classic warning signs.</p></details><details><summary>How many comments should I check for a fair result?</summary><p>At least 20, and more is better. With only five comments, one repeated line swings the percentage wildly. Copy comments from two or three different posts if you can, because a single post may attract a spam wave that says nothing about the account's real audience.</p></details><details><summary>Does it work for comments in other languages?</summary><p>Partly. Repeated comments, links and emoji spam are detected in any language, because those checks do not depend on wording. The spam-phrase and generic-comment lists are in English, so Urdu, Arabic, Hindi, Turkish or Persian spam phrases may pass unflagged. Read the flagged list and apply your own judgement.</p></details><details><summary>My real fans write short comments. Will they be flagged?</summary><p>Some may be listed as very generic, because real people also write nice or wow. That is why generic comments are warnings in the list rather than the core of the score. Judge the overall pattern: a healthy account mixes short praise with real sentences, questions and replies.</p></details><details><summary>What should I do after a spam-heavy result?</summary><p>Slow down before paying, collaborating or following back. Open several commenting accounts and look for empty profiles, no posts, stolen-looking photos and following counts in the thousands. Check whether likes and comments match the follower count. If the evidence agrees, walk away or ask the creator to explain.</p></details><details><summary>Why do fake followers harm an account?</summary><p>They never buy, watch or genuinely respond, so they dilute every post's engagement rate and teach the platform that followers ignore the content. Brands check engagement before paying, and accounts caught with padded audiences lose deals and trust. Real, smaller audiences are worth more than large fake ones.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Fake Follower Checker — Complete Guide</h2>
+<h3>What are fake followers?</h3>
+<p>Fake followers are accounts that exist to inflate a number rather than to watch, read or buy anything. Some are bots — automated profiles created in bulk. Others are real people paid tiny amounts to follow strangers, or accounts that follow thousands hoping for follow-backs. In every case, the follow is not interest; it is decoration.</p>
+<p>You can often feel the difference before you can prove it. A profile claims 80,000 followers, yet each post earns a handful of likes and comments like nice pic from accounts with no photo. The audience size and the audience behaviour do not match, and that mismatch is the heart of every fake-follower check.</p>
+<h3>Why people buy followers and comments</h3>
+<p>The temptation is easy to understand. A large follower count looks like success, and some brands, clients and new creators still judge by size alone. Sellers promise thousands of followers overnight for a small fee, and a struggling account may hope that looking popular will attract real popularity.</p>
+<p>Comment packages are sold for the same reason: an empty comment section looks lonely, so buyers order praise. The problem is that purchased praise has a recognisable accent — the same short phrases, repeated under unrelated posts, from accounts that never say anything specific. That accent is exactly what this checker listens for.</p>
+<h3>How this checker works</h3>
+<p>The tool reads the comments you paste, one per line, and tests each line against several warning patterns. It remembers lines it has already seen, searches for links, compares wording against a list of known spam phrases, and notices very generic praise and heavy emoji use. Nothing is sent anywhere; the scan happens in your browser.</p>
+<p>The result has three parts: a verdict, a percentage based on the strongest signals, and a list of flagged comments with reasons. Read all three together. The percentage gives the overall shape, while the flagged list shows the actual evidence, so you can decide whether the warnings look like a bot farm or like enthusiastic real fans.</p>
+<h3>Repeated comments and links</h3>
+<p>Repetition is one of the clearest bot fingerprints. When the identical sentence appears again and again under a post — or under many posts — it usually came from a script or a paid comment package, not from different humans who coincidentally chose the same words. The checker counts every repeat after the first occurrence.</p>
+<p>Links in comments are another strong signal. Genuine fans rarely paste web addresses under someone else's post, while spammers do it constantly to drag readers toward scams, shops and follower-selling pages. A comment section full of links is rarely a community; it is usually a noticeboard that strangers are abusing.</p>
+<h3>Spam phrases that give the game away</h3>
+<p>Certain phrases exist almost only in spam: follow me, follow back, check my profile, free followers, buy followers, earn money, double your crypto, DM me and WhatsApp me. Real admirers talk about the post; spammers talk about themselves. The checker keeps a list of these phrases and flags any comment containing one.</p>
+<p>Context still matters. A creator might honestly write follow me for part two under their own video, and a friend might joke about crypto. One flagged phrase proves little. A pattern — many accounts, many posts, the same self-promoting lines — is what should change your decision about trusting or paying an account.</p>
+<h3>Generic praise and emoji spam</h3>
+<p>Comments such as nice, great, awesome, wow and love it are flagged as very generic when they stand alone. On their own they are harmless — real fans write them every day — but a comment section where almost nobody says anything specific suggests the audience is not really watching the content at all.</p>
+<p>Emoji spam works the same way. A row of four or more emojis with no words is cheap for a bot to produce and says nothing about the post. The checker lists these comments as warnings, while the headline percentage is driven by repeats, links and spam phrases, so friendly short comments alone will not condemn an account.</p>
+<h3>Reading the score and verdict</h3>
+<p>The percentage is the share of pasted comments carrying the strongest signals: repeated lines, links or spam phrases. Below 10%, the sample looks mostly genuine. Between 10% and 30%, it is mixed and deserves a closer manual look. Above 30%, the comment section is likely spam-heavy and you should be careful.</p>
+<p>Always read the counts beside the percentage. Twenty comments with six repeats tell a different story from twenty comments with six links, even though both score 30%. Repeats suggest a comment package bought by the account owner; links often suggest outside spammers exploiting a popular post. The remedy — and the blame — are different.</p>
+<h3>Worked example: checking twenty comments</h3>
+<p>Suppose you paste 20 comments from a creator who wants a brand deal. Four lines are the identical phrase great post dear, three contain links, and two say follow back please. The strong signals total nine flagged comments, so the score is 45% and the verdict is likely spam-heavy — review these accounts.</p>
+<p>Now imagine the opposite sample: 20 comments, one repeat, no links and no spam phrases. The score is 5%, mostly genuine, even if a few fans wrote only wow or nice. The lesson is that the tool rewards specific, varied conversation and punishes copy-paste noise, which is exactly the difference between an audience and a decoration.</p>
+<h3>Checking the accounts behind the comments</h3>
+<p>After the text check, spend two minutes on the accounts themselves. Open a few commenters and look for a real profile photo, original posts spread over time, and a following count that looks human. Accounts following 7,000 people with 12 followers, no posts and a random-letter username are rarely genuine fans.</p>
+<p>Also compare the account's own numbers. Followers, likes and comments should roughly agree: a million followers with 200 likes per post is a padded audience until proven otherwise. Our engagement rate calculator can turn that suspicion into a percentage you can compare with similar accounts before you commit money or trust.</p>
+<h3>How fake audiences damage reach and income</h3>
+<p>Platforms decide how widely to show a post partly by how followers respond. If most followers are fake and never respond, the platform learns that the content bores its audience and shows it to fewer real people. Buying followers can therefore shrink genuine reach — the opposite of what the buyer wanted.</p>
+<p>Income suffers too. Brands and agencies now check engagement before paying, and a padded account either earns less or is dropped when discovered. Platforms also periodically delete bot accounts, so purchased numbers can vanish overnight. Every route leads back to the same conclusion: a smaller real audience is an asset, a large fake one is a liability.</p>
+<h3>If your own account has fake followers</h3>
+<p>Do not panic, and do not buy more to hide the problem. Stop any service that was adding them, remove obvious bot followers if the platform allows it, and report spam comments instead of replying to them. Your follower count may dip, but your engagement rate and credibility will start recovering immediately.</p>
+<p>Then rebuild with content real people answer: questions, useful tips, honest stories and consistent posting. Reply to genuine comments so real followers feel seen. It is slower than buying numbers, but the audience you earn can actually watch, share and buy — which was the point of having followers in the first place.</p>
+<h3>Common mistakes when judging an account</h3>
+<p>The first mistake is judging by follower count alone, which is the very number fakers inflate. The second is checking too few comments, or only the comments under one viral post that attracted passing spammers. The third is accusing an account publicly on the strength of one tool result without looking at the profiles yourself.</p>
+<p>A subtler mistake is assuming a clean result guarantees honesty. Well-made fake audiences can write varied comments, and some bought followers never comment at all, so they leave no text to check. Combine this checker with engagement maths and your own eyes; three weak signals agreeing are stronger than any single score.</p>
+<h3>Privacy, and a short history of bots</h3>
+<p>Your pasted comments never leave your device. The analysis runs locally in your browser, nothing is uploaded or stored, and closing the tab erases the sample. You can therefore check a client's comment section, a competitor's post or your own viral video without handing the text to any third party.</p>
+<p>Fake audiences are as old as social media itself. As soon as follower counts became a public score, a market appeared to sell that score, and each platform crackdown pushed sellers toward better disguises. That arms race is why no single check is final — and why reading the actual words people leave remains such a reliable place to start.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./engagement-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-engagement-calculator"/></svg></div><h3>Engagement Rate Calculator</h3><p>Calculate the engagement rate of any post, Reel or video from likes, comments, shares and views.</p></a><a class="tool-card" href="./link-safety-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-link-safety-checker"/></svg></div><h3>Link Safety Checker</h3><p>Check a link before you click it. Flags shorteners, lookalike domains and suspicious patterns.</p></a><a class="tool-card" href="./bio-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bio-generator"/></svg></div><h3>Bio Generator</h3><p>Write a short, sharp bio for Instagram, TikTok or YouTube from a few words about you.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

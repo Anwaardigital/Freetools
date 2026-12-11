@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Average Color Finder — Get Average &amp; Dominant Colors From Any Image | Free Privacy Tools</title>
+<meta name="description" content="Upload or drop any image to find its average color and dominant colors with HEX, RGB and HSL codes. Click to copy, download the palette — free, private, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Average Color Finder — Get Average &amp; Dominant Colors From Any Image | Free Privacy Tools">
+<meta property="og:description" content="Upload or drop any image to find its average color and dominant colors with HEX, RGB and HSL codes. Click to copy, download the palette — free, private, in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/average-color-finder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/average-color-finder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/average-color-finder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Average Color Finder",
+      "url": "https://freetools.anwaardigital.com/tools/average-color-finder.html",
+      "description": "Upload or drop any image to find its average color and dominant colors with HEX, RGB and HSL codes. Click to copy, download the palette — free, private, in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the average color finder free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Extracting colors, copying codes and downloading palettes are all free, with no sign-up and no limit on how many images you process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my image uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The image is drawn onto a canvas inside your browser and the pixels are read locally. Nothing is sent to a server, which makes it safe for private photos and client work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average color of an image?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the mean of every pixel: add up all the red values, all the green values and all the blue values, then divide by the number of pixels. The result is the single color the image would become if you blurred it completely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are dominant colors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dominant colors are the color families that cover the largest share of the image. The tool groups similar pixels together and lists the eight biggest groups, each shown as its own average with a percentage of the image it covers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the average look grey or muddy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because opposite colors cancel out. A photo with blue sky and orange sunset averages toward grey-brown, even though neither color is grey. That is exactly when the dominant colors are more useful than the single average."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which image formats work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anything your browser can display: PNG, JPG, WebP, GIF, BMP and AVIF in most browsers. The first frame of an animated GIF is used. Very large images are sampled down for speed, which barely changes the result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are transparent pixels handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pixels that are almost fully transparent are ignored, so a logo with a transparent background gives the average of the logo itself, not a mix with invisible black or white. Semi-transparent pixels count at their stored color."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do HEX, RGB and HSL mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are three ways to write the same color. HEX (#2563EB) is the web standard, RGB lists red, green and blue amounts from 0 to 255, and HSL describes hue, saturation and lightness, which is easier to adjust by hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I paste an image instead of uploading?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Copy an image anywhere — a screenshot, a browser picture — then press Ctrl+V on this page. The pasted image is processed exactly like a dropped or chosen file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I use the average color for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Designers use it for loading placeholders, matching backgrounds behind images, theme colors for cards and headers, and picking text colors that sit comfortably on a photo. It is also a quick way to describe an image's overall tone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why sample down large images?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 6000×4000 photo has 24 million pixels; reading all of them is slow and changes the average by almost nothing. The tool scales the longest side to 300 pixels before sampling, keeping results accurate and instant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I download the palette?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The TXT file lists the average and dominant colors with HEX, RGB and HSL codes. The PNG is a visual strip with each color, its HEX code and its share — handy for sharing with a client or team."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Image Tools / Average Color Finder</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-color-picker"/></svg> Average Color Finder</h1><p>Drop any image and instantly find its average color and its dominant colors, with HEX, RGB and HSL codes for each. Click any swatch to copy it, or download the whole palette. Free and private — the image never leaves your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="average-color-finder">
+<div class="t-drop" id="av-drop" role="button" tabindex="0"><strong>Drop an image here, or click to choose</strong><br>PNG, JPG, WebP, GIF — or paste an image with Ctrl+V. Nothing is uploaded.<input type="file" id="av-file" accept="image/*" style="display:none"></div>
+<p class="t-status" id="av-status" aria-live="polite"></p>
+<div id="av-results" style="display:none">
+<img id="av-preview" alt="" style="max-width:100%;max-height:320px;border-radius:12px;border:1px solid var(--border)">
+<p class="mc-counts" id="av-info"></p>
+<h3 style="margin-top:20px">Average color</h3>
+<div class="t-big" id="av-big" title="Click any color to copy its HEX code." style="cursor:pointer"></div>
+<table class="t-table"><tbody id="av-avg-table"></tbody></table>
+<h3 style="margin-top:20px">Dominant colors</h3>
+<p class="mc-counts">Click any color to copy its HEX code.</p>
+<div class="t-swatches" id="av-swatches"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="av-txt">Download palette (TXT)</button><button class="btn secondary" type="button" id="av-png">Download palette (PNG)</button><button class="btn secondary" type="button" id="av-clear">Clear</button></div>
+</div>
+<canvas id="av-canvas" style="display:none"></canvas>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Drag an image onto the dashed box, click the box to choose a file, or press <strong>Ctrl+V</strong> to paste an image from your clipboard.</li><li>The tool samples the image on a canvas in your browser. Your image is <strong>never uploaded</strong> anywhere.</li><li>Read the <strong>average color</strong> first: one big swatch with its HEX, RGB and HSL codes in the table below it.</li><li>Then look at the <strong>dominant colors</strong>: the eight color families that cover most of the image, each with its share percentage.</li><li>Click any swatch — average or dominant — to copy its <strong>HEX code</strong> to your clipboard.</li><li>Use the average color as a background, a placeholder while the image loads, or a theme color that matches the picture.</li><li>Use the dominant colors to build a palette for a design, a presentation, or a website section around the image.</li><li>Press <strong>Download palette (TXT)</strong> to save every code as a text file for your notes or code.</li><li>Press <strong>Download palette (PNG)</strong> to save a visual palette strip you can share or drop into a design.</li><li>Press <strong>Clear</strong> and drop another image to repeat. Transparent pixels are ignored, so logos on transparency work correctly.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the average color finder free?</summary><p>Yes. Extracting colors, copying codes and downloading palettes are all free, with no sign-up and no limit on how many images you process.</p></details><details><summary>Is my image uploaded anywhere?</summary><p>No. The image is drawn onto a canvas inside your browser and the pixels are read locally. Nothing is sent to a server, which makes it safe for private photos and client work.</p></details><details><summary>What is the average color of an image?</summary><p>It is the mean of every pixel: add up all the red values, all the green values and all the blue values, then divide by the number of pixels. The result is the single color the image would become if you blurred it completely.</p></details><details><summary>What are dominant colors?</summary><p>Dominant colors are the color families that cover the largest share of the image. The tool groups similar pixels together and lists the eight biggest groups, each shown as its own average with a percentage of the image it covers.</p></details><details><summary>Why does the average look grey or muddy?</summary><p>Because opposite colors cancel out. A photo with blue sky and orange sunset averages toward grey-brown, even though neither color is grey. That is exactly when the dominant colors are more useful than the single average.</p></details><details><summary>Which image formats work?</summary><p>Anything your browser can display: PNG, JPG, WebP, GIF, BMP and AVIF in most browsers. The first frame of an animated GIF is used. Very large images are sampled down for speed, which barely changes the result.</p></details><details><summary>How are transparent pixels handled?</summary><p>Pixels that are almost fully transparent are ignored, so a logo with a transparent background gives the average of the logo itself, not a mix with invisible black or white. Semi-transparent pixels count at their stored color.</p></details><details><summary>What do HEX, RGB and HSL mean?</summary><p>They are three ways to write the same color. HEX (#2563EB) is the web standard, RGB lists red, green and blue amounts from 0 to 255, and HSL describes hue, saturation and lightness, which is easier to adjust by hand.</p></details><details><summary>Can I paste an image instead of uploading?</summary><p>Yes. Copy an image anywhere — a screenshot, a browser picture — then press Ctrl+V on this page. The pasted image is processed exactly like a dropped or chosen file.</p></details><details><summary>What can I use the average color for?</summary><p>Designers use it for loading placeholders, matching backgrounds behind images, theme colors for cards and headers, and picking text colors that sit comfortably on a photo. It is also a quick way to describe an image&#x27;s overall tone.</p></details><details><summary>Why sample down large images?</summary><p>A 6000×4000 photo has 24 million pixels; reading all of them is slow and changes the average by almost nothing. The tool scales the longest side to 300 pixels before sampling, keeping results accurate and instant.</p></details><details><summary>Can I download the palette?</summary><p>Yes. The TXT file lists the average and dominant colors with HEX, RGB and HSL codes. The PNG is a visual strip with each color, its HEX code and its share — handy for sharing with a client or team.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Average Color Finder — Complete Guide</h2>
+<h3>What is an average color finder?</h3>
+<p>An average color finder reduces a whole image to the colors that define it. The headline number is the average: every pixel's red, green and blue values added together and divided by the pixel count. Alongside it, the dominant colors show the handful of color families that actually cover the picture, which is usually what a designer really wants.</p>
+<p>You give it a photo, a logo, a screenshot or artwork; it gives back codes you can paste into CSS, a design tool or a document. Everything happens on a canvas in your browser, so the image itself never travels anywhere.</p>
+<h3>How the average is calculated</h3>
+<p>The image is drawn onto a hidden canvas, scaled so its longest side is 300 pixels. Then every pixel is read: transparent pixels are skipped, and the red, green and blue channels are summed separately. Dividing each sum by the number of counted pixels gives the average color, rounded to whole numbers for the HEX and RGB codes.</p>
+<p>Scaling first is a deliberate trade: a 24-megapixel photo and its 300-pixel version have averages that differ by a fraction of one step in 255, but the small version is read in milliseconds. You get the same answer, instantly, even on a phone.</p>
+<h3>How dominant colors are found</h3>
+<p>A single average hides the story of a colorful image, so the tool also groups pixels into color families. Each channel is reduced to its top three bits, giving 512 possible buckets; pixels that fall in the same bucket are close cousins. The buckets are counted, the eight largest win, and each is shown as the true average of its own pixels with its share of the image.</p>
+<p>This is called quantization, and it is the same basic idea behind GIF palettes and image compression. Eight colors is a practical palette size: enough to capture sky, skin, shadow and accent, few enough to use in a design without drowning in options.</p>
+<h3>Average vs dominant: which should you use?</h3>
+<p>Use the average when you need one color that represents the whole image: a placeholder background while a photo loads, a soft backdrop behind a product shot, or a theme tint for a card. It is the image blurred to a single tone, so it always harmonizes.</p>
+<p>Use the dominant colors when you need a palette: brand colors from a logo, a color scheme for a presentation built around a photo, or chart colors that match an illustration. The share percentages tell you which colors lead and which are accents.</p>
+<h3>Reading HEX, RGB and HSL</h3>
+<p>HEX writes a color as three pairs of hexadecimal digits — #2563EB is red 0x25, green 0x63, blue 0xEB. It is the format CSS, design tools and brand guidelines expect, which is why clicking a swatch copies the HEX code.</p>
+<p>RGB spells the same amounts in decimal, 0 to 255 per channel. HSL re-describes the color as hue (the angle on the color wheel), saturation (how vivid) and lightness (how bright). HSL is the easiest to tweak: keep the hue, raise the lightness for a tint, lower it for a shade.</p>
+<h3>Using average colors in web design</h3>
+<p>A classic trick is the "blur-up" placeholder: set the image container's background to the average color, and the layout looks intentional while the photo loads instead of flashing white. News sites and galleries use exactly this to make pages feel faster.</p>
+<p>Average colors also make safe section backgrounds. Put a photo on a band tinted with its own average, lightened in HSL, and the composition looks designed rather than dropped in. For text over images, check contrast against the dominant dark or light color, not just the average.</p>
+<h3>Building a palette from a photo</h3>
+<p>Start with the two or three dominant colors with the biggest shares — those are your base. Then look for a small-share color that pops; that is often the accent the photographer or illustrator intended, and it makes buttons and highlights feel connected to the image.</p>
+<p>Download the PNG palette and keep it beside your design file. If the palette feels muddy, remember the shares: a color covering 2% of a photo can still lead a design, it just needs promotion. Palette building is curation, not democracy.</p>
+<h3>Why averages go grey</h3>
+<p>Complementary colors neutralize each other. Blue sky plus orange skin plus green grass averages to a greyish tone that appears nowhere in the photo. This is mathematics, not a bug: the mean of a rainbow is grey.</p>
+<p>When the average looks dull, trust the dominant list instead. And when you truly need one representative color from a vivid image, pick the largest dominant color — it is a real color from the picture, with the biggest vote behind it.</p>
+<h3>Transparent images and logos</h3>
+<p>Logos usually arrive as PNGs with transparent backgrounds. If transparent pixels counted as black, every logo average would be dragged toward black. This tool skips pixels with almost no opacity, so you get the average of the artwork itself.</p>
+<p>One caution: semi-transparent pixels are counted at their stored color, because that is the color data the file carries. For a soft shadow or a watermark that is normally what you want. If a result surprises you, flatten the image on white or black first and compare.</p>
+<h3>Worked example</h3>
+<p>Take a beach photo: pale sand, turquoise sea, blue sky, a red umbrella. The average comes out a soft blue-grey — pleasant, and perfect as a loading placeholder. The dominant colors tell the real story: sky blue at 34%, sand at 27%, sea green at 22%, deep shadow at 9%, and the umbrella red at just 2%.</p>
+<p>A designer building a page around this photo would take the sky blue for headers, the sand for section backgrounds, and promote that 2% red to buttons and links. One upload produced the whole scheme, with codes ready to paste.</p>
+<h3>Common mistakes to avoid</h3>
+<ul>
+<li><strong>Using the average as a palette:</strong> one muddy tone is a backdrop, not a scheme — use the dominant colors.</li>
+<li><strong>Ignoring the shares:</strong> a dominant color at 40% and one at 3% play different roles; design accordingly.</li>
+<li><strong>Forgetting contrast:</strong> text over the average color still needs a contrast check before you ship it.</li>
+<li><strong>Sampling a thumbnail with a border:</strong> white frames and letterbox bars are pixels too, and they vote.</li>
+<li><strong>Expecting print accuracy:</strong> screen RGB averages do not convert to exact CMYK print colors.</li>
+<li><strong>Uploading private images to random sites:</strong> this tool works locally, so you never have to.</li>
+</ul>
+<h3>Privacy</h3>
+<p>Your image is processed on a canvas in your own browser tab. It is not uploaded, stored, or sent anywhere — close the page and it is gone. That makes the tool safe for unreleased product photos, client logos, family pictures and screenshots that contain private information.</p>
+<p>The palette downloads are generated locally too, as a text file or a PNG drawn in the browser. Nothing about your image — not even its average color — leaves your device unless you choose to share the palette yourself.</p>
+<h3>A practical workflow for designers</h3>
+<p>When a client sends a photo and asks for a matching design, drop the image here first. Note the average for backgrounds, the top two dominant colors for structure, and the small-share accent for buttons. Download the PNG palette and pin it in the project folder so every later decision can be checked against the source image.</p>
+<p>Repeat the process for each key image in a set — a product range, a gallery, a campaign — and compare palettes side by side. Images that belong together share dominant families; an outlier palette usually means an image that will clash, spotted before it reaches the layout.</p>
+<p>Codes are exact but hard to discuss. When you share a palette, pair each HEX code with a plain name — "sky blue, #4A90D9" — so clients and teammates can talk about colors without reading digits aloud. The dominant shares help too: "the sand color that covers a quarter of the photo" identifies a swatch faster than any code.</p>
+<p>Keep the TXT palette with the project files. Months later, when someone asks why the website uses that particular blue, the palette file answers with evidence: it came from the photograph itself, measured rather than guessed.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Color Picker</h3><p>Pick colors visually and get instant HEX + RGB values to copy. Useful for designers and developers matching brand colors. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX to RGB Converter</h3><p>Convert HEX colors to RGB and back instantly. Useful for developers moving between design tools and code. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in…</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"notImage": "That file is not an image. Please choose a PNG, JPG, WebP or GIF.", "readFail": "The browser could not read this image's pixels. Try a different file.", "noPixels": "This image appears to be fully transparent, so there is no color to average.", "loadFail": "Could not load that image. It may be damaged or in an unsupported format.", "info": "{name} — {w}×{h}px, {n} pixels sampled.", "copied": "Copied {c} to the clipboard.", "copyFail": "Copy failed — select the code and copy it manually.", "done": "Colors extracted. Click any swatch to copy its HEX code.", "txtHead": "Color palette", "avgLabel": "Average", "domLabel": "Dominant", "txtDone": "color-palette.txt downloaded.", "pngDone": "color-palette.png downloaded.", "cleared": "Image cleared."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('av-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hex(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+var palette=[], avgColor=null, imgName='';
+function process(file){
+  if(!file)return;
+  if(file.type.indexOf('image/')!==0){status(S.notImage,true);return;}
+  imgName=file.name||'image';
+  var url=URL.createObjectURL(file), img=new Image();
+  img.onload=function(){
+    var maxSide=300, scale=Math.min(1,maxSide/Math.max(img.naturalWidth,img.naturalHeight));
+    var w=Math.max(1,Math.round(img.naturalWidth*scale)), h=Math.max(1,Math.round(img.naturalHeight*scale));
+    var cv=$('av-canvas');cv.width=w;cv.height=h;
+    var ctx=cv.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(img,0,0,w,h);
+    var data;
+    try{data=ctx.getImageData(0,0,w,h).data;}catch(e){status(S.readFail,true);URL.revokeObjectURL(url);return;}
+    var sr=0,sg=0,sb=0,n=0,buckets={};
+    for(var i=0;i<data.length;i+=4){
+      var r=data[i],g=data[i+1],b=data[i+2],a=data[i+3];
+      if(a<16)continue;
+      sr+=r;sg+=g;sb+=b;n++;
+      var key=(r>>5)+','+(g>>5)+','+(b>>5);
+      if(!buckets[key])buckets[key]={c:0,r:0,g:0,b:0};
+      var bk=buckets[key];bk.c++;bk.r+=r;bk.g+=g;bk.b+=b;
+    }
+    if(!n){status(S.noPixels,true);URL.revokeObjectURL(url);return;}
+    avgColor=[sr/n,sg/n,sb/n];
+    var dom=Object.keys(buckets).map(function(k){var bk=buckets[k];return{r:bk.r/bk.c,g:bk.g/bk.c,b:bk.b/bk.c,share:bk.c/n*100};})
+      .sort(function(a,b){return b.share-a.share;}).slice(0,8);
+    palette=[{r:avgColor[0],g:avgColor[1],b:avgColor[2],share:100,avg:true}].concat(dom);
+    $('av-preview').src=url;
+    $('av-info').textContent=S.info.replace('{name}',imgName).replace('{w}',img.naturalWidth).replace('{h}',img.naturalHeight).replace('{n}',n.toLocaleString());
+    var ah=hex(avgColor[0],avgColor[1],avgColor[2]);
+    $('av-big').style.background=ah;
+    $('av-big').onclick=function(){copy(ah);};
+    $('av-avg-table').innerHTML=
+      '<tr><th>HEX</th><td class="t-mono">'+ah+'</td></tr>'+
+      '<tr><th>RGB</th><td class="t-mono">rgb('+Math.round(avgColor[0])+', '+Math.round(avgColor[1])+', '+Math.round(avgColor[2])+')</td></tr>'+
+      '<tr><th>HSL</th><td class="t-mono">'+hsl(avgColor[0],avgColor[1],avgColor[2])+'</td></tr>';
+    $('av-swatches').innerHTML=dom.map(function(d){
+      var hx=hex(d.r,d.g,d.b);
+      return '<div class="t-swatch" data-hex="'+hx+'"><div class="chip" style="background:'+hx+'"></div><div class="meta"><strong class="t-mono">'+hx+'</strong><br><span class="t-mono">rgb('+Math.round(d.r)+', '+Math.round(d.g)+', '+Math.round(d.b)+')</span><br><span class="t-mono">'+hsl(d.r,d.g,d.b)+'</span><br>'+d.share.toFixed(1)+'%</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('#av-swatches .t-swatch'),function(el){
+      el.addEventListener('click',function(){copy(el.getAttribute('data-hex'));});
+    });
+    $('av-results').style.display='block';
+    status(S.done);
+  };
+  img.onerror=function(){status(S.loadFail,true);URL.revokeObjectURL(url);};
+  img.src=url;
+}
+var drop=$('av-drop'), fileInput=$('av-file');
+drop.addEventListener('click',function(){fileInput.click();});
+drop.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fileInput.click();}});
+fileInput.addEventListener('change',function(){process(fileInput.files[0]);fileInput.value='';});
+['dragover','dragenter'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(e){if(e.dataTransfer.files.length)process(e.dataTransfer.files[0]);});
+document.addEventListener('paste',function(e){
+  if(!e.clipboardData)return;
+  for(var i=0;i<e.clipboardData.items.length;i++){
+    if(e.clipboardData.items[i].type.indexOf('image/')===0){process(e.clipboardData.items[i].getAsFile());break;}
+  }
+});
+function download(name,blob){
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+$('av-txt').addEventListener('click',function(){
+  if(!palette.length)return;
+  var lines=[S.txtHead+' — '+imgName,''];
+  palette.forEach(function(p,i){
+    lines.push((p.avg?S.avgLabel:S.domLabel+' '+(i))+' '+hex(p.r,p.g,p.b)+'  rgb('+Math.round(p.r)+', '+Math.round(p.g)+', '+Math.round(p.b)+')  '+hsl(p.r,p.g,p.b)+(p.avg?'':'  '+p.share.toFixed(1)+'%'));
+  });
+  download('color-palette.txt',new Blob([lines.join('\n')],{type:'text/plain'}));
+  status(S.txtDone);
+});
+$('av-png').addEventListener('click',function(){
+  if(!palette.length)return;
+  var cols=palette, cw=160, ch=200, cv=document.createElement('canvas');
+  cv.width=cw*cols.length;cv.height=ch;
+  var ctx=cv.getContext('2d');
+  cols.forEach(function(p,i){
+    ctx.fillStyle=hex(p.r,p.g,p.b);ctx.fillRect(i*cw,0,cw,ch-52);
+    ctx.fillStyle='#ffffff';ctx.fillRect(i*cw,ch-52,cw,52);
+    ctx.fillStyle='#111827';ctx.font='bold 17px monospace';ctx.textAlign='center';
+    ctx.fillText(hex(p.r,p.g,p.b),i*cw+cw/2,ch-30);
+    ctx.font='13px monospace';ctx.fillStyle='#4b5563';
+    ctx.fillText(p.avg?S.avgLabel:p.share.toFixed(1)+'%',i*cw+cw/2,ch-10);
+  });
+  cv.toBlob(function(blob){download('color-palette.png',blob);status(S.pngDone);},'image/png');
+});
+$('av-clear').addEventListener('click',function(){
+  palette=[];avgColor=null;$('av-results').style.display='none';$('av-preview').removeAttribute('src');status(S.cleared);
+});
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free UTM Link Builder — Build Campaign Tracking URLs | Free Privacy Tools</title>
+<meta name="description" content="Build UTM tracking links for Facebook, Google Ads, WhatsApp and newsletters: source, medium, campaign, term and content, correctly encoded, with saved presets. Free, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free UTM Link Builder — Build Campaign Tracking URLs | Free Privacy Tools">
+<meta property="og:description" content="Build UTM tracking links for Facebook, Google Ads, WhatsApp and newsletters: source, medium, campaign, term and content, correctly encoded, with saved presets. Free, in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/utm-link-builder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/utm-link-builder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/utm-link-builder.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.ut-out{font-family:monospace;font-size:14px;direction:ltr;text-align:left;word-break:break-all}
+.ut-status{min-height:22px;font-size:14px;margin-top:10px}
+.ut-ok{color:#166534}.ut-bad{color:#b91c1c}
+.ut-saved{display:grid;gap:8px;margin:12px 0}
+.ut-item{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--border);border-radius:10px;padding:10px 12px;background:#f8fafc;font-size:14px}
+body.dark .ut-item{background:#0f172a}
+.ut-presets{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "UTM Link Builder",
+      "url": "https://freetools.anwaardigital.com/tools/utm-link-builder.html",
+      "description": "Build UTM tracking links for Facebook, Google Ads, WhatsApp and newsletters: source, medium, campaign, term and content, correctly encoded, with saved presets. Free, in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this UTM link builder free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Building, copying and saving presets are all free, with no sign-up. Everything runs in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are UTM parameters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UTM parameters are small tags added to the end of a URL — utm_source, utm_medium, utm_campaign, utm_term and utm_content — that tell analytics tools where a visitor came from. They were created for Urchin, the software that became Google Analytics, hence the name Urchin Tracking Module."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which UTM fields are required?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Source, medium and campaign are the standard trio and should always be filled. Term and content are optional: term records the paid keyword, content distinguishes links that share the same source, medium and campaign."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between source and medium?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Source is where the traffic comes from — facebook, google, whatsapp, newsletter. Medium is the type of channel — social, cpc, email, referral. Together they answer \"which place, through what kind of marketing?\""
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should values be lowercase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Analytics treats Facebook, facebook and FACEBOOK as three different sources, splitting your reports. Lowercase with underscores instead of spaces — spring_sale, not Spring Sale — keeps everything in one clean row."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the builder encode special characters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Values are passed through encodeURIComponent, so spaces become %20 and characters like & or = inside a value cannot break the link or create fake extra parameters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to parameters already in my URL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Existing non-UTM parameters are kept, and any old utm_* parameters are replaced by the new ones, so re-tagging a link never produces duplicates. The # fragment at the end is preserved too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I see UTM results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Google Analytics 4, open Reports, then Acquisition, then Traffic acquisition. Session source, session medium and session campaign columns show your UTM values for every visit that arrived through a tagged link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my links or presets uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The builder runs entirely in your browser, and saved presets are stored in your browser’s localStorage on your device only. Nothing is sent to a server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use UTM links in WhatsApp and Facebook posts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — that is one of their best uses, because social and messaging traffic often arrives in Analytics as vague \"direct\" or referral traffic. A tagged link tells you exactly which post or message brought each visitor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will UTM parameters hurt my SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Search engines understand UTM parameters and generally ignore them for indexing, especially when your pages have canonical tags. The tagged URL is for sharing; your clean URL remains the one that ranks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many presets can I save?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As many as your browser’s localStorage allows — in practice, hundreds of small presets. They stay on this device and browser; clearing site data removes them."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Marketing Tools / UTM Link Builder</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-link-safety-checker"/></svg> UTM Link Builder</h1><p>Add UTM parameters to any link and see exactly where your traffic comes from in Google Analytics. Live preview, one-click presets for Facebook, Google, WhatsApp and newsletters, correct URL encoding and saved presets.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="utm-link-builder">
+<div class="field"><label for="ut-url">Website URL</label><input type="url" id="ut-url" class="ut-out" placeholder="https://example.com/page" autocomplete="off" spellcheck="false"></div>
+<div class="field"><label>Quick presets</label><div class="ut-presets">
+<button class="btn secondary" type="button" data-preset="facebook">Facebook</button>
+<button class="btn secondary" type="button" data-preset="google">Google Ads</button>
+<button class="btn secondary" type="button" data-preset="whatsapp">WhatsApp</button>
+<button class="btn secondary" type="button" data-preset="newsletter">Newsletter</button>
+</div></div>
+<div class="row">
+<div class="field"><label for="ut-source">Campaign source (utm_source) *</label><input type="text" id="ut-source" placeholder="facebook"></div>
+<div class="field"><label for="ut-medium">Campaign medium (utm_medium) *</label><input type="text" id="ut-medium" placeholder="social"></div>
+</div>
+<div class="row">
+<div class="field"><label for="ut-campaign">Campaign name (utm_campaign) *</label><input type="text" id="ut-campaign" placeholder="spring_sale"></div>
+<div class="field"><label for="ut-term">Campaign term (utm_term, optional)</label><input type="text" id="ut-term" placeholder="running+shoes"></div>
+</div>
+<div class="field"><label for="ut-content">Campaign content (utm_content, optional)</label><input type="text" id="ut-content" placeholder="banner_top"></div>
+<div class="field"><label>Options</label><div class="checks"><label><input type="checkbox" id="ut-lower" checked> Convert values to lowercase (recommended)</label></div></div>
+<div class="field"><label for="ut-result">Your tracking link</label><textarea id="ut-result" class="ut-out" rows="3" readonly placeholder="Your UTM link will appear here as you type…"></textarea></div>
+<div class="btn-row"><button class="btn" type="button" id="ut-copy" disabled>Copy link</button><button class="btn secondary" type="button" id="ut-clear">Clear</button></div>
+<p class="ut-status" id="ut-status" aria-live="polite"></p>
+<h3 style="margin-top:24px">Saved presets</h3>
+<p>Save the current values as a preset to reuse them later. Presets are stored only in your browser (localStorage), never on a server.</p>
+<div class="row">
+<div class="field"><label for="ut-savename">Preset name</label><input type="text" id="ut-savename" placeholder="e.g. Facebook spring sale"></div>
+<div class="field"><label>&nbsp;</label><div class="btn-row"><button class="btn secondary" type="button" id="ut-save">Save preset</button></div></div>
+</div>
+<div class="ut-saved" id="ut-saved"></div>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste the <strong>website URL</strong> you want to share — a product page, blog post, landing page or your homepage. If you forget https://, the tool adds it.</li><li>Tap a <strong>quick preset</strong> — Facebook, Google Ads, WhatsApp or Newsletter — to fill source and medium automatically, or type them yourself.</li><li>Type a <strong>campaign name</strong> that describes the promotion, such as spring_sale or ramadan_offer. Use lowercase letters and underscores instead of spaces.</li><li>Optionally add <strong>term</strong> (the paid keyword, mainly for Google Ads) and <strong>content</strong> (to tell two links in the same post apart, such as banner_top and text_link).</li><li>Watch the <strong>tracking link</strong> update live below. Values are URL-encoded automatically, so spaces and special characters cannot break the link.</li><li>Press <strong>Copy link</strong> and paste it wherever you share: a Facebook post, a WhatsApp message, an email, or an ad.</li><li>To reuse the same settings later, type a <strong>preset name</strong> and press <strong>Save preset</strong>. Saved presets live in your browser and can be loaded or deleted any time.</li><li>Check Google Analytics after people click: under Traffic acquisition you will see the source, medium and campaign for every visit from your link.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this UTM link builder free?</summary><p>Yes. Building, copying and saving presets are all free, with no sign-up. Everything runs in your browser.</p></details><details><summary>What are UTM parameters?</summary><p>UTM parameters are small tags added to the end of a URL — utm_source, utm_medium, utm_campaign, utm_term and utm_content — that tell analytics tools where a visitor came from. They were created for Urchin, the software that became Google Analytics, hence the name Urchin Tracking Module.</p></details><details><summary>Which UTM fields are required?</summary><p>Source, medium and campaign are the standard trio and should always be filled. Term and content are optional: term records the paid keyword, content distinguishes links that share the same source, medium and campaign.</p></details><details><summary>What is the difference between source and medium?</summary><p>Source is where the traffic comes from — facebook, google, whatsapp, newsletter. Medium is the type of channel — social, cpc, email, referral. Together they answer &quot;which place, through what kind of marketing?&quot;</p></details><details><summary>Why should values be lowercase?</summary><p>Analytics treats Facebook, facebook and FACEBOOK as three different sources, splitting your reports. Lowercase with underscores instead of spaces — spring_sale, not Spring Sale — keeps everything in one clean row.</p></details><details><summary>Does the builder encode special characters?</summary><p>Yes. Values are passed through encodeURIComponent, so spaces become %20 and characters like &amp; or = inside a value cannot break the link or create fake extra parameters.</p></details><details><summary>What happens to parameters already in my URL?</summary><p>Existing non-UTM parameters are kept, and any old utm_* parameters are replaced by the new ones, so re-tagging a link never produces duplicates. The # fragment at the end is preserved too.</p></details><details><summary>Where do I see UTM results?</summary><p>In Google Analytics 4, open Reports, then Acquisition, then Traffic acquisition. Session source, session medium and session campaign columns show your UTM values for every visit that arrived through a tagged link.</p></details><details><summary>Are my links or presets uploaded anywhere?</summary><p>No. The builder runs entirely in your browser, and saved presets are stored in your browser’s localStorage on your device only. Nothing is sent to a server.</p></details><details><summary>Can I use UTM links in WhatsApp and Facebook posts?</summary><p>Yes — that is one of their best uses, because social and messaging traffic often arrives in Analytics as vague &quot;direct&quot; or referral traffic. A tagged link tells you exactly which post or message brought each visitor.</p></details><details><summary>Will UTM parameters hurt my SEO?</summary><p>No. Search engines understand UTM parameters and generally ignore them for indexing, especially when your pages have canonical tags. The tagged URL is for sharing; your clean URL remains the one that ranks.</p></details><details><summary>How many presets can I save?</summary><p>As many as your browser’s localStorage allows — in practice, hundreds of small presets. They stay on this device and browser; clearing site data removes them.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>UTM Link Builder — Complete Guide</h2>
+<h3>What is a UTM link?</h3><p>A UTM link is an ordinary web address with small labels attached to the end. A plain link to your shop looks like example.com/sale. A tagged link looks like example.com/sale?utm_source=facebook&utm_medium=social&utm_campaign=spring_sale. The page that opens is exactly the same, but when the visitor arrives, your analytics records the labels: this person came from Facebook, through social media, during the spring sale campaign.</p><p>Without tags, analytics can only guess. Traffic from a WhatsApp message, a Facebook post and a printed QR code can all collapse into the useless bucket called "direct". With UTM parameters, every link you share carries its own name tag, and your reports finally answer the question every marketer asks: which of my efforts actually brought people here?</p><h3>The five UTM parameters explained</h3><p>utm_source names the place the traffic comes from: facebook, google, whatsapp, newsletter, a partner website. utm_medium names the kind of channel: social for social networks, cpc for paid search ads, email for newsletters, referral for links on other sites. Source and medium together form the pair you will see in almost every analytics report.</p><p>utm_campaign names the specific promotion: spring_sale, ramadan_offer, app_launch. utm_term records the paid keyword that triggered an ad, mainly used in Google Ads. utm_content distinguishes two links that would otherwise look identical — the banner at the top of an email versus the text link at the bottom, or two versions of an ad you are testing against each other.</p><h3>Why tagging links matters for small businesses</h3><p>A big company has analysts; a small shop owner has a phone and an hour a day. UTM links are how that hour gets spent wisely. Post the same offer on Facebook, WhatsApp and your newsletter with three differently tagged links, and a week later the numbers tell you which channel produced visitors — and, with conversion tracking, which produced customers.</p><p>Without tags, every channel feels equally busy and equally unproven, so effort spreads thin across all of them. With tags, you can double down on what works and quietly drop what does not. The cost is thirty seconds per link; the payoff is knowing, instead of guessing, where your customers come from.</p><h3>Naming conventions that keep reports clean</h3><p>The single biggest UTM mistake is inconsistent naming. Facebook, facebook and fb become three sources. Spring Sale, spring-sale and spring_sale become three campaigns. Within a month the report is a junk drawer and nobody trusts it. The fix is a simple convention, followed every time: all lowercase, underscores instead of spaces, and one agreed name per channel.</p><p>This builder helps by lowercasing values automatically, but the discipline is yours. Decide your source names once — facebook, instagram, google, whatsapp, newsletter — and your medium names once — social, cpc, email, referral — and reuse them through saved presets. Campaign names should say what and when: eid_sale_2026 beats sale2, and future you will be grateful when reading last year’s reports.</p><h3>UTM links for Facebook and social media</h3><p>Social traffic is notoriously hard to measure because apps strip referrer information; a click from the Facebook app may arrive in Analytics with no source at all. A tagged link fixes this completely. Use source facebook, medium social, and a campaign name for the post or promotion. If you run the same campaign on several networks, keep the campaign identical and change only the source, so you can compare networks fairly.</p><p>For boosted posts and ads, many marketers use medium paid_social or cpc to separate paid results from organic ones. Whatever you choose, choose it once and stay consistent — the comparison between months is only meaningful if the labels mean the same thing in both.</p><h3>UTM links for WhatsApp, Telegram and messaging</h3><p>Messaging apps are where much of the world actually shares links, yet they are almost invisible in analytics: clicks from WhatsApp typically appear as direct traffic, indistinguishable from someone typing your address. Tagging links you send to WhatsApp groups, channels or broadcast lists — source whatsapp, medium social or messaging, campaign naming the offer — turns that invisible traffic into a measurable channel.</p><p>The same applies to Telegram channels, SMS campaigns and links in email signatures. If you print QR codes on posters or packaging, give each placement its own campaign or content value — poster_shop, box_insert — and you will learn which physical location actually sends people to your site.</p><h3>UTM links for Google Ads and paid search</h3><p>Google Ads can tag links automatically with auto-tagging, which feeds detailed data into Analytics. Manual UTM tagging is still useful when you want campaign names in your own words, when you advertise on other search engines, or when you share paid links outside the ad platform. The convention is source google, medium cpc, campaign matching your ad group theme, and term holding the keyword.</p><p>Never use medium cpc for unpaid links, and never tag internal links on your own website with UTM parameters — clicking a tagged internal link starts a new session in Analytics and overwrites the original source that brought the visitor, corrupting the very data you are trying to collect. UTM tags are only for links arriving from outside.</p><h3>UTM links for newsletters and email</h3><p>Email is the channel where UTM tagging is oldest and most standard: source naming the list or tool, medium email, campaign naming the issue or offer. A link in your weekly newsletter might carry utm_source=newsletter, utm_medium=email and utm_campaign=weekly_2026_12. If the email contains several links to the same page, utm_content separates them: header_banner, main_button, footer_link.</p><p>With those labels you can compare not just which email performed best, but which position inside the email earned the click — information that directly improves the next issue’s design. Email platforms often add UTM tags automatically; if yours does, check its settings so its naming matches the convention you use everywhere else.</p><h3>URL encoding: why spaces and symbols must be escaped</h3><p>A URL cannot safely contain spaces or many punctuation marks; they must be percent-encoded, so a space becomes %20 and an ampersand inside a value becomes %26. If you type campaign names by hand and forget this, a value containing & silently splits into a fake extra parameter, and a space can break the link in some apps. This builder encodes every value with encodeURIComponent, the standard JavaScript function, so what you type is what Analytics receives.</p><p>Encoding is also why the underscore convention is so popular: spring_sale needs no encoding at all and stays readable when the link is pasted into a chat. Readable links get trusted and clicked; links full of %20 look broken even when they work.</p><h3>Saved presets: tag consistently in seconds</h3><p>Most people tag links for the same handful of channels again and again. Saved presets turn that repetition into one click: save facebook/social with your usual campaign style, google/cpc, whatsapp/social and newsletter/email once, then load, adjust the campaign name, copy, done. Presets are stored in your browser’s localStorage, so they are private to your device and available every time you return to this page.</p><p>Presets also protect consistency. When the source and medium come from a saved preset instead of memory, facebook never accidentally becomes Facebook or fb. If a team shares tagging duties, agree the preset list together and everyone’s links will line up in the same report rows.</p><h3>Reading UTM data in Google Analytics</h3><p>In Google Analytics 4, tagged visits appear under Reports, Acquisition, Traffic acquisition, where session source, session medium and session campaign carry your labels. Add a secondary dimension or use the campaign report to compare promotions. Give a campaign at least a few days and a meaningful number of clicks before judging it; three visits prove nothing either way.</p><p>Watch for the classic symptoms of untagged sharing: a spike in direct traffic on the day you posted to WhatsApp means those clicks arrived without name tags. Tag the next post and the mystery becomes a number you can act on. Over months, this habit builds the clearest picture a small marketer can have of what actually works.</p><h3>Common UTM mistakes to avoid</h3><p>The frequent errors are all preventable. Tagging internal links corrupts source data — never do it. Inconsistent capitalisation splits reports — use lowercase. Spaces in values create ugly encoded links — use underscores. Reusing one campaign name for unrelated promotions merges their results — name each promotion distinctly. And putting personal data in UTM values, such as email addresses, violates analytics policies and privacy — keep values generic.</p><p>Finally, test before you blast: click your own tagged link, confirm the page loads normally, and check Analytics realtime report to see your visit arrive with the right source and medium. Thirty seconds of testing beats discovering after a campaign that every link pointed at a broken page.</p></div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./url-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-url-encoder"/></svg></div><h3>URL Encoder / Decoder</h3><p>Percent-encode URLs or decode them back to readable text. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./hashtag-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hashtag-generator"/></svg></div><h3>Hashtag Generator</h3><p>Generate relevant hashtags for Instagram, YouTube, TikTok and Facebook from any topic. Copy them in one click.</p></a><a class="tool-card" href="./barcode-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-barcode-generator"/></svg></div><h3>Barcode Generator</h3><p>Generate CODE128, EAN-13 and UPC barcodes and download them as SVG or PNG. Free, unlimited, private — works in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+var S={"url": "Website URL", "presets": "Quick presets", "newsletter": "Newsletter", "source": "Campaign source (utm_source) *", "medium": "Campaign medium (utm_medium) *", "campaign": "Campaign name (utm_campaign) *", "term": "Campaign term (utm_term, optional)", "content": "Campaign content (utm_content, optional)", "options": "Options", "lowercase": "Convert values to lowercase (recommended)", "result": "Your tracking link", "resultPh": "Your UTM link will appear here as you type…", "copy": "Copy link", "clear": "Clear", "invalidUrl": "That does not look like a valid website URL. Check it and try again.", "missingRecommended": "Link built, but source, medium and campaign are all recommended — fill them in for useful reports.", "ready": "Your tracking link is ready to copy and share.", "copied": "Tracking link copied to clipboard.", "copyFail": "Copy failed — select the link and copy it manually.", "savedTitle": "Saved presets", "savedIntro": "Save the current values as a preset to reuse them later. Presets are stored only in your browser (localStorage), never on a server.", "presetName": "Preset name", "presetNamePh": "e.g. Facebook spring sale", "savePreset": "Save preset", "noSaved": "No saved presets yet. Fill in the fields above and save your first preset.", "load": "Load", "del": "Delete", "saved": "Preset saved in your browser."};
+
+(function(){
+function $(id){return document.getElementById(id);}
+var PRESETS={facebook:{source:'facebook',medium:'social',campaign:''},google:{source:'google',medium:'cpc',campaign:''},whatsapp:{source:'whatsapp',medium:'social',campaign:''},newsletter:{source:'newsletter',medium:'email',campaign:''}};
+var FIELDS=['url','source','medium','campaign','term','content'];
+function val(id){var v=$('ut-'+id).value.trim();if(id!=='url'&&$('ut-lower').checked)v=v.toLowerCase();return v;}
+function build(){
+ var raw=val('url'),status=$('ut-status'),out=$('ut-result');
+ if(!raw){out.value='';$('ut-copy').disabled=true;status.textContent='';return;}
+ var url=raw;
+ if(!/^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(url))url='https://'+url;
+ var parsed;
+ try{parsed=new URL(url);}catch(e){out.value='';$('ut-copy').disabled=true;status.textContent=S.invalidUrl;status.className='ut-status ut-bad';return;}
+ if(!parsed.hostname||parsed.hostname.indexOf('.')<0){out.value='';$('ut-copy').disabled=true;status.textContent=S.invalidUrl;status.className='ut-status ut-bad';return;}
+ var params=[['utm_source',val('source')],['utm_medium',val('medium')],['utm_campaign',val('campaign')],['utm_term',val('term')],['utm_content',val('content')]].filter(function(p){return p[1];});
+ // remove existing utm_* from query, keep other params
+ var existing=parsed.search?parsed.search.slice(1).split('&').filter(function(q){return q&&!/^utm_/i.test(q);}):[];
+ var all=existing.concat(params.map(function(p){return p[0]+'='+encodeURIComponent(p[1]);}));
+ out.value=parsed.origin+parsed.pathname+(all.length?'?'+all.join('&'):'')+parsed.hash;
+ $('ut-copy').disabled=false;
+ if(!val('source')||!val('medium')||!val('campaign')){status.textContent=S.missingRecommended;status.className='ut-status ut-bad';}
+ else{status.textContent=S.ready;status.className='ut-status ut-ok';}
+}
+FIELDS.forEach(function(id){$('ut-'+id).addEventListener('input',build);});
+$('ut-lower').addEventListener('change',build);
+document.querySelectorAll('[data-preset]').forEach(function(btn){btn.addEventListener('click',function(){var p=PRESETS[btn.getAttribute('data-preset')];$('ut-source').value=p.source;$('ut-medium').value=p.medium;if(p.campaign)$('ut-campaign').value=p.campaign;build();$('ut-campaign').focus();});});
+$('ut-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText($('ut-result').value).then(function(){$('ut-status').textContent=S.copied;$('ut-status').className='ut-status ut-ok';},function(){$('ut-status').textContent=S.copyFail;$('ut-status').className='ut-status ut-bad';});});
+$('ut-clear').addEventListener('click',function(){FIELDS.forEach(function(id){$('ut-'+id).value='';});build();});
+function loadSaved(){try{return JSON.parse(localStorage.getItem('utm-presets')||'[]');}catch(e){return[];}}
+function renderSaved(){
+ var list=loadSaved(),box=$('ut-saved');box.innerHTML='';
+ if(!list.length){var p=document.createElement('p');p.textContent=S.noSaved;box.appendChild(p);return;}
+ list.forEach(function(item,idx){
+  var div=document.createElement('div');div.className='ut-item';
+  var span=document.createElement('span');span.textContent=item.name+' — '+(item.source||'')+' / '+(item.medium||'')+' / '+(item.campaign||'');
+  div.appendChild(span);
+  var btns=document.createElement('span');
+  var load=document.createElement('button');load.type='button';load.className='btn secondary';load.textContent=S.load;
+  load.addEventListener('click',function(){FIELDS.forEach(function(id){$('ut-'+id).value=item[id]||'';});build();});
+  var del=document.createElement('button');del.type='button';del.className='btn secondary';del.textContent=S.del;
+  del.addEventListener('click',function(){var l=loadSaved();l.splice(idx,1);try{localStorage.setItem('utm-presets',JSON.stringify(l));}catch(e){}renderSaved();});
+  btns.appendChild(load);btns.appendChild(document.createTextNode(' '));btns.appendChild(del);
+  div.appendChild(btns);box.appendChild(div);});
+}
+$('ut-save').addEventListener('click',function(){
+ var name=$('ut-savename').value.trim()||((val('source')||'preset')+' / '+(val('campaign')||''));
+ var item={name:name};FIELDS.forEach(function(id){item[id]=$('ut-'+id).value.trim();});
+ var list=loadSaved();list.push(item);
+ try{localStorage.setItem('utm-presets',JSON.stringify(list));}catch(e){}
+ $('ut-savename').value='';renderSaved();
+ $('ut-status').textContent=S.saved;$('ut-status').className='ut-status ut-ok';});
+renderSaved();build();
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Stopwatch &amp; Countdown Timer — Laps, Alarm, Presets | Free Privacy Tools</title>
+<meta name="description" content="Free online stopwatch with lap times and fastest/slowest highlighting, plus a countdown timer with presets and a sound alarm. Spacebar control, big display, no signup — runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Online Stopwatch &amp; Countdown Timer — Laps, Alarm, Presets | Free Privacy Tools">
+<meta property="og:description" content="Free online stopwatch with lap times and fastest/slowest highlighting, plus a countdown timer with presets and a sound alarm. Spacebar control, big display, no signup — runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/stopwatch-timer.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/stopwatch-timer.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/stopwatch-timer.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.sw-display{font-size:clamp(48px,11vw,96px);font-weight:800;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:2px;padding:18px 6px;color:#1d4ed8;direction:ltr}
+.sw-display.done{color:#dc2626}
+.sw-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
+.sw-tabs .btn.on{background:#1d4ed8}
+.sw-presets{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.sw-presets .btn{padding:7px 12px;font-size:13px}
+.sw-table{width:100%;border-collapse:collapse;margin:10px 0}
+.sw-table th,.sw-table td{border:1px solid var(--border);padding:7px 10px;font-size:14px;font-variant-numeric:tabular-nums}
+.sw-table th{background:#f8fafc}
+.sw-table tr.fast td{background:#dcfce7}
+.sw-table tr.slow td{background:#fee2e2}
+.sw-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+body.dark .sw-table th{background:#0f172a}
+body.dark .sw-table tr.fast td{background:#052e16}
+body.dark .sw-table tr.slow td{background:#450a0a}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Stopwatch & Timer",
+      "url": "https://freetools.anwaardigital.com/tools/stopwatch-timer.html",
+      "description": "Free online stopwatch with lap times and fastest/slowest highlighting, plus a countdown timer with presets and a sound alarm. Spacebar control, big display, no signup — runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{"@type": "Question", "name": "Is this stopwatch and timer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both modes, lap timing, presets and the alarm are completely free, with no sign-up, no ads interrupting your timing, and no limit on how long you run it."}},{"@type": "Question", "name": "How accurate is the online stopwatch?", "acceptedAnswer": {"@type": "Answer", "text": "It measures with your device's high-resolution clock and displays hundredths of a second, so it is accurate to well within a hundredth for everyday use. The only real error is your own reaction time pressing start and stop, exactly as with a physical stopwatch."}},{"@type": "Question", "name": "How do lap times work?", "acceptedAnswer": {"@type": "Answer", "text": "Each press of Lap records the total elapsed time at that moment. The lap time shown is the difference between that total and the previous lap's total, and the difference column compares each lap with the one before it, marked + for slower and − for faster."}},{"@type": "Question", "name": "Why are one lap green and one lap red?", "acceptedAnswer": {"@type": "Answer", "text": "Once you have at least two laps, the fastest lap is highlighted green and the slowest red. It is a quick visual check of consistency: in running, swimming or interval training, even laps usually beat one heroic lap followed by fading ones."}},{"@type": "Question", "name": "Can I control it with the keyboard?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Space starts and pauses in both modes, L records a lap in stopwatch mode, and R resets. The shortcuts pause while you are typing in the timer's hour, minute or second boxes so you cannot trigger them by accident."}},{"@type": "Question", "name": "Does the timer make a sound when it finishes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. At zero the display turns red, \"Time is up!\" appears, and a four-beep alarm plays through your speakers or headphones using the Web Audio API. Browsers require you to have interacted with the page first, which pressing Start already does."}},{"@type": "Question", "name": "What timer presets are included?", "acceptedAnswer": {"@type": "Answer", "text": "One, five, ten, fifteen and thirty minutes, plus one hour — covering common uses from boiling eggs and steeping tea to study blocks and workout rests. You can also type any custom time up to 99 hours."}},{"@type": "Question", "name": "Can I pause and resume the countdown?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pause freezes the remaining time, and Resume continues from exactly that point. Reset returns the timer to the time shown in the boxes so you can run the same countdown again."}},{"@type": "Question", "name": "Will it keep working if I switch tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Timing is calculated from clock timestamps rather than counting screen refreshes, so switching tabs, minimising the window or the screen sleeping briefly does not lose time. The display simply shows the correct value when you return, and the alarm still fires."}},{"@type": "Question", "name": "What is the difference between a stopwatch and a timer?", "acceptedAnswer": {"@type": "Answer", "text": "A stopwatch counts up from zero to measure how long something takes; a timer counts down from a set duration and signals when it ends. This tool includes both, switchable with the tabs at the top, and each keeps its own state while you use the other."}},{"@type": "Question", "name": "Can I use it for workouts and interval training?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use the stopwatch with laps for intervals, rounds or sets — each lap is one work period — or the countdown timer with presets for rest periods. The large display is readable from a distance and the spacebar works with sweaty hands better than small buttons."}},{"@type": "Question", "name": "Is anything uploaded or stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. All timing happens locally in your browser. Lap times exist only on the page and disappear when you reset or close the tab; nothing is sent to a server or saved to your device."}}]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Time Tools / Stopwatch &amp; Timer</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pomodoro-timer"/></svg> Stopwatch &amp; Timer</h1><p>A precise stopwatch with lap timing and a countdown timer with an alarm, in one free tool. Start, pause and lap with the spacebar, see your fastest and slowest laps highlighted, or set a timer from presets — no signup, everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="stopwatch-timer">
+<div class="sw-tabs">
+<button class="btn on" type="button" id="sw-tab-sw">Stopwatch</button>
+<button class="btn" type="button" id="sw-tab-timer">Countdown timer</button>
+</div>
+<div class="sw-display" id="sw-display">00:00:00.00</div>
+<div id="sw-panel-sw">
+<div class="btn-row" style="justify-content:center">
+<button class="btn" type="button" id="sw-start">Start</button>
+<button class="btn secondary" type="button" id="sw-lap" disabled>Lap</button>
+<button class="btn secondary" type="button" id="sw-reset">Reset</button>
+</div>
+<div id="sw-laps-wrap" style="display:none">
+<h3 style="margin-top:20px">Lap times</h3>
+<table class="sw-table"><thead><tr><th>#</th><th>Lap time</th><th>Total time</th><th>Difference</th></tr></thead><tbody id="sw-laps-body"></tbody></table>
+</div>
+</div>
+<div id="sw-panel-timer" style="display:none">
+<div class="row">
+<div class="field"><label for="sw-h">Hours</label><input type="number" id="sw-h" min="0" max="99" value="0" inputmode="numeric"></div>
+<div class="field"><label for="sw-m">Minutes</label><input type="number" id="sw-m" min="0" max="59" value="5" inputmode="numeric"></div>
+<div class="field"><label for="sw-s">Seconds</label><input type="number" id="sw-s" min="0" max="59" value="0" inputmode="numeric"></div>
+</div>
+<div class="field"><label>Timer presets</label><div class="sw-presets"><button class="btn secondary sw-preset" type="button" data-sec="60">1 min</button><button class="btn secondary sw-preset" type="button" data-sec="300">5 min</button><button class="btn secondary sw-preset" type="button" data-sec="600">10 min</button><button class="btn secondary sw-preset" type="button" data-sec="900">15 min</button><button class="btn secondary sw-preset" type="button" data-sec="1800">30 min</button><button class="btn secondary sw-preset" type="button" data-sec="3600">1 hour</button></div></div>
+<div class="btn-row" style="justify-content:center">
+<button class="btn" type="button" id="sw-t-start">Start</button>
+<button class="btn secondary" type="button" id="sw-t-reset">Reset</button>
+</div>
+</div>
+<p class="mc-counts" style="text-align:center">Keyboard: Space = start / pause · L = lap · R = reset</p>
+<p class="sw-status" id="sw-status" aria-live="polite"></p>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Choose a mode at the top: <strong>Stopwatch</strong> to measure elapsed time, or <strong>Countdown timer</strong> to count down from a set time to an alarm.</li><li>In stopwatch mode press <strong>Start</strong> — or hit the <strong>spacebar</strong> — and the big display begins counting in hours, minutes, seconds and hundredths.</li><li>Press <strong>Lap</strong> (or the <strong>L</strong> key) each time a lap, round or repetition finishes. The lap table records the lap time, the total time and how much faster or slower it was than the previous lap.</li><li>Your <strong>fastest lap is highlighted green</strong> and your <strong>slowest lap red</strong> once you have two or more laps, so pacing patterns jump out immediately.</li><li>Press <strong>Pause</strong> to freeze the clock and <strong>Resume</strong> to continue from exactly where you stopped; paused time is never counted.</li><li>In timer mode type <strong>hours, minutes and seconds</strong>, or tap a <strong>preset</strong> such as 5 or 15 minutes, then press <strong>Start</strong>.</li><li>When the countdown reaches zero the display turns red and an <strong>alarm beeps</strong> four times. Make sure your device sound is on if you are relying on the alarm.</li><li>Press <strong>Reset</strong> (or the <strong>R</strong> key) in either mode to return to zero and clear the lap table, ready for the next session. Nothing is uploaded or stored.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this stopwatch and timer free?</summary><p>Yes. Both modes, lap timing, presets and the alarm are completely free, with no sign-up, no ads interrupting your timing, and no limit on how long you run it.</p></details><details><summary>How accurate is the online stopwatch?</summary><p>It measures with your device&#x27;s high-resolution clock and displays hundredths of a second, so it is accurate to well within a hundredth for everyday use. The only real error is your own reaction time pressing start and stop, exactly as with a physical stopwatch.</p></details><details><summary>How do lap times work?</summary><p>Each press of Lap records the total elapsed time at that moment. The lap time shown is the difference between that total and the previous lap&#x27;s total, and the difference column compares each lap with the one before it, marked + for slower and − for faster.</p></details><details><summary>Why are one lap green and one lap red?</summary><p>Once you have at least two laps, the fastest lap is highlighted green and the slowest red. It is a quick visual check of consistency: in running, swimming or interval training, even laps usually beat one heroic lap followed by fading ones.</p></details><details><summary>Can I control it with the keyboard?</summary><p>Yes. Space starts and pauses in both modes, L records a lap in stopwatch mode, and R resets. The shortcuts pause while you are typing in the timer&#x27;s hour, minute or second boxes so you cannot trigger them by accident.</p></details><details><summary>Does the timer make a sound when it finishes?</summary><p>Yes. At zero the display turns red, &quot;Time is up!&quot; appears, and a four-beep alarm plays through your speakers or headphones using the Web Audio API. Browsers require you to have interacted with the page first, which pressing Start already does.</p></details><details><summary>What timer presets are included?</summary><p>One, five, ten, fifteen and thirty minutes, plus one hour — covering common uses from boiling eggs and steeping tea to study blocks and workout rests. You can also type any custom time up to 99 hours.</p></details><details><summary>Can I pause and resume the countdown?</summary><p>Yes. Pause freezes the remaining time, and Resume continues from exactly that point. Reset returns the timer to the time shown in the boxes so you can run the same countdown again.</p></details><details><summary>Will it keep working if I switch tabs?</summary><p>Yes. Timing is calculated from clock timestamps rather than counting screen refreshes, so switching tabs, minimising the window or the screen sleeping briefly does not lose time. The display simply shows the correct value when you return, and the alarm still fires.</p></details><details><summary>What is the difference between a stopwatch and a timer?</summary><p>A stopwatch counts up from zero to measure how long something takes; a timer counts down from a set duration and signals when it ends. This tool includes both, switchable with the tabs at the top, and each keeps its own state while you use the other.</p></details><details><summary>Can I use it for workouts and interval training?</summary><p>Yes. Use the stopwatch with laps for intervals, rounds or sets — each lap is one work period — or the countdown timer with presets for rest periods. The large display is readable from a distance and the spacebar works with sweaty hands better than small buttons.</p></details><details><summary>Is anything uploaded or stored?</summary><p>No. All timing happens locally in your browser. Lap times exist only on the page and disappear when you reset or close the tab; nothing is sent to a server or saved to your device.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Stopwatch &amp; Timer — Complete Guide</h2>
+<h3>Stopwatch and timer: two directions of time</h3><p>A stopwatch and a countdown timer are mirror images. The stopwatch starts at zero and counts up, answering "how long did that take?" The timer starts from a duration you choose and counts down, answering "tell me when this much time has passed." Almost every timing task in daily life is one of the two: timing a run, a presentation or a repair job is stopwatch work; boiling eggs, resting between sets, limiting a study block or remembering something in the oven is timer work. Putting both in one tool with tabs means you never hunt for a second app mid-task.</p><p>The two modes here keep independent state, so you can start a 30-minute timer, switch to the stopwatch to time something inside that half hour, and switch back to find the countdown exactly where it should be. That independence, the lap table and the keyboard controls are what separate a purpose-built timing tool from the clock app buried in a phone menu.</p><h3>How the stopwatch measures time</h3><p>Behind the big digits, the stopwatch does not count screen refreshes or add small increments in a loop — approaches that drift whenever the browser is busy. Instead it records a timestamp from the device's high-resolution clock when you press Start, and every display update simply subtracts that start moment from the current moment. Pausing stores the accumulated time; resuming records a fresh start moment. Because the maths is always "now minus start", the displayed time cannot gradually fall behind, even on a slow device or with many tabs open.</p><p>The display shows hours, minutes, seconds and hundredths of a second. Hundredths are the standard for sport and for most practical timing: finer digits would mostly show your own reaction time noise, while whole seconds are too coarse to compare laps. For very long sessions the hours field keeps counting past 24, so timing a full day or more works without wrapping back to zero.</p><h3>Lap timing explained</h3><p>A lap (also called a split) marks the end of one segment without stopping the clock. Each time you press Lap, the tool stores the total elapsed time; the lap time itself is the gap between successive totals. If your totals are 1:02.40, 2:07.10 and 3:09.85, your laps are 1:02.40, 1:04.70 and 1:02.75. The difference column then compares each lap with the previous one, so +2.30 means that lap was 2.3 seconds slower and −1.95 means 1.95 seconds faster.</p><p>Laps turn one total time into a story about pacing. Runners use them per kilometre, swimmers per length, teachers per question group, and anyone doing repeated tasks — packing boxes, answering tickets, practising a piece of music — can see whether they are speeding up, holding steady or tiring. Recording laps costs nothing and loses nothing: the main clock never pauses while you lap.</p><h3>Fastest and slowest lap highlighting</h3><p>With two or more laps recorded, the fastest lap row turns green and the slowest turns red. This instant visual summary answers the two questions people ask first: what was my best segment, and where did I lose time? In interval training a red final lap usually means the early laps were too ambitious; a green final lap — a negative split — is often the mark of well-judged pacing in running and rowing.</p><p>The highlighting updates live as new laps arrive, and ties share the honour: if two laps match the fastest time exactly, both are shown green. If every lap is identical, no row is singled out as slowest, because there is no meaningful worst. Resetting clears the table and the colours together, ready for the next session.</p><h3>The countdown timer and its alarm</h3><p>Timer mode accepts hours, minutes and seconds separately, so setting 1 hour 30 minutes is as easy as setting 90 seconds. Presets cover the most common durations — 1, 5, 10, 15 and 30 minutes and 1 hour — for cooking, tea, study blocks, meetings and rest periods. Pressing Start begins the countdown; the display mirrors the stopwatch format so remaining time is readable at a glance from across a room.</p><p>At zero, three things happen: the display turns red, a "Time is up!" message appears, and a four-beep alarm sounds through the Web Audio API. The beeps are generated in the browser, so no audio file is downloaded and the alarm works offline once the page has loaded. Browsers only allow sound after you have interacted with a page, which pressing Start satisfies — but do check your device volume and silent switch if the alarm matters.</p><h3>Keyboard control: space, L and R</h3><p>Reaching for a mouse costs time and precision. This tool maps the three essential actions to keys: Space starts and pauses in both modes, L records a lap, and R resets. A presenter, coach or cook with wet hands can tap the spacebar without looking. The shortcuts automatically stand down while you type in the timer's number boxes, so entering "15" minutes can never accidentally start or reset anything.</p><p>One caution: the spacebar also scrolls a web page and activates focused buttons. The tool prevents the scroll while you use it for timing, but if you have just clicked a button, some browsers may treat Space as pressing that button again. Clicking on an empty part of the page first, or simply using the on-screen buttons for the first press, avoids any surprise.</p><h3>Using the stopwatch for sport and fitness</h3><p>For running, cycling and swimming, start the stopwatch as you set off and lap at each kilometre marker, length or checkpoint. Afterwards the lap table shows exactly where pace held and where it slipped, and the green/red highlighting summarises your best and worst segments. For gym work, lap at the end of each set to time work periods, or flip to the timer with a 1- or 2-minute preset for disciplined rest between sets.</p><p>Coaches timing a group can lap for each athlete finishing, producing a ready-made list of finishing times in order. Because the display is large and high-contrast, it can be read from several metres away on a laptop or tablet propped at the side of a track, pool or hall — no squinting at a phone lock screen.</p><h3>Using the timer for cooking, study and work</h3><p>In the kitchen, presets map neatly to common tasks: eggs and tea at a few minutes, rice and pasta around 10–15, roasting and baking at 30–60. The alarm frees you from watching the clock; set it, leave the room, and return when it beeps. For study, the Pomodoro pattern of 25 minutes focused work and 5 minutes rest fits the custom boxes and presets directly, and many people find a visible countdown easier to respect than a vague intention.</p><p>At work, a countdown keeps meetings, presentations and practice talks honest: set the limit, start it where everyone can see, and let the red display end arguments about time. Timers also help with time-boxing unpleasant tasks — fifteen minutes of inbox clearing feels finite in a way "clear the inbox" does not, and the alarm gives permission to stop.</p><h3>Accuracy, tabs and sleeping screens</h3><p>Because both modes compute from clock timestamps, they stay correct when the tab is in the background, the window is minimised, or the device briefly sleeps. Browsers throttle background timers and animation, which breaks naive stopwatches that count ticks; here the display may pause updating while hidden, but the moment you return it shows the true elapsed or remaining time, and a countdown that expired meanwhile shows zero with its alarm state.</p><p>The practical limits are human and hardware, not mathematical. Your reaction time adds roughly a tenth or two of a second at each press. A device clock set incorrectly does not matter, because only differences between timestamps are used. And if the browser tab is closed entirely, the session ends — for multi-hour timing you cannot afford to lose, keep the tab open and consider a backup timer on another device.</p><h3>Stopwatch or timer: choosing the right mode</h3><p>Choose the stopwatch when the duration is unknown and you want to measure it: how long a journey, task, performance or repair actually takes, and how its segments compare. Choose the timer when the duration is decided in advance and you want to be told when it ends: cooking times, rest periods, study blocks, speaking limits and reminders. If you catch yourself repeatedly glancing at a stopwatch waiting for a target, you wanted a timer; if you keep restarting a timer to see how long something really took, you wanted a stopwatch.</p><p>Many routines use both in sequence. A workout might time each set with the stopwatch and each rest with the timer. A cooking session might count down the main dish while timing how long a sauce reduces. Keeping both modes one tap apart, each preserving its state, makes that alternation effortless.</p><h3>Worked examples</h3><p>Example one, interval run: press Start, lap at each 400 m. Totals of 1:35.20, 3:12.85, 4:52.10 and 6:28.40 give laps of 1:35.20, 1:37.65, 1:39.25 and 1:36.30 — first lap green, third red, a classic too-fast start. Example two, presentation practice: set the timer to 10 minutes, speak, and note the remaining time when you finish; finishing with 1:20 left means you have room for one more example, finishing on the alarm means cutting about a tenth of your material.</p><p>Example three, eggs: tap the 5-minute preset as the water boils, press Start, and let the alarm call you back. Example four, support tickets: lap as each ticket closes during an hour; the lap table becomes a per-ticket time log, and the slowest red row points at the ticket worth reviewing. Each example uses the same three controls — start, lap or preset, reset — which is the point of a good timing tool.</p><h3>Privacy and limits</h3><p>All timing runs locally in your browser. Lap times, countdowns and button presses are never transmitted, logged or stored; closing or resetting the tab erases them. The alarm sound is synthesised on your device, and after the page loads the tool works without an internet connection, which suits gyms, kitchens and classrooms with poor signal.</p><p>The limits are practical. This is not a certified timing system for official competition, where approved equipment and procedures are required. The alarm cannot override a muted device or a browser that has been closed. And a single timer tracks one countdown at a time — for several simultaneous dishes or athletes, open the tool in multiple tabs, each with its own independent clock.</p></div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pomodoro-timer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pomodoro-timer"/></svg></div><h3>Pomodoro Timer</h3><p>Focus for 25 minutes, rest for 5 — and take a long break after four sessions. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./script-timer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-script-timer"/></svg></div><h3>Script Timer</h3><p>Paste your video script and see how long it takes to speak — in English and Urdu voice-over time.</p></a><a class="tool-card" href="./date-duration.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Date Duration Calculator</h3><p>Find the days, weeks and months between any two dates. Useful for planning projects and counting down to events. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"start": "Start", "pause": "Pause", "resume": "Resume", "running": "Stopwatch running.", "paused": "Paused.", "resetDone": "Reset to zero.", "counting": "Timer counting down.", "timeUp": "Time is up!", "setTime": "Set a time first — hours, minutes or seconds above zero."};
+function $(id){return document.getElementById(id);}
+var disp=$('sw-display'),status=$('sw-status');
+var mode='sw';
+function pad(n,l){n=String(n);while(n.length<(l||2))n='0'+n;return n;}
+function fmt(ms,cs){
+  if(ms<0)ms=0;
+  var t=Math.floor(ms/1000),h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;
+  var base=pad(h)+':'+pad(m)+':'+pad(s);
+  return cs?base+'.'+pad(Math.floor(ms%1000/10)):base;
+}
+/* stopwatch */
+var swRun=false,swStart=0,swAcc=0,laps=[],raf=null;
+function swNow(){return swAcc+(swRun?performance.now()-swStart:0);}
+function swDraw(){if(mode==='sw')disp.textContent=fmt(swNow(),true);}
+function loop(){swDraw();tDraw();raf=requestAnimationFrame(loop);}
+function swToggle(){
+  if(swRun){swAcc=swNow();swRun=false;$('sw-start').textContent=S.resume;status.textContent=S.paused;}
+  else{swStart=performance.now();swRun=true;$('sw-start').textContent=S.pause;$('sw-lap').disabled=false;status.textContent=S.running;}
+}
+function renderLaps(){
+  var body=$('sw-laps-body');body.innerHTML='';
+  if(!laps.length){$('sw-laps-wrap').style.display='none';return;}
+  $('sw-laps-wrap').style.display='';
+  var times=laps.map(function(l,i){return l-(i?laps[i-1]:0);});
+  var fast=Math.min.apply(null,times),slow=Math.max.apply(null,times);
+  laps.forEach(function(total,i){
+    var tr=document.createElement('tr');
+    if(times.length>1&&times[i]===fast)tr.className='fast';
+    else if(times.length>1&&times[i]===slow)tr.className='slow';
+    var diff=i?times[i]-times[i-1]:0;
+    tr.innerHTML='<td>'+(i+1)+'</td><td>'+fmt(times[i],true)+'</td><td>'+fmt(total,true)+'</td><td>'+(i?(diff>=0?'+':'−')+fmt(Math.abs(diff),true):'—')+'</td>';
+    body.appendChild(tr);
+  });
+}
+$('sw-start').addEventListener('click',swToggle);
+$('sw-lap').addEventListener('click',function(){if(swRun||swAcc>0){laps.push(swNow());renderLaps();}});
+$('sw-reset').addEventListener('click',function(){
+  swRun=false;swAcc=0;laps=[];$('sw-start').textContent=S.start;$('sw-lap').disabled=true;
+  renderLaps();swDraw();status.textContent=S.resetDone;
+});
+/* timer */
+var tRun=false,tEnd=0,tRemain=0,tDone=false;
+function tSetFromInputs(){
+  var h=parseInt($('sw-h').value)||0,m=parseInt($('sw-m').value)||0,s=parseInt($('sw-s').value)||0;
+  tRemain=Math.max(0,(h*3600+m*60+s)*1000);tDone=false;disp.classList.remove('done');
+}
+function tDraw(){
+  if(mode!=='timer')return;
+  var left=tRun?Math.max(0,tEnd-performance.now()):tRemain;
+  disp.textContent=fmt(left,true);
+  if(tRun&&left<=0){tRun=false;tRemain=0;tDone=true;disp.classList.add('done');
+    $('sw-t-start').textContent=S.start;status.textContent=S.timeUp;beep();}
+}
+function beep(){
+  try{
+    var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+    var ctx=new AC();
+    for(var i=0;i<4;i++){
+      var o=ctx.createOscillator(),g=ctx.createGain();
+      o.type='sine';o.frequency.value=880;
+      g.gain.setValueAtTime(0.0001,ctx.currentTime+i*0.45);
+      g.gain.exponentialRampToValueAtTime(0.5,ctx.currentTime+i*0.45+0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001,ctx.currentTime+i*0.45+0.38);
+      o.connect(g);g.connect(ctx.destination);
+      o.start(ctx.currentTime+i*0.45);o.stop(ctx.currentTime+i*0.45+0.4);
+    }
+  }catch(e){}
+}
+function tToggle(){
+  if(tRun){tRemain=Math.max(0,tEnd-performance.now());tRun=false;$('sw-t-start').textContent=S.resume;status.textContent=S.paused;}
+  else{
+    if(tRemain<=0||tDone)tSetFromInputs();
+    if(tRemain<=0){status.textContent=S.setTime;return;}
+    tEnd=performance.now()+tRemain;tRun=true;tDone=false;disp.classList.remove('done');
+    $('sw-t-start').textContent=S.pause;status.textContent=S.counting;
+  }
+}
+$('sw-t-start').addEventListener('click',tToggle);
+$('sw-t-reset').addEventListener('click',function(){
+  tRun=false;tSetFromInputs();$('sw-t-start').textContent=S.start;tDraw();status.textContent=S.resetDone;
+});
+['sw-h','sw-m','sw-s'].forEach(function(id){$(id).addEventListener('input',function(){if(!tRun){tSetFromInputs();tDraw();}});});
+document.querySelectorAll('.sw-preset').forEach(function(b){
+  b.addEventListener('click',function(){
+    var sec=parseInt(b.getAttribute('data-sec'));
+    $('sw-h').value=Math.floor(sec/3600);$('sw-m').value=Math.floor(sec%3600/60);$('sw-s').value=sec%60;
+    tRun=false;$('sw-t-start').textContent=S.start;tSetFromInputs();tDraw();
+  });
+});
+/* tabs */
+function setMode(m){
+  mode=m;
+  $('sw-tab-sw').classList.toggle('on',m==='sw');
+  $('sw-tab-timer').classList.toggle('on',m==='timer');
+  $('sw-panel-sw').style.display=m==='sw'?'':'none';
+  $('sw-panel-timer').style.display=m==='timer'?'':'none';
+  if(m==='sw'){disp.classList.remove('done');swDraw();}else tDraw();
+}
+$('sw-tab-sw').addEventListener('click',function(){setMode('sw');});
+$('sw-tab-timer').addEventListener('click',function(){setMode('timer');});
+document.addEventListener('keydown',function(e){
+  var tag=(e.target&&e.target.tagName)||'';
+  if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
+  if(e.code==='Space'){e.preventDefault();if(mode==='sw')swToggle();else tToggle();}
+  else if((e.key==='l'||e.key==='L')&&mode==='sw'&&(swRun||swAcc>0)){laps.push(swNow());renderLaps();}
+  else if(e.key==='r'||e.key==='R'){if(mode==='sw')$('sw-reset').click();else $('sw-t-reset').click();}
+});
+tSetFromInputs();swDraw();loop();
+})();
+
+</script>
+</body>
+</html>

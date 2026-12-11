@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free List Randomizer — Shuffle Lists, Pick Winners &amp; Split Teams | Free Privacy Tools</title>
+<meta name="description" content="Paste any list and shuffle it fairly with crypto-grade randomness, pick random winners, or split names into balanced teams. Remove duplicates, copy results. Free and private in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free List Randomizer — Shuffle Lists, Pick Winners &amp; Split Teams | Free Privacy Tools">
+<meta property="og:description" content="Paste any list and shuffle it fairly with crypto-grade randomness, pick random winners, or split names into balanced teams. Remove duplicates, copy results. Free and private in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/list-randomizer.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/list-randomizer.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/list-randomizer.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/list-randomizer.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/list-randomizer.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/list-randomizer.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/list-randomizer.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/list-randomizer.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/list-randomizer.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.lr-out{border:1px solid var(--border);border-radius:10px;padding:14px;background:#f8fafc;margin:14px 0;min-height:60px}
+.lr-out ol{margin:0;padding-inline-start:22px}
+.lr-out li{margin:4px 0;font-size:16px}
+.lr-team{margin:10px 0}
+.lr-team h4{margin:0 0 6px;color:#2563eb}
+.lr-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+body.dark .lr-out{background:#0f172a}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "List Randomizer",
+      "url": "https://freetools.anwaardigital.com/tools/list-randomizer.html",
+      "description": "Paste any list and shuffle it fairly with crypto-grade randomness, pick random winners, or split names into balanced teams. Remove duplicates, copy results. Free and private in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the list randomizer free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Shuffling, picking winners, splitting teams and copying are all free, with no sign-up and no limit on list length."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my list uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything runs in your browser. Names and lists are never sent to a server, stored, or shared — safe for class lists and employee names."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How random is the shuffle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It uses the Fisher–Yates algorithm driven by your browser's cryptographic random generator (crypto.getRandomValues), the same source used for security keys. Every ordering of your list is equally likely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the same person win twice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Winners are picked without replacement from one shuffle, so each item can appear at most once in a single draw. If duplicates are kept in the list, a duplicated name has two chances — remove duplicates for one entry per person."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are teams kept balanced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The list is shuffled first, then dealt one by one into the teams in rotation, like dealing cards. Team sizes therefore differ by at most one, and no team is systematically stronger because of list order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does remove duplicates do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It keeps only the first occurrence of each line, ignoring capital letters, so \"Ali\", \"ali\" and \" Ali \" count as one entry. Turn it off if repeated lines are intentional, such as extra raffle tickets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many items can I shuffle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thousands comfortably. A list of 10,000 lines shuffles instantly; the practical limit is pasting and reading the result, not the maths."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I shuffle numbers, songs or tasks, not just names?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The tool treats every line as plain text. Shuffle a playlist, randomize question order for a quiz, decide who does which chore, or generate a random reading order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did I get the same order twice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With short lists, repeats are normal: a 3-item list has only 6 possible orders, so the same one returns often. That is genuine randomness, not a bug. Longer lists almost never repeat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it fair for a prize draw?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if used honestly: finalize the entry list first, remove duplicates if the rules say one entry per person, draw once, and publish the result. The cryptography guarantees fairness of the draw itself; the process around it is up to you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does shuffling change my original list?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The text in the box stays exactly as you typed it. Only the result area shows the new order, so you can shuffle again or adjust the list and redraw."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save the result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copy result puts a numbered plain-text version on your clipboard for messages, documents or spreadsheets. Nothing is saved on a server."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Random Tools / List Randomizer</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-number"/></svg> List Randomizer</h1><p>Paste a list — names, tasks, songs, anything, one item per line — and shuffle it into a truly random order, pick fair winners for a draw, or split everyone into balanced teams. Randomness comes from your browser's cryptographic generator, and nothing leaves your device.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="list-randomizer">
+
+<div class="field"><label for="lr-input">Your list (one item per line)</label><textarea id="lr-input" rows="9" placeholder="Ali
+Sara
+Ahmed
+Fatima
+Bilal"></textarea></div>
+<p class="mc-counts" id="lr-count"></p>
+<div class="row">
+<div class="field"><label for="lr-pickn">Winners to pick</label><input type="number" id="lr-pickn" min="1" step="1" value="1"></div>
+<div class="field"><label for="lr-teams">Number of teams</label><input type="number" id="lr-teams" min="2" step="1" value="2"></div>
+</div>
+<div class="checks"><label><input type="checkbox" id="lr-dedupe" checked> Remove duplicate lines</label></div>
+<div class="btn-row"><button class="btn" type="button" id="lr-shuffle">Shuffle list</button><button class="btn" type="button" id="lr-pick">Pick winners</button><button class="btn" type="button" id="lr-split">Split into teams</button><button class="btn secondary" type="button" id="lr-sample">Try sample</button><button class="btn secondary" type="button" id="lr-clear">Clear</button></div>
+<div class="lr-out" id="lr-out" aria-live="polite"><p class="mc-counts">Your shuffled list, winners or teams will appear here.</p></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="lr-copy" disabled>Copy result</button></div>
+<p class="lr-status" id="lr-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste or type your list into the big box, <strong>one item per line</strong> — names for a draw, students for groups, songs for a playlist, tasks for the day.</li><li>Blank lines are ignored and spaces at the ends of lines are trimmed automatically, so a list copied from a spreadsheet or a chat message works as it is.</li><li>Leave <strong>Remove duplicate lines</strong> switched on if the same name might appear twice by accident. Switch it off only when duplicates are deliberate — for example, weighted entries in a raffle.</li><li>Press <strong>Shuffle list</strong> to reorder the whole list randomly. Every press produces a fresh, independent order; the original list in the box is never changed.</li><li>To run a draw, set <strong>Winners to pick</strong> and press <strong>Pick winners</strong>. Winners are drawn without replacement, so the same person cannot win twice in one draw.</li><li>To make groups, set the <strong>Number of teams</strong> and press <strong>Split into teams</strong>. The shuffled list is dealt round-robin into the teams, so team sizes differ by at most one person.</li><li>Check the counter under the box: it shows how many items will actually be used after blank lines and duplicates are removed. If the number surprises you, fix the list before drawing.</li><li>Press <strong>Copy result</strong> to paste the numbered result into a message, a document or a spreadsheet. Team results copy as one line per team.</li><li>For a public draw, shuffle or pick once, in front of everyone, and copy the result immediately. Re-rolling until you like the outcome is not random any more.</li><li>Press <strong>Clear</strong> to start a new list. Nothing is uploaded or stored; closing the page discards your list completely.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the list randomizer free?</summary><p>Yes. Shuffling, picking winners, splitting teams and copying are all free, with no sign-up and no limit on list length.</p></details><details><summary>Is my list uploaded anywhere?</summary><p>No. Everything runs in your browser. Names and lists are never sent to a server, stored, or shared — safe for class lists and employee names.</p></details><details><summary>How random is the shuffle?</summary><p>It uses the Fisher–Yates algorithm driven by your browser&#x27;s cryptographic random generator (crypto.getRandomValues), the same source used for security keys. Every ordering of your list is equally likely.</p></details><details><summary>Can the same person win twice?</summary><p>No. Winners are picked without replacement from one shuffle, so each item can appear at most once in a single draw. If duplicates are kept in the list, a duplicated name has two chances — remove duplicates for one entry per person.</p></details><details><summary>How are teams kept balanced?</summary><p>The list is shuffled first, then dealt one by one into the teams in rotation, like dealing cards. Team sizes therefore differ by at most one, and no team is systematically stronger because of list order.</p></details><details><summary>What does remove duplicates do?</summary><p>It keeps only the first occurrence of each line, ignoring capital letters, so &quot;Ali&quot;, &quot;ali&quot; and &quot; Ali &quot; count as one entry. Turn it off if repeated lines are intentional, such as extra raffle tickets.</p></details><details><summary>How many items can I shuffle?</summary><p>Thousands comfortably. A list of 10,000 lines shuffles instantly; the practical limit is pasting and reading the result, not the maths.</p></details><details><summary>Can I shuffle numbers, songs or tasks, not just names?</summary><p>Yes. The tool treats every line as plain text. Shuffle a playlist, randomize question order for a quiz, decide who does which chore, or generate a random reading order.</p></details><details><summary>Why did I get the same order twice?</summary><p>With short lists, repeats are normal: a 3-item list has only 6 possible orders, so the same one returns often. That is genuine randomness, not a bug. Longer lists almost never repeat.</p></details><details><summary>Is it fair for a prize draw?</summary><p>Yes, if used honestly: finalize the entry list first, remove duplicates if the rules say one entry per person, draw once, and publish the result. The cryptography guarantees fairness of the draw itself; the process around it is up to you.</p></details><details><summary>Does shuffling change my original list?</summary><p>No. The text in the box stays exactly as you typed it. Only the result area shows the new order, so you can shuffle again or adjust the list and redraw.</p></details><details><summary>Can I save the result?</summary><p>Copy result puts a numbered plain-text version on your clipboard for messages, documents or spreadsheets. Nothing is saved on a server.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>List Randomizer — Complete Guide</h2>
+<h3>What is a list randomizer?</h3>
+<p>A list randomizer takes items you provide — usually names — and puts them in an order nobody chose. That sounds trivial until you need it: drawing a prize winner without arguments, forming classroom groups without favourites, deciding presentation order without negotiation, or shuffling a playlist so the same song does not always come first.</p>
+<p>The value is not the reordering itself but its neutrality. When a human picks, even honestly, patterns creep in: friends end up together, the same confident students present first, the winner is someone the organizer knows. A proper shuffle removes the human from the decision, and everyone can see that it did.</p>
+<p>This tool does three jobs with one list: shuffle the whole list, pick a set number of winners, and split the list into balanced teams. All three use the same fair shuffle underneath, and all three run privately in your browser.</p>
+<h3>How the shuffle works: Fisher–Yates</h3>
+<p>The algorithm is the Fisher–Yates shuffle, the standard method taught in computer science for exactly this job. Working from the last item backwards, it swaps each item with a randomly chosen item from those not yet placed. When it finishes, every possible ordering of the list is equally likely — no order is favoured, and no item is more likely to land early or late.</p>
+<p>That guarantee matters more than it sounds. The naive alternative — sorting by a random number attached to each item, or repeatedly picking a random item and removing it carelessly — can bias results when implemented badly. Fisher–Yates done correctly is provably uniform, which is why card games, exam systems and this tool use it.</p>
+<p>The random numbers themselves come from crypto.getRandomValues, your browser's cryptographic generator. Unlike the ordinary Math.random, which is designed for games and simulations, the cryptographic generator is built to be unpredictable even to someone who has seen previous outputs. For a prize draw, that is the difference between "probably fair" and "nobody could have rigged or predicted it".</p>
+<h3>Picking winners fairly</h3>
+<p>Picking winners is a shuffle followed by taking the first few items. Because the shuffle is uniform, every subset of winners of that size is equally likely, and because items are taken without replacement, nobody wins twice in the same draw.</p>
+<p>Fairness in practice depends on the list, not the draw. Decide the rules before you draw: one entry per person or one per purchase? Are staff eligible? Then prepare the list to match — remove duplicates for one entry each, or deliberately keep duplicates if extra entries were promised. The duplicate-removal switch exists precisely for this decision, and the item counter under the box lets you verify the entry count before anyone's hopes are raised.</p>
+<p>Draw once, publicly if you can, and copy the result straight away. The most common way draws become unfair is not rigged maths but quiet re-rolls: drawing again because the first winner was inconvenient. A single visible draw with a copied result is auditable; five private draws are not.</p>
+<h3>Splitting into teams</h3>
+<p>Team splitting shuffles the list and then deals people into teams in rotation — first shuffled person to team 1, second to team 2, and so on, wrapping around until everyone is placed. Dealing like cards guarantees the sizes differ by at most one: 23 students into 4 teams gives 6, 6, 6 and 5, never 9, 7, 4 and 3.</p>
+<p>Random teams solve a real classroom and workplace problem. Self-chosen groups reproduce friendship circles and skill clusters; teacher-chosen groups invite accusations of favouritism. Random groups mix people who would not choose each other, which is often where the learning — and the interesting project — happens.</p>
+<p>One honest limitation: random is not the same as balanced by skill. A shuffle can put all the strong players on one team by chance, especially with small groups. If skill balance matters, shuffle within skill bands — split your list into tiers, randomize each tier separately, and deal each tier across the teams. The tool makes the random part easy; the judgement about what to randomize remains yours.</p>
+<h3>Duplicates: the quiet fairness issue</h3>
+<p>A duplicated name is a doubled chance. Sometimes that is intended — a raffle where buying two tickets legitimately enters you twice. More often it is an accident: a name pasted from two class lists, a spreadsheet row copied twice, "Ali" and "ali" typed by different people.</p>
+<p>The remove-duplicates option keeps the first occurrence of each line and ignores capitalisation and surrounding spaces, which catches the common accidents. It cannot catch near-duplicates — "Muhammad Ali" versus "M. Ali" — so for an important draw, read the cleaned list once yourself. The counter tells you how many entries survived cleaning; if you expected 50 entrants and it says 47, three duplicates were hiding in the list.</p>
+<p>Decide the duplicate policy before the draw and say it out loud. Entrants accept losing a fair draw; they do not accept discovering afterwards that the winner had three entries.</p>
+<h3>Everyday uses beyond draws</h3>
+<p>Teachers shuffle name lists to call on students equitably, order presentations, and form groups. The same list reshuffled each lesson means everyone eventually goes first, last, and in the middle — and students can see the process is impartial.</p>
+<p>At home and at work, a shuffle settles small decisions without debate: who washes up this week, the order of agenda items nobody wants to present, which film from the watchlist tonight, the sequence of revision topics so the hard one is not always left last. Randomizing task order is also a genuine productivity trick — it breaks the habit of always starting with the easiest item.</p>
+<p>Writers and quiz-makers shuffle questions and answer options so position gives nothing away. Musicians and DJs shuffle set lists. Researchers randomize the order of survey questions or participant assignments. Anywhere order might bias an outcome, a shuffle is the cheapest insurance available.</p>
+<h3>Worked example: a classroom draw</h3>
+<p>A teacher has 28 students and needs 4 project teams, then one student to present first. She pastes the class list, leaves duplicate removal on, and checks the counter: 27 items. One name was in the list twice — exactly the accident the counter exists to catch. She fixes the list, the counter shows 28, and she splits into 4 teams: four teams of 7, dealt from one shuffle.</p>
+<p>For the presenter, she sets winners to 1 and picks from the same list. The result is copied into the class group chat immediately, so there is a timestamped record nobody can dispute. Total time: under a minute, and no student can claim the teams were arranged.</p>
+<p>Notice the order of operations: clean the list, verify the count, then draw once and publish. The tool supplies the randomness; the routine supplies the trust.</p>
+<h3>Common mistakes</h3>
+<ul><li><strong>Re-rolling until you like it:</strong> the moment you draw again because of who won, the draw stops being random. Decide beforehand that the first result stands.</li><li><strong>Forgetting duplicates:</strong> a name twice in the list has twice the chance. Check the counter against the number of entrants you expect.</li><li><strong>One item split across lines:</strong> "Maryam\nBibi" is two entrants, not one. Keep each entry on a single line.</li><li><strong>Expecting no repeats in short lists:</strong> with 3 items there are only 6 orders; repeats are what randomness looks like.</li><li><strong>Confusing random with balanced:</strong> a shuffle does not spread skill evenly. Randomize within tiers if balance matters.</li><li><strong>Editing the list after seeing the result:</strong> removing a winner and redrawing is rigging, however good the reason sounds. Set eligibility rules first.</li></ul>
+<h3>How random is random enough?</h3>
+<p>For shuffling a playlist, any randomness works. For a prize with money attached, you want two properties: uniformity (every outcome equally likely) and unpredictability (nobody can foresee or influence the result). Fisher–Yates provides the first; the cryptographic generator provides the second. Together they are the same standard used by online card games and security software.</p>
+<p>What no tool can provide is proof after the fact. If a draw must be verifiable later — a large public raffle, a legal process — record the entry list and the draw itself, for example with a screen recording, and publish both. This tool's job is to make the draw itself beyond reproach; documentation makes it beyond dispute.</p>
+<p>It is also worth knowing what randomness cannot do: it cannot make a small sample representative. Picking 3 winners from 300 entrants will sometimes pick three people from the same town or class. That clustering is not evidence of rigging — genuine randomness clumps more than human intuition expects.</p>
+<h3>Privacy</h3>
+<p>Lists of names are personal data. A class list, an employee roster or a customer draw list should not be uploaded to a stranger's server just to shuffle it. This tool runs entirely in your browser: the list never leaves your device, is never logged, and disappears when you close the page. The copy button writes only to your own clipboard. You can use it on a shared computer safely — just close the tab when you finish.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Random Number Generator</h3><p>Generate secure random numbers in any range, with a unique-numbers option, using our free random number tool. Try free now! Runs fully in your browser.</p></a><a class="tool-card" href="./coin-flip.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-coin-flip"/></svg></div><h3>Coin Flip</h3><p>Flip a virtual coin — heads or tails with live flip stats — using our free coin flip simulator. Fair, random and unlimited. Try free now! Unlimited use.</p></a><a class="tool-card" href="./dice-roller.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-dice-roller"/></svg></div><h3>Dice Roller</h3><p>Roll any number of dice with any number of sides using our free dice roller. Perfect for board games and RPGs. Try free now! Runs fully in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"count": "Items ready: {n}", "needTwo": "Add at least two items, one per line.", "shuffled": "Shuffled {n} items into a new random order.", "picked": "Picked {n} winner(s) from {t} items.", "splitDone": "Split {n} items into {g} teams.", "team": "Team {n}", "copied": "Result copied to the clipboard.", "copyFail": "Copy failed — select the result and copy it manually.", "cleared": "List cleared.", "sampleDone": "Sample list loaded — now shuffle, pick or split.", "resultHint": "Your shuffled list, winners or teams will appear here.", "sample": ["Ali", "Sara", "Ahmed", "Fatima", "Bilal", "Ayesha", "Usman", "Maryam", "Hassan", "Zainab"]};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('lr-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function items(){
+  var lines=$('lr-input').value.split(/\r?\n/).map(function(x){return x.trim();}).filter(function(x){return x.length>0;});
+  if($('lr-dedupe').checked){
+    var seen={},out=[];
+    lines.forEach(function(x){var k=x.toLowerCase();if(!seen[k]){seen[k]=1;out.push(x);}});
+    lines=out;
+  }
+  return lines;
+}
+function randInt(n){
+  var buf=new Uint32Array(1),limit=Math.floor(4294967296/n)*n;
+  do{crypto.getRandomValues(buf);}while(buf[0]>=limit);
+  return buf[0]%n;
+}
+function shuffled(arr){
+  var a=arr.slice();
+  for(var i=a.length-1;i>0;i--){var j=randInt(i+1);var t=a[i];a[i]=a[j];a[j]=t;}
+  return a;
+}
+var lastText='';
+function show(html,text,msg){
+  $('lr-out').innerHTML=html;lastText=text;$('lr-copy').disabled=!text;status(msg);
+}
+function need(arr){if(arr.length<2){status(S.needTwo,true);return false;}return true;}
+function count(){
+  var n=items().length;
+  $('lr-count').textContent=S.count.replace('{n}',n);
+}
+$('lr-input').addEventListener('input',count);
+$('lr-dedupe').addEventListener('change',count);
+$('lr-shuffle').addEventListener('click',function(){
+  var a=items();if(!need(a))return;
+  var r=shuffled(a);
+  show('<ol>'+r.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol>',
+       r.map(function(x,i){return (i+1)+'. '+x;}).join('\n'),
+       S.shuffled.replace('{n}',r.length));
+});
+$('lr-pick').addEventListener('click',function(){
+  var a=items();if(!need(a))return;
+  var n=parseInt($('lr-pickn').value)||1;
+  n=Math.max(1,Math.min(n,a.length));
+  var r=shuffled(a).slice(0,n);
+  show('<ol>'+r.map(function(x){return '<li><strong>'+esc(x)+'</strong></li>';}).join('')+'</ol>',
+       r.map(function(x,i){return (i+1)+'. '+x;}).join('\n'),
+       S.picked.replace('{n}',n).replace('{t}',a.length));
+});
+$('lr-split').addEventListener('click',function(){
+  var a=items();if(!need(a))return;
+  var g=parseInt($('lr-teams').value)||2;
+  g=Math.max(2,Math.min(g,a.length));
+  var r=shuffled(a),teams=[];
+  for(var i=0;i<g;i++)teams.push([]);
+  r.forEach(function(x,i){teams[i%g].push(x);});
+  var html='',lines=[];
+  teams.forEach(function(t,i){
+    var name=S.team.replace('{n}',i+1);
+    html+='<div class="lr-team"><h4>'+esc(name)+' ('+t.length+')</h4><ol>'+t.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></div>';
+    lines.push(name+': '+t.join(', '));
+  });
+  show(html,lines.join('\n'),S.splitDone.replace('{g}',g).replace('{n}',a.length));
+});
+$('lr-sample').addEventListener('click',function(){
+  $('lr-input').value=S.sample.join('\n');count();status(S.sampleDone);
+});
+$('lr-clear').addEventListener('click',function(){
+  $('lr-input').value='';count();
+  $('lr-out').innerHTML='<p class="mc-counts">'+esc(S.resultHint)+'</p>';
+  lastText='';$('lr-copy').disabled=true;status(S.cleared);
+});
+$('lr-copy').addEventListener('click',function(){
+  if(!lastText)return;
+  navigator.clipboard.writeText(lastText).then(function(){status(S.copied);},function(){status(S.copyFail,true);});
+});
+count();
+})();
+
+</script>
+</body></html>

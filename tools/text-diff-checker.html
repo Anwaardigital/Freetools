@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Text Diff Checker — Compare Two Texts Line by Line | Free Privacy Tools</title>
+<meta name="description" content="Compare two texts and see exactly what changed: added and removed lines, word-level highlights, similarity percentage and statistics. Free, private, runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Text Diff Checker — Compare Two Texts Line by Line | Free Privacy Tools">
+<meta property="og:description" content="Compare two texts and see exactly what changed: added and removed lines, word-level highlights, similarity percentage and statistics. Free, private, runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.df-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.df-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.df-stat b{display:block;font-size:22px;color:#2563eb}
+.df-stat span{font-size:12px;color:var(--muted)}
+body.dark .df-stat{background:#0f172a}
+.df-result{border:1px solid var(--border);border-radius:10px;overflow:auto;margin:12px 0;font-family:monospace;font-size:14px;line-height:1.6}
+.df-line{padding:2px 10px;white-space:pre-wrap;word-break:break-word}
+.df-add{background:#dcfce7}.df-del{background:#fee2e2}.df-same{color:var(--muted)}
+body.dark .df-add{background:#14532d}body.dark .df-del{background:#7f1d1d}
+.df-add mark{background:#86efac;color:inherit;padding:0 1px;border-radius:2px}
+.df-del mark{background:#fca5a5;color:inherit;padding:0 1px;border-radius:2px}
+.df-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Text Diff Checker",
+      "url": "https://freetools.anwaardigital.com/tools/text-diff-checker.html",
+      "description": "Compare two texts and see exactly what changed: added and removed lines, word-level highlights, similarity percentage and statistics. Free, private, runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this text diff checker free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Comparing, swapping and copying the diff are all free, with no sign-up and no limit on normal text sizes. Everything runs in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my texts uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The comparison happens entirely in your browser with JavaScript. Your texts are never sent to a server, stored, or shared — safe for contracts, drafts and private documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the comparison work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool splits both texts into lines and finds the longest common sequence of lines using the LCS algorithm — the same idea behind version control systems like Git. Lines only in the second text are additions; lines only in the first are removals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the colours mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Green lines with a + sign were added in the changed text. Red lines with a − sign were removed from the original. Grey lines are identical in both. Highlighted words inside a line show exactly which words changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the similarity percentage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is based on unchanged lines: twice the number of matching lines divided by the total lines in both texts. 100% means identical; 50% means roughly half the lines match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"ignore whitespace\" do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lines are compared after collapsing runs of spaces and tabs and trimming the ends, so re-indented code or text copied with extra spaces does not show up as changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"ignore letter case\" do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both texts are lowercased before comparing, so changes that only affect capitalisation — \"Hello\" becoming \"hello\" — are not reported as differences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compare code with this tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Code comparison is one of its main uses. Turn on \"ignore whitespace\" if indentation changed, and the word-level highlighting will show exactly which tokens changed on each line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much text can I compare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thousands of lines compare instantly. Extremely large inputs — where the line counts multiplied together exceed about four million — are refused with a message, because the comparison table would be too big for the browser. Compare such files in sections."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I copy or share the result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Copy diff puts a plain-text version on your clipboard with + for added lines, − for removed lines and two spaces for unchanged lines, ready to paste into an email, chat or document."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a moved paragraph show as removed and added?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The LCS algorithm matches lines in order. A paragraph moved to a different place cannot match in its new position without breaking the order, so it appears as a removal at the old place and an addition at the new place — the same behaviour as Git diff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with Urdu, Arabic and other languages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lines and words are compared as text, whatever the script — Urdu, Arabic, Hindi, Turkish, Persian and English all work, including right-to-left text."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Text Tools / Text Diff Checker</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg> Text Diff Checker</h1><p>Paste two versions of a text and see every difference: added lines in green, removed lines in red, changed words highlighted, plus a similarity score and full statistics. Free and private — nothing is uploaded.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="text-diff-checker">
+<div class="row">
+<div class="field"><label for="df-a">Original text</label><textarea id="df-a" rows="10" placeholder="Paste the first (original) text here…"></textarea></div>
+<div class="field"><label for="df-b">Changed text</label><textarea id="df-b" rows="10" placeholder="Paste the second (changed) text here…"></textarea></div>
+</div>
+<div class="field"><label>Options</label><div class="checks"><label><input type="checkbox" id="df-ws"> Ignore whitespace differences</label> <label><input type="checkbox" id="df-case"> Ignore letter case</label></div></div>
+<div class="btn-row"><button class="btn" type="button" id="df-compare">Compare texts</button><button class="btn secondary" type="button" id="df-swap">Swap</button><button class="btn secondary" type="button" id="df-sample">Try sample</button><button class="btn secondary" type="button" id="df-clear">Clear</button><button class="btn secondary" type="button" id="df-copy" disabled>Copy diff</button></div>
+<p class="df-status" id="df-status" aria-live="polite"></p>
+<div id="df-out" style="display:none"><h3 style="margin-top:20px">Statistics</h3><div class="df-stats" id="df-stats"></div>
+<h3>Differences</h3><div class="df-result" id="df-result"></div></div>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste the first version into the <strong>Original text</strong> box — an old draft, a contract, code, an essay, or any text you want to compare.</li><li>Paste the second version into the <strong>Changed text</strong> box. Line breaks matter: the comparison works line by line, so keep the same line structure in both boxes.</li><li>Tick <strong>Ignore whitespace differences</strong> if extra spaces or indentation should not count as changes — useful for code and copied text.</li><li>Tick <strong>Ignore letter case</strong> if "Hello" and "hello" should be treated as the same word.</li><li>Press <strong>Compare texts</strong>. Green lines were added, red lines were removed, and grey lines are unchanged.</li><li>Inside a changed line, the exact words that changed are <strong>highlighted</strong>, so you can spot a single altered word in a long sentence.</li><li>Read the <strong>Statistics</strong>: similarity percentage, lines and words added or removed, and the net character change.</li><li>Use <strong>Swap</strong> to reverse the comparison, <strong>Copy diff</strong> to copy the result with + and − markers, or <strong>Clear</strong> to start again.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this text diff checker free?</summary><p>Yes. Comparing, swapping and copying the diff are all free, with no sign-up and no limit on normal text sizes. Everything runs in your browser.</p></details><details><summary>Are my texts uploaded anywhere?</summary><p>No. The comparison happens entirely in your browser with JavaScript. Your texts are never sent to a server, stored, or shared — safe for contracts, drafts and private documents.</p></details><details><summary>How does the comparison work?</summary><p>The tool splits both texts into lines and finds the longest common sequence of lines using the LCS algorithm — the same idea behind version control systems like Git. Lines only in the second text are additions; lines only in the first are removals.</p></details><details><summary>What do the colours mean?</summary><p>Green lines with a + sign were added in the changed text. Red lines with a − sign were removed from the original. Grey lines are identical in both. Highlighted words inside a line show exactly which words changed.</p></details><details><summary>What is the similarity percentage?</summary><p>It is based on unchanged lines: twice the number of matching lines divided by the total lines in both texts. 100% means identical; 50% means roughly half the lines match.</p></details><details><summary>What does &quot;ignore whitespace&quot; do?</summary><p>Lines are compared after collapsing runs of spaces and tabs and trimming the ends, so re-indented code or text copied with extra spaces does not show up as changed.</p></details><details><summary>What does &quot;ignore letter case&quot; do?</summary><p>Both texts are lowercased before comparing, so changes that only affect capitalisation — &quot;Hello&quot; becoming &quot;hello&quot; — are not reported as differences.</p></details><details><summary>Can I compare code with this tool?</summary><p>Yes. Code comparison is one of its main uses. Turn on &quot;ignore whitespace&quot; if indentation changed, and the word-level highlighting will show exactly which tokens changed on each line.</p></details><details><summary>How much text can I compare?</summary><p>Thousands of lines compare instantly. Extremely large inputs — where the line counts multiplied together exceed about four million — are refused with a message, because the comparison table would be too big for the browser. Compare such files in sections.</p></details><details><summary>Can I copy or share the result?</summary><p>Yes. Copy diff puts a plain-text version on your clipboard with + for added lines, − for removed lines and two spaces for unchanged lines, ready to paste into an email, chat or document.</p></details><details><summary>Why does a moved paragraph show as removed and added?</summary><p>The LCS algorithm matches lines in order. A paragraph moved to a different place cannot match in its new position without breaking the order, so it appears as a removal at the old place and an addition at the new place — the same behaviour as Git diff.</p></details><details><summary>Does it work with Urdu, Arabic and other languages?</summary><p>Yes. Lines and words are compared as text, whatever the script — Urdu, Arabic, Hindi, Turkish, Persian and English all work, including right-to-left text.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Text Diff Checker — Complete Guide</h2>
+<h3>What is a text diff checker?</h3><p>A text diff checker compares two versions of a text and shows exactly what changed between them. Instead of reading both versions side by side and hunting for differences with your eyes — slow, tiring and error-prone — the tool does the hunting for you: lines that were added appear in green, lines that were removed appear in red, and lines that stayed the same fade into the background. What remains is a clear, honest picture of the change.</p><p>Writers use diff checkers to see what an editor changed in their draft. Programmers use them to review code changes before committing. Lawyers and business owners compare contract versions to spot a quietly altered clause. Students check what changed between two drafts of an essay. Whenever the question is "what is different between these two texts?", a diff is the fastest reliable answer.</p><h3>How line-by-line comparison works</h3><p>The comparison starts by splitting each text into lines. Then the tool looks for the longest sequence of lines that appears in both texts in the same order — computer scientists call this the longest common subsequence, or LCS. Those matching lines are the unchanged backbone of the document. Everything in the original that is not part of that backbone was removed; everything in the changed text that is not part of it was added.</p><p>This is the same core idea used by Git, the version control system behind most software, and by the diff command that has shipped with Unix-like systems for decades. Because the algorithm respects order, it understands structure: insert a paragraph in the middle and only that paragraph shows as added, while everything after it still matches. A naive comparison that simply checks line 1 against line 1, line 2 against line 2, would report the whole rest of the document as changed.</p><h3>Word-level highlighting inside changed lines</h3><p>Line-level diff alone can hide small but important changes. If one word changes inside a long sentence — a price, a date, a name, a "not" quietly inserted — the whole line shows as removed and added, and you still have to find the difference yourself. That is why this tool goes one level deeper: when a removed line and an added line sit next to each other, it compares them word by word and highlights only the words that actually changed.</p><p>The same LCS method runs again at word level, splitting the lines into words and spaces. Words present only in the old line are highlighted in red; words present only in the new line are highlighted in green. A changed price or a swapped name jumps out immediately, even in a dense paragraph of legal or technical text.</p><h3>Reading the statistics</h3><p>Above the diff, the statistics panel summarises the change numerically. Similarity is the headline number: twice the unchanged lines divided by the total lines in both texts, as a percentage. Two identical texts score 100%. A light edit might score 95%. A complete rewrite scores near zero. It is a quick way to judge whether you are looking at a tweak or a transformation.</p><p>Lines added and removed count whole lines, while words added and removed run the same comparison at word level across the full text, catching edits inside lines. Characters added and removed show the net size change — how much longer or shorter the new text is overall. Together these numbers answer the practical questions: how big is this change, and is it mostly additions, mostly deletions, or a rewrite?</p><h3>Ignore whitespace: when spaces should not count</h3><p>Whitespace differences are the most common source of false alarms in a diff. Code gets re-indented by an editor, text copied from a PDF gains double spaces, a trailing space sneaks onto the end of a line — and suddenly dozens of lines report as changed when nothing meaningful moved. The ignore-whitespace option collapses runs of spaces and tabs into one and trims line ends before comparing, so only real content changes remain.</p><p>Turn it on when comparing code that was reformatted, text pasted from different sources, or documents converted between formats. Leave it off when whitespace itself is the content — poetry, formatted tables, or checking whether a file uses tabs or spaces.</p><h3>Ignore case: when capitalisation should not count</h3><p>The ignore-case option lowercases both texts before comparing, so "The" and "the", or "IBAN" and "iban", count as the same word. This is useful when a document has been through a tool that changed capitalisation, when comparing headings that were restyled, or when you simply do not care about case for the task at hand.</p><p>Like whitespace, it is a judgement call. For contracts and code, case can matter — a variable renamed from total to Total is a real change in most languages. For prose drafts and data lists, ignoring case usually removes noise and leaves the changes you actually want to review.</p><h3>Comparing contracts and important documents</h3><p>Few uses of a diff checker matter more than contract comparison. When a counterparty returns a revised agreement, the changes are rarely announced in full. A clause softened here, a deadline moved there, a liability cap quietly lowered — reading the whole document again and trusting your memory of the original is exactly how such changes slip through. Pasting both versions into a diff checker makes every altered line visible in seconds.</p><p>The word-level highlighting is especially valuable here: a single changed number in a payment term or a deleted "not" in an obligation stands out in colour. Because this tool runs entirely in your browser, the contract text never leaves your device — an important point for confidential documents that should not be pasted into a stranger’s server.</p><h3>Comparing code and configuration files</h3><p>Programmers live in diffs. Before committing, reviewing what actually changed catches debug statements left behind, accidental edits and half-finished experiments. This checker is handy when you have two versions of a file outside a Git repository — a config file from a server and your local copy, a snippet from a forum and your adapted version, or output from two runs of a script.</p><p>For code, try ignore-whitespace when a formatter has re-indented everything, and remember that a moved function will show as a removal plus an addition. The copy-diff button produces the familiar + and − format, ready to paste into a chat, an issue report or a code review comment.</p><h3>Checking essays, articles and edited drafts</h3><p>Writers and students can see exactly what an editor, teacher or collaborator changed. Paste your submitted draft as the original and the returned version as the changed text: every reworded sentence, deleted paragraph and inserted suggestion appears in colour. It turns vague feedback into a concrete list of edits you can accept, reject or learn from.</p><p>It also helps with your own revisions. Compare yesterday’s draft with today’s to confirm the rewrite actually improved the weak section — and did not accidentally delete a paragraph you meant to keep. The similarity score tells you at a glance whether you edited lightly or rewrote heavily.</p><h3>Why moved text shows as removed and added</h3><p>New users are sometimes surprised when a paragraph that was simply moved appears twice — once red, once green. This is not a bug; it is how order-respecting comparison works. The LCS backbone matches lines in sequence, so a block that jumps to a new position cannot be part of the backbone in both places. The algorithm reports the honest minimum: these lines left here, and these lines arrived there.</p><p>Git and every standard diff tool behave the same way. If you only need to know whether the same content exists somewhere in both texts, compare sorted versions of the lines instead. But for understanding how a document evolved — which is usually the real question — the removal-plus-addition view is the correct and familiar one.</p><h3>Limits: very large texts</h3><p>The LCS comparison builds a table whose size is the number of lines in one text multiplied by the number in the other. For thousands of lines that is fine and instant. For enormous inputs — say two files of ten thousand lines each — the table would need a hundred million cells, which would freeze or crash the browser tab. This tool refuses such inputs with a clear message instead of hanging.</p><p>In practice, compare large files in sections: chapter by chapter, or the region you suspect changed. If you routinely diff huge files, a desktop tool like Git or a dedicated diff application is the right instrument. For documents, drafts, contracts and everyday code files, the browser comparison here is more than fast enough.</p><h3>Privacy: your texts never leave the browser</h3><p>Both texts, the comparison and the result exist only in your browser tab. Nothing is uploaded, stored on a server, or shared. That makes this checker safe for the very documents where diffing matters most: contracts, unpublished manuscripts, private correspondence, credentials-adjacent config files and exam material.</p><p>Close the tab and the texts are gone. The only way anything leaves is if you press Copy diff and paste it somewhere yourself. Free, private and instant is exactly what a small everyday tool like this should be.</p></div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Get live character, line and whitespace-free counts for any text you type or paste. Useful for posts and forms with character limits. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more in one click. Useful for cleaning up headings, code or pasted text. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+var S={"original": "Original text", "changed": "Changed text", "phA": "Paste the first (original) text here…", "phB": "Paste the second (changed) text here…", "options": "Options", "ignoreWs": "Ignore whitespace differences", "ignoreCase": "Ignore letter case", "compare": "Compare texts", "swap": "Swap", "sample": "Try sample", "clear": "Clear", "copyDiff": "Copy diff", "stats": "Statistics", "result": "Differences", "similarity": "Similarity", "linesAdded": "Lines added", "linesRemoved": "Lines removed", "linesSame": "Lines unchanged", "wordsAdded": "Words added", "wordsRemoved": "Words removed", "charsAdded": "Characters added (net)", "charsRemoved": "Characters removed (net)", "enterBoth": "Please paste text into at least one box first.", "tooBig": "These texts are too large to compare line by line in the browser. Try smaller sections.", "identical": "The two texts are identical (with the selected options).", "done": "Comparison complete: {a} line(s) added, {r} removed, {s}% similar.", "copied": "Diff copied to clipboard.", "copyFail": "Copy failed — select the result and copy it manually.", "sampleA": "The quick brown fox jumps over the lazy dog.\nOur shop opens at nine in the morning.\nFree delivery on all orders over fifty dollars.\nContact us for more information.", "sampleB": "The quick red fox jumps over the lazy dog.\nOur shop opens at eight in the morning.\nFree delivery on all orders over thirty dollars.\nContact us today for more information and offers."};
+
+(function(){
+function $(id){return document.getElementById(id);}
+var lastDiff='';
+function norm(s){var v=s;if($('df-case').checked)v=v.toLowerCase();if($('df-ws').checked)v=v.replace(/\s+/g,' ').trim();return v;}
+function lcsOps(a,b){
+ var n=a.length,m=b.length;
+ if(n*m>4000000)return null;
+ var dp=[];for(var i=0;i<=n;i++){dp.push(new Int32Array(m+1));}
+ for(i=n-1;i>=0;i--)for(var j=m-1;j>=0;j--)dp[i][j]=(a[i]===b[j])?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+ var ops=[],x=0,y=0;
+ while(x<n&&y<m){if(a[x]===b[y]){ops.push(['same',x,y]);x++;y++;}
+  else if(dp[x+1][y]>=dp[x][y+1]){ops.push(['del',x,-1]);x++;}
+  else{ops.push(['add',-1,y]);y++;}}
+ while(x<n){ops.push(['del',x,-1]);x++;}
+ while(y<m){ops.push(['add',-1,y]);y++;}
+ return ops;}
+function words(s){return s.split(/\s+/).filter(function(w){return w.length;});}
+function wordDiffHTML(oldLine,newLine,side){
+ var a=oldLine.split(/(\s+)/),b=newLine.split(/(\s+)/);
+ var na=a.map(norm),nb=b.map(norm);
+ var ops=lcsOps(na,nb);if(!ops)return null;
+ var html='';
+ ops.forEach(function(op){
+  if(side==='del'&&(op[0]==='same'||op[0]==='del')){
+   var t=esc(a[op[1]]);html+=(op[0]==='del'&&a[op[1]].trim())?'<mark>'+t+'</mark>':t;}
+  if(side==='add'&&(op[0]==='same'||op[0]==='add')){
+   var t2=esc(b[op[2]]);html+=(op[0]==='add'&&b[op[2]].trim())?'<mark>'+t2+'</mark>':t2;}
+ });
+ return html;}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function compare(){
+ var A=$('df-a').value,B=$('df-b').value;
+ if(!A&&!B){$('df-status').textContent=S.enterBoth;return;}
+ var la=A?A.split('\n'):[],lb=B?B.split('\n'):[];
+ var ops=lcsOps(la.map(norm),lb.map(norm));
+ if(!ops){$('df-status').textContent=S.tooBig;return;}
+ var added=0,removed=0,same=0;
+ ops.forEach(function(o){if(o[0]==='add')added++;else if(o[0]==='del')removed++;else same++;});
+ var wa=words(A),wb=words(B);
+ var wops=lcsOps(wa.map(norm),wb.map(norm));
+ var wAdd=0,wDel=0;
+ if(wops)wops.forEach(function(o){if(o[0]==='add')wAdd++;else if(o[0]==='del')wDel++;});
+ var sim=(la.length+lb.length)?Math.round(200*same/(la.length+lb.length)):100;
+ var stats=[[sim+'%',S.similarity],[added,S.linesAdded],[removed,S.linesRemoved],[same,S.linesSame],[wAdd,S.wordsAdded],[wDel,S.wordsRemoved],[Math.max(0,B.length-A.length),S.charsAdded],[Math.max(0,A.length-B.length),S.charsRemoved]];
+ $('df-stats').innerHTML=stats.map(function(s){return '<div class="df-stat"><b>'+s[0]+'</b><span>'+esc(s[1])+'</span></div>';}).join('');
+ // pair consecutive del/add blocks for word-level highlight
+ var paired={};
+ for(var i=0;i<ops.length;i++){
+  if(ops[i][0]==='del'){var dels=[],adds=[],j=i;
+   while(j<ops.length&&ops[j][0]==='del'){dels.push(j);j++;}
+   var k=j;while(k<ops.length&&ops[k][0]==='add'){adds.push(k);k++;}
+   var pairs=Math.min(dels.length,adds.length);
+   for(var p=0;p<pairs;p++){paired[dels[p]]=ops[adds[p]][2];paired[adds[p]]=ops[dels[p]][1];}
+   i=k-1;}}
+ var html='',plain=[];
+ ops.forEach(function(o,idx){
+  if(o[0]==='same'){html+='<div class="df-line df-same">&nbsp;&nbsp;'+esc(la[o[1]])+'</div>';plain.push('  '+la[o[1]]);}
+  else if(o[0]==='del'){var inner=(idx in paired)?wordDiffHTML(la[o[1]],lb[paired[idx]],'del'):null;
+   html+='<div class="df-line df-del">- '+(inner!==null?inner:esc(la[o[1]]))+'</div>';plain.push('- '+la[o[1]]);}
+  else{var inner2=(idx in paired)?wordDiffHTML(la[paired[idx]],lb[o[2]],'add'):null;
+   html+='<div class="df-line df-add">+ '+(inner2!==null?inner2:esc(lb[o[2]]))+'</div>';plain.push('+ '+lb[o[2]]);}
+ });
+ $('df-result').innerHTML=html||'<div class="df-line df-same">'+esc(S.identical)+'</div>';
+ lastDiff=plain.join('\n');$('df-copy').disabled=false;$('df-out').style.display='block';
+ $('df-status').textContent=(added===0&&removed===0)?S.identical:S.done.replace('{a}',added).replace('{r}',removed).replace('{s}',sim);}
+$('df-compare').addEventListener('click',compare);
+$('df-swap').addEventListener('click',function(){var t=$('df-a').value;$('df-a').value=$('df-b').value;$('df-b').value=t;compare();});
+$('df-clear').addEventListener('click',function(){$('df-a').value='';$('df-b').value='';$('df-out').style.display='none';$('df-status').textContent='';$('df-copy').disabled=true;lastDiff='';});
+$('df-sample').addEventListener('click',function(){$('df-a').value=S.sampleA;$('df-b').value=S.sampleB;compare();});
+$('df-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText(lastDiff).then(function(){$('df-status').textContent=S.copied;},function(){$('df-status').textContent=S.copyFail;});});
+['df-ws','df-case'].forEach(function(id){$(id).addEventListener('change',function(){if($('df-out').style.display!=='none')compare();});});
+})();
+
+</script>
+</body></html>

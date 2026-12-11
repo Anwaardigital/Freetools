@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free RGBA to HEX Converter — HEX8, CSS rgba() &amp; HSL | Free Privacy Tools</title>
+<meta name="description" content="Convert RGBA colours to HEX and back with sliders: HEX8 with alpha, HEX, CSS rgb(), rgba() and hsla() output, checkerboard preview and copy buttons. Free, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free RGBA to HEX Converter — HEX8, CSS rgba() &amp; HSL | Free Privacy Tools">
+<meta property="og:description" content="Convert RGBA colours to HEX and back with sliders: HEX8 with alpha, HEX, CSS rgb(), rgba() and hsla() output, checkerboard preview and copy buttons. Free, no signup.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/rgba-to-hex-converter.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.ft-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.rgba-preview{height:150px;border:1px solid var(--border);border-radius:12px;background:repeating-conic-gradient(#cbd5e1 0% 25%,#fff 0% 50%) 0 0/24px 24px;position:relative;overflow:hidden;margin:12px 0}
+.rgba-preview i{position:absolute;inset:0;display:block}
+.rgba-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.rgba-grid .field{margin:0}
+.rgba-chan{display:flex;gap:8px;align-items:center}
+.rgba-chan input[type=range]{flex:1}
+.rgba-chan input[type=number]{width:76px}
+.rgba-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:12px 0}
+.rgba-card{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc}
+.rgba-card b{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+.rgba-card code{font-size:15px;word-break:break-all}
+.rgba-card .btn{margin-top:8px;padding:6px 12px;font-size:13px}
+.rgba-recent{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.rgba-swatch{width:40px;height:40px;border-radius:8px;border:1px solid var(--border);cursor:pointer;padding:0;background:repeating-conic-gradient(#cbd5e1 0% 25%,#fff 0% 50%) 0 0/12px 12px;position:relative;overflow:hidden}
+.rgba-swatch i{position:absolute;inset:0;display:block}
+body.dark .rgba-card{background:#0f172a}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "RGBA to HEX Converter",
+      "url": "https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html",
+      "description": "Convert RGBA colours to HEX and back with sliders: HEX8 with alpha, HEX, CSS rgb(), rgba() and hsla() output, checkerboard preview and copy buttons. Free, no signup.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the RGBA to HEX converter free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Converting in both directions, all CSS outputs, copying, random colours and recent colours are free, with no sign-up and no limits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is RGBA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RGBA describes a colour with four numbers: Red, Green and Blue from 0 to 255, plus Alpha for opacity. In CSS, alpha is written from 0 (transparent) to 1 (solid); this tool shows it as a percentage, which most people find easier to think in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is HEX8?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HEX8 is the eight-digit hex code: two digits each for red, green, blue and alpha, like #2563EBCC. The last pair, CC here, is the alpha channel — 80% opacity in this example. Modern browsers, Android and iOS all support HEX8."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is alpha converted between percent and hex?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Percent alpha is scaled to a byte from 0 to 255, then written in hexadecimal. 100% becomes FF, 80% becomes CC, 50% becomes 80 (127.5 rounds to 128), and 0% becomes 00. Converting back divides by 255, so some percentages round-trip with a tiny rounding difference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert HEX to RGBA as well?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the converter works both ways. Paste any 3, 4, 6 or 8 digit hex code and the sliders, preview and CSS outputs update to match, including the alpha channel when the code has one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between rgb() and rgba() in CSS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "rgb() sets a solid colour from red, green and blue. rgba() adds a fourth alpha value for transparency. Modern CSS also accepts the space-and-slash form rgb(37 99 235 / 0.8); the comma form this tool outputs works everywhere, including older browsers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why preview over a checkerboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A checkerboard is the standard way to show transparency: the more of the pattern shows through, the more transparent the colour is. Without it, a semi-transparent colour on a white page looks like a solid pale colour, which is misleading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is HSL, and why show hsla()?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HSL describes colour by hue (the angle on the colour wheel), saturation and lightness, which many designers find easier to adjust than RGB: keep the hue, change lightness for shades. hsla() adds alpha. The tool converts your RGBA colour to hsla() so you can use whichever system your project prefers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my colours saved or uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything runs in your browser. Recent colours are kept only in this tab's memory for the session and disappear when you close it; nothing is uploaded or stored on a server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my colour look different on another screen or in print?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Screens vary in calibration and brightness, and print uses CMYK inks with a smaller colour range than screens. For brand-critical colours, test on the actual devices and materials your audience will use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make a colour lighter or darker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The quickest way is the hsla() output: raise lightness for a lighter shade, lower it for a darker one, keeping hue and saturation. In RGB terms, adding the same amount to all three channels lightens towards white, and scaling them down darkens towards black."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use these codes in Android, iOS and design tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. HEX and HEX8 are understood by Android (as #AARRGGBB in some contexts — note the alpha position differs), iOS colour pickers, Figma, Photoshop and every web browser. Check your platform's expected alpha position when using eight-digit codes outside CSS."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Colour Tools / RGBA to HEX Converter</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hex-to-rgb"/></svg> RGBA to HEX Converter</h1><p>Convert colours between RGBA and HEX in both directions. Move the red, green, blue and alpha sliders, type values, paste a hex code, or pick a colour — and instantly get HEX8 with alpha, plain HEX, CSS rgb(), rgba() and hsla() code, previewed over a checkerboard so transparency is visible. Copy any format in one click and keep recent colours for your palette.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="rgba-to-hex-converter">
+
+<div class="rgba-preview" id="rgba-preview"><i id="rgba-preview-fill"></i></div>
+<div class="rgba-grid"><div class="field"><label for="rgba-r">Red (R)</label><div class="rgba-chan"><input type="range" id="rgba-r" min="0" max="255" step="1" value="37"><input type="number" id="rgba-r-num" min="0" max="255" step="1" value="37"></div></div><div class="field"><label for="rgba-g">Green (G)</label><div class="rgba-chan"><input type="range" id="rgba-g" min="0" max="255" step="1" value="99"><input type="number" id="rgba-g-num" min="0" max="255" step="1" value="99"></div></div><div class="field"><label for="rgba-b">Blue (B)</label><div class="rgba-chan"><input type="range" id="rgba-b" min="0" max="255" step="1" value="235"><input type="number" id="rgba-b-num" min="0" max="255" step="1" value="235"></div></div><div class="field"><label for="rgba-a">Alpha (opacity %)</label><div class="rgba-chan"><input type="range" id="rgba-a" min="0" max="100" step="1" value="80"><input type="number" id="rgba-a-num" min="0" max="100" step="1" value="80"></div></div></div>
+<div class="rgba-grid">
+<div class="field"><label for="rgba-hex">HEX code (with or without alpha)</label><input type="text" id="rgba-hex" value="#2563EBCC" spellcheck="false" dir="ltr"></div>
+<div class="field"><label for="rgba-picker">Colour picker</label><input type="color" id="rgba-picker" value="#2563eb"></div>
+</div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="rgba-random">Random colour</button>
+<button class="btn secondary" type="button" id="rgba-save">Save to recent colours</button>
+</div>
+<div class="rgba-out"><div class="rgba-card"><b>HEX with alpha (HEX8)</b><code id="rgba-out-hex8"></code><br><button class="btn secondary" type="button" data-copy="hex8">Copy</button></div><div class="rgba-card"><b>HEX (no alpha)</b><code id="rgba-out-hex6"></code><br><button class="btn secondary" type="button" data-copy="hex6">Copy</button></div><div class="rgba-card"><b>CSS rgba()</b><code id="rgba-out-rgba"></code><br><button class="btn secondary" type="button" data-copy="rgba">Copy</button></div><div class="rgba-card"><b>CSS rgb()</b><code id="rgba-out-rgb"></code><br><button class="btn secondary" type="button" data-copy="rgb">Copy</button></div><div class="rgba-card"><b>CSS hsla()</b><code id="rgba-out-hsl"></code><br><button class="btn secondary" type="button" data-copy="hsl">Copy</button></div><div class="rgba-card"><b>CSS background declaration</b><code id="rgba-out-css"></code><br><button class="btn secondary" type="button" data-copy="css">Copy</button></div></div>
+<div class="field"><label>Recent colours (this session)</label><div class="rgba-recent" id="rgba-recent"></div></div>
+<p class="ft-status" id="rgba-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Move the <strong>Red, Green and Blue</strong> sliders, or type exact values from 0 to 255 in the number boxes. The preview and every output update instantly.</li><li>Set <strong>Alpha</strong> for opacity: 100% is fully solid, 0% is fully transparent. The checkerboard behind the preview shows how see-through the colour is.</li><li>Or work backwards: paste a <strong>HEX code</strong> such as #2563EB or #2563EBCC into the HEX box, and the sliders jump to match it. Short codes like #36F and #36FC work too.</li><li>Use the <strong>colour picker</strong> to choose a colour visually; your alpha value is kept, so you can change the hue without losing transparency.</li><li>Read the outputs: <strong>HEX8</strong> includes alpha, <strong>HEX</strong> is the classic six-digit code, and the <strong>CSS</strong> cards give ready-to-paste rgb(), rgba(), hsla() and background declarations.</li><li>Press <strong>Copy</strong> under any format to put it on your clipboard, then paste it into your stylesheet, design tool or document.</li><li>Press <strong>Random colour</strong> when you need inspiration; keep generating until something catches your eye, then fine-tune with the sliders.</li><li>Press <strong>Save to recent colours</strong> to keep a colour in the recent list. Click any saved swatch to restore it exactly, including its alpha.</li><li>Build a small palette by saving each colour you like, then copy the codes one by one into your project. Recent colours live only in this tab session.</li><li>For text on coloured backgrounds, check contrast separately — a beautiful colour can still be unreadable with the wrong text colour on it.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the RGBA to HEX converter free?</summary><p>Yes. Converting in both directions, all CSS outputs, copying, random colours and recent colours are free, with no sign-up and no limits.</p></details><details><summary>What is RGBA?</summary><p>RGBA describes a colour with four numbers: Red, Green and Blue from 0 to 255, plus Alpha for opacity. In CSS, alpha is written from 0 (transparent) to 1 (solid); this tool shows it as a percentage, which most people find easier to think in.</p></details><details><summary>What is HEX8?</summary><p>HEX8 is the eight-digit hex code: two digits each for red, green, blue and alpha, like #2563EBCC. The last pair, CC here, is the alpha channel — 80% opacity in this example. Modern browsers, Android and iOS all support HEX8.</p></details><details><summary>How is alpha converted between percent and hex?</summary><p>Percent alpha is scaled to a byte from 0 to 255, then written in hexadecimal. 100% becomes FF, 80% becomes CC, 50% becomes 80 (127.5 rounds to 128), and 0% becomes 00. Converting back divides by 255, so some percentages round-trip with a tiny rounding difference.</p></details><details><summary>Can I convert HEX to RGBA as well?</summary><p>Yes, the converter works both ways. Paste any 3, 4, 6 or 8 digit hex code and the sliders, preview and CSS outputs update to match, including the alpha channel when the code has one.</p></details><details><summary>What is the difference between rgb() and rgba() in CSS?</summary><p>rgb() sets a solid colour from red, green and blue. rgba() adds a fourth alpha value for transparency. Modern CSS also accepts the space-and-slash form rgb(37 99 235 / 0.8); the comma form this tool outputs works everywhere, including older browsers.</p></details><details><summary>Why preview over a checkerboard?</summary><p>A checkerboard is the standard way to show transparency: the more of the pattern shows through, the more transparent the colour is. Without it, a semi-transparent colour on a white page looks like a solid pale colour, which is misleading.</p></details><details><summary>What is HSL, and why show hsla()?</summary><p>HSL describes colour by hue (the angle on the colour wheel), saturation and lightness, which many designers find easier to adjust than RGB: keep the hue, change lightness for shades. hsla() adds alpha. The tool converts your RGBA colour to hsla() so you can use whichever system your project prefers.</p></details><details><summary>Are my colours saved or uploaded?</summary><p>No. Everything runs in your browser. Recent colours are kept only in this tab&#x27;s memory for the session and disappear when you close it; nothing is uploaded or stored on a server.</p></details><details><summary>Why does my colour look different on another screen or in print?</summary><p>Screens vary in calibration and brightness, and print uses CMYK inks with a smaller colour range than screens. For brand-critical colours, test on the actual devices and materials your audience will use.</p></details><details><summary>How do I make a colour lighter or darker?</summary><p>The quickest way is the hsla() output: raise lightness for a lighter shade, lower it for a darker one, keeping hue and saturation. In RGB terms, adding the same amount to all three channels lightens towards white, and scaling them down darkens towards black.</p></details><details><summary>Can I use these codes in Android, iOS and design tools?</summary><p>Yes. HEX and HEX8 are understood by Android (as #AARRGGBB in some contexts — note the alpha position differs), iOS colour pickers, Figma, Photoshop and every web browser. Check your platform&#x27;s expected alpha position when using eight-digit codes outside CSS.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>RGBA to HEX Converter — Complete Guide</h2>
+<h3>RGBA and HEX: two ways to write the same colour</h3>
+<p>Every screen colour is a mixture of red, green and blue light. RGBA writes that mixture as decimal numbers — red, green and blue from 0 to 255, plus an alpha value for opacity. HEX writes the same numbers in base 16: two hexadecimal digits per channel, giving the familiar six-digit code like #2563EB, or eight digits when alpha is included.</p>
+<p>Neither format is more accurate; they are the same information in different notation. Designers often think in HEX because codes are short and easy to share. Developers often think in RGBA because alpha and channel values are explicit in code. Converting between them by hand is error-prone, which is why this tool does it instantly in both directions.</p>
+<p>The alpha channel is where the formats historically differed. Classic HEX had no transparency, so semi-transparent colours forced people into rgba() notation. HEX8 closed that gap: the last two digits carry alpha, and modern browsers, phones and design tools all understand it.</p>
+<h3>Understanding the alpha channel</h3>
+<p>Alpha controls opacity: how much of what is behind the colour shows through. At 100% the colour is solid and hides everything behind it. At 0% it is invisible. In between, the colour blends with whatever is underneath — a white page, a photo, another element — producing a result that depends on the background.</p>
+<p>That background dependence is why the preview sits on a checkerboard. A blue at 50% opacity over white looks pale blue; over black it looks deep navy; over a photo it tints the photo. The checkerboard shows the transparency itself, honestly, without pretending there is one true appearance.</p>
+<p>In CSS, alpha is a number from 0 to 1, so 80% opacity is 0.8. In HEX8 it is a byte from 00 to FF. This tool lets you think in percentages and produces both notations, converting with standard rounding.</p>
+<h3>How the conversion maths works</h3>
+<p>Each RGB channel is a byte: a number from 0 to 255. Hexadecimal writes a byte as two digits from 0–9 and A–F, so 255 is FF, 128 is 80, and 37 is 25. A HEX code is simply the three (or four) bytes written side by side: #2563EB is red 0x25 = 37, green 0x63 = 99, blue 0xEB = 235.</p>
+<p>Alpha converts by scaling: percentage × 255 ÷ 100, rounded to the nearest byte, then written in hex. 80% gives 204, which is CC. Going back, CC = 204, and 204 ÷ 255 = 80%. Some percentages land between bytes — 50% is 127.5, rounded to 128 (80 in hex) — so a round trip can shift alpha by a fraction of a percent. This is inherent to byte-based colour and invisible in practice.</p>
+<p>Short hex codes compress repeating digits: #36F means #3366FF, and #36FC means #3366FFCC. The converter accepts 3, 4, 6 and 8 digit codes, with or without the leading #, and expands them correctly.</p>
+<h3>CSS colour formats, and when to use each</h3>
+<p>HEX (#2563EB) is the web's traditional colour notation: compact, universally supported, ideal for solid colours in stylesheets and design handoffs. HEX8 (#2563EBCC) adds alpha in the same compact style and is supported by all modern browsers.</p>
+<p>rgb() and rgba() spell channels out in decimal. They are easier to tweak by eye — raising the first number makes the colour redder in an obvious way — and rgba() was for years the only way to write transparency in CSS. The comma syntax this tool outputs works in every browser, old and new.</p>
+<p>hsl() and hsla() describe colour the way people talk about it: which hue, how vivid, how light. Designers building palettes love HSL because shades and tints are one number away: fix hue and saturation, step lightness up and down. The converter gives you hsla() for every colour so you can adopt whichever system your codebase uses.</p>
+<h3>Building a palette with recent colours</h3>
+<p>Good colour work is comparative: a primary, a hover state a little darker, a background tint much lighter, an accent that harmonises. The recent colours list supports that workflow — find a colour, save it, adjust, save the variant, and click any swatch to jump back exactly, alpha included.</p>
+<p>Recent colours live only in this tab session, by design. Nothing is uploaded or stored, so experimental palettes for unreleased products stay on your machine. When the palette is final, copy the codes into your project files, where they belong permanently.</p>
+<p>A practical palette recipe: pick a base colour, save it; create a darker shade by lowering lightness in the hsla() value or scaling RGB down; create a pale tint by raising lightness or lowering alpha over white; then add one accent from the opposite side of the colour wheel. Four saved swatches cover most interface needs.</p>
+<h3>Transparency in real design work</h3>
+<p>Semi-transparent colours are everywhere in modern interfaces: overlays that dim a page behind a dialog (black at 50–70%), hover states, disabled buttons, soft shadows, glassy panels, and text that sits on photos with a translucent backdrop for readability.</p>
+<p>Alpha also solves a maintenance problem. A solid grey border colour must be chosen per background; black at 10% opacity looks right on white, cream and light grey alike, because it darkens whatever is beneath it proportionally. Design systems increasingly define such adaptive colours with alpha.</p>
+<p>Be careful with text over transparency: contrast depends on what shows through, which may vary across a photo. If readability matters, test the worst case — the brightest part of the image behind your text — not the average.</p>
+<h3>HEX8 beyond the web: Android, iOS and design tools</h3>
+<p>Eight-digit hex appears in many places, but the alpha position is not universal. CSS puts alpha last: #RRGGBBAA. Android's colour resources traditionally put alpha first: #AARRGGBB. The same eight digits mean different colours in the two systems, and mixing them up produces bizarre results — a mostly transparent colour instead of a mostly opaque one.</p>
+<p>iOS and macOS colour pickers, Figma, Sketch and Photoshop all accept hex input, and recent versions handle alpha in the CSS position or show it separately. When moving a HEX8 code between platforms, check which end the alpha lives on before assuming.</p>
+<p>For maximum compatibility in shared documents, giving both forms — HEX8 and rgba() — removes all ambiguity. That is exactly what this converter's output cards are for: copy whichever your destination expects.</p>
+<h3>Colour, contrast and accessibility</h3>
+<p>A colour can be beautiful and unusable. Text needs sufficient contrast against its background: WCAG guidelines ask for a contrast ratio of at least 4.5:1 for normal text. Mid-tone colours with white text frequently fail this, especially at reduced alpha over light backgrounds.</p>
+<p>Alpha makes contrast slippery, because the effective background is a blend. A button that is blue at 80% over white is lighter than the same blue solid, and white text on it has less contrast than the solid colour suggests. Judge contrast on the blended result, ideally with a contrast checker.</p>
+<p>Also consider colour blindness: roughly 1 in 12 men and 1 in 200 women have some form of it, most commonly red-green confusion. Never encode meaning in colour alone — pair colour with labels, icons or position, so the information survives for every reader.</p>
+<h3>Random colours and finding inspiration</h3>
+<p>The random colour button generates a fully random RGBA colour with alpha between 20% and 100%. Randomness is a surprisingly good design tool: it breaks habits, suggests combinations you would not choose deliberately, and occasionally lands on something striking that refined taste would have filtered out.</p>
+<p>Use it as a starting point, not a finish. Generate until a colour family catches your eye, then use the sliders to civilise it — pull saturation down for elegance, adjust lightness via the hsla() output, set alpha deliberately. Save the keepers to recent colours as you go.</p>
+<p>Random colours are also useful for testing: charts, maps and data visualisations need distinguishable category colours, and generating a batch quickly reveals whether your design survives colours you did not plan for.</p>
+<h3>Common colour conversion mistakes</h3>
+<p><strong>Alpha position mix-ups:</strong> CSS HEX8 is #RRGGBBAA; Android is #AARRGGBB. Same digits, different colour.</p>
+<p><strong>Percent vs 0–1 alpha:</strong> rgba() takes 0 to 1, not 0 to 100. rgba(37, 99, 235, 80) is invalid or clamped; it should be 0.8.</p>
+<p><strong>Forgetting the #:</strong> most CSS contexts require it for hex codes; some tools reject bare digits.</p>
+<p><strong>Judging transparency on white:</strong> a colour at 50% over white is not the colour; it is a blend. Check over your real background.</p>
+<p><strong>Expecting print to match screen:</strong> CMYK print has a smaller gamut; vivid screen blues and greens dull on paper.</p>
+<p><strong>Copying the wrong card:</strong> HEX (no alpha) silently drops transparency. If alpha matters, copy HEX8 or rgba().</p>
+<h3>Worked example: from sliders to stylesheet</h3>
+<p>Suppose you need a translucent blue overlay for a dialog backdrop and a matching solid button. Set the sliders to red 37, green 99, blue 235 — a vivid blue — and alpha to 80%. The converter shows HEX8 #2563EBCC, rgba(37, 99, 235, 0.8) and hsla(221, 83%, 53%, 0.8).</p>
+<p>For the button, raise alpha to 100% and copy the HEX #2563EB. For a hover state, take the hsla() value and drop lightness from 53% to 45%, giving a deeper blue that clearly belongs to the same family. Save all three to recent colours, and your mini palette is documented in the tab while you write the CSS.</p>
+<p>That workflow — explore with sliders, read every notation at once, save variants, copy exact code — is what the tool is built for. No mental hex arithmetic, no guessing alpha bytes, no colour picker that forgets transparency.</p>
+<h3>Privacy and offline use</h3>
+<p>Colour conversion needs no server, and this tool uses none. Sliders, parsing, preview and recent colours all run in your browser tab; nothing you type or pick is uploaded, logged or stored. Brand colours for unreleased products are safe here.</p>
+<p>Because it is a single lightweight page, it also works on slow connections and modest phones, and keeps working in a tab you leave open beside your editor. Close the tab and the session, including recent colours, is gone — exactly as a scratch tool should behave.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX to RGB Converter</h3><p>Convert HEX colors to RGB and back instantly. Useful for developers moving between design tools and code. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Color Picker</h3><p>Pick colors visually and get instant HEX + RGB values to copy. Useful for designers and developers matching brand colors. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./gradient-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>Gradient Generator</h3><p>Design CSS gradients with live preview and copy-ready code. Useful for web designers styling buttons, banners and backgrounds. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"red": "Red (R)", "green": "Green (G)", "blue": "Blue (B)", "alpha": "Alpha (opacity %)", "hexInput": "HEX code (with or without alpha)", "picker": "Colour picker", "random": "Random colour", "saveRecent": "Save to recent colours", "hex8": "HEX with alpha (HEX8)", "hex6": "HEX (no alpha)", "rgba": "CSS rgba()", "rgb": "CSS rgb()", "hsl": "CSS hsla()", "css": "CSS background declaration", "copy": "Copy", "recent": "Recent colours (this session)", "parsed": "HEX code understood — sliders updated.", "badHex": "That is not a valid HEX code yet. Use 3, 4, 6 or 8 hex digits, for example #2563EB or #2563EBCC.", "copied": "Copied: {v}", "copyFail": "Copy failed — select the code and copy it manually.", "randomDone": "Random colour generated.", "noRecent": "No recent colours yet. Press Save to recent colours to keep this one.", "saved": "Saved {v} to recent colours.", "restored": "Restored {v}."};
+function $(id){return document.getElementById(id);}
+var state={r:37,g:99,b:235,a:80};
+var recent=[];
+function status(m,e){var s=$('rgba-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function clamp(v,mx){v=Math.round(Number(v));if(isNaN(v))v=0;return Math.min(mx,Math.max(0,v));}
+function hex2(v){return ('0'+v.toString(16)).slice(-2).toUpperCase();}
+function alphaByte(){return Math.round(state.a/100*255);}
+function hex8(){return '#'+hex2(state.r)+hex2(state.g)+hex2(state.b)+hex2(alphaByte());}
+function hex6(){return '#'+hex2(state.r)+hex2(state.g)+hex2(state.b);}
+function hsl(){
+  var r=state.r/255,g=state.g/255,b=state.b/255;
+  var mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,h=0,s=0,d=mx-mn;
+  if(d!==0){
+    s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=((g-b)/d+(g<b?6:0));
+    else if(mx===g)h=(b-r)/d+2;
+    else h=(r-g)/d+4;
+    h*=60;
+  }
+  return {h:Math.round(h),s:Math.round(s*100),l:Math.round(l*100)};
+}
+function outputs(){
+  var a01=(state.a/100).toFixed(2).replace(/0+$/,'').replace(/\.$/,'.0');
+  var c=hsl();
+  return {
+    hex8:hex8(),
+    hex6:hex6(),
+    rgba:'rgba('+state.r+', '+state.g+', '+state.b+', '+a01+')',
+    rgb:'rgb('+state.r+', '+state.g+', '+state.b+')',
+    hsl:'hsla('+c.h+', '+c.s+'%, '+c.l+'%, '+a01+')',
+    css:'background-color: '+hex8()+';'
+  };
+}
+function render(fromHex){
+  ['r','g','b'].forEach(function(k){$('rgba-'+k).value=state[k];$('rgba-'+k+'-num').value=state[k];});
+  $('rgba-a').value=state.a;$('rgba-a-num').value=state.a;
+  if(!fromHex)$('rgba-hex').value=hex8();
+  $('rgba-picker').value=hex6().toLowerCase();
+  $('rgba-preview-fill').style.background='rgba('+state.r+','+state.g+','+state.b+','+(state.a/100)+')';
+  var o=outputs();
+  Object.keys(o).forEach(function(k){$('rgba-out-'+k).textContent=o[k];});
+}
+['r','g','b','a'].forEach(function(k){
+  var mx=k==='a'?100:255;
+  $('rgba-'+k).addEventListener('input',function(){state[k]=clamp(this.value,mx);render();});
+  $('rgba-'+k+'-num').addEventListener('input',function(){state[k]=clamp(this.value,mx);render();});
+});
+function parseHex(v){
+  v=v.trim().replace(/^#/,'');
+  if(/^[0-9a-fA-F]{3}$/.test(v)){v=v.split('').map(function(c){return c+c;}).join('');}
+  if(/^[0-9a-fA-F]{4}$/.test(v)){v=v.split('').map(function(c){return c+c;}).join('');}
+  if(!/^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$/.test(v))return false;
+  state.r=parseInt(v.substr(0,2),16);state.g=parseInt(v.substr(2,2),16);state.b=parseInt(v.substr(4,2),16);
+  state.a=v.length===8?Math.round(parseInt(v.substr(6,2),16)/255*100):100;
+  return true;
+}
+$('rgba-hex').addEventListener('input',function(){
+  if(parseHex(this.value)){render(true);status(S.parsed);}
+  else status(S.badHex,true);
+});
+$('rgba-hex').addEventListener('change',function(){if(parseHex(this.value))render();});
+$('rgba-picker').addEventListener('input',function(){
+  var keepA=state.a;
+  if(parseHex(this.value)){state.a=keepA;render();}
+});
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var text=outputs()[btn.getAttribute('data-copy')];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){status(S.copied.replace('{v}',text));},
+        function(){status(S.copyFail,true);});
+    }else status(S.copyFail,true);
+  });
+});
+$('rgba-random').addEventListener('click',function(){
+  state.r=Math.floor(Math.random()*256);state.g=Math.floor(Math.random()*256);
+  state.b=Math.floor(Math.random()*256);state.a=20+Math.floor(Math.random()*81);
+  render();status(S.randomDone);
+});
+function renderRecent(){
+  var box=$('rgba-recent');box.innerHTML='';
+  if(!recent.length){box.textContent=S.noRecent;return;}
+  recent.forEach(function(c){
+    var b=document.createElement('button');b.type='button';b.className='rgba-swatch';b.title=c.hex;
+    b.innerHTML='<i style="background:rgba('+c.r+','+c.g+','+c.b+','+(c.a/100)+')"></i>';
+    b.addEventListener('click',function(){state={r:c.r,g:c.g,b:c.b,a:c.a};render();status(S.restored.replace('{v}',c.hex));});
+    box.appendChild(b);
+  });
+}
+$('rgba-save').addEventListener('click',function(){
+  var hex=hex8();
+  recent=recent.filter(function(c){return c.hex!==hex;});
+  recent.unshift({r:state.r,g:state.g,b:state.b,a:state.a,hex:hex});
+  if(recent.length>12)recent.pop();
+  renderRecent();status(S.saved.replace('{v}',hex));
+});
+render();renderRecent();
+})();
+
+</script>
+</body></html>

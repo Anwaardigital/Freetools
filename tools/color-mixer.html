@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Color Mixer — Mix 2 to 4 Colors With Ratios, HEX, RGB &amp; HSL | Free Privacy Tools</title>
+<meta name="description" content="Mix two to four colors with ratio sliders and get the exact blended HEX, RGB and HSL codes, plus a gradient preview and CSS. Free, private — runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Color Mixer — Mix 2 to 4 Colors With Ratios, HEX, RGB &amp; HSL | Free Privacy Tools">
+<meta property="og:description" content="Mix two to four colors with ratio sliders and get the exact blended HEX, RGB and HSL codes, plus a gradient preview and CSS. Free, private — runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/color-mixer.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/color-mixer.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/color-mixer.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/color-mixer.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/color-mixer.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Color Mixer",
+      "url": "https://freetools.anwaardigital.com/tools/color-mixer.html",
+      "description": "Mix two to four colors with ratio sliders and get the exact blended HEX, RGB and HSL codes, plus a gradient preview and CSS. Free, private — runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the color mixer free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mixing colors, copying codes and copying gradient CSS are all free, with no sign-up and no limit on how many mixes you make."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does color mixing work here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool averages the red, green and blue channels of your colors, weighted by the ratio sliders. Equal parts blue and yellow average to a greyish green — exactly what mixing light on a screen produces."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does blue plus yellow not give a bright green?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because screens mix light (RGB), not paint. Paint mixing subtracts wavelengths; light mixing adds them. Blue light plus yellow light averages toward pale grey-green. For paint-like results, mix colors that are closer together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many colors can I mix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Between two and four. Two covers most blends; three and four help when you are matching a real-world color or building a richer gradient. Remove any color with its Remove button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the ratio sliders do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They set each color's share of the mix. The shares are normalized, so 75 and 25 means 75% and 25%, and 2 and 1 would mean the same as 66% and 33%. The result table shows the exact weights used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I type a HEX code instead of picking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Type a six-digit code like #F59E0B or a short three-digit code like #F90, then press Enter or click away. Invalid codes are rejected with a message and the previous color is kept."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are HEX, RGB and HSL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three writings of the same color: HEX (#2563EB) for CSS and design tools, RGB for channel amounts 0–255, and HSL for hue, saturation and lightness — the easiest form to adjust when you want a lighter or duller version."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the gradient preview for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It shows your colors as a smooth CSS gradient, left to right in row order. Copy gradient CSS puts the exact background rule on your clipboard, ready to paste into a stylesheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Random palette do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It replaces your colors with random ones and random ratios, keeping the same number of rows. It is a quick way to discover combinations you would not have chosen, then refine them with the sliders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I match a paint or brand color?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can get close: enter the colors you have, adjust ratios until the mixed HEX matches your target. Screen RGB and physical paint differ, so treat the result as a starting point for real-world testing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is anything uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Mixing is simple arithmetic in your browser. Your colors and palettes are never sent anywhere, and closing the page discards them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make a tint or a shade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mix your color with white for a tint (lighter) or with black for a shade (darker), then slide the ratio until the lightness feels right. The HSL row confirms the lightness value as you go."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Color Tools / Color Mixer</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-gradient-generator"/></svg> Color Mixer</h1><p>Mix two to four colors in any proportion with ratio sliders, and get the exact blended color as HEX, RGB and HSL — with a gradient preview and ready-to-paste CSS. Free, private, and everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="color-mixer">
+<div id="cm-rows"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="cm-add">Add a color</button><button class="btn secondary" type="button" id="cm-random">Random palette</button></div>
+<p class="t-status" id="cm-status" aria-live="polite"></p>
+<h3 style="margin-top:20px">Mixed color</h3>
+<div class="t-big" id="cm-big" style="cursor:pointer" title="Click the big swatch to copy its HEX code."></div>
+<table class="t-table"><tbody id="cm-table"></tbody></table>
+<h3 style="margin-top:20px">Gradient preview</h3>
+<div class="t-grad" id="cm-grad"></div>
+<p class="t-mono" id="cm-css" dir="ltr" style="font-size:13px"></p>
+<div class="btn-row"><button class="btn secondary" type="button" id="cm-copy-hex">Copy HEX</button><button class="btn secondary" type="button" id="cm-copy-rgb">Copy RGB</button><button class="btn secondary" type="button" id="cm-copy-css">Copy gradient CSS</button></div>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Pick your first color with the color box, or type its <strong>HEX code</strong> (for example #2563EB) into the text field.</li><li>Pick the second color the same way. The mixed result updates instantly below.</li><li>Drag the <strong>ratio sliders</strong> to change proportions — 75% of one color and 25% of the other gives a blend leaning toward the first.</li><li>Press <strong>Add a color</strong> to mix a third or fourth color. Each new color gets its own picker and slider.</li><li>Press <strong>Remove</strong> on any row to take a color out of the mix (you always keep at least two).</li><li>Read the result table: the blended color as <strong>HEX, RGB and HSL</strong>, plus the exact weights used.</li><li>Click the big swatch, or <strong>Copy HEX</strong> / <strong>Copy RGB</strong>, to put the code on your clipboard.</li><li>Check the <strong>gradient preview</strong> to see your colors flowing into each other, and copy its CSS with one click.</li><li>Stuck for ideas? Press <strong>Random palette</strong> for fresh colors and ratios, then fine-tune the sliders.</li><li>Everything runs in your browser — no uploads, no sign-up, and your palettes stay on your device.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the color mixer free?</summary><p>Yes. Mixing colors, copying codes and copying gradient CSS are all free, with no sign-up and no limit on how many mixes you make.</p></details><details><summary>How does color mixing work here?</summary><p>The tool averages the red, green and blue channels of your colors, weighted by the ratio sliders. Equal parts blue and yellow average to a greyish green — exactly what mixing light on a screen produces.</p></details><details><summary>Why does blue plus yellow not give a bright green?</summary><p>Because screens mix light (RGB), not paint. Paint mixing subtracts wavelengths; light mixing adds them. Blue light plus yellow light averages toward pale grey-green. For paint-like results, mix colors that are closer together.</p></details><details><summary>How many colors can I mix?</summary><p>Between two and four. Two covers most blends; three and four help when you are matching a real-world color or building a richer gradient. Remove any color with its Remove button.</p></details><details><summary>What do the ratio sliders do?</summary><p>They set each color&#x27;s share of the mix. The shares are normalized, so 75 and 25 means 75% and 25%, and 2 and 1 would mean the same as 66% and 33%. The result table shows the exact weights used.</p></details><details><summary>Can I type a HEX code instead of picking?</summary><p>Yes. Type a six-digit code like #F59E0B or a short three-digit code like #F90, then press Enter or click away. Invalid codes are rejected with a message and the previous color is kept.</p></details><details><summary>What are HEX, RGB and HSL?</summary><p>Three writings of the same color: HEX (#2563EB) for CSS and design tools, RGB for channel amounts 0–255, and HSL for hue, saturation and lightness — the easiest form to adjust when you want a lighter or duller version.</p></details><details><summary>What is the gradient preview for?</summary><p>It shows your colors as a smooth CSS gradient, left to right in row order. Copy gradient CSS puts the exact background rule on your clipboard, ready to paste into a stylesheet.</p></details><details><summary>What does Random palette do?</summary><p>It replaces your colors with random ones and random ratios, keeping the same number of rows. It is a quick way to discover combinations you would not have chosen, then refine them with the sliders.</p></details><details><summary>Can I match a paint or brand color?</summary><p>You can get close: enter the colors you have, adjust ratios until the mixed HEX matches your target. Screen RGB and physical paint differ, so treat the result as a starting point for real-world testing.</p></details><details><summary>Is anything uploaded?</summary><p>No. Mixing is simple arithmetic in your browser. Your colors and palettes are never sent anywhere, and closing the page discards them.</p></details><details><summary>How do I make a tint or a shade?</summary><p>Mix your color with white for a tint (lighter) or with black for a shade (darker), then slide the ratio until the lightness feels right. The HSL row confirms the lightness value as you go.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Color Mixer — Complete Guide</h2>
+<h3>What is a color mixer?</h3>
+<p>A color mixer blends two or more colors into one, in proportions you control, and reports the result as exact codes. Designers use it to find the midpoint between brand colors, soften a harsh tone, or match a color they can see but cannot name. This mixer handles two to four colors with ratio sliders and instant HEX, RGB and HSL output.</p>
+<p>It also previews your colors as a gradient and hands you the CSS, because a mix and a gradient are two views of the same journey between colors. Everything is calculated in your browser; nothing is uploaded.</p>
+<h3>How digital mixing works</h3>
+<p>On screen, a color is three numbers: red, green and blue light, each 0 to 255. Mixing means averaging those numbers channel by channel, weighted by your ratios. Half of #2563EB (37, 99, 235) plus half of #F59E0B (245, 158, 11) is (141, 129, 123) — a warm grey that is literally halfway between the two.</p>
+<p>This is additive mixing, the physics of light. It differs from mixing paint, which is subtractive: pigments absorb wavelengths, so blue paint plus yellow paint leaves green. Neither is wrong; they are different media, and this tool mixes the way screens do.</p>
+<h3>Why some mixes go muddy</h3>
+<p>Colors opposite each other on the color wheel — blue and orange, red and green — average toward grey, because their channels cancel. That muddiness is useful when you want a neutral, and frustrating when you want a vivid midpoint.</p>
+<p>For lively blends, mix neighbours: blue with teal, red with orange, yellow with green. Their channels reinforce instead of cancelling, and the midpoint stays saturated. The gradient preview shows the journey honestly — if the middle looks grey, the mix will too.</p>
+<h3>Using ratio sliders well</h3>
+<p>Ratios are shares, not absolutes. The tool normalizes them: sliders at 80 and 40 mean two-thirds and one-third, exactly like 66 and 33. That frees you to drag one slider without rebalancing the others — the weights row under the result always shows the true percentages.</p>
+<p>Small ratio changes matter most near the extremes. Moving from 50/50 to 60/40 is a gentle lean; moving from 90/10 to 100/0 removes a color's influence entirely. For subtle tints, keep the added white or black under 25%.</p>
+<h3>Tints, shades and tones</h3>
+<p>A tint is a color plus white: lighter, softer, pastel-leaning. A shade is a color plus black: darker and weightier. A tone is a color plus grey: quieter, less saturated, often more sophisticated. All three are one mix away — add white, black or grey as your second color and slide.</p>
+<p>Building a whole scale from one brand color is the classic use: mix 80/20, 60/40, 40/60 and 20/80 with white for backgrounds, borders, hover states and text. The HSL lightness values confirm the steps are even.</p>
+<h3>Mixing three and four colors</h3>
+<p>A third color lets you steer a blend: blue plus yellow went grey-green, but adding a little pure green pulls it back to life. A fourth color helps match complex real-world tones — skin, wood, stone — which are never just two pigments.</p>
+<p>Keep one color dominant. When four colors share equally, the result is almost always a neutral. Let one lead at 50% or more and treat the others as seasoning; the weights row keeps you honest about who is leading.</p>
+<h3>Reading the result: HEX, RGB, HSL</h3>
+<p>HEX is the code you will paste most: CSS, design tools and brand sheets all speak it. RGB is handy when a tool asks for channel values, or when you are computing further mixes by hand. HSL is your adjustment dial — same hue, more lightness for a tint, less saturation for a calmer version.</p>
+<p>Copy buttons cover HEX, RGB and the gradient CSS. Clicking the big swatch copies HEX too, because that is the one you reach for ninety percent of the time.</p>
+<h3>Gradients from your mix</h3>
+<p>The gradient preview lays your colors left to right in row order and blends smoothly between them. It is the visual proof of your mix: the middle of a two-color gradient is exactly the 50/50 blend, and the whole strip shows every ratio in between.</p>
+<p>Copy gradient CSS gives you a ready background rule. Reorder colors by removing and re-adding them if the flow feels wrong — dark to light usually reads calmer than light to dark for page backgrounds.</p>
+<h3>Matching a target color</h3>
+<p>To match a color you can see — a logo in a photo, a paint swatch — start with the two closest colors you have, mix 50/50, and compare HEX values. Then nudge ratios toward whichever channel is lacking: need more red, raise the redder color's share.</p>
+<p>Work channel by channel using the RGB row. It converges quickly: three or four adjustments usually land within a few steps of the target, which is closer than the eye can judge on most screens.</p>
+<h3>Worked example</h3>
+<p>A designer has a blue #2563EB button that feels too cold next to warm photography. Mixing in 25% of amber #F59E0B warms it to a muted slate that still reads as blue but sits comfortably with the images. The gradient from blue to amber, meanwhile, becomes the hero background.</p>
+<p>One page, two uses: the mix for the interface element, the gradient for the backdrop, and both codes copied straight into the stylesheet. That is the everyday workflow this tool is built for.</p>
+<h3>Common mistakes to avoid</h3>
+<ul>
+<li><strong>Expecting paint behaviour:</strong> screens mix light; blue plus yellow will not give a vivid green.</li>
+<li><strong>Equal shares of opposites:</strong> complementary colors at 50/50 make grey — lean the ratio or add a third color.</li>
+<li><strong>Ignoring the weights row:</strong> slider numbers are shares; the normalized percentages are the truth.</li>
+<li><strong>Judging on one screen:</strong> colors shift between displays; check important mixes on a second device.</li>
+<li><strong>Forgetting contrast:</strong> a beautiful mix still needs readable text on top of it.</li>
+<li><strong>Typing invalid HEX:</strong> use six digits, or three — the tool rejects anything else and keeps your color.</li>
+</ul>
+<h3>Privacy</h3>
+<p>Your colors never leave your browser. Mixing is arithmetic on your device; there is no upload, account or storage, and closing the page discards the palette. Client brand colors and unreleased design work are safe here.</p>
+<p>Because everything is local, there are no limits either: mix as many combinations as you like, as often as you like, for free.</p>
+<h3>A practical workflow for brand work</h3>
+<p>Start from the two official brand colors and mix them at 75/25, 50/50 and 25/75. Those three midpoints, plus tints of each, usually cover every background, border and hover state a website needs — all provably related to the brand, because they are literally made of it.</p>
+<p>Save the HEX codes with names that describe their role, not their look: brand-deep, brand-soft, brand-accent. When the palette is revisited months later, role names tell the next designer what each mix was for, long after the exact ratios are forgotten.</p>
+<p>A mix is not finished until text on it is readable. Darken a background mix by adding black, or lighten it with white, until body text passes contrast guidelines — then record the exact HEX so the accessible version is the one that ships, not a near miss.</p>
+<p>Be careful with mid-tone mixes: they are the hardest backgrounds for both black and white text. If a 50/50 blend sits in the awkward middle, lean the ratio until it commits to being clearly light or clearly dark.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Color Picker</h3><p>Pick colors visually and get instant HEX + RGB values to copy. Useful for designers and developers matching brand colors. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./gradient-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>Gradient Generator</h3><p>Design CSS gradients with live preview and copy-ready code. Useful for web designers styling buttons, banners and backgrounds. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./random-color.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-color"/></svg></div><h3>Random Color Palette</h3><p>Generate beautiful random color palettes with one click — click any color to copy. Useful for designers looking for fresh color ideas. Free, unlimited, private — works entirely in your…</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"colorLabel": "Color", "ratioLabel": "Ratio", "remove": "Remove", "badHex": "That is not a valid HEX code. Use a form like #2563EB or #36B.", "maxColors": "You can mix up to four colors. Remove one before adding another.", "randomDone": "Random palette applied. Adjust the sliders to taste.", "weightsLabel": "Mix", "copied": "Copied {c} to the clipboard.", "copyFail": "Copy failed — select the code and copy it manually."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('cm-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hexOf(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function parseHex(h){
+  h=h.trim().replace(/^#/,'');
+  if(/^[0-9a-fA-F]{3}$/.test(h))h=h.split('').map(function(c){return c+c;}).join('');
+  if(!/^[0-9a-fA-F]{6}$/.test(h))return null;
+  return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)];
+}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+var colors=[{hex:'#2563EB',ratio:50},{hex:'#F59E0B',ratio:50}];
+var mixed=null;
+function render(){
+  var wrap=$('cm-rows');wrap.innerHTML='';
+  colors.forEach(function(c,i){
+    var row=document.createElement('div');row.className='t-colorrow';
+    row.innerHTML='<input type="color" value="'+c.hex+'" aria-label="'+S.colorLabel+' '+(i+1)+'">'+
+      '<input type="text" class="t-mono" dir="ltr" value="'+c.hex+'" maxlength="7" aria-label="HEX">'+
+      '<input type="range" min="0" max="100" value="'+c.ratio+'" aria-label="'+S.ratioLabel+'">'+
+      '<span class="t-mono" style="min-width:52px">'+c.ratio+'%</span>'+
+      (colors.length>2?'<button class="btn secondary" type="button">'+S.remove+'</button>':'');
+    var picker=row.querySelector('input[type=color]'), text=row.querySelector('input[type=text]'),
+        range=row.querySelector('input[type=range]'), pct=row.querySelector('span'),
+        rm=row.querySelector('button');
+    picker.addEventListener('input',function(){c.hex=picker.value.toUpperCase();text.value=c.hex;update();});
+    text.addEventListener('change',function(){
+      var p=parseHex(text.value);
+      if(!p){status(S.badHex,true);text.value=c.hex;return;}
+      c.hex=hexOf(p[0],p[1],p[2]);picker.value=c.hex;text.value=c.hex;status('');update();
+    });
+    range.addEventListener('input',function(){c.ratio=parseInt(range.value);pct.textContent=c.ratio+'%';update();});
+    if(rm)rm.addEventListener('click',function(){colors.splice(i,1);render();update();});
+    wrap.appendChild(row);
+  });
+  $('cm-add').disabled=colors.length>=4;
+}
+function update(){
+  var total=colors.reduce(function(a,c){return a+c.ratio;},0);
+  var weights=colors.map(function(c){return total?c.ratio/total:1/colors.length;});
+  var r=0,g=0,b=0;
+  colors.forEach(function(c,i){var p=parseHex(c.hex);r+=p[0]*weights[i];g+=p[1]*weights[i];b+=p[2]*weights[i];});
+  mixed={r:r,g:g,b:b,hex:hexOf(r,g,b),rgb:'rgb('+Math.round(r)+', '+Math.round(g)+', '+Math.round(b)+')',hsl:hsl(r,g,b)};
+  $('cm-big').style.background=mixed.hex;
+  $('cm-table').innerHTML=
+    '<tr><th>HEX</th><td class="t-mono">'+mixed.hex+'</td></tr>'+
+    '<tr><th>RGB</th><td class="t-mono">'+mixed.rgb+'</td></tr>'+
+    '<tr><th>HSL</th><td class="t-mono">'+mixed.hsl+'</td></tr>'+
+    '<tr><th>'+S.weightsLabel+'</th><td class="t-mono">'+colors.map(function(c,i){return c.hex+' '+Math.round(weights[i]*100)+'%';}).join(' + ')+'</td></tr>';
+  var grad='linear-gradient(90deg, '+colors.map(function(c){return c.hex;}).join(', ')+')';
+  $('cm-grad').style.background=grad;
+  $('cm-css').textContent='background: '+grad+';';
+  mixed.css='background: '+grad+';';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+$('cm-add').addEventListener('click',function(){
+  if(colors.length>=4){status(S.maxColors,true);return;}
+  var pool=['#16A34A','#DC2626','#9333EA','#0891B2','#DB2777'];
+  colors.push({hex:pool[Math.floor(Math.random()*pool.length)],ratio:50});
+  render();update();
+});
+$('cm-random').addEventListener('click',function(){
+  colors=colors.map(function(){return{hex:hexOf(Math.random()*255,Math.random()*255,Math.random()*255),ratio:20+Math.floor(Math.random()*61)};});
+  render();update();status(S.randomDone);
+});
+$('cm-big').addEventListener('click',function(){if(mixed)copy(mixed.hex);});
+$('cm-copy-hex').addEventListener('click',function(){if(mixed)copy(mixed.hex);});
+$('cm-copy-rgb').addEventListener('click',function(){if(mixed)copy(mixed.rgb);});
+$('cm-copy-css').addEventListener('click',function(){if(mixed)copy(mixed.css);});
+render();update();
+})();
+
+</script>
+</body></html>
