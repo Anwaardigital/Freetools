@@ -74,7 +74,7 @@
           "name": "Does it work on colored backgrounds, not just white?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! This is a real AI background remover, not a simple color-key filter. It detects the subject (person, product, animal) using machine learning and removes any background — white, colored, outdoor scenes, busy rooms — whatever is behind the subject."
+            "text": "Yes! This is a real AI background remover, not a simple color-key filter. It detects the subject (person, product, animal) using machine learning and removes any background — white, colored, outdoor scenes, busy rooms."
           }
         },
         {
@@ -82,7 +82,7 @@
           "name": "Why does it download something on first use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The AI model (~40MB) downloads once from a CDN and is then cached in your browser. After the first use, it works instantly offline. The model runs 100% on your device — your photos never leave your browser."
+            "text": "The AI model (~40MB) downloads once from a CDN and is then cached in your browser. After the first use it works instantly. The model runs 100% on your device — your photos never leave your browser."
           }
         },
         {
@@ -90,7 +90,7 @@
           "name": "What image formats are supported?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "JPG, PNG and WebP input. The result is always a PNG with transparency (alpha channel), so you can place the cut-out subject on any background."
+            "text": "JPG, PNG and WebP input. The result is always a PNG with transparency, so you can place the cut-out subject on any background."
           }
         },
         {
@@ -98,7 +98,55 @@
           "name": "What if the AI cuts off part of my subject?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AI segmentation is very good but not perfect — fine hair, transparent objects (glasses, veils) and subjects blending into similar-colored backgrounds can confuse it. For best results use well-lit photos where the subject stands out from the background."
+            "text": "AI segmentation is very good but not perfect — fine hair, transparent objects and subjects blending into similar-colored backgrounds can confuse it. For best results use well-lit photos where the subject stands out from the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I remove the background from a photo of a person?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The AI is trained to recognise people, pets, products and many other subjects. Portraits, full-body photos and group photos all work. For the cleanest cut, use a photo where the person stands out from the background with good lighting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does background removal take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually 5 to 20 seconds per photo, depending on your device and the size of the image. The very first use takes longer because the AI model (about 40 MB) downloads once and is cached. After that, every photo is processed quickly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the transparent PNG on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The downloaded PNG works on Android and iPhone, in design apps, social apps and sticker makers. You can also send it to yourself on WhatsApp or email and open it on your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the tool work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, after the first use. The AI model downloads once and is cached in your browser. Once it is cached, you can disconnect from the internet and the tool keeps removing backgrounds, because all processing happens on your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if there are two or more people in the photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The AI removes the background around all the subjects it finds, not just one person. A group photo becomes a cut-out of the whole group, which is perfect for team photos, family pictures and event posters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I replace the background with a colour instead of transparency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool itself produces a transparent PNG, which is the most flexible result. To get a coloured background, open the PNG in any image editor, add a layer underneath, and fill it with the colour you want. The transparent areas will show your chosen colour."
           }
         }
       ]
@@ -141,7 +189,7 @@
   </div>
 </div>
 <div class="howto"><h2>How to use</h2><ol><li>Click the upload area (or drag &amp; drop) and choose a photo — JPG, PNG or WebP. On first use the AI model (~40MB) downloads once and is cached.</li><li>Wait while the AI analyzes your photo and separates the subject from the background — usually 5–20 seconds depending on your device.</li><li>Preview the result side by side with the original. The background is replaced with transparency (checkered pattern).</li><li>Click "Download PNG" to save the cut-out with a transparent background — ready to place on any design, slide or product listing.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Does it work on colored backgrounds, not just white?</summary><p>Yes! This is a real AI background remover, not a simple color-key filter. It detects the subject (person, product, animal) using machine learning and removes any background — white, colored, outdoor scenes, busy rooms.</p></details><details><summary>Why does it download something on first use?</summary><p>The AI model (~40MB) downloads once from a CDN and is then cached in your browser. After the first use it works instantly. The model runs 100% on your device — your photos never leave your browser.</p></details><details><summary>What image formats are supported?</summary><p>JPG, PNG and WebP input. The result is always a PNG with transparency, so you can place the cut-out subject on any background.</p></details><details><summary>What if the AI cuts off part of my subject?</summary><p>AI segmentation is very good but not perfect — fine hair, transparent objects and subjects blending into similar-colored backgrounds can confuse it. For best results use well-lit photos where the subject stands out from the background.</p></details></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Does it work on colored backgrounds, not just white?</summary><p>Yes! This is a real AI background remover, not a simple color-key filter. It detects the subject (person, product, animal) using machine learning and removes any background — white, colored, outdoor scenes, busy rooms.</p></details><details><summary>Why does it download something on first use?</summary><p>The AI model (~40MB) downloads once from a CDN and is then cached in your browser. After the first use it works instantly. The model runs 100% on your device — your photos never leave your browser.</p></details><details><summary>What image formats are supported?</summary><p>JPG, PNG and WebP input. The result is always a PNG with transparency, so you can place the cut-out subject on any background.</p></details><details><summary>What if the AI cuts off part of my subject?</summary><p>AI segmentation is very good but not perfect — fine hair, transparent objects and subjects blending into similar-colored backgrounds can confuse it. For best results use well-lit photos where the subject stands out from the background.</p></details><details><summary>Can I remove the background from a photo of a person?</summary><p>Yes. The AI is trained to recognise people, pets, products and many other subjects. Portraits, full-body photos and group photos all work. For the cleanest cut, use a photo where the person stands out from the background with good lighting.</p></details><details><summary>How long does background removal take?</summary><p>Usually 5 to 20 seconds per photo, depending on your device and the size of the image. The very first use takes longer because the AI model (about 40 MB) downloads once and is cached. After that, every photo is processed quickly.</p></details><details><summary>Can I use the transparent PNG on my phone?</summary><p>Yes. The downloaded PNG works on Android and iPhone, in design apps, social apps and sticker makers. You can also send it to yourself on WhatsApp or email and open it on your computer.</p></details><details><summary>Does the tool work offline?</summary><p>Yes, after the first use. The AI model downloads once and is cached in your browser. Once it is cached, you can disconnect from the internet and the tool keeps removing backgrounds, because all processing happens on your device.</p></details><details><summary>What if there are two or more people in the photo?</summary><p>The AI removes the background around all the subjects it finds, not just one person. A group photo becomes a cut-out of the whole group, which is perfect for team photos, family pictures and event posters.</p></details><details><summary>Can I replace the background with a colour instead of transparency?</summary><p>The tool itself produces a transparent PNG, which is the most flexible result. To get a coloured background, open the PNG in any image editor, add a layer underneath, and fill it with the colour you want. The transparent areas will show your chosen colour.</p></details></div>
 <div class="tool-guide"><h2>Complete Guide: AI Background Removal</h2>
 <h3>How it works</h3>
 <p>Unlike old "chroma key" tools that only erase one flat color (usually white), this tool uses a neural network trained on millions of photos to understand what a <em>subject</em> looks like — a person, a product, a pet — versus the background behind it. The model examines every pixel, predicts whether it belongs to the foreground or background, and produces a clean mask. The result is a PNG with a true alpha channel: fully transparent where the background was, fully opaque where the subject is, and smooth semi-transparent edges for hair and soft boundaries.</p>
@@ -154,6 +202,60 @@
 <h3>Common mistakes</h3>
 <p>Don't expect miracles on very low-resolution images — if the photo is 200 pixels wide, the AI can't invent detail. Don't re-compress the PNG output as JPG (JPG has no transparency — the background comes back as white). And remember the first run downloads the model, so give it a minute on a slow connection; subsequent runs are much faster.</p>
 </div>
+
+<div class="tool-guide"><h2>What Is AI Background Removal?</h2>
+<p>Background removal means separating the subject of a photo — a person, a product, a pet — from everything behind it, and replacing that background with transparency. The result is a cut-out image you can place on any background you like: a plain white backdrop for a shop listing, a coloured banner for a poster, or a slide in a presentation. Before AI, this job took a skilled designer many minutes of careful work with a pen tool, tracing around hair and edges by hand. Now a trained neural network does it in seconds.</p>
+<p>The difference between this tool and the old colour-key removers matters. A colour-key tool only erases one flat colour, usually white, and it fails the moment the background is a real room, a street, or a garden. This tool uses machine learning: it has studied millions of photos and learned what people, animals and objects look like, so it can find the subject in almost any scene and cut it out cleanly, even when the background is busy, coloured, or out of focus.</p>
+<p>The cut-out downloads as a PNG file with a true transparent background. That transparency is the whole point: unlike a JPG, which always fills empty space with white, a PNG can have genuinely see-through areas. Open the PNG in any design app, a slide deck, or even a chat app that supports stickers, and the subject will sit naturally on whatever is behind it.</p></div>
+<div class="tool-guide"><h2>How the AI Sees Your Photo</h2>
+<p>When you upload a photo, a small neural network runs entirely on your device and examines the image pixel by pixel. For every pixel it asks one question: does this belong to the subject, or to the background? It makes that decision from everything it learned during training — the shape of a human body, the outline of a face, the texture of fur, the straight edges of a product box — combined with what it sees in your specific photo: colours, edges, depth and contrast.</p>
+<p>The result is a mask: a black-and-white map of the photo where white means keep and black means remove. Around the edges of the subject the mask is not simply black or white. Hair, fur and soft fabric get grey values in between, which become semi-transparent pixels in the final PNG. That is why hair looks natural instead of cut with scissors: the AI is honest about the pixels it is unsure of, and blends them instead of guessing.</p>
+<p>The model itself is about 40 MB. It downloads once from a content delivery network the first time you use the tool, and your browser caches it. After that first download, everything runs offline on your device. Your photos never leave your computer or phone, because the AI lives in your browser, not on a server.</p></div>
+<div class="tool-guide"><h2>How to Remove a Background Step by Step</h2>
+<ol>
+<li><strong>Choose a good photo.</strong> Pick a clear, well-lit photo where the subject stands out from the background. The AI does its best work when there is visible contrast between the subject and what is behind it.</li>
+<li><strong>Upload it.</strong> Click the upload area or drag and drop the photo into the tool. JPG, PNG and WebP files all work. On first use, wait while the AI model downloads once — about 40 MB — and is cached for next time.</li>
+<li><strong>Wait for the AI to work.</strong> Processing usually takes five to twenty seconds depending on your device and the size of the photo. A progress bar shows what is happening.</li>
+<li><strong>Compare the result with the original.</strong> The tool shows your photo next to the cut-out, with the removed background shown as a checkered pattern. Zoom in mentally on the edges: hair, hands, and thin objects are where mistakes show up first.</li>
+<li><strong>Download the transparent PNG.</strong> Click the download button to save the cut-out. The file is a PNG with a real alpha channel, ready to drop into any design, listing, or presentation.</li>
+<li><strong>Try another photo if needed.</strong> If the result is not clean, try a different photo of the same subject with better light or a plainer background, rather than fighting with a difficult image.</li>
+</ol></div>
+<div class="tool-guide"><h2>Tips for the Best Results</h2>
+<ul>
+<li><strong>Light the subject well.</strong> A bright, evenly lit subject against a darker or plainer background is the easiest case for any AI. Avoid strong shadows falling across the subject.</li>
+<li><strong>Keep contrast between subject and background.</strong> A person in a black shirt against a black wall is hard for any segmentation model. If you can, photograph the subject against a background of a different colour or brightness.</li>
+<li><strong>Use a high-resolution photo.</strong> The AI sees more detail in a larger image, so edges come out cleaner. A tiny 200-pixel thumbnail gives the model very little to work with.</li>
+<li><strong>Watch out for hair and fur.</strong> Fine, wispy hair is the hardest part of any photo to cut out. Slightly soft edges there are normal and honest — the AI blends uncertain pixels instead of drawing a harsh line.</li>
+<li><strong>Be careful with transparent objects.</strong> Glasses, veils, plastic bottles and glassware confuse every automatic tool, because the background shows through them. Expect to touch these up by hand in a photo editor.</li>
+<li><strong>Avoid heavy blur and motion blur.</strong> A sharp photo gives the AI clear edges to follow. A blurry photo makes the boundary between subject and background guesswork.</li>
+<li><strong>Crop first if the subject is small.</strong> If the person or product fills only a small part of a big photo, crop the image closer to the subject before uploading. The AI then spends its attention on the subject, not on empty space.</li>
+</ul></div>
+<div class="tool-guide"><h2>What to Do With a Transparent PNG</h2>
+<p>A transparent PNG is useful everywhere a normal photo is not. Here are the most popular next steps after you download your cut-out.</p>
+<ul>
+<li><strong>Online shop listings:</strong> place products on a clean white background for a professional catalogue look. Marketplaces such as Daraz, Amazon and Shopify all prefer white-background product photos, and a transparent PNG lets you create them without a studio.</li>
+<li><strong>Profile pictures and ID photos:</strong> cut yourself out of a casual photo and drop the result onto a plain background for a CV, a passport-style photo, or a company profile page.</li>
+<li><strong>Thumbnails and social posts:</strong> YouTubers and marketers isolate the subject for eye-catching thumbnails, and a cut-out person placed over bold text gets far more clicks than a plain photo.</li>
+<li><strong>Presentations and documents:</strong> remove distracting backgrounds from photos in slides and reports so the audience looks at the subject, not at the messy room behind it.</li>
+<li><strong>Stickers and memes:</strong> cut out friends, pets or objects and use them as WhatsApp stickers or in funny edits. Most sticker apps accept PNG files with transparency directly.</li>
+<li><strong>Posters and flyers:</strong> combine a cut-out subject with a coloured background, a gradient, or another photo to build a poster in minutes instead of hours.</li>
+</ul>
+<p>To put your cut-out on a coloured background, open the PNG in any image editor — even the free ones on your phone — add a new layer underneath, and fill it with the colour you want. The transparent areas will show the colour, and the subject stays on top.</p></div>
+<div class="tool-guide"><h2>Background Removal for Online Sellers</h2>
+<p>For anyone selling products online, background removal is one of the highest-value free tools available. A product photographed on a kitchen table with dishes in the background looks amateur; the same product on a clean white background looks like it came from a professional studio. Buyers trust clean listings more, and marketplaces rank them better.</p>
+<p>The workflow is simple and costs nothing. Photograph each product in daylight near a window, with the product on a plain surface. Remove the background with this tool, download the transparent PNG, and place it on white. Keep the lighting consistent across all your products so the shop looks like a single catalogue instead of a random collection of photos. A seller with fifty products can process the whole catalogue in an afternoon, and the improved photos pay for the effort many times over in extra sales.</p>
+<p>One practical tip: shoot products from straight on, not at an angle, and leave a little space around the product in the frame. The AI finds the edges more easily, and you can crop the final PNG to exactly the shape you need afterwards.</p></div>
+<div class="tool-guide"><h2>Common Problems and How to Fix Them</h2>
+<ul>
+<li><strong>Part of the subject is missing:</strong> this usually happens when part of the subject blends into the background — a brown dog on a brown sofa, or a white shirt against a white wall. Re-photograph with more contrast, or use a different photo where the subject stands out.</li>
+<li><strong>A halo of background remains around the subject:</strong> the AI left a thin border of the old background. This is common with busy backgrounds. Try a higher-resolution version of the same photo, or clean the edge with the eraser tool in a photo editor.</li>
+<li><strong>Hair looks chopped or blocky:</strong> fine hair is the hardest test for any segmentation model. A slightly soft edge is the best any automatic tool can do; for a perfect result, a designer would refine the hair mask by hand.</li>
+<li><strong>The first use is slow:</strong> the first run downloads the 40 MB AI model. On a slow connection this can take a minute. Later runs reuse the cached model and are much faster, and the tool then works even without internet.</li>
+<li><strong>The photo will not load:</strong> check the format — JPG, PNG and WebP are supported. If the file is a different format, convert it first. Very large photos may also need a few extra seconds.</li>
+<li><strong>The result looks wrong on a dark background:</strong> remember that the downloaded PNG has a transparent background, not a white one. If you open it in an app that shows transparency as black, the cut-out can look strange — place it on your intended background to judge it properly.</li>
+</ul></div>
+<div class="tool-guide"><h2>Privacy: Your Photos Never Leave Your Device</h2>
+<p>Many free background removers upload your photos to their servers, where they can be stored, analysed, or used to train future models. This one does not. The AI model downloads to your device once, and every photo is processed locally in your browser. Your images never travel over the network at all, which means you can safely remove backgrounds from family photos, private documents, or unreleased product shots. You can even disconnect from the internet after the first use and the tool keeps working, because everything it needs is already on your device.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with adjustable quality.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact dimensions.</p></a><a class="tool-card" href="./images-to-pdf.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-images-to-pdf"/></svg></div><h3>Images to PDF</h3><p>Combine multiple images into one PDF.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

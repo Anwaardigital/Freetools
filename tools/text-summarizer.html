@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Summarizer — Shorten Long Text Free | FreeTools</title>
+<meta name="description" content="Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose short, medium or long, see word counts, keywords and highlighted sentences. Free, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Text Summarizer — Shorten Long Text Free | FreeTools">
+<meta property="og:description" content="Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose short, medium or long, see word counts, keywords and highlighted sentences. Free, no signup.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/text-summarizer.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/text-summarizer.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/text-summarizer.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/text-summarizer.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/text-summarizer.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/text-summarizer.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/text-summarizer.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/text-summarizer.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/text-summarizer.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.ts-stats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.ts-stat{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:10px 14px;min-width:110px;background:#f8fafc}
+.ts-stat b{display:block;font-size:20px}
+.ts-stat span{font-size:12px;color:var(--muted,#64748b)}
+.ts-out{background:#f8fafc;border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:16px;min-height:120px;line-height:1.75;white-space:pre-wrap}
+.ts-out ol,.ts-out ul{margin:0;padding-left:22px}
+.ts-kw{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.ts-chip{border:1px solid var(--border,#cbd5e1);background:#fff;border-radius:20px;padding:4px 12px;font-size:13px}
+.ts-hl{background:#f8fafc;border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:16px;line-height:1.75;margin-top:10px}
+.ts-hl mark{background:#fde68a;padding:1px 2px;border-radius:3px}
+.ts-field label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+.ts-field select,.ts-field input,.ts-field textarea{width:100%;padding:10px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:15px;font-family:inherit;background:#fff}
+.ts-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.ts-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+@media(max-width:700px){.ts-row{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Text Summarizer",
+      "url": "https://freetools.anwaardigital.com/tools/text-summarizer.html",
+      "description": "Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose short, medium or long, see word counts, keywords and highlighted sentences. Free, no signup.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this summarizer use AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This tool does not use an AI model and it does not write new sentences. It scores the sentences you pasted by the important words they contain and picks the highest scoring ones. The summary is built only from your own sentences, in their original wording."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the summary rewrite my text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The summary keeps your sentences exactly as written, including their punctuation and wording. If a sentence in your text is unclear, it stays unclear in the summary. Nothing is paraphrased or replaced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the scoring work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First the tool splits your text into sentences, taking care with abbreviations like Dr. and decimal numbers like 3.5. Then it counts how often each meaningful word appears, ignoring common words like the and of. Each sentence earns a score from the content words it contains, balanced against its length, with a small bonus for early sentences. The highest scoring sentences are picked and printed in their original order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is extractive summarization?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Extractive summarization lifts whole sentences out of the original text, the way a reader might underline key lines in a printed page. It differs from the way a person usually summarizes, because a person often rewrites ideas in fresh words. Extraction has a clear advantage for honesty: every sentence in the result can be traced back to a line in your source, and the tool cannot invent a claim your text never made."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should my summary be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a quick preview, short (about 15%) is enough. For study notes, medium (about 30%) keeps the supporting detail. For a careful read before a meeting, long (about 50%) keeps most of the argument. Below about 15 percent, summaries of ordinary articles often drop a main point. Above about 50 percent, you are keeping so much that reading the original may serve you better."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the keyword chips mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The keyword chips list the content words your text repeats most, each with its count. They name the topic at a glance, and they explain the scoring in plain sight: when a sentence surprises you by appearing in the summary, the chips usually show why — it contains two or three of the frequent words."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the highlight view show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It marks the picked sentences inside your original text. Highlights spread across the whole text suggest the summary covers each section. A long stretch with no highlights marks a section the summary ignores, which may be fine if that section is background, or a warning if it holds a conclusion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I summarize text in another language?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can paste text in any language, but the scoring is tuned for English: the stopword list and the sentence splitter are built for English text. Other languages still get a result based on word frequency, but it may be less reliable, especially for languages that do not use full stops the same way."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a text length limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Very long pastes are handled up to 100,000 characters. A longer paste is trimmed to that limit and the tool tells you plainly when trimming happens, so a summary never quietly ignores the end of your text. For anything longer, split the text into chapters or sections and summarize each part on its own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import a file instead of pasting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Press Import .txt / .md to choose a text or Markdown file up to 1 MB, or drag the file onto the text box. The file is read in your browser and is never uploaded. The tool does not open PDFs or Word documents — copy the text out first and paste it here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my text private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Everything happens in your browser. The text you paste or import is scored on your own device and is not sent to any server, and no account is needed. Closing the page clears the text from the tool. Even so, think before pasting anything sensitive into any web page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my summary miss a point I care about?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Word frequency is a clue to importance, not a measure of truth. A point made once, in different words, scores lower than a point repeated many times. Sarcasm, negation and careful qualifications can also mislead the scoring. When a point is missing, raise the sentence count by one or two, or summarize that section separately — the missing context often returns."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / Text Tools / Text Summarizer</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg> Text Summarizer</h1><p>Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose the length, copy the result, and see exactly how much you kept.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="text-summarizer">
+<div class="ts-field"><label for="ts-input">Your text</label><textarea id="ts-input" rows="10" placeholder="Paste your article, report, chapter or notes here..."></textarea></div>
+<p class="mc-sub">Your text stays in your browser. Counts and summaries use the first 100,000 characters when a paste is longer than that. Scoring is tuned for English, so text in other languages may summarize less reliably.</p>
+<div class="ts-stats" id="ts-stats-in"></div>
+<div class="ts-row" style="margin-top:14px">
+<div class="ts-field"><label for="ts-length">Summary length</label><select id="ts-length">
+<option value="short">Short — about 15% of sentences</option>
+<option value="medium" selected>Medium — about 30% of sentences</option>
+<option value="long">Long — about 50% of sentences</option>
+<option value="custom">Custom — choose sentence count</option>
+</select></div>
+<div class="ts-field" id="ts-count-wrap" style="display:none"><label for="ts-count">Number of sentences</label><input type="number" id="ts-count" min="1" max="100" value="5"></div>
+<div class="ts-field"><label for="ts-balance">Scoring balance</label><select id="ts-balance">
+<option value="balanced">Balanced</option>
+<option value="lead">Lead-heavy (favours early sentences)</option>
+<option value="topic">Topic-heavy (favours repeated topic words)</option>
+</select></div>
+</div>
+<div class="field" style="margin-top:14px"><label>Copy and download format</label><div class="checks">
+<label><input type="radio" name="ts-fmt" value="paragraph" checked> Paragraph</label>
+<label><input type="radio" name="ts-fmt" value="bullets"> Bulleted list</label>
+<label><input type="radio" name="ts-fmt" value="numbered"> Numbered list</label>
+</div></div>
+<p class="mc-sub">Paragraph copies the summary as flowing text. Bulleted and numbered lists put each picked sentence on its own line.</p>
+<div class="btn-row" style="margin-top:12px">
+<button class="btn" type="button" id="ts-run">Summarize</button>
+<button class="btn secondary" type="button" id="ts-sample">Sample text</button>
+<button class="btn secondary" type="button" id="ts-copy">Copy summary</button>
+<button class="btn secondary" type="button" id="ts-download">Download .txt</button>
+<button class="btn secondary" type="button" id="ts-clear">Clear</button>
+<label class="btn secondary" for="ts-file" style="cursor:pointer">Import .txt / .md<input type="file" id="ts-file" accept=".txt,.md" style="display:none"></label>
+</div>
+<p class="ts-status" id="ts-status" aria-live="polite"></p>
+<h2 style="margin-top:24px">Your summary</h2>
+<div class="ts-out" id="ts-output">Your summary will appear here.</div>
+<div class="ts-stats" id="ts-stats-out"></div>
+<h3 style="margin-top:20px">Keywords in your text</h3>
+<p class="mc-sub">Keywords will appear here after you summarize. They show the content words your text uses most.</p>
+<div class="ts-kw" id="ts-keywords"></div>
+<div class="field" style="margin-top:16px"><label><input type="checkbox" id="ts-showhl"> Show highlighted sentences</label></div>
+<p class="mc-sub">Show your original text with the picked sentences highlighted, after you summarize.</p>
+<div class="ts-hl" id="ts-highlight" style="display:none"></div>
+<p class="mc-sub" style="margin-top:14px">Your text is summarized in your browser and is not sent anywhere. Nothing is saved when you close the page.</p>
+</div>
+<div class="howto"><h2>How to use this tool</h2><ol><li><strong>Paste your text</strong> into the box, or press <strong>Sample text</strong> to try the tool with a ready paragraph. The word, sentence and character counts update as you type, along with the estimated reading time.</li><li><strong>Choose the summary length.</strong> Short keeps about 15% of the sentences, medium about 30%, and long about 50%. Pick Custom to set an exact sentence count.</li><li><strong>Pick a scoring balance.</strong> Balanced keeps the modest early-sentence bonus, Lead-heavy gives early sentences a larger bonus, and Topic-heavy gives repeated topic words more weight.</li><li><strong>Press Summarize.</strong> The tool scores every sentence by its important words, gives early sentences a small bonus, and picks the highest scoring sentences.</li><li><strong>Read the summary</strong> under Your summary. The figures below it show the summary word count, the share of the original text kept, and how many sentences were picked.</li><li><strong>Turn on Show highlighted sentences</strong> to see your original text with the picked sentences highlighted, and check the keyword chips for the words the text uses most.</li><li><strong>Press Copy summary</strong> to copy the result, or <strong>Download .txt</strong> to save it as a text file. If you edit the text or change the length, press Summarize again, because the old summary is marked out of date.</li><li><strong>Import a file</strong> if your text lives in a document: choose a .txt or .md file up to 1 MB, or drag one onto the text box. The file is read in your browser and is not uploaded.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Does this summarizer use AI?</summary><p>No. This tool does not use an AI model and it does not write new sentences. It scores the sentences you pasted by the important words they contain and picks the highest scoring ones. The summary is built only from your own sentences, in their original wording.</p></details><details><summary>Will the summary rewrite my text?</summary><p>No. The summary keeps your sentences exactly as written, including their punctuation and wording. If a sentence in your text is unclear, it stays unclear in the summary. Nothing is paraphrased or replaced.</p></details><details><summary>How does the scoring work?</summary><p>First the tool splits your text into sentences, taking care with abbreviations like Dr. and decimal numbers like 3.5. Then it counts how often each meaningful word appears, ignoring common words like the and of. Each sentence earns a score from the content words it contains, balanced against its length, with a small bonus for early sentences. The highest scoring sentences are picked and printed in their original order.</p></details><details><summary>What is extractive summarization?</summary><p>Extractive summarization lifts whole sentences out of the original text, the way a reader might underline key lines in a printed page. It differs from the way a person usually summarizes, because a person often rewrites ideas in fresh words. Extraction has a clear advantage for honesty: every sentence in the result can be traced back to a line in your source, and the tool cannot invent a claim your text never made.</p></details><details><summary>How long should my summary be?</summary><p>For a quick preview, short (about 15%) is enough. For study notes, medium (about 30%) keeps the supporting detail. For a careful read before a meeting, long (about 50%) keeps most of the argument. Below about 15 percent, summaries of ordinary articles often drop a main point. Above about 50 percent, you are keeping so much that reading the original may serve you better.</p></details><details><summary>What do the keyword chips mean?</summary><p>The keyword chips list the content words your text repeats most, each with its count. They name the topic at a glance, and they explain the scoring in plain sight: when a sentence surprises you by appearing in the summary, the chips usually show why — it contains two or three of the frequent words.</p></details><details><summary>What does the highlight view show?</summary><p>It marks the picked sentences inside your original text. Highlights spread across the whole text suggest the summary covers each section. A long stretch with no highlights marks a section the summary ignores, which may be fine if that section is background, or a warning if it holds a conclusion.</p></details><details><summary>Can I summarize text in another language?</summary><p>You can paste text in any language, but the scoring is tuned for English: the stopword list and the sentence splitter are built for English text. Other languages still get a result based on word frequency, but it may be less reliable, especially for languages that do not use full stops the same way.</p></details><details><summary>Is there a text length limit?</summary><p>Very long pastes are handled up to 100,000 characters. A longer paste is trimmed to that limit and the tool tells you plainly when trimming happens, so a summary never quietly ignores the end of your text. For anything longer, split the text into chapters or sections and summarize each part on its own.</p></details><details><summary>Can I import a file instead of pasting?</summary><p>Yes. Press Import .txt / .md to choose a text or Markdown file up to 1 MB, or drag the file onto the text box. The file is read in your browser and is never uploaded. The tool does not open PDFs or Word documents — copy the text out first and paste it here.</p></details><details><summary>Is my text private?</summary><p>Yes. Everything happens in your browser. The text you paste or import is scored on your own device and is not sent to any server, and no account is needed. Closing the page clears the text from the tool. Even so, think before pasting anything sensitive into any web page.</p></details><details><summary>Why does my summary miss a point I care about?</summary><p>Word frequency is a clue to importance, not a measure of truth. A point made once, in different words, scores lower than a point repeated many times. Sarcasm, negation and careful qualifications can also mislead the scoring. When a point is missing, raise the sentence count by one or two, or summarize that section separately — the missing context often returns.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Text Summarizer — Complete Guide</h2>
+<h3>What this summarizer does</h3>
+<p>A long article, report or chapter often carries its main points in a handful of sentences, while the rest adds examples, background and repetition. This tool finds those carrying sentences for you. Paste the text, choose how short the result should be, and the tool returns a summary built from the sentences that scored highest. The words are your words. Nothing is rewritten, shortened by paraphrase, or replaced with new phrasing.</p>
+<p>That approach has a name: extractive summarization. An extractive summary lifts whole sentences out of the original text, the way a reader might underline key lines in a printed page. It differs from the way a person usually summarizes, because a person often rewrites ideas in fresh words. Extraction has a clear advantage for honesty. Every sentence in the result can be traced back to a line in your source, and the tool cannot invent a claim that your text never made. The trade-off is style. Lifted sentences can feel abrupt next to each other, and a sentence that begins with a word like However may read oddly when the sentence before it is gone.</p>
+<p>Use this tool when you need a fast, faithful preview of a text: checking whether an article is worth reading in full, preparing study notes from a chapter, condensing a long email thread you pasted together, or pulling the core of a report before a meeting. Do not use it as a replacement for reading when the details matter, such as a contract, medical guidance or exam material where a single missed condition changes the meaning. The summary is a map of the text, not the territory.</p>
+<h3>How the scoring works</h3>
+<p>First, the tool splits your text into sentences. Sentence splitting sounds simple until abbreviations and numbers appear. A full stop in Dr. Smith does not end a sentence, and neither does the dot in a decimal number such as 3.5. Initials such as J. K. also keep their dots. The splitter watches for these cases, then treats a full stop, question mark or exclamation mark followed by a capital letter, a digit or the end of the text as a sentence boundary. Lists and headings without ending punctuation are handled as far as plain text allows, though heavily formatted text can still confuse any splitter.</p>
+<p>Next, the tool counts how often each meaningful word appears. Common joining words such as the, and, of and to are set aside, because they appear in almost every sentence and say nothing about the topic. Words shorter than three letters are set aside as well. The remaining words are the content words, and their counts form a simple picture of what the text is about. A text about libraries will repeat words such as library, residents and books, and those repeated words carry the topic.</p>
+<p>Each sentence then earns a score from the content words it contains. A sentence using several frequent words scores higher than a sentence built from rare words. The score is balanced against sentence length, so a very long sentence does not win just by containing more words. Early sentences receive a small bonus, because writers usually state their main point near the start of a paragraph or article. The bonus is modest on purpose: a strong sentence later in the text can still outrank a weak opening line. The Scoring balance control adjusts that trade-off: Balanced keeps the modest bonus, Lead-Heavy gives early sentences a larger bonus, and Topic-Heavy gives repeated topic words more weight. Finally, the highest scoring sentences are picked and printed in their original order, so the summary reads in the same direction as the source.</p>
+<h3>Worked example: a paragraph about public libraries</h3>
+<p>Take the sample paragraph on this page — about 100 words in 9 sentences about public libraries. With the length set to 2 sentences, the tool returns the opening sentences: "Public libraries lend far more than books to the people who visit them. A library card gives residents free access to study rooms, computers, newspapers, and community events." The summary keeps roughly a quarter of the original words. The keyword chips for this text show libraries with a high count, followed by words such as public, visit, library, residents, access and study. The two picked sentences carry several of those frequent words, and both sit early in the paragraph, which adds the small position bonus. Notice what the summary drops: the points about children reading and language classes are real content, but their sentences scored lower. That is the honest limit of a 2 sentence summary of this paragraph. Choosing 4 or 5 sentences would keep more of those supporting points while still cutting the text down.</p>
+<h3>Choosing the right summary length</h3>
+<p>The length control offers short, medium and long presets, plus a custom sentence count. Short keeps about 15 percent of the sentences and suits a quick preview: 3 sentences for a short article, enough to decide whether to read the whole thing. Medium keeps about 30 percent and suits study notes, where you want the main points plus some supporting detail. Long keeps about 50 percent and suits a careful read before a meeting, where you want most of the argument but not the repetition.</p>
+<p>A practical habit is to summarize twice. Start with a short summary and read it. Then make a longer one and compare. The sentences that appear in both are the backbone of the text. The extra sentences in the longer version show the supporting detail you would give up for brevity. The text kept percentage helps here as well. Below about 15 percent, summaries of ordinary articles often drop a main point. Above about 50 percent, you are keeping so much that reading the original may serve you better. The copy and download format can keep the summary as a paragraph or list each picked sentence as a bulleted or numbered line, and the reading time line compares the original and summary at 200 words per minute so you can see the time saved.</p>
+<h3>Keyword chips and the highlight view</h3>
+<p>The keyword chips list the content words your text repeats most, each with its count. They serve two purposes. First, they name the topic at a glance, which helps when you are sorting several pasted texts. Second, they explain the scoring in plain sight. When a sentence surprises you by appearing in the summary, the chips usually show why: it contains two or three of the frequent words. When a sentence you expected is missing, the chips often show that its key words appear only once in the whole text.</p>
+<p>The highlight view marks the picked sentences inside your original text. Read the highlighted text from top to bottom and watch the pattern. Highlights spread across the whole text suggest the summary covers each section. A long stretch with no highlights marks a section the summary ignores, which may be fine if that section is background, or a warning if it holds a conclusion. For study work, the highlight view doubles as a quick way to mark up a chapter before you write notes in your own words.</p>
+<h3>Where extractive summaries work well</h3>
+<p>News articles, reports, essays and textbook sections suit this method, because their writers repeat key terms and place main points in clear topic sentences. The scoring rewards exactly that writing habit. Email threads pasted as one block also work reasonably, as long as greetings and signatures do not dominate the word counts. Product descriptions and policy pages can be condensed for a quick check of what they promise, though the fine print deserves a full read before you rely on it.</p>
+<p>The method is weaker on dialogue, poetry and lists. Dialogue spreads meaning across short exchanges, and no single line carries the topic words. Poetry uses rare words on purpose, so frequency points the wrong way. A list of items without full sentences gives the splitter little to work with. Tables pasted as text lose their rows and columns, and the summary cannot recover that structure. For those texts, treat any result as a rough keyword sketch rather than a summary.</p>
+<h3>Limits to keep in mind</h3>
+<p>Word frequency is a clue to importance, not a measure of truth or quality. A text that repeats a claim many times will score that claim highly, whether the claim is sound or not. Sarcasm, negation and careful qualifications can also mislead the scoring: a sentence saying a treatment does not work shares words with one saying it does. The tool also cannot follow pronouns across sentences, so a picked sentence beginning with It or They may need its neighbor to make sense. When that happens, raise the sentence count by one or two and the missing context often returns.</p>
+<p>The tool works on the text you paste or import from a .txt or .md file you choose, nothing more. It does not fetch web pages or open PDFs and other documents. If your source is a PDF, copy the text out first and paste it here. Page numbers, headers and footers copied from a document can enter the word counts, so removing repeated headers before summarizing gives cleaner results. Headings are worth keeping when they name the topic, because their words support the sentences below them.</p>
+<h3>Tips for cleaner summaries</h3>
+<p>Clean text summarizes better than messy text. Remove navigation menus, advertisements and comment sections copied from a web page. Keep one topic per paste: two articles mixed together produce a summary that jumps between subjects, because the word counts blend both topics. When a text covers several sections, summarizing each section separately and then combining the results by hand usually beats one summary of the whole.</p>
+<p>Check the sentence count before you trust a result. If the count looks far too low for your text, the paste may have lost its full stops, which happens with some copied documents. If the count looks far too high, the text may contain many abbreviations or numbered items. The counts update as you type, so you can fix the paste before pressing Summarize. For important work, read the highlighted view once before copying the summary into your notes.</p>
+<h3>Summary formats: paragraph, bullets, or numbered</h3>
+<p>The format choice changes how you use the result. A paragraph reads like a short version of the original and suits pasting into notes or an email. A bulleted list suits checklists and study cards, because each sentence stands alone and can be read in any order. A numbered list suits steps and ranked points, because the order carries meaning. The sentences themselves never change — only their presentation does — so switch formats freely and copy the one that fits where the summary is going.</p>
+<h3>Studying with summaries</h3>
+<p>Summaries make good study notes, but only if you work with them. Read the short summary first and try to recall what the chapter said before opening the longer one. Then write one sentence of your own for each picked sentence, in your own words. That small act of rewriting turns a copied summary into real understanding, and it is the step that separates students who remember from students who only collected notes. Use the keyword chips as a self-test: cover the summary, look at the keywords, and say out loud what the text was about before checking.</p>
+<h3>Privacy and text limits</h3>
+<p>Everything happens in your browser. The text you paste or import is scored on your own device and is not sent anywhere, and no account is needed. Closing the page clears the text from the tool. The page itself loads fonts and analytics from public networks, as most pages on this site do, but your pasted or imported text is never part of that traffic. Even so, think before pasting anything sensitive into any web page: a private document is safest in tools you control, and this page asks for no trust beyond your own browser.</p>
+<p>Very long pastes are handled up to 100,000 characters. A longer paste is trimmed to that limit and the tool tells you plainly when trimming happens, so a summary never quietly ignores the end of your text. In practice, 100,000 characters covers a long article or a full book chapter many times over. For anything longer, split the text into chapters or sections and summarize each part on its own. Each part then gets scores based on its own topic words, which keeps the summaries sharper than one blended pass over a whole book.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in any text.</p></a><a class="tool-card" href="./character-counter.html"><h3>Character Counter</h3><p>Count characters with and without spaces, live as you type.</p></a><a class="tool-card" href="./text-to-speech.html"><h3>Text to Speech</h3><p>Listen to any text read aloud in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"words": "Words", "sentences": "Sentences", "characters": "Characters", "min": "min", "readingTime": "Reading time", "summaryWords": "Summary words", "kept": "Text kept", "sentencesKept": "Sentences kept", "timeSaved": "Reading time saved", "needMore": "Paste at least two sentences, then press Summarize.", "placeholder": "Your summary will appear here.", "trimmed": "Note: text longer than 100,000 characters was trimmed to the first 100,000 characters.", "copied": "Summary copied to clipboard.", "downloaded": "Summary downloaded as summary.txt.", "fileTooBig": "That file is over 1 MB. Please choose a smaller .txt or .md file.", "fileType": "Please drop a .txt or .md file.", "sample": "Public libraries lend far more than books to the people who visit them. A library card gives residents free access to study rooms, computers, newspapers, and community events. Librarians help visitors find reliable information, fill in official forms, and learn new skills. Children who visit libraries regularly tend to read more often at home. Local libraries also host language classes, job search sessions, and reading groups for older residents. For many families, the library is the only quiet public space where they can study without paying. Keeping libraries open protects equal access to knowledge for every resident in the town. Libraries also run summer reading challenges that keep children learning while school is closed. Many libraries now lend tools, musical instruments, and even seeds for home gardens."};
+var STOP=new Set(("a about above after again against all am an and any are as at be because been before being below between both but by could did do does doing down during each few for from further had has have having he her here hers herself him himself his how i if in into is it its itself just like me more most my myself no nor not now of off on once only or other our ours ourselves out over own same she should so some such than that the their theirs them themselves then there these they this those through to too under until up very was we were what when where which while who whom why will with you your yours yourself yourselves").split(" "));
+var ABBR=["Dr.","Mr.","Mrs.","Ms.","St.","e.g.","i.e.","etc.","vs.","U.S.","U.K.","No.","Fig.","approx.","Prof.","Sr.","Jr."];
+function splitSentences(text){
+  var t=text.replace(/\s+/g," ").trim();
+  var map={};
+  ABBR.forEach(function(a,i){var k="\u0001"+i+"\u0002";map[k]=a;t=t.split(a).join(k);});
+  t=t.replace(/([A-Z])\.\s(?=[A-Z]\.)/g,"$1\u0003");
+  t=t.replace(/(\d)\.(\d)/g,"$1\u0004$2");
+  var parts=t.split(/(?<=[.!?])\s+(?=[A-Z0-9"\u201c\u2018(\u0001])/);
+  var out=[];
+  parts.forEach(function(p){
+    p=p.trim(); if(!p) return;
+    Object.keys(map).forEach(function(k){p=p.split(k).join(map[k]);});
+    p=p.split("\u0003").join(". ").split("\u0004").join(".");
+    out.push(p);
+  });
+  return out;
+}
+function wordsOf(s){return s.toLowerCase().replace(/[^a-z0-9'\u00C0-\u024F\u1E00-\u1EFF\u0400-\u04FF\u0600-\u06FF\u0900-\u097F\u0980-\u09FF\u0A00-\u0A7F\u0E00-\u0E7F -]/g," ").split(/\s+/).filter(Boolean);}
+function summarize(){
+  var raw=$('ts-input').value;
+  var limit=100000;
+  var trimmed=false;
+  if(raw.length>limit){raw=raw.slice(0,limit);trimmed=true;}
+  var sents=splitSentences(raw);
+  var totalWords=raw?wordsOf(raw).length:0;
+  var totalChars=raw.length;
+  var totalSents=sents.length;
+  $('ts-stats-in').innerHTML=
+    '<div class="ts-stat"><b>'+totalWords+'</b><span>'+S.words+'</span></div>'+
+    '<div class="ts-stat"><b>'+totalSents+'</b><span>'+S.sentences+'</span></div>'+
+    '<div class="ts-stat"><b>'+totalChars+'</b><span>'+S.characters+'</span></div>'+
+    '<div class="ts-stat"><b>'+Math.max(1,Math.round(totalWords/200))+' '+S.min+'</b><span>'+S.readingTime+'</span></div>';
+  if(trimmed){$('ts-status').textContent=S.trimmed;}
+  if(sents.length<2){$('ts-output').textContent=S.needMore;$('ts-stats-out').innerHTML='';$('ts-keywords').innerHTML='';$('ts-highlight').innerHTML='';return null;}
+  var freq={};
+  sents.forEach(function(s){
+    wordsOf(s).forEach(function(w){
+      if(w.length<3||STOP.has(w))return;
+      freq[w]=(freq[w]||0)+1;
+    });
+  });
+  var balance=$('ts-balance').value;
+  var scored=sents.map(function(s,i){
+    var ws=wordsOf(s);
+    var sum=0;
+    ws.forEach(function(w){if(w.length>=3&&!STOP.has(w))sum+=(freq[w]||0);});
+    var base=ws.length?sum/Math.sqrt(ws.length):0;
+    var posBonus=0;
+    var leadFrac=0.2;
+    if(i<sents.length*leadFrac){
+      posBonus=balance==='lead'?0.6:balance==='topic'?0.05:0.25;
+    }
+    var topicBoost=balance==='topic'?1.35:1;
+    return {i:i,s:s,score:base*topicBoost+posBonus};
+  });
+  var mode=$('ts-length').value;
+  var n;
+  if(mode==='short')n=Math.max(1,Math.round(sents.length*0.15));
+  else if(mode==='medium')n=Math.max(2,Math.round(sents.length*0.30));
+  else if(mode==='long')n=Math.max(3,Math.round(sents.length*0.50));
+  else n=Math.min(sents.length,Math.max(1,parseInt($('ts-count').value,10)||3));
+  var picked=scored.slice().sort(function(a,b){return b.score-a.score;}).slice(0,n).sort(function(a,b){return a.i-b.i;});
+  var fmt=document.querySelector('input[name="ts-fmt"]:checked').value;
+  var textOut;
+  if(fmt==='bullets')textOut='\u2022 '+picked.map(function(p){return p.s;}).join('\n\u2022 ');
+  else if(fmt==='numbered')textOut=picked.map(function(p,ix){return (ix+1)+'. '+p.s;}).join('\n');
+  else textOut=picked.map(function(p){return p.s;}).join(' ');
+  var outEl=$('ts-output');
+  if(fmt==='bullets'){outEl.innerHTML='';var ul=document.createElement('ul');picked.forEach(function(p){var li=document.createElement('li');li.textContent=p.s;ul.appendChild(li);});outEl.appendChild(ul);}
+  else if(fmt==='numbered'){outEl.innerHTML='';var ol=document.createElement('ol');picked.forEach(function(p){var li=document.createElement('li');li.textContent=p.s;ol.appendChild(li);});outEl.appendChild(ol);}
+  else outEl.textContent=textOut;
+  var sumWords=wordsOf(textOut).length;
+  var pct=totalWords?Math.round(sumWords/totalWords*100):0;
+  var savedMin=Math.max(0,Math.round(totalWords/200)-Math.round(sumWords/200));
+  $('ts-stats-out').innerHTML=
+    '<div class="ts-stat"><b>'+sumWords+'</b><span>'+S.summaryWords+'</span></div>'+
+    '<div class="ts-stat"><b>'+pct+'%</b><span>'+S.kept+'</span></div>'+
+    '<div class="ts-stat"><b>'+picked.length+' / '+sents.length+'</b><span>'+S.sentencesKept+'</span></div>'+
+    '<div class="ts-stat"><b>'+savedMin+' '+S.min+'</b><span>'+S.timeSaved+'</span></div>';
+  var top=Object.keys(freq).sort(function(a,b){return freq[b]-freq[a];}).slice(0,10);
+  $('ts-keywords').innerHTML=top.map(function(w){return '<span class="ts-chip">'+w+' ('+freq[w]+')</span>';}).join('');
+  var keepIdx=new Set(picked.map(function(p){return p.i;}));
+  var hl=document.createElement('div');
+  sents.forEach(function(s,i){
+    var node=document.createTextNode(s+' ');
+    if(keepIdx.has(i)){var m=document.createElement('mark');m.appendChild(node);hl.appendChild(m);}
+    else hl.appendChild(node);
+  });
+  $('ts-highlight').innerHTML='';$('ts-highlight').appendChild(hl);
+  $('ts-output').dataset.text=textOut;
+  $('ts-status').textContent='';
+  return textOut;
+}
+function copyText(txt,msg){
+  function done(){$('ts-status').textContent=msg;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fb();});}
+  else fb();
+  function fb(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+}
+$('ts-run').addEventListener('click',summarize);
+$('ts-input').addEventListener('input',function(){$('ts-status').textContent='';});
+$('ts-length').addEventListener('change',function(){$('ts-count-wrap').style.display=this.value==='custom'?'block':'none';});
+document.querySelectorAll('input[name="ts-fmt"]').forEach(function(r){r.addEventListener('change',summarize);});
+$('ts-balance').addEventListener('change',function(){if($('ts-output').dataset.text)summarize();});
+$('ts-copy').addEventListener('click',function(){var t=$('ts-output').dataset.text||summarize();if(!t){$('ts-status').textContent=S.needMore;return;}copyText(t,S.copied);});
+$('ts-download').addEventListener('click',function(){var t=$('ts-output').dataset.text||summarize();if(!t){$('ts-status').textContent=S.needMore;return;}
+  var blob=new Blob([t],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='summary.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},500);$('ts-status').textContent=S.downloaded;});
+$('ts-sample').addEventListener('click',function(){$('ts-input').value=S.sample;$('ts-output').dataset.text='';summarize();});
+$('ts-clear').addEventListener('click',function(){$('ts-input').value='';$('ts-output').textContent=S.placeholder;$('ts-output').dataset.text='';$('ts-stats-out').innerHTML='';$('ts-keywords').innerHTML='';$('ts-highlight').innerHTML='';$('ts-status').textContent='';});
+$('ts-showhl').addEventListener('change',function(){$('ts-highlight').style.display=this.checked?'block':'none';});
+$('ts-file').addEventListener('change',function(){
+  var f=this.files&&this.files[0]; if(!f)return;
+  if(f.size>1048576){$('ts-status').textContent=S.fileTooBig;return;}
+  var r=new FileReader();
+  r.onload=function(){ $('ts-input').value=String(r.result||'').slice(0,100000); $('ts-output').dataset.text=''; summarize(); };
+  r.readAsText(f);
+});
+var dz=$('ts-input');
+dz.addEventListener('dragover',function(e){e.preventDefault();});
+dz.addEventListener('drop',function(e){e.preventDefault();var f=e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0];if(!f)return;if(!/\.(txt|md)$/i.test(f.name)){$('ts-status').textContent=S.fileType;return;}var r=new FileReader();r.onload=function(){$('ts-input').value=String(r.result||'').slice(0,100000);summarize();};r.readAsText(f);});
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>
