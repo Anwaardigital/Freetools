@@ -57,18 +57,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the favicon generator really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no signup, no watermark and no limit on how many icons you generate. All four sizes — 16, 32, 48 and 180 pixels — are available to everyone, and you can regenerate as often as you like while you refine your design."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my logo image private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. Your image is read and resized entirely inside your own browser; it is never uploaded to a server. That matters for unreleased logos, client branding and internal projects. You can even disconnect from the internet after the page loads and keep generating icons."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which favicon sizes does this tool generate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four PNG sizes: 16×16 and 32×32 for browser tabs, bookmarks and shortcuts, 48×48 which Windows and some site-icon lists prefer, and 180×180 which is the Apple touch icon used when someone adds your site to an iPhone or iPad home screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it also make 192×192, 512×512 or a favicon.ico file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The tool makes only the four PNG sizes listed above; there is no .ico output and no PWA manifest sizes. If you need 192 or 512 pixel icons for an installable web app, resize your large square source with an image resizer, and use a dedicated converter if you truly need .ico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my logo look stretched in the previews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because each output is square and the generator stretches your image to fill the square exactly. A wide logo becomes tall and thin, a tall logo becomes short and fat. The fix is to crop or pad your source to a square shape before generating, keeping the important mark centred."
           }
         },
         {
@@ -76,31 +100,55 @@
           "name": "What kind of image makes a good favicon?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A simple, bold, high-contrast design. Fine text and thin lines disappear at 16×16 pixels, so use a simplified mark — often just one letter or symbol from your logo on a solid background. Square source images work best."
+            "text": "A simple, bold, high-contrast mark: one letter, one symbol or a heavily simplified version of your logo on a solid background. Fine text, thin lines, gradients and photographic detail disappear at 16×16 pixels. If the design is not recognisable while squinting at the small preview, simplify it further."
           }
         },
         {
           "@type": "Question",
-          "name": "Which favicon sizes do I actually need?",
+          "name": "Should my favicon have a transparent or solid background?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "16×16 and 32×32 cover browser tabs and bookmarks; 180×180 is the Apple touch icon for iOS home screens; 192×192 and 512×512 are required for the PWA web manifest (installable apps). Generating all five covers every modern use case."
+            "text": "PNG output preserves transparency if your source has it, which looks clean on light browser themes but can vanish on dark ones if the mark is dark. A solid background in your brand colour is usually safer and more recognisable in both themes, especially for the 180px home-screen icon."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I still need the old .ico format?",
+          "name": "Where do I put the files and what code do I add?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PNG favicons work in all modern browsers, but a favicon.ico in your site root remains the most compatible fallback — some older browsers and tools still look for it. If maximum compatibility matters, include one."
+            "text": "Upload the four PNG files to your website root or an images folder, then add link tags in the head of every page pointing to them with their sizes declared. Putting the tags in a shared header template applies them site-wide, so new pages get the icon automatically."
           }
         },
         {
           "@type": "Question",
-          "name": "Where do I put the files and code?",
+          "name": "Why is my new favicon not showing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Upload the generated files to your website's root folder (or an /images/ folder), then paste the link tags into the head section of every page — or better, into your shared header template so it applies site-wide."
+            "text": "Almost always caching. Browsers hold on to old favicons stubbornly, sometimes for days. Hard-refresh the page, open the icon file address directly to check it uploaded, and if needed rename the file or add a version query such as favicon-32.png?v=2 in the link tag to force a fresh copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How large should my source image be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least 180×180 so the largest output is not upscaled and blurry, and ideally 512×512 or more so every size is a clean downscale. A tiny 32 pixel source stretched to 180 will look soft. Start big, keep the mark centred with padding, and let the generator shrink it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use an SVG or an animated GIF as the source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If your browser can open the file as an image, the tool can usually read it, but the outputs are always still PNG files. An animated GIF contributes only its first frame, and an SVG is rasterised at the four sizes. For a true scalable SVG favicon, link the SVG file separately in your head tags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still need a favicon.ico in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modern browsers happily use PNG favicons declared with link tags, so .ico is no longer essential. A favicon.ico in the site root remains the most compatible fallback for older browsers and some tools that request it by default, so add one only if that extra compatibility matters to you."
           }
         }
       ]
@@ -120,19 +168,45 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-favicon-generator"/></svg> Favicon Generator</h1><p>Generate favicon PNGs in 16, 32, 48 and 180px sizes from any image. Useful for web developers adding a site icon quickly. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="favicon-generator"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Upload a square image (PNG or JPG) — your logo or a simplified icon works best.</li><li>The tool automatically generates every standard favicon size: 16×16, 32×32, 180×180, 192×192, and 512×512.</li><li>Preview each size to check your design stays recognizable at tiny dimensions.</li><li>Download the favicon pack, upload the files to your website, and add the provided link tags to your HTML head.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What kind of image makes a good favicon?</summary><p>A simple, bold, high-contrast design. Fine text and thin lines disappear at 16×16 pixels, so use a simplified mark — often just one letter or symbol from your logo on a solid background. Square source images work best.</p></details><details><summary>Which favicon sizes do I actually need?</summary><p>16×16 and 32×32 cover browser tabs and bookmarks; 180×180 is the Apple touch icon for iOS home screens; 192×192 and 512×512 are required for the PWA web manifest (installable apps). Generating all five covers every modern use case.</p></details><details><summary>Do I still need the old .ico format?</summary><p>PNG favicons work in all modern browsers, but a favicon.ico in your site root remains the most compatible fallback — some older browsers and tools still look for it. If maximum compatibility matters, include one.</p></details><details><summary>Where do I put the files and code?</summary><p>Upload the generated files to your website's root folder (or an /images/ folder), then paste the link tags into the head section of every page — or better, into your shared header template so it applies site-wide.</p></details></div>
-<div class="tool-guide"><h2>Favicon Generator — Complete Guide</h2>
-<p>The favicon is the tiny icon in the browser tab — small in pixels, huge in branding. Sites with a crisp favicon look professional and are easier to find among twenty open tabs; sites without one show a generic globe and look unfinished. This generator turns any square image into a complete, production-ready favicon pack in seconds, entirely in your browser.</p>
-<h3>Why favicons matter more than you think</h3>
-<p>Users identify tabs by icon long before reading titles. A recognizable favicon improves return visits (your bookmark stands out), reinforces brand trust, and completes the PWA install experience on phones — where your icon sits on the home screen next to major apps. It's one of the highest-visibility-per-effort improvements a website can make.</p>
-<h3>Designing for 16 pixels</h3>
-<p>The brutal truth: your beautiful detailed logo will become mush at 16×16. Design a <em>favicon-first</em> variant — one bold letter, a single glyph, or a simplified shape on a solid brand color. Test legibility by squinting: if you can't identify it blurred, simplify further. Keep generous padding so the mark doesn't touch the edges, and avoid gradients that band at tiny sizes.</p>
-<h3>The full size checklist</h3>
-<p><strong>16×16 / 32×32:</strong> browser tabs, address bar, bookmarks. <strong>180×180:</strong> Apple touch icon (iOS adds its own rounded corners — keep content centered). <strong>192×192 &amp; 512×512:</strong> web app manifest icons for "Add to Home Screen" and PWA installation; the 512px version should be maskable-safe with padding. <strong>SVG (optional):</strong> a vector favicon scales perfectly and can even adapt to dark mode — consider adding one alongside the PNGs.</p>
-<h3>Implementation tips</h3>
-<p>Place files in your site root so browsers find /favicon.ico automatically, and declare each size explicitly with link tags for reliability. After deploying, hard-refresh (Ctrl+Shift+R) — browsers cache favicons aggressively, and a stale icon can linger for days. Validate with a favicon checker to confirm every size resolves, and test both light and dark browser themes to make sure your icon stays visible.</p></div>
-<div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-favicon-generator-online.html">How to Create a Favicon Online for Free (2026 Guide)</a></p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Prepare a square source image first, ideally 512×512 pixels or larger. A simple logo, one bold letter or a single symbol on a solid background survives shrinking far better than a detailed photograph.</li><li>Click the <strong>Select an image</strong> area and choose your file, or drag and drop the image onto it. PNG, JPG and other image formats your browser can open are accepted.</li><li>Check the preview that appears. The buttons stay hidden until an image loads, so if you see no controls, the file did not load and you should try a different format or a smaller file.</li><li>Look honestly at the shape: the generator stretches your image to fill each square size, so a wide or tall logo will come out distorted. Crop it square first if the preview looks stretched.</li><li>Click <strong>Generate Favicons</strong>. Four previews appear with a download button beside each one: 16px, 32px, 48px and 180px, all as PNG files.</li><li>Squint at the 16px preview. If you cannot tell what it is at that size, simplify the design — thicker shapes, fewer details, stronger contrast — and generate again before downloading anything.</li><li>Download each size with its own button: favicon-16.png, favicon-32.png, favicon-48.png and favicon-180.png. There is no single zip pack, so save all four files into one folder.</li><li>Upload the files to your website, ideally the root folder, then add link tags for each size inside the head section of your pages or your shared header template.</li><li>Open your site in a fresh browser tab and check the icon, then hard-refresh with Ctrl+F5 if the old icon still shows. Browsers cache favicons aggressively, so a stale icon usually means cache, not failure.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the favicon generator really free?</summary><p>Yes. It is completely free with no signup, no watermark and no limit on how many icons you generate. All four sizes — 16, 32, 48 and 180 pixels — are available to everyone, and you can regenerate as often as you like while you refine your design.</p></details><details><summary>Is my logo image private?</summary><p>Yes. Your image is read and resized entirely inside your own browser; it is never uploaded to a server. That matters for unreleased logos, client branding and internal projects. You can even disconnect from the internet after the page loads and keep generating icons.</p></details><details><summary>Which favicon sizes does this tool generate?</summary><p>Four PNG sizes: 16×16 and 32×32 for browser tabs, bookmarks and shortcuts, 48×48 which Windows and some site-icon lists prefer, and 180×180 which is the Apple touch icon used when someone adds your site to an iPhone or iPad home screen.</p></details><details><summary>Does it also make 192×192, 512×512 or a favicon.ico file?</summary><p>No. The tool makes only the four PNG sizes listed above; there is no .ico output and no PWA manifest sizes. If you need 192 or 512 pixel icons for an installable web app, resize your large square source with an image resizer, and use a dedicated converter if you truly need .ico.</p></details><details><summary>Why does my logo look stretched in the previews?</summary><p>Because each output is square and the generator stretches your image to fill the square exactly. A wide logo becomes tall and thin, a tall logo becomes short and fat. The fix is to crop or pad your source to a square shape before generating, keeping the important mark centred.</p></details><details><summary>What kind of image makes a good favicon?</summary><p>A simple, bold, high-contrast mark: one letter, one symbol or a heavily simplified version of your logo on a solid background. Fine text, thin lines, gradients and photographic detail disappear at 16×16 pixels. If the design is not recognisable while squinting at the small preview, simplify it further.</p></details><details><summary>Should my favicon have a transparent or solid background?</summary><p>PNG output preserves transparency if your source has it, which looks clean on light browser themes but can vanish on dark ones if the mark is dark. A solid background in your brand colour is usually safer and more recognisable in both themes, especially for the 180px home-screen icon.</p></details><details><summary>Where do I put the files and what code do I add?</summary><p>Upload the four PNG files to your website root or an images folder, then add link tags in the head of every page pointing to them with their sizes declared. Putting the tags in a shared header template applies them site-wide, so new pages get the icon automatically.</p></details><details><summary>Why is my new favicon not showing?</summary><p>Almost always caching. Browsers hold on to old favicons stubbornly, sometimes for days. Hard-refresh the page, open the icon file address directly to check it uploaded, and if needed rename the file or add a version query such as favicon-32.png?v=2 in the link tag to force a fresh copy.</p></details><details><summary>How large should my source image be?</summary><p>At least 180×180 so the largest output is not upscaled and blurry, and ideally 512×512 or more so every size is a clean downscale. A tiny 32 pixel source stretched to 180 will look soft. Start big, keep the mark centred with padding, and let the generator shrink it.</p></details><details><summary>Can I use an SVG or an animated GIF as the source?</summary><p>If your browser can open the file as an image, the tool can usually read it, but the outputs are always still PNG files. An animated GIF contributes only its first frame, and an SVG is rasterised at the four sizes. For a true scalable SVG favicon, link the SVG file separately in your head tags.</p></details><details><summary>Do I still need a favicon.ico in 2026?</summary><p>Modern browsers happily use PNG favicons declared with link tags, so .ico is no longer essential. A favicon.ico in the site root remains the most compatible fallback for older browsers and some tools that request it by default, so add one only if that extra compatibility matters to you.</p></details></div>
+<div class="tool-guide"><h2>Favicon Generator — Complete Guide</h2><p>The favicon is the tiny icon in the browser tab — small in pixels, huge in branding. Sites with a crisp, recognisable favicon look finished and are easy to find among twenty open tabs; sites without one show a generic globe and look forgotten. This generator turns one square image into the four PNG sizes browsers actually ask for — 16, 32, 48 and 180 pixels — entirely inside your browser, with nothing uploaded. This guide covers designing for 16 pixels, what each size is for, the exact code to add, and the honest limits of the tool.</p>
+<h3>What a favicon is and why it matters</h3>
+<p>A favicon — short for favourite icon — is the small picture browsers show in tabs, bookmarks, history lists, shortcut tiles and home screens. Users identify tabs by icon long before they read titles, so a recognisable mark means your site is the one clicked when someone has twenty tabs open. It is one of the highest-visibility improvements a website can make for almost no effort.</p>
+<p>The opposite is also true: a missing favicon shows a blank page or generic globe, which quietly signals an unfinished or untrustworthy site. For shops, blogs and tools that depend on return visits, that tiny square carries your brand into the browser chrome itself. Getting it right takes minutes with a generator and a simple source image.</p>
+<h3>The four sizes this tool generates</h3>
+<p>Clicking Generate Favicons produces four square PNG files. The 16×16 icon is the classic browser-tab size. The 32×32 version serves high-density retina tabs, taskbar shortcuts and bookmark lists where 16 pixels would look blurry. The 48×48 size is preferred by Windows site icons and some directory and search listings that show a larger mark.</p>
+<p>The 180×180 file is the Apple touch icon: when an iPhone or iPad user adds your site to the home screen, this is the picture that sits beside their apps. Each size downloads separately with its own button — favicon-16.png, favicon-32.png, favicon-48.png and favicon-180.png — so save all four and keep them together in your project.</p>
+<h3>Start with a square, large source image</h3>
+<p>Every output is square, and the generator stretches your image to fill each square exactly. That makes the source shape your responsibility: a wide banner logo will come out squeezed tall, and a tall portrait will come out flattened. Crop or pad the artwork to a square first, with the important mark centred and a margin of breathing room around it.</p>
+<p>Size matters too. Start at 512×512 pixels or larger so all four outputs are clean downscales; the minimum sensible source is 180×180, matching the largest output. A small source stretched up to 180 pixels turns soft and fuzzy. Keep one large square master file in your project so future regenerations start from the same clean original.</p>
+<h3>Designing for 16 pixels: simplify ruthlessly</h3>
+<p>The brutal truth of favicons is that your detailed logo becomes mush at 16×16. Fine text turns into grey noise, thin lines vanish, and subtle gradients band into mud. Design a favicon-first variant instead: one bold letter, a single glyph or a heavily simplified shape on a solid brand colour, with thick strokes and generous padding.</p>
+<p>Test legibility with the squint test on the 16px preview: blur your vision and ask whether the mark is still identifiable and distinct from neighbouring sites. If not, remove detail rather than adding it. Many famous favicons are a single letter in a coloured rounded square, and that restraint is exactly why they work.</p>
+<h3>Transparency, backgrounds and dark mode</h3>
+<p>PNG output preserves transparency when your source image has an alpha channel, so a logo cut out on transparency stays cut out at every size. That can look elegant on a light browser theme, but a dark mark on transparency nearly disappears against dark tab bars, and a white mark vanishes on light ones.</p>
+<p>A solid background in your brand colour is the safer default: it guarantees contrast in both themes, looks deliberate on the home screen, and survives being placed on any colour tile. If you do use transparency, test the icon in both a light and a dark browser theme before publishing, and consider a subtle outline around the mark.</p>
+<h3>Generating and downloading, step by step</h3>
+<p>Select or drag in your square image and the preview appears with the controls underneath; the buttons only show once an image has loaded, which is your confirmation the file was accepted. Click Generate Favicons and four previews appear, each with its own download button labelled by size. Check the smallest preview before downloading anything.</p>
+<p>Download all four files — there is no combined zip pack — and keep their names or rename them consistently, because your link tags must match the file names exactly. If you regenerate after tweaking the design, download all four again rather than mixing old and new sizes, so every tab, bookmark and home screen shows the same mark.</p>
+<h3>Adding the link tags to your site</h3>
+<p>Upload the four PNG files to your website root folder, or an images folder if you prefer, then declare them in the head section of your pages. A typical set is: <code>&lt;link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"&gt;</code>, the same tag with sizes="16x16" for the small icon, sizes="48x48" for the larger one, and <code>&lt;link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png"&gt;</code> for Apple devices.</p>
+<p>Put these tags in a shared header template or theme file so every page carries them, including pages you add later. Declaring sizes honestly helps the browser pick the right file instead of scaling the wrong one. After uploading, open one icon address directly in the browser to confirm the file is really there before debugging anything else.</p>
+<h3>The 180px Apple touch icon deserves care</h3>
+<p>The 180×180 icon is not just a bigger favicon; it becomes an app-like tile on iPhone and iPad home screens, where it sits beside polished native app icons. iOS applies its own rounded-corner mask, so keep important detail away from the corners and edges, centre the mark, and give it comfortable padding on a solid background.</p>
+<p>Transparency is risky here because iOS composites the icon onto its own background, which can turn a carefully cut-out logo into a dark or odd-looking tile. A full-bleed brand colour with a centred bold mark reads instantly at home-screen size and looks intentional rather than accidental. Test by actually adding your site to a home screen.</p>
+<h3>What this tool does not make: ICO, 192 and 512</h3>
+<p>Honesty about limits saves debugging time. This generator makes four PNG sizes only: no favicon.ico file, no 192×192 or 512×512 manifest icons for installable web apps, and no SVG output. If your site is a progressive web app, you still need those larger sizes declared in your web app manifest for the install prompt and splash screen.</p>
+<p>The workarounds are simple. Resize your large square master to 192 and 512 with an image resizer for the manifest, keep the four PNGs from here for tabs and Apple devices, and use a dedicated ICO converter only if legacy compatibility matters. A scalable SVG favicon can also be linked separately alongside the PNGs for crispness at any size.</p>
+<h3>When the new favicon does not show: caching</h3>
+<p>The most common favicon complaint — I uploaded it but the old icon still shows — is almost always browser caching. Favicons are cached more stubbornly than ordinary images, sometimes for days, and each browser keeps its own copy. Hard-refresh with Ctrl+F5, try a private window, and open the icon file address directly to verify the upload.</p>
+<p>If it still clings to the old picture, force a fresh fetch by changing the address: rename the file or add a version query such as favicon-32.png?v=2 in the link tag, increasing the number each time you redesign. Also check that the tags are in the head of the actual page being viewed, not only on the home page, before assuming the generator failed.</p>
+<h3>Common mistakes that make favicons look bad</h3>
+<p>The frequent failures are predictable: a non-square source stretched into distortion, a detailed photograph shrunk into coloured mud, text that becomes unreadable grey at 16 pixels, a dark transparent mark invisible on dark themes, and only one size uploaded so browsers scale it badly everywhere else. Each is avoided by the same habits — square master, simple mark, solid background, all four sizes.</p>
+<p>Another quiet mistake is inconsistent naming: the link tag points to favicon-32.png while the uploaded file is called favicon32.png, so the browser gets a 404 and falls back to the globe. Keep file names and tags in sync, upload to the folder the tags actually reference, and verify each address loads before announcing the new icon.</p>
+<h3>Privacy, limits and a final checklist</h3>
+<p>Your image never leaves your device: reading, resizing and PNG encoding all happen in your browser, with no upload and no account. That makes the tool safe for unreleased rebrands and client work. The limits are the ones already named — four PNG sizes, square stretching of non-square sources, and no ICO or manifest sizes — all manageable with a good master image.</p>
+<p>Final checklist: square source of at least 512 pixels, bold simple mark, solid background, all four sizes downloaded, files uploaded, link tags in the shared header, icon checked in a fresh tab and on a phone home screen, and a version query ready if caching hides the change. Five careful minutes here make every tab your visitors open carry your brand.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with adjustable quality — JPG and WebP output.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with aspect-ratio lock.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Converter</h3><p>Convert images between PNG, JPG, WebP and BMP formats.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-favicon-generator-online.html"><h3>How to Create a Favicon Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Turn any image into a favicon with our free favicon generator. Generate 16, 32, 48 and 180px PNG icons in your browser, learn where to place them, and get the HTML snippet to add them to your site.</p></a><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Image Compression Guide: Shrink Photos Without Losing Quality (2026) | Free Privacy Tools</h3><p>Compress images without visible quality loss. Complete 2026 guide: JPG vs WebP vs PNG, quality settings, resizing before compressing, and free browser tools — no signup.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>How to Resize Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to resize images online for free. Set exact pixel dimensions with or without aspect-ratio lock — in your browser, no signup, no uploads.</p></a></div></div>
