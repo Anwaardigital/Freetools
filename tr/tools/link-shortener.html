@@ -57,54 +57,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitenin her aracı %100 ücretsizdir; sınırsız ve kayıtsız."
-          }
+                "@type": "Question",
+                "name": "Bu bağlantı kısaltıcı gerçekten ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Kısaltma ücretsizdir; kayıt, hesap, API anahtarı ve filigran yoktur. Araç ücretsiz genel kısaltma hizmetlerini kullanır, ödeyecek bir şey ve bu sitenin koyduğu sınır yoktur; yine de hizmetlerin kendileri ağır kötüye kullanımı sınırlayabilir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Nasıl çalışır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bağlantınız güvenli bağlantıyla ücretsiz kısaltma hizmetine (da.gd / is.gd) gönderilir; bu, bitişik bir bağlantı döndürür. Ve bu sitede hiçbir şey saklanmaz."
-          }
+                "@type": "Question",
+                "name": "Gerçekte nasıl çalışır?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shorten Link düğmesine tıkladığınızda tarayıcınız uzun URL adresini HTTPS üzerinden ücretsiz da.gd hizmetine gönderir; hizmet eşlemeyi saklar ve kısa bir takma ad döndürür. da.gd yanıt vermezse araç kendiliğinden is.gd, v.gd ve TinyURL hizmetlerini, sonunda TinyURL ile is.gd hizmetlerine genel bir vekil yolunu dener."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Hesaba veya API anahtarına ihtiyacım var mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Birçok ticari kısaltıcının aksine bu araç ne kayıt, ne giriş ne de API anahtarı ister. Yalnızca yapıştırın ve kısaltın — istediğiniz kadar bağlantı."
-          }
+                "@type": "Question",
+                "name": "URL adresim gizli mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Öteki araçlarımızdaki gibi değil. Bu web sitesinde hiçbir şey saklanmaz ama uzun URL adresiniz zorunlu olarak dış kısaltma hizmetine gönderilir ve kısa bağlantıya sahip herkes hedefe ulaşabilir. Parola, özel belirteç ya da özel belgelere bağlantı içeren URL adreslerini asla kısaltmayın."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Kısa bağlantılarım bir yerde saklanır mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Bu sitede hiçbir şey saklanmaz. Uzun bağlantınız HTTPS ile kısaltma hizmetine gönderilir; bu, hemen kısa bağlantıyı döndürür. Kısadan uzuna eşleme kısaltma hizmetinde (da.gd / is.gd) kalır, bizde değil."
-          }
+                "@type": "Question",
+                "name": "Hesap ya da API anahtarı gerekir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Ticari kısaltıcıların tersine kayıt, giriş ya da API anahtarı yoktur. Bir URL yapıştırın, bir kez tıklayın, sonucu kopyalayın. Karşılığında hesap olmadan pano, istatistik ve bağlantıyı sonra değiştirme yolu da elde edemezsiniz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Kısa bağlantıların süresi dolar mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "da.gd ve is.gd ile oluşturulan bağlantıların belirlenmiş bir bitiş tarihi yoktur ve genellikle belirsiz süre çalışmaya devam eder. Ama kısaltma hizmetinin çevrimiçi kalmasına bağlıdırlar — her zaman istediğiniz bağlantılar için (basılı yayınlar gibi) orijinal tam bağlantıyı da saklayın."
-          }
+                "@type": "Question",
+                "name": "mybrand-offer gibi özel bir takma ad seçebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Takma adı yanıt veren hizmet üretir; seçtiğiniz sözcükler yerine da.gd/Ab12 gibi bir şey alırsınız. Markalı ya da akılda kalıcı takma adlar gerekirse kendi alan adınızda bir kısaltıcı hesabı kullanın."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Birinin gönderdiği kısa bağlantıya tıklamak güvenli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kısa bağlantılar hedefi gizler; bu tam da kimlik avı saldırılarının hilesidir. Beklenmedik bir kısa bağlantıya tıklamadan önce kimin gönderdiğini denetleyin ve gerçek hedefi görebilmeniz için önce bağlantı genişletici veya bağlantı önizleme hizmetiyle genişletin."
-          }
+                "@type": "Question",
+                "name": "Bağlantımın tıklama istatistiğini görebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Bu araç bağlantıyı oluşturur, başka bir şey yapmaz; tıklama sayısı, konum ya da yönlendiren göstermez, geçmiş tutmaz. Tıklamaları ölçmek önemliyse kısaltmadan önce uzun URL adresine izleme parametreleri ekleyin ya da çözümlemeli bir hizmet kullanın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Kısa bağlantıların süresi dolar mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Burada kullanılan hizmetler bitiş tarihi koymaz ve bağlantılar genellikle yıllarca çalışır. Ama başka birinin alan adında yaşarlar; o hizmet kapanır ya da kötüye kullanım bildirimi sonrası bağlantınızı kaldırırsa takma adınız onunla birlikte ölür. Kalıcı her şey için özgün URL adresini dosyada saklayın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Oluşturduktan sonra kısa bağlantıyı düzenleyebilir ya da silebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Oluşturulduktan sonra eşleme kısaltma hizmetine aittir ve bu aracın onu değiştirme yolu yoktur. Hedef değişirse yeni URL adresini kısaltıp yeni takma adı paylaşın; eskisi her zaman işaret ettiği yeri işaret etmeyi sürdürür."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Kısaltma neden başarısız oldu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Genellikle bağlantı ya da hizmet yüzünden. Her deneme yaklaşık yirmi saniye sonra zaman aşımına uğrar ve sonraki yedek denenir; hepsi başarısız olursa hata iletisi görürsünüz. Kimi URL adresleri de doğrudan geri çevrilir; zaten kısaltılmış olanlar, yerel adresler ya da istenmeyen posta diye işaretlenmiş hedefler gibi."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Birinin gönderdiği kısa bağlantıya tıklamak güvenli mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Beklenmedik kısa bağlantılara kuşkuyla yaklaşın, çünkü hedefi gizlemek oltalamanın tam dayandığı şeydir. Kimin gönderdiğini denetleyin ve kuşku varsa ziyaret etmeden önce gerçek hedefi bir URL genişletici ya da önizleme hizmetiyle ortaya çıkarın; özellikle giriş yapmanızı isteyen her şeyde."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "SEO için ya da kendi web sitem için bağlantıları kısaltmalı mıyım?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kendi siteniz içindeki bağlantılar için hayır: arama motorlarının ve okuyucuların anladığı olağan tanımlayıcı URL adreslerini kullanın. Kısa bağlantılar bir yönlendirme sıçraması ekler ve anlamı gizler. Yerlerini iletilerde, sosyal gönderilerde, baskıda ve konuşmada hak ederler, sitenizin kendi gezinmesinde değil."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "URL adresimdeki izleme parametrelerine ne olur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tam olarak korunurlar, çünkü soru işaretinden sonraki her şey dahil uzun URL adresinin tamamı saklanan ve yönlendirilen şeydir. Bu, aracı UTM kampanya bağlantılarıyla uyumlu kılar; kısaltmadan önce etiketli tam URL adresini kurup sınamanız yeter."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -121,8 +169,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-link-shortener"/></svg> Bağlantı Kısaltıcı</h1><p>Uzun bağlantıları tek tıkla paylaşılabilir kısa bağlantılara dönüştürün. Kayıtsız.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="link-shortener"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Yukarıdaki «uzun bağlantı» alanına uzun bağlantınızı yapıştırın — hesapsız. Ve https:// kısmını unutursanız otomatik eklenir.</li><li><strong>Bağlantıyı Kısalt</strong> 'e tıklayın. Tarayıcınız güvenli HTTPS bağlantısıyla ücretsiz da.gd hizmetine bağlanır (is.gd, v.gd ve TinyURL otomatik olarak alternatif olarak denenir).</li><li>Kısa bağlantınız hemen tıklanabilir bağlantı olarak görünür. Panonuza kopyalamak için <strong>Bağlantıyı Kopyalayın</strong> 'e tıklayın.</li><li>Her yerde paylaşın — sosyal gönderiler, SMS, biyografiler veya mesajlar — yerin dar olduğu ve uzun bağlantıların kırıldığı yerlerde.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitenin her aracı %100 ücretsizdir; sınırsız ve kayıtsız.</p></details><details><summary>Nasıl çalışır?</summary><p>Bağlantınız güvenli bağlantıyla ücretsiz kısaltma hizmetine (da.gd / is.gd) gönderilir; bu, bitişik bir bağlantı döndürür. Ve bu sitede hiçbir şey saklanmaz.</p></details><details><summary>Hesaba veya API anahtarına ihtiyacım var mı?</summary><p>Hayır. Birçok ticari kısaltıcının aksine bu araç ne kayıt, ne giriş ne de API anahtarı ister. Yalnızca yapıştırın ve kısaltın — istediğiniz kadar bağlantı.</p></details><details><summary>Kısa bağlantılarım bir yerde saklanır mı?</summary><p>Hayır. Bu sitede hiçbir şey saklanmaz. Uzun bağlantınız HTTPS ile kısaltma hizmetine gönderilir; bu, hemen kısa bağlantıyı döndürür. Kısadan uzuna eşleme kısaltma hizmetinde (da.gd / is.gd) kalır, bizde değil.</p></details><details><summary>Kısa bağlantıların süresi dolar mı?</summary><p>da.gd ve is.gd ile oluşturulan bağlantıların belirlenmiş bir bitiş tarihi yoktur ve genellikle belirsiz süre çalışmaya devam eder. Ama kısaltma hizmetinin çevrimiçi kalmasına bağlıdırlar — her zaman istediğiniz bağlantılar için (basılı yayınlar gibi) orijinal tam bağlantıyı da saklayın.</p></details><details><summary>Birinin gönderdiği kısa bağlantıya tıklamak güvenli mi?</summary><p>Kısa bağlantılar hedefi gizler; bu tam da kimlik avı saldırılarının hilesidir. Beklenmedik bir kısa bağlantıya tıklamadan önce kimin gönderdiğini denetleyin ve gerçek hedefi görebilmeniz için önce bağlantı genişletici veya bağlantı önizleme hizmetiyle genişletin.</p></details></div><div class="tool-guide"><h2>Bağlantılar neden kısaltılır — ve güvenli şekilde nasıl yapılır</h2><p>Uzun bağlantılar çirkindir; paylaşması zor, kırılması kolaydır. Arama sonucundan veya alışveriş sitesinden kopyalanan bağlantı yüzlerce karaktere uzanabilir; SMS'e veya sosyal biyografiye yapıştırırsanız kesilir, satırlara sarılır veya yalnızca reddedilir. Bağlantı kısaltıcı bunu kısa bir takma ad yaparak çözer — tıklayan herkesi orijinal uzun adrese gönderen kısa, temiz bir bağlantı. Ve bu araç bunu tek tıkla yapar; hesapsız ve ücretsiz.</p><p>Teknik olarak şöyle olur: «Bağlantıyı Kısalt»a tıkladığınızda tarayıcınız uzun bağlantıyı şifreli HTTPS bağlantısıyla ücretsiz kısaltma hizmeti da.gd'ye gönderir. O hizmet eşlemeyi saklar ve da.gd/Ab12 gibi kısa bir bağlantı döndürür. da.gd'ye erişilemezse araç otomatik olarak is.gd, v.gd ve TinyURL dener — bu yüzden neredeyse hiç kapanmaz. Bu sitede hiçbir şey saklanmaz; eşleme kısaltma hizmetinde kalır, ve bağlantınız herhangi bir cihazdan ve her yerde çalışır.</p><h3>Kısa bağlantı doğru seçim olduğunda</h3><p>Kısa bağlantılar yerin veya şeklin önemli olduğu yerde parlar: karakter sınırlı metin mesajları, sosyal gönderiler, biyografiler, QR kodsuz sözlü paylaşım («da.gd slash Ab12'ye gidin») ve yayınlar, kartvizitler ve sohbet mesajları gibi basılı içerikler; burada 300 karakterlik bağlantı profesyonel görünmez. Analiz dostu paylaşımı da kolaylaştırırlar — birçok kişi kısa bağlantıları bozmadan yeniden paylaşır. En yüksek güven için yayınlamadan önce her kısa bağlantıyı bir kez gizli pencerede test edin.</p><h3>Önce güvenlik: kısa bağlantılar ve kimlik avı</h3><p>Kısa bağlantıları kolaylaştıran aynı özellik — hedefi gizleme — kimlik avcılarının yararlandığı şeydir. Bilinmeyen gönderenden gelen kısa bağlantıya önce denetlemeden asla tıklamayın: üzerine gelmek hiçbir şey göstermez (gerçek bağlantı gizlidir); bu yüzden hedefi görmeden önce ortaya çıkarmak için bağlantı genişletici veya bağlantı önizleme hizmeti kullanın. Meşru şirketler genel kısaltıcılardan giriş bağlantıları nadiren gönderir. Ve bir kural: insanların uzun süre güvenmesi gereken belgeler için kısa bağlantı kullanmayın (sözleşmeler ve sertifikalar) — kısaltma hizmeti bir gün kapanırsa bağlantı da ölür; bu yüzden orijinal tam bağlantıyı saklayın.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./qr-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-qr-generator"/></svg></div><h3>QR Oluşturucu</h3><p>Herhangi bir metin veya bağlantıdan özel QR kodları oluşturun; küçük boyuttan baskı boyutuna kadar. Ücretsiz.</p></a><a class="tool-card" href="./url-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-url-encoder"/></svg></div><h3>Bağlantı Kodlayıcı / Çözücü</h3><p>Güvenli kullanım için bağlantıları yüzde kodlayın veya okunabilir metne geri çözün. Ücretsiz.</p></a><a class="tool-card" href="./base64.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-base64"/></svg></div><h3>Base64 Kodlayıcı / Çözücü</h3><p>Metni Base64'e kodlayın veya Base64'ü okunabilir metne geri çözün. Ücretsiz ve gizli.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Kısaltmak istediğiniz uzun URL adresini tarayıcınızın adres çubuğundan ya da belgenizden kopyalayın. Önce denetleyin: adresteki özel belirteçleri, oturum kimliklerini ya da kişisel ayrıntıları kaldırın, çünkü URL dış bir kısaltma hizmetine gönderilecektir.</li><li>Onu "Long URL" alanına yapıştırın. https:// bölümünü bırakırsanız araç kendiliğinden ekler; example.com/a/very/long/page adresi de tam adres kadar iyi çalışır.</li><li><strong>Shorten Link</strong> düğmesine tıklayın. Düğme HTTPS üzerinden ücretsiz da.gd hizmetine bağlanır; başarısız olursa kendiliğinden is.gd, v.gd ve TinyURL hizmetlerini dener, bu yüzden art arda tıklamak yerine birkaç saniye verin.</li><li>Sonucu bekleyin. "Shortening..." yazısı bir hizmetin denendiği anlamına gelir; her deneme sonraki yedeğe geçilmeden önce yaklaşık yirmi saniye sürebilir, yine de yanıt normalde neredeyse anındadır.</li><li>Kısa bağlantınız belirdiğinde tam doğru sayfaya vardığını doğrulamak için kendiniz bir kez tıklayın. Yeni sekmede açılır, araç sayfasını yitirmezsiniz.</li><li>Kısa adresi panoya kopyalamak için <strong>Copy Link</strong> düğmesine basın; iletiye, gönderiye, biyografiye ya da belgeye yapıştırmaya hazır olur.</li><li>İki adresi birlikte not edin, kısa bağlantıyı ve özgün uzun URL adresini, özellikle kısa bağlantıyı bir yere basarsanız; çünkü bu araç oluşturduğunuz bağlantıların geçmişini tutmaz.</li><li>"Could not reach the shortening service" görürseniz internet bağlantınızı denetleyip yeniden deneyin. Ücretsiz hizmetler kimi zaman bir URL adresini geri çevirir; örneğin istenmeyen posta saydıklarını ya da zaten kısa bağlantı olanları.</li><li>Kısa bağlantıyı nereye götürdüğünü anlatan bir bağlam cümlesiyle paylaşın. Yabancıdan gelen çıplak kısa bağlantı oltalama gibi görünür; dürüst açıklamalı aynı bağlantı tıklanır ve güvenilir.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu bağlantı kısaltıcı gerçekten ücretsiz mi?</summary><p>Evet. Kısaltma ücretsizdir; kayıt, hesap, API anahtarı ve filigran yoktur. Araç ücretsiz genel kısaltma hizmetlerini kullanır, ödeyecek bir şey ve bu sitenin koyduğu sınır yoktur; yine de hizmetlerin kendileri ağır kötüye kullanımı sınırlayabilir.</p></details><details><summary>Gerçekte nasıl çalışır?</summary><p>Shorten Link düğmesine tıkladığınızda tarayıcınız uzun URL adresini HTTPS üzerinden ücretsiz da.gd hizmetine gönderir; hizmet eşlemeyi saklar ve kısa bir takma ad döndürür. da.gd yanıt vermezse araç kendiliğinden is.gd, v.gd ve TinyURL hizmetlerini, sonunda TinyURL ile is.gd hizmetlerine genel bir vekil yolunu dener.</p></details><details><summary>URL adresim gizli mi?</summary><p>Öteki araçlarımızdaki gibi değil. Bu web sitesinde hiçbir şey saklanmaz ama uzun URL adresiniz zorunlu olarak dış kısaltma hizmetine gönderilir ve kısa bağlantıya sahip herkes hedefe ulaşabilir. Parola, özel belirteç ya da özel belgelere bağlantı içeren URL adreslerini asla kısaltmayın.</p></details><details><summary>Hesap ya da API anahtarı gerekir mi?</summary><p>Hayır. Ticari kısaltıcıların tersine kayıt, giriş ya da API anahtarı yoktur. Bir URL yapıştırın, bir kez tıklayın, sonucu kopyalayın. Karşılığında hesap olmadan pano, istatistik ve bağlantıyı sonra değiştirme yolu da elde edemezsiniz.</p></details><details><summary>mybrand-offer gibi özel bir takma ad seçebilir miyim?</summary><p>Hayır. Takma adı yanıt veren hizmet üretir; seçtiğiniz sözcükler yerine da.gd/Ab12 gibi bir şey alırsınız. Markalı ya da akılda kalıcı takma adlar gerekirse kendi alan adınızda bir kısaltıcı hesabı kullanın.</p></details><details><summary>Bağlantımın tıklama istatistiğini görebilir miyim?</summary><p>Hayır. Bu araç bağlantıyı oluşturur, başka bir şey yapmaz; tıklama sayısı, konum ya da yönlendiren göstermez, geçmiş tutmaz. Tıklamaları ölçmek önemliyse kısaltmadan önce uzun URL adresine izleme parametreleri ekleyin ya da çözümlemeli bir hizmet kullanın.</p></details><details><summary>Kısa bağlantıların süresi dolar mı?</summary><p>Burada kullanılan hizmetler bitiş tarihi koymaz ve bağlantılar genellikle yıllarca çalışır. Ama başka birinin alan adında yaşarlar; o hizmet kapanır ya da kötüye kullanım bildirimi sonrası bağlantınızı kaldırırsa takma adınız onunla birlikte ölür. Kalıcı her şey için özgün URL adresini dosyada saklayın.</p></details><details><summary>Oluşturduktan sonra kısa bağlantıyı düzenleyebilir ya da silebilir miyim?</summary><p>Hayır. Oluşturulduktan sonra eşleme kısaltma hizmetine aittir ve bu aracın onu değiştirme yolu yoktur. Hedef değişirse yeni URL adresini kısaltıp yeni takma adı paylaşın; eskisi her zaman işaret ettiği yeri işaret etmeyi sürdürür.</p></details><details><summary>Kısaltma neden başarısız oldu?</summary><p>Genellikle bağlantı ya da hizmet yüzünden. Her deneme yaklaşık yirmi saniye sonra zaman aşımına uğrar ve sonraki yedek denenir; hepsi başarısız olursa hata iletisi görürsünüz. Kimi URL adresleri de doğrudan geri çevrilir; zaten kısaltılmış olanlar, yerel adresler ya da istenmeyen posta diye işaretlenmiş hedefler gibi.</p></details><details><summary>Birinin gönderdiği kısa bağlantıya tıklamak güvenli mi?</summary><p>Beklenmedik kısa bağlantılara kuşkuyla yaklaşın, çünkü hedefi gizlemek oltalamanın tam dayandığı şeydir. Kimin gönderdiğini denetleyin ve kuşku varsa ziyaret etmeden önce gerçek hedefi bir URL genişletici ya da önizleme hizmetiyle ortaya çıkarın; özellikle giriş yapmanızı isteyen her şeyde.</p></details><details><summary>SEO için ya da kendi web sitem için bağlantıları kısaltmalı mıyım?</summary><p>Kendi siteniz içindeki bağlantılar için hayır: arama motorlarının ve okuyucuların anladığı olağan tanımlayıcı URL adreslerini kullanın. Kısa bağlantılar bir yönlendirme sıçraması ekler ve anlamı gizler. Yerlerini iletilerde, sosyal gönderilerde, baskıda ve konuşmada hak ederler, sitenizin kendi gezinmesinde değil.</p></details><details><summary>URL adresimdeki izleme parametrelerine ne olur?</summary><p>Tam olarak korunurlar, çünkü soru işaretinden sonraki her şey dahil uzun URL adresinin tamamı saklanan ve yönlendirilen şeydir. Bu, aracı UTM kampanya bağlantılarıyla uyumlu kılar; kısaltmadan önce etiketli tam URL adresini kurup sınamanız yeter.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Bağlantı Kısaltıcı — Tam Kılavuz</h2>
+<p>Uzun bir URL dürüsttür ama hantaldır: yüzlerce karaktere ulaşabilir, bir iletide satırlara bölünebilir ve istenmeyen posta olmasa bile öyle görünebilir. Bağlantı kısaltıcı bu uzunluğu, özgün adrese yönlendiren küçücük bir takma adla değiştirir. Bu araç, hesap olmadan tek tıklamayla böyle bir takma ad oluşturur; ama bunu ücretsiz üçüncü taraf kısaltma hizmetlerine sorarak yapar ve bu ayrıntı gizlilik, güvenilirlik ve güven için önemlidir. Bu kılavuz düğmeye tıkladığınızda tam olarak ne olduğunu, aracın ne yapamadığını ve kısa bağlantının ne zaman doğru ya da yanlış seçim olduğunu açıklar.</p>
+<h3>Bağlantı kısaltıcı gerçekte ne yapar?</h3>
+<p>Bağlantı kısaltıcı, çok küçük adres defteri olan bir yönlendirme hizmetidir. Uzun bir URL gönderdiğinizde hizmet bir çift saklar: uydurduğu kısa bir kod ve özgün adresiniz. Kısa adresi ziyaret eden herkes bir yönlendirme yönergesiyle karşılanır ve tarayıcısı uzun hedefi anında yükler. İçerik hiç yer değiştirmez; kısa bağlantı yalnızca kopyalaması, basması, yüksek sesle okuması ve dar yerlere sığdırması daha kolay bir işaret levhasıdır.</p><p>Bu düzeneği anlamak gücü de zayıflığı da açıklar. Güç kolaylıktır: parametrelerle dolu 300 karakterlik bir adres da.gd/Ab12 gibi bir şey olur. Zayıflık bağımlılık ve kapalılıktır: levha hizmete aittir, size değil ve ziyaretçi izlemeden nereyi işaret ettiğini göremez. Bu kılavuzdaki her akıllı kural bu iki gerçekten çıkar.</p>
+<h3>Shorten Link düğmesine tıkladığınızda tam olarak ne olur?</h3>
+<p>Önce araç girdinizi düzenler: başıboş boşlukları kırpar ve adres http:// ya da https:// ile başlamıyorsa önüne https:// ekler. Boş alan yalnızca URL yapıştırmanızı ister. Sonra tarayıcınız adresi şifreli HTTPS bağlantısıyla ücretsiz bir kısaltma hizmeti olan da.gd adresine gönderir; o da kısa takma adı düz metin olarak döndürür. Araç yanıtın gerçekten web adresi gibi göründüğünü denetler, yeni sekmede açılan tıklanabilir bir bağlantı olarak gösterir ve Copy Link düğmesi sunar.</p><p>Neyin olmadığını fark edin. Bu web sitesinde hiçbir şey saklanmaz, hesap oluşturulmaz ve bağlantınızın kaydı sonra bakmanız için burada tutulmaz. Eşleme tümüyle kısaltma hizmetinde yaşar. Geçmiş sayfası, istatistik ve düzenleme düğmesi olmamasının nedeni budur: bu sayfa ücretsiz bir hizmete kibar bir haberci, hizmetin kendisi değildir.</p>
+<h3>Yedek zinciri ve var olma nedeni</h3>
+<p>Ücretsiz hizmetlerin kötü günleri olur ve tarayıcılar, kimilerinin bir web sayfası tarafından doğrudan çağrılmasını engelleyen güvenlik kuralları koyar. Bu yüzden bu araç tek sağlayıcıya dayanmaz. Önce da.gd hizmetini dener, çünkü da.gd tarayıcı isteklerine izin verir. O deneme başarısız olursa ya da geçerli adres olmayan bir şey döndürürse is.gd, sonra v.gd, sonra TinyURL hizmetlerine geçer ve sonunda isteği ileten genel bir vekil üzerinden TinyURL ile is.gd hizmetlerini yeniden dener.</p><p>Her denemeye, araç ondan vazgeçip sonrakini denemeden önce yaklaşık yirmi saniye verilir; seyrek yavaş bir sonucun uzun sürmesinin nedeni budur: biri yanıt verene dek birkaç hizmetin sırayla başarısız olduğunu izliyor olabilirsiniz. Olağan koşullarda ilk hizmet neredeyse anında yanıt verir. Her yol başarısız olursa bozuk ya da yarı yapılmış bağlantı yerine, bağlantınızı denetleyip yeniden denemenizi isteyen sade bir hata iletisi alırsınız.</p>
+<h3>Bu aracın sunmadıkları</h3>
+<p>Ticari kısaltıcılar denetim satar; bu ücretsiz araç bilerek ondan hiçbir şey sunmaz. Özel takma ad seçemezsiniz, kod hizmetin ürettiği şeydir. Tıklama istatistiği göremez, hedefi sonra düzenleyemez, bağlantıyı silemez, bitiş tarihi koyamaz, bağlantıyı parolayla koruyamaz ya da bir grup URL adresini birden kısaltamazsınız. Bağlı bir QR kod üreticisi ve önceki bağlantılarınızın listesi yoktur.</p><p>Sohbette ya da gönderide hızlı paylaşım için bunların hiçbiri önemli değildir. Pazarlama kampanyası, basılı afiş ya da ölçmeniz ve sürdürmeniz gereken her şey için çok önemlidir ve bu kılavuzun son bölümü daha iyi araçları gösterir. Bu sayfaya bakmanın dürüst yolu, tek seferlik bağlantılar için bir kolaylık saymaktır: hızlı, ücretsiz ve hesapsız, takma adın sahipliğinden vazgeçmek karşılığında.</p>
+<h3>İyi kullanımın uygulamalı örneği</h3>
+<p>Küçük bir dükkân işlettiğinizi ve WhatsApp toplu iletisinde bir ürün sayfası paylaşmak istediğinizi düşünün. Gerçek adres yourshop.example/products/winter-jackets/mens-blue-puffer?size=large&amp;color=blue&amp;utm_source=whatsapp olabilir; doğru ama üç satıra sarılır, izleme tuzağı gibi görünür ve tek rastgele düzenleme onu bozar. Buraya yapıştırın, bir kez tıklayın ve yerine kısa bir takma ad paylaşın, önünde insan cümlesiyle: "Kışlık montlar yeniden stokta, bedenler ve fiyatlar burada:" ardından bağlantı.</p><p>İki ayrıntı bu örneği şans yerine iyi uygulama yapar. İzleme parametreleri kısaltmadan önce eklendi, yönlendirme tam hedefi koruduğu için kampanya ölçümü çalışmayı sürdürür. Bağlantı toplu gönderimden önce tıklanarak sınandı, uzun URL içindeki yazım yanlışı düzeltmesi ucuzken yakalandı. Otuz saniyelik özen ve kısa bağlantı tam işi için var olduğu şeyi yapar.</p>
+<h3>Kısa bağlantı ne zaman doğru seçimdir?</h3>
+<p>Kısa bağlantılar, kısıtın alan, görünüm ya da insan tarafından yazılma olduğu her yerde parlar. Metin iletilerinin ve sosyal gönderilerin karakter bütçeleri vardır. Profil biyografileri bir bağlantıya izin verir ve düzgün görünmelidir. Basılı el ilanları, kartvizitler ve ambalaj hiç tıklanamaz; adres kâğıttan yanlışsız yazılacak kadar kısa olmalıdır. Podcast, sınıf, telefon görüşmesi gibi sözlü paylaşım, dinleyicinin ilk seferde yazabileceği bir şey ister.</p><p>Kırılgan adresleri de korurlar. Çok parametreli uzun URL adresleri, e-posta istemcileri satırları sardığında ya da sohbet uygulamaları noktalamayı kırptığında sık sık bozulur; kısa takma adın bozulacak bir şeyi yoktur. Bütün bu durumlarda hedef geneldir, bağlantı kalıcı kayıt yerine kolaylıktır ve saydamlığın küçük yitimi adil bir bedeldir. Bir bağlam cümlesi ekleyin, güvenin çoğunu da koruyun.</p>
+<h3>Kısa bağlantıyı ne zaman kullanmamalı?</h3>
+<p>Kimi bağlantılar uzun, görünür ve denetiminizde kalmalıdır. İnsanların güvenmek zorunda olduğu her şey, bankacılık, giriş sayfaları, ödeme istekleri, gerçek alan adını göstermelidir; çünkü kitlenizi kapalı bağlantılara tıklamaya alıştırmak onları oltalama için eğitmektir. Sözleşmeler, sertifikalar, akademik alıntılar ve resmî belgeler on yıl sonra çözülecek adresler ister, yok olabilecek ücretsiz bir hizmetteki takma adları değil.</p><p>Kendi web sitenizin içinde tanımlayıcı URL adresleri okuyucular ve arama motorları için daha iyidir ve her yönlendirme sıçraması biraz gecikme ekler. E-posta da özel özen hak eder; istenmeyen posta süzgeçleri genel kısaltıcılara kuşkuyla bakar ve işaretlenmiş bir takma ad teslim edilebilirliğe zarar verebilir. Yararlı bir sınama: bağlantının hedefi, kalıcılığı ya da güvenilirliği asıl konuysa kısaltmayın. Sorunu yalnızca uzunluğuysa çekinmeden kısaltın.</p>
+<h3>Gizlilik: URL adresiniz tarayıcınızı terk eder</h3>
+<p>Bu sitedeki araçların çoğu tümüyle aygıtınızda çalışır ama bağlantı kısaltıcı çalışamaz: genel bir takma ad oluşturmak, dış bir hizmete takma adın nereyi işaret edeceğini söylemek demektir. Uzun URL adresiniz HTTPS üzerinden da.gd ya da yedeklerden birine gönderilir, son çare yollarında genel bir vekilden de geçer. Hizmet eşlemeyi saklar ve kısa bağlantıya sahip herkes hedefe kadar izleyebilir.</p><p>Pratik kural basittir: yalnızca genel olarak paylaşmaktan mutlu olacağınız URL adreslerini kısaltın. Parola sıfırlama bağlantılarını, özel belge paylaşımlarını, yönetim panellerini ya da belirteç ve oturum kimliği içeren adresleri asla kısaltmayın; kısa takma ad aynı kapının üçüncü kişinin elindeki başka bir anahtarı olur. Olağan genel sayfalarda, makaleler, ürünler, videolar, paylaşılmak üzere yapılmış formlar, sızacak duyarlı bir şey yoktur ve kolaylık gerçektir.</p>
+<h3>Kısa bağlantı alanların güvenliği</h3>
+<p>Kısa bağlantıları kolay kılan özellik, hedefi gizlemek, tam oltalamanın sömürdüğü şeydir. Banka hesabınızın kilitlendiğini söyleyen bir ileti, ardından kapalı bir takma ad, klasik bir tuzaktır ve takma ad bir giriş sayfasının kusursuz kopyasını işaret edebilir. Yasal kuruluşlar genel bir kısaltıcı üzerinden giriş yapmanızı seyrek ister ve aciliyetin kendisi uyarı işaretidir.</p><p>Kendinizi umutla değil alışkanlıklarla koruyun. Bağlantıyı gerçekten kimin gönderdiğini ve isteğin anlamlı olup olmadığını denetleyin. Bir şey tuhaf geldiğinde hedefi önce URL genişletici ya da önizleme hizmetiyle ortaya çıkarın ve önemli sitelere verilen bağlantı yerine adresi yazarak ya da kendi yer iminizle gidin. Kısa bağlantıları kendiniz paylaşırsanız her zaman bağlam ekleyin; alanlar dürüst bağlantınızı dolandırıcınınkinden ayırabilsin.</p>
+<h3>Bağlantımın süresi dolar mı, denetim kimdedir?</h3>
+<p>Bu aracın kullandığı hizmetler bitiş tarihi koymaz ve uygulamada bağlantıları genellikle yıllarca çalışır. Ama "genellikle" ağır yük taşır. Takma ad hizmetin alan adında, onun kuralları altında yaşar: hizmet kapanır, politika değiştirir ya da kötüye kullanım bildirimi sonrası bağlantınızı kaldırırsa takma ad çalışmayı bırakır ve bu site onu geri getiremez, çünkü eşleme burada hiç saklanmadı.</p><p>Buna göre plan yapın. Basılı, yayımlanmış ya da uzun süre söz verilmiş her şey için özgün tam URL adresini kayıtlarınızda takma adın yanında tutun; levha düşerse hedefi yeniden paylaşabilesiniz. Önemli kısa bağlantıları arada sınayın, bir telefon numarasının hâlâ çalıp çalmadığını denetler gibi. Hedefi düzenleyemeyeceğinizi unutmayın: sayfa taşınırsa yeni takma ad oluşturup dağıtmalısınız, eskisi eski yeri işaret etmeyi sürdürür.</p>
+<h3>Kısaltmadan önce uzun URL adresini temizleyin</h3>
+<p>Kısaltıcı, çöp dahil verdiğiniz her şeyi sadakatle korur. Arama sonuçlarından ve alışveriş sitelerinden kopyalanan adresler sık sık izleme dağınıklığı, oturum tanımlayıcıları ve uzatmaktan, kimi zaman bağlantıyı kişiselleştirmekten başka bir şey yapmayan parametreler taşır. Kısaltmadan önce adresin hangi bölümlerinin gerçekten önemli olduğunu sormak değerlidir: genellikle soru işaretinden önceki her şey ve yalnızca bilerek istediğiniz parametreler, kendiniz eklediğiniz kampanya etiketleri gibi.</p><p>Düzenli iş akışı, temizlenmiş adresi gizli pencerede açıp hâlâ doğru sayfayı gösterdiğini doğrulamak, sonra o sürümü kısaltmaktır. Kararlı, paylaşılabilir ve kendi oturum verilerinizden arınmış bir hedef elde edersiniz. Aynı özen tersine de geçerlidir: parametrelerle dolu uzun bir URL aldığınızda kısaltmak onu arındırmaz; başkalarına vermeden önce nereye gittiğini denetleyin.</p>
+<h3>Markalar ve kampanyalar için daha iyi seçenekler</h3>
+<p>Bağlantılar işinizin parçasıysa levhanın sahibi olmaya yükselin. Saygın bir kısaltıcı hesabına ya da kendi web sitenizdeki basit yönlendirmelere bağlı kendi kısa alan adınız, insanların tanıdığı markalı takma adlar, tıklama istatistiği, hedefleri düzenleme gücü ve herhangi bir ücretsiz hizmetin ayakta kalmasından bağımsızlık verir. Kitleniz bağlantıda adınızı görür; bu hem pazarlama hem güven işaretidir.</p><p>Onu aralarında seçim yapmak yerine öteki paylaşım araçlarıyla eşleştirin: baskı ve ambalaj için QR kod, kampanyaları ölçmek için izleme parametreleri, arama için sitenizin içinde tanımlayıcı URL adresleri. Bu ücretsiz aracı en iyi yaptığı şey için saklayın, şimdi paylaşmak istediğiniz genel bir sayfa için hızlı ve hesapsız bir takma ad; bağlantı stratejiniz hem kolay hem önemli olduğu yerde denetiminizde olur.</p>
+</div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./qr-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-qr-generator"/></svg></div><h3>QR Oluşturucu</h3><p>Herhangi bir metin veya bağlantıdan özel QR kodları oluşturun; küçük boyuttan baskı boyutuna kadar. Ücretsiz.</p></a><a class="tool-card" href="./url-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-url-encoder"/></svg></div><h3>Bağlantı Kodlayıcı / Çözücü</h3><p>Güvenli kullanım için bağlantıları yüzde kodlayın veya okunabilir metne geri çözün. Ücretsiz.</p></a><a class="tool-card" href="./base64.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-base64"/></svg></div><h3>Base64 Kodlayıcı / Çözücü</h3><p>Metni Base64'e kodlayın veya Base64'ü okunabilir metne geri çözün. Ücretsiz ve gizli.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/shorten-urls-safely.html"><h3>Uzun bağlantıları kısaltma ve güvenli şekilde paylaşma yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Dağınık uzun bağlantılar kötü görünür ve mesajlarda kırılır. Bu 2026 rehberi, bağlantı kısaltıcıların nasıl çalıştığını, bağlantıların adım adım nasıl kısaltılacağını, ve kısa bağlantıların arkasına gizlenmiş kimlik avından nasıl korunacağınızı anlatır — ücretsiz tarayıcı araçlarıyla, kayıtsız.</p></a><a class="tool-card" href="../blog/how-to-url-encoder-online.html"><h3>Çevrimiçi ücretsiz bağlantı kodlama yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz tarayıcı aracıyla bağlantıları yüzde kodlayın ve çözün. Adım adım 2026 rehberi: örnekler, kodlamanın ne zaman önemli olduğu, ve yaygın hatalar.</p></a><a class="tool-card" href="../blog/how-to-base64-online.html"><h3>Çevrimiçi ücretsiz Base64 kodlama ve çözme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz tarayıcı aracıyla metni saniyeler içinde Base64'e kodlayın veya çözün. Adım adım 2026 rehberi: gerçek kullanımlar, örnekler ve önemli güvenlik uyarısı.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
