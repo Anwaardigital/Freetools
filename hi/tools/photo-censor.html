@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मुफ़्त फ़ोटो सेंसर — फ़ोटो के हिस्से पिक्सेलेट, ब्लर या काले करें | मुफ़्त प्राइवेसी टूल्स</title>
+<meta name="description" content="पिक्सेलेट ब्रश, ब्लर ब्रश या काली पट्टी से फ़ोटो में चेहरे, नंबर प्लेट, दस्तावेज़ और निजी विवरण छिपाएँ। मुफ़्त, बिना साइनअप — फ़ोटो आपके डिवाइस से कभी नहीं जाती।">
+<meta property="og:type" content="website">
+<meta property="og:title" content="मुफ़्त फ़ोटो सेंसर — फ़ोटो के हिस्से पिक्सेलेट, ब्लर या काले करें | मुफ़्त प्राइवेसी टूल्स">
+<meta property="og:description" content="पिक्सेलेट ब्रश, ब्लर ब्रश या काली पट्टी से फ़ोटो में चेहरे, नंबर प्लेट, दस्तावेज़ और निजी विवरण छिपाएँ। मुफ़्त, बिना साइनअप — फ़ोटो आपके डिवाइस से कभी नहीं जाती।">
+<meta property="og:url" content="https://freetools.anwaardigital.com/hi/tools/photo-censor.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/hi/tools/photo-censor.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/photo-censor.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/photo-censor.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/photo-censor.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/photo-censor.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/photo-censor.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+
+.ft-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.ft-canvas{max-width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:repeating-conic-gradient(#e2e8f0 0% 25%,#fff 0% 50%) 0 0/20px 20px;touch-action:none;cursor:crosshair;display:none}
+.ft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.ft-grid .field{margin:0}
+.ft-val{font-weight:700;color:#2563eb}
+.ft-info{font-size:14px;color:var(--muted);margin:8px 0}
+input[type=range]{width:100%}
+body.dark .ft-canvas{background:repeating-conic-gradient(#1e293b 0% 25%,#0f172a 0% 50%) 0 0/20px 20px}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "फ़ोटो सेंसर",
+      "url": "https://freetools.anwaardigital.com/hi/tools/photo-censor.html",
+      "description": "पिक्सेलेट ब्रश, ब्लर ब्रश या काली पट्टी से फ़ोटो में चेहरे, नंबर प्लेट, दस्तावेज़ और निजी विवरण छिपाएँ। मुफ़्त, बिना साइनअप — फ़ोटो आपके डिवाइस से कभी नहीं जाती।",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "hi"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या फ़ोटो सेंसर मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। पिक्सेलेट करना, ब्लर करना, काली पट्टियाँ, वापस लेना और PNG/JPG डाउनलोड सब मुफ़्त हैं, बिना साइनअप, बिना वॉटरमार्क और कितनी फ़ोटो सेंसर करें इसकी कोई सीमा नहीं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मेरी फ़ोटो कहीं अपलोड होती है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं। फ़ोटो पूरी तरह आपके ब्राउज़र में खुलती और एडिट होती है। यह कभी सर्वर को नहीं भेजी जाती, स्टोर या शेयर नहीं होती — महत्वपूर्ण, क्योंकि पूरा उद्देश्य है कि छिपे विवरण निजी रहें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "कौन सी सेंसर शैली सबसे सुरक्षित है: पिक्सेलेट, ब्लर या काली पट्टी?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ठोस पट्टी सबसे सुरक्षित है क्योंकि असली पिक्सेल पूरी तरह बदल जाते हैं। मज़बूत पिक्सेलेशन भी बहुत सुरक्षित है। हल्का ब्लर सबसे कमज़ोर है: टेक्स्ट और चेहरों के कमज़ोर ब्लर कभी-कभी सॉफ़्टवेयर से आंशिक उलटे किए जा सकते हैं, इसलिए संवेदनशील चीज़ के लिए ऊँची ताकत या ठोस पट्टी इस्तेमाल करें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या सेंसर क्षेत्र बाद में वापस पाया जा सकता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "डाउनलोड फ़ाइल से नहीं, जब तक आपने ठोस पट्टी या मज़बूत पिक्सेलेशन इस्तेमाल किया हो। असली पिक्सेल एक्सपोर्ट तस्वीर में नष्ट हो जाते हैं, सिर्फ़ हटाने योग्य परत से ढके नहीं होते। याद रखें आपके डिवाइस पर असली फ़ोटो बिना बदलाव मौजूद रहती है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या सेंसर करना लोकेशन डेटा और EXIF मेटाडेटा हटाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ, व्यवहार में। डाउनलोड नई बनाई तस्वीर है, इसलिए असली फ़ाइल से GPS लोकेशन, डिवाइस मॉडल और टाइमस्टैंप जैसा कैमरा EXIF डेटा उसमें कॉपी नहीं होता। शेयर करते समय यह प्राइवेसी की उपयोगी अतिरिक्त परत है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मैं कौन से फ़ोटो फ़ॉर्मेट खोल और सेव कर सकता हूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आप वे फ़ॉर्मेट खोल सकते हैं जो आपका ब्राउज़र दिखाता है, आमतौर पर JPG, PNG, WebP और GIF स्थिर तस्वीरें। आप PNG (बिना लॉस, बड़ी फ़ाइल, स्क्रीनशॉट के लिए सबसे अच्छा) या JPG (छोटी फ़ाइल, फ़ोटो के लिए सबसे अच्छा) डाउनलोड कर सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "चेहरा ठीक से कैसे सेंसर करूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "पिक्सेलेट या ठोस पट्टी के साथ ब्रश इस्तेमाल करें, ब्रश चेहरे से चौड़ा करें, और हेयरलाइन व ठोड़ी से आगे पेंट करें ताकि कोई पहचान योग्य किनारा न रहे। कान, विशिष्ट बाल और कपड़े भी जाँचें — लोग अक्सर चेहरे से ज़्यादा से पहचाने जाते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "स्क्रीनशॉट में टेक्स्ट कैसे छिपाऊँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ठोस पट्टी के साथ आयत मोड इस्तेमाल करें और निजी टेक्स्ट की हर लाइन पर ब्लॉक खींचें, पहले और आखिरी अक्षर से थोड़ा आगे बढ़ाकर। टेक्स्ट के लिए ठोस पट्टियाँ ब्लर से बेहतर हैं, क्योंकि ब्लर अक्षर कभी-कभी अनुमान या बेहतर किए जा सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मैं गलती वापस ले सकता हूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। वापस लेना आखिरी स्ट्रोक या आयत हटाता है, कदम-दर-कदम, आखिरी बीस कार्यों के लिए। रीसेट असली फ़ोटो पर लौटता है, और वह भी वापस लिया जा सकता है अगर आपने गलती से दबाया हो।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या फ़ोटो गुणवत्ता खोएगी?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "सेंसर क्षेत्र जानबूझकर बदलते हैं; बाकी फ़ोटो अपना असली रिज़ॉल्यूशन रखती है। PNG डाउनलोड बिना लॉस है। JPG डाउनलोड पूरी तस्वीर थोड़ी दोबारा कंप्रेस करता है, जो फ़ोटो के लिए सामान्य है और फ़ाइल छोटी रखता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या यह फ़ोन पर काम करता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। ब्रश स्पर्श से काम करता है, और पेज छोटी स्क्रीन के लिए बना है। छोटे विवरणों के लिए पहले ब्राउज़र ज़ूम करें ताकि आपकी उँगली ठीक वही ढके जो आप छिपाना चाहते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "सेंसर फ़ोटो शेयर करने से पहले क्या जाँचना चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "डाउनलोड फ़ाइल पूरे साइज़ पर खोलें और सेंसर क्षेत्रों के किनारे, शीशे, खिड़कियाँ, परछाइयाँ, नाम बैज, पृष्ठभूमि में स्क्रीन और चश्मे या कार पेंट में प्रतिबिंब देखें। ज़्यादातर प्राइवेसी लीक उन विवरणों से आते हैं जो किसी ने नहीं देखे, मुख्य विषय से नहीं।"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> मुफ़्त प्राइवेसी टूल्स</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल्स</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../privacy.html">प्राइवेसी</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">होम</a> / इमेज टूल्स / फ़ोटो सेंसर</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-background-remover"/></svg> फ़ोटो सेंसर</h1><p>फ़ोटो के वे हिस्से छिपाएँ जो शेयर नहीं होने चाहिए: पिक्सेलेट ब्रश, ब्लर ब्रश या ठोस काली पट्टी से चेहरों, नंबर प्लेटों, मकान नंबरों, दस्तावेज़ों या चैट स्क्रीनशॉट पर पेंट करें। मुक्त आकार के लिए ब्रश या साफ़ ब्लॉक के लिए आयत मोड इस्तेमाल करें, गलतियाँ वापस लें, और नतीजा PNG या JPG के रूप में डाउनलोड करें। सब कुछ आपके ब्राउज़र में लोकल होता है।</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="photo-censor">
+
+<div class="field"><label for="pc-file">फ़ोटो चुनें</label><input type="file" id="pc-file" accept="image/*"></div>
+<p class="ft-info" id="pc-info">अभी कोई फ़ोटो लोड नहीं हुई। ऊपर फ़ोटो चुनें, फिर छिपाने वाले हिस्सों पर पेंट करें।</p>
+<canvas class="ft-canvas" id="pc-canvas"></canvas>
+<div class="ft-grid">
+<div class="field"><label for="pc-mode">सेंसर शैली</label><select id="pc-mode"><option value="pixelate">पिक्सेलेट (मोज़ेक)</option><option value="blur">ब्लर</option><option value="black">ठोस पट्टी</option></select></div>
+<div class="field"><label for="pc-shape">टूल आकार</label><select id="pc-shape"><option value="brush">ब्रश (मुक्त)</option><option value="rect">आयत</option></select></div>
+<div class="field"><label for="pc-size">ब्रश साइज़: <span class="ft-val" id="pc-size-val">60</span>px</label><input type="range" id="pc-size" min="10" max="300" step="5" value="60"></div>
+<div class="field"><label for="pc-strength">ताकत (पिक्सेल / ब्लर साइज़): <span class="ft-val" id="pc-strength-val">16</span></label><input type="range" id="pc-strength" min="4" max="60" step="1" value="16"></div>
+<div class="field"><label for="pc-color">पट्टी रंग</label><input type="color" id="pc-color" value="#000000"></div>
+<div class="field"><label for="pc-format">डाउनलोड फ़ॉर्मेट</label><select id="pc-format"><option value="png">PNG</option><option value="jpeg">JPG</option></select></div>
+</div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="pc-undo">वापस लें</button>
+<button class="btn secondary" type="button" id="pc-reset">फ़ोटो रीसेट करें</button>
+<button class="btn" type="button" id="pc-download">सेंसर फ़ोटो डाउनलोड करें</button>
+</div>
+<p class="ft-status" id="pc-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>उपयोग कैसे करें</h2><ol><li><strong>फ़ोटो चुनें</strong> दबाएँ और अपने डिवाइस से तस्वीर चुनें। यह आपके ब्राउज़र में लोकल खुलती है और कभी कहीं अपलोड नहीं होती।</li><li><strong>सेंसर शैली</strong> चुनें: <strong>पिक्सेलेट</strong> क्षेत्र को मोटे मोज़ेक ब्लॉक में बदलता है, <strong>ब्लर</strong> उसे नरम करता है, और <strong>ठोस पट्टी</strong> उसे सपाट रंग से ढकती है।</li><li><strong>टूल आकार</strong> चुनें। <strong>ब्रश</strong> मुक्त पेंट करता है, जो चेहरों और अनियमित आकारों के लिए ठीक है; <strong>आयत</strong> मोड साफ़ ब्लॉक खींचता है, जो दस्तावेज़ों, प्लेटों और टेक्स्ट लाइनों के लिए ठीक है।</li><li><strong>ब्रश साइज़</strong> ऐसा सेट करें कि एक स्ट्रोक थोड़े मार्जिन के साथ लक्ष्य ढक ले। बड़ा ब्रश कई छोटे स्ट्रोक से तेज़ और सुरक्षित है जो खाली जगह छोड़ सकते हैं।</li><li><strong>ताकत</strong> समायोजित करें: ऊँचे मान बड़े मोज़ेक ब्लॉक या मज़बूत ब्लर बनाते हैं। चेहरों और टेक्स्ट के लिए ऊँची ताकत इस्तेमाल करें — कमज़ोर ब्लर कभी-कभी उलटा किया जा सकता है।</li><li>अपने माउस या उँगली से सीधे फ़ोटो पर पेंट करें। आयत मोड में एक कोने से विपरीत कोने तक खींचें और सेंसर लगाने के लिए छोड़ें।</li><li>अगर आप ज़्यादा या कम ढक दें, तो आखिरी स्ट्रोक हटाने के लिए <strong>वापस लें</strong> दबाएँ, या असली से फिर शुरू करने के लिए <strong>फ़ोटो रीसेट करें</strong>।</li><li>अगर छिपाना वाला विवरण छोटा है, जैसे स्क्रीनशॉट में टेक्स्ट की लाइन, तो अपना ब्राउज़र ज़ूम करें (Ctrl और +)। यहाँ सटीकता आकस्मिक लीक रोकती है।</li><li>स्क्रीनशॉट और दस्तावेज़ों के लिए <strong>PNG</strong> चुनें जहाँ तेज़ किनारे मायने रखते हैं, या फ़ोटो के लिए <strong>JPG</strong> जहाँ छोटी फ़ाइल ज़्यादा मायने रखती है।</li><li><strong>सेंसर फ़ोटो डाउनलोड करें</strong> दबाएँ, फिर डाउनलोड फ़ाइल खोलकर शेयर करने से पहले पूरे साइज़ पर जाँचें। किनारों, प्रतिबिंबों और पृष्ठभूमि में छूटा कुछ देखें।</li></ol></div>
+<div class="faq"><h2>अक्सर पूछे जाने वाले प्रश्न</h2><details><summary>क्या फ़ोटो सेंसर मुफ़्त है?</summary><p>हाँ। पिक्सेलेट करना, ब्लर करना, काली पट्टियाँ, वापस लेना और PNG/JPG डाउनलोड सब मुफ़्त हैं, बिना साइनअप, बिना वॉटरमार्क और कितनी फ़ोटो सेंसर करें इसकी कोई सीमा नहीं।</p></details><details><summary>क्या मेरी फ़ोटो कहीं अपलोड होती है?</summary><p>नहीं। फ़ोटो पूरी तरह आपके ब्राउज़र में खुलती और एडिट होती है। यह कभी सर्वर को नहीं भेजी जाती, स्टोर या शेयर नहीं होती — महत्वपूर्ण, क्योंकि पूरा उद्देश्य है कि छिपे विवरण निजी रहें।</p></details><details><summary>कौन सी सेंसर शैली सबसे सुरक्षित है: पिक्सेलेट, ब्लर या काली पट्टी?</summary><p>ठोस पट्टी सबसे सुरक्षित है क्योंकि असली पिक्सेल पूरी तरह बदल जाते हैं। मज़बूत पिक्सेलेशन भी बहुत सुरक्षित है। हल्का ब्लर सबसे कमज़ोर है: टेक्स्ट और चेहरों के कमज़ोर ब्लर कभी-कभी सॉफ़्टवेयर से आंशिक उलटे किए जा सकते हैं, इसलिए संवेदनशील चीज़ के लिए ऊँची ताकत या ठोस पट्टी इस्तेमाल करें।</p></details><details><summary>क्या सेंसर क्षेत्र बाद में वापस पाया जा सकता है?</summary><p>डाउनलोड फ़ाइल से नहीं, जब तक आपने ठोस पट्टी या मज़बूत पिक्सेलेशन इस्तेमाल किया हो। असली पिक्सेल एक्सपोर्ट तस्वीर में नष्ट हो जाते हैं, सिर्फ़ हटाने योग्य परत से ढके नहीं होते। याद रखें आपके डिवाइस पर असली फ़ोटो बिना बदलाव मौजूद रहती है।</p></details><details><summary>क्या सेंसर करना लोकेशन डेटा और EXIF मेटाडेटा हटाता है?</summary><p>हाँ, व्यवहार में। डाउनलोड नई बनाई तस्वीर है, इसलिए असली फ़ाइल से GPS लोकेशन, डिवाइस मॉडल और टाइमस्टैंप जैसा कैमरा EXIF डेटा उसमें कॉपी नहीं होता। शेयर करते समय यह प्राइवेसी की उपयोगी अतिरिक्त परत है।</p></details><details><summary>मैं कौन से फ़ोटो फ़ॉर्मेट खोल और सेव कर सकता हूँ?</summary><p>आप वे फ़ॉर्मेट खोल सकते हैं जो आपका ब्राउज़र दिखाता है, आमतौर पर JPG, PNG, WebP और GIF स्थिर तस्वीरें। आप PNG (बिना लॉस, बड़ी फ़ाइल, स्क्रीनशॉट के लिए सबसे अच्छा) या JPG (छोटी फ़ाइल, फ़ोटो के लिए सबसे अच्छा) डाउनलोड कर सकते हैं।</p></details><details><summary>चेहरा ठीक से कैसे सेंसर करूँ?</summary><p>पिक्सेलेट या ठोस पट्टी के साथ ब्रश इस्तेमाल करें, ब्रश चेहरे से चौड़ा करें, और हेयरलाइन व ठोड़ी से आगे पेंट करें ताकि कोई पहचान योग्य किनारा न रहे। कान, विशिष्ट बाल और कपड़े भी जाँचें — लोग अक्सर चेहरे से ज़्यादा से पहचाने जाते हैं।</p></details><details><summary>स्क्रीनशॉट में टेक्स्ट कैसे छिपाऊँ?</summary><p>ठोस पट्टी के साथ आयत मोड इस्तेमाल करें और निजी टेक्स्ट की हर लाइन पर ब्लॉक खींचें, पहले और आखिरी अक्षर से थोड़ा आगे बढ़ाकर। टेक्स्ट के लिए ठोस पट्टियाँ ब्लर से बेहतर हैं, क्योंकि ब्लर अक्षर कभी-कभी अनुमान या बेहतर किए जा सकते हैं।</p></details><details><summary>क्या मैं गलती वापस ले सकता हूँ?</summary><p>हाँ। वापस लेना आखिरी स्ट्रोक या आयत हटाता है, कदम-दर-कदम, आखिरी बीस कार्यों के लिए। रीसेट असली फ़ोटो पर लौटता है, और वह भी वापस लिया जा सकता है अगर आपने गलती से दबाया हो।</p></details><details><summary>क्या फ़ोटो गुणवत्ता खोएगी?</summary><p>सेंसर क्षेत्र जानबूझकर बदलते हैं; बाकी फ़ोटो अपना असली रिज़ॉल्यूशन रखती है। PNG डाउनलोड बिना लॉस है। JPG डाउनलोड पूरी तस्वीर थोड़ी दोबारा कंप्रेस करता है, जो फ़ोटो के लिए सामान्य है और फ़ाइल छोटी रखता है।</p></details><details><summary>क्या यह फ़ोन पर काम करता है?</summary><p>हाँ। ब्रश स्पर्श से काम करता है, और पेज छोटी स्क्रीन के लिए बना है। छोटे विवरणों के लिए पहले ब्राउज़र ज़ूम करें ताकि आपकी उँगली ठीक वही ढके जो आप छिपाना चाहते हैं।</p></details><details><summary>सेंसर फ़ोटो शेयर करने से पहले क्या जाँचना चाहिए?</summary><p>डाउनलोड फ़ाइल पूरे साइज़ पर खोलें और सेंसर क्षेत्रों के किनारे, शीशे, खिड़कियाँ, परछाइयाँ, नाम बैज, पृष्ठभूमि में स्क्रीन और चश्मे या कार पेंट में प्रतिबिंब देखें। ज़्यादातर प्राइवेसी लीक उन विवरणों से आते हैं जो किसी ने नहीं देखे, मुख्य विषय से नहीं।</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>फ़ोटो सेंसर — पूरी गाइड</h2>
+<h3>फ़ोटो सेंसर किसके लिए है</h3>
+<p>फ़ोटो सेंसर शेयर करने से पहले तस्वीर के चुने हिस्से छिपाता है। बच्चों या राहगीरों के चेहरे, नंबर प्लेट, मकान नंबर, पहचान दस्तावेज़, स्क्रीनशॉट में बैंक विवरण, निजी चैट संदेश, चिकित्सा पत्र — ये सब रोज़ की फ़ोटो में आते हैं, और फैल जाएँ तो सब असली नुकसान कर सकते हैं।</p>
+<p>यह टूल उन्हें छिपाने के तीन तरीके देता है: पिक्सेलेट ब्रश जो क्षेत्र को मोज़ेक ब्लॉक में बदलता है, ब्लर ब्रश जो उसे नरम करता है, और ठोस पट्टी जो उसे सपाट रंग से बदलती है। आप मुक्त पेंट करते हैं या आयत खींचते हैं, गलतियाँ वापस लेते हैं, और साफ़ PNG या JPG डाउनलोड करते हैं। फ़ोटो आपके डिवाइस पर प्रोसेस होती है और कभी अपलोड नहीं होती, जो मायने रखता है: संवेदनशील फ़ोटो को उसके संवेदनशील हिस्से छिपाने के लिए किसी अजनबी वेबसाइट को भेजना उद्देश्य को ही हरा देगा।</p>
+<p>सेंसर करना छोटा काम है जिसका मूल्य बहुत बड़ा है। यह आपको फ़ोटो की कहानी शेयर करने देता है — घटना, उत्पाद, मज़ाक — उन निजी विवरणों को शेयर किए बिना जो फ़्रेम में आ गए थे।</p>
+<h3>पिक्सेलेट, ब्लर या ठोस पट्टी: शैली चुनना</h3>
+<p>हर शैली जानकारी अलग तरह छिपाती है। ठोस पट्टी असली पिक्सेल पूरी तरह नष्ट करके एक सपाट रंग से बदलती है। उसके नीचे फ़ाइल में कुछ नहीं बचता, जो इसे दस्तावेज़ों, खाता नंबरों, पतों और किसी भी टेक्स्ट के लिए सबसे सुरक्षित विकल्प बनाता है।</p>
+<p>पिक्सेलेशन क्षेत्र को बड़े ब्लॉक में बाँटता है, हर ब्लॉक उस ब्लॉक के औसत रंग से भरा। चेहरे और प्लेट पहचान से बाहर हो जाते हैं जबकि फ़ोटो प्राकृतिक लगती रहती है, इसलिए समाचार प्रसारण इसका इस्तेमाल करते हैं। ब्लॉक जितने बड़े, उतना सुरक्षित; ताकत स्लाइडर ब्लॉक साइज़ नियंत्रित करता है, और संवेदनशील सामग्री के लिए आपको उसे ऊँचा धकेलना चाहिए।</p>
+<p>ब्लर हर पिक्सेल को पड़ोसियों में फैलाता है। यह कोमल और फ़ोटोग्राफ़िक लगता है, लेकिन हल्का ब्लर सबसे कमज़ोर सुरक्षा है: ब्लर टेक्स्ट कभी-कभी तेज़ या अनुमान किया जा सकता है, और ब्लर चेहरे कभी-कभी पहचान सॉफ़्टवेयर से मिलाए जा सकते हैं। अगर ब्लर करें, तो मज़बूती से ब्लर करें — या बेहतर, जो सच में छिपा रहना चाहिए उसके लिए पिक्सेलेट या ठोस पट्टी इस्तेमाल करें।</p>
+<h3>ब्रश मोड: मुक्त सेंसर करना</h3>
+<p>ब्रश वहाँ पेंट करता है जहाँ आपका माउस या उँगली चलती है, वृत्त के अंदर चुनी शैली लगाकर। यह चेहरों, शरीरों, टैटू, घुमावदार सतहों पर लोगो और किसी अनियमित आकार के लिए सही टूल है जिसे आयत बेढंगेपन से ढकेगा।</p>
+<p>ब्रश साइज़ सटीकता से ज़्यादा मायने रखता है। लक्ष्य से स्पष्ट चौड़ा ब्रश चुनें और किनारों से आगे मार्जिन के साथ पेंट करें: हेयरलाइन से आगे, ठोड़ी से आगे, प्लेट से चौड़ा। किनारे पर खाली जगह सबसे आम सेंसर विफलता है, क्योंकि चेहरे की पहचान योग्य पतली पट्टी या पढ़ने योग्य आधा अक्षर विवरण लीक करने के लिए काफ़ी है।</p>
+<p>स्ट्रोक आपके चलने पर स्मूद लगते हैं, और हर पूरा स्ट्रोक एक वापस लेने का कदम है। अगर कोई जगह छूट जाए, तो उस पर फिर पेंट करें; पिक्सेलेट या ब्लर दो बार लगाना क्षेत्र को सिर्फ़ सुरक्षित बनाता है। ठोस पट्टी के साथ दूसरा पास बस ढका क्षेत्र बढ़ाता है।</p>
+<h3>आयत मोड: दस्तावेज़ों और टेक्स्ट के लिए साफ़ ब्लॉक</h3>
+<p>आयत मोड सीधे किनारे वाले लक्ष्यों के लिए बना है: स्क्रीनशॉट में टेक्स्ट की लाइनें, पहचान दस्तावेज़ों पर फ़ील्ड, नंबर प्लेट, मकान नंबर, नाम बैज और कीमत लेबल। एक कोने से विपरीत तक खींचें; धराशायी रूपरेखा ब्लॉक का पूर्वावलोकन करती है, और छोड़ने से सेंसर ठीक वहाँ लगता है।</p>
+<p>आयत को सभी तरफ़ सामग्री से थोड़ा आगे बढ़ाएँ। टेक्स्ट में अक्सर ऊपर-नीचे के हिस्से और हल्की परछाइयाँ होती हैं जो बहुत कसे बॉक्स से झाँकती हैं, और एक दिखता अक्षर पूरे नंबर का पैटर्न बता सकता है। स्क्रीन पर कुछ मिलीमीटर का मार्जिन कुछ खर्च नहीं करता।</p>
+<p>दस्तावेज़ों के लिए पूरा पेज ढकने के बजाय फ़ील्ड-दर-फ़ील्ड काम करें: नाम, नंबर, पता और हस्ताक्षर छिपाएँ, और दस्तावेज़ प्रकार दिखता छोड़ें अगर उद्देश्य यह साबित करना है कि दस्तावेज़ क्या है। पाठक आंशिक दिखते दस्तावेज़ पर पूरी तरह काले आयत से ज़्यादा भरोसा करते हैं, और आप कुछ निजी नहीं बताते।</p>
+<h3>ताकत: कितना काफ़ी है?</h3>
+<p>ताकत स्लाइडर पिक्सेलेट के लिए मोज़ेक ब्लॉक साइज़ और ब्लर के लिए ब्लर त्रिज्या सेट करता है। कोई सार्वभौमिक सुरक्षित संख्या नहीं, क्योंकि यह विवरण के साइज़ पर निर्भर है: आधी फ़ोटो घेरने वाले चेहरे को भीड़ में दूर के चेहरे से बहुत बड़े ब्लॉक चाहिए।</p>
+<p>व्यावहारिक परीक्षण: सेंसर करने के बाद फ़ोटो को थंबनेल साइज़ तक छोटा करके फिर बड़ा करें, और पूछें क्या कुछ अभी भी पढ़ा या पहचाना जा सकता है। अगर अक्षरों के दिखते आकार हैं, अगर आँखें या मुँह ढूँढा जा सकता है, या प्लेट के अक्षर अनुमान किए जा सकते हैं, तो ताकत बढ़ाकर फिर पेंट करें।</p>
+<p>याद रखें दर्शक तस्वीरें बेहतर कर सकते हैं। सॉफ़्टवेयर कमज़ोर ब्लर तेज़ कर सकता है, और धैर्यवान लोग संदर्भ से ब्लर शब्द अनुमान कर सकते हैं। संदेह हो तो ठोस पट्टी चुनें। यह कम सुंदर लग सकती है, लेकिन सुंदरता लक्ष्य नहीं — प्राइवेसी लक्ष्य है।</p>
+<h3>चेहरे और लोग सेंसर करना</h3>
+<p>चेहरे सबसे आम सेंसर काम हैं: स्कूल फ़ोटो में बच्चे, राहगीर जिन्होंने कभी सहमति नहीं दी, मरीज़, प्रदर्शनकारी, या कोई जिसकी सुरक्षा पहचाने न जाने पर निर्भर है। पूरे सिर क्षेत्र को ढकें, सिर्फ़ आँखें नहीं। आँखों पर पतली पट्टी की पुरानी अख़बार चाल काम नहीं करती — बाल, कान, जबड़े का आकार और संदर्भ लोगों को आसानी से पहचानते हैं।</p>
+<p>चेहरे से आगे सोचें। विशिष्ट कपड़े, स्कूल वर्दी, टैटू, नाम बैज, व्यक्ति के पीछे पहचान योग्य कार या मकान, और यहाँ तक कि फ़ोटो का कैप्शन भी उन्हें पहचान सकता है। जब जोखिम असली हो तो उन्हें भी सेंसर या क्रॉप करें।</p>
+<p>समूह फ़ोटो के लिए सुरक्षा चाहिए हर व्यक्ति को ब्रश से अलग सेंसर करें। एक बड़े आयत से एक मिनट ज़्यादा लगता है, लेकिन फ़ोटो देखने में सुखद रहती है और सहमति देने वाले लोग दिखते रहते हैं।</p>
+<h3>दस्तावेज़, स्क्रीनशॉट और प्लेट सेंसर करना</h3>
+<p>स्क्रीनशॉट फ़ोटो से ज़्यादा लीक करते हैं: चैट नाम, फ़ोन नंबर, खाता शेष, पते, ऑर्डर नंबर और स्क्रीन के ऊपर सूचना बैनर। कोई स्क्रीनशॉट शेयर करने से पहले चारों किनारे और स्टेटस बार स्कैन करें, सिर्फ़ मुख्य सामग्री नहीं।</p>
+<p>पहचान दस्तावेज़ों, बैंक कार्डों और पत्रों के लिए हर नंबर और नाम पर आयत मोड में ठोस पट्टियाँ इस्तेमाल करें। आंशिक छिपाना — उदाहरण के लिए आखिरी चार अंक दिखाना — जानबूझकर विकल्प है जो कुछ सेवाएँ इस्तेमाल करती हैं, लेकिन सिर्फ़ तब करें जब आप समझते हों वे अंक दिखाना क्यों सुरक्षित है। डिफ़ॉल्ट रूप से पूरा फ़ील्ड छिपाएँ।</p>
+<p>नंबर प्लेट उसी देखभाल की हकदार हैं। पूरी प्लेट ढकें जिसमें उसका देश पट्टी और डीलर का कोई फ़्रेम टेक्स्ट शामिल हो, जो शहर बता सकता है। प्लेट से थोड़ा बड़ा आयत ब्रश से उसकी रूपरेखा बनाने से तेज़ और सुरक्षित है।</p>
+<h3>मेटाडेटा: अदृश्य लीक</h3>
+<p>फ़ोटो में छिपा डेटा होता है जिसे EXIF कहते हैं: फ़ोटो कहाँ ली गई उसके GPS निर्देशांक, डिवाइस मॉडल, और ठीक समय। दिखते पिक्सेल सेंसर करना इस छिपी परत के बारे में कुछ नहीं करता, और कई लोगों ने ऐसी फ़ोटो से अपना घर का पता बताया है जिसकी दिखती सामग्री पूरी तरह सुरक्षित थी।</p>
+<p>क्योंकि यह टूल आपकी फ़ोटो कैनवास पर बनाकर बिल्कुल नई तस्वीर एक्सपोर्ट करता है, असली EXIF डेटा डाउनलोड में कॉपी नहीं होता। सेंसर फ़ाइल तस्वीर ले जाती है और मूल रूप से कुछ और नहीं। इससे डाउनलोड आपके पेंट किए क्षेत्रों से आगे भी असली से शेयर करने में सुरक्षित होता है।</p>
+<p>फिर भी, अपने जोड़े संदर्भ के बारे में सोच-समझकर रहें: फ़ाइल नाम, कैप्शन और जिस खाते से आप पोस्ट करते हैं वह आपको GPS डेटा जितना ही निश्चित रूप से खोज सकता है। सेंसर करना समझदार शेयर आदत की एक परत है, पूरी नहीं।</p>
+<h3>PNG या JPG: डाउनलोड फ़ॉर्मेट चुनना</h3>
+<p>PNG बिना लॉस है: सेंसर क्षेत्र के बाहर हर पिक्सेल ठीक संरक्षित रहता है, पट्टियों के किनारे उस्तरे जैसे तेज़ रहते हैं, और स्क्रीनशॉट में कहीं और टेक्स्ट साफ़ रहता है। लागत फ़ाइल साइज़ है, ख़ासकर बड़ी फ़ोटो के लिए। स्क्रीनशॉट, दस्तावेज़ों और ग्राफ़िक्स के लिए PNG चुनें।</p>
+<p>JPG तस्वीर कंप्रेस करके बहुत छोटी फ़ाइल बनाता है, तेज़ किनारों के आसपास हल्की नरमी की लागत पर। सोशल मीडिया या मैसेजिंग ऐप पर शेयर सामान्य फ़ोटो के लिए — जो अपलोड वैसे भी दोबारा कंप्रेस करते हैं — JPG व्यावहारिक विकल्प है और गुणवत्ता अंतर अदृश्य है।</p>
+<p>किसी भी तरह, सेंसर क्षेत्र खुद दोनों फ़ॉर्मेट में समान रूप से नष्ट होते हैं। फ़ॉर्मेट विकल्प बाकी फ़ोटो की गुणवत्ता और साइज़ के बारे में है, छिपाना कितना सुरक्षित है इसके बारे में कभी नहीं।</p>
+<h3>वापस लेना, रीसेट और सुरक्षित काम करना</h3>
+<p>हर स्ट्रोक और आयत याद रखा जाता है, और वापस लेना आखिरी बीस कार्यों से पीछे कदम रखता है। यह सुरक्षित काम शैली को प्रोत्साहित करता है: पहले उदारता से सेंसर करें, फिर ज़्यादा ढक दिया हो तो वापस लेकर साफ़ दोबारा करें। ज़्यादा ढकना सौंदर्य समस्या है; कम ढकना प्राइवेसी समस्या है।</p>
+<p>रीसेट कैनवास को एक दबाने में असली फ़ोटो पर लौटाता है, और रीसेट भी वापस लिया जा सकता है, इसलिए प्रयोग कुछ खर्च नहीं करता। आपके डिवाइस पर असली फ़ाइल इससे कभी नहीं बदलती; सिर्फ़ डाउनलोड कॉपी आपका सेंसर ले जाती है।</p>
+<p>मानसिक और तकनीकी दोनों तरह कॉपी पर काम करें: असली निजी फ़ोल्डर में रखें, और सिर्फ़ डाउनलोड सेंसर फ़ाइल शेयर करें। कई लीक तब होते हैं जब कोई समान नामों से भरे डाउनलोड फ़ोल्डर से ग़लत संस्करण जोड़ देता है।</p>
+<h3>आम गलतियाँ जो निजी विवरण लीक करती हैं</h3>
+<p><strong>सिर्फ़ आँखों पर पट्टी:</strong> बाल, कान और संदर्भ अभी भी व्यक्ति पहचानते हैं। पूरा सिर ढकें।</p>
+<p><strong>टेक्स्ट पर कमज़ोर ब्लर:</strong> ब्लर अक्षर अनुमान या बेहतर किए जा सकते हैं। शब्दों और नंबरों के लिए ठोस पट्टी इस्तेमाल करें।</p>
+<p><strong>बहुत कसे आयत:</strong> अक्षर किनारे झाँकते हैं। हर ब्लॉक सामग्री से आगे बढ़ाएँ।</p>
+<p><strong>प्रतिबिंब भूलना:</strong> शीशे, खिड़कियाँ, धूप चश्मे और कार पेंट चेहरे और प्लेट प्रतिबिंबित करते हैं जो आपने फ़्रेम से बाहर समझे थे।</p>
+<p><strong>पृष्ठभूमि अनदेखा करना:</strong> विषय के पीछे मकान नंबर, सड़क संकेत, स्क्रीन और दस्तावेज़ लोकेशन और पहचान लीक करते हैं।</p>
+<p><strong>गलती से असली शेयर करना:</strong> फ़ाइल नाम जाँचें और ठीक वह फ़ाइल खोलें जो आप भेजने वाले हैं, पूरे साइज़ पर।</p>
+<p><strong>थंबनेल पर भरोसा:</strong> छोटे पूर्वावलोकन में अदृश्य विवरण पूरे रिज़ॉल्यूशन पर पढ़ने योग्य हैं। डाउनलोड ज़ूम करके जाँचें।</p>
+<h3>प्राइवेसी: यहाँ लोकल एडिटिंग क्यों मायने रखती है</h3>
+<p>सेंसर टूल ठीक उन फ़ोटो को संभालता है जो लीक नहीं होनी चाहिए। अगर ऐसा टूल आपकी फ़ोटो सर्वर पर अपलोड करे, तो संवेदनशील असली किसी और के कंप्यूटर पर मौजूद होगी इससे पहले कि आपने कुछ छिपाया हो — ठीक वही नतीजा जो आप रोकने की कोशिश कर रहे थे।</p>
+<p>इसलिए यह टूल पूरी तरह आपके ब्राउज़र में चलता है। फ़ोटो आपके डिवाइस से पढ़ी जाती है, टैब में कैनवास पर पेंट होती है, और आपके ब्राउज़र डाउनलोड से एक्सपोर्ट होती है। कोई सर्वर असली, सेंसर संस्करण, या बीच का कुछ नहीं देखता। टैब बंद करने से काम कॉपी हट जाती है।</p>
+<p>वह लोकल डिज़ाइन का मतलब कोई खाते, कोई कतार और कोई सीमा भी नहीं: एक फ़ोटो या पचास सेंसर करें, पूरे रिज़ॉल्यूशन पर, जब भी ज़रूरत हो। प्राइवेसी और सुविधा यहाँ एक ही दिशा इशारा करते हैं।</p>
+</div>
+<div class="related"><h2>संबंधित टूल्स</h2><div class="grid"><a class="tool-card" href="./background-remover.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-background-remover"/></svg></div><h3>AI बैकग्राउंड रिमूवर</h3><p>असली AI से किसी भी फ़ोटो का बैकग्राउंड हटाएँ — रंगीन, भीड़-भाड़ वाले या आउटडोर बैकग्राउंड वाली असली फ़ोटो पर भी काम करता है। 100% निजी, पूरी तरह आपके ब्राउज़र में चलता है। मुफ़्त, असीमित, बिना साइनअप।</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>इमेज कंप्रेसर</h3><p>एडजस्टेबल क्वालिटी स्लाइडर से तस्वीरों का आकार घटाएँ, JPG और WebP आउटपुट के साथ। मुफ़्त।</p></a><a class="tool-card" href="./watermark-adder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-watermark-adder"/></svg></div><h3>वॉटरमार्क ऐडर</h3><p>अपने ब्राउज़र में अपनी इमेज पर टेक्स्ट वॉटरमार्क जोड़ें — टेक्स्ट, पारदर्शिता और पोज़िशन चुनें और डाउनलोड करें।</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">अंतिम अपडेट: 11 दिसंबर 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> मुफ़्त प्राइवेसी टूल्स</h4><p>90 मुफ़्त ऑनलाइन टूल्स। बिना साइनअप — सब कुछ आपके ब्राउज़र में चलता है।</p></div>
+<div><h4>लोकप्रिय</h4><a href="./image-compressor.html.html">इमेज कंप्रेसर</a><a href="./word-counter.html.html">शब्द काउंटर</a><a href="./password-generator.html.html">पासवर्ड जनरेटर</a><a href="./pdf-merger.html.html">PDF मर्जर</a><a href="./age-calculator.html.html">आयु कैलकुलेटर</a></div>
+<div><h4>साइट</h4><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल्स</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../request.html">टूल का अनुरोध करें</a><a href="../privacy.html">प्राइवेसी</a><a href="../terms.html">उपयोग की शर्तें</a><a href="../disclaimer.html">अस्वीकरण</a></div>
+</div>
+<div class="foot-note">© 2026 मुफ़्त प्राइवेसी टूल्स — सभी टूल्स आपके ब्राउज़र में 100% चलते हैं।<br>द्वारा विकसित <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"choose": "फ़ोटो चुनें", "noImage": "अभी कोई फ़ोटो लोड नहीं हुई। ऊपर फ़ोटो चुनें, फिर छिपाने वाले हिस्सों पर पेंट करें।", "mode": "सेंसर शैली", "pixelate": "पिक्सेलेट (मोज़ेक)", "blur": "ब्लर", "black": "ठोस पट्टी", "shape": "टूल आकार", "brush": "ब्रश (मुक्त)", "rect": "आयत", "brushSize": "ब्रश साइज़", "strength": "ताकत (पिक्सेल / ब्लर साइज़)", "barColor": "पट्टी रंग", "format": "डाउनलोड फ़ॉर्मेट", "undo": "वापस लें", "reset": "फ़ोटो रीसेट करें", "download": "सेंसर फ़ोटो डाउनलोड करें", "info": "फ़ोटो: {w} × {h} पिक्सेल। सेंसर करने के लिए फ़ोटो पर पेंट करें।", "loaded": "फ़ोटो लोड हो गई। जो छिपाना है उस पर पेंट करें।", "badFile": "यह फ़ाइल फ़ोटो के रूप में नहीं खुल सकी। JPG, PNG या WebP तस्वीर आज़माएँ।", "applied": "सेंसर लग गया। पेंट करते रहें, या हो जाने पर डाउनलोड करें।", "tooSmall": "वह आयत बहुत छोटा था — बड़ा क्षेत्र खींचें।", "noUndo": "अभी वापस लेने को कुछ नहीं।", "undone": "आखिरी स्ट्रोक वापस हुआ।", "resetDone": "फ़ोटो असली पर रीसेट हुई। आप इसे भी वापस ले सकते हैं।", "noImageErr": "पहले फ़ोटो चुनें।", "downloadFail": "इस ब्राउज़र में डाउनलोड नहीं बन सका।", "downloaded": "सेंसर फ़ोटो डाउनलोड हुई। शेयर करने से पहले एक बार फिर जाँचें।"};
+function $(id){return document.getElementById(id);}
+var canvas=$('pc-canvas'), ctx=canvas.getContext('2d');
+var original=null, history=[], drawing=false, strokeSource=null, rectStart=null, lastPoint=null;
+function status(m,e){var s=$('pc-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function cloneCanvas(src){var c=document.createElement('canvas');c.width=src.width;c.height=src.height;c.getContext('2d').drawImage(src,0,0);return c;}
+$('pc-file').addEventListener('change',function(){
+  var f=this.files[0];if(!f)return;
+  var url=URL.createObjectURL(f), img=new Image();
+  img.onload=function(){
+    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+    ctx.drawImage(img,0,0);
+    original=cloneCanvas(canvas);history=[];canvas.style.display='block';
+    $('pc-info').textContent=S.info.replace('{w}',canvas.width).replace('{h}',canvas.height);
+    status(S.loaded);URL.revokeObjectURL(url);
+  };
+  img.onerror=function(){status(S.badFile,true);URL.revokeObjectURL(url);};
+  img.src=url;
+});
+$('pc-size').addEventListener('input',function(){$('pc-size-val').textContent=this.value;});
+$('pc-strength').addEventListener('input',function(){$('pc-strength-val').textContent=this.value;});
+function pos(ev){
+  var r=canvas.getBoundingClientRect();
+  return {x:(ev.clientX-r.left)*canvas.width/r.width, y:(ev.clientY-r.top)*canvas.height/r.height};
+}
+function applyEffect(x,y,w,h,shape){
+  var mode=$('pc-mode').value, strength=parseInt($('pc-strength').value)||16;
+  ctx.save();
+  ctx.beginPath();
+  if(shape==='circle'){ctx.arc(x+w/2,y+h/2,w/2,0,Math.PI*2);}
+  else{ctx.rect(x,y,w,h);}
+  ctx.clip();
+  if(mode==='black'){
+    ctx.fillStyle=$('pc-color').value;ctx.fillRect(x,y,w,h);
+  }else if(mode==='pixelate'){
+    var px=Math.max(2,Math.round(strength));
+    var sw=Math.max(1,Math.round(w/px)), sh=Math.max(1,Math.round(h/px));
+    var tmp=document.createElement('canvas');tmp.width=sw;tmp.height=sh;
+    tmp.getContext('2d').drawImage(strokeSource,x,y,w,h,0,0,sw,sh);
+    ctx.imageSmoothingEnabled=false;
+    ctx.drawImage(tmp,0,0,sw,sh,x,y,w,h);
+    ctx.imageSmoothingEnabled=true;
+  }else{
+    ctx.filter='blur('+strength+'px)';
+    var pad=strength*2;
+    ctx.drawImage(strokeSource,x-pad,y-pad,w+pad*2,h+pad*2,x-pad,y-pad,w+pad*2,h+pad*2);
+    ctx.filter='none';
+  }
+  ctx.restore();
+}
+function brushAt(p){
+  var size=parseInt($('pc-size').value)||60;
+  var scale=canvas.width/Math.max(1,canvas.getBoundingClientRect().width);
+  var d=size*scale;
+  applyEffect(p.x-d/2,p.y-d/2,d,d,'circle');
+}
+canvas.addEventListener('pointerdown',function(ev){
+  if(!original)return;
+  ev.preventDefault();canvas.setPointerCapture(ev.pointerId);
+  history.push(cloneCanvas(canvas));if(history.length>20)history.shift();
+  strokeSource=cloneCanvas(canvas);drawing=true;lastPoint=pos(ev);
+  if($('pc-shape').value==='rect'){rectStart=lastPoint;}
+  else brushAt(lastPoint);
+});
+canvas.addEventListener('pointermove',function(ev){
+  if(!drawing)return;
+  var p=pos(ev);
+  if($('pc-shape').value==='rect'){
+    ctx.drawImage(strokeSource,0,0);
+    ctx.save();ctx.strokeStyle='#2563eb';ctx.lineWidth=Math.max(2,canvas.width/400);
+    ctx.setLineDash([8,6]);
+    ctx.strokeRect(rectStart.x,rectStart.y,p.x-rectStart.x,p.y-rectStart.y);
+    ctx.restore();
+  }else{
+    var dist=Math.hypot(p.x-lastPoint.x,p.y-lastPoint.y);
+    var size=parseInt($('pc-size').value)||60;
+    var scale=canvas.width/Math.max(1,canvas.getBoundingClientRect().width);
+    var step=Math.max(2,size*scale/4);
+    var n=Math.max(1,Math.floor(dist/step));
+    for(var i=1;i<=n;i++){brushAt({x:lastPoint.x+(p.x-lastPoint.x)*i/n,y:lastPoint.y+(p.y-lastPoint.y)*i/n});}
+    lastPoint=p;
+  }
+});
+function endStroke(ev){
+  if(!drawing)return;drawing=false;
+  if($('pc-shape').value==='rect'&&rectStart){
+    var p=pos(ev);
+    var x=Math.min(rectStart.x,p.x),y=Math.min(rectStart.y,p.y);
+    var w=Math.abs(p.x-rectStart.x),h=Math.abs(p.y-rectStart.y);
+    ctx.drawImage(strokeSource,0,0);
+    if(w>3&&h>3){applyEffect(x,y,w,h,'rect');status(S.applied);}
+    else{history.pop();status(S.tooSmall,true);}
+    rectStart=null;
+  }else status(S.applied);
+}
+canvas.addEventListener('pointerup',endStroke);
+canvas.addEventListener('pointercancel',function(){drawing=false;});
+$('pc-undo').addEventListener('click',function(){
+  if(!history.length){status(S.noUndo,true);return;}
+  ctx.drawImage(history.pop(),0,0);status(S.undone);
+});
+$('pc-reset').addEventListener('click',function(){
+  if(!original){status(S.noImageErr,true);return;}
+  history.push(cloneCanvas(canvas));ctx.drawImage(original,0,0);status(S.resetDone);
+});
+$('pc-download').addEventListener('click',function(){
+  if(!original){status(S.noImageErr,true);return;}
+  var fmt=$('pc-format').value;
+  var out=canvas;
+  if(fmt==='jpeg'){
+    out=document.createElement('canvas');out.width=canvas.width;out.height=canvas.height;
+    var o=out.getContext('2d');o.fillStyle='#ffffff';o.fillRect(0,0,out.width,out.height);o.drawImage(canvas,0,0);
+  }
+  out.toBlob(function(b){
+    if(!b){status(S.downloadFail,true);return;}
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);
+    a.download='censored-photo.'+(fmt==='jpeg'?'jpg':'png');
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    status(S.downloaded);
+  },'image/'+fmt,0.92);
+});
+})();
+
+</script>
+</body></html>

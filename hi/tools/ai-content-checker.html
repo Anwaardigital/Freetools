@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मुफ़्त AI कंटेंट चेकर — AI जैसी लेखन शैली का अनुमान लगाएँ | मुफ़्त प्राइवेसी टूल्स</title>
+<meta name="description" content="कोई भी टेक्स्ट चिपकाएँ और AI जैसी लेखन शैली के पैटर्न मापें: वाक्य एकरूपता, शब्द विविधता, दोहराव और विराम चिह्न। मुफ़्त अनुमान — पूरी तरह आपके ब्राउज़र में चलता है।">
+<meta property="og:type" content="website">
+<meta property="og:title" content="मुफ़्त AI कंटेंट चेकर — AI जैसी लेखन शैली का अनुमान लगाएँ | मुफ़्त प्राइवेसी टूल्स">
+<meta property="og:description" content="कोई भी टेक्स्ट चिपकाएँ और AI जैसी लेखन शैली के पैटर्न मापें: वाक्य एकरूपता, शब्द विविधता, दोहराव और विराम चिह्न। मुफ़्त अनुमान — पूरी तरह आपके ब्राउज़र में चलता है।">
+<meta property="og:url" content="https://freetools.anwaardigital.com/hi/tools/ai-content-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/hi/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "AI कंटेंट चेकर",
+      "url": "https://freetools.anwaardigital.com/hi/tools/ai-content-checker.html",
+      "description": "कोई भी टेक्स्ट चिपकाएँ और AI जैसी लेखन शैली के पैटर्न मापें: वाक्य एकरूपता, शब्द विविधता, दोहराव और विराम चिह्न। मुफ़्त अनुमान — पूरी तरह आपके ब्राउज़र में चलता है।",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "hi"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या AI कंटेंट चेकर मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। जाँच, संकेत तालिका और रिपोर्ट कॉपी करना सब मुफ़्त है, बिना साइनअप और बिना सीमा कि आप कितने टेक्स्ट या कितने लंबे टेक्स्ट जाँचते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मेरा टेक्स्ट कहीं अपलोड होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं। हर माप आपके ब्राउज़र में जावास्क्रिप्ट से चलता है। आपका टेक्स्ट कभी सर्वर पर नहीं भेजा जाता, सहेजा या साझा नहीं होता, इसलिए ड्राफ्ट और निजी दस्तावेज़ों के लिए सुरक्षित है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या यह टूल साबित कर सकता है कि टेक्स्ट AI ने लिखा?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, और कोई टूल ईमानदारी से नहीं कर सकता। यह वे सांख्यिकीय पैटर्न मापता है जो AI टेक्स्ट में अक्सर दिखते हैं। ऊँचा स्कोर का अर्थ है «ये पैटर्न मौजूद हैं», न कि «मशीन ने यह लिखा»। हमेशा कंटेंट को स्वयं परखें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "स्कोर कितना सटीक है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह मोटा अनुमान है, प्रयोगशाला परीक्षण नहीं। लंबे, साधारण गद्य पर सबसे अच्छा काम करता है। कविता, सूचियाँ, तकनीकी मैनुअल, अनूदित टेक्स्ट और भारी संपादित AI टेक्स्ट किसी भी दिशा में भ्रामक स्कोर दे सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "कितना टेक्स्ट चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "चलने के लिए कम से कम 2 वाक्यों में 20 शब्द, लेकिन पढ़ने लायक स्कोर के लिए 150 शब्द या अधिक। 300+ शब्दों पर आँकड़े स्थिर हो जाते हैं और संकेत बहुत अधिक अर्थपूर्ण हो जाते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "वाक्य लंबाई एकरूपता का अर्थ क्या है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह मापता है कि वाक्य लंबाइयाँ कितनी बदलती हैं। मानव लेखक छोटे प्रहारों को लंबे घुमावदार वाक्यों से मिलाते हैं। AI मॉडल अक्सर बहुत समान लंबाई के वाक्य एक के बाद एक बनाते हैं, जो चिकना लेकिन सपाट लगता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "शब्दावली विविधता क्या है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह टेक्स्ट में अलग-अलग शब्दों का हिस्सा है। यदि 300 शब्दों में केवल 120 अलग शब्द हों, विविधता 40% है। कम विविधता — वही शब्द बार-बार — एक पैटर्न है जो AI टेक्स्ट में अक्सर दिखता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "दोहराए वाक्यांश क्यों महत्वपूर्ण हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "तीन शब्दों का वाक्यांश जो बार-बार लौटे, टेम्पलेट लेखन का संकेत देता है। मानव भी पसंदीदा वाक्यांश दोहराते हैं, इसलिए यह सहायक संकेत है, अंतिम निर्णय नहीं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मानव लेखन को ऊँचा स्कोर मिल सकता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। औपचारिक रिपोर्ट, कानूनी लेखन, सीमित शब्दावली वाला गैर-मातृभाषी लेखन और सख्त टेम्पलेट पर लिखा टेक्स्ट सब एकरूप और दोहराव वाला लग सकता है। ऊँचा स्कोर ध्यान से पढ़ने का कारण है, आरोप का नहीं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या AI लेखन को नीचा स्कोर मिल सकता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। AI टेक्स्ट जिसे मानव ने संपादित किया, असामान्य प्रॉम्प्ट से लिखा गया, या मानव पैराग्राफों से मिलाया गया, अक्सर विशिष्ट पैटर्न खो देता है। नीचा स्कोर यह भी साबित नहीं करता कि मानव ने लिखा।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या यह अन्य भाषाओं में काम करता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "माप — वाक्य लंबाई, शब्द विविधता, दोहराव, विराम — हर उस भाषा में काम करते हैं जो स्पेस और वाक्य विराम उपयोग करती है, अरबी, उर्दू, हिंदी, तुर्की और फ़ारसी समेत। औपचारिक जोड़ शब्दों की सूची अंग्रेज़ी आधारित है, इसलिए वह एक संकेत अन्य भाषाओं में कम महत्वपूर्ण है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ऊँचे स्कोर का क्या करूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "टेक्स्ट स्वयं पढ़ें। तथ्य जाँचें, सामान्य भराव देखें, लेखक से उसकी प्रक्रिया पूछें और उसके ज्ञात लेखन से तुलना करें। स्कोर को प्रश्नों का कारण बनाएँ, अंतिम उत्तर कभी नहीं।"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> मुफ़्त प्राइवेसी टूल्स</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल्स</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../privacy.html">प्राइवेसी</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">होम</a> / टेक्स्ट टूल्स / AI कंटेंट चेकर</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg> AI कंटेंट चेकर</h1><p>कोई भी टेक्स्ट चिपकाएँ और मापें कि उसमें AI द्वारा लिखे टेक्स्ट के सांख्यिकीय पैटर्न कितने मज़बूत हैं: एक जैसे वाक्य आकार, सीमित शब्दावली, दोहराए गए वाक्यांश और साधारण विराम चिह्न। मुफ़्त, निजी — सब कुछ आपके ब्राउज़र में चलता है।</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="ai-content-checker">
+<div class="field"><label for="ai-text">आपका टेक्स्ट</label><textarea id="ai-text" rows="10" placeholder="जाँचने वाला लेख, निबंध या पैराग्राफ यहाँ चिपकाएँ… (150+ शब्द सबसे अच्छा)"></textarea></div>
+<p class="mc-counts" id="ai-count"></p>
+<div class="btn-row"><button class="btn" type="button" id="ai-analyze">टेक्स्ट जाँचें</button><button class="btn secondary" type="button" id="ai-sample">नमूना टेक्स्ट आज़माएँ</button><button class="btn secondary" type="button" id="ai-clear">साफ़ करें</button></div>
+<p class="t-status" id="ai-status" aria-live="polite"></p>
+<div class="t-note"><strong>महत्वपूर्ण:</strong> यह टूल एक अनुमान लगाने वाला साधन है, सबूत नहीं। यह टेक्स्ट के सांख्यिकीय पैटर्न मापता है; यह नहीं जान सकता कि उसे किसने या किस चीज़ ने लिखा। मानव लेखन को ऊँचा स्कोर और AI लेखन को नीचा स्कोर मिल सकता है। स्कोर के आधार पर कभी किसी पर आरोप न लगाएँ — टेक्स्ट पढ़ें और तथ्य स्वयं जाँचें।</div>
+<div id="ai-results" style="display:none">
+<h3 style="margin-top:20px">परिणाम</h3>
+<div class="t-stats"><div class="t-stat"><b class="t-score" id="ai-score">–</b><span>AI जैसे पैटर्न का स्कोर</span></div><div class="t-stat"><b id="ai-verdict" style="font-size:17px">–</b><span>कुल निष्कर्ष</span></div></div>
+<div class="t-bar" style="height:16px"><i id="ai-score-bar" style="width:0%"></i></div>
+<h3 style="margin-top:20px">मापे गए संकेत</h3>
+<table class="t-table"><thead><tr><th>संकेत</th><th>मापा गया मान</th><th>AI जैसी मज़बूती</th><th>इसका अर्थ</th></tr></thead><tbody id="ai-signals"></tbody></table>
+<h3 style="margin-top:20px">टेक्स्ट आँकड़े</h3>
+<div class="t-stats" id="ai-stats"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="ai-copy">रिपोर्ट कॉपी करें</button></div>
+</div>
+</div>
+<div class="howto"><h2>उपयोग कैसे करें</h2><ol><li>जाँचने वाला टेक्स्ट बड़े बॉक्स में चिपकाएँ — लेख, निबंध, उत्पाद विवरण या कोई पैराग्राफ।</li><li>हो सके तो कम से कम <strong>150 शब्द</strong> उपयोग करें। छोटे टेक्स्ट अस्थिर अंक देते हैं, और टूल आपको चेतावनी देगा।</li><li><strong>टेक्स्ट जाँचें</strong> दबाएँ। विश्लेषण आपके ब्राउज़र में तुरंत चलता है; कुछ भी कहीं अपलोड नहीं होता।</li><li>पहले <strong>AI जैसे पैटर्न का स्कोर</strong> पढ़ें: 0% का अर्थ पैटर्न बहुत मानवीय, 100% का अर्थ बहुत मशीनी।</li><li>फिर <strong>संकेत तालिका</strong> पढ़ें। हर पंक्ति एक मापा पैटर्न, उसका मान और AI लेखन की ओर उसका झुकाव दिखाती है।</li><li><strong>टेक्स्ट आँकड़े</strong> जाँचें — शब्द, वाक्य, औसत वाक्य लंबाई और अद्वितीय शब्द — ताकि समझ आए स्कोर किस पर आधारित है।</li><li>स्कोर ऊँचा हो तो देखें कौन से संकेत उसे बढ़ा रहे हैं। एक जैसे वाक्य और दोहराए वाक्यांश आमतौर पर कारण होते हैं।</li><li>ऐसे टेक्स्ट से तुलना करें जो निश्चित मानव-लिखित हो, जैसे आपका अपना लेखन, ताकि अंकों का अंतर दिखे।</li><li><strong>रिपोर्ट कॉपी करें</strong> से स्कोर और संकेत अपने नोट्स में सहेजें।</li><li>दूसरा टेक्स्ट जाँचने के लिए <strong>साफ़ करें</strong> दबाएँ। चेतावनी याद रखें: स्कोर अनुमान है, सबूत कभी नहीं।</li></ol></div>
+<div class="faq"><h2>अक्सर पूछे जाने वाले प्रश्न</h2><details><summary>क्या AI कंटेंट चेकर मुफ़्त है?</summary><p>हाँ। जाँच, संकेत तालिका और रिपोर्ट कॉपी करना सब मुफ़्त है, बिना साइनअप और बिना सीमा कि आप कितने टेक्स्ट या कितने लंबे टेक्स्ट जाँचते हैं।</p></details><details><summary>क्या मेरा टेक्स्ट कहीं अपलोड होता है?</summary><p>नहीं। हर माप आपके ब्राउज़र में जावास्क्रिप्ट से चलता है। आपका टेक्स्ट कभी सर्वर पर नहीं भेजा जाता, सहेजा या साझा नहीं होता, इसलिए ड्राफ्ट और निजी दस्तावेज़ों के लिए सुरक्षित है।</p></details><details><summary>क्या यह टूल साबित कर सकता है कि टेक्स्ट AI ने लिखा?</summary><p>नहीं, और कोई टूल ईमानदारी से नहीं कर सकता। यह वे सांख्यिकीय पैटर्न मापता है जो AI टेक्स्ट में अक्सर दिखते हैं। ऊँचा स्कोर का अर्थ है «ये पैटर्न मौजूद हैं», न कि «मशीन ने यह लिखा»। हमेशा कंटेंट को स्वयं परखें।</p></details><details><summary>स्कोर कितना सटीक है?</summary><p>यह मोटा अनुमान है, प्रयोगशाला परीक्षण नहीं। लंबे, साधारण गद्य पर सबसे अच्छा काम करता है। कविता, सूचियाँ, तकनीकी मैनुअल, अनूदित टेक्स्ट और भारी संपादित AI टेक्स्ट किसी भी दिशा में भ्रामक स्कोर दे सकते हैं।</p></details><details><summary>कितना टेक्स्ट चाहिए?</summary><p>चलने के लिए कम से कम 2 वाक्यों में 20 शब्द, लेकिन पढ़ने लायक स्कोर के लिए 150 शब्द या अधिक। 300+ शब्दों पर आँकड़े स्थिर हो जाते हैं और संकेत बहुत अधिक अर्थपूर्ण हो जाते हैं।</p></details><details><summary>वाक्य लंबाई एकरूपता का अर्थ क्या है?</summary><p>यह मापता है कि वाक्य लंबाइयाँ कितनी बदलती हैं। मानव लेखक छोटे प्रहारों को लंबे घुमावदार वाक्यों से मिलाते हैं। AI मॉडल अक्सर बहुत समान लंबाई के वाक्य एक के बाद एक बनाते हैं, जो चिकना लेकिन सपाट लगता है।</p></details><details><summary>शब्दावली विविधता क्या है?</summary><p>यह टेक्स्ट में अलग-अलग शब्दों का हिस्सा है। यदि 300 शब्दों में केवल 120 अलग शब्द हों, विविधता 40% है। कम विविधता — वही शब्द बार-बार — एक पैटर्न है जो AI टेक्स्ट में अक्सर दिखता है।</p></details><details><summary>दोहराए वाक्यांश क्यों महत्वपूर्ण हैं?</summary><p>तीन शब्दों का वाक्यांश जो बार-बार लौटे, टेम्पलेट लेखन का संकेत देता है। मानव भी पसंदीदा वाक्यांश दोहराते हैं, इसलिए यह सहायक संकेत है, अंतिम निर्णय नहीं।</p></details><details><summary>क्या मानव लेखन को ऊँचा स्कोर मिल सकता है?</summary><p>हाँ। औपचारिक रिपोर्ट, कानूनी लेखन, सीमित शब्दावली वाला गैर-मातृभाषी लेखन और सख्त टेम्पलेट पर लिखा टेक्स्ट सब एकरूप और दोहराव वाला लग सकता है। ऊँचा स्कोर ध्यान से पढ़ने का कारण है, आरोप का नहीं।</p></details><details><summary>क्या AI लेखन को नीचा स्कोर मिल सकता है?</summary><p>हाँ। AI टेक्स्ट जिसे मानव ने संपादित किया, असामान्य प्रॉम्प्ट से लिखा गया, या मानव पैराग्राफों से मिलाया गया, अक्सर विशिष्ट पैटर्न खो देता है। नीचा स्कोर यह भी साबित नहीं करता कि मानव ने लिखा।</p></details><details><summary>क्या यह अन्य भाषाओं में काम करता है?</summary><p>माप — वाक्य लंबाई, शब्द विविधता, दोहराव, विराम — हर उस भाषा में काम करते हैं जो स्पेस और वाक्य विराम उपयोग करती है, अरबी, उर्दू, हिंदी, तुर्की और फ़ारसी समेत। औपचारिक जोड़ शब्दों की सूची अंग्रेज़ी आधारित है, इसलिए वह एक संकेत अन्य भाषाओं में कम महत्वपूर्ण है।</p></details><details><summary>ऊँचे स्कोर का क्या करूँ?</summary><p>टेक्स्ट स्वयं पढ़ें। तथ्य जाँचें, सामान्य भराव देखें, लेखक से उसकी प्रक्रिया पूछें और उसके ज्ञात लेखन से तुलना करें। स्कोर को प्रश्नों का कारण बनाएँ, अंतिम उत्तर कभी नहीं।</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>AI कंटेंट चेकर — पूरी गाइड</h2>
+<h3>AI कंटेंट चेकर क्या है?</h3>
+<p>AI कंटेंट चेकर टेक्स्ट पढ़ता है और अनुमान लगाता है कि वह मशीन-निर्मित लेखन से कितना मिलता है। यह अर्थ नहीं देखता; आकार देखता है — वाक्य कितने लंबे हैं, शब्दावली कितनी विविध है, वाक्यांश कितनी बार दोहराते हैं और विराम कितना साधारण है। ये आकार औसतन मानव और AI लेखन के बीच अलग होते हैं, और चेकर उस अंतर को स्कोर में बदल देता है।</p>
+<p>यह टूल अपने बारे में ईमानदार है: आपके ब्राउज़र में चलने वाला अनुमान साधन। यह वही माप लगाता है जो लेखन शोधकर्ता «बर्स्टिनेस» और «परप्लेक्सिटी» को सरल रूप में बताते समय उपयोग करते हैं, बिना सर्वर, बिना खाते और बिना उस निश्चितता का दावा किए जो इसके पास नहीं है।</p>
+<h3>AI टेक्स्ट का आकार पहचानने योग्य क्यों है</h3>
+<p>भाषा मॉडल संभावित अगले शब्दों का अनुमान लगाने के लिए प्रशिक्षित होते हैं। संभावित शब्द चिकना, समान, अनुमान योग्य टेक्स्ट बनाते हैं: समान लंबाई के वाक्य, सुरक्षित शब्दावली, परिचित संक्रमण जैसे «इसके अलावा» और «अंत में», और बहुत कम आश्चर्य। इस शैली में कुछ ग़लत नहीं — यह स्पष्ट और पठनीय है — लेकिन यह सांख्यिकीय रूप से इतना नियमित है जितना मानव लेखन शायद ही होता है।</p>
+<p>मानव असमान लिखते हैं। हम वाक्य शुरू करते हैं, दिशा बदलते हैं, तीन शब्दों का टुकड़ा फेंक देते हैं। फिर लंबा वाक्य जो तीन विचार और एक मज़ाक ले जाता है। हम पसंदीदा शब्द दोहराते हैं, अल्पविराम भूलते हैं, प्रश्न पूछते हैं। वही अनियमितता इस टूल के संकेत मापते हैं।</p>
+<h3>संकेत 1: वाक्य लंबाई एकरूपता (बर्स्टिनेस)</h3>
+<p>बर्स्टिनेस वाक्य लंबाई में बदलाव है। टूल औसत वाक्य लंबाई और व्यक्तिगत वाक्यों का उससे विचलन मापता है। यदि लगभग हर वाक्य 18 से 22 शब्द का हो, बदलाव कम है और संकेत AI जैसे लेखन की ओर इशारा करता है। यदि लंबाइयाँ 4 शब्द से 40 तक झूलें, संकेत मानव की ओर इशारा करता है।</p>
+<p>यह आमतौर पर सबसे मज़बूत एकल संकेत है, इसलिए स्कोर में इसका भार सबसे अधिक है। बदलना भी सबसे आसान है: मानव संपादक जो वाक्य तोड़े और जोड़े, AI टेक्स्ट को जल्दी बर्स्टी बना देता है, और सावधान मानव लेखक स्वाभाविक रूप से एकरूप हो सकता है।</p>
+<h3>संकेत 2: शब्दावली विविधता</h3>
+<p>शब्दावली विविधता, जिसे कभी टाइप-टोकन अनुपात कहते हैं, अलग शब्दों की संख्या को कुल शब्दों से भाग देती है। समृद्ध, विविध टेक्स्ट ऊँचा स्कोर करता है; छोटा शब्द-समूह दोहराने वाला टेक्स्ट नीचा। मॉडल सुरक्षित, आम शब्द दोबारा उपयोग करते हैं, इसलिए उनकी विविधता अक्सर उसी विषय पर लिखने वाले मानव से कम होती है।</p>
+<p>लंबाई यहाँ महत्वपूर्ण है: टेक्स्ट जितना लंबा होगा, उतने शब्द दोहराएँगे, इसलिए विविधता स्वाभाविक रूप से गिरती है। यह एक और कारण है कि छोटे नमूने भ्रमित करते हैं — हो सके तो समान लंबाई के टेक्स्टों की तुलना करें और अंक को संकेत मानें, ग्रेड नहीं।</p>
+<h3>संकेत 3: औसत वाक्य लंबाई</h3>
+<p>AI जवाब आरामदायक मध्य के आसपास इकट्ठा होते हैं: लगभग 18 से 22 शब्द प्रति वाक्य। बहुत छोटे वाक्य मॉडल को अचानक लगते हैं; बहुत लंबे धागा खोने का जोखिम रखते हैं। मानव लेखन अधिक फैलता है — शीर्षक, टुकड़े, टिप्पणियाँ और कभी-कभी चालीस शब्द की मैराथन सब औसत को हिलाते हैं।</p>
+<p>अकेले यह संकेत कमज़ोर है, क्योंकि बहुत सा अच्छा मानव गद्य भी बीस शब्द के पास औसत रखता है। यह सहायक वोट के रूप में स्थान पाता है: जब औसत मशीन-विशिष्ट दायरे में हो और बदलाव भी कम हो, दोनों संकेत एक-दूसरे को मज़बूत करते हैं।</p>
+<h3>संकेत 4: दोहराए गए वाक्यांश</h3>
+<p>टूल तीन शब्दों के वाक्यांश गिनता है और जाँचता है कि कितने एक से अधिक बार आते हैं। AI टेक्स्ट को तैयार संक्रमण और दोहराई रूपरेखाएँ पसंद हैं — «आज की तेज़ रफ़्तार दुनिया में», «यह नोट करना महत्वपूर्ण है», «जब बात आती है»। जिस टेक्स्ट में वही त्रिक बार-बार लौटें, वह टेम्पलेट पर टिका है।</p>
+<p>मानवों की भी मौखिक आदतें होती हैं, और तकनीकी लेखन को अपने शब्द दोहराने ही पड़ते हैं। इसलिए दोहराव का भार मध्यम है: यह सीमा-रेखा वाले स्कोर को ऊपर धकेल सकता है, लेकिन अकेले परिणाम कभी तय नहीं करता। निष्कर्ष से पहले देखें कौन से वाक्यांश दोहरा रहे हैं।</p>
+<h3>संकेत 5: विराम चिह्न विविधता</h3>
+<p>पूर्णविराम और अल्पविराम AI टेक्स्ट का डिफ़ॉल्ट विराम है। मानव प्रश्न चिह्न, विस्मयादिबोधक, डैश, कोष्ठक, कोलन और एलिप्सिस कहीं अधिक उपयोग करते हैं, विशेषकर अनौपचारिक या प्रेरक लेखन में। टूल गिनता है कि कितने विराम प्रकार आते हैं और प्रश्न या विस्मय आते भी हैं या नहीं।</p>
+<p>विधा महत्वपूर्ण है: मानव का लिखा कानूनी अनुबंध विराम-गरीब होता है, और उत्साहित लगने को कहा गया चैटबॉट हर जगह विस्मयादिबोधक छिड़केगा। इस संकेत को दूसरों के साथ पढ़ें, और सामने वाले टेक्स्ट के प्रकार के बारे में सामान्य बुद्धि के साथ।</p>
+<h3>संकेत 6: वाक्य शुरुआत</h3>
+<p>वाक्य कैसे शुरू होते हैं, यह शांत संकेत है। मॉडल अक्सर लगातार वाक्य एक ही सुरक्षित शब्दों से शुरू करते हैं — «यह», «वह», «इसके अलावा» — जबकि मानव शुरुआत ज़्यादा बदलते हैं, नामों, स्थानों, समय वाक्यांशों या प्रश्नों से शुरू करके। टूल अद्वितीय शब्द से शुरू होने वाले वाक्यों का हिस्सा मापता है।</p>
+<p>कम शुरुआत विविधता अकेले कुछ साबित नहीं करती; स्कूल निबंध और निर्देश मैनुअल भी वाक्य एकरूप शुरू करते हैं। लेकिन एकरूप लंबाइयों के साथ, यह पैटर्न से बने लेखन की तस्वीर बनाती है, पृष्ठ पर सोचते व्यक्ति की नहीं।</p>
+<h3>संकेत 7: औपचारिक जोड़ शब्द</h3>
+<p>«इसके अलावा», «परिणामस्वरूप», «फिर भी» और «अंत में» जैसे शब्द AI निबंधों का जोड़ ऊतक हैं। टूल ऐसे औपचारिक जोड़ शब्दों की सूची प्रति सौ शब्द गिनता है। इनका घना समूह — छोटे टेक्स्ट में कई — पहचानने योग्य मशीनी आदत है।</p>
+<p>यह सूची अंग्रेज़ी आधारित है, इसलिए अरबी, उर्दू, हिंदी, तुर्की या फ़ारसी टेक्स्ट के लिए यह संकेत कम योगदान देता है; अन्य छह संकेत फिर भी लागू होते हैं। अंग्रेज़ी में भी, शैक्षणिक मानव लेखन ये जोड़ वैध रूप से उपयोग करता है, इसलिए भार छोटा है।</p>
+<h3>स्कोर कैसे गणना होता है</h3>
+<p>हर संकेत 0–100 «AI जैसी मज़बूती» में बदला जाता है, फिर भारों से जोड़ा जाता है: वाक्य एकरूपता सबसे अधिक, फिर शब्दावली विविधता और दोहराव, फिर शुरुआत, औसत लंबाई, विराम और जोड़ शब्द। परिणाम मुख्य स्कोर है। 35 से नीचे पैटर्न ज़्यादातर मानवीय; 35 से 55 मिले-जुले; 55 से ऊपर AI की ओर झुका; 75 से ऊपर पैटर्न मज़बूत मशीन-विशिष्ट।</p>
+<p>भार निर्णय का मामला है, संकेत तालिका में खुलकर दिखाया गया ताकि आप असहमत हो सकें। यदि एक संकेत चरम हो और बाकी शांत, मुख्य अंक से अधिक तालिका पर भरोसा करें। तालिका असली आउटपुट है; स्कोर केवल उसका सार है।</p>
+<h3>AI चेकर उपयोग में आम ग़लतियाँ</h3>
+<ul>
+<li><strong>स्कोर को सबूत मानना:</strong> यह पैटर्न अनुमान है। केवल स्कोर पर छात्र या कर्मचारी पर आरोप अनुचित और अक्सर ग़लत है।</li>
+<li><strong>बहुत छोटे नमूने जाँचना:</strong> दो वाक्य विश्वसनीय आँकड़े नहीं रख सकते। 150 शब्द या अधिक उपयोग करें।</li>
+<li><strong>विधा अनदेखा करना:</strong> टेम्पलेट, मैनुअल और औपचारिक रिपोर्ट मशीनी लगते हैं, लेखक कोई भी हो।</li>
+<li><strong>संपादन भूलना:</strong> मानव द्वारा संपादित AI टेक्स्ट, या AI द्वारा चमकाया मानव टेक्स्ट, डिज़ाइन से बीच में है।</li>
+<li><strong>अनूदित टेक्स्ट जाँचना:</strong> अनुवाद मानव अनियमितता चिकनी करता है और स्कोर बढ़ा सकता है।</li>
+<li><strong>टेक्स्ट कभी न पढ़ना:</strong> सामान्य भराव और तथ्यात्मक ग़लतियाँ किसी प्रतिशत से अधिक बताती हैं।</li>
+</ul>
+<h3>गोपनीयता</h3>
+<p>आपका टेक्स्ट कभी आपका डिवाइस नहीं छोड़ता। माप आपके ब्राउज़र टैब में जावास्क्रिप्ट में चलते हैं; कोई अपलोड, खाता या भंडारण नहीं। पृष्ठ बंद करना सब फेंक देता है। यह तब महत्वपूर्ण है जब टेक्स्ट छात्र का निबंध, ग्राहक ड्राफ्ट या अप्रकाशित लेख हो — आप उसे किसी को सौंपे बिना जाँच सकते हैं।</p>
+<p>यही कारण है कि टूल विशाल न्यूरल डिटेक्टर के बजाय अनुमान साधन है: उनको सर्वर और आपका टेक्स्ट चाहिए। पारदर्शी माप-समूह जिसे आप जाँच सकें, उस ब्लैक बॉक्स से बेहतर है जिसे आप नहीं जाँच सकते, विशेषकर जब उत्तर लोगों को प्रभावित करता है।</p>
+<h3>शिक्षकों और संपादकों के लिए व्यावहारिक कार्यप्रवाह</h3>
+<p>ऐसे टेक्स्ट से शुरू करें जिस पर भरोसा हो — आपका अपना लेखन, या AI टूलों से पहले का प्रकाशित लेख — ताकि उस विधा के मानव स्कोर कैसे दिखते हैं यह सीख सकें। फिर संदिग्ध टेक्स्ट जाँचें और संकेत-दर-संकेत तुलना करें, केवल मुख्य अंक नहीं। औपचारिक रिपोर्ट और व्यक्तिगत निबंध के आधार अलग हैं, और विधाओं के पार तुलना भ्रमित करती है।</p>
+<p>स्कोर ऊँचा हो तो उसे बातचीत खोलने के लिए उपयोग करें, बंद करने के लिए नहीं। लेखक से उसका तर्क समझाने, ड्राफ्ट या नोट्स दिखाने, या आपके सामने पैराग्राफ दोबारा लिखने को कहें। असली लेखक हमेशा अपने चुनावों पर बात कर सकते हैं; वह बातचीत इस या किसी चेकर के प्रतिशत से अधिक मूल्यवान है।</p>
+<p>कोई एक संकेत कुछ तय नहीं करता, लेकिन तस्वीर तब साफ़ होती है जब कई संकेत सहमत हों। एकरूप वाक्य, संकीर्ण शब्दावली, दोहराए वाक्यांश और समान शुरुआत वाला टेक्स्ट टेम्पलेट लेखन की सुसंगत कहानी कहता है, जबकि हर माप में बदलने वाला टेक्स्ट लिखते समय सोचते लेखक की कहानी कहता है। इसीलिए तालिका हर संकेत अलग दिखाती है, एक अंक के पीछे छिपाने के बजाय।</p>
+<p>परिणाम पढ़ते समय सहमति देखें, चरम नहीं। एक संकेत नब्बे पर और बाकी बीस पर आमतौर पर विधा विशेषता है, जैसे औपचारिक रिपोर्ट या निर्देश मैनुअल। पाँच संकेत साठ पर असली पैटर्न है जो अतिरिक्त प्रश्नों और किसी निष्कर्ष से पहले टेक्स्ट की ध्यानपूर्वक पढ़ाई के योग्य है।</p>
+<p>यदि आपने स्वयं टेक्स्ट लिखा और ऊँचा स्कोर मिला, तालिका तैयार संपादन नक्शा है। वाक्य लंबाइयाँ जानबूझकर बदलें: लंबा वाक्य दो में तोड़ें और दो छोटे जोड़ें। दोहराए वाक्यांश पर्यायों से बदलें, वाक्य शुरुआत बदलें, प्रश्न या व्यक्तिगत उदाहरण जोड़ें। ये संपादन लेखन स्वयं सुधारते हैं, केवल स्कोर नहीं।</p>
+<p>उल्टा भी उन लेखकों के लिए उपयोगी है जो AI को सहायक उपयोग करते हैं: बनाया ड्राफ्ट फिर ईमानदारी से संपादित — आपके अनुभव के उदाहरणों, आपकी आवाज़ और आपके क्रम के साथ — सचमुच आपका काम बन जाता है। टूल देखने में मदद करता है कि टेक्स्ट कहाँ अभी तैयार टेम्पलेट लगता है जिसे आपके स्पर्श की ज़रूरत है।</p>
+</div>
+<div class="related"><h2>संबंधित टूल्स</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>शब्द काउंटर</h3><p>टाइप करते ही लाइव शब्द, अक्षर, वाक्य और पढ़ने का समय गिनें। मुफ़्त।</p></a><a class="tool-card" href="./keyword-finder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>कीवर्ड फ़ाइंडर</h3><p>कोई भी टेक्स्ट चिपकाएँ और उसमें छिपे कीवर्ड खोजें: आवृत्ति के अनुसार शीर्ष शब्द, कीवर्ड घनत्व, दो- और तीन-शब्दों के वाक्यांश, साथ ही शब्द, वाक्य और पढ़ने-समय की गिनती। मुफ़्त,…</p></a><a class="tool-card" href="./text-summarizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>टेक्स्ट समराइज़र</h3><p>लंबा टेक्स्ट पेस्ट करें और उसके सबसे महत्वपूर्ण मूल वाक्यों से बना छोटा सारांश पाएँ, जो आपके ब्राउज़र में स्कोर किया जाता है। लंबाई चुनें, परिणाम कॉपी करें, और देखें…</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">अंतिम अपडेट: 11 दिसंबर 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> मुफ़्त प्राइवेसी टूल्स</h4><p>90 मुफ़्त ऑनलाइन टूल्स। बिना साइनअप — सब कुछ आपके ब्राउज़र में चलता है।</p></div>
+<div><h4>लोकप्रिय</h4><a href="./image-compressor.html.html">इमेज कंप्रेसर</a><a href="./word-counter.html.html">शब्द काउंटर</a><a href="./password-generator.html.html">पासवर्ड जनरेटर</a><a href="./pdf-merger.html.html">PDF मर्जर</a><a href="./age-calculator.html.html">आयु कैलकुलेटर</a></div>
+<div><h4>साइट</h4><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल्स</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../request.html">टूल का अनुरोध करें</a><a href="../privacy.html">प्राइवेसी</a><a href="../terms.html">उपयोग की शर्तें</a><a href="../disclaimer.html">अस्वीकरण</a></div>
+</div>
+<div class="foot-note">© 2026 मुफ़्त प्राइवेसी टूल्स — सभी टूल्स आपके ब्राउज़र में 100% चलते हैं।<br>द्वारा विकसित <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"tooShort": "कृपया कम से कम 2 वाक्यों में कम से कम 20 शब्द चिपकाएँ — इससे छोटा टेक्स्ट मापा नहीं जा सकता।", "warnShort": "हो गया, लेकिन टेक्स्ट छोटा है (150 शब्द से कम), इसलिए स्कोर को केवल मोटा संकेत मानें।", "done": "विश्लेषण पूरा हुआ। याद रखें: यह अनुमान है, सबूत नहीं।", "cleared": "टेक्स्ट साफ़ हुआ।", "copied": "रिपोर्ट क्लिपबोर्ड पर कॉपी हुई।", "copyFail": "कॉपी विफल — परिणाम चुनकर स्वयं कॉपी करें।", "typing": "टाइप किए शब्द: {n}", "vHuman": "ज़्यादातर मानव जैसे पैटर्न", "vMixed": "मिले-जुले पैटर्न", "vAiLean": "AI की ओर झुका हुआ", "vAiStrong": "मज़बूत AI जैसे पैटर्न", "sigUniform": "वाक्य लंबाई की एकरूपता", "noteUniform": "AI टेक्स्ट वाक्यों को समान लंबाई में रखता है; मानव लेखन ज़्यादा बदलता है।", "sigTtr": "शब्दावली विविधता", "noteTtr": "अलग-अलग शब्दों का हिस्सा। छोटी, दोहराई शब्दावली ज़्यादा मशीनी लगती है।", "sigAvgLen": "औसत वाक्य लंबाई", "noteAvgLen": "AI जवाब अक्सर प्रति वाक्य 18–22 शब्द के पास होते हैं, बहुत छोटे या बहुत लंबे कम ही।", "sigRep": "दोहराए गए वाक्यांश", "noteRep": "तीन शब्दों के वाक्यांश जो बार-बार आएँ, टेम्पलेट लेखन का संकेत हैं।", "sigPunct": "विराम चिह्न विविधता", "notePunct": "केवल पूर्णविराम वाला साधारण विराम AI टेक्स्ट में ज़्यादा आम है।", "sigStarter": "वाक्य शुरुआत", "noteStarter": "कई वाक्य एक ही शब्द से शुरू करना मशीनी आदत है।", "sigConn": "औपचारिक जोड़ शब्द", "noteConn": "इसके अलावा, परिणामस्वरूप, अंत में जैसे शब्द प्रति 100 शब्द।", "stWords": "शब्द", "stSent": "वाक्य", "stAvgSent": "औसत शब्द / वाक्य", "stSd": "वाक्य लंबाई फैलाव", "stUnique": "अद्वितीय शब्द", "stHapax": "एक बार उपयोग शब्द", "stAvgWord": "औसत शब्द लंबाई", "stCommas": "अल्पविराम / वाक्य", "reportHead": "AI कंटेंट चेकर — अनुमान रिपोर्ट", "scoreLabel": "AI जैसे पैटर्न का स्कोर", "disclaimerShort": "नोट: केवल अनुमान — AI लेखन का सबूत नहीं।", "sample": "कृत्रिम बुद्धिमत्ता ने आधुनिक दुनिया में लोगों के काम करने, सीखने और संवाद करने के तरीके को बदल दिया है। इसके अलावा, ये उपकरण कई अलग-अलग उद्देश्यों के लिए तेज़ी से और कुशलता से टेक्स्ट बना सकते हैं। इसके अतिरिक्त, व्यवसाय हर दिन ईमेल, रिपोर्ट और विपणन सामग्री लिखने के लिए इनका उपयोग करते हैं। परिणामस्वरूप, इस तरह का टेक्स्ट कैसे बनता है यह समझना सभी के लिए लगातार महत्वपूर्ण होता जा रहा है। साथ ही, हर नए मॉडल के साथ बनाए गए लेखन की गुणवत्ता में सुधार होता रहता है। फिर भी, पाठकों को किसी भी बनाए गए कंटेंट पर पूरी तरह भरोसा करने से पहले महत्वपूर्ण तथ्यों की जाँच हमेशा करनी चाहिए। अंत में, ये प्रणालियाँ शक्तिशाली सहायक हैं, लेकिन वे मानव निर्णय का विकल्प नहीं हैं।"};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('ai-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function clamp(v){return Math.max(0,Math.min(100,v));}
+var CONNECTORS="moreover furthermore additionally consequently nevertheless nonetheless however therefore thus hence in conclusion in summary overall notably importantly significantly furthermore firstly secondly finally delving delve tapestry landscape realm crucial vital essential comprehensive robust seamless leverage utilize moreover furthermore".split(' ');
+var lastReport='';
+function wordsOf(t){return t.toLowerCase().match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu)||[];}
+function sentencesOf(t){
+  var m=t.replace(/\s+/g,' ').match(/[^.!?؟۔…]+[.!?؟۔…]+["'”’)]?|[^.!?؟۔…]+$/g)||[];
+  return m.map(function(s){return s.trim();}).filter(function(s){return wordsOf(s).length>=2;});
+}
+function analyze(){
+  var text=$('ai-text').value;
+  var words=wordsOf(text), sents=sentencesOf(text);
+  if(words.length<20||sents.length<2){status(S.tooShort,true);$('ai-results').style.display='none';return;}
+  var lens=sents.map(function(s){return wordsOf(s).length;});
+  var avg=lens.reduce(function(a,b){return a+b;},0)/lens.length;
+  var variance=lens.reduce(function(a,b){return a+(b-avg)*(b-avg);},0)/lens.length;
+  var sd=Math.sqrt(variance), cv=avg?sd/avg:0;
+  var uniq={}, hapax=0;
+  words.forEach(function(w){uniq[w]=(uniq[w]||0)+1;});
+  var uniqCount=Object.keys(uniq).length;
+  Object.keys(uniq).forEach(function(w){if(uniq[w]===1)hapax++;});
+  var ttr=uniqCount/words.length, hapaxRatio=uniqCount?hapax/uniqCount:0;
+  var avgWordLen=words.reduce(function(a,w){return a+w.length;},0)/words.length;
+  // repeated trigrams
+  var tri={}, triTotal=0, triRep=0;
+  for(var i=0;i+2<words.length;i++){var g=words[i]+' '+words[i+1]+' '+words[i+2];tri[g]=(tri[g]||0)+1;triTotal++;}
+  Object.keys(tri).forEach(function(g){if(tri[g]>1)triRep+=tri[g]-1;});
+  var repRatio=triTotal?triRep/triTotal:0;
+  // punctuation variety
+  var punctTypes=0; ['.',',','; ',':','!','?','—','-','(',')','"','…'].forEach(function(p){if(text.indexOf(p.trim())>=0)punctTypes++;});
+  var commas=(text.match(/,/g)||[]).length, commaPerSent=commas/sents.length;
+  var questions=(text.match(/[?؟]/g)||[]).length, excl=(text.match(/!/g)||[]).length;
+  // sentence starters diversity
+  var starters={}; sents.forEach(function(s){var w=wordsOf(s);if(w.length)starters[w[0]]=(starters[w[0]]||0)+1;});
+  var starterDiv=Object.keys(starters).length/sents.length;
+  // formal connectors
+  var connSet={}; CONNECTORS.forEach(function(w){connSet[w]=1;});
+  var connCount=words.filter(function(w){return connSet[w];}).length;
+  var connPer100=connCount/words.length*100;
+  // sub-scores: higher = more AI-like pattern
+  var sUniform=clamp(100-(cv-0.10)/0.45*100);            // low variation -> high
+  var sTtr=clamp((0.80-ttr)/0.45*100);                    // low diversity -> high
+  var sAvgLen=clamp(100-Math.abs(avg-20)/14*100);         // ~20 words/sentence -> high
+  var sRep=clamp(repRatio/0.12*100);                      // repeated phrases -> high
+  var sPunct=clamp(100-(punctTypes-2)/7*100-(questions+excl>0?15:0)); // plain punctuation -> high
+  var sStarter=clamp((0.95-starterDiv)/0.55*100);         // same starters -> high
+  var sConn=clamp(connPer100/1.6*100);                    // formal connectors -> high
+  var score=Math.round(sUniform*0.24+sTtr*0.18+sAvgLen*0.12+sRep*0.14+sPunct*0.10+sStarter*0.12+sConn*0.10);
+  var verdict=score<35?S.vHuman:(score<55?S.vMixed:(score<75?S.vAiLean:S.vAiStrong));
+  $('ai-score').textContent=score+'%';
+  $('ai-verdict').textContent=verdict;
+  $('ai-score-bar').style.width=score+'%';
+  $('ai-score-bar').style.background=score<35?'#16a34a':(score<55?'#f59e0b':'#dc2626');
+  var rows=[
+    [S.sigUniform,cv.toFixed(2),sUniform,S.noteUniform],
+    [S.sigTtr,Math.round(ttr*100)+'%',sTtr,S.noteTtr],
+    [S.sigAvgLen,avg.toFixed(1),sAvgLen,S.noteAvgLen],
+    [S.sigRep,(repRatio*100).toFixed(1)+'%',sRep,S.noteRep],
+    [S.sigPunct,String(punctTypes),sPunct,S.notePunct],
+    [S.sigStarter,Math.round(starterDiv*100)+'%',sStarter,S.noteStarter],
+    [S.sigConn,connPer100.toFixed(2),sConn,S.noteConn]
+  ];
+  $('ai-signals').innerHTML=rows.map(function(r){
+    return '<tr><td><strong>'+r[0]+'</strong></td><td>'+r[1]+'</td><td><div class="t-bar"><i style="width:'+Math.round(r[2])+'%"></i></div></td><td>'+r[3]+'</td></tr>';
+  }).join('');
+  var stats=[[words.length,S.stWords],[sents.length,S.stSent],[avg.toFixed(1),S.stAvgSent],[sd.toFixed(1),S.stSd],[uniqCount,S.stUnique],[Math.round(hapaxRatio*100)+'%',S.stHapax],[avgWordLen.toFixed(1),S.stAvgWord],[commaPerSent.toFixed(1),S.stCommas]];
+  $('ai-stats').innerHTML=stats.map(function(r){return '<div class="t-stat"><b>'+r[0]+'</b><span>'+r[1]+'</span></div>';}).join('');
+  lastReport=S.reportHead+'\n'+S.scoreLabel+': '+score+'% — '+verdict+'\n'+
+    rows.map(function(r){return r[0]+': '+r[1]+' ('+Math.round(r[2])+'/100)';}).join('\n')+'\n'+S.disclaimerShort;
+  $('ai-results').style.display='block';
+  status(words.length<150?S.warnShort:S.done, words.length<150);
+}
+$('ai-analyze').addEventListener('click',analyze);
+$('ai-text').addEventListener('input',function(){$('ai-count').textContent=S.typing.replace('{n}',wordsOf(this.value).length);});
+$('ai-sample').addEventListener('click',function(){$('ai-text').value=S.sample;$('ai-count').textContent=S.typing.replace('{n}',wordsOf(S.sample).length);analyze();});
+$('ai-clear').addEventListener('click',function(){$('ai-text').value='';$('ai-count').textContent='';$('ai-results').style.display='none';status(S.cleared);});
+$('ai-copy').addEventListener('click',function(){
+  if(!lastReport)return;
+  navigator.clipboard.writeText(lastReport).then(function(){status(S.copied);},function(){status(S.copyFail,true);});
+});
+})();
+
+</script>
+</body></html>

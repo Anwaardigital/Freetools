@@ -57,34 +57,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
+          "name": "PDF kilidi kaldırma aracı gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
+            "text": "Evet. Kilidi açmak ve indirmek ücretsizdir; kayıt gerekmez, filigran yoktur ve bu site sayfa sayısı sınırı koymaz. Çok büyük dosyalar yine de yavaş olabilir, çünkü işi kendi cihazınız yapar."
           }
         },
         {
           "@type": "Question",
-          "name": "Verilerim gizli mi?",
+          "name": "PDF dosyam bir sunucuya yükleniyor mu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — kilit kaldırma, genel bir kütüphaneden (jsDelivr) yüklenen pdf-lib kütüphanesiyle tarayıcınızda yapılır. Dosyanız ve şifreniz hiçbir sunucuya gönderilmez."
+            "text": "Hayır. Dosya tarayıcınızın içinde açılır ve yeniden oluşturulur; bu yüzden belge ve parolası bize gönderilmez. Sayfanın ihtiyaç duyduğu PDF kitaplıkları kod olarak yüklenir, ancak dosyanız cihazınızda kalır."
           }
         },
         {
           "@type": "Question",
-          "name": "Hangi kilidi kaldırır?",
+          "name": "Parolayı unuttum. Bu araç parolayı tahmin edebilir ya da kırabilir mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sahip kilidini kaldırır — yazdırma, kopyalama ve düzenlemeyi engelleyen kısıtlamalar. Bilmediğiniz bir açma şifresini kıramaz."
+            "text": "Hayır. Bu araç yalnızca zaten bildiğiniz ve doğru yazabildiğiniz bir parolayı kaldırır. Tahmin etmez, milyonlarca birleşimi denemez ve unutulan parolaları geri getirmez; bu yüzden gönderenden ya da düzenleyenden parolayı veya yeni bir kopyayı isteyin."
           }
         },
         {
           "@type": "Question",
-          "name": "Bu yasal mı?",
+          "name": "Hangi parolayı girmeliyim?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yalnızca kendi dosyalarınızda veya açma hakkınız olan dosyalarda kullanın — örneğin kopyalamayı engelleyen satın aldığınız bir dosya. İzin olmadan başkalarının dosyalarını açmayın."
+            "text": "Belgeyi okurken açan parolayı girin. Bazı PDF dosyalarında yazdırmayı ve kopyalamayı denetleyen bir sahip parolası da vardır, ancak bu araç normalde dosyayı açmak için yazdığınız parolayı ister."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Metin yine de seçilebilir ve aranabilir olacak mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Her sayfa yeni PDF içinde bir resim olarak saklanır; bu yüzden metin seçimi, kopyalama ve arama kaybolur. Seçilebilir metne ihtiyacınız varsa özgün dosyayı saklayın ya da kilidi açılmış kopyayı daha sonra OCR işleminden geçirin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bağlantılara, yer imlerine ve form alanlarına ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bunlar kilidi açılmış kopyaya taşınmaz, çünkü sayfalar özgün sayfaların resimlerine dönüşür. Bağlantılar tıklanamaz ve form alanları doldurulamaz; bu yüzden paylaşmadan önce sonucu kontrol edin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kalite ya da dosya boyutu değişecek mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sayfalar normal boyutlarının bir buçuk katında çizilir ve JPEG resimleri olarak saklanır; bu, okuma ve normal yazdırma için yeterince nettir. Dosya özgününden daha büyük ya da daha küçük olabilir ve çok küçük yazılar biraz daha yumuşak görünebilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Birkaç PDF dosyasının kilidini aynı anda kaldırabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, araç her seferinde tek bir PDF ile çalışır. İlk indirmeyi bitirip kontrol edin, sonra sonraki dosyayı seçin ve aynı adımları o dosyanın kendi parolasıyla tekrarlayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kilidi kaldırmak özgün dosyamı değiştirir ya da siler mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Özgün dosya, parolası hâlâ üzerinde olarak tam olduğu yerde kalır. Araç ayrı bir indirilmiş kopya oluşturur; böylece korunan özgün dosyayı yedeğiniz olarak saklayabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Parolanın yanlış olduğunu neden söylüyor ya da neden hata gösteriyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Olağan nedenler yazım hatası, büyük harfler, fazladan bir boşluk ya da yanlış klavye düzenidir. Bozuk bir dosya ya da alışılmadık bir şifreleme türü de başarısız olabilir. Parolayı doğrulamak için özgün dosyayı yeniden açın, sonra tekrar deneyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir PDF dosyasının kilidini kaldırmak yasal mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yalnızca sahip olduğunuz ya da açmak için açık izniniz olan dosyaların kilidini kaldırın; örneğin kendi banka ekstreniz ya da gönderenin kullanmanıza izin verdiği bir belge. Başkalarının dosyalarının korumasını izinleri olmadan kaldırmayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bunu telefonumda kullanabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, modern bir telefon tarayıcısında uygulama kurmadan çalışır. Uzun ya da büyük bir PDF için bilgisayar genellikle daha hızlı ve daha kolaydır, çünkü birçok sayfayı çizmek bellek ve pil kullanır."
           }
         }
       ]
@@ -104,8 +168,50 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-unlock"/></svg> PDF Kilidini Kaldır</h1><p>PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="pdf-unlock"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan kilitli bir PDF dosyası seçin.</li><li>Araç isterse şifreyi girin.</li><li>“Unlock PDF” düğmesine tıklayın.</li><li>Kilidi kaldırılmış PDF kopyasını indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet — kilit kaldırma, genel bir kütüphaneden (jsDelivr) yüklenen pdf-lib kütüphanesiyle tarayıcınızda yapılır. Dosyanız ve şifreniz hiçbir sunucuya gönderilmez.</p></details><details><summary>Hangi kilidi kaldırır?</summary><p>Sahip kilidini kaldırır — yazdırma, kopyalama ve düzenlemeyi engelleyen kısıtlamalar. Bilmediğiniz bir açma şifresini kıramaz.</p></details><details><summary>Bu yasal mı?</summary><p>Yalnızca kendi dosyalarınızda veya açma hakkınız olan dosyalarda kullanın — örneğin kopyalamayı engelleyen satın aldığınız bir dosya. İzin olmadan başkalarının dosyalarını açmayın.</p></details></div><div class="tool-guide"><h2>PDF Kilidini Kaldırma Tam Kılavuzu</h2><p>PDF şifreleri iki türlüdür: dosyayı açmayı engelleyen açma şifresi ve açmaya izin verip yazdırma, kopyalama ve düzenlemeyi engelleyen sahip şifresi. Bu araç ikincisini kaldırır — kendi dosyanızdan metin kopyalamanızı engelleyen kısıtlamayı. Tamamen tarayıcınızda yerel olarak çalışır, bu yüzden şifreniz veya dosyanız hiçbir yere gönderilmez. Basit kural: dosya sizinse veya satın aldıysanız kendi kopyanızdan kilidi kaldırmak hakkınızdır; dosya başkasınaysa önce izin isteyin.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html" data-search="PDF’den Word’e Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır. pdf to word"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF’den Word’e</h3><p>Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./word-to-pdf.html" data-search="Word’den PDF’e Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın. word to pdf"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word’den PDF’e</h3><p>Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın.</p></a><a class="tool-card" href="./pdf-merger.html" data-search="PDF Birleştir Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli. pdf merger"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştir</h3><p>Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Önce özgün dosyayı güvenli bir yerde saklayın ve çalışmayı onun bir kopyası üzerinde yapın; böylece bir şeyler ters giderse her zaman yeniden başlayabilirsiniz.</li><li>Yükleme alanına tıklayın ve telefonunuzdan ya da bilgisayarınızdan parolayla korunan PDF dosyasını seçin. Araç her seferinde yalnızca tek bir dosyayı işler.</li><li>Kutunun altında görünen dosya adının gerçekten açmak istediğiniz belge olduğunu dikkatle kontrol edin; yanlış dosyayı açmak zaman kaybettirir.</li><li>Bu PDF için zaten bildiğiniz parolayı yazın. Büyük harflere, boşluklara ve klavye diline dikkat edin, çünkü parolalarda büyük ve küçük harf ayrımı önemlidir.</li><li>“Unlock PDF” düğmesine tıklayın ve her sayfanın açılıp çizilmesini bekleyin. Uzun bir belge biraz zaman alabilir, bu yüzden sekmeyi açık bırakın.</li><li>Durum satırını izleyin. Hangi sayfanın çizildiğini size söyler ve yanlış parola gibi herhangi bir hatayı da orada gösterir.</li><li>Durum işin bittiğini söylediğinde, kilidi açılmış kopya otomatik olarak indirilir ve dosya adına “-unlocked” eki eklenir.</li><li>İndirilen kopyayı açın; sayfa sayısını, ilk ve son sayfayı ve küçük yazı ya da tablo içeren herhangi bir sayfayı kontrol edin.</li><li>Kilidi açılmış kopyayı özel bir yerde saklayın ya da adını açıkça yeniden adlandırın. Parola olmadan, dosyayı alan herkes onu açabilir.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>PDF kilidi kaldırma aracı gerçekten ücretsiz mi?</summary><p>Evet. Kilidi açmak ve indirmek ücretsizdir; kayıt gerekmez, filigran yoktur ve bu site sayfa sayısı sınırı koymaz. Çok büyük dosyalar yine de yavaş olabilir, çünkü işi kendi cihazınız yapar.</p></details><details><summary>PDF dosyam bir sunucuya yükleniyor mu?</summary><p>Hayır. Dosya tarayıcınızın içinde açılır ve yeniden oluşturulur; bu yüzden belge ve parolası bize gönderilmez. Sayfanın ihtiyaç duyduğu PDF kitaplıkları kod olarak yüklenir, ancak dosyanız cihazınızda kalır.</p></details><details><summary>Parolayı unuttum. Bu araç parolayı tahmin edebilir ya da kırabilir mi?</summary><p>Hayır. Bu araç yalnızca zaten bildiğiniz ve doğru yazabildiğiniz bir parolayı kaldırır. Tahmin etmez, milyonlarca birleşimi denemez ve unutulan parolaları geri getirmez; bu yüzden gönderenden ya da düzenleyenden parolayı veya yeni bir kopyayı isteyin.</p></details><details><summary>Hangi parolayı girmeliyim?</summary><p>Belgeyi okurken açan parolayı girin. Bazı PDF dosyalarında yazdırmayı ve kopyalamayı denetleyen bir sahip parolası da vardır, ancak bu araç normalde dosyayı açmak için yazdığınız parolayı ister.</p></details><details><summary>Metin yine de seçilebilir ve aranabilir olacak mı?</summary><p>Hayır. Her sayfa yeni PDF içinde bir resim olarak saklanır; bu yüzden metin seçimi, kopyalama ve arama kaybolur. Seçilebilir metne ihtiyacınız varsa özgün dosyayı saklayın ya da kilidi açılmış kopyayı daha sonra OCR işleminden geçirin.</p></details><details><summary>Bağlantılara, yer imlerine ve form alanlarına ne olur?</summary><p>Bunlar kilidi açılmış kopyaya taşınmaz, çünkü sayfalar özgün sayfaların resimlerine dönüşür. Bağlantılar tıklanamaz ve form alanları doldurulamaz; bu yüzden paylaşmadan önce sonucu kontrol edin.</p></details><details><summary>Kalite ya da dosya boyutu değişecek mi?</summary><p>Sayfalar normal boyutlarının bir buçuk katında çizilir ve JPEG resimleri olarak saklanır; bu, okuma ve normal yazdırma için yeterince nettir. Dosya özgününden daha büyük ya da daha küçük olabilir ve çok küçük yazılar biraz daha yumuşak görünebilir.</p></details><details><summary>Birkaç PDF dosyasının kilidini aynı anda kaldırabilir miyim?</summary><p>Hayır, araç her seferinde tek bir PDF ile çalışır. İlk indirmeyi bitirip kontrol edin, sonra sonraki dosyayı seçin ve aynı adımları o dosyanın kendi parolasıyla tekrarlayın.</p></details><details><summary>Kilidi kaldırmak özgün dosyamı değiştirir ya da siler mi?</summary><p>Hayır. Özgün dosya, parolası hâlâ üzerinde olarak tam olduğu yerde kalır. Araç ayrı bir indirilmiş kopya oluşturur; böylece korunan özgün dosyayı yedeğiniz olarak saklayabilirsiniz.</p></details><details><summary>Parolanın yanlış olduğunu neden söylüyor ya da neden hata gösteriyor?</summary><p>Olağan nedenler yazım hatası, büyük harfler, fazladan bir boşluk ya da yanlış klavye düzenidir. Bozuk bir dosya ya da alışılmadık bir şifreleme türü de başarısız olabilir. Parolayı doğrulamak için özgün dosyayı yeniden açın, sonra tekrar deneyin.</p></details><details><summary>Bir PDF dosyasının kilidini kaldırmak yasal mı?</summary><p>Yalnızca sahip olduğunuz ya da açmak için açık izniniz olan dosyaların kilidini kaldırın; örneğin kendi banka ekstreniz ya da gönderenin kullanmanıza izin verdiği bir belge. Başkalarının dosyalarının korumasını izinleri olmadan kaldırmayın.</p></details><details><summary>Bunu telefonumda kullanabilir miyim?</summary><p>Evet, modern bir telefon tarayıcısında uygulama kurmadan çalışır. Uzun ya da büyük bir PDF için bilgisayar genellikle daha hızlı ve daha kolaydır, çünkü birçok sayfayı çizmek bellek ve pil kullanır.</p></details></div><div class="tool-guide"><h2>PDF Kilidi Kaldırma — Tam Kılavuz</h2>
+<h3>PDF kilidi kaldırmak gerçekte ne yapar</h3>
+<p>Korunan bir PDF, her açılışında parola ister. E-postayla yolculuk eden bir banka ekstresi için bu akıllıcadır, ancak dosya sizinse, parola hiç değişmiyorsa ve onu yazdırmak, dosyalamak ya da bir forma eklemek için tekrar tekrar açıyorsanız günlük bir sıkıntıya dönüşür. Kilidi kaldırmak bu tek sorunu çözer: parolayı bildiğinizi bir kez kanıtlarsınız ve yeniden sormadan açılan bir kopya alırsınız.</p>
+<p>Bu araç dosyanızı yazdığınız parolayla açar, her sayfayı çizer ve o çizilmiş sayfalardan yepyeni bir PDF oluşturur. Yeni dosyada parola istemi yoktur. Bu bir kopyadır, özgün dosyada bir değişiklik değildir ve iki dosyanın kolayca ayırt edilebilmesi için adının sonunda “-unlocked” ekiyle indirilir.</p>
+<p>Kilidi açılmış kopyayı bir ofise ya da resmî bir kuruma göndermeden önce, onu alacak görevlinin yapacağı gibi sayfa sayfa açın. Sayfa sırasının değişmediğini, son sayfadaki mühür ya da imzanın açık olduğunu, özgün dosyada ters olan bir sayfanın kopyada ters kalmadığını ve tabloların sayfa kenarında kesilmediğini doğrulayın. Ofisler dosyaları büyük nedenlerden çok bu tür küçük nedenlerle reddeder ve yeniden göndermek günlere mal olur. Ofisin dosyanın kendisinin içinde bir formun doldurulmasına ihtiyacı varsa, form alanlarının kilidi açılmış kopyada yaşamadığını unutmayın ve bunun yerine yazdırılmış, imzalanmış ve taranmış bir formu kabul edip etmediklerini sorun. Göndermeden önce iki dakikalık bir kontrol, bir haftalık yazışmadan kurtarır.</p>
+<h3>İki tür PDF parolası</h3>
+<p>PDF dosyaları iki farklı parola taşıyabilir ve bunları karıştırmak, kilit kaldırma araçlarıyla yaşanan çoğu hayal kırıklığının nedenidir. Bazen kullanıcı parolası da denilen açma parolası, yazılana kadar dosyanın hiç okunmasını engeller. Sahip ya da izin parolası ise okumaya izin verir ancak yazdırma, metin kopyalama ya da sayfaları düzenleme gibi eylemleri sınırlar.</p>
+<p>Bu araç belgeyi açmak ve okumak için yazdığınız parolayı ister; bu yüzden açma parolasını bildiğiniz dosyalar için yapılmıştır. Bir dosya serbestçe açılıyor ancak yazdırılamıyorsa, bu bir izin kısıtlamasıdır ve farklı bir durumdur. O durumda dürüst ilk adım, sahibinin ayarlarının çevresinden dolaşmanın yolunu aramak yerine ondan yazdırılabilir bir kopya istemektir.</p>
+<h3>Kilidi kaldırmak ne zaman doğru seçimdir</h3>
+<p>Belge sizinse ve parola artık hiçbir şeyi korumuyorsa kilidi kaldırmak anlamlıdır. Olağan örnekler kendi maaş bordrolarınız, fatura ve vergi belgeleriniz ile banka ekstreleriniz, satın aldığınız bir e-kitap ya da kurs dosyası ve alıcı ofisin korunan bir dosyayı açamadığı başvurulara eklemeniz gereken evraktır. Kendi birkaç belgenizi tek bir arşivde birleştirmeden önce de yardımcı olur.</p>
+<p>Ölçüt basittir: bu dosyayı, kilidi açılmış kopyayı alacak kişiye gönül rahatlığıyla verir miydiniz? Evetse, kilidi kaldırmak herkesi bir parola isteminden kurtarır. Dosyanın yolculuk sırasında hâlâ korumaya ihtiyacı varsa, parolayı koruyun ve parolayı aynı e-postada değil, telefon görüşmesi gibi ayrı bir kanaldan gönderin.</p>
+<h3>İzin, sahiplik ve yasa</h3>
+<p>Bir parolayı bilmek, izne sahip olmakla aynı şey değildir. Bir parola size bir sözleşmeyi okumak gibi tek bir amaç için paylaşılmış olabilir; korumasını söküp başkasına aktarma hakkı vermez. Güvenli kural, yalnızca sahip olduğunuz, oluşturduğunuz ya da sahibinin açmanıza ve yeniden kullanmanıza açıkça izin verdiği dosyaların kilidini kaldırmaktır.</p>
+<p>Kurallar ülkeye ve belgenin türüne göre değişir ve bu sayfa hukuki danışmanlık değildir. Her yerde doğru olan şudur: başkasının gizli dosyasının, sınav kâğıdının ya da ücretli yayınının korumasını kaldırmak gerçek zarara ve gerçek sorunlara yol açabilir. Kuşkuda kaldığınızda sahibine sorun; kısa bir mesaj bir anlaşmazlıktan daha ucuzdur.</p>
+<h3>Kilidi açılmış kopyada ne değişir</h3>
+<p>En önemli değişikliği gözden kaçırmak kolaydır: kilidi açılmış kopyanın sayfaları resimlerdir. Özgün sayfalar gibi görünür, onlar gibi okunur ve yazdırılırlar, ancak sözcükler artık bir bilgisayarın seçebileceği, kopyalayabileceği ya da arayabileceği metin değildir. Araç, indirme bittiğinde size bunu söyler ve kilidi kaldırmanın basit, özel yolunun bedeli budur.</p>
+<p>Aynı nedenle tıklanabilir bağlantılar, yer imleri, doldurulabilir form alanları, yorumlar ve dijital imzalar kopyada yaşamaz. Bunlardan herhangi birine ihtiyacınız varsa özgün dosyayla çalışmayı sürdürün ya da yalnızca okumak ve yazdırmak için kilidi kaldırın. Kilidi açılmış kopyadan aranabilir metne ihtiyacınız varsa, bir OCR aracı sayfa resimlerini okuyup daha sonra bir metin katmanı ekleyebilir.</p>
+<h3>Kalite, sayfa boyutu ve dosya boyutu</h3>
+<p>Her sayfa, görüntülenen boyutunun bir buçuk katında çizilir ve JPEG resmi olarak saklanır. Olağan okuma, paylaşma ve ev ya da ofis yazdırması için bu rahatça nettir. Çok ince yazılar, teknik çizimlerdeki ince çizgiler ve küçük dipnotlar, çok yakınlaştırdığınızda hafif bir yumuşaklık fark edebileceğiniz yerlerdir.</p>
+<p>Dosya boyutu her iki yöne de gidebilir. Yalnızca metin içeren bir özgün dosya büyüyebilir, çünkü sayfaların resimleri metinden daha çok yer kaplar. Taranmış bir özgün dosya küçülebilir, çünkü sayfalar yeniden kodlanır. Değişikliklerin hiçbiri bir şeyin bozuk olduğu anlamına gelmez. Sonucu açarak yargılayın: yoğun bir sayfayı, tablo ya da mühür içeren bir sayfayı ve son sayfayı kopyaya güvenmeden önce kontrol edin.</p>
+<h3>Gizlilik: dosyanız tarayıcınızda kalır</h3>
+<p>Birçok çevrimiçi kilit kaldırma hizmeti, korumakta olduğunuz belgenin kendisini, parolasıyla birlikte bir yabancının sunucusuna yüklemenizi ister. Bu araç tersine yapılmıştır: açma, çizme ve yeniden oluşturma tarayıcı sekmenizde yerel olarak gerçekleşir ve ne dosya ne de parola bize gönderilir. Bu yüzden büyük bir dosyanın hızı internet bağlantınıza değil, cihazınıza bağlıdır.</p>
+<p>Yerel işleme, dikkatsizlik için bir izin değildir. Mümkün olduğunda kendi cihazınızı kullanın, duyarlı belgeleri paylaşılan ya da genel bir bilgisayarda açmaktan kaçının ve indirilen kopyada hiç parola olmadığını unutmayın. Belge duyarlıysa, kilidi açılmış kopyayı şifreli bir klasörde saklayın ya da ihtiyacınız olanı yazdırdıktan veya gönderdikten sonra silin.</p>
+<h3>Dikkatli, adım adım bir çalışma akışı</h3>
+<p>Parolayı özgün dosyanın kendisinde doğrulayarak başlayın; orada açılıyorsa, aynı yazım burada da çalışmalıdır. Sonra dosyayı seçin, parolayı yavaşça yazın ve sekmeyi kapatmadan ya da uzun bir belgede telefon ekranının kilitlenmesine izin vermeden çizimin bitmesini bekleyin. Durum satırı sayfaları sayar, böylece ilerlemeyi görebilirsiniz.</p>
+<p>İndirme geldiğinde, başka bir şey yapmadan önce onu açın. Sayfaları özgün dosyayla karşılaştırarak sayın, ilk, orta ve son sayfalara göz atın ve en küçük yazıya yakınlaşın. Ancak o zaman yeniden adlandırın, dosyalayın ya da gönderin. Korunan özgün dosyayı dokunulmadan saklamak, kötü bir sonucun size yalnızca ikinci bir denemeye mal olması demektir.</p>
+<h3>Kilidi kaldırmak başarısız olduğunda: sorun giderme listesi</h3>
+<p>Yanlış parola hatası genellikle bir yazım sorunudur. Parolalar büyük ve küçük harfleri ayırt eder, bir mesajdan kopyalanan sondaki boşluk onları bozar ve başka bir dile ayarlı klavye, tuşların üzerinde basılı olanlardan farklı karakterler üretebilir. Görmeniz gerekiyorsa parolayı önce düz bir nota yazın, sonra sondaki boşluk olmadan dikkatle yapıştırın.</p>
+<p>Diğer başarısızlıkların başka nedenleri vardır. Bozuk, yalnızca kısmen indirilmiş ya da alışılmadık veya çok yeni bir şifreleme yöntemiyle korunan bir dosya hiçbir yerde açılmayı reddedebilir; önce normal bir PDF okuyucusunda deneyin. Son derece uzun belgeler çizim sırasında bir telefonun belleğini tüketebilir; bu yüzden bir bilgisayar deneyin, diğer sekmeleri kapatın ve her seferinde tek dosyayla çalışın.</p>
+<h3>Parolayı gerçekten unuttuysanız</h3>
+<p>Hiçbir dürüst tarayıcı aracı unutulmuş bir PDF parolasını geri getiremez ve anında kırma sözü veren her site, muhtemelen veremeyeceği bir sonuç için duyarlı bir dosyayı yüklemenizi istiyor demektir. Modern PDF şifrelemesi, tahmin etmenin uygulanamaz olacağı biçimde tasarlanmıştır. Gerçekçi yollar insanî yollardır: parola yöneticinizi kontrol edin, parolayı gönderen mesajı e-postanızda arayın ya da bankadan, işverenden veya gönderenden belgeyi yeniden düzenlemesini isteyin.</p>
+<p>Birçok ekstre parolası, düzenleyenin açıkladığı bir kalıbı izler; örneğin bir doğum tarihi ya da hesap numarasının bir bölümü ve düzenleyenin yardım sayfası bunu söyleyecektir. Kendi bilgilerinizden kalıpları tahmin etmek sizin işinizdir; dosyayı bir kırma hizmetine vermek değildir. Geri döndüğünüzde, sorun tekrarlanmasın diye parolayı bir parola yöneticisinde saklayın.</p>
+<h3>Kilidi kaldırdıktan sonra: adlandırma, saklama ve paylaşma</h3>
+<p>Kopyaya ne olduğunu söyleyen bir ad verin; örneğin “-unlocked” sonunu koruyun ya da ay ve yılı ekleyin. “ekstre-son-2” adlı dosyalarla dolu bir klasör kimseye yardım etmez ve masum adlı kilidi açılmış bir dosya yanlışlıkla yanlış e-postaya eklenebilir. Açık adlar küçük, gerçek bir güvenlik alışkanlığıdır.</p>
+<p>Paylaşmadan önce düşünün. Kilidi açılmış kopya, onu alan herkes tarafından sonsuza dek iletilebilir, kopyalanabilir ve yazdırılabilir. Yalnızca ihtiyacı olan kişilere gönderin, yapabildiğinizde ek yerine süresi dolan bir bağlantıyı yeğleyin ve kilidi açılmış bir kimlik belgesini doğrulamadığınız bir adrese asla göndermeyin. Gereksinim geçtiğinde, yedek kopyaları silmek iyi bir ev düzenidir.</p>
+<p>Önemli belgelerinizin küçük bir kaydını tutun: belgenin adı, tarihi, nereden geldiği ve parolasının nerede saklandığı. Her belge için bir defterde ya da not dosyasında tek satır yeterlidir. Bu kayıt, kilidi kaldırmayı yinelenen can sıkıcı bir olaydan bir kez yapılan bir işe dönüştüren şeydir, çünkü üç yıl önceki bir ekstrenin parolasını eski mesajlarda aramayacaksınız. Kayıt başkalarının ulaşabildiği bir yerdeyse parolaların kendisini kayda yazmayın; yalnızca nerede olduklarını yazın, örneğin parola yöneticisinin ya da kilitli klasörün adını. Alışkanlık basittir, ancak gerçekten sahip olduğunuz kâğıtlarla yalnızca kâğıt üzerinde sahip olduğunuz kâğıtlar arasındaki farktır.</p>
+<h3>Önce düşünmeye değer seçenekler</h3>
+<p>Bazen en iyi yanıt hiç kilidi kaldırmamaktır. Dosyayı yılda iki kez açıyorsanız, parolayı sizin için dolduran bir parola yöneticisi korumayı korur ve sıkıntıyı kaldırır. Bir ofisin belgeye ihtiyacı varsa, ayrı olarak verilen parolayla korunan dosyayı kabul edip etmediklerini sorun; birçoğu kabul eder ve bu, belgeyi yolculuk sırasında güvende tutar.</p>
+<p>Düzenleyen, ekstrelerinizi parolayla korumayı durdurma ayarı sunuyorsa dikkatle tartın: kullanışlıdır, ancak gelecekteki her ekstre o zaman korumasız yolculuk eder. Ve gerçekten ihtiyacınız olan düzenlenebilir metinse, kilidi kaldırmak yalnızca ilk adımdır, çünkü resim sayfalarının PDF’den Word’e dönüştürme size temiz, düzenlenebilir paragraflar vermeden önce OCR işlemine ihtiyacı olacaktır. Doğru son hedefi önce seçmek, işi iki kez yapmaktan kurtarır.</p>
+<h3>Yazdırma, birleştirme ve arşivleme için kilidi kaldırmak</h3>
+<p>Bir PDF dosyasının kilidini kaldırmanın en yaygın nedenleri gizemli değildir: kilitliyken yazıcının uğraşmayı reddettiği bir belgeyi yazdırmanız, birkaç aylık ekstreyi tek bir yıllık dosyada birleştirmeniz ya da kâğıtları, yıllar sonra açan kişinin unutulmuş bir parolanın peşine düşmeden okuyabileceği biçimde arşivlemeniz gerekir. Üç durumda da önce kilidi kaldırma, sonra gerçek iş gelir. Her dosyanın kilidini ayrı ayrı kaldırın, her kopyayı kontrol edin, sonra kilidi açılmış kopyalardan birleştirin ya da yazdırın. Önce birleştirmeyi, sonra kilidi kaldırmayı denemek genellikle birleştirme aracının kilitli dosyaları baştan reddetmesi ya da işin ortasında parolalarını tek tek istemesi demektir.</p>
+<p>Özellikle arşivleme için, gelecekteki bir okuyucunun ne devralacağını düşünün. Kilidi açılmış kopya her yerde okunur ve temiz yazdırılır, ancak sayfaları resimlerdir; bu yüzden o okuyucu bir hesap numarasını arayamaz ya da bir adresi kopyalayamaz. Arşiv gerçekten önemliyse ikisini birlikte saklayın: metni ve bağlantıları için korunan özgün dosyayı ve hızlı okuma için kilidi açılmış kopyayı, parolanın nerede saklandığını söyleyen kısa bir notla birlikte. Dosyaları yılı ve ayı taşıyan adlarla adlandırın; böylece arşiv, her dosya açılmadan sırasıyla okunur. O birkaç dakikalık düzen, bir arşiv ile tahminlerle dolu bir klasör arasındaki farktır ve kilidi açılmış kopyayı güvenli yapan da budur: onu bulan kişi, yanlış yere göndermek yerine ne olduğunu ve neden var olduğunu bilir.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html" data-search="PDF’den Word’e Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır. pdf to word"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF’den Word’e</h3><p>Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./word-to-pdf.html" data-search="Word’den PDF’e Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın. word to pdf"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word’den PDF’e</h3><p>Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın.</p></a><a class="tool-card" href="./pdf-merger.html" data-search="PDF Birleştir Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli. pdf merger"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştir</h3><p>Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

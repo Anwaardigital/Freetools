@@ -55,38 +55,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — çıkarma, genel bir kütüphaneden (jsDelivr) yüklenen pdf.js kütüphanesiyle tarayıcınızda yapılır. PDF dosyanız hiçbir sunucuya gönderilmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Düzeni ve görselleri korur mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — bu araç yalnızca metni çıkarır. Görseller, tablolar ve karmaşık düzen kopyalanmaz; temiz, düzenlenebilir metin alırsınız."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Taranmış PDF ile çalışır mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Taranmış PDF, metin yerine sayfa görselleri içerir. Bu sayfalar için OCR (görselden metne) aracını kullanın."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "PDF'den Word'e dönüştürücü ücretsiz mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet. Dönüştürmek tamamen ücretsizdir; kayıt yok, sayfa sınırı yok ve filigran yok. Gereken sayıda belgeyi, gerektiğinde dönüştürebilirsiniz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "PDF'im bir sunucuya yükleniyor mu?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Dosyanız cihazınızı asla terk etmez. Okuma ve oluşturma kitaplıkları aracı ilk kullandığınızda bir CDN'den bir kez indirilir ve dönüştürmenin kendisi tarayıcınızda yerel olarak gerçekleşir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Düzen tam olarak aynı kalacak mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır — yalnızca metin taşınır. Düzen, görüntüler, tablolar, renkler ve yazı tipleri korunmaz. Sonuç görsel kopya değil temiz, düzenlenebilir bir belgedir; bu düzenleme için sayfanın donmuş görüntüsünden çok daha uygundur."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "PDF'im taranmış bir fotoğraf — sonuç neden boş?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Taranmış PDF'ler metin değil sayfa görüntüleri içerir, bu yüzden çıkarılacak bir şey yoktur. Kelimeleri tanımak için önce o sayfalarda Görüntüden Metne (OCR) aracımızı kullanın, sonra tanınan metni Word'e yapıştırın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Hangi PDF'ler en iyi dönüştürülür?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Metinden oluşturulan PDF'ler — raporlar, makaleler, formlar, e-kitaplar ve Word veya tarayıcıdan dışa aktarılan belgeler. Özgün metin katmanı ne kadar temizse geri aldığınız Word belgesi o kadar temiz olur."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Tablolara ve sütunlara ne olur?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Tablo yapısı ve çok sütunlu düzen korunmaz; kelimeler okuma sırasında metin satırları olarak gelir. Basit tablolar için Word'de satırları yeniden seçip metni tabloya dönüştürebilirsiniz; karmaşık finans tabloları elle yeniden oluşturma gerektirir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Urduca, Arapça veya Hintçe PDF'lerle çalışıyor mu?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Bu yazıların metni PDF gerçek metin katmanı içerdiğinde çıkarılır, ancak sağdan sola sıra ve birleşik harf biçimleri karışık çıkabilir, çünkü PDF mantıksal metin yerine konumlanmış glifler saklar. Dönüştürmeden sonra bu belgeleri her zaman dikkatle gözden geçirin."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Şifre korumalı PDF dönüştürebilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Doğrudan değil. Şifreyi biliyorsanız önce PDF Kilidi Açma aracımızla kaldırın, sonra kilidi açılmış dosyayı burada dönüştürün. Bu dönüştürücü şifreli PDF'leri kendi başına açamaz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Kaç sayfa dönüştürebilirim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Belirli sayfa sınırı yoktur. Çok uzun belgeler yalnızca daha uzun sürer ve daha çok tarayıcı belleği kullanır; dev dosya takılırsa parçalara bölüp her parçayı ayrı dönüştürün."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Sonucu Microsoft Word olmadan açabilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet. .docx biçimi LibreOffice Writer (ücretsiz), Google Dokümanlar, Apple Pages ve mobil ofis uygulamalarının çoğunda, Microsoft Word'ün kendisinin yanında açılır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bazı metinler neden bozuk veya yanlış sırada?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Bazı PDF'ler metni konumlanmış parçalar, uygun kodlamasız süs yazı tipleri veya aşağı yerine enine okunan sütunlar olarak saklar. Dönüştürücü parçaları konuma göre satırlarda gruplar; bu belgelerin çoğunda çalışır ancak bozuk metin katmanını düzeltemez."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Dönüştürmek özgün PDF'imi değiştirir mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Cihazınızdaki özgün dosya yalnızca okunur, asla değiştirilmez. Yanında yeni bir .docx dosyası alırsınız; böylece karşılaştırabilir, yeniden deneyebilir veya iki sürümü de güvenle tutabilirsiniz."
+                      }
+              }
       ]
     }
   ]
@@ -104,8 +168,56 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-to-word"/></svg> PDF’den Word’e</h1><p>Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="pdf-to-word"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan bir PDF dosyası seçin.</li><li>Metni çıkarmak için “Convert to Word” düğmesine tıklayın.</li><li>Çıkarılan metni önizleyin.</li><li>DOCX belgesini indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet — çıkarma, genel bir kütüphaneden (jsDelivr) yüklenen pdf.js kütüphanesiyle tarayıcınızda yapılır. PDF dosyanız hiçbir sunucuya gönderilmez.</p></details><details><summary>Düzeni ve görselleri korur mu?</summary><p>Hayır — bu araç yalnızca metni çıkarır. Görseller, tablolar ve karmaşık düzen kopyalanmaz; temiz, düzenlenebilir metin alırsınız.</p></details><details><summary>Taranmış PDF ile çalışır mı?</summary><p>Hayır. Taranmış PDF, metin yerine sayfa görselleri içerir. Bu sayfalar için OCR (görselden metne) aracını kullanın.</p></details></div><div class="tool-guide"><h2>PDF’den Word’e Tam Kılavuzu</h2><p>PDF’ler okumak için harikadır ama düzenlemek için kötüdür — bir paragrafı silemez veya yazım hatasını düzeltemezsiniz. Bu araç PDF’den metni çıkarır ve size düzenlenebilir bir Word belgesi verir. Önemli olan ne yaptığı konusunda dürüst olmaktır: metni çıkarır, tasarımı değil. Görseller, tablolar ve sütunlar gelmez ve Word metni kendisi yeniden akıtır. Düz metin için — mektuplar, sözleşmeler, denemeler — bu size saniyeler içinde çalışabileceğiniz bir dosya verir, belgenizi hiçbir sunucuya yüklemeden.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-to-pdf.html" data-search="Word’den PDF’e Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın. word to pdf"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word’den PDF’e</h3><p>Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın.</p></a><a class="tool-card" href="./pdf-unlock.html" data-search="PDF Kilidini Kaldır PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır. pdf unlock"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Kilidini Kaldır</h3><p>PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./image-to-text.html" data-search="Görselden Metne (OCR) Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır. image to text"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Görselden Metne (OCR)</h3><p>Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Yukarıdaki kutuya tıklayın ve cihazınızdan PDF dosyasını seçin. Yalnızca .pdf dosyaları kabul edilir.</li><li>Dönüştürmeden önce doğru belgeyi seçtiğinizi bilmek için kutunun altında gösterilen dosya adını denetleyin.</li><li>“Word'e (.docx) Dönüştür” düğmesine basın. İlk kullanım okuma ve oluşturma kitaplıklarını bir kez indirir; sonraki dönüştürmeler daha hızlı başlar.</li><li>Her sayfa okunurken durum satırını izleyin — uzun belgelerde ilerlemeyi izleyebilmeniz için “Sayfa X / Y okunuyor” bildirir.</li><li>“Word dosyası oluşturuluyor…” iletisini ve ardından indirmeyi bekleyin. Word dosyası PDF'inizin adını korur, uzantısı .docx olur.</li><li>Metnin tam geldiğini doğrulamak için .docx dosyasını Microsoft Word, LibreOffice, Google Dokümanlar veya uyumlu herhangi bir düzenleyicide açın.</li><li>Başlıkları, aralıkları ve garip birleşen veya bölünen satırları düzeltin, sonra temiz son belge için kendi stillerinizi uygulayın.</li><li>Sonuç boşsa PDF'iniz muhtemelen taranmış bir fotoğraftır — o sayfaları bunun yerine Görüntüden Metne (OCR) aracımızdan geçirin.</li><li>Düzenlenen belgeyi yeni adla kaydedin ve önemli bir şeyin kaçmadığından emin olana kadar özgün PDF'i tutun.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>PDF'den Word'e dönüştürücü ücretsiz mi?</summary><p>Evet. Dönüştürmek tamamen ücretsizdir; kayıt yok, sayfa sınırı yok ve filigran yok. Gereken sayıda belgeyi, gerektiğinde dönüştürebilirsiniz.</p></details><details><summary>PDF'im bir sunucuya yükleniyor mu?</summary><p>Hayır. Dosyanız cihazınızı asla terk etmez. Okuma ve oluşturma kitaplıkları aracı ilk kullandığınızda bir CDN'den bir kez indirilir ve dönüştürmenin kendisi tarayıcınızda yerel olarak gerçekleşir.</p></details><details><summary>Düzen tam olarak aynı kalacak mı?</summary><p>Hayır — yalnızca metin taşınır. Düzen, görüntüler, tablolar, renkler ve yazı tipleri korunmaz. Sonuç görsel kopya değil temiz, düzenlenebilir bir belgedir; bu düzenleme için sayfanın donmuş görüntüsünden çok daha uygundur.</p></details><details><summary>PDF'im taranmış bir fotoğraf — sonuç neden boş?</summary><p>Taranmış PDF'ler metin değil sayfa görüntüleri içerir, bu yüzden çıkarılacak bir şey yoktur. Kelimeleri tanımak için önce o sayfalarda Görüntüden Metne (OCR) aracımızı kullanın, sonra tanınan metni Word'e yapıştırın.</p></details><details><summary>Hangi PDF'ler en iyi dönüştürülür?</summary><p>Metinden oluşturulan PDF'ler — raporlar, makaleler, formlar, e-kitaplar ve Word veya tarayıcıdan dışa aktarılan belgeler. Özgün metin katmanı ne kadar temizse geri aldığınız Word belgesi o kadar temiz olur.</p></details><details><summary>Tablolara ve sütunlara ne olur?</summary><p>Tablo yapısı ve çok sütunlu düzen korunmaz; kelimeler okuma sırasında metin satırları olarak gelir. Basit tablolar için Word'de satırları yeniden seçip metni tabloya dönüştürebilirsiniz; karmaşık finans tabloları elle yeniden oluşturma gerektirir.</p></details><details><summary>Urduca, Arapça veya Hintçe PDF'lerle çalışıyor mu?</summary><p>Bu yazıların metni PDF gerçek metin katmanı içerdiğinde çıkarılır, ancak sağdan sola sıra ve birleşik harf biçimleri karışık çıkabilir, çünkü PDF mantıksal metin yerine konumlanmış glifler saklar. Dönüştürmeden sonra bu belgeleri her zaman dikkatle gözden geçirin.</p></details><details><summary>Şifre korumalı PDF dönüştürebilir miyim?</summary><p>Doğrudan değil. Şifreyi biliyorsanız önce PDF Kilidi Açma aracımızla kaldırın, sonra kilidi açılmış dosyayı burada dönüştürün. Bu dönüştürücü şifreli PDF'leri kendi başına açamaz.</p></details><details><summary>Kaç sayfa dönüştürebilirim?</summary><p>Belirli sayfa sınırı yoktur. Çok uzun belgeler yalnızca daha uzun sürer ve daha çok tarayıcı belleği kullanır; dev dosya takılırsa parçalara bölüp her parçayı ayrı dönüştürün.</p></details><details><summary>Sonucu Microsoft Word olmadan açabilir miyim?</summary><p>Evet. .docx biçimi LibreOffice Writer (ücretsiz), Google Dokümanlar, Apple Pages ve mobil ofis uygulamalarının çoğunda, Microsoft Word'ün kendisinin yanında açılır.</p></details><details><summary>Bazı metinler neden bozuk veya yanlış sırada?</summary><p>Bazı PDF'ler metni konumlanmış parçalar, uygun kodlamasız süs yazı tipleri veya aşağı yerine enine okunan sütunlar olarak saklar. Dönüştürücü parçaları konuma göre satırlarda gruplar; bu belgelerin çoğunda çalışır ancak bozuk metin katmanını düzeltemez.</p></details><details><summary>Dönüştürmek özgün PDF'imi değiştirir mi?</summary><p>Hayır. Cihazınızdaki özgün dosya yalnızca okunur, asla değiştirilmez. Yanında yeni bir .docx dosyası alırsınız; böylece karşılaştırabilir, yeniden deneyebilir veya iki sürümü de güvenle tutabilirsiniz.</p></details></div><div class="tool-guide"><h2>PDF’den Word’e Tam Kılavuzu</h2>
+<h3>PDF'yi Word'e neden dönüştürmeli</h3>
+<p>PDF her yerde aynı görünmek için tasarlanmıştır — her ekranda ve yazıcıda aynı yazı tipleri, aynı düzen, aynı sayfa sonları. Bu kararlılık tam da düzenlemeyi zorlaştıran şeydir. Raporu güncellemek, paragrafları yeniden kullanmak, formu düzeltmek, belgeyi çevirmek veya makaleden alıntı yapmak gerektiğinde kelimelerin düzenlenebilir biçimde geri gelmesi gerekir.</p>
+<p>PDF'yi Word'e dönüştürmek her sayfadan metni çıkarıp gerçek bir .docx belgesi olarak yeniden oluşturur. Sonra kendiniz yazdığınız belge gibi düzenleyebilir, arayabilir, yeniden biçimlendirebilir, çevirebilir ve yazdırabilirsiniz. Takas kasıtlıdır: tam düzenlenebilirlik kazanır, donmuş görsel düzeni bırakırsınız.</p>
+<p>Öğrenciler, öğretmenler, ofis çalışanları ve yazarlar bu gereksinimle her hafta karşılaşır: açıklama yazılacak ders notu, yeniden kullanılacak sözleşme maddesi, özetlenecek bölüm, güncellenmesi gereken PDF olarak alınmış özgeçmiş. Yeniden yazmak bir saat harcar ve hata getirir; dönüştürmek metni saniyeler içinde geri getirir ve zamanınızı yazıya dökme yerine asıl düzenlemeye harcamanızı sağlar.</p>
+<h3>Bu dönüştürücü nasıl çalışır</h3>
+<p>Araç Mozilla'nın pdf.js kitaplığını — Firefox'un PDF görüntülemek için kullandığı motorun aynısını — her sayfanın metin katmanını okumak için kullanır. Metin parçaları dikey konumlarına göre satırlarda gruplanır, satırlar yukarıdan aşağı sıralanır ve sayfalar arasına sayfa sonu eklenir. Sonra docx kitaplığı o satırlardan gerçek Word belgesi oluşturur, tamamen tarayıcınızda.</p>
+<p>Her şey yerel çalıştığı için belgeniz asla yüklenmez. İki kitaplık ilk kullanımda içerik dağıtım ağından bir kez iner ve sonrasında önbellekte kalır. Dönüştürme hızı sayfa sayısına ve cihazınıza bağlıdır; olağan belgeler saniyeler içinde biter ve durum satırı her sayfayı okunurken gösterir.</p>
+<p>Sonucun kalitesinin dönüştürücüden çok dosyanızdaki metin katmanına bağlı olduğunu unutmayın. Word veya modern tarayıcının dışa aktardığı PDF temiz, düzenli metin taşır ve düzenli belge verir; tarayıcıdan veya kötü yazılımdan gelen eski dosya dağınık parçalar taşıyabilir. Sonuç garip görünürse PDF okuyucunun kendisinden paragraf kopyalamayı deneyin: kopyalama orada da bozuksa sorun dönüştürmede değil özgün dosyadadır ve o zaman OCR yolu daha uygundur.</p>
+<h3>Ne korunur — ne korunmaz</h3>
+<p>Korunan: kelimelerin kendileri, okuma sırasında, sayfa sayfa, seçilebilir düzenlenebilir metin olarak. Buna başlıklar, paragraflar, listeler ve açıklamalar metin satırları olarak dahildir. Düzenleme amaçlarının çoğu — yeniden yazma, alıntı, çeviri, yeniden biçimlendirme — için gereken tam budur, tek sayfayı elle yeniden yazmadan.</p>
+<p>Korunmayan: görüntüler, yapı olarak tablolar, sütunlar, renkler, yazı tipleri, yinelenen öğeler olarak üstbilgiler ve altbilgiler ve tam aralıklar. Sonuç kasıtlı olarak sadedir. Bunu basılı sayfadan el yazmasını geri almak sayın: içerik döner, sunum Word stilleriyle yeniden oluşturmanız için sizin olur; bu genellikle özgünden daha temiz belge üretir.</p>
+<h3>Taranmış PDF'ler ve OCR yolu</h3>
+<p>Taranmış PDF, PDF kapsayıcısına sarılmış sayfa fotoğrafıdır. Gözlerinize metin gibi görünebilir, ancak içinde yalnızca pikseller vardır — herhangi bir dönüştürücünün çıkaracağı metin katmanı yoktur. Taranmış belgelerin burada boş veya neredeyse boş Word dosyası üretmesinin sebebi budur ve bu dosyanızda veya araçta arıza değildir.</p>
+<p>Doğru yol optik karakter tanımadır: Görüntüden Metne (OCR) aracımız her sayfanın görüntüsünü okuyup kelimeleri İngilizce ve Urduca tanır. Tanınan metin benzer görünen harfler için hızlı gözden geçirme gerektirir, sonrasında Word'e temiz yapışır. Basit deneme hangi tür PDF'iniz olduğunu söyler: PDF okuyucunuzda cümleyi seçip kopyalayabiliyorsanız metin katmanı vardır ve burada dönüştürülür.</p>
+<h3>Tablolar, sütunlar ve formlar</h3>
+<p>Tablolar geri alınması en zor yapıdır, çünkü PDF her kelimenin nerede durduğunu kaydeder, kelimelerin satırlara ve sütunlara ait olduğunu değil. Bu dönüştürücü tablo içeriğini metin satırları olarak verir. Word'de o satırları seçip Metni Tabloya Dönüştür kullanmak basit tabloları genellikle saniyeler içinde yeniden oluşturur; geniş finans tabloları genellikle elle düzenleme gerektirir.</p>
+<p>Gazeteler ve akademik makaleler gibi çok sütunlu sayfalar, PDF satırları sayfa enine sakladıysa iç içe geçebilir. Okuma sırası dikey konuma göre yeniden oluşturulur; bu tek sütunlu belgelere en iyi uyar. Formlar basılı etiketleri ve doldurulmuş metin olarak dönüştürülür, doldurulabilir alan olarak değil — yeniden çalışan form gerekirse onay kutularını ve satırları kendiniz yeniden oluşturmayı bekleyin.</p>
+<p>Tabloları yeniden oluştururken önce özgün sayfaya bakıp sütun sayısını sayın, sonra Word'de metni o sütun sayısıyla tabloya dönüştürün. Hücreler kaymışsa genellikle bir hücrede fazladan satır sonu vardır; onu silmek bütün tabloyu yerine oturtur. Toplam satırlarını her zaman özgünle karşılaştırın, çünkü tablolardaki tek basamak hatası rapordaki en pahalı hata olabilir. Karmaşık tablolarda acele etmek yerine bölümü elle yazmak çoğu zaman daha güvenlidir.</p>
+<h3>Urduca, Arapça, Hintçe ve sağdan sola metin</h3>
+<p>Harfleri birleştiren veya sağdan sola okunan yazılar — Urduca, Arapça, Farsça — derin bir PDF özelliğini açığa çıkarır: dosya konumlanmış glif biçimleri saklar, bazen mantıksal yerine görsel sırada. Bu yüzden çıkarım, PDF kusursuz görünse bile ters kelimeler, ayrılmış harfler veya yanlış sıralı satırlar verebilir.</p>
+<p>Hintçe ve öteki Hint yazıları birleşik karakterleri benzer biçimde bölebilir. Bunların hiçbiri belgenin kaybolduğu anlamına gelmez: çıkarabildiğinizi çıkarın, özgün sayfayla karşılaştırıp gözden geçirin ve gerektiğinde sırayı düzeltin. Kısa bölümler için görünen PDF'den yeniden yazmak bazen daha hızlıdır. Her dönüştürmeden sonra adları, sayıları ve dinî metni özellikle dikkatle denetleyin.</p>
+<h3>Şifre korumalı ve kısıtlı PDF'ler</h3>
+<p>PDF açmak için şifre isterse bu dönüştürücü onu okuyamaz. Şifreyi bildiğinizde — kendi belgeleriniz, ekstreleriniz ve sertifikalarınız — önce PDF Kilidi Açma aracımızla korumayı kaldırın, sonra kilidi açılmış kopyayı burada dönüştürün. İki adım da yerel çalışır, bu yüzden belge yine cihazınızı terk etmez.</p>
+<p>Bazı PDF'ler özgürce açılır ancak kopyalama veya yazdırmada kısıtlamalar taşır. Gerçek metin katmanı genellikle yine çıkarılır, çünkü sayfayı okumak izinlidir. Her durumda belge sahibinin haklarına saygı gösterin: sahip olduğunuz, meşru aldığınız veya yeniden kullanmanıza izin verilen malzemeyi dönüştürün ve başkalarının telifli çalışmasını kendinizinki gibi dağıtmayın.</p>
+<h3>Hassas belgeler için gizlilik</h3>
+<p>PDF'ler insanların işlediği en hassas dosyalar arasındadır: sözleşmeler, banka ekstreleri, tıbbi raporlar, sınav kâğıtları, kimlik belgeleri ve yayımlanmamış el yazmaları. Yükleme tabanlı dönüştürücüler bunları yabancının sunucusuna göndermenizi ister; orada saklama sözlerini doğrulamak zordur. Bu araç belgeyi bunun yerine tarayıcınızın içinde okuyup yeniden oluşturur.</p>
+<p>Tek ağ etkinliği pdf.js ve docx kitaplıklarını bir kez indirmektir. Dosyanız iletilmez, saklanmaz veya günlüğe yazılmaz. Bu, yerel dönüştürmeyi gizli her şey için sorumlu seçim yapar ve büyük PDF yüklemenin acı vereceği yavaş veya pahalı bağlantılarda da çalışır.</p>
+<p>Hassas belgelerde bir önlem daha alın: dönüştürdüğünüz dosyayı paylaşımlı bilgisayarda bırakmayın ve indirme klasörünüzü düzenli temizleyin. Yerel dönüştürme sunucu riskini kaldırır, ancak cihazın kendisindeki kopyalar sizin sorumluluğunuzdadır. Belgeyi işiniz bitince şifreli klasöre taşımak veya silmek, gizliliğin son halkasını da kapatır.</p>
+<h3>Sonucu temiz belgeye düzenlemek</h3>
+<p>Dönüştürülen dosyayı ilk taslak sayın. Başlıklara Word'ün başlık stillerini uygulayın, paragrafların akmasına izin verin, olağan satırlar olarak gelen başıboş sayfa numaralarını ve yinelenen üstbilgileri silin ve PDF'de satırlar arasında tireyle bölünen kelimeleri yeniden birleştirin. On dakikalık biçimlendirme genellikle özgün dışa aktarımdan daha temiz belge üretir.</p>
+<p>Sistematik düzeltmeler için Bul ve Değiştir kullanın — çift aralıklar, bozuk birleşik harfler, yinelenen altbilgi metni. Rakamları ve tarihleri özgünle denetleyin, çünkü tek yanlış okunan basamak sözleşmelerde ve hesaplarda önemlidir. Düzenlenen sürümünüzü yeni adla kaydedin ki ham dönüştürme karşılaştırma için kullanılabilir kalsın.</p>
+<p>Biçimlendirmeden sonra belgeyi bir kez baştan sona dikkatle okuyun; göz, hızlı denetimin kaçırdığı kırık satırları ve yapışmış kelimeleri yakalar. Başlıkları ve sayıları varsa özgünün içindekiler listesiyle karşılaştırın ve hiçbir bölümün sayfalar arasında kaybolmadığından emin olun. Bu kısa gözden geçirme, iyi bir otomatik dönüştürmeyi yöneticinize, öğretmeninize veya müşterinize kaygısız gönderebileceğiniz belgeye dönüştürür.</p>
+<h3>Yaygın sorunlar ve düzeltmeleri</h3>
+<p>Boş sonuç: neredeyse her zaman taranmış PDF — OCR kullanın. Bozuk simgeler: PDF uygun metin kodlamasız süs yazı tipi kullandı; doğrulamak için PDF okuyucudan metin kopyalamayı deneyin ve o sayfalar için OCR düşünün. Yanlış sıralı satırlar: çok sütunlu düzen — elle yeniden düzenleyin veya kırpılmış kopyadan sütun sütun çıkarın.</p>
+<p>Çok büyük dosyalar tarayıcı belleğinde takılabilir; PDF'i parçalara bölüp her birini dönüştürün. İndirme görünmezse tarayıcının indirme çubuğunu ve açılır pencere ayarlarını denetleyin. Uzun belgelerde “Bitti” görünene kadar sekmeyi açık tutmak önemlidir, çünkü kapatmak dönüştürmeyi sayfa ortasında durdurur.</p>
+<h3>Öteki yollarla karşılaştırıldığında PDF'den Word'e</h3>
+<p>PDF okuyucudan kopyalayıp yapıştırmak paragraf için çalışır ancak bütün belgede satır sonlarını bozar ve sayfa yapısını kaybeder. Ekran görüntüleri ve OCR taranmış sayfalara uyar ancak temiz metin PDF'lerinde tanıma hataları getirir. Profesyonel masaüstü dönüştürücüler düzeni daha iyi korur, bedelle, ve taramalarla yine uğraşır.</p>
+<p>Bu araç pratik ortada durur: ücretsiz, özel, anında ve görünüm yerine metin taşımada dürüst. Amaç kelimeleri düzenlemek olduğunda — ezici yaygın gereksinim — doğru takas budur. Tam görsel sadakat önemli olduğunda PDF'i sunum kopyası tutun ve Word sürümünü çalışma kopyası düzenleyin.</p>
+<p>Karar verirken belgenin geleceğini düşünün. Yalnızca bir kez okunacaksa PDF olarak kalsın; üzerinde çalışılacak, güncellenecek veya çevrilecekse Word sürümü şarttır. İki sürümü birlikte tutmak çoğu zaman en iyisidir: PDF başvuru ve sunum için, Word çalışma ve güncelleme için. Böylece ne görünüm sadakatinden ne de düzenlenebilirlikten vazgeçersiniz.</p>
+<p>Bu denge, belge işinde en güvenli yoldur.</p>
+<h3>Belge dönüştürme için iyi alışkanlıklar</h3>
+<p>Özgün PDF'i dokunulmamış başvuru ve arşiv olarak tutun; kopyayı dönüştürün, kopyayı düzenleyin ve sürümleri tarihlerle açık adlandırın. Önemli bir şey göndermeden önce dönüştürülen sayıları, adları ve alıntıları özgünle doğrulayın. Sık yeniden kullanacağınız belgeler için uygun stilleri bir kez yeniden oluşturup şablon kaydedin.</p>
+<p>Son olarak önünüzdeki dosyaya doğru aracı seçin: metin PDF'leri burada, taranmış sayfalar OCR ile, korumalı dosyalar önce PDF Kilidi Açma ile ve düzenlenen belgenin yolculuk etmesi gerektiğinde Word'den PDF'e aracımızla Word geri PDF'e. Bu küçük iş akışı neredeyse her belge görevini hiçbir şeyi hiçbir yere yüklemeden kapsar.</p>
+<p>Doğru seçmeye harcanan bir dakika, yanlış dönüştürmeyi sonra düzeltmeye harcanacak bir saati kurtarır. Belge işi günlük hayatınızın parçasıysa bu küçük iş akışını bir kez öğrenmek, her hafta size zaman kazandırır ve belgelerinizin hiçbirini yabancı sunuculara göndermeden bütün işi kendi cihazınızda bitirmenizi sağlar.</p>
+<h3>Çalışılmış örnek: PDF raporundan düzenlenebilir belgeye</h3>
+<p>On iki sayfalık raporun size PDF geldiğini ve rakamlarını güncelleyip yeni bölüm eklemeniz gerektiğini hayal edin. Dosyayı burada seçin ve dönüştürme düğmesine basın, durum satırının sayfaları sayışını Word dosyası inene kadar izleyin. Açın ve metnin tamamını sade satırlar olarak bulursunuz: başlıklar, paragraflar ve listeler var; görüntüler ve tablolar beklendiği gibi yapısız. Bölüm başlıklarına başlık stilleri uygulayın, yinelenen sayfa numaralarını silin ve önemli tek tabloyu metni tabloya dönüştürerek yeniden oluşturun.</p>
+<p>Sonra rakamları güncelleyin, yeni bölümünüzü ekleyin ve bugünün tarihini taşıyan yeni adla kaydetmeden önce her rakamı özgün PDF ile gözden geçirin. Raporun sabit biçimde yolculuk etmesi gerekirse düzenlenen sürümü Word'den PDF'e aracıyla geri PDF'e dönüştürün. Böylece iki dünyanın en iyisini elde edersiniz: tam düzenlenebilir çalışma kopyası ve sabit sunum kopyası, belge adımların hiçbirinde cihazınızı terk etmeden.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-to-pdf.html" data-search="Word’den PDF’e Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın. word to pdf"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-to-pdf"/></svg></div><h3>Word’den PDF’e</h3><p>Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın.</p></a><a class="tool-card" href="./pdf-unlock.html" data-search="PDF Kilidini Kaldır PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır. pdf unlock"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Kilidini Kaldır</h3><p>PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./image-to-text.html" data-search="Görselden Metne (OCR) Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır. image to text"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Görselden Metne (OCR)</h3><p>Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

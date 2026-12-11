@@ -57,34 +57,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
+          "name": "Bu konuşmadan metne aracı gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
+            "text": "Evet, dikte etmek ücretsizdir; kayıt gerekmez ve bu sitenin size uyguladığı bir kelime sınırı yoktur. Canlı konuşma tanımayı destekleyen bir tarayıcıya, en iyi Chrome çalışır, ve iyi çalışan bir mikrofona ihtiyacınız vardır. Konuşun, metnin önünüzde belirdiğini izleyin, kopyalayın ve mesajlarınızda, notlarınızda ve belgelerinizde dilediğiniz yerde hiçbir ödeme veya abonelik olmadan kullanın."
           }
         },
         {
           "@type": "Question",
-          "name": "Verilerim gizli mi?",
+          "name": "Dikte ederken sesim gizli kalır mı?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bu, tarayıcının yerleşik konuşmasını (Web Speech API) kullanır. Chrome’da sesiniz tanınmak için Google’ın konuşma hizmetine gönderilir. Bu sitede hiçbir şey saklanmaz."
+            "text": "Kaydınız bu sitede saklanmaz; ancak tarayıcıların nasıl çalıştığını bilin: Chrome'da ses, tanınması için Google'ın konuşma hizmetine gönderilir ve metin ekranınıza geri döner. Bu yüzden şifreleri, banka ayrıntılarını veya bir bulut hizmetine söylemeyeceğiniz sırları dikte etmeyin; hassas konuları her zaman güvenli el yazmasına bırakın."
           }
         },
         {
           "@type": "Question",
-          "name": "Hangi tarayıcılar destekler?",
+          "name": "Konuşmadan metne için en iyi tarayıcı hangisidir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Chrome, Edge ve modern Safari’de çalışır. Firefox konuşma tanımayı desteklemez — başlamazsa Chrome deneyin."
+            "text": "Masaüstü ve Android'de Chrome güvenilir seçimdir; çünkü bu aracın çağırdığı konuşma tanımayı içerir. Bazı tarayıcılar aynı özelliği sunar, bazıları hiç desteklemez; araç tanımanın desteklenmediğini söylerse ayarlarla savaşmak ve zamanınızı genellikle başarısız olan denemelerle harcamak yerine Chrome'a geçin."
           }
         },
         {
           "@type": "Question",
-          "name": "Daha iyi doğruluk için ipuçları?",
+          "name": "Hangi dillerde dikte edebilirim?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yavaş konuşun, mikrofona yakın durun, arka plan gürültüsünden kaçının. Tam cümlelerle konuşun — tanıma cümle bağlamını kullanır, bu yüzden doğal konuşma tek kelimelerden daha iyi çalışır."
+            "text": "Araç beş seçenek sunar: İngilizce ABD, Urduca Pakistan, İngilizce İngiltere, Hintçe ve Arapça. Başlamadan önce gerçekten konuşacağınız dili seçin; çünkü tanıyıcı o dilin seslerini ve yaygın kelimelerini dinler. Cümlenin ortasında dil karıştırmak genellikle iki dilde de hata üretir; en iyi sonuç için her seferinde tek dil dikte edin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Konuşmak yerine ses dosyası yükleyebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır; bu araç mikrofonunuzdan canlı dikte etmek içindir, yüklenen kayıtları, videoları veya hazır sesli notları metne çevirmez. Bir kaydınız varsa geçici çözüm olarak onu sessiz bir odada mikrofonun yakınında sesli çalın; kayıt önemli ve uzunsa ve daha yüksek doğruluk hak ediyorsa uzun dosyalar için özel bir çeviri hizmeti kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dikte ederken noktalama işaretlerini nasıl eklerim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desteklenen dillerde nokta, virgül, soru işareti veya yeni satır gibi komutlar söyleyebilirsiniz; tanıyıcı kelime yerine işareti ekleyebilir. Destek dile ve tarayıcıya göre değişir; önce tek cümleyle sınayın. Birçok kişi özgürce dikte eder ve noktalamayı sonra düzenleme sırasında ekler; bu genellikle daha hızlıdır ve fikir akışını daha az böler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bazı kelimeler neden yanlış tanınıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arka plan gürültüsü, mırıldanma, çok hızlı konuşma, uzak mikrofon ve alışılmadık adlar olağan sebeplerdir. Tanıyıcı, sesten en olası kelimeleri tahmin eder; bu yüzden benzer sesli kelimeler yer değiştirebilir. Biraz yavaşlayın, mikrofona yaklaşın ve adları ve sayıları, sonuç ne kadar iyi görünürse görünsün dikteyi her zaman izleyen düzenleme aşamasında düzeltin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uzun bir makale veya ders notları dikte edebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, ancak bölümler hâlinde çalışın. Her seferinde birkaç dakika dikte edin, durun, metni belgenize kopyalayın, sonra kaldığınız yerden devam edin. Tarayıcılar uzun sessizliklerde tanımayı durdurabilir; bölümler hâlinde kopyalamak, uzun ve önemli bir oturumun ortasında sekme çökerse veya mikrofon izni aniden kesilirse çalışmanızı korur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kutunun içindeki metni düzenleyebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sonuç kutusu yalnızca okumak içindir, dikte onu doldurmak için tasarlanmıştır; metni notlarınıza, belgenize veya mesaj uygulamanıza kopyalayıp orada rahatça düzenleyin. Böylece güvenli bir kopyanız da kalır. Bitirdiğiniz ve yerine kaydettiğiniz önceki metinle karışmayacak temiz yeni bir dikte için boş kutu istediğinizde buradaki Temizle düğmesini kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Konuşmadan metne internetsiz çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chrome'da genellikle çalışmaz; çünkü tanıma tamamen cihazınızda değil Google'ın konuşma hizmetinde gerçekleşir. Bağlantınız kesilirse dikte durabilir veya hiç başlayamayabilir. Önemli iş için uzun bir bölüm dikte etmeden önce bağlantınızı kısa bir cümleyle sınayın; böylece dakikalarca konuştuktan sonra kelimelerinizin yazılmadan kaybolduğunu keşfetmezsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Adları, sayıları ve yazımları nasıl ele almalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Onları dikte sonrası elinizle düzeltmeyi bekleyin. Kişi ve yer adları, telefon numaraları, fiyatlar ve teknik terimler, günlük konuşmada nadir oldukları için tanıyıcının en çok tahmin yürüttüğü yerlerdir. Sayıları yavaş ve açık söyleyin, sonra göndermeden önce kopyalanan metindeki her sayıyı kontrol edin. Hızlı düzeltme okuması diktenin kendisinin parçasıdır, güvenle göz ardı edilebilecek isteğe bağlı bir ek değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Konuşmadan metne ile metinden konuşmaya arasındaki fark nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Konuşmadan metne sesinizi yazılı kelimelere çevirir; bu aracın burada yaptığı budur. Metinden konuşmaya ise tam tersini yapar: yazılı metni bilgisayar sesiyle sesli okur. İçerik üreticileri ikisini sık sık birlikte kullanır; burada bir metin dikte eder, sonra gözün kolayca görmediği hantal cümleleri yakalamak için onu okunurken dinlerler."
           }
         }
       ]
@@ -104,8 +168,45 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-speech-to-text"/></svg> Konuşmadan Metne</h1><p>Sesinizle yazın — mikrofonunuza konuşun ve kelimelerin belirdiğini görün. İngilizce ve Urduca çalışır.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="speech-to-text"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Dilinizi seçin — İngilizce veya Urduca.</li><li>“Start Listening” düğmesine tıklayın ve mikrofona izin verin.</li><li>Net konuşun — konuşurken kelimeler görünür.</li><li>Bittiğinde metni kopyalayın veya indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Bu, tarayıcının yerleşik konuşmasını (Web Speech API) kullanır. Chrome’da sesiniz tanınmak için Google’ın konuşma hizmetine gönderilir. Bu sitede hiçbir şey saklanmaz.</p></details><details><summary>Hangi tarayıcılar destekler?</summary><p>Chrome, Edge ve modern Safari’de çalışır. Firefox konuşma tanımayı desteklemez — başlamazsa Chrome deneyin.</p></details><details><summary>Daha iyi doğruluk için ipuçları?</summary><p>Yavaş konuşun, mikrofona yakın durun, arka plan gürültüsünden kaçının. Tam cümlelerle konuşun — tanıma cümle bağlamını kullanır, bu yüzden doğal konuşma tek kelimelerden daha iyi çalışır.</p></details></div><div class="tool-guide"><h2>Konuşmadan Metne Tam Kılavuzu</h2><p>Dikte, yazmaktan yaklaşık üç kat daha hızlıdır, bu yüzden birçok kişi ilk taslağını sesle yazar. Bir düğmeye basarsınız, normal konuşursunuz ve her şey yazılır. Sessiz bir yerde tam cümlelerle konuşmak en iyi sonucu verir — tanıma motoru cümle bağlamını kullanır, bu yüzden tam kelimeler doğruluğa yardımcı olur. Dili Urduca’ya çevirin ve Urduca konuşmayı doğrudan tanır. Gizlilikle ilgili tek önemli not: Chrome’da sesiniz tanınmak için Google’ın konuşma hizmetine gönderilir, bu yüzden şifreleri veya hassas bilgileri dikte etmeyin.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./text-to-speech.html" data-search="Metinden Konuşmaya (Urduca) Herhangi bir metni yüksek sesle dinleyin — İngilizce, Urduca ve Roman Urduca, hız kontrolüyle. text to speech"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-text-to-speech"/></svg></div><h3>Metinden Konuşmaya (Urduca)</h3><p>Herhangi bir metni yüksek sesle dinleyin — İngilizce, Urduca ve Roman Urduca, hız kontrolüyle.</p></a><a class="tool-card" href="./script-timer.html" data-search="Senaryo Zamanlayıcı Video senaryonuzu yapıştırın ve söylemenin ne kadar süreceğini öğrenin — İngilizce ve Urduca seslendirme süreleriyle. script timer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-script-timer"/></svg></div><h3>Senaryo Zamanlayıcı</h3><p>Video senaryonuzu yapıştırın ve söylemenin ne kadar süreceğini öğrenin — İngilizce ve Urduca seslendirme süreleriyle.</p></a><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Bu sayfayı masaüstü veya Android'de Chrome'da açın; çünkü canlı konuşma tanıma orada en iyi şekilde çalışır.</li><li>Listeden konuşma dilinizi seçin: İngilizce ABD, Urduca Pakistan, İngilizce İngiltere, Hintçe veya Arapça seçenekleri vardır.</li><li>Sessiz bir odada oturun, mikrofonu yakın tutun ve çevrenizde arka plan gürültüsü ekleyen pencereleri veya vantilatörleri kapatın.</li><li>Dinlemeye Başla düğmesine tıklayın ve tarayıcı sizden açıkça izin istediğinde mikrofon erişimine izin verin.</li><li>Normal hızda, tam cümlelerle, fikirler arasında kısa ve doğal duraklamalarla açık ve net bir şekilde konuşun.</li><li>Konuşurken kelimelerinizin kutuda belirdiğini izleyin; tamamlanmamış kelimeler konuşmayı sürdürdükçe kendilerini düzeltebilir.</li><li>Diliniz ve tarayıcınız destekliyorsa nokta veya virgül gibi noktalama işaretlerini sesli söyleyin, sonra sonucu kendiniz kontrol edin.</li><li>Bitirdiğinizde Durdur düğmesine tıklayın, ardından Metni Kopyala düğmesine basın ve metni gerçekten ihtiyacınız olan yere yapıştırın.</li><li>Yapıştırılan metindeki adları, sayıları ve hataları düzeltin; sonra yeni bir şey dikte etmeden önce burada Temizle düğmesine basın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bu konuşmadan metne aracı gerçekten ücretsiz mi?</summary><p>Evet, dikte etmek ücretsizdir; kayıt gerekmez ve bu sitenin size uyguladığı bir kelime sınırı yoktur. Canlı konuşma tanımayı destekleyen bir tarayıcıya, en iyi Chrome çalışır, ve iyi çalışan bir mikrofona ihtiyacınız vardır. Konuşun, metnin önünüzde belirdiğini izleyin, kopyalayın ve mesajlarınızda, notlarınızda ve belgelerinizde dilediğiniz yerde hiçbir ödeme veya abonelik olmadan kullanın.</p></details><details><summary>Dikte ederken sesim gizli kalır mı?</summary><p>Kaydınız bu sitede saklanmaz; ancak tarayıcıların nasıl çalıştığını bilin: Chrome'da ses, tanınması için Google'ın konuşma hizmetine gönderilir ve metin ekranınıza geri döner. Bu yüzden şifreleri, banka ayrıntılarını veya bir bulut hizmetine söylemeyeceğiniz sırları dikte etmeyin; hassas konuları her zaman güvenli el yazmasına bırakın.</p></details><details><summary>Konuşmadan metne için en iyi tarayıcı hangisidir?</summary><p>Masaüstü ve Android'de Chrome güvenilir seçimdir; çünkü bu aracın çağırdığı konuşma tanımayı içerir. Bazı tarayıcılar aynı özelliği sunar, bazıları hiç desteklemez; araç tanımanın desteklenmediğini söylerse ayarlarla savaşmak ve zamanınızı genellikle başarısız olan denemelerle harcamak yerine Chrome'a geçin.</p></details><details><summary>Hangi dillerde dikte edebilirim?</summary><p>Araç beş seçenek sunar: İngilizce ABD, Urduca Pakistan, İngilizce İngiltere, Hintçe ve Arapça. Başlamadan önce gerçekten konuşacağınız dili seçin; çünkü tanıyıcı o dilin seslerini ve yaygın kelimelerini dinler. Cümlenin ortasında dil karıştırmak genellikle iki dilde de hata üretir; en iyi sonuç için her seferinde tek dil dikte edin.</p></details><details><summary>Konuşmak yerine ses dosyası yükleyebilir miyim?</summary><p>Hayır; bu araç mikrofonunuzdan canlı dikte etmek içindir, yüklenen kayıtları, videoları veya hazır sesli notları metne çevirmez. Bir kaydınız varsa geçici çözüm olarak onu sessiz bir odada mikrofonun yakınında sesli çalın; kayıt önemli ve uzunsa ve daha yüksek doğruluk hak ediyorsa uzun dosyalar için özel bir çeviri hizmeti kullanın.</p></details><details><summary>Dikte ederken noktalama işaretlerini nasıl eklerim?</summary><p>Desteklenen dillerde nokta, virgül, soru işareti veya yeni satır gibi komutlar söyleyebilirsiniz; tanıyıcı kelime yerine işareti ekleyebilir. Destek dile ve tarayıcıya göre değişir; önce tek cümleyle sınayın. Birçok kişi özgürce dikte eder ve noktalamayı sonra düzenleme sırasında ekler; bu genellikle daha hızlıdır ve fikir akışını daha az böler.</p></details><details><summary>Bazı kelimeler neden yanlış tanınıyor?</summary><p>Arka plan gürültüsü, mırıldanma, çok hızlı konuşma, uzak mikrofon ve alışılmadık adlar olağan sebeplerdir. Tanıyıcı, sesten en olası kelimeleri tahmin eder; bu yüzden benzer sesli kelimeler yer değiştirebilir. Biraz yavaşlayın, mikrofona yaklaşın ve adları ve sayıları, sonuç ne kadar iyi görünürse görünsün dikteyi her zaman izleyen düzenleme aşamasında düzeltin.</p></details><details><summary>Uzun bir makale veya ders notları dikte edebilir miyim?</summary><p>Evet, ancak bölümler hâlinde çalışın. Her seferinde birkaç dakika dikte edin, durun, metni belgenize kopyalayın, sonra kaldığınız yerden devam edin. Tarayıcılar uzun sessizliklerde tanımayı durdurabilir; bölümler hâlinde kopyalamak, uzun ve önemli bir oturumun ortasında sekme çökerse veya mikrofon izni aniden kesilirse çalışmanızı korur.</p></details><details><summary>Kutunun içindeki metni düzenleyebilir miyim?</summary><p>Sonuç kutusu yalnızca okumak içindir, dikte onu doldurmak için tasarlanmıştır; metni notlarınıza, belgenize veya mesaj uygulamanıza kopyalayıp orada rahatça düzenleyin. Böylece güvenli bir kopyanız da kalır. Bitirdiğiniz ve yerine kaydettiğiniz önceki metinle karışmayacak temiz yeni bir dikte için boş kutu istediğinizde buradaki Temizle düğmesini kullanın.</p></details><details><summary>Konuşmadan metne internetsiz çalışır mı?</summary><p>Chrome'da genellikle çalışmaz; çünkü tanıma tamamen cihazınızda değil Google'ın konuşma hizmetinde gerçekleşir. Bağlantınız kesilirse dikte durabilir veya hiç başlayamayabilir. Önemli iş için uzun bir bölüm dikte etmeden önce bağlantınızı kısa bir cümleyle sınayın; böylece dakikalarca konuştuktan sonra kelimelerinizin yazılmadan kaybolduğunu keşfetmezsiniz.</p></details><details><summary>Adları, sayıları ve yazımları nasıl ele almalıyım?</summary><p>Onları dikte sonrası elinizle düzeltmeyi bekleyin. Kişi ve yer adları, telefon numaraları, fiyatlar ve teknik terimler, günlük konuşmada nadir oldukları için tanıyıcının en çok tahmin yürüttüğü yerlerdir. Sayıları yavaş ve açık söyleyin, sonra göndermeden önce kopyalanan metindeki her sayıyı kontrol edin. Hızlı düzeltme okuması diktenin kendisinin parçasıdır, güvenle göz ardı edilebilecek isteğe bağlı bir ek değildir.</p></details><details><summary>Konuşmadan metne ile metinden konuşmaya arasındaki fark nedir?</summary><p>Konuşmadan metne sesinizi yazılı kelimelere çevirir; bu aracın burada yaptığı budur. Metinden konuşmaya ise tam tersini yapar: yazılı metni bilgisayar sesiyle sesli okur. İçerik üreticileri ikisini sık sık birlikte kullanır; burada bir metin dikte eder, sonra gözün kolayca görmediği hantal cümleleri yakalamak için onu okunurken dinlerler.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Konuşmadan Metne — Tam Kılavuz</h2>
+<h3>Konuşmadan metne nedir?</h3>
+<p>Dikte veya sesli yazma da denen konuşmadan metne, konuşulan kelimeleri el yazısı olmadan otomatik olarak yazılı metne çevirir. Her harf için tuşlara basmak yerine siz konuşursunuz ve kelimeler önünüzde ekranda belirir. Çoğu insan yazmaktan iki üç kat hızlı konuşur; bu yüzden dikte, taslaklar, notlar, mesajlar ve zihinden kaybolup tamamen unutulmadan önce yakalanan fikirler için gerçek bir kısayoldur.</p>
+<p>Bu araç tarayıcınızın içinde gelen konuşma tanımayı kullanır. Bir dil seçersiniz, Dinlemeye Başla düğmesine basarsınız, mikrofona izin verirsiniz ve doğal sesinizle konuşursunuz. Geçici kelimeler siz hâlâ konuşurken belirir, sonra her ifade tamamlandıkça son metne oturur. Bitirdiğinizde tek tıklama her şeyi kopyalar; dilediğiniz yere yapıştırıp orada kısıtlama olmadan düzenleyebilirsiniz.</p>
+<h3>Tarayıcıda konuşma tanıma nasıl çalışır</h3>
+<p>Modern tanıma, eski sistemlerin yaptığı gibi sesinizi bir sözlükle kelime kelime karşılaştırmaz. Bütün ifadelerin sesini çözümler ve bağlamı benzer sesli kelimeler arasında seçim yapmak için kullanarak en olası kelime sırasını öngörür. Bu yüzden tam cümlelerle konuşmak, tanıyıcının gerçek niyetinizi anlamasına yardım edecek bağlamı olmayan tek tek yalıtılmış kelimeler söylemekten çok daha iyi çalışır.</p>
+<p>Chrome'da ses Google'ın konuşma hizmetine yolculuk eder; çok konuşmayla eğitilmiş güçlü modeller onu metne çevirir ve metin neredeyse anında tarayıcınıza geri döner. Bu yüzden kalite mikrofonunuza, odanıza, bağlantınıza ve ne kadar açık konuştuğunuza bağlıdır. Bunlar sizin kontrol ettiğiniz dört şeydir; günlük sıradan kullanımda ihtiyacınız olmayan pahalı ekipman veya karmaşık program satın almadan sonuçları kendiniz iyileştirebilmeniz için bu iyi bir haberdir.</p>
+<h3>Doğru dili ve aksanı seçmek</h3>
+<p>Her zaman gerçekten konuşmak üzere olduğunuz dili seçin. Bu araç İngilizce ABD, İngilizce İngiltere, Urduca Pakistan, Hintçe ve Arapça sunar. Tanıyıcı seçilen dilin seslerini ve yaygın kelimelerini dinler; bu yüzden İngilizce seçiliyken Urduca dikte etmek, yanlış dili seçtiğinizi fark etmeden size söyleyecek yararlı bir hata iletisi yerine kendinden emin anlamsız metin üretir.</p>
+<p>Aksanın önemi eskiden olduğundan daha azdır, ancak en yakın eşleşme hâlâ her zaman kazanır: İngiliz konuşan genellikle İngilizce İngiltere ile, Amerikalı İngilizce ABD ile daha iyi sonuç alır. Sonuçlar sizi hayal kırıklığına uğratırsa diğer İngilizce biçimi tek sınama cümlesinde deneyin ve sizi daha iyi anlayanı koruyun. Bir cümlenin içinde dil karıştırmaktan kaçının; tanıyıcıyı şaşırtır ve çıkan metindeki hataları çoğaltır.</p>
+<h3>Mikrofon ve oda düzeni</h3>
+<p>İyi dikte için profesyonel stüdyo ekipmanına ihtiyacınız yoktur. Telefon kulaklığı, mikrofonlu kulak içi kulaklıklar veya sessiz odada dizüstü bilgisayar mikrofonu, doğru günlük dikte için yeterlidir. Önemli olan mesafe ve gürültüdür: mikrofonu ağzınızdan bir el genişliği uzakta tutun ve arkanızdaki vantilatörleri, televizyonları ve açık pencereleri kapatın; çünkü her ek gürültü tanıma doğruluğundan küçük de olsa bir şey çalar.</p>
+<p>Yankı, birçok kişinin fark etmediği sessiz bir düşmandır. Çıplak duvarlar ve boş odalar sesinizi mikrofona geri sıçratır, sesi lekeler ve karıştırır. Perdeler, halılar ve mobilyalar ise o yankıyı emer ve hafifletir. Önemli bir oturumdan önce tek sınama cümlesi dikte edip geri okuyun; otuz saniyelik kontrol, baştan kolayca önlenebilecek kötü bir çeviriyi düzeltmenin on dakikasını size kazandırır.</p>
+<h3>Doğruluğu iyileştiren konuşma tekniği</h3>
+<p>Resmi bir bültende haber sunucusu nasıl konuşuyorsa öyle konuşun: açık, istikrarlı ve olağan sohbetten biraz yavaş, virgüllerde ve noktalarda gerçek duraklamalarla. Asla bağırmayın; yüksek ve kesik ses bozulur ve tanıyıcının anlaması zorlaşır. Sonrakine başlamadan önce her cümleyi bitirin; çünkü tanıyıcı, seslenişte birbirine benzeyen zor kelimelere karar vermek için ifadenin bütün şeklini kullanır.</p>
+<p>Cümleyi sesli söylemeden önce planlayın. Dikte, cümlenin ortasında fikir değiştirmeyi cezalandırır; çünkü tanıyıcı yanlış başlangıçlarınızı söylediğiniz hâliyle sadakatle yazar. Yararlı bir alışkanlık kısa paragraflar hâlinde düşünmektir: paragrafı söyleyin, bir an durun, metne göz atın, sonra devam edin. Küçük duraklamalar sayılı saniyelere mal olur ve daha sonra ağır ve yorucu düzenlemeyi size kazandırır.</p>
+<h3>Noktalama, paragraflar ve biçimlendirme</h3>
+<p>Dile ve tarayıcıya göre nokta, virgül, soru işareti ve yeni satır gibi sesli komutlar noktalama işaretlerini sizin yerinize otomatik ekleyebilir. Buna güvenmeden önce düzeninizi sınayın; çünkü davranış dilden dile değişir: bazı dillerde komut kelimeleri işarete dönüşmek yerine harfi harfine yazılır ve bunu kendiniz denediğiniz kısa bir sınama cümlesinde hemen görürsünüz.</p>
+<p>Deneyimli dikte edenlerin çoğu konuşurken noktalamayı göz ardı eder ve hızlı bir düzenleme sırasında ekler. Bu, sesi doğal akışında tutar ve genellikle sürekli durmaktan daha iyi cümleler üretir. Her durumda biçimlendirme aşamasını planlayın: kopyalanan metni paragraflara bölün, gerekirse başlıklar ekleyin ve çalışmanızı göndermeden veya insanlara yayımlamadan önce cümle başlarındaki büyük harfleri düzeltin.</p>
+<h3>Çalışılmış örnek: kısa bir not dikte etmek</h3>
+<p>Müşterilerinizden birine mesaj gerektiğini varsayın. Dilinizi seçersiniz, Dinlemeye Başla düğmesine basarsınız ve şöyle dersiniz: Selamün aleyküm, siparişiniz hazır, lütfen yarın saat dörtten sonra teslim alın, teşekkür ederim. Kelimeler siz konuşurken belirir; selamlama belki biraz beklenmedik yazımla yazılır ve siz onu, zaten yoğun gününüzden kayda değer çaba veya zaman kaybetmeden sayılı saniyede düzeltirsiniz.</p>
+<p>Durdur düğmesine basarsınız, metni mesaj uygulamanıza kopyalarsınız, selamlamayı ve saat biçimini düzeltir, sonra mesajı müşteriye gönderirsiniz. İşin tamamı bir dakikadan az sürmüştür; küçük telefon klavyesinde yazmaktan daha hızlıdır ve elleriniz bütün süre boyunca özgür kalmıştır. Bu kazancı notlar, açıklamalar, metinler ve ilk taslaklar üzerinde çarpın; diktenin tam bir iş gününü gerçek ve hissedilir biçimde değiştirdiğini görürsünüz.</p>
+<h3>Dikte için iyi kullanımlar</h3>
+<p>Dikte özellikle ilk taslaklarda parlar: makaleler, video metinleri, okul kompozisyonları, e-postalar ve hikâye fikirleri, hepsi cilalanıp düzeltilmeden önce söylenmekten yararlanır. Konuşmak hantal cümleleri de ortaya çıkarır; çünkü kulağınız, sessiz okuma sırasında gözünüzün atladığını yakalar. Birçok yazar önce ham biçimi dikte eder, sonra yayımlanmaya hazır son biçime klavyeyle düzenler.</p>
+<p>İhtiyacı olanlar için önemli bir erişim aracıdır da. Yaralı elleri, zayıf görmesi veya yazma güçlükleri olan kişiler yalnızca sesle, acı çekmeden tam hızda yazabilir. Dil öğrenenler onu pratik bir telaffuz aynası olarak kullanır: tanıyıcı Urduca, Hintçe, Arapça veya İngilizce cümlenizi anlarsa insan dinleyici de muhtemelen anlar; bu, kimseye iltimas geçmeyen dürüst bir telaffuz sınavıdır.</p>
+<h3>Beklemeniz gereken doğruluk sınırları</h3>
+<p>Teknoloji ne kadar ilerlerse ilerlesin hiçbir tanıyıcı kusursuz değildir. Adlar, yer adları, marka adları, sayılar, tarihler ve teknik kelimeler en çok tahmin edilenlerdir; çünkü günlük olağan konuşmada nadirdirler. Sesdeş kelimeler bağlamla seçilir ve yine de bazen yanlış seçilir. Çeviriyi yararlı hızlı bir taslak sayın; kişisel olarak gözden geçirip düzeltmeden gönderilmeye hazır bitmiş bir belge saymayın.</p>
+<p>Doğruluk, aynı anda üst üste binen seslerle de düşer; bu araç birlikte konuşan insanlarla dolu bir odanın toplantı çevirmeni değildir. Mikrofona yakın, tek dilde konuşan tek kişi, aracın asıl yapıldığı durumdur. Görüşmeler ve dersler için doğru kayıt yapın ve çok konuşmacı ve uzun ses için tasarlanmış bir hizmet kullanın; böylece önemli kelimeler, sizin suçunuz olmayan gürültüde kaybolmaz.</p>
+<h3>Yaygın hatalar ve hızlı çözümler</h3>
+<p>En yaygın hata yanlış seçilmiş dilde dikte etmektir; onu, bir vantilatör doğrudan mikrofona üflerken odanın öbür ucundan konuşmak izler. Bir başka hata cümle sonlarını mırıldanmaktır; önemli kelimelerin genellikle yaşadığı yerler tam olarak oralarıdır. Bu hataların her birinin açık ve basit çözümü vardır: dili kontrol edin, mikrofona yaklaşın, odayı sessizleştirin ve kelimelerinizi, birçok kişinin fark etmeden yaptığı gibi sonlarını yutmadan tam bitirin.</p>
+<p>İnsanlar düzenleme aşamasını da unutur ve yanlış adlar veya sayılarla ham çeviriler göndererek gereksiz utanç yaşar. Alışkanlığı ilk seferden şimdi kurun: dikte edin, kopyalayın, düzeltme okuması yapın, sonra gönderin. Son olarak tanıma başlamazsa mikrofon izni verdiğinizi ve başka bir uygulamanın mikrofonu tutmadığını kontrol edin; sonra sayfayı yeniden yükleyip Chrome'da sakin ve sabırlı biçimde tekrar deneyin.</p>
+<h3>Gizlilik: sesinize ne olur</h3>
+<p>Bu site kaydınızı veya çevirinizi hiçbir yerde saklamaz. Yine de tarayıcı tanıma yalnızca cihazınızda gerçekleşen bir sihir değildir: Chrome'da sesiniz tanınması için Google'ın konuşma hizmetine gönderilir ve metin size geri döner. Bu, modern sesli yazmada normaldir; ancak ne kadar güvenilir olursa olsun dış bir sunucuya çıkmasını istemediğiniz hassas malzemeyi dikte etmeden önce bunu bilmelisiniz.</p>
+<p>Sizi koruyacak basit pratik kural şudur: günlük yazıyı tamamen özgürce dikte edin, ancak şifreleri, banka ayrıntılarını, özel adresleri ve gizli müşteri bilgilerini her zaman elinizle yazın. Bilgisayarı başkalarıyla paylaşıyorsanız bitirdiğinizde tarayıcıda mikrofon iznini geri alın. Temizle düğmesi buradaki kutuyu hemen boşaltır; sekme kapatmak oturumun tamamını, kayda değer iz bırakmadan tarayıcıdan kaldırır.</p>
+<h3>Bilgisayarlarla konuşmanın kısa tarihi</h3>
+<p>Konuşma tanıma, makinelerin eğitilmiş tek sesten birkaç konuşulan rakamı tanıyabildiği ellili yıllarda bir laboratuvar düşü olarak başladı. İlerleme onlarca yıl yavaş kaldı: sistemler sessiz odalara, pahalı ekipmana ve her kelime arasında duran konuşmacılara ihtiyaç duydu ve yine de sık hatalar yaptı. Bu hatalar, insanların fikrin kendisinin yararından yıllarca kuşku duymasına yol açtı.</p>
+<p>Büyük sıçrama, tanıma çeşitli insan konuşmasının muazzam miktarıyla eğitilmiş güçlü bulut modellerine taşındığında geldi. Birden telefon, Urduca, Hintçe ve Arapça dâhil birçok dilde doğal cümleleri anlar oldu. Aynı teknoloji şimdi her gün kullandığınız tarayıcınızın içinde oturuyor; bu yüzden bunun gibi ücretsiz bir sayfa sesinizi sayılı saniyede yazılı metne çevirebilir. Bugün dikte, özel ekipman gerektiren bir uzman işi olmaktan çıkıp cebinizdeki telefonun ve her gün kullandığınız tarayıcının doğal bir parçası hâline gelmiştir; bu yüzden yazarken elleriniz yorulduğunda sesinizle devam etmek artık herkes için gerçekçi bir seçenektir.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./text-to-speech.html" data-search="Metinden Konuşmaya (Urduca) Herhangi bir metni yüksek sesle dinleyin — İngilizce, Urduca ve Roman Urduca, hız kontrolüyle. text to speech"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-text-to-speech"/></svg></div><h3>Metinden Konuşmaya (Urduca)</h3><p>Herhangi bir metni yüksek sesle dinleyin — İngilizce, Urduca ve Roman Urduca, hız kontrolüyle.</p></a><a class="tool-card" href="./script-timer.html" data-search="Senaryo Zamanlayıcı Video senaryonuzu yapıştırın ve söylemenin ne kadar süreceğini öğrenin — İngilizce ve Urduca seslendirme süreleriyle. script timer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-script-timer"/></svg></div><h3>Senaryo Zamanlayıcı</h3><p>Video senaryonuzu yapıştırın ve söylemenin ne kadar süreceğini öğrenin — İngilizce ve Urduca seslendirme süreleriyle.</p></a><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

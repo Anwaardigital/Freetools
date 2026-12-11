@@ -55,38 +55,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet. Tüm denetimler tarayıcınızda yerel olarak yapılır ve bağlantınız hiçbir sunucuya gönderilmez. İstediğinizde yönlendirme izleme doğrudan o bağlantıya bağlanır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bu, bağlantının güvenli olduğunu kanıtlar mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — bu temel bir ilk denetimdir. Yaygın işaretleri yakalar (HTTPS yerine HTTP, kısaltıcılar, açık aldatma) ama bir sitenin içeriğini göremez. Şüphe varsa: tıklamayın."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Yanlışlıkla şüpheli bir bağlantıya tıkladıysam ne yapmalıyım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Şifre veya kod girmeyin. Sekmeyi kapatın, cihazınızı antivirüsle tarayın ve bir yere şifre girdiyseniz gerçek siteden hemen değiştirin."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Bağlantı güvenlik denetleyicisi ücretsiz mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet. Bağlantı denetlemek tamamen ücretsizdir; kayıt yok, denetleyebileceğiniz bağlantı sayısında sınır yok, filigran veya kilitli sonuç yok. Aldığınız her şüpheli mesajı istediğiniz sıklıkta denetleyebilirsiniz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Yapıştırdığım bağlantı bir yere yükleniyor mu?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Denetim tamamen tarayıcınızda, bağlantının metni üzerinde çalışır. Bağlantı bir sunucuya gönderilmez, saklanmaz ve paylaşılmaz — bu aynı zamanda burada denetlemenin gönderen dolandırıcıyı asla uyarmadığı anlamına gelir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bu araç bir bağlantının güvenli olduğunu garanti edebilir mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır, dürüst hiçbir araç edemez. Bağlantıyı açmadan adresi bilinen uyarı işaretleri için denetler. Temiz sonuç, bağlantı metninde uyarı işareti bulunmadığı anlamına gelir; arkasındaki sayfa yine de dürüst olmayabilir, bu yüzden beklenmedik mesajlarda dikkatli olun."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Benzer alan adı (lookalike) nedir?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Gerçek gibi görünmesi için yapılmış sahte bir adrestir; örneğin o harfi yerine sıfırlarla faceb00k.com veya “rn”nin “m” harfini taklit ettiği arnazon.com. Dolandırıcılar bu adları kaydeder ve gerçek sitenin tasarımını kopyalayarak şifreleri ve kart bilgilerini çalar."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Kısaltılmış bağlantılar neden risklidir?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "bit.ly veya tinyurl.com gibi bir kısaltıcı, gerçek hedefi kısa bir kodun arkasına gizler; böylece tıklamadan önce nereye varacağınızı göremezsiniz. Kısa bağlantılar her zaman kötü değildir, ancak beklenmedik bir mesajda adresi yargılama şansınızı elinizden alır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bağlantı https ile başlıyor — güvenli demek mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Tek başına hayır. HTTPS yalnızca o siteye bağlantının şifreli olduğu anlamına gelir; siteyi kimin işlettiği hakkında hiçbir şey söylemez. Sahte bir banka sayfasında da HTTPS olabilir. Her zaman kilidi değil, alan adının kendisini yargılayın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bağlantıdaki “@” işareti ne anlama gelir?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Bir web adresinde @ işaretinden önceki her şey kullanıcı adı sayılır ve tarayıcı tarafından yok sayılır. Yani https://yourbank.com@evil-site.com gibi bir bağlantı aslında evil-site.com adresini açar. Bu denetleyici tam da bu yüzden bağlantıdaki @ işaretini işaretler."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Denetleyici çok sayıda alt alan adı için neden uyarıyor?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Çünkü dolandırıcılar login.yourbank.com.secure-check.xyz gibi güvenilir bir adı öne koyar ve yalnızca başlangıcı okumanızı umar. Gerçek alan adı, uzantıdan hemen önceki parçadır — bu örnekte secure-check.xyz — ve öncesindeki her şey süslemedir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Punycode (xn--) nedir?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Punycode, başka alfabelerdeki alan adlarının düz ASCII ile yazılma biçimidir ve xn-- ile başlar. Gerçek uluslararası siteler için meşrudur, ancak dolandırıcılar ünlü markalar gibi görünen ama tamamen farklı adresler olan adlar kaydetmek için kötüye kullanır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Şüpheli bir bağlantıya zaten tıkladım. Ne yapmalıyım?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Sayfaya hiçbir şifre, kod veya kart numarası girmeyin. Sekmeyi kapatın. Şifre yazdıysanız resmi uygulama veya web sitesinden hemen değiştirin, iki adımlı doğrulamayı açın ve aynı şifreyi yeniden kullandığınız her yerde değiştirin."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "WhatsApp, SMS veya e-postadan gelen bağlantıyı denetleyebilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet — herhangi bir uygulamadan bağlantı metnini kopyalayıp buraya yapıştırın. Mesaja uzun basıp dokunmak yerine bağlantı adresini kopyalayın. Bağlantı sosyal medya gönderileri ve QR kod sonuçları dahil hangi uygulamadan gelirse gelsin denetim aynı çalışır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Burada denetlemek gönderene haber verir mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Hiçbir şey açılmaz ve hiçbir yere bir şey gönderilmez; adres tarayıcınızda yalnızca metin olarak okunur. Gönderen bildirim, okundu bilgisi veya ziyaret almaz, bu yüzden önce denetlemek görmek için tıklamaktan her zaman daha güvenlidir."
+                      }
+              }
       ]
     }
   ]
@@ -104,8 +168,51 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-link-safety-checker"/></svg> Bağlantı Güvenlik Denetleyici</h1><p>Herhangi bir bağlantıya tıklamadan önce denetleyin: alan adı, sertifika, kısaltıcı ve aldatma işaretleri.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="link-safety-checker"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Denetlemek istediğiniz bağlantıyı yapıştırın.</li><li>“Check Link” düğmesine tıklayın.</li><li>Denetimleri okuyun: protokol, alan adı, kısaltıcı.</li><li>Tıklamadan önce sonucun tavsiyesini izleyin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet. Tüm denetimler tarayıcınızda yerel olarak yapılır ve bağlantınız hiçbir sunucuya gönderilmez. İstediğinizde yönlendirme izleme doğrudan o bağlantıya bağlanır.</p></details><details><summary>Bu, bağlantının güvenli olduğunu kanıtlar mı?</summary><p>Hayır — bu temel bir ilk denetimdir. Yaygın işaretleri yakalar (HTTPS yerine HTTP, kısaltıcılar, açık aldatma) ama bir sitenin içeriğini göremez. Şüphe varsa: tıklamayın.</p></details><details><summary>Yanlışlıkla şüpheli bir bağlantıya tıkladıysam ne yapmalıyım?</summary><p>Şifre veya kod girmeyin. Sekmeyi kapatın, cihazınızı antivirüsle tarayın ve bir yere şifre girdiyseniz gerçek siteden hemen değiştirin.</p></details></div><div class="tool-guide"><h2>Tıklamadan Önce Bağlantı Denetleme Tam Kılavuzu</h2><p>Çoğu dolandırıcılık, sıradan görünen bağlantıların arkasına saklanır. Birinci kural: gerçek alan adını okuyun — “paypal-secure-login.com”, “paypal.com” değildir ve “arnazon”, “amazon” değildir. İkinci kural: HTTPS’yi kontrol edin; kilitsiz düz HTTP bağlantısı her şeyi düz metin olarak gönderir. Üçüncü kural: kısaltıcılara ve eklere dikkat edin — hedefi gizlerler. Bu araç bu temel denetimleri anında yapar. Bağlantı birkaç uyarı işareti gösteriyorsa tıklamayın — tanıdığınız birinin mesajında olsa bile, çünkü hesaplar her gün çalınır.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./fake-follower-checker.html" data-search="Sahte Takipçi Denetleyici Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden. fake follower checker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Sahte Takipçi Denetleyici</h3><p>Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden.</p></a><a class="tool-card" href="./bio-generator.html" data-search="Biyografi Oluşturucu Kendiniz hakkında birkaç kelimeden Instagram, TikTok veya YouTube için kısa ve keskin bir biyografi yazın. bio generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bio-generator"/></svg></div><h3>Biyografi Oluşturucu</h3><p>Kendiniz hakkında birkaç kelimeden Instagram, TikTok veya YouTube için kısa ve keskin bir biyografi yazın.</p></a><a class="tool-card" href="./caption-generator.html" data-search="Altyazı Oluşturucu Reels, Shorts ve gönderiler için dikkat çeken altyazılar yazın. Tarzı seçin, konuyu girin, altyazıyı anında alın. caption generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-caption-generator"/></svg></div><h3>Altyazı Oluşturucu</h3><p>Reels, Shorts ve gönderiler için dikkat çeken altyazılar yazın. Tarzı seçin, konuyu girin, altyazıyı anında alın.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Şüpheli bağlantıyı mesajdan, e-postadan veya gönderiden kopyalayın — üzerine uzun basıp bağlantı adresini kopyalayın, dokunup açmayın.</li><li>Bağlantının tamamını yukarıdaki kutuya yapıştırın. Kısaltmayın ve başını silmeyin; denetleyicinin karar vermesi için adresin tamamı gerekir.</li><li>“Bu Bağlantıyı Denetle” düğmesine basın. Sonuç anında gelir, çünkü denetim tarayıcınızda bağlantının metni üzerinde yapılır.</li><li>İlk satırı okuyun: “Gerçek hedef alan adı”. Mesaj ne iddia ederse etsin, bağlantının götürdüğü gerçek site budur.</li><li>Bu alan adını gerçek şirketin adresiyle harf harf karşılaştırın. Değişmiş, eklenmiş veya yer değiştirmiş tek harf farklı bir site demektir.</li><li>✗ işaretiyle listelenen her uyarıyı ve ✓ işaretli iyi işaretleri okuyun. Tek bir ciddi uyarı tıklamamak için yeterli sebeptir.</li><li>Sonucun altında gösterilen çözülmüş bağlantıya bakın. Dolandırıcılar kelimeleri kodlu karakterlerin içine gizler; çözmek gerçek yolu okunur hâle getirir.</li><li>Bir şey yanlış görünürse bağlantıyı hiç açmayın. Şirketin gerçek adresini kendiniz yazın veya resmi uygulamasını açın.</li><li>Bağlantı temiz görünse bile mesaj beklenmedikse yine resmi uygulama veya web sitesi üzerinden gidin — temiz sonuç garanti değildir.</li><li>Göndereni uyarın, hesabı ele geçirilmiş olabilir ve mesajı silin ki aileden kimse yanlışlıkla dokunmasın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bağlantı güvenlik denetleyicisi ücretsiz mi?</summary><p>Evet. Bağlantı denetlemek tamamen ücretsizdir; kayıt yok, denetleyebileceğiniz bağlantı sayısında sınır yok, filigran veya kilitli sonuç yok. Aldığınız her şüpheli mesajı istediğiniz sıklıkta denetleyebilirsiniz.</p></details><details><summary>Yapıştırdığım bağlantı bir yere yükleniyor mu?</summary><p>Hayır. Denetim tamamen tarayıcınızda, bağlantının metni üzerinde çalışır. Bağlantı bir sunucuya gönderilmez, saklanmaz ve paylaşılmaz — bu aynı zamanda burada denetlemenin gönderen dolandırıcıyı asla uyarmadığı anlamına gelir.</p></details><details><summary>Bu araç bir bağlantının güvenli olduğunu garanti edebilir mi?</summary><p>Hayır, dürüst hiçbir araç edemez. Bağlantıyı açmadan adresi bilinen uyarı işaretleri için denetler. Temiz sonuç, bağlantı metninde uyarı işareti bulunmadığı anlamına gelir; arkasındaki sayfa yine de dürüst olmayabilir, bu yüzden beklenmedik mesajlarda dikkatli olun.</p></details><details><summary>Benzer alan adı (lookalike) nedir?</summary><p>Gerçek gibi görünmesi için yapılmış sahte bir adrestir; örneğin o harfi yerine sıfırlarla faceb00k.com veya “rn”nin “m” harfini taklit ettiği arnazon.com. Dolandırıcılar bu adları kaydeder ve gerçek sitenin tasarımını kopyalayarak şifreleri ve kart bilgilerini çalar.</p></details><details><summary>Kısaltılmış bağlantılar neden risklidir?</summary><p>bit.ly veya tinyurl.com gibi bir kısaltıcı, gerçek hedefi kısa bir kodun arkasına gizler; böylece tıklamadan önce nereye varacağınızı göremezsiniz. Kısa bağlantılar her zaman kötü değildir, ancak beklenmedik bir mesajda adresi yargılama şansınızı elinizden alır.</p></details><details><summary>Bağlantı https ile başlıyor — güvenli demek mi?</summary><p>Tek başına hayır. HTTPS yalnızca o siteye bağlantının şifreli olduğu anlamına gelir; siteyi kimin işlettiği hakkında hiçbir şey söylemez. Sahte bir banka sayfasında da HTTPS olabilir. Her zaman kilidi değil, alan adının kendisini yargılayın.</p></details><details><summary>Bağlantıdaki “@” işareti ne anlama gelir?</summary><p>Bir web adresinde @ işaretinden önceki her şey kullanıcı adı sayılır ve tarayıcı tarafından yok sayılır. Yani https://yourbank.com@evil-site.com gibi bir bağlantı aslında evil-site.com adresini açar. Bu denetleyici tam da bu yüzden bağlantıdaki @ işaretini işaretler.</p></details><details><summary>Denetleyici çok sayıda alt alan adı için neden uyarıyor?</summary><p>Çünkü dolandırıcılar login.yourbank.com.secure-check.xyz gibi güvenilir bir adı öne koyar ve yalnızca başlangıcı okumanızı umar. Gerçek alan adı, uzantıdan hemen önceki parçadır — bu örnekte secure-check.xyz — ve öncesindeki her şey süslemedir.</p></details><details><summary>Punycode (xn--) nedir?</summary><p>Punycode, başka alfabelerdeki alan adlarının düz ASCII ile yazılma biçimidir ve xn-- ile başlar. Gerçek uluslararası siteler için meşrudur, ancak dolandırıcılar ünlü markalar gibi görünen ama tamamen farklı adresler olan adlar kaydetmek için kötüye kullanır.</p></details><details><summary>Şüpheli bir bağlantıya zaten tıkladım. Ne yapmalıyım?</summary><p>Sayfaya hiçbir şifre, kod veya kart numarası girmeyin. Sekmeyi kapatın. Şifre yazdıysanız resmi uygulama veya web sitesinden hemen değiştirin, iki adımlı doğrulamayı açın ve aynı şifreyi yeniden kullandığınız her yerde değiştirin.</p></details><details><summary>WhatsApp, SMS veya e-postadan gelen bağlantıyı denetleyebilir miyim?</summary><p>Evet — herhangi bir uygulamadan bağlantı metnini kopyalayıp buraya yapıştırın. Mesaja uzun basıp dokunmak yerine bağlantı adresini kopyalayın. Bağlantı sosyal medya gönderileri ve QR kod sonuçları dahil hangi uygulamadan gelirse gelsin denetim aynı çalışır.</p></details><details><summary>Burada denetlemek gönderene haber verir mi?</summary><p>Hayır. Hiçbir şey açılmaz ve hiçbir yere bir şey gönderilmez; adres tarayıcınızda yalnızca metin olarak okunur. Gönderen bildirim, okundu bilgisi veya ziyaret almaz, bu yüzden önce denetlemek görmek için tıklamaktan her zaman daha güvenlidir.</p></details></div><div class="tool-guide"><h2>Tıklamadan Önce Bağlantı Denetleme Tam Kılavuzu</h2>
+<h3>Bağlantı güvenlik denetleyicisi aslında ne yapar</h3>
+<p>Çevrimiçi dolandırıcılıkların çoğu tek bir dokunuşla başlar. Bir mesaj ödül, kargo, iş veya acil bir banka uyarısı vaat eder ve içindeki bağlantı, şifrenizi sessizce çalan gerçek bir web sitesinin kopyasına götürür. Bağlantı güvenlik denetleyicisi o dokunuştan önce size bir duraklama verir: adresin kendisini okur ve insan gözünün acelede genellikle kaçırdığı uyarı işaretlerini gösterir.</p>
+<p>Bu araç yalnızca bağlantının metnini inceler. Sayfayı açmaz, bir şey indirmez veya siteyle iletişim kurmaz; bu yüzden tehlikeli bir bağlantıyı denetlemek bile tamamen güvenlidir. Gerçek hedef alan adını bildirir, iyi işaretleri ve uyarı işaretlerini listeler ve gizli kelimeler okunabilir olsun diye bağlantının çözülmüş biçimini gösterir. Bunu mektubu açmadan önce zarfı dikkatle okumak gibi düşünün.</p>
+<h3>Bir web adresinin anatomisi</h3>
+<p>Her bağlantının parçaları vardır ve dolandırıcılar insanların yok saydığı parçaları sömürür. https://login.example.com/account?ref=123 adresini alın. https protokoldür, login.example.com ana bilgisayardır (host), /account yoldur ve soru işaretinden sonraki her şey ek veridir. Bunlardan ana bilgisayar gerçekten kimin sitesini ziyaret ettiğinizi belirler ve ana bilgisayar içinde en önemli parça, uzantısı .com ile birlikte kayıtlı alan adıdır — example.com.</p>
+<p>Bağlantıyı ana bilgisayarın sağ tarafından okumak temel beceridir. login.example.com.secure-verify.xyz adresinde gerçek alan adı secure-verify.xyz'dir; öndeki tanıdık kelimeler sahibinin ücretsiz oluşturduğu alt alan adlarından ibarettir. Gerçek alan adını önce bulmayı öğrendiğinizde çoğu sahte bağlantı, herhangi bir araç şüphenizi doğrulamadan bile saniyeler içinde belli olur.</p>
+<h3>HTTPS: gerekli ama dürüstlüğün kanıtı değil</h3>
+<p>HTTPS, tarayıcınız ile o web sitesi arasındaki bağlantının şifreli olduğu, yani ağdaki kimsenin gönderdiklerinizi okuyamayacağı anlamına gelir. Bu, şifreler ve ödemeler için çok önemlidir ve HTTPS olmayan bir giriş sayfası açık bir uyarı işaretidir — bu denetleyici onu işaretler. Ancak şifreleme yalnızca yolu korur; yolun sonunda kimin beklediği hakkında hiçbir şey söylemez.</p>
+<p>Bugün HTTPS sertifikası almak ücretsiz ve otomatiktir, bu yüzden sahte sitelerde de kilitler vardır. Benzer bir alan adındaki kopyalanmış banka sayfası, yazdığınız her şeyi çalarken kilidi memnuniyetle gösterir. HTTPS'yi asgari bir gereklilik sayın, asla güven rozeti saymayın. Siteyi tanımlayan, harf harf denetlenmiş alan adıdır.</p>
+<h3>Kısaltılmış bağlantılar hedefi gizler</h3>
+<p>bit.ly, tinyurl.com, t.co ve cutt.ly gibi bağlantı kısaltıcılar uzun bir adresi kısa bir koda dönüştürür. İşletmeler bunları gönderilerde ve basılı malzemede meşru biçimde kullanır, ancak beklenmedik gelen bir mesajda kısa bağlantı nereye gittiğinizi yargılama yeteneğinizi elinizden alır. Denetleyici bilinen kısaltıcıları işaretler, böylece hedefin doğrulanmış değil gizli olduğunu bilirsiniz.</p>
+<p>Kısa bağlantı otomatik olarak dolandırıcılık değildir ve uzun bağlantı otomatik olarak dürüst değildir. Beklenmedik bir mesajdaki kısaltılmış bağlantıya güvenli yanıt basitçe onu kullanmamaktır: şirketin resmi uygulamasını açın veya adresini kendiniz yazın ve aynı bilgiyi orada bulun. Mesaj gerçekse, bahsettiği her şey hesabınızın içinde de görünür olacaktır.</p>
+<h3>Benzer alan adları ve punycode hileleri</h3>
+<p>Benzer alan adları güvenilir adları küçük değişikliklerle taklit eder: o harfi yerine sıfırlar, “m” gibi davranan “rn” çifti, fazladan veya eksik bir harf ya da .com.co veya .online gibi farklı bir uzantı. Telefon ekranında bir bakışta paypa1.com ile paypal.com neredeyse aynı görünür ve hile tam da bu yüzden işe yarar. Alan adını yavaşça, harf harf okumak onu bozar.</p>
+<p>İlgili bir hile, Latin harflerine benzeyen başka alfabelerin karakterlerini kullanır — örneğin İngilizce “a” olmayan Kiril “а” harfi. Tarayıcılar bu adları xn-- ile başlayan punycode ile yazar ve bu denetleyici o kalıbı gördüğünde uyarır. Gerçek uluslararası web siteleri punycode'u dürüstçe kullanır, ancak bankanız veya ünlü bir marka olduğunu iddia eden bir mesajda derin şüpheyi hak eder.</p>
+<h3>Alt alan adları, @ hilesi ve çok uzun bağlantılar</h3>
+<p>Alt alan adları ana alan adından önceki kelimelerdir ve alan adı sahibi bunlardan ücretsiz sınırsız sayıda oluşturabilir. Dolandırıcılar öne güvenilir kelimeler yığar — secure, login, verify, bankanızın adı — çünkü insanlar bağlantıları soldan sağa okur ve erken durur. Denetleyici, bir ana bilgisayarın alışılmadık çoklukta parçası olduğunda uyarır; bu, taklit giriş sayfalarının klasik biçimidir.</p>
+<p>@ işareti eski bir hiledir: tarayıcılar bir adreste @ öncesindeki her şeyi kullanıcı adı sayarak yok sayar. Bu yüzden https://www.yourbank.com@ ile başlayan bir bağlantı her yere götürebilir. Rastgele karakterler ve izleme kodlarıyla şişirilmiş aşırı uzun bağlantılar da aynı amaca hizmet eder — gerçek alan adını yorgun gözlerin ulaşamayacağı yere gömmek. Üç kalıp da burada otomatik işaretlenir.</p>
+<h3>Ham IP adresleri ve alışılmadık alan adı uzantıları</h3>
+<p>Normal bir web sitesinin adı vardır; http://185.220.14.9/login gibi ham bir sayı adresine işaret eden bağlantı adlandırma sistemini tamamen atlar. Meşru şirketler müşterilerini neredeyse hiç çıplak bir IP adresine göndermezken, dolandırıcılık ve kötü amaçlı yazılım sayfaları ucuz ve atılabilir oldukları için sık sık bunlarda yaşar. Denetleyici IP ana bilgisayarını ciddi bir uyarı işareti sayar.</p>
+<p>Alan adı uzantıları da ipucu taşır. .xyz, .top, .click, .zip, .mov, .quest ve .sbs gibi uzantılar ucuzdur ve atılabilir dolandırıcılık siteleri için yoğun kötüye kullanılır; bu yüzden denetleyici bunlarda ek dikkat ister. Bu, her böyle sitenin dürüst olmadığı anlamına gelmez — ancak beklenmedik bir mesaj ve para veya şifre isteğiyle birleştiğinde uzaklaşmak için fazlasıyla yeterli sebeptir.</p>
+<h3>Mesajın kendisindeki uyarı işaretleri</h3>
+<p>Bağlantı resmin yalnızca yarısıdır; çevresindeki mesaj dolandırıcılığı genellikle ele verir. Aciliyetten (“hesabınız bugün kapanıyor”), tehditlerden, beklenmedik ödüllerden, hiç sipariş etmediğiniz teslimatlar için kargo ücretlerinden ve konuşmayı başka bir uygulamaya taşıma isteklerinden şüphelenin. Bankalar ve devlet kurumları mesajla şifre, PIN veya tek kullanımlık kod asla istemez — asla.</p>
+<p>Göndereni de bağlantı kadar dikkatle denetleyin. Görünen ad saniyeler içinde kopyalanabilir ve bir arkadaşınızın gerçek hesabı bile ele geçirilip tanıdığı herkese dolandırıcılık bağlantıları göndermek için kullanılabilir. Tanıdığınız birinden gelen mesaj aniden para, kod veya acil tıklama isterse farklı bir kanaldan doğrulayın — sesli arama bunu hızlı ve nazikçe çözer.</p>
+<h3>Zaten tıkladıysanız veya bir şey yazdıysanız</h3>
+<p>Yalnızca tıklamak genellikle felaket değildir, özellikle hiçbir şey yazmadan sayfayı kapattıysanız. Tehlike bilgi girildiğinde başlar. Şimdi şüphelendiğiniz bir sayfaya şifre yazdıysanız, o şifreyi resmi uygulamayı kullanarak veya gerçek adresi kendiniz yazarak hemen değiştirin — asla şüpheli mesajdaki bağlantılar üzerinden değil.</p>
+<p>Sonra o hesap için iki adımlı doğrulamayı açın ve aynı şifreyi yeniden kullandığınız her sitede, e-posta ve bankacılıktan başlayarak değiştirin. Kart bilgisi girdiyseniz bankanızı kartın üzerindeki numaradan arayın ve izlemelerini veya değiştirmelerini isteyin. İlk saat içinde davranmak çoğu kaybı önler ve bunda utanılacak bir şey yoktur — bu sayfalar her gün dikkatli insanları kandırır.</p>
+<h3>Her gün güvende tutan alışkanlıklar</h3>
+<p>En güçlü koruma basit bir kuraldır: bankalar, kargolar, devlet hizmetleri ve hesaplar için asla bir mesajdaki bağlantı üzerinden varmayın. Resmi uygulamayı açın, kendi yer iminizi kullanın veya adresi kendiniz yazın. Gerçek uyarılar hesabınızın içinde bekliyor olacak ve sahte olanlar kapılarını reddettiğinizde bütün gücünü kaybeder.</p>
+<p>Önemli hesaplara iki adımlı doğrulama ekleyin, e-posta ve bankacılık için her şeyden farklı bir şifre kullanın ve bilinen açıklar kapalı kalsın diye telefonunuzu ve tarayıcınızı güncel tutun. Aynı dur-ve-denetle alışkanlığını anne babalara ve çocuklara öğretin: bağlantıyı kopyala, burada denetle, gerçek alan adını oku ve ancak o zaman karar ver. Otuz saniyelik şüphe her kurtarmadan ucuzdur.</p>
+<h3>Herhangi bir hızlı denetimin sınırları</h3>
+<p>Bu denetleyici sezgisel kurallar uygular — dolandırıcılık bağlantılarının genellikle nasıl göründüğüne dair pratik kurallar. Bu, günlük kimlik avının büyük bir bölümünü yakalar, ancak bağlantının arkasındaki sayfayı göremez, onu işleten şirketi yargılayamaz veya temiz görünen bir sitenin dün ele geçirilip geçirilmediğini bilemez. Uyarısız sonuç, adresin yaygın uyarı işaretleri göstermediği anlamına gelir, daha fazlası değil.</p>
+<p>Gerçekten değerlendirmeniz gereken bir bağlantıya daha derin bakmak için Kimlik Avı URL Denetleyicimiz daha çok işaret inceler ve tarayıcınızın kendi uyarılarına tıklayıp geçmek yerine her zaman uyulmalıdır. Her şeyden önce bağlam karar versin: para, kod veya şifre isteyen beklenmedik mesaj, tek bir denetim ne bildirirse bildirsin, masum olduğu kanıtlanana kadar suçludur.</p>
+<h3>Gizlilik: burada denetlemek neden güvenlidir</h3>
+<p>Bağlantıyı tıklayarak denetlemek riskli hamledir; burada denetlemek değildir. Yapıştırdığınız adres, kendi tarayıcınızda çalışan kodla çözümlenir. Yüklenmez, saklanmaz, hiçbir listeye eklenmez ve arkasındaki siteyle asla iletişim kurulmaz — böylece dolandırıcı hiçbir şey öğrenmez ve cihazınız hiçbir şey indirmez.</p>
+<p>Bu gizlilik bağlantıların kendisini de korur. Şifre sıfırlama bağlantıları, özel belge bağlantıları ve hesap bağlantıları gizli belirteçler içerir ve bunları rastgele web sitelerine yapıştırmak o sırları teslim etmek olur. Bu araç yerel çalıştığı için hassas bir bağlantının yapısını bile açığa çıkarmadan inceleyebilirsiniz. Herhangi bir bağlantıdan şüphe duyduğunuzda önce buraya yapıştırın ve karar vermeden önce gerçek hedefi okuyun.</p>
+<h3>Çalışılmış örnek: şüpheli bir mesajı adım adım denetlemek</h3>
+<p>Sabah size paketinizin tutulduğunu söyleyen ve kısaltılmış bir bağlantı üzerinden küçük bir ücret isteyen bir mesaj geldiğini hayal edin. Dokunmadan önce bağlantıyı kopyalayıp buraya yapıştırın. Denetleyici bağlantının kısaltıldığını ve hedefin gizli olduğunu söyler; bu tek başına bir dur işaretidir. Kısaltmayı çözüp parcel-pay.secure-check.xyz gibi bir adres bulsanız bile önde rahatlatıcı bir alt alan adı, ucuz bir uzantı ve bildiğiniz kargo şirketiyle ilgisi olmayan gerçek bir alan adı görürsünüz.</p>
+<p>Bundan sonraki doğru hareket mesajla tartışmak değil onu atlamaktır: kargo şirketinin resmi uygulamasını veya kendiniz yazdığınız sitesini açın ve varsa gerçek takip numarasıyla arayın. Orada ücret veya tutulma yoksa mesaj dolandırıcılıktı ve kayıpsız bitti. Gerçek bir sorun varsa ödemelerin korunduğu hesabınızın içinde çözün. Bu bir dakikalık doğrulama, ailenize anlatacağınız bir uyarı hikâyesi ile hesabınızdan gerçek bir kayıp arasındaki farktır ve evde telefonu olan herkese öğretilmeye değer bir alışkanlıktır.</p>
+<p>Bu adımların hiçbirinin teknik uzmanlık gerektirmediğine dikkat edin: kopyala, yapıştır, gerçek alan adını oku, sonra resmi kapıdan gir. Dolandırıcı bağlantısının zekâsına değil hızınıza ve kaygınıza güvenir. Otuz saniye yavaşlayıp mesajın kaynağını ve zamanlamasını düşündüğünüzde çoğu hile, denetleyicinin tam sonucuna bile gerek kalmadan kendiliğinden çöker.</p>
+<p>Bu yöntemi bugün anne babanız ve çocuklarınızla paylaşın; sonraki mesaj ailenin herhangi bir telefonuna herhangi bir saatte ulaşabilir.</p>
+<p>Şüphe duyduğunuzda durmak her zaman tıklamaktan daha güvenlidir ve hiçbir şey kaybettirmez.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./fake-follower-checker.html" data-search="Sahte Takipçi Denetleyici Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden. fake follower checker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Sahte Takipçi Denetleyici</h3><p>Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden.</p></a><a class="tool-card" href="./bio-generator.html" data-search="Biyografi Oluşturucu Kendiniz hakkında birkaç kelimeden Instagram, TikTok veya YouTube için kısa ve keskin bir biyografi yazın. bio generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bio-generator"/></svg></div><h3>Biyografi Oluşturucu</h3><p>Kendiniz hakkında birkaç kelimeden Instagram, TikTok veya YouTube için kısa ve keskin bir biyografi yazın.</p></a><a class="tool-card" href="./caption-generator.html" data-search="Altyazı Oluşturucu Reels, Shorts ve gönderiler için dikkat çeken altyazılar yazın. Tarzı seçin, konuyu girin, altyazıyı anında alın. caption generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-caption-generator"/></svg></div><h3>Altyazı Oluşturucu</h3><p>Reels, Shorts ve gönderiler için dikkat çeken altyazılar yazın. Tarzı seçin, konuyu girin, altyazıyı anında alın.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>
