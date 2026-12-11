@@ -60,7 +60,7 @@
           "name": "Gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
+            "text": "Evet — bu sitedeki her araç sınırsız, kayıtsız ve bizim eklediğimiz filigranlar olmadan %100 ücretsizdir. Sonuçtaki tek filigran, kendinizin yazdığı metindir."
           }
         },
         {
@@ -68,7 +68,15 @@
           "name": "Verilerim gizli mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
+            "text": "Kesinlikle. Görsel tarayıcınızın içinde bir tuvale çizilir ve filigran orada eklenir. Fotoğrafınız hiçbir sunucuya yüklenmez ve sayfayı kapatmak onu siler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Filigranımda ne yazmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adınız, markanız, mağaza adınız ya da web siteniz — izleyicinin size geri ulaşmasını sağlayan şey. Kısa tutun: bir ila üç kelime ya da kısa bir web adresi fotoğrafta en iyi okunur."
           }
         },
         {
@@ -76,7 +84,7 @@
           "name": "Filigran görsellerimin çalınmasını engeller mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Rastgele kopyalamayı caydırır — kimse adınızın olduğu bir görseli yeniden yayınlamak istemez. Ama kırpılabilir veya kapatılabilir, bu yüzden tam koruma değildir."
+            "text": "Gündelik kopyalamayı caydırır ve sahibini belli eder, ancak kararlı biri köşeyi kesebilir, metni kapatabilir ya da silebilir. Onu bir imza ve caydırıcı sayın, kilit değil; orijinal dosyalarınızı da güvende tutun."
           }
         },
         {
@@ -84,7 +92,63 @@
           "name": "Hangi biçim indirilir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PNG. Orijinal, cihazınızda değiştirilmeden kalır — filigranlı kopya yeni bir dosya olarak kaydedilir."
+            "text": "Orijinal görselinizle aynı genişlik ve yükseklikte bir PNG dosyası. PNG metin kenarlarını keskin tutar ama dosya JPG'den büyük olabilir; bir web sitesi için küçük dosya gerekirse sonra sıkıştırın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Metin yerine logo görseli ekleyebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu araç yalnızca metin ekler — kelimelerinizi, açık ve koyu fotoğraflarda okunabilmesi için koyu konturlu kalın beyaz harflerle yazar. Logonuz çoğunlukla bir addan ibaretse o adı yazmak temiz ve tutarlı bir sonuç verir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En iyi konum hangisi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sağ alt klasik seçimdir ve çoğu konunun uzağında kalır. Yeniden kullanılmasını istemediğiniz önizleme görselleri için düşük saydamlıkla ortayı kullanın ve kesilmesi muhtemel köşelerden kaçının."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi saydamlığı kullanmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "0,4 ile 0,6 arası çoğu fotoğrafa uyar: net okunur ama resimden daha yüksek sesle konuşmaz. Büyük bir orta filigran için 0,25 civarına inin, yoğun bir arka planda küçük köşe imzası için 0,8 civarına çıkın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Birçok fotoğrafa aynı anda filigran ekleyebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu araç her seferinde tek görselle ilgilenir; basit ve gizli kalmasının nedeni budur. Bütün setin tutarlı görünmesi için her fotoğrafta aynı metni, konumu, saydamlığı ve boyutu kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Orijinal fotoğrafımı değiştirir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Cihazınızdaki orijinal dosya asla değiştirilmez. Araç ayrı bir filigranlı PNG oluşturur; böylece baskı, düzenleme ya da sahipliği kanıtlama için her zaman temiz bir kopyanız kalır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bu araçla filigran kaldırabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır — bu araç yalnızca kendi filigranınızı ekler. Temiz orijinali saklamanızın nedeni tam da budur: filigran bir kez görsele işlendi mi temizce kaldırmak zorlaşır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Telefonda çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Telefon, tablet ve bilgisayar tarayıcılarında kurulacak bir uygulama olmadan çalışır. Küçük ekranda boyutu ve saydamlığı doğru yargılamak için indirmeden önce önizlemeyi yakınlaştırın."
           }
         }
       ]
@@ -104,9 +168,52 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-watermark-adder"/></svg> Filigran Ekleyici</h1><p>Görsellerinize tarayıcınızda metin filigranı ekleyin — metni, şeffaflığı ve konumu seçin ve indirin.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="watermark-adder"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan bir görsel yükleyin.</li><li>Filigran metnini yazın — adınız veya siteniz.</li><li>Konumu ve şeffaflığı seçin.</li><li>Filigranlı görseli indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Filigran görsellerimin çalınmasını engeller mi?</summary><p>Rastgele kopyalamayı caydırır — kimse adınızın olduğu bir görseli yeniden yayınlamak istemez. Ama kırpılabilir veya kapatılabilir, bu yüzden tam koruma değildir.</p></details><details><summary>Hangi biçim indirilir?</summary><p>PNG. Orijinal, cihazınızda değiştirilmeden kalır — filigranlı kopya yeni bir dosya olarak kaydedilir.</p></details></div><div class="tool-guide"><h2>Filigranlar Tam Kılavuzu</h2><p>Filigran, görselinizdeki küçük bir imzadır — adınız veya siteniz, görseli bozmayacak kadar şeffaf ama sahipliği kanıtlayacak kadar net yazılır. Köşede veya düşük şeffaflıkla ortada en iyi çalışır. Rastgele hırsızlığı değersiz kılar: filigranınızı taşıyan bir görseli yeniden yayınlayan herkes işinizi tanıtır. Kararlı hırsızlığı engellemez — herkes bir köşeyi kırpabilir — ama orijinalin kimin olduğunu açıkça ortaya koyar ve çoğu fotoğrafçının ihtiyacı olan da budur. Ve her şey tarayıcınızda olur; görselleriniz asla yüklenmez.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html" data-search="Görsel Sıkıştırıcı Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-to-text.html" data-search="Görselden Metne (OCR) Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır. image to text"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Görselden Metne (OCR)</h3><p>Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır.</p></a><a class="tool-card" href="./meme-maker.html" data-search="Meme Yapıcı Saniyeler içinde meme yapın: görsel yükleyin, üst ve alt metin ekleyin, PNG indirin. meme maker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-meme-maker"/></svg></div><h3>Meme Yapıcı</h3><p>Saniyeler içinde meme yapın: görsel yükleyin, üst ve alt metin ekleyin, PNG indirin.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan tek bir görsel seçin — tarayıcınızın açabildiği JPG veya PNG gibi bir biçimde fotoğraf, ürün görseli ya da ekran görüntüsü.</li><li>Görselin altında önizlemenin ve kontrollerin belirmesini bekleyin.</li><li>Filigran metninizi yazın; örneğin adınız, markanız, mağaza adınız ya da web sitenizin adresi. Metni kısa tutun.</li><li>Bir konum seçin: sağ alt, sol alt, sağ üst, sol üst, orta veya alt orta.</li><li>Saydamlığı 0,1 ile 1 arasında ayarlayın. 0,5 civarından başlayın; metin zor okunuyorsa artırın, fotoğrafın önüne geçiyorsa azaltın.</li><li>Metin boyutunu 12 ile 120 arasında ayarlayın. Önizleme değiştirdikçe güncellenir ve boyut görselinizin genişliğine göre ölçeklenir.</li><li>Önizlemeyi dikkatle inceleyin: kelimeler normal boyutta okunabilmeli, ancak yüzleri, ürünü ya da önemli bir ayrıntıyı kapatmamalıdır.</li><li>“Download Watermarked PNG” düğmesine tıklayın ve yeni dosyayı kaydedin. Orijinal görsel boyutlarını korur ve adına “-watermarked” eklenir.</li><li>Temiz orijinali ayrı bir klasörde saklayın ve sonraki fotoğraf için aynı adımları tekrarlayın — bu araç her seferinde tek görselle çalışır.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç sınırsız, kayıtsız ve bizim eklediğimiz filigranlar olmadan %100 ücretsizdir. Sonuçtaki tek filigran, kendinizin yazdığı metindir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Görsel tarayıcınızın içinde bir tuvale çizilir ve filigran orada eklenir. Fotoğrafınız hiçbir sunucuya yüklenmez ve sayfayı kapatmak onu siler.</p></details><details><summary>Filigranımda ne yazmalı?</summary><p>Adınız, markanız, mağaza adınız ya da web siteniz — izleyicinin size geri ulaşmasını sağlayan şey. Kısa tutun: bir ila üç kelime ya da kısa bir web adresi fotoğrafta en iyi okunur.</p></details><details><summary>Filigran görsellerimin çalınmasını engeller mi?</summary><p>Gündelik kopyalamayı caydırır ve sahibini belli eder, ancak kararlı biri köşeyi kesebilir, metni kapatabilir ya da silebilir. Onu bir imza ve caydırıcı sayın, kilit değil; orijinal dosyalarınızı da güvende tutun.</p></details><details><summary>Hangi biçim indirilir?</summary><p>Orijinal görselinizle aynı genişlik ve yükseklikte bir PNG dosyası. PNG metin kenarlarını keskin tutar ama dosya JPG'den büyük olabilir; bir web sitesi için küçük dosya gerekirse sonra sıkıştırın.</p></details><details><summary>Metin yerine logo görseli ekleyebilir miyim?</summary><p>Bu araç yalnızca metin ekler — kelimelerinizi, açık ve koyu fotoğraflarda okunabilmesi için koyu konturlu kalın beyaz harflerle yazar. Logonuz çoğunlukla bir addan ibaretse o adı yazmak temiz ve tutarlı bir sonuç verir.</p></details><details><summary>En iyi konum hangisi?</summary><p>Sağ alt klasik seçimdir ve çoğu konunun uzağında kalır. Yeniden kullanılmasını istemediğiniz önizleme görselleri için düşük saydamlıkla ortayı kullanın ve kesilmesi muhtemel köşelerden kaçının.</p></details><details><summary>Hangi saydamlığı kullanmalıyım?</summary><p>0,4 ile 0,6 arası çoğu fotoğrafa uyar: net okunur ama resimden daha yüksek sesle konuşmaz. Büyük bir orta filigran için 0,25 civarına inin, yoğun bir arka planda küçük köşe imzası için 0,8 civarına çıkın.</p></details><details><summary>Birçok fotoğrafa aynı anda filigran ekleyebilir miyim?</summary><p>Bu araç her seferinde tek görselle ilgilenir; basit ve gizli kalmasının nedeni budur. Bütün setin tutarlı görünmesi için her fotoğrafta aynı metni, konumu, saydamlığı ve boyutu kullanın.</p></details><details><summary>Orijinal fotoğrafımı değiştirir mi?</summary><p>Hayır. Cihazınızdaki orijinal dosya asla değiştirilmez. Araç ayrı bir filigranlı PNG oluşturur; böylece baskı, düzenleme ya da sahipliği kanıtlama için her zaman temiz bir kopyanız kalır.</p></details><details><summary>Bu araçla filigran kaldırabilir miyim?</summary><p>Hayır — bu araç yalnızca kendi filigranınızı ekler. Temiz orijinali saklamanızın nedeni tam da budur: filigran bir kez görsele işlendi mi temizce kaldırmak zorlaşır.</p></details><details><summary>Telefonda çalışır mı?</summary><p>Evet. Telefon, tablet ve bilgisayar tarayıcılarında kurulacak bir uygulama olmadan çalışır. Küçük ekranda boyutu ve saydamlığı doğru yargılamak için indirmeden önce önizlemeyi yakınlaştırın.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Filigran Ekleyici — Tam Kılavuz</h2>
+<h3>Filigran nedir?</h3>
+<p>Filigran, bir görsele kimin yaptığını ya da kime ait olduğunu söylemek için konulan görünür işarettir. Kâğıt üzerinde filigranlar yüzyıllardır banknotlara ve belgelere basılır; fotoğrafta aynı fikir, resmin üzerine yazılan, fotoğrafın içinden görünmesi için genellikle yarı saydam olan bir ada, markaya ya da web sitesine dönüşür. Sessiz bir imzadır: görsel nereye ulaşırsa ulaşsın, izleyici çalışmanın sahibini görebilir.</p>
+<p>Mesele tam da bu yolculuktur. Fotoğraflar kaydedilir, iletilir, yeniden paylaşılır ve yayımladığınız sayfadan çok uzaklarda ekran görüntüsü alınır; açıklamalar ve krediler ilk kaybolan şeylerdir. Filigran ise görselin kendisinin içinde yolculuk eder, böylece adınız yolculuktan sağ çıkar. Kopyalamayı imkânsız yapmaz ama dürüst kullanımı kredilendirmeyi ve dürüst olmayan kullanımı fark etmeyi kolaylaştırır.</p>
+<h3>Metin filigranları ve logo filigranları</h3>
+<p>Filigranlar iki yaygın biçimde gelir. Logo filigranı grafik işaretinizi görsele yerleştirir; metin filigranı adınızı ya da web sitenizi harflerle yazar. Metin daha basittir ve çoğu zaman daha yararlıdır: küçük boyutlarda okunabilir, yabancıya sizi nerede bulacağını tam söyler ve önceden hazırlanmış saydam bir logo dosyası gerekmeden her fotoğrafta aynı görünür.</p>
+<p>Bu araç metin filigranları yapar. Kelimeleriniz koyu konturlu kalın beyaz harflerle çizilir; bu birleşim parlak gökyüzünde, koyu gölgelerde ve yoğun arka planlarda okunabilir kalsın diye seçilmiştir. Markanız adıyla tanınıyorsa — çoğu mağaza, fotoğrafçı ve içerik üreticisi gibi — temiz bir metin imzası hiçbir hazırlık olmadan logonun işini görür.</p>
+<h3>Doğru filigran metnini seçmek</h3>
+<p>Kısa, zekice olandan üstündür. Bir ila üç kelime ya da kısa bir web adresi, fotoğraf bir akışta küçük resme küçültüldüğünde bile bir bakışta okunabilir. Uzun cümleler sizi ya minicik harflere ya da resmin yarısını kapatmaya zorlar ve kimse onları okumaz. “© Adınız”, “Mağazanız” ya da “siteniz.com” hepsi işe yarar; tam bir slogan genellikle yaramaz.</p>
+<p>Her yerde aynı metni kullanın. Her fotoğraf aynı adı aynı tarzda taşıdığında insanlar kelimeleri okumadan çalışmanızı tanımaya başlar ve kopyalanan bir fotoğraf bile sizi tanıtır. Bir kez karar verin — ad, marka ya da web sitesi — ve fotoğraftan fotoğrafa değiştirmeye direnin. Filigranı etiketten markaya çeviren şey tutarlılıktır.</p>
+<h3>Konum: köşeler, orta ve alt orta</h3>
+<p>Bu araç altı konum sunar: sağ alt, sol alt, sağ üst, sol üst, orta ve alt orta. Köşeler, insanların keyifle bakmasını istediğiniz bitmiş iş için nazik seçimdir: imza sahnenin kenarında oturur ve konuyla nadiren yarışır. Sağ alt, bir ressamın tuvalini imzalaması gibi köklü gelenektir ve izleyicinin gözü içgüdüsel olarak oraya gider.</p>
+<p>Orta, koruyucu seçimdir. Ortadaki büyük, soluk bir ad resmi yok etmeden kesilip atılamaz; fotoğrafçıların henüz ödenmemiş müşteri önizlemelerinde kullanmasının nedeni budur. Alt orta, iki alt köşenin de yoğun olduğu geniş afişlere ve ürün fotoğraflarına uyar. Hangisini seçerseniz seçin metni yüzlerden, gözlerden ve ürünün kendisinden uzak tutun — konunun üzerindeki filigran dürüst izleyicileri hırsızlardan daha çok rahatsız eder.</p>
+<table><thead><tr><th>Konum</th><th>En uygun</th><th>Dikkat</th></tr></thead><tbody><tr><td>Sağ alt</td><td>Bitmiş fotoğraflar, portföyler, sosyal gönderiler</td><td>Kolay kesilir</td></tr><tr><td>Sol alt / üst köşeler</td><td>Sağ alt köşesi yoğun fotoğraflar</td><td>Gökyüzü ya da başlıklarla çakışabilir</td></tr><tr><td>Orta</td><td>Önizlemeler, ödenmemiş müşteri işi</td><td>Çok güçlü olursa dikkat dağıtır</td></tr><tr><td>Alt orta</td><td>Afişler, geniş ürün fotoğrafları</td><td>Açıklamaları ya da fiyatları kapatabilir</td></tr></tbody></table>
+<h3>Saydamlık, açıklandı</h3>
+<p>Saydamlık metnin ne kadar katı görüneceğini denetler: 0,1 neredeyse hayalet, 1 tamamen katı beyaz. Varsayılan 0,5 akıllıca bir ortadır: kelimeler net okunur, yine de fotoğraf ana olay olarak kalır. Kural olarak filigran büyüdükçe saydamlık düşmelidir — ortadaki büyük bir ad 0,25 değerinde resmi gizlemeden korurken küçük bir köşe imzası çok az yer kapladığı için 0,7 ya da 0,8 değerini kaldırabilir.</p>
+<p>Saydamlığı soyut olarak değil gerçek fotoğraf üzerinde yargılayın. 0,5 değerindeki beyaz metin parlak gökyüzünde kaybolur ve koyu arka planda bağırır; bu aracın harflerin çevresine koyu kontur eklemesinin nedeni budur: kontur kelimeleri iki durumda da okunabilir tutar. Normal boyutta kendi adınızı okumak için gözlerinizi kısmak zorundaysanız saydamlığı artırın; gözünüz konudan önce metne gidiyorsa azaltın.</p>
+<h3>Boyut ve okunabilirlik</h3>
+<p>Boyut ayarı 12 ile 120 arasında uzanır, 36 değerinden başlar ve görselinizin genişliğine göre ölçeklenir — böylece aynı ayar küçük bir ekran görüntüsünde ve büyük bir kamera fotoğrafında orantılı görünür. Bu ölçeklenme önemlidir çünkü fotoğraflar birçok boyutta izlenir: bilgisayarda tam ekran, akışta yarım ekran ve arama sonuçlarında minicik küçük resim. Tam boyutta zarif ama küçük resimde görünmez bir filigran işinin yalnızca yarısını yapıyordur.</p>
+<p>Hedef baskın olmak değil okunabilir olmaktır. Pratik bir sınav olarak önizlemeyi zihninizde posta pulu boyutuna küçültün: her harfi okuyamasanız bile orada bir ad olduğunu anlayabilmelisiniz. Çok uzun metin büyük boyutta görselden daha geniş de uzanabilir; kelimeleriniz uzunsa bütün imza çerçevenin içinde rahatça oturana kadar boyutu küçültün ya da metni kısaltın.</p>
+<h3>Ürün fotoğrafları ve çevrimiçi mağazalar için filigranlar</h3>
+<p>Satıcılar görsel hırsızlığını çoğu kişiden daha çok hisseder: bir rakip ürün fotoğrafınızı alır, aynı malı daha ucuza listeler ve fotoğrafçılığınız onun stoğunu satmaya başlar. Ürün fotoğraflarının üzerindeki mağaza adınız ya da web sitenizle filigran bu hileyi belli ve çekici olmayan hâle getirir; mutlu bir müşteri fotoğrafınızı paylaştığında mağaza adınız da onunla paylaşılır — her iletimde ve yeniden paylaşımda ücretsiz reklam.</p>
+<p>Mağaza filigranlarını düzenli ve kataloğun tamamında aynı tutun. Mağazanın tek marka görünmesi için her listede aynı konumu ve saydamlığı kullanın, alıcıların rengi ve ayrıntıyı yargılayabilmesi için metni ürünün kendisinden uzak tutun ve müşterilerin okuması gereken ölçü tablolarının ya da etiketlerin üzerine asla filigran koymayın. Pazar yeri listeleri için önce platform kurallarını denetleyin; bazı pazar yerleri ana liste görsellerindeki metni sınırlar.</p>
+<h3>Fotoğrafçılar, portföyler ve müşteri önizlemeleri</h3>
+<p>Fotoğrafçılar için filigran iki farklı iş görür. Portföy ve sosyal medya işinde köşedeki ölçülü imza adınızı inşa eder: her paylaşım kredinizi hiç girmeyeceğiniz odalara taşır. Müşteri önizlemelerinde — ödemeden önce gönderilen galeride — daha güçlü orta filigran işin kendisini korur, çünkü temiz ekran görüntüsü alınabilen bir önizlemenin bedeli belki hiç ödenmez.</p>
+<p>Gücü duruma uydurun ve müşterilere ne bekleyeceklerini söyleyin: önizlemeler görünür işaret taşır, teslim edilen finaller temizdir ya da yalnızca üzerinde anlaşılan küçük imzayı taşır. Bu tek beklenti cümlesi yanlış anlamaların çoğunu önler. Düğün, etkinlik ve okul fotoğrafçıları bu önizleme ve final düzenini on yıllardır kullanır; tek fark artık işareti saniyeler içinde, tarayıcıda, kurulacak yazılım olmadan uygulayabilmenizdir.</p>
+<h3>Krediyi kaybetmeden sosyal medyada paylaşmak</h3>
+<p>Sosyal platformlar açıklamaları siler, görselleri sıkıştırır ve kaydedip yeniden paylaşmayı teşvik eder; böylece bir fotoğraf düzinelerce sayfaya ulaşabilir ve adınız yakınında hiçbir yerde olmaz. Filigran, kopyala-yapıştır ile resimden ayrılamayan kredidir. Bir gönderi takipçilerinizin ötesinde yayıldığında da yardım eder: resmi beğenen yeni izleyiciler üzerinde yazılı adı arayıp asıl üreticiyi — sizi — bulabilir.</p>
+<p>İşareti platformu düşünerek yerleştirin. Hikâyeler ve reels görselleri uzun biçimlere keser, akışlar karelere keser ve profil ızgaraları yeniden keser; bu yüzden en uç köşedeki imza bazı görünümlerde kesilebilir. Metni çerçevenin biraz içinde tutmak ya da kesilmesi beklenen görseller için alt ortayı kullanmak, adınızı fotoğrafınızın sıkıştırılacağı biçimlerin daha çoğunda görünür tutar.</p>
+<h3>Filigranın dürüst sınırları</h3>
+<p>Filigran gündelik kopyalamayı caydırır; kararlı hırsızlığı önlemez. Köşe imzası saniyeler içinde kesilebilir. Orta işareti kapatılabilir, bulanıklaştırılabilir ya da modern düzenleme ve yapay zekâ araçlarıyla şaşırtıcı derecede temiz kaldırılabilir. Ekran görüntüleri dosyayı tamamen yok sayar. Filigranın bir görseli hırsızlığa dayanıklı yaptığını vaat eden biri bir şey satıyordur ve buna inanmak en iyi işinizi açıkta bırakabilir.</p>
+<p>Bu yüzden filigranı bütün savunma değil bir katman olarak kullanın. Tam çözünürlüklü orijinaller yerine web boyutunda kopyalar yayımlayın, temiz ana dosyaları özel tutun ve bir kopya ortaya çıktığında sahipliği belli etmesi için görünür ada güvenin. Uygulamada kopyalamanın çoğu kararlı değil tembeldir: insanlar buldukları en kolay görseli yeniden kullanır ve üzerinde başkasının adını net taşıyan bir fotoğraf nadiren en kolay seçimdir.</p>
+<h3>Orijinaller, telif hakkı ve sahipliği kanıtlamak</h3>
+<p>En güçlü sahiplik kanıtınız filigran değildir — yalnızca sizde olan temiz orijinal dosyadır; tercihen kameradan doğrudan tam çözünürlüklü hâli, tarihi ve varsa daha eski taslaklarıyla saklanmış. Bir anlaşmazlık çıkarsa söz konusu kopyadan daha büyük ve temiz bir orijinal sunmak, bir imzayı işaret etmekten çok daha iyi çözer işi, çünkü o dosyaya yalnızca üretici sahiptir.</p>
+<p>Basit bir alışkanlık kurun: hiç paylaşılmayan bir orijinaller klasörü ve yayımlamak için onlardan yapılan filigranlı kopyalar. Orijinalin üzerine filigranlı hâliyle asla yazmayın ve yedeği ayrı bir yerde tutun. Çoğu ülkede telif hakkı fotoğraf çekildiği anda kendiliğinden üreticiye aittir ama kanıtlayamadığınız hakları uygulamak zordur — arşivlenmiş orijinal kanıtınızdır, filigran da insanları size geri götüren işaret levhasıdır.</p>
+<h3>Gizlilik ve bu araç nasıl çalışır</h3>
+<p>Her şey kendi cihazınızda olur. Bir görsel seçtiğinizde tarayıcınız onu bir tuvale çizer, metninizi seçtiğiniz konum, boyut ve saydamlıkla üzerine yazar ve sonucu indirmek için PNG dosyasına çevirir — görselinizin adına “-watermarked” eklenmiş, orijinal boyutlarda. Fotoğraf asla yüklenmez, hesap gerekmez ve sayfayı kapatmak çalışma kopyasını atar.</p>
+<p>Bu gizlilik önemlidir çünkü insanların korumak istediği fotoğraflar çoğu zaman yabancı bir sunucuya vermeyi en az istedikleridir: yayımlanmamış ürün çekimleri, müşteri işi, aile resimleri. Ayrıca aracın telefon, tablet ya da bilgisayarda aynı çalışması, her seferinde tek görsel, istediğiniz kadar kez demektir. İmzanızı ekleyin, kopyayı indirin, orijinali güvende tutun — ve adınızın işinizle yolculuk etmesine izin verin.</p>
+<h3>Kullanıma göre hazır pratik ayarlar</h3>
+<p>Nereden başlayacağınızı bilmiyorsanız bu denenmiş ayarları kullanıp fotoğrafınıza göre uyarlayın. Bitmiş bir sosyal gönderi fotoğrafı için: sağ alt, 0,5 saydamlık, 36 boyut ve yalnızca adınız ya da siteniz. Bedeli ödenmemiş müşteri önizlemesi için: orta, 0,25 saydamlık, 72 ya da daha büyük boyut; ad resmin kalbinden geçsin. Mağaza ürünü için: alt orta ya da sağ alt, 0,45 saydamlık ve malı kapatmayan orta bir boyut. Makale ya da blog görseli için: sağ alt yoğunsa sol alt; küçük resimlerin kesmemesi için metni çerçevenin biraz içinde tutun.</p>
+<p>Ayar ne olursa olsun indirmeden önce sonucu üç boyutta denetleyin: resmi açan kişinin göreceği tam boyutta, akışta görüneceği küçük boyutta ve aramada görüneceği küçük resim boyutunda. Ad ilk ikisinde okunuyor ve üçüncüde rahatsız etmiyorsa ayarınız doğrudur. Başarılı ayarı telefonunuzda bir nota kaydedin — metin, konum, saydamlık ve boyut — böylece her sonraki fotoğraf yeniden denemeden aynı imzayı taşır ve bütün işiniz tanınan tek elden çıkmış görünür.</p>
+<table><thead><tr><th>Kullanım</th><th>Konum</th><th>Saydamlık</th><th>Boyut</th></tr></thead><tbody><tr><td>Bitmiş sosyal gönderi</td><td>Sağ alt</td><td>0,5</td><td>36</td></tr><tr><td>Ödenmemiş müşteri önizlemesi</td><td>Orta</td><td>0,25</td><td>72 ya da büyük</td></tr><tr><td>Mağaza ürünü</td><td>Alt orta</td><td>0,45</td><td>Orta</td></tr><tr><td>Makale görseli</td><td>Sol alt</td><td>0,5</td><td>36</td></tr></tbody></table><p>Bu sayılar yasa değil başlangıç noktasıdır. Koyu bir fotoğraf daha az saydamlık, açık ve yoğun bir fotoğraf daha çoğu isteyebilir; uzun bir ad çerçevede kalmak için daha küçük boyut isteyebilir. Deneyin, karşılaştırın ve kendi fotoğraflarınızda işe yarayanı sabitleyin; çünkü tanınan tek sabit imza, her fotoğrafta yeni denemeden iyidir.</p>
 </div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html" data-search="Görsel Sıkıştırıcı Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-to-text.html" data-search="Görselden Metne (OCR) Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır. image to text"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-to-text"/></svg></div><h3>Görselden Metne (OCR)</h3><p>Herhangi bir görselden veya ekran görüntüsünden metni tarayıcınızda çıkarın — İngilizce ve Urduca çalışır.</p></a><a class="tool-card" href="./meme-maker.html" data-search="Meme Yapıcı Saniyeler içinde meme yapın: görsel yükleyin, üst ve alt metin ekleyin, PNG indirin. meme maker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-meme-maker"/></svg></div><h3>Meme Yapıcı</h3><p>Saniyeler içinde meme yapın: görsel yükleyin, üst ve alt metin ekleyin, PNG indirin.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>
 <footer class="site-footer"><div class="wrap">
