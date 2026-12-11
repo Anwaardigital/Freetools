@@ -56,54 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
+                "@type": "Question",
+                "name": "Is this Base64 tool really free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Encoding and decoding are completely free, with no sign-up, no limit on text length, and no watermark. Use it as often as you like for development, study or everyday conversions."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
+                "@type": "Question",
+                "name": "Is my text uploaded anywhere?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Conversion happens entirely in your browser with JavaScript on this page. Your text, tokens and decoded content are never sent to a server, stored or shared, so it is safe for sensitive strings you would not paste into a random website."
+                }
         },
         {
-          "@type": "Question",
-          "name": "What is Base64 encoding used for?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Base64 converts binary data into plain ASCII text so it can travel safely through systems that only handle text — email attachments (MIME), embedding images directly in HTML/CSS as data URIs, storing binary blobs in JSON, and passing tokens in URLs and HTTP headers."
-          }
+                "@type": "Question",
+                "name": "What is Base64 used for?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It carries binary or non-ASCII data through text-only systems: email attachments, images embedded in HTML or CSS as data URIs, binary values inside JSON, configuration secrets, and tokens in headers. Wherever bytes must survive as plain characters, Base64 is the usual answer."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is Base64 a form of encryption?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Base64 is an encoding, not encryption — anyone can decode it instantly. Never use Base64 to 'protect' passwords or secrets. For real security, use proper encryption like AES or hashing like bcrypt or Argon2."
-          }
+                "@type": "Question",
+                "name": "Is Base64 encryption?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No, and this is the most important fact on the page. Base64 is an encoding anyone can reverse instantly with no key, as this very tool proves. Never use it to protect passwords or secrets; use real encryption for secrecy and proper password hashing for credentials."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Why does my decoded text show strange characters?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The input was probably not valid Base64, or the original bytes were not UTF-8 text (for example, an encoded image). Check for missing padding characters (=) at the end, stray spaces or line breaks, and make sure you pasted the complete string."
-          }
+                "@type": "Question",
+                "name": "Does it work with Urdu, Arabic, Hindi and emoji?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Text is first converted to UTF-8 bytes, so every language and emoji encodes correctly and decodes back exactly. For example, سلام encodes to 2LPZhNin2YU= and decodes back to سلام, with no corruption."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Can I encode images or files, not just text?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Use the file upload option to encode any file — images, PDFs, audio — into a Base64 string. This is exactly how developers create data URIs like data:image/png;base64,... for embedding small assets directly in web pages."
-          }
+                "@type": "Question",
+                "name": "Can I encode an image or file here?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. This tool handles text only: there is no file upload, and the output is a text result you copy. To turn an image into a data URI you need a file-to-Base64 converter that reads the file bytes; this page deliberately stays simple and text-focused."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why does decoding say \"Error: invalid Base64\"?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Either the input is not valid standard Base64 — missing characters, illegal symbols, or the URL-safe - and _ alphabet — or it decodes to bytes that are not UTF-8 text, such as an encoded image. Check completeness first, then check what the string actually contains."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why is the encoded text longer than the original?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Base64 turns every 3 bytes into 4 characters, so output is about one third larger than the input, plus padding. That overhead is the price of using only safe characters; it is normal and expected, not a sign something went wrong."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What are the = signs at the end?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Padding. Because input is processed in groups of three bytes, one or two = signs are added when the last group is short, so the output length is always a multiple of four. Keep them when you copy; some strict decoders require them."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What is Base64URL, and does this tool support it?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Base64URL is the variant used in URLs and JWT tokens: it replaces + with - and / with _, and often drops padding. This tool uses standard Base64, so convert - back to + and _ back to / before decoding a token here."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I decode a JWT login token with this?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "You can read its parts after converting the URL-safe characters, since the header and payload are Base64URL-encoded JSON. But remember the payload is only encoded, not encrypted: never share tokens, and never trust a decoded payload without verifying the signature."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Does whitespace or line breaks matter when decoding?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Leading and trailing whitespace is trimmed automatically, and browsers ignore internal line breaks when decoding, so strings copied from emails usually work. Still, the cleanest input is one unbroken line with its padding intact."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -120,19 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-base64"/></svg> Base64 Encoder / Decoder</h1><p>Encode text to Base64 or decode Base64 back to readable text. Useful for developers handling encoded data or API payloads. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="base64"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste or type your text into the input box — or switch to file mode to encode an image or binary file.</li><li>Choose 'Encode' to convert text to Base64, or 'Decode' to convert Base64 back to readable text.</li><li>Click the convert button and the result appears instantly in the output box below.</li><li>Copy the result with one click, or download it as a .txt file for use in code, configs, or emails.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What is Base64 encoding used for?</summary><p>Base64 converts binary data into plain ASCII text so it can travel safely through systems that only handle text — email attachments (MIME), embedding images directly in HTML/CSS as data URIs, storing binary blobs in JSON, and passing tokens in URLs and HTTP headers.</p></details><details><summary>Is Base64 a form of encryption?</summary><p>No. Base64 is an encoding, not encryption — anyone can decode it instantly. Never use Base64 to 'protect' passwords or secrets. For real security, use proper encryption like AES or hashing like bcrypt or Argon2.</p></details><details><summary>Why does my decoded text show strange characters?</summary><p>The input was probably not valid Base64, or the original bytes were not UTF-8 text (for example, an encoded image). Check for missing padding characters (=) at the end, stray spaces or line breaks, and make sure you pasted the complete string.</p></details><details><summary>Can I encode images or files, not just text?</summary><p>Yes. Use the file upload option to encode any file — images, PDFs, audio — into a Base64 string. This is exactly how developers create data URIs like data:image/png;base64,... for embedding small assets directly in web pages.</p></details></div>
-<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0"> Complete Guide to Base64 Encoding</h2><p>Base64 is one of those quiet workhorses of the internet: almost every developer uses it weekly, yet few could explain exactly how it works. This guide covers what Base64 is, why it exists, where you will encounter it, and the practical pitfalls to avoid — plus how to use this free tool effectively.</p>
-<h3>What Base64 actually does</h3>
-<p>Computers store everything as bytes (values 0–255), but many older text-based systems — email, URLs, JSON, XML, HTTP headers — can corrupt or reject raw binary bytes. Base64 solves this by mapping every 3 bytes of input to 4 characters drawn from a safe 64-character alphabet (A–Z, a–z, 0–9, +, /). Because 3 bytes become 4 characters, encoded output is always about 33% larger than the input. If the input length is not a multiple of 3, padding characters (=) are appended — that is why many Base64 strings end with one or two equals signs.</p>
+<div class="howto"><h2>How to use</h2><ol><li>Type or paste your text into the top box. It can be any language — English, Urdu, Arabic, Hindi, Turkish or Persian — and can include emoji and line breaks; the tool encodes it as UTF-8.</li><li>To encode, click <strong>Encode → Base64</strong>. The Base64 result appears instantly in the lower box, as one unbroken line ending in = padding if the length requires it.</li><li>To decode, paste a Base64 string into the top box instead and click <strong>Decode Base64 →</strong>. Leading and trailing spaces are trimmed for you automatically.</li><li>Read the result in the lower box. If decoding was impossible you will see "Error: invalid Base64" — check you pasted the complete string, with no missing characters at the end.</li><li>If your string uses the URL-safe alphabet with - and _ characters, convert those back to + and / first, because this decoder expects standard Base64 and will reject the URL-safe variant.</li><li>Click <strong>Copy Result</strong> to copy the output to your clipboard, ready to paste into code, a configuration file, an email or a message.</li><li>Remember there is no file upload and no download button: this is a text tool. For an image or document, you need a file-to-Base64 converter; pasting binary content here will not work.</li><li>Test round-trips when accuracy matters: encode your text, then decode the result and confirm you get the original back character for character before you rely on it.</li><li>Never treat the output as protection. Anyone can decode Base64 in seconds, so do not use it to hide passwords or private information from anyone.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this Base64 tool really free?</summary><p>Yes. Encoding and decoding are completely free, with no sign-up, no limit on text length, and no watermark. Use it as often as you like for development, study or everyday conversions.</p></details><details><summary>Is my text uploaded anywhere?</summary><p>No. Conversion happens entirely in your browser with JavaScript on this page. Your text, tokens and decoded content are never sent to a server, stored or shared, so it is safe for sensitive strings you would not paste into a random website.</p></details><details><summary>What is Base64 used for?</summary><p>It carries binary or non-ASCII data through text-only systems: email attachments, images embedded in HTML or CSS as data URIs, binary values inside JSON, configuration secrets, and tokens in headers. Wherever bytes must survive as plain characters, Base64 is the usual answer.</p></details><details><summary>Is Base64 encryption?</summary><p>No, and this is the most important fact on the page. Base64 is an encoding anyone can reverse instantly with no key, as this very tool proves. Never use it to protect passwords or secrets; use real encryption for secrecy and proper password hashing for credentials.</p></details><details><summary>Does it work with Urdu, Arabic, Hindi and emoji?</summary><p>Yes. Text is first converted to UTF-8 bytes, so every language and emoji encodes correctly and decodes back exactly. For example, سلام encodes to 2LPZhNin2YU= and decodes back to سلام, with no corruption.</p></details><details><summary>Can I encode an image or file here?</summary><p>No. This tool handles text only: there is no file upload, and the output is a text result you copy. To turn an image into a data URI you need a file-to-Base64 converter that reads the file bytes; this page deliberately stays simple and text-focused.</p></details><details><summary>Why does decoding say "Error: invalid Base64"?</summary><p>Either the input is not valid standard Base64 — missing characters, illegal symbols, or the URL-safe - and _ alphabet — or it decodes to bytes that are not UTF-8 text, such as an encoded image. Check completeness first, then check what the string actually contains.</p></details><details><summary>Why is the encoded text longer than the original?</summary><p>Base64 turns every 3 bytes into 4 characters, so output is about one third larger than the input, plus padding. That overhead is the price of using only safe characters; it is normal and expected, not a sign something went wrong.</p></details><details><summary>What are the = signs at the end?</summary><p>Padding. Because input is processed in groups of three bytes, one or two = signs are added when the last group is short, so the output length is always a multiple of four. Keep them when you copy; some strict decoders require them.</p></details><details><summary>What is Base64URL, and does this tool support it?</summary><p>Base64URL is the variant used in URLs and JWT tokens: it replaces + with - and / with _, and often drops padding. This tool uses standard Base64, so convert - back to + and _ back to / before decoding a token here.</p></details><details><summary>Can I decode a JWT login token with this?</summary><p>You can read its parts after converting the URL-safe characters, since the header and payload are Base64URL-encoded JSON. But remember the payload is only encoded, not encrypted: never share tokens, and never trust a decoded payload without verifying the signature.</p></details><details><summary>Does whitespace or line breaks matter when decoding?</summary><p>Leading and trailing whitespace is trimmed automatically, and browsers ignore internal line breaks when decoding, so strings copied from emails usually work. Still, the cleanest input is one unbroken line with its padding intact.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Base64 Encoder / Decoder — Complete Guide</h2>
+<p>Base64 is the internet's quiet translator: it turns any data into plain letters, digits and two symbols so that systems built for text can carry it safely. Email attachments, embedded images, login tokens and API payloads all pass through it every day. This free tool encodes text to Base64 and decodes it back, entirely in your browser, with full support for Urdu, Arabic, Hindi, Turkish, Persian and emoji. This guide explains how the encoding works, exactly what this tool does and does not do, and the mistakes — above all treating Base64 as secrecy — that cause real harm.</p>
+<h3>What Base64 is, and why it exists</h3>
+<p>Computers store everything as bytes, values from 0 to 255, but much of the internet's plumbing was built for text. Email, URLs, JSON, XML and HTTP headers can mangle or reject raw binary bytes, and non-English text can be corrupted by systems that assume plain ASCII. Base64 solves this by re-expressing any bytes using only 64 safe characters: A to Z, a to z, 0 to 9, plus + and /. The result is dull-looking but indestructible in transit.</p><p>That dullness is the point. Base64 is not compression, not encryption and not a file format; it is a transport costume that lets arbitrary data travel through text-only channels and arrive bit-for-bit identical. Once you see it that way, its appearances everywhere — attachments, tokens, embedded images, configuration files — stop being mysterious and start being predictable.</p>
+<h3>How the encoding works: three bytes become four characters</h3>
+<p>The mechanics are simple enough to follow once. Input bytes are taken three at a time, giving 24 bits. Those bits are split into four groups of six, and each six-bit value, from 0 to 63, selects one character from the 64-character alphabet. So the three letters Man become the four characters TWFu. If the final group has only one or two bytes, the output is padded with one or two = signs so its length stays a multiple of four, which is why Hello becomes SGVsbG8=.</p><p>Two consequences follow immediately. Encoded output is always about a third larger than the input, because four characters carry three bytes. And the transformation is perfectly reversible with no key, no password and no secret: decoding is just the same table read backwards. Keep both facts in mind and most Base64 surprises disappear.</p>
+<h3>Exactly what this tool does</h3>
+<p>This page is a focused text converter with two buttons. <strong>Encode → Base64</strong> takes whatever you typed or pasted, converts it to UTF-8 bytes first, and then Base64-encodes those bytes. The UTF-8 step is what makes Urdu, Arabic, Hindi, Turkish, Persian, Chinese and emoji all work correctly, instead of the corruption older ASCII-only tools produced. <strong>Decode Base64 →</strong> reverses the journey: it trims surrounding whitespace, decodes the Base64 to bytes, and interprets those bytes as UTF-8 text.</p><p>The result appears in the lower box ready to copy with the Copy Result button. Everything runs locally in your browser, instantly, with no account and no length limit imposed by a server. If decoding cannot produce valid UTF-8 text, you get a clear "Error: invalid Base64" message rather than garbled output, which is your cue to check the input using the troubleshooting section below.</p>
+<h3>What this tool does not do</h3>
+<p>Honest limits save wasted time. This tool does not accept file uploads, so it cannot turn an image, PDF or audio file into Base64, and it cannot turn a Base64 string back into a downloadable file. It does not produce data URIs with the data:image/png;base64, prefix, wrap output into lines, or offer the URL-safe alphabet as an option. There is no download button; copying the result is the way out.</p><p>It also refuses, by design, to display decoded bytes that are not text. Paste the Base64 of an image and you will get the invalid Base64 error, not because the string is wrong but because the bytes are not UTF-8. For file work, use a dedicated file-to-Base64 converter; for text, tokens and configuration values, this page is exactly the right size of tool.</p>
+<h3>Worked examples you can verify</h3>
+<p>Try these in the tool and watch the pattern. Encoding <code>Hello</code> gives <code>SGVsbG8=</code>, with one padding sign because five bytes leave a short final group. Encoding <code>Hello, world!</code> gives <code>SGVsbG8sIHdvcmxkIQ==</code>. Encoding the Urdu and Arabic word <code>سلام</code> gives <code>2LPZhNin2YU=</code>: eight UTF-8 bytes become twelve characters. Decode any of those strings and the original returns exactly, punctuation, spaces and script intact.</p><p>A developer example: the text <code>user:pass</code> encodes to <code>dXNlcjpwYXNz</code>, which is precisely what an HTTP Basic authorization header carries after the word Basic. Seeing that with your own eyes teaches the security lesson better than any warning: the password is not hidden at all, merely re-spelled, and anyone who intercepts it can read it with a tool like this one.</p>
 <h3>Where you will meet Base64 in the wild</h3>
-<p><strong>Data URIs:</strong> Small images embedded directly in HTML or CSS look like data:image/png;base64,iVBORw0... — no separate image request needed. <strong>Email:</strong> Attachments are Base64-encoded inside MIME messages. <strong>APIs and tokens:</strong> JWT tokens (the three dot-separated segments in modern web logins) are Base64URL-encoded JSON. <strong>Basic auth:</strong> The Authorization: Basic header is just Base64 of username:password — visible to anyone, which is why it must only travel over HTTPS. <strong>Config files:</strong> Kubernetes secrets, .env blobs, and CI pipelines routinely carry Base64 payloads.</p>
-<h3>Base64 vs Base64URL</h3>
-<p>Standard Base64 uses + and /, which have special meanings in URLs. The URL-safe variant swaps them for - and _ and often drops the = padding. If you are decoding a token from a URL and getting errors, try converting - back to +, _ back to /, and re-adding padding before decoding.</p>
-<h3>Common mistakes</h3>
-<p>Treating Base64 as encryption is the classic blunder — it provides zero secrecy. Another is encoding already-encoded data twice, producing unreadable output. Whitespace and line breaks inside the string (common when copying from emails or terminals) will break strict decoders; this tool strips them automatically. Finally, remember the 33% size overhead: Base64-encoding a 3 MB image gives you a 4 MB string, so it is only sensible for small assets.</p>
-<h3>Privacy note</h3>
-<p>Encoding and decoding happen entirely in your browser. Tokens, credentials, and file contents never leave your device — safe to use with sensitive strings you would never paste into a random website.</p></div>
+<p>Email is the oldest home: attachments are Base64-encoded inside MIME messages so they survive text-based mail servers. The web embeds small images and fonts directly in HTML and CSS as data URIs, trading a separate request for a longer document. APIs return binary values, signatures and keys as Base64 strings inside JSON, because JSON has no byte type. Configuration systems, from Kubernetes secrets to CI environment variables, store awkward values Base64-encoded so special characters cannot break parsers.</p><p>Login tokens are the example most people have handled without knowing: a JWT is three Base64URL segments joined by dots, and its middle segment decodes to readable JSON claims about the user. Recognising these shapes in logs, headers and config files turns confusion into comprehension, and a safe local decoder like this one is the right way to inspect them.</p>
+<h3>Base64 is not encryption: the security rule</h3>
+<p>Repeat it until it is reflex: Base64 provides zero secrecy. It has no key, no password and no randomness; a child with this page can reverse it. Yet real systems still get breached because someone stored passwords Base64-encoded believing them protected, or hid an API key in client-side code under a layer of encoding that any visitor could peel off in seconds.</p><p>Use the right tool for each job. For secrecy in transit, use HTTPS. For stored secrets, use proper encryption with managed keys. For passwords, use a dedicated hashing function such as bcrypt or Argon2, never encoding and never plain text. Base64's job is transport, and judged as transport it is excellent; judged as a lock, it is a drawing of a lock.</p>
+<h3>Standard Base64 versus Base64URL</h3>
+<p>The standard alphabet contains + and /, which have special meanings in URLs, and = padding, which can also cause trouble in addresses. The URL-safe variant, Base64URL, swaps + for - and / for _, and usually omits padding. JWTs, many API tokens and URL parameters use this variant, so a string containing - or _ is a strong hint about where it came from.</p><p>This tool speaks standard Base64. To decode a Base64URL string here, first replace every - with + and every _ with /, and add = padding until the length is a multiple of four if your source stripped it. Then decode as normal. Going the other way, encode here and swap the characters before placing the result in a URL, or better, use a proper URL encoder for address components.</p>
+<h3>Troubleshooting: when decoding fails</h3>
+<p>The error message has a short list of usual causes. First, incompleteness: a copied string missing its final characters, especially padding, may fail or decode to truncated text, so re-copy from the source. Second, the wrong alphabet: - and _ characters mean Base64URL, which needs converting as described above. Third, contamination: quotation marks, brackets or a data URI prefix pasted along with the string will break decoding, so paste only the Base64 characters themselves.</p><p>Fourth, and most confusing, the string may be perfectly valid Base64 of something that is not text: an image, a PDF, compressed data or encrypted bytes. This tool then reports invalid Base64 because the bytes are not UTF-8, which is actually useful information about what you are holding. Finally, double encoding happens in the wild: if decoded output still looks like Base64, decode once more and see whether readable text appears.</p>
+<h3>Size overhead and when not to use Base64</h3>
+<p>Every three bytes become four characters, so Base64 inflates data by roughly a third, and text in scripts like Urdu or Arabic, at two bytes per character in UTF-8, grows more in character count than English. For a token or a small icon that cost is trivial. For a three-megabyte photo it produces a four-megabyte string, slows parsing, defeats image caching, and bloats every page that embeds it.</p><p>So embed with judgement. Data URIs suit tiny icons and critical above-the-fold graphics where saving a request matters; ordinary images belong in files with proper caching and compression. Likewise, storing large binaries Base64-encoded in a database or JSON payload is usually a design smell. Base64 is for crossing text-only boundaries, not for making data smaller or databases happier.</p>
+<h3>A practical workflow for developers and students</h3>
+<p>Use this page as a bench tool. When an API returns an opaque string, decode it here locally to see whether it is JSON, a timestamp or plain text, without sending a possibly sensitive token to an unknown server. When building a test fixture, encode sample text and paste the result into your code or config. When a colleague sends an encoded value in a ticket, decode it to understand the bug before replying.</p><p>Build two habits around it. Always round-trip: encode, decode, compare, before trusting a value in production. And treat decoded content as untrusted input, because attackers happily Base64-encode payloads to slip past casual inspection; decoding reveals, it does not sanitise. With those habits, a humble converter becomes part of professional debugging rather than a source of surprises.</p>
+<h3>Privacy: conversion never leaves your browser</h3>
+<p>The strings people paste into Base64 tools are often exactly the ones that should not travel: tokens, credentials from headers, configuration secrets, private messages in another script. This tool converts locally with JavaScript in your browser tab. Nothing you type is uploaded, logged or stored on any server, and closing the tab discards it.</p><p>That local design also means no queues, no accounts and no server-imposed size limits; the only limit is your device's memory. The responsibility that comes with it is yours as well: because nothing is saved for you, keep your own copies of important values, and remember that decoding someone else's token reveals its contents to you, so handle what you learn with the same care as the token itself.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-base64-online.html"><h3>How to Encode and Decode Base64 Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Encode text to Base64 or decode it back in seconds with a free browser tool. Step-by-step 2026 guide: real uses, examples and an important security warning.</p></a><a class="tool-card" href="../blog/how-to-count-words-online.html"><h3>How to Count Words Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count words, characters, sentences and reading time online for free. Complete 2026 guide to word counting for essays, SEO, social media and publishing — no signup needed.</p></a><a class="tool-card" href="../blog/how-to-character-counter-online.html"><h3>How to Count Characters Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count characters, spaces and lines in real time with our free character counter. Step-by-step guide — perfect for tweets, bios, essays, meta titles and SMS limits.</p></a></div></div>
