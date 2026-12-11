@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مفت اوسط رنگ تلاش کنندہ — کسی بھی تصویر سے اوسط اور غالب رنگ پائیں | مفت پرائیویسی ٹولز</title>
+<meta name="description" content="کوئی بھی تصویر اپ لوڈ یا ڈراپ کریں اور اس کا اوسط رنگ اور غالب رنگ HEX، RGB اور HSL کوڈ کے ساتھ پائیں۔ کلک کر کے کاپی کریں، پیلیٹ ڈاؤن لوڈ کریں — مفت، نجی، براؤزر میں۔">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مفت اوسط رنگ تلاش کنندہ — کسی بھی تصویر سے اوسط اور غالب رنگ پائیں | مفت پرائیویسی ٹولز">
+<meta property="og:description" content="کوئی بھی تصویر اپ لوڈ یا ڈراپ کریں اور اس کا اوسط رنگ اور غالب رنگ HEX، RGB اور HSL کوڈ کے ساتھ پائیں۔ کلک کر کے کاپی کریں، پیلیٹ ڈاؤن لوڈ کریں — مفت، نجی، براؤزر میں۔">
+<meta property="og:url" content="https://freetools.anwaardigital.com/ur/tools/average-color-finder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/ur/tools/average-color-finder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/average-color-finder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/average-color-finder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/average-color-finder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "اوسط رنگ تلاش کنندہ",
+      "url": "https://freetools.anwaardigital.com/ur/tools/average-color-finder.html",
+      "description": "کوئی بھی تصویر اپ لوڈ یا ڈراپ کریں اور اس کا اوسط رنگ اور غالب رنگ HEX، RGB اور HSL کوڈ کے ساتھ پائیں۔ کلک کر کے کاپی کریں، پیلیٹ ڈاؤن لوڈ کریں — مفت، نجی، براؤزر میں۔",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "ur"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "کیا اوسط رنگ تلاش کنندہ مفت ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جی ہاں۔ رنگ نکالنا، کوڈ کاپی کرنا اور پیلیٹ ڈاؤن لوڈ کرنا سب مفت ہے، بغیر سائن اپ اور بغیر حد کہ آپ کتنی تصاویر پروسیس کرتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا میری تصویر کہیں اپ لوڈ ہوتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نہیں۔ تصویر آپ کے براؤزر کے اندر کینوس پر بنائی جاتی ہے اور پکسل مقامی طور پر پڑھے جاتے ہیں۔ کچھ سرور پر نہیں بھیجا جاتا، اس لیے نجی تصاویر اور گاہک کے کام کے لیے محفوظ ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تصویر کا اوسط رنگ کیا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "یہ ہر پکسل کا اوسط ہے: تمام سرخ قدریں، تمام سبز قدریں اور تمام نیلی قدریں جوڑیں، پھر پکسل تعداد سے تقسیم کریں۔ نتیجہ وہ ایک رنگ ہے جو تصویر مکمل دھندلی کرنے پر بنتی۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "غالب رنگ کیا ہیں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "غالب رنگ وہ رنگ خاندان ہیں جو تصویر کا سب سے بڑا حصہ ڈھانپتے ہیں۔ ٹول ملتے جلتے پکسل ایک ساتھ گروہ بناتا ہے اور آٹھ سب سے بڑے گروہ درج کرتا ہے، ہر ایک اپنے اوسط اور تصویر کے اس حصے فیصد کے ساتھ جو وہ ڈھانپتا ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اوسط سرمئی یا میلا کیوں لگتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "کیونکہ مخالف رنگ ایک دوسرے کو منسوخ کرتے ہیں۔ نیلے آسمان اور نارنجی غروب والی تصویر سرمئی بھورے کی طرف اوسط ہوتی ہے، حالانکہ کوئی رنگ سرمئی نہیں۔ ٹھیک تب غالب رنگ اکیلے اوسط سے زیادہ مفید ہوتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کون سی تصویری صورتیں کام کرتی ہیں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جو کچھ آپ کا براؤزر دکھا سکے: زیادہ تر براؤزرز میں PNG، JPG، WebP، GIF، BMP اور AVIF۔ متحرک GIF کا پہلا فریم استعمال ہوتا ہے۔ بہت بڑی تصاویر رفتار کے لیے چھوٹی نمونہ لی جاتی ہیں، جس سے نتیجہ مشکل سے بدلتا ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "شفاف پکسل کیسے سنبھالے جاتے ہیں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تقریباً مکمل شفاف پکسل نظر انداز ہوتے ہیں، اس لیے شفاف پس منظر والا لوگو لوگو کا ہی اوسط دیتا ہے، غیر مرئی کالے یا سفید کے مرکب کا نہیں۔ نیم شفاف پکسل اپنے محفوظ رنگ پر گنے جاتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HEX، RGB اور HSL کا مطلب کیا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "یہ ایک ہی رنگ لکھنے کے تین طریقے ہیں۔ HEX (#2563EB) ویب معیار ہے، RGB سرخ، سبز اور نیلے کی مقدار 0 سے 255 درج کرتا ہے، اور HSL رنگت، سیرابی اور ہلکا پن بتاتا ہے، جو ہاتھ سے ایڈجسٹ کرنا آسان ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا اپ لوڈ کے بجائے تصویر چسپاں کر سکتا ہوں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جی ہاں۔ کہیں بھی تصویر کاپی کریں — اسکرین شاٹ، براؤزر تصویر — پھر اس صفحے پر Ctrl+V دبائیں۔ چسپاں کی گئی تصویر بالکل ڈراپ یا منتخب فائل جیسی پروسیس ہوتی ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اوسط رنگ کس کام آ سکتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ڈیزائنر اسے لوڈنگ عارضی جگہ، تصویر کے پیچھے میل کھاتے پس منظر، کارڈ اور عنوان کے تھیم رنگ، اور تصویر پر آرام سے بیٹھنے والے متن رنگ منتخب کرنے کے لیے استعمال کرتے ہیں۔ یہ تصویر کی مجموعی رنگت بتانے کا تیز طریقہ بھی ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "بڑی تصاویر چھوٹی نمونہ کیوں لی جاتی ہیں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "6000×4000 تصویر میں 24 ملین پکسل ہوتے ہیں؛ سب پڑھنا سست ہے اور اوسط تقریباً کچھ نہیں بدلتا۔ ٹول نمونہ لینے سے پہلے سب سے لمبی طرف 300 پکسل کرتا ہے، نتیجہ درست اور فوری رکھتے ہوئے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا پیلیٹ ڈاؤن لوڈ کر سکتا ہوں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جی ہاں۔ TXT فائل اوسط اور غالب رنگ HEX، RGB اور HSL کوڈ کے ساتھ درج کرتی ہے۔ PNG بصری پٹی ہے ہر رنگ، اس کا HEX کوڈ اور حصہ کے ساتھ — گاہک یا ٹیم کے ساتھ مشترکہ کرنے کے لیے مفید۔"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> مفت پرائیویسی ٹولز</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">ہوم</a><a href="../index.html#tools">تمام ٹولز</a><a href="../about.html">ہمارے بارے میں</a><a href="../faq.html">اکثر پوچھے جانے والے سوالات</a><a href="../blog.html">بلاگ</a><a href="../contact.html">رابطہ کریں</a><a href="../privacy.html">پرائیویسی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">ہوم</a> / تصویری ٹولز / اوسط رنگ تلاش کنندہ</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg> اوسط رنگ تلاش کنندہ</h1><p>کوئی بھی تصویر ڈراپ کریں اور فوراً اس کا اوسط رنگ اور غالب رنگ پائیں، ہر ایک کے HEX، RGB اور HSL کوڈ کے ساتھ۔ کسی نمونے پر کلک کر کے کاپی کریں، یا مکمل پیلیٹ ڈاؤن لوڈ کریں۔ مفت اور نجی — تصویر کبھی آپ کے براؤزر سے باہر نہیں جاتی۔</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="average-color-finder">
+<div class="t-drop" id="av-drop" role="button" tabindex="0"><strong>یہاں تصویر ڈراپ کریں، یا منتخب کرنے کے لیے کلک کریں</strong><br>PNG، JPG، WebP، GIF — یا Ctrl+V سے تصویر چسپاں کریں۔ کچھ اپ لوڈ نہیں ہوتا۔<input type="file" id="av-file" accept="image/*" style="display:none"></div>
+<p class="t-status" id="av-status" aria-live="polite"></p>
+<div id="av-results" style="display:none">
+<img id="av-preview" alt="" style="max-width:100%;max-height:320px;border-radius:12px;border:1px solid var(--border)">
+<p class="mc-counts" id="av-info"></p>
+<h3 style="margin-top:20px">اوسط رنگ</h3>
+<div class="t-big" id="av-big" title="کسی رنگ پر کلک کر کے اس کا HEX کوڈ کاپی کریں۔" style="cursor:pointer"></div>
+<table class="t-table"><tbody id="av-avg-table"></tbody></table>
+<h3 style="margin-top:20px">غالب رنگ</h3>
+<p class="mc-counts">کسی رنگ پر کلک کر کے اس کا HEX کوڈ کاپی کریں۔</p>
+<div class="t-swatches" id="av-swatches"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="av-txt">پیلیٹ ڈاؤن لوڈ کریں (TXT)</button><button class="btn secondary" type="button" id="av-png">پیلیٹ ڈاؤن لوڈ کریں (PNG)</button><button class="btn secondary" type="button" id="av-clear">صاف کریں</button></div>
+</div>
+<canvas id="av-canvas" style="display:none"></canvas>
+</div>
+<div class="howto"><h2>استعمال کا طریقہ</h2><ol><li>تصویر کو نقطہ دار خانے پر کھینچیں، فائل منتخب کرنے کے لیے خانے پر کلک کریں، یا کلپ بورڈ سے تصویر چسپاں کرنے کے لیے <strong>Ctrl+V</strong> دبائیں۔</li><li>ٹول آپ کے براؤزر میں کینوس پر تصویر کا نمونہ لیتا ہے۔ آپ کی تصویر <strong>کبھی کہیں اپ لوڈ نہیں</strong> ہوتی۔</li><li>پہلے <strong>اوسط رنگ</strong> پڑھیں: ایک بڑا نمونہ، اس کے نیچے جدول میں HEX، RGB اور HSL کوڈ کے ساتھ۔</li><li>پھر <strong>غالب رنگ</strong> دیکھیں: آٹھ رنگ خاندان جو تصویر کا زیادہ تر حصہ ڈھانپتے ہیں، ہر ایک اپنے حصے فیصد کے ساتھ۔</li><li>کسی نمونے پر کلک کریں — اوسط یا غالب — اس کا <strong>HEX کوڈ</strong> کلپ بورڈ پر کاپی کرنے کے لیے۔</li><li>اوسط رنگ کو پس منظر، تصویر لوڈ ہوتے وقت عارضی جگہ، یا تصویر سے میل کھاتے تھیم رنگ کے طور پر استعمال کریں۔</li><li>غالب رنگوں سے ڈیزائن، پیشکش یا تصویر کے آس پاس ویب سائٹ حصے کے لیے پیلیٹ بنائیں۔</li><li><strong>پیلیٹ ڈاؤن لوڈ کریں (TXT)</strong> دبا کر ہر کوڈ اپنے نوٹس یا کوڈ کے لیے متنی فائل میں محفوظ کریں۔</li><li><strong>پیلیٹ ڈاؤن لوڈ کریں (PNG)</strong> دبا کر بصری پیلیٹ پٹی محفوظ کریں جسے آپ مشترکہ کر سکیں یا ڈیزائن میں ڈال سکیں۔</li><li><strong>صاف کریں</strong> دبائیں اور دوسری تصویر ڈراپ کر کے دہرائیں۔ شفاف پکسل نظر انداز ہوتے ہیں، اس لیے شفافیت پر لوگو درست کام کرتے ہیں۔</li></ol></div>
+<div class="faq"><h2>اکثر پوچھے جانے والے سوالات</h2><details><summary>کیا اوسط رنگ تلاش کنندہ مفت ہے؟</summary><p>جی ہاں۔ رنگ نکالنا، کوڈ کاپی کرنا اور پیلیٹ ڈاؤن لوڈ کرنا سب مفت ہے، بغیر سائن اپ اور بغیر حد کہ آپ کتنی تصاویر پروسیس کرتے ہیں۔</p></details><details><summary>کیا میری تصویر کہیں اپ لوڈ ہوتی ہے؟</summary><p>نہیں۔ تصویر آپ کے براؤزر کے اندر کینوس پر بنائی جاتی ہے اور پکسل مقامی طور پر پڑھے جاتے ہیں۔ کچھ سرور پر نہیں بھیجا جاتا، اس لیے نجی تصاویر اور گاہک کے کام کے لیے محفوظ ہے۔</p></details><details><summary>تصویر کا اوسط رنگ کیا ہے؟</summary><p>یہ ہر پکسل کا اوسط ہے: تمام سرخ قدریں، تمام سبز قدریں اور تمام نیلی قدریں جوڑیں، پھر پکسل تعداد سے تقسیم کریں۔ نتیجہ وہ ایک رنگ ہے جو تصویر مکمل دھندلی کرنے پر بنتی۔</p></details><details><summary>غالب رنگ کیا ہیں؟</summary><p>غالب رنگ وہ رنگ خاندان ہیں جو تصویر کا سب سے بڑا حصہ ڈھانپتے ہیں۔ ٹول ملتے جلتے پکسل ایک ساتھ گروہ بناتا ہے اور آٹھ سب سے بڑے گروہ درج کرتا ہے، ہر ایک اپنے اوسط اور تصویر کے اس حصے فیصد کے ساتھ جو وہ ڈھانپتا ہے۔</p></details><details><summary>اوسط سرمئی یا میلا کیوں لگتا ہے؟</summary><p>کیونکہ مخالف رنگ ایک دوسرے کو منسوخ کرتے ہیں۔ نیلے آسمان اور نارنجی غروب والی تصویر سرمئی بھورے کی طرف اوسط ہوتی ہے، حالانکہ کوئی رنگ سرمئی نہیں۔ ٹھیک تب غالب رنگ اکیلے اوسط سے زیادہ مفید ہوتے ہیں۔</p></details><details><summary>کون سی تصویری صورتیں کام کرتی ہیں؟</summary><p>جو کچھ آپ کا براؤزر دکھا سکے: زیادہ تر براؤزرز میں PNG، JPG، WebP، GIF، BMP اور AVIF۔ متحرک GIF کا پہلا فریم استعمال ہوتا ہے۔ بہت بڑی تصاویر رفتار کے لیے چھوٹی نمونہ لی جاتی ہیں، جس سے نتیجہ مشکل سے بدلتا ہے۔</p></details><details><summary>شفاف پکسل کیسے سنبھالے جاتے ہیں؟</summary><p>تقریباً مکمل شفاف پکسل نظر انداز ہوتے ہیں، اس لیے شفاف پس منظر والا لوگو لوگو کا ہی اوسط دیتا ہے، غیر مرئی کالے یا سفید کے مرکب کا نہیں۔ نیم شفاف پکسل اپنے محفوظ رنگ پر گنے جاتے ہیں۔</p></details><details><summary>HEX، RGB اور HSL کا مطلب کیا ہے؟</summary><p>یہ ایک ہی رنگ لکھنے کے تین طریقے ہیں۔ HEX (#2563EB) ویب معیار ہے، RGB سرخ، سبز اور نیلے کی مقدار 0 سے 255 درج کرتا ہے، اور HSL رنگت، سیرابی اور ہلکا پن بتاتا ہے، جو ہاتھ سے ایڈجسٹ کرنا آسان ہے۔</p></details><details><summary>کیا اپ لوڈ کے بجائے تصویر چسپاں کر سکتا ہوں؟</summary><p>جی ہاں۔ کہیں بھی تصویر کاپی کریں — اسکرین شاٹ، براؤزر تصویر — پھر اس صفحے پر Ctrl+V دبائیں۔ چسپاں کی گئی تصویر بالکل ڈراپ یا منتخب فائل جیسی پروسیس ہوتی ہے۔</p></details><details><summary>اوسط رنگ کس کام آ سکتا ہے؟</summary><p>ڈیزائنر اسے لوڈنگ عارضی جگہ، تصویر کے پیچھے میل کھاتے پس منظر، کارڈ اور عنوان کے تھیم رنگ، اور تصویر پر آرام سے بیٹھنے والے متن رنگ منتخب کرنے کے لیے استعمال کرتے ہیں۔ یہ تصویر کی مجموعی رنگت بتانے کا تیز طریقہ بھی ہے۔</p></details><details><summary>بڑی تصاویر چھوٹی نمونہ کیوں لی جاتی ہیں؟</summary><p>6000×4000 تصویر میں 24 ملین پکسل ہوتے ہیں؛ سب پڑھنا سست ہے اور اوسط تقریباً کچھ نہیں بدلتا۔ ٹول نمونہ لینے سے پہلے سب سے لمبی طرف 300 پکسل کرتا ہے، نتیجہ درست اور فوری رکھتے ہوئے۔</p></details><details><summary>کیا پیلیٹ ڈاؤن لوڈ کر سکتا ہوں؟</summary><p>جی ہاں۔ TXT فائل اوسط اور غالب رنگ HEX، RGB اور HSL کوڈ کے ساتھ درج کرتی ہے۔ PNG بصری پٹی ہے ہر رنگ، اس کا HEX کوڈ اور حصہ کے ساتھ — گاہک یا ٹیم کے ساتھ مشترکہ کرنے کے لیے مفید۔</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>اوسط رنگ تلاش کنندہ — مکمل گائیڈ</h2>
+<h3>اوسط رنگ تلاش کنندہ کیا ہے؟</h3>
+<p>اوسط رنگ تلاش کنندہ مکمل تصویر کو ان رنگوں میں گھٹاتا ہے جو اسے متعین کرتے ہیں۔ مرکزی عدد اوسط ہے: ہر پکسل کی سرخ، سبز اور نیلی قدریں جوڑ کر پکسل تعداد سے تقسیم کی گئیں۔ اس کے ساتھ، غالب رنگ ان چند رنگ خاندانوں کو دکھاتے ہیں جو واقعی تصویر ڈھانپتے ہیں، جو عام طور پر ڈیزائنر سچ مچ چاہتا ہے۔</p>
+<p>آپ اسے تصویر، لوگو، اسکرین شاٹ یا فن پارہ دیتے ہیں؛ وہ کوڈ لوٹاتا ہے جو آپ CSS، ڈیزائن ٹول یا دستاویز میں چسپاں کر سکیں۔ سب کچھ آپ کے براؤزر میں کینوس پر ہوتا ہے، اس لیے تصویر خود کہیں سفر نہیں کرتی۔</p>
+<h3>اوسط کیسے حساب ہوتا ہے</h3>
+<p>تصویر چھپے کینوس پر بنائی جاتی ہے، اس طرح چھوٹی کی گئی کہ سب سے لمبی طرف 300 پکسل ہو۔ پھر ہر پکسل پڑھا جاتا ہے: شفاف پکسل چھوڑے جاتے ہیں، اور سرخ، سبز اور نیلے چینل الگ الگ جوڑے جاتے ہیں۔ ہر مجموعے کو گنے گئے پکسلوں سے تقسیم کرنا اوسط رنگ دیتا ہے، HEX اور RGB کوڈ کے لیے مکمل اعداد میں گول کیا گیا۔</p>
+<p>پہلے چھوٹا کرنا جان بوجھ کر سودا ہے: 24 میگا پکسل تصویر اور اس کا 300 پکسل نسخہ کے اوسط 255 میں ایک قدم کے حصے سے مختلف ہوتے ہیں، لیکن چھوٹا نسخہ ملی سیکنڈ میں پڑھا جاتا ہے۔ آپ کو وہی جواب فوراً ملتا ہے، فون پر بھی۔</p>
+<h3>غالب رنگ کیسے ملتے ہیں</h3>
+<p>اکیلا اوسط رنگین تصویر کی کہانی چھپاتا ہے، اس لیے ٹول پکسل کو رنگ خاندانوں میں بھی گروہ بناتا ہے۔ ہر چینل اپنے اوپر والے تین بٹ تک گھٹایا جاتا ہے، 512 ممکنہ بالٹیاں دیتے ہوئے؛ ایک ہی بالٹی میں گرنے والے پکسل قریبی رشتہ دار ہیں۔ بالٹیاں گنی جاتی ہیں، آٹھ سب سے بڑی جیتتی ہیں، اور ہر ایک اپنے پکسلوں کے سچے اوسط اور تصویر میں اپنے حصے کے ساتھ دکھائی جاتی ہے۔</p>
+<p>اسے کوانٹائزیشن کہتے ہیں، اور یہ GIF پیلیٹ اور تصویر کمپریشن کے پیچھے وہی بنیادی خیال ہے۔ آٹھ رنگ عملی پیلیٹ سائز ہے: آسمان، جلد، سایہ اور نمایاں رنگ پکڑنے کے لیے کافی، ڈیزائن میں اختیارات میں ڈوبے بغیر استعمال کرنے کے لیے کافی کم۔</p>
+<h3>اوسط بمقابلہ غالب: کون سا استعمال کریں؟</h3>
+<p>اوسط تب استعمال کریں جب ایک رنگ چاہیے جو مکمل تصویر کی نمائندگی کرے: تصویر لوڈ ہوتے وقت عارضی پس منظر، مصنوعات کی تصویر کے پیچھے نرم پس منظر، یا کارڈ کے لیے تھیم رنگت۔ یہ تصویر ایک رنگت میں دھندلی ہے، اس لیے ہمیشہ ہم آہنگی رکھتی ہے۔</p>
+<p>غالب رنگ تب استعمال کریں جب پیلیٹ چاہیے: لوگو سے برانڈ رنگ، تصویر کے آس پاس بنی پیشکش کے لیے رنگ منصوبہ، یا خاکے سے میل کھاتے چارٹ رنگ۔ حصہ فیصد بتاتے ہیں کون سے رنگ قیادت کرتے ہیں اور کون سے نمایاں ہیں۔</p>
+<h3>HEX، RGB اور HSL پڑھنا</h3>
+<p>HEX رنگ کو ہیکساڈیسیمل اعداد کے تین جوڑوں کے طور پر لکھتا ہے — #2563EB سرخ 0x25، سبز 0x63، نیلا 0xEB ہے۔ یہ وہ صورت ہے جو CSS، ڈیزائن ٹول اور برانڈ رہنما اصول توقع کرتے ہیں، اسی لیے نمونے پر کلک کرنا HEX کوڈ کاپی کرتا ہے۔</p>
+<p>RGB وہی مقداریں اعشاری میں بتاتا ہے، فی چینل 0 سے 255۔ HSL رنگ کو رنگت (رنگ چکر پر زاویہ)، سیرابی (کتنا زندہ) اور ہلکا پن (کتنا روشن) کے طور پر دوبارہ بتاتا ہے۔ HSL ایڈجسٹ کرنا سب سے آسان ہے: رنگت رکھیں، ہلکے رنگ کے لیے ہلکا پن بڑھائیں، سائے کے لیے گھٹائیں۔</p>
+<h3>ویب ڈیزائن میں اوسط رنگ استعمال کرنا</h3>
+<p>کلاسیکی ترکیب «دھندلا آغاز» عارضی جگہ ہے: تصویر کنٹینر کا پس منظر اوسط رنگ پر سیٹ کریں، اور ترتیب تصویر لوڈ ہوتے وقت جان بوجھ کر لگتی ہے، سفید چمکنے کے بجائے۔ خبروں کی سائٹیں اور گیلریاں صفحات کو تیز محسوس کرانے کے لیے ٹھیک یہی استعمال کرتی ہیں۔</p>
+<p>اوسط رنگ محفوظ حصہ پس منظر بھی بناتے ہیں۔ تصویر کو اس کے اپنے اوسط سے رنگی پٹی پر رکھیں، HSL میں ہلکا کیا گیا، اور ترکیب ڈیزائن کی گئی لگتی ہے، ڈالی گئی نہیں۔ تصویر پر متن کے لیے، صرف اوسط کے خلاف نہیں، غالب گہرے یا ہلکے رنگ کے خلاف تضاد جانچیں۔</p>
+<h3>تصویر سے پیلیٹ بنانا</h3>
+<p>سب سے بڑے حصوں والے دو یا تین غالب رنگوں سے شروع کریں — وہ آپ کی بنیاد ہیں۔ پھر چھوٹا حصہ رنگ تلاش کریں جو ابھرتا ہو؛ وہ اکثر وہ نمایاں رنگ ہے جو فوٹوگرافر یا مصور چاہتا تھا، اور بٹن و نمایاں حصے تصویر سے جڑا محسوس کراتا ہے۔</p>
+<p>PNG پیلیٹ ڈاؤن لوڈ کریں اور ڈیزائن فائل کے پاس رکھیں۔ پیلیٹ میلا لگے تو حصے یاد رکھیں: تصویر کا 2% ڈھانپنے والا رنگ پھر بھی ڈیزائن کی قیادت کر سکتا ہے، اسے صرف ترقی چاہیے۔ پیلیٹ بنانا انتخاب ہے، جمہوریت نہیں۔</p>
+<h3>اوسط سرمئی کیوں ہوتے ہیں</h3>
+<p>تکمیلی رنگ ایک دوسرے کو بے اثر کرتے ہیں۔ نیلا آسمان جمع نارنجی جلد جمع سبز گھاس اس سرمئی رنگت میں اوسط ہوتی ہے جو تصویر میں کہیں نہیں نظر آتی۔ یہ ریاضی ہے، خرابی نہیں: قوس قزح کا اوسط سرمئی ہے۔</p>
+<p>اوسط پھیکا لگے تو اس کے بجائے غالب فہرست پر بھروسا کریں۔ اور جب زندہ تصویر سے سچ مچ ایک نمائندہ رنگ چاہیے، سب سے بڑا غالب رنگ منتخب کریں — یہ تصویر کا اصل رنگ ہے، سب سے بڑے ووٹ کے ساتھ۔</p>
+<h3>شفاف تصاویر اور لوگو</h3>
+<p>لوگو عام طور پر شفاف پس منظر والے PNG آتے ہیں۔ اگر شفاف پکسل کالے گنے جاتے، ہر لوگو اوسط کالے کی طرف کھنچتا۔ یہ ٹول تقریباً صفر غیر شفافیت والے پکسل چھوڑتا ہے، اس لیے آپ کو فن پارے کا ہی اوسط ملتا ہے۔</p>
+<p>ایک احتیاط: نیم شفاف پکسل اپنے محفوظ رنگ پر گنے جاتے ہیں، کیونکہ فائل وہی رنگ ڈیٹا رکھتی ہے۔ نرم سائے یا واٹر مارک کے لیے عام طور پر وہی چاہیے۔ نتیجہ حیران کرے تو تصویر کو پہلے سفید یا کالے پر ہموار کر کے موازنہ کریں۔</p>
+<h3>عملی مثال</h3>
+<p>ساحل کی تصویر لیں: ہلکی ریت، فیروزی سمندر، نیلا آسمان، سرخ چھتری۔ اوسط نرم نیلا سرمئی نکلتا ہے — خوشگوار، اور لوڈنگ عارضی جگہ کے طور پر عمدہ۔ غالب رنگ اصل کہانی بتاتے ہیں: آسمان نیلا 34%، ریت 27%، سمندر سبز 22%، گہرا سایہ 9%، اور چھتری سرخ صرف 2%۔</p>
+<p>اس تصویر کے آس پاس صفحہ بنانے والا ڈیزائنر عنوانات کے لیے آسمان نیلا، حصہ پس منظر کے لیے ریت لے گا، اور اس 2% سرخ کو بٹن و لنک پر ترقی دے گا۔ ایک اپ لوڈ نے مکمل منصوبہ بنایا، کوڈ چسپاں کرنے کے لیے تیار۔</p>
+<h3>ٹالنے کے قابل عام غلطیاں</h3>
+<ul>
+<li><strong>اوسط کو پیلیٹ استعمال کرنا:</strong> ایک میلی رنگت پس منظر ہے، منصوبہ نہیں — غالب رنگ استعمال کریں۔</li>
+<li><strong>حصے نظر انداز کرنا:</strong> 40% پر غالب رنگ اور 3% پر ایک مختلف کردار نبھاتے ہیں؛ اسی کے مطابق ڈیزائن کریں۔</li>
+<li><strong>تضاد بھولنا:</strong> اوسط رنگ پر متن کو بھیجنے سے پہلے پھر بھی تضاد جانچ چاہیے۔</li>
+<li><strong>سرحد والا چھوٹا نمونہ لینا:</strong> سفید فریم اور لیٹر باکس پٹیاں بھی پکسل ہیں، اور وہ ووٹ دیتے ہیں۔</li>
+<li><strong>چھپائی درستی توقع کرنا:</strong> اسکرین RGB اوسط درست CMYK چھپائی رنگوں میں نہیں بدلتے۔</li>
+<li><strong>نجی تصاویر بے ترتیب سائٹوں پر اپ لوڈ کرنا:</strong> یہ ٹول مقامی کام کرتا ہے، اس لیے کبھی ضرورت نہیں۔</li>
+</ul>
+<h3>رازداری</h3>
+<p>آپ کی تصویر آپ کے اپنے براؤزر ٹیب میں کینوس پر پروسیس ہوتی ہے۔ یہ اپ لوڈ، محفوظ یا کہیں بھیجی نہیں جاتی — صفحہ بند کریں اور وہ گئی۔ یہ ٹول کو غیر شائع شدہ مصنوعات تصاویر، گاہک لوگو، خاندانی تصاویر اور نجی معلومات والے اسکرین شاٹ کے لیے محفوظ بناتا ہے۔</p>
+<p>پیلیٹ ڈاؤن لوڈ بھی مقامی طور پر بنتے ہیں، متنی فائل یا براؤزر میں بنائے PNG کے طور پر۔ آپ کی تصویر کے بارے میں کچھ بھی — اس کا اوسط رنگ بھی نہیں — آپ کا آلہ نہیں چھوڑتا جب تک آپ خود پیلیٹ مشترکہ کرنا نہ منتخب کریں۔</p>
+<h3>ڈیزائنرز کے لیے عملی طریقہ کار</h3>
+<p>جب گاہک تصویر بھیجے اور میل کھاتا ڈیزائن مانگے، تصویر پہلے یہاں ڈراپ کریں۔ پس منظر کے لیے اوسط، ساخت کے لیے اوپر والے دو غالب رنگ، اور بٹن کے لیے چھوٹا حصہ نمایاں رنگ نوٹ کریں۔ PNG پیلیٹ ڈاؤن لوڈ کریں اور منصوبہ فولڈر میں رکھیں تاکہ ہر بعد کا فیصلہ ماخذ تصویر کے خلاف جانچا جا سکے۔</p>
+<p>مجموعے کی ہر اہم تصویر کے لیے عمل دہرائیں — مصنوعات کی حد، گیلری، مہم — اور پیلیٹ ساتھ ساتھ موازنہ کریں۔ ساتھ رہنے والی تصاویر غالب خاندان مشترکہ کرتی ہیں؛ بیرونی پیلیٹ کا مطلب عام طور پر تصویر جو ٹکرائے گی، ترتیب تک پہنچنے سے پہلے پکڑی گئی۔</p>
+<p>کوڈ درست ہیں لیکن بحث مشکل۔ پیلیٹ مشترکہ کرتے وقت، ہر HEX کوڈ کو سادہ نام سے جوڑیں — «آسمان نیلا، #4A90D9» — تاکہ گاہک اور ساتھی اعداد زور سے پڑھے بغیر رنگوں پر بات کر سکیں۔ غالب حصے بھی مدد کرتے ہیں: «ریت رنگ جو تصویر کا چوتھائی ڈھانپتا ہے» کسی کوڈ سے تیز نمونہ پہچانتا ہے۔</p>
+<p>TXT پیلیٹ منصوبہ فائلوں کے ساتھ رکھیں۔ مہینوں بعد، جب کوئی پوچھے ویب سائٹ وہ خاص نیلا کیوں استعمال کرتی ہے، پیلیٹ فائل ثبوت سے جواب دیتی ہے: یہ تصویر سے ہی آیا، اندازہ نہیں، ناپا گیا۔</p>
+<p>نمونہ نتیجہ اس تصویر پر منحصر ہے جو آپ دیتے ہیں۔ اگر تصویر میں سرحدیں، متن یا ایسے حصے ہوں جو پیلیٹ میں نہیں چاہتے، ڈراپ کرنے سے پہلے اسے اہم علاقے میں کاٹیں۔ بڑے سفید پس منظر پر مصنوعات تصویر غالب سفید دے گی جو مصنوعات کے اپنے رنگوں پر حاوی ہوگا، اور کاٹنا اسے فوراً حل کرتا ہے۔</p>
+<p>بھاری کمپریشن پر بھی توجہ دیں: کم معیار JPG کناروں کے آس پاس رنگ ہالے رکھتے ہیں جو غالب خاندانوں کو تھوڑا آلودہ کرتے ہیں۔ شک ہو تو اعلیٰ معیار اصل نسخہ نمونہ لیں، اوسط اور غالب رنگ صاف اور سچ کے قریب ہوں گے۔</p>
+</div>
+<div class="related"><h2>متعلقہ ٹولز</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>کلر پکر</h3><p>کوئی بھی رنگ بصری طور پر چنیں اور کاپی کے لیے فوراً HEX اور RGB ویلیوز حاصل کریں۔ مفت۔</p></a><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX سے RGB کنورٹر</h3><p>HEX کلر کوڈ کو RGB ویلیو میں اور واپس، فوری تبدیل کریں۔ مفت۔</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>تصویر کمپریسر</h3><p>کوالٹی سلائیڈر کے ساتھ تصاویر کا سائز کم کریں، JPG اور WebP آؤٹ پٹ کے ساتھ۔ مفت۔</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخری اپ ڈیٹ: 11 دسمبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> مفت پرائیویسی ٹولز</h4><p>90 مفت آن لائن ٹولز۔ بغیر سائن اپ — سب کچھ آپ کے براؤزر میں چلتا ہے۔</p></div>
+<div><h4>مقبول</h4><a href="./image-compressor.html.html">تصویر کمپریسر</a><a href="./word-counter.html.html">الفاظ کاؤنٹر</a><a href="./password-generator.html.html">پاس ورڈ جنریٹر</a><a href="./pdf-merger.html.html">PDF ضم کریں</a><a href="./age-calculator.html.html">عمر کیلکولیٹر</a></div>
+<div><h4>سائٹ</h4><a href="../index.html">ہوم</a><a href="../index.html#tools">تمام ٹولز</a><a href="../about.html">ہمارے بارے میں</a><a href="../faq.html">اکثر پوچھے جانے والے سوالات</a><a href="../blog.html">بلاگ</a><a href="../contact.html">رابطہ کریں</a><a href="../request.html">ٹول کی درخواست</a><a href="../privacy.html">پرائیویسی</a><a href="../terms.html">استعمال کی شرائط</a><a href="../disclaimer.html">دستبرداری</a></div>
+</div>
+<div class="foot-note">© 2026 مفت پرائیویسی ٹولز — تمام ٹولز آپ کے براؤزر میں 100% چلتے ہیں۔<br>تیار کردہ <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"notImage": "وہ فائل تصویر نہیں ہے۔ براہ کرم PNG، JPG، WebP یا GIF منتخب کریں۔", "readFail": "براؤزر اس تصویر کے پکسل نہیں پڑھ سکا۔ دوسری فائل آزمائیں۔", "noPixels": "یہ تصویر مکمل شفاف لگتی ہے، اس لیے اوسط نکالنے کے لیے کوئی رنگ نہیں ہے۔", "loadFail": "وہ تصویر لوڈ نہیں ہو سکی۔ وہ خراب یا غیر معاون صورت میں ہو سکتی ہے۔", "info": "{name} — {w}×{h}px، {n} پکسل نمونہ لیے گئے۔", "copied": "{c} کلپ بورڈ پر کاپی ہوا۔", "copyFail": "کاپی ناکام — کوڈ منتخب کر کے خود کاپی کریں۔", "done": "رنگ نکالے گئے۔ کسی نمونے پر کلک کر کے اس کا HEX کوڈ کاپی کریں۔", "txtHead": "رنگ پیلیٹ", "avgLabel": "اوسط", "domLabel": "غالب", "txtDone": "color-palette.txt ڈاؤن لوڈ ہوا۔", "pngDone": "color-palette.png ڈاؤن لوڈ ہوا۔", "cleared": "تصویر صاف ہوئی۔"};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('av-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hex(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+var palette=[], avgColor=null, imgName='';
+function process(file){
+  if(!file)return;
+  if(file.type.indexOf('image/')!==0){status(S.notImage,true);return;}
+  imgName=file.name||'image';
+  var url=URL.createObjectURL(file), img=new Image();
+  img.onload=function(){
+    var maxSide=300, scale=Math.min(1,maxSide/Math.max(img.naturalWidth,img.naturalHeight));
+    var w=Math.max(1,Math.round(img.naturalWidth*scale)), h=Math.max(1,Math.round(img.naturalHeight*scale));
+    var cv=$('av-canvas');cv.width=w;cv.height=h;
+    var ctx=cv.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(img,0,0,w,h);
+    var data;
+    try{data=ctx.getImageData(0,0,w,h).data;}catch(e){status(S.readFail,true);URL.revokeObjectURL(url);return;}
+    var sr=0,sg=0,sb=0,n=0,buckets={};
+    for(var i=0;i<data.length;i+=4){
+      var r=data[i],g=data[i+1],b=data[i+2],a=data[i+3];
+      if(a<16)continue;
+      sr+=r;sg+=g;sb+=b;n++;
+      var key=(r>>5)+','+(g>>5)+','+(b>>5);
+      if(!buckets[key])buckets[key]={c:0,r:0,g:0,b:0};
+      var bk=buckets[key];bk.c++;bk.r+=r;bk.g+=g;bk.b+=b;
+    }
+    if(!n){status(S.noPixels,true);URL.revokeObjectURL(url);return;}
+    avgColor=[sr/n,sg/n,sb/n];
+    var dom=Object.keys(buckets).map(function(k){var bk=buckets[k];return{r:bk.r/bk.c,g:bk.g/bk.c,b:bk.b/bk.c,share:bk.c/n*100};})
+      .sort(function(a,b){return b.share-a.share;}).slice(0,8);
+    palette=[{r:avgColor[0],g:avgColor[1],b:avgColor[2],share:100,avg:true}].concat(dom);
+    $('av-preview').src=url;
+    $('av-info').textContent=S.info.replace('{name}',imgName).replace('{w}',img.naturalWidth).replace('{h}',img.naturalHeight).replace('{n}',n.toLocaleString());
+    var ah=hex(avgColor[0],avgColor[1],avgColor[2]);
+    $('av-big').style.background=ah;
+    $('av-big').onclick=function(){copy(ah);};
+    $('av-avg-table').innerHTML=
+      '<tr><th>HEX</th><td class="t-mono">'+ah+'</td></tr>'+
+      '<tr><th>RGB</th><td class="t-mono">rgb('+Math.round(avgColor[0])+', '+Math.round(avgColor[1])+', '+Math.round(avgColor[2])+')</td></tr>'+
+      '<tr><th>HSL</th><td class="t-mono">'+hsl(avgColor[0],avgColor[1],avgColor[2])+'</td></tr>';
+    $('av-swatches').innerHTML=dom.map(function(d){
+      var hx=hex(d.r,d.g,d.b);
+      return '<div class="t-swatch" data-hex="'+hx+'"><div class="chip" style="background:'+hx+'"></div><div class="meta"><strong class="t-mono">'+hx+'</strong><br><span class="t-mono">rgb('+Math.round(d.r)+', '+Math.round(d.g)+', '+Math.round(d.b)+')</span><br><span class="t-mono">'+hsl(d.r,d.g,d.b)+'</span><br>'+d.share.toFixed(1)+'%</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('#av-swatches .t-swatch'),function(el){
+      el.addEventListener('click',function(){copy(el.getAttribute('data-hex'));});
+    });
+    $('av-results').style.display='block';
+    status(S.done);
+  };
+  img.onerror=function(){status(S.loadFail,true);URL.revokeObjectURL(url);};
+  img.src=url;
+}
+var drop=$('av-drop'), fileInput=$('av-file');
+drop.addEventListener('click',function(){fileInput.click();});
+drop.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fileInput.click();}});
+fileInput.addEventListener('change',function(){process(fileInput.files[0]);fileInput.value='';});
+['dragover','dragenter'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(e){if(e.dataTransfer.files.length)process(e.dataTransfer.files[0]);});
+document.addEventListener('paste',function(e){
+  if(!e.clipboardData)return;
+  for(var i=0;i<e.clipboardData.items.length;i++){
+    if(e.clipboardData.items[i].type.indexOf('image/')===0){process(e.clipboardData.items[i].getAsFile());break;}
+  }
+});
+function download(name,blob){
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+$('av-txt').addEventListener('click',function(){
+  if(!palette.length)return;
+  var lines=[S.txtHead+' — '+imgName,''];
+  palette.forEach(function(p,i){
+    lines.push((p.avg?S.avgLabel:S.domLabel+' '+(i))+' '+hex(p.r,p.g,p.b)+'  rgb('+Math.round(p.r)+', '+Math.round(p.g)+', '+Math.round(p.b)+')  '+hsl(p.r,p.g,p.b)+(p.avg?'':'  '+p.share.toFixed(1)+'%'));
+  });
+  download('color-palette.txt',new Blob([lines.join('\n')],{type:'text/plain'}));
+  status(S.txtDone);
+});
+$('av-png').addEventListener('click',function(){
+  if(!palette.length)return;
+  var cols=palette, cw=160, ch=200, cv=document.createElement('canvas');
+  cv.width=cw*cols.length;cv.height=ch;
+  var ctx=cv.getContext('2d');
+  cols.forEach(function(p,i){
+    ctx.fillStyle=hex(p.r,p.g,p.b);ctx.fillRect(i*cw,0,cw,ch-52);
+    ctx.fillStyle='#ffffff';ctx.fillRect(i*cw,ch-52,cw,52);
+    ctx.fillStyle='#111827';ctx.font='bold 17px monospace';ctx.textAlign='center';
+    ctx.fillText(hex(p.r,p.g,p.b),i*cw+cw/2,ch-30);
+    ctx.font='13px monospace';ctx.fillStyle='#4b5563';
+    ctx.fillText(p.avg?S.avgLabel:p.share.toFixed(1)+'%',i*cw+cw/2,ch-10);
+  });
+  cv.toBlob(function(blob){download('color-palette.png',blob);status(S.pngDone);},'image/png');
+});
+$('av-clear').addEventListener('click',function(){
+  palette=[];avgColor=null;$('av-results').style.display='none';$('av-preview').removeAttribute('src');status(S.cleared);
+});
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بررسی‌کننده تفاوت متن رایگان — دو متن را سطر به سطر مقایسه کنید | ابزارهای رایگان حریم خصوصی</title>
+<meta name="description" content="دو متن را مقایسه کنید و دقیقاً ببینید چه تغییر کرده است: سطرهای افزوده و حذف‌شده، برجسته‌سازی در سطح واژه، درصد شباهت و آمار. رایگان، خصوصی، در مرورگر شما اجرا می‌شود.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="بررسی‌کننده تفاوت متن رایگان — دو متن را سطر به سطر مقایسه کنید | ابزارهای رایگان حریم خصوصی">
+<meta property="og:description" content="دو متن را مقایسه کنید و دقیقاً ببینید چه تغییر کرده است: سطرهای افزوده و حذف‌شده، برجسته‌سازی در سطح واژه، درصد شباهت و آمار. رایگان، خصوصی، در مرورگر شما اجرا می‌شود.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.df-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.df-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.df-stat b{display:block;font-size:22px;color:#2563eb}
+.df-stat span{font-size:12px;color:var(--muted)}
+body.dark .df-stat{background:#0f172a}
+.df-result{border:1px solid var(--border);border-radius:10px;overflow:auto;margin:12px 0;font-family:monospace;font-size:14px;line-height:1.6}
+.df-line{padding:2px 10px;white-space:pre-wrap;word-break:break-word}
+.df-add{background:#dcfce7}.df-del{background:#fee2e2}.df-same{color:var(--muted)}
+body.dark .df-add{background:#14532d}body.dark .df-del{background:#7f1d1d}
+.df-add mark{background:#86efac;color:inherit;padding:0 1px;border-radius:2px}
+.df-del mark{background:#fca5a5;color:inherit;padding:0 1px;border-radius:2px}
+.df-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "بررسی‌کننده تفاوت متن",
+      "url": "https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html",
+      "description": "دو متن را مقایسه کنید و دقیقاً ببینید چه تغییر کرده است: سطرهای افزوده و حذف‌شده، برجسته‌سازی در سطح واژه، درصد شباهت و آمار. رایگان، خصوصی، در مرورگر شما اجرا می‌شود.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "fa"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا این بررسی‌کننده تفاوت متن رایگان است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. مقایسه، جابه‌جایی و کپی تفاوت همه رایگان‌اند، بدون ثبت‌نام و بدون محدودیت برای اندازه‌های معمول متن. همه چیز در مرورگر شما اجرا می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا متن‌های من جایی بارگذاری می‌شوند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. مقایسه کاملاً در مرورگر شما با JavaScript انجام می‌شود. متن‌های شما هرگز به سرور فرستاده، ذخیره یا به اشتراک گذاشته نمی‌شوند — برای قراردادها، پیش‌نویس‌ها و اسناد خصوصی امن است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مقایسه چگونه کار می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ابزار هر دو متن را به سطرها تقسیم می‌کند و بلندترین توالی مشترک سطرها را با الگوریتم LCS می‌یابد — همان ایده پشت سامانه‌های کنترل نسخه مانند Git. سطرهای فقط در متن دوم افزودن‌اند؛ سطرهای فقط در نخست حذف."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "رنگ‌ها چه معنایی دارند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سطرهای سبز با نشانه + در متن تغییرکرده افزوده شدند. سطرهای قرمز با نشانه − از اصلی حذف شدند. سطرهای خاکستری در هر دو یکسان‌اند. واژه‌های برجسته درون سطر دقیقاً نشان می‌دهند کدام واژه‌ها تغییر کرده‌اند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "درصد شباهت چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بر پایه سطرهای بدون تغییر است: دو برابر شمار سطرهای منطبق تقسیم بر کل سطرها در هر دو متن. ۱۰۰٪ یعنی یکسان؛ ۵۰٪ یعنی تقریباً نیمی از سطرها منطبق‌اند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "نادیده گرفتن فاصله‌ها چه می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سطرها پس از فشردن رشته‌های فاصله و تب و بریدن سرها مقایسه می‌شوند، پس کد دوباره تورفته یا متن کپی‌شده با فاصله اضافی تغییرکرده دیده نمی‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "نادیده گرفتن بزرگی و کوچکی چه می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هر دو متن پیش از مقایسه به حروف کوچک تبدیل می‌شوند، پس تغییرهایی که فقط بر بزرگی اثر می‌گذارند — تبدیل \"Hello\" به \"hello\" — تفاوت گزارش نمی‌شوند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا می‌توانم با این ابزار کد مقایسه کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. مقایسه کد یکی از کاربردهای اصلی آن است. اگر تورفتگی تغییر کرده نادیده گرفتن فاصله‌ها را روشن کنید و برجسته‌سازی سطح واژه دقیقاً نشان می‌دهد کدام نشانه‌ها در هر سطر تغییر کرده‌اند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چه مقدار متن می‌توانم مقایسه کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هزاران سطر فوراً مقایسه می‌شوند. ورودی‌های بسیار بزرگ — جایی که ضرب شمار سطرها از حدود چهار میلیون می‌گذرد — با پیام رد می‌شوند چون جدول مقایسه برای مرورگر بسیار بزرگ می‌شود. چنین فایل‌ها را در بخش‌ها مقایسه کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا می‌توانم نتیجه را کپی یا به اشتراک بگذارم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. کپی تفاوت نسخه متن ساده را با + برای سطرهای افزوده، − برای حذف‌شده و دو فاصله برای بدون تغییر در حافظه موقت می‌گذارد، آماده چسباندن در ایمیل، گفتگو یا سند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا بند جابه‌جا‌شده حذف‌شده و افزوده دیده می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "الگوریتم LCS سطرها را به ترتیب منطبق می‌کند. بندی که به جای دیگری رفته نمی‌تواند بدون شکستن ترتیب در جای تازه منطبق شود، پس در جای قدیم حذف و در جای تازه افزودن دیده می‌شود — همان رفتار Git diff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا با فارسی، اردو و زبان‌های دیگر کار می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. سطرها و واژه‌ها به عنوان متن مقایسه می‌شوند هر خطی که باشد — فارسی، اردو، عربی، هندی، ترکی و انگلیسی همه کار می‌کنند، از جمله متن راست به چپ."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> ابزارهای رایگان حریم خصوصی</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../privacy.html">حریم خصوصی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">خانه</a> / ابزارهای متن / بررسی‌کننده تفاوت متن</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg> بررسی‌کننده تفاوت متن</h1><p>دو نسخه متن را بچسبانید و هر تفاوت را ببینید: سطرهای افزوده سبز، حذف‌شده قرمز، واژه‌های تغییرکرده برجسته، با نمره شباهت و آمار کامل. رایگان و خصوصی — چیزی بارگذاری نمی‌شود.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="text-diff-checker">
+<div class="row">
+<div class="field"><label for="df-a">متن اصلی</label><textarea id="df-a" rows="10" placeholder="متن نخست (اصلی) را اینجا بچسبانید…"></textarea></div>
+<div class="field"><label for="df-b">متن تغییرکرده</label><textarea id="df-b" rows="10" placeholder="متن دوم (تغییرکرده) را اینجا بچسبانید…"></textarea></div>
+</div>
+<div class="field"><label>گزینه‌ها</label><div class="checks"><label><input type="checkbox" id="df-ws"> نادیده گرفتن تفاوت فاصله‌ها</label> <label><input type="checkbox" id="df-case"> نادیده گرفتن بزرگی و کوچکی حروف</label></div></div>
+<div class="btn-row"><button class="btn" type="button" id="df-compare">مقایسه متن‌ها</button><button class="btn secondary" type="button" id="df-swap">جابه‌جایی</button><button class="btn secondary" type="button" id="df-sample">آزمودن نمونه</button><button class="btn secondary" type="button" id="df-clear">پاک کردن</button><button class="btn secondary" type="button" id="df-copy" disabled>کپی تفاوت</button></div>
+<p class="df-status" id="df-status" aria-live="polite"></p>
+<div id="df-out" style="display:none"><h3 style="margin-top:20px">آمار</h3><div class="df-stats" id="df-stats"></div>
+<h3>تفاوت‌ها</h3><div class="df-result" id="df-result"></div></div>
+</div>
+<div class="howto"><h2>نحوه استفاده</h2><ol><li>نسخه نخست را در کادر <strong>متن اصلی</strong> بچسبانید — پیش‌نویس قدیمی، قرارداد، کد، مقاله یا هر متنی که می‌خواهید مقایسه کنید.</li><li>نسخه دوم را در کادر <strong>متن تغییرکرده</strong> بچسبانید. شکست سطر مهم است: مقایسه سطر به سطر کار می‌کند، پس ساختار سطری یکسان در هر دو کادر نگه دارید.</li><li>اگر فاصله‌های اضافی یا تورفتگی نباید تغییر شمرده شوند <strong>نادیده گرفتن تفاوت فاصله‌ها</strong> را علامت بزنید — برای کد و متن کپی‌شده سودمند است.</li><li>اگر "Hello" و "hello" باید یک واژه شمرده شوند <strong>نادیده گرفتن بزرگی و کوچکی حروف</strong> را علامت بزنید.</li><li><strong>مقایسه متن‌ها</strong> را فشار دهید. سطرهای سبز افزوده شدند، قرمز حذف شدند و خاکستری بدون تغییرند.</li><li>درون سطر تغییرکرده دقیقاً واژه‌هایی که تغییر کرده‌اند <strong>برجسته</strong> می‌شوند تا یک واژه تغییرکرده در جمله بلند را ببینید.</li><li><strong>آمار</strong> را بخوانید: درصد شباهت، سطرها و واژه‌های افزوده یا حذف‌شده و تغییر خالص نویسه‌ها.</li><li>برای وارونه کردن مقایسه <strong>جابه‌جایی</strong>، برای کپی نتیجه با نشانه‌های + و − <strong>کپی تفاوت</strong> یا برای آغاز دوباره <strong>پاک کردن</strong> به کار برید.</li></ol></div>
+<div class="faq"><h2>سوالات پرتکرار</h2><details><summary>آیا این بررسی‌کننده تفاوت متن رایگان است؟</summary><p>بله. مقایسه، جابه‌جایی و کپی تفاوت همه رایگان‌اند، بدون ثبت‌نام و بدون محدودیت برای اندازه‌های معمول متن. همه چیز در مرورگر شما اجرا می‌شود.</p></details><details><summary>آیا متن‌های من جایی بارگذاری می‌شوند؟</summary><p>نه. مقایسه کاملاً در مرورگر شما با JavaScript انجام می‌شود. متن‌های شما هرگز به سرور فرستاده، ذخیره یا به اشتراک گذاشته نمی‌شوند — برای قراردادها، پیش‌نویس‌ها و اسناد خصوصی امن است.</p></details><details><summary>مقایسه چگونه کار می‌کند؟</summary><p>ابزار هر دو متن را به سطرها تقسیم می‌کند و بلندترین توالی مشترک سطرها را با الگوریتم LCS می‌یابد — همان ایده پشت سامانه‌های کنترل نسخه مانند Git. سطرهای فقط در متن دوم افزودن‌اند؛ سطرهای فقط در نخست حذف.</p></details><details><summary>رنگ‌ها چه معنایی دارند؟</summary><p>سطرهای سبز با نشانه + در متن تغییرکرده افزوده شدند. سطرهای قرمز با نشانه − از اصلی حذف شدند. سطرهای خاکستری در هر دو یکسان‌اند. واژه‌های برجسته درون سطر دقیقاً نشان می‌دهند کدام واژه‌ها تغییر کرده‌اند.</p></details><details><summary>درصد شباهت چیست؟</summary><p>بر پایه سطرهای بدون تغییر است: دو برابر شمار سطرهای منطبق تقسیم بر کل سطرها در هر دو متن. ۱۰۰٪ یعنی یکسان؛ ۵۰٪ یعنی تقریباً نیمی از سطرها منطبق‌اند.</p></details><details><summary>نادیده گرفتن فاصله‌ها چه می‌کند؟</summary><p>سطرها پس از فشردن رشته‌های فاصله و تب و بریدن سرها مقایسه می‌شوند، پس کد دوباره تورفته یا متن کپی‌شده با فاصله اضافی تغییرکرده دیده نمی‌شود.</p></details><details><summary>نادیده گرفتن بزرگی و کوچکی چه می‌کند؟</summary><p>هر دو متن پیش از مقایسه به حروف کوچک تبدیل می‌شوند، پس تغییرهایی که فقط بر بزرگی اثر می‌گذارند — تبدیل &quot;Hello&quot; به &quot;hello&quot; — تفاوت گزارش نمی‌شوند.</p></details><details><summary>آیا می‌توانم با این ابزار کد مقایسه کنم؟</summary><p>بله. مقایسه کد یکی از کاربردهای اصلی آن است. اگر تورفتگی تغییر کرده نادیده گرفتن فاصله‌ها را روشن کنید و برجسته‌سازی سطح واژه دقیقاً نشان می‌دهد کدام نشانه‌ها در هر سطر تغییر کرده‌اند.</p></details><details><summary>چه مقدار متن می‌توانم مقایسه کنم؟</summary><p>هزاران سطر فوراً مقایسه می‌شوند. ورودی‌های بسیار بزرگ — جایی که ضرب شمار سطرها از حدود چهار میلیون می‌گذرد — با پیام رد می‌شوند چون جدول مقایسه برای مرورگر بسیار بزرگ می‌شود. چنین فایل‌ها را در بخش‌ها مقایسه کنید.</p></details><details><summary>آیا می‌توانم نتیجه را کپی یا به اشتراک بگذارم؟</summary><p>بله. کپی تفاوت نسخه متن ساده را با + برای سطرهای افزوده، − برای حذف‌شده و دو فاصله برای بدون تغییر در حافظه موقت می‌گذارد، آماده چسباندن در ایمیل، گفتگو یا سند.</p></details><details><summary>چرا بند جابه‌جا‌شده حذف‌شده و افزوده دیده می‌شود؟</summary><p>الگوریتم LCS سطرها را به ترتیب منطبق می‌کند. بندی که به جای دیگری رفته نمی‌تواند بدون شکستن ترتیب در جای تازه منطبق شود، پس در جای قدیم حذف و در جای تازه افزودن دیده می‌شود — همان رفتار Git diff.</p></details><details><summary>آیا با فارسی، اردو و زبان‌های دیگر کار می‌کند؟</summary><p>بله. سطرها و واژه‌ها به عنوان متن مقایسه می‌شوند هر خطی که باشد — فارسی، اردو، عربی، هندی، ترکی و انگلیسی همه کار می‌کنند، از جمله متن راست به چپ.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>بررسی‌کننده تفاوت متن — راهنمای کامل</h2>
+<h3>بررسی‌کننده تفاوت متن چیست؟</h3><p>بررسی‌کننده تفاوت متن دو نسخه متن را مقایسه می‌کند و دقیقاً نشان می‌دهد میان آن‌ها چه تغییر کرده است. به جای خواندن هر دو نسخه کنار هم و شکار تفاوت با چشم — کند، خسته‌کننده و خطاپذیر — ابزار شکار را برای شما انجام می‌دهد: سطرهای افزوده سبز دیده می‌شوند، حذف‌شده قرمز و سطرهایی که همان ماندند در پس‌زمینه محو می‌شوند. آنچه می‌ماند تصویر روشن و صادق تغییر است.</p><p>نویسندگان از بررسی‌کننده تفاوت برای دیدن آنچه ویراستار در پیش‌نویسشان تغییر داده استفاده می‌کنند. برنامه‌نویسان برای بازبینی تغییرهای کد پیش از ثبت. وکیلان و صاحبان کسب‌وکار نسخه‌های قرارداد را برای گرفتن بند بی‌صدا تغییرکرده مقایسه می‌کنند. دانشجویان بررسی می‌کنند میان دو پیش‌نویس مقاله چه تغییر کرده. هرگاه پرسش این است میان این دو متن چه متفاوت است، تفاوت سریع‌ترین پاسخ قابل اعتماد است.</p><h3>مقایسه سطر به سطر چگونه کار می‌کند</h3><p>مقایسه با تقسیم هر متن به سطرها آغاز می‌شود. سپس ابزار بلندترین توالی سطرها را می‌جوید که در هر دو متن با ترتیب یکسان پدیدار می‌شود — دانشمندان رایانه آن را بلندترین زیرتوالی مشترک یا LCS می‌نامند. آن سطرهای منطبق ستون فقرات بدون تغییر سندند. هرچه در اصلی بخش آن ستون نیست حذف شده؛ هرچه در متن تغییرکرده بخش آن نیست افزوده شده.</p><p>این همان ایده پایه‌ای است که Git، سامانه کنترل نسخه پشت بیشتر نرم‌افزار، و فرمان diff که دهه‌ها با سامانه‌های شبیه Unix می‌آید به کار می‌برند. چون الگوریتم به ترتیب احترام می‌گذارد ساختار را می‌فهمد: بندی در میانه بیفزایید فقط همان بند افزوده دیده می‌شود در حالی که همه پس از آن باز منطبق است. مقایسه ساده‌ای که فقط سطر ۱ را با سطر ۱ و سطر ۲ را با سطر ۲ بررسی کند بقیه سند را تغییرکرده گزارش می‌کند.</p><h3>برجسته‌سازی سطح واژه درون سطرهای تغییرکرده</h3><p>تفاوت سطح سطر به تنهایی می‌تواند تغییرهای کوچک اما مهم را پنهان کند. اگر یک واژه در جمله بلند تغییر کند — قیمت، تاریخ، نام، نفی بی‌صدا افزوده — کل سطر حذف‌شده و افزوده دیده می‌شود و باز باید تفاوت را خودتان بیابید. به همین دلیل این ابزار یک سطح ژرف‌تر می‌رود: وقتی سطر حذف‌شده و سطر افزوده کنار هم نشینند آن‌ها را واژه به واژه مقایسه و فقط واژه‌هایی را برجسته می‌کند که واقعاً تغییر کرده‌اند.</p><p>همان روش LCS در سطح واژه دوباره اجرا می‌شود و سطرها را به واژه‌ها و فاصله‌ها تقسیم می‌کند. واژه‌های فقط در سطر قدیم قرمز برجسته می‌شوند؛ فقط در سطر تازه سبز. قیمت تغییرکرده یا نام جابه‌جا فوراً برجسته می‌شود حتی در بند متراکم متن حقوقی یا فنی.</p><h3>خواندن آمار</h3><p>بالای تفاوت، پنل آمار تغییر را عددی خلاصه می‌کند. شباهت عدد سرخط است: دو برابر سطرهای بدون تغییر تقسیم بر کل سطرها در هر دو متن، به درصد. دو متن یکسان ۱۰۰٪ می‌گیرند. ویرایش سبک شاید ۹۵٪. بازنویسی کامل نزدیک صفر. راه سریع داوری است که به تنظیم کوچک نگاه می‌کنید یا دگرگونی.</p><p>سطرهای افزوده و حذف‌شده سطرهای کامل را می‌شمارند در حالی که واژه‌های افزوده و حذف‌شده همان مقایسه را در سطح واژه در کل متن اجرا و ویرایش‌های درون سطرها را می‌گیرند. نویسه‌های افزوده و حذف‌شده تغییر خالص اندازه را نشان می‌دهند — متن تازه در مجموع چقدر بلندتر یا کوتاه‌تر است. با هم این اعداد به پرسش‌های عملی پاسخ می‌دهند: این تغییر چقدر بزرگ است و بیشتر افزودن است، بیشتر حذف یا بازنویسی؟</p><h3>نادیده گرفتن فاصله‌ها: وقتی فاصله‌ها نباید شمرده شوند</h3><p>تفاوت فاصله‌ها رایج‌ترین سرچشمه هشدار نادرست در تفاوت است. کد با ویراستار دوباره تورفته می‌شود، متن کپی‌شده از PDF فاصله دوگانه می‌گیرد، فاصله اضافی به پایان سطر می‌خزد — و ناگهان ده‌ها سطر تغییرکرده گزارش می‌شوند در حالی که چیز معناداری جابه‌جا نشده. گزینه نادیده گرفتن فاصله‌ها رشته‌های فاصله و تب را پیش از مقایسه به یک می‌فشرد و سرهای سطر را می‌برد پس فقط تغییرهای واقعی محتوا می‌مانند.</p><p>هنگام مقایسه کد دوباره قالب‌بندی‌شده، متن چسبانده از سرچشمه‌های گوناگون یا اسناد تبدیل‌شده میان قالب‌ها روشن کنید. وقتی فاصله‌ها خود محتوا هستند — شعر، جدول‌های قالب‌بندی‌شده یا بررسی اینکه فایل تب به کار می‌برد یا فاصله — خاموش بگذارید.</p><h3>نادیده گرفتن بزرگی و کوچکی: وقتی بزرگی نباید شمرده شود</h3><p>گزینه نادیده گرفتن بزرگی و کوچکی هر دو متن را پیش از مقایسه به حروف کوچک تبدیل می‌کند پس "The" و "the" یا "IBAN" و "iban" یک واژه شمرده می‌شوند. وقتی سند از ابزاری گذشته که بزرگی را تغییر داده، هنگام مقایسه عنوان‌های دوباره طراحی‌شده یا وقتی برای کار پیش رو به بزرگی اهمیت نمی‌دهید سودمند است.</p><p>مانند فاصله‌ها تصمیم داوری است. برای قراردادها و کد بزرگی می‌تواند مهم باشد — متغیر تغییرنام‌یافته از total به Total در بیشتر زبان‌ها تغییر واقعی است. برای پیش‌نویس نثر و فهرست داده، نادیده گرفتن بزرگی معمولاً نوفه را برمی‌دارد و تغییرهایی را می‌گذارد که واقعاً می‌خواهید بازبینی کنید.</p><h3>مقایسه قراردادها و اسناد مهم</h3><p>کم کاربرد بررسی‌کننده تفاوت مهم‌تر از مقایسه قرارداد است. وقتی طرف مقابل توافق بازنگری‌شده برمی‌گرداند تغییرها به ندرت کامل اعلام می‌شوند. بندی اینجا نرم، مهلتی آنجا جابه‌جا، سقف مسئولیت بی‌صدا کم — خواندن دوباره کل سند و اعتماد به حافظه اصلی دقیقاً راهی است که چنین تغییرها می‌لغزند. چسباندن هر دو نسخه در بررسی‌کننده تفاوت هر سطر تغییرکرده را در ثانیه‌ها آشکار می‌کند.</p><p>برجسته‌سازی سطح واژه اینجا به‌ویژه ارزشمند است: یک عدد تغییرکرده در شرط پرداخت یا نفی حذف‌شده در تعهد با رنگ برجسته می‌شود. چون این ابزار کاملاً در مرورگر شما اجرا می‌شود متن قرارداد هرگز دستگاه شما را ترک نمی‌کند — نکته مهم برای اسناد محرمانه که نباید در سرور بیگانه چسبانده شوند.</p><h3>مقایسه کد و فایل‌های پیکربندی</h3><p>برنامه‌نویسان در تفاوت‌ها زندگی می‌کنند. پیش از ثبت، بازبینی آنچه واقعاً تغییر کرده عبارت‌های اشکال‌زدایی به‌جامانده، ویرایش‌های تصادفی و آزمایش‌های نیمه‌تمام را می‌گیرد. این بررسی‌کننده وقتی سودمند است که دو نسخه فایل بیرون مخزن Git دارید — فایل پیکربندی از سرور و نسخه محلی شما، قطعه‌ای از انجمن و نسخه سازگارشده شما یا خروجی دو اجرای اسکریپت.</p><p>برای کد وقتی قالب‌بند همه چیز را دوباره تورفته کرده نادیده گرفتن فاصله‌ها را بیازمایید و به یاد داشته باشید تابع جابه‌جا‌شده حذف به‌علاوه افزودن دیده می‌شود. دکمه کپی تفاوت قالب آشنای + و − را می‌سازد آماده چسباندن در گفتگو، گزارش مسئله یا دیدگاه بازبینی کد.</p><h3>بررسی مقاله‌ها و پیش‌نویس‌های ویرایش‌شده</h3><p>نویسندگان و دانشجویان دقیقاً می‌بینند ویراستار، آموزگار یا همکار چه تغییر داده است. پیش‌نویس فرستاده را اصلی و نسخه برگشتی را متن تغییرکرده بچسبانید: هر جمله بازنویسی‌شده، بند حذف‌شده و پیشنهاد افزوده با رنگ پدیدار می‌شود. بازخورد مبهم را به فهرست ملموس ویرایش تبدیل می‌کند که می‌توانید بپذیرید، رد کنید یا از آن بیاموزید.</p><p>در بازنگری‌های خودتان نیز کمک می‌کند. پیش‌نویس دیروز را با امروز مقایسه کنید تا تأیید شود بازنویسی واقعاً بخش ضعیف را بهتر کرده — و تصادفی بندی را که می‌خواستید نگه دارید حذف نکرده. نمره شباهت در یک نگاه می‌گوید سبک ویرایش کردید یا سنگین بازنویسی.</p><h3>چرا متن جابه‌جا‌شده حذف‌شده و افزوده دیده می‌شود</h3><p>کاربران تازه گاهی شگفت‌زده می‌شوند وقتی بندی که فقط جابه‌جا شده دو بار پدیدار می‌شود — یک بار قرمز، یک بار سبز. این اشکال نیست؛ مقایسه محترم ترتیب چنین کار می‌کند. ستون LCS سطرها را به ترتیب منطبق می‌کند پس بلوکی که به جای تازه می‌پرد نمی‌تواند در هر دو جا بخش ستون باشد. الگوریتم کمینه صادق را گزارش می‌کند: این سطرها از اینجا رفتند و این سطرها به آنجا رسیدند.</p><p>Git و هر ابزار تفاوت استاندارد همان‌گونه رفتار می‌کند. اگر فقط نیاز دارید بدانید محتوای یکسان جایی در هر دو متن هست نسخه‌های مرتب سطرها را مقایسه کنید. اما برای فهم چگونگی تکامل سند — که معمولاً پرسش واقعی است — نمای حذف به‌علاوه افزودن درست و آشناست.</p><h3>محدودیت‌ها: متن‌های بسیار بزرگ</h3><p>مقایسه LCS جدولی می‌سازد که اندازه‌اش شمار سطرهای یک متن ضربدر شمار دیگری است. برای هزاران سطر خوب و فوری است. برای ورودی‌های عظیم — بگویید دو فایل ده هزار سطری — جدول به صد میلیون خانه نیاز دارد که زبانه مرورگر را منجمد یا خراب می‌کند. این ابزار به جای آویزان شدن چنین ورودی‌ها را با پیام روشن رد می‌کند.</p><p>در عمل فایل‌های بزرگ را در بخش‌ها مقایسه کنید: فصل به فصل یا ناحیه‌ای که گمان می‌کنید تغییر کرده. اگر مرتب فایل‌های عظیم را تفاوت می‌گیرید ابزار رومیزی مانند Git یا برنامه تفاوت ویژه ابزار درست است. برای اسناد، پیش‌نویس‌ها، قراردادها و فایل‌های کد روزانه مقایسه مرورگر اینجا بیش از کافی سریع است.</p><h3>حریم خصوصی: متن‌های شما هرگز مرورگر را ترک نمی‌کنند</h3><p>هر دو متن، مقایسه و نتیجه فقط در زبانه مرورگر شما هستند. چیزی بارگذاری، روی سرور ذخیره یا به اشتراک گذاشته نمی‌شود. این بررسی‌کننده را برای همان اسنادی امن می‌کند که تفاوت در آن‌ها مهم‌ترین است: قراردادها، دست‌نوشته‌های منتشرنشده، مکاتبات خصوصی، فایل‌های پیکربندی مجاور اعتبارنامه و مواد آزمون.</p><p>زبانه را ببندید متن‌ها می‌روند. تنها راه رفتن چیزی فشار کپی تفاوت و چسباندن آن جایی به دست خودتان است. رایگان، خصوصی و فوری دقیقاً همان است که ابزار روزانه کوچک چنین باید باشد.</p></div>
+<div class="related"><h2>ابزارهای مرتبط</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>شمارنده کلمات</h3><p>کلمات، حروف، جملات و زمان خواندن را هنگام تایپ به صورت زنده بشمارید. رایگان.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>شمارنده حروف</h3><p>تعداد زنده حروف، خطوط و بدون فاصله را برای هر متنی که تایپ یا الصاق می کنید بگیرید. رایگان.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>تبدیل حالت متن</h3><p>متن را با یک کلیک به حروف بزرگ، کوچک، حالت عنوان و بیشتر تبدیل کنید. رایگان.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخرین به‌روزرسانی: 11 دسامبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> ابزارهای رایگان حریم خصوصی</h4><p>90 ابزار رایگان آنلاین. بدون ثبت نام — همه چیز در مرورگر شما اجرا می شود.</p></div>
+<div><h4>محبوب</h4><a href="./image-compressor.html.html">فشرده ساز تصویر</a><a href="./word-counter.html.html">شمارنده کلمات</a><a href="./password-generator.html.html">سازنده رمز عبور</a><a href="./pdf-merger.html.html">ادغام PDF</a><a href="./age-calculator.html.html">محاسبه گر سن</a></div>
+<div><h4>سایت</h4><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../request.html">درخواست ابزار</a><a href="../privacy.html">حریم خصوصی</a><a href="../terms.html">شرایط استفاده</a><a href="../disclaimer.html">سلب مسئولیت</a></div>
+</div>
+<div class="foot-note">© 2026 ابزارهای رایگان حریم خصوصی — همه ابزارها 100% در مرورگر شما اجرا می شوند.<br>آماده شده <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+var S={"original": "متن اصلی", "changed": "متن تغییرکرده", "phA": "متن نخست (اصلی) را اینجا بچسبانید…", "phB": "متن دوم (تغییرکرده) را اینجا بچسبانید…", "options": "گزینه‌ها", "ignoreWs": "نادیده گرفتن تفاوت فاصله‌ها", "ignoreCase": "نادیده گرفتن بزرگی و کوچکی حروف", "compare": "مقایسه متن‌ها", "swap": "جابه‌جایی", "sample": "آزمودن نمونه", "clear": "پاک کردن", "copyDiff": "کپی تفاوت", "stats": "آمار", "result": "تفاوت‌ها", "similarity": "شباهت", "linesAdded": "سطرهای افزوده", "linesRemoved": "سطرهای حذف‌شده", "linesSame": "سطرهای بدون تغییر", "wordsAdded": "واژه‌های افزوده", "wordsRemoved": "واژه‌های حذف‌شده", "charsAdded": "نویسه‌های افزوده (خالص)", "charsRemoved": "نویسه‌های حذف‌شده (خالص)", "enterBoth": "نخست در دست‌کم یک کادر متن بچسبانید.", "tooBig": "این متن‌ها برای مقایسه سطر به سطر در مرورگر بسیار بزرگ‌اند. بخش‌های کوچک‌تر بیازمایید.", "identical": "دو متن یکسان‌اند (با گزینه‌های برگزیده).", "done": "مقایسه کامل شد: {a} سطر افزوده، {r} حذف‌شده، {s}٪ شباهت.", "copied": "تفاوت در حافظه موقت کپی شد.", "copyFail": "کپی ناموفق — نتیجه را انتخاب و دستی کپی کنید.", "sampleA": "روباه قهوه‌ای تند از روی سگ تنبل می‌پرد.\nفروشگاه ما ساعت نه صبح باز می‌شود.\nتحویل رایگان برای همه سفارش‌های بالای پنجاه دلار.\nبرای اطلاعات بیشتر با ما تماس بگیرید.", "sampleB": "روباه سرخ تند از روی سگ تنبل می‌پرد.\nفروشگاه ما ساعت هشت صبح باز می‌شود.\nتحویل رایگان برای همه سفارش‌های بالای سی دلار.\nبرای اطلاعات بیشتر و پیشنهادها امروز با ما تماس بگیرید."};
+
+(function(){
+function $(id){return document.getElementById(id);}
+var lastDiff='';
+function norm(s){var v=s;if($('df-case').checked)v=v.toLowerCase();if($('df-ws').checked)v=v.replace(/\s+/g,' ').trim();return v;}
+function lcsOps(a,b){
+ var n=a.length,m=b.length;
+ if(n*m>4000000)return null;
+ var dp=[];for(var i=0;i<=n;i++){dp.push(new Int32Array(m+1));}
+ for(i=n-1;i>=0;i--)for(var j=m-1;j>=0;j--)dp[i][j]=(a[i]===b[j])?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+ var ops=[],x=0,y=0;
+ while(x<n&&y<m){if(a[x]===b[y]){ops.push(['same',x,y]);x++;y++;}
+  else if(dp[x+1][y]>=dp[x][y+1]){ops.push(['del',x,-1]);x++;}
+  else{ops.push(['add',-1,y]);y++;}}
+ while(x<n){ops.push(['del',x,-1]);x++;}
+ while(y<m){ops.push(['add',-1,y]);y++;}
+ return ops;}
+function words(s){return s.split(/\s+/).filter(function(w){return w.length;});}
+function wordDiffHTML(oldLine,newLine,side){
+ var a=oldLine.split(/(\s+)/),b=newLine.split(/(\s+)/);
+ var na=a.map(norm),nb=b.map(norm);
+ var ops=lcsOps(na,nb);if(!ops)return null;
+ var html='';
+ ops.forEach(function(op){
+  if(side==='del'&&(op[0]==='same'||op[0]==='del')){
+   var t=esc(a[op[1]]);html+=(op[0]==='del'&&a[op[1]].trim())?'<mark>'+t+'</mark>':t;}
+  if(side==='add'&&(op[0]==='same'||op[0]==='add')){
+   var t2=esc(b[op[2]]);html+=(op[0]==='add'&&b[op[2]].trim())?'<mark>'+t2+'</mark>':t2;}
+ });
+ return html;}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function compare(){
+ var A=$('df-a').value,B=$('df-b').value;
+ if(!A&&!B){$('df-status').textContent=S.enterBoth;return;}
+ var la=A?A.split('\n'):[],lb=B?B.split('\n'):[];
+ var ops=lcsOps(la.map(norm),lb.map(norm));
+ if(!ops){$('df-status').textContent=S.tooBig;return;}
+ var added=0,removed=0,same=0;
+ ops.forEach(function(o){if(o[0]==='add')added++;else if(o[0]==='del')removed++;else same++;});
+ var wa=words(A),wb=words(B);
+ var wops=lcsOps(wa.map(norm),wb.map(norm));
+ var wAdd=0,wDel=0;
+ if(wops)wops.forEach(function(o){if(o[0]==='add')wAdd++;else if(o[0]==='del')wDel++;});
+ var sim=(la.length+lb.length)?Math.round(200*same/(la.length+lb.length)):100;
+ var stats=[[sim+'%',S.similarity],[added,S.linesAdded],[removed,S.linesRemoved],[same,S.linesSame],[wAdd,S.wordsAdded],[wDel,S.wordsRemoved],[Math.max(0,B.length-A.length),S.charsAdded],[Math.max(0,A.length-B.length),S.charsRemoved]];
+ $('df-stats').innerHTML=stats.map(function(s){return '<div class="df-stat"><b>'+s[0]+'</b><span>'+esc(s[1])+'</span></div>';}).join('');
+ // pair consecutive del/add blocks for word-level highlight
+ var paired={};
+ for(var i=0;i<ops.length;i++){
+  if(ops[i][0]==='del'){var dels=[],adds=[],j=i;
+   while(j<ops.length&&ops[j][0]==='del'){dels.push(j);j++;}
+   var k=j;while(k<ops.length&&ops[k][0]==='add'){adds.push(k);k++;}
+   var pairs=Math.min(dels.length,adds.length);
+   for(var p=0;p<pairs;p++){paired[dels[p]]=ops[adds[p]][2];paired[adds[p]]=ops[dels[p]][1];}
+   i=k-1;}}
+ var html='',plain=[];
+ ops.forEach(function(o,idx){
+  if(o[0]==='same'){html+='<div class="df-line df-same">&nbsp;&nbsp;'+esc(la[o[1]])+'</div>';plain.push('  '+la[o[1]]);}
+  else if(o[0]==='del'){var inner=(idx in paired)?wordDiffHTML(la[o[1]],lb[paired[idx]],'del'):null;
+   html+='<div class="df-line df-del">- '+(inner!==null?inner:esc(la[o[1]]))+'</div>';plain.push('- '+la[o[1]]);}
+  else{var inner2=(idx in paired)?wordDiffHTML(la[paired[idx]],lb[o[2]],'add'):null;
+   html+='<div class="df-line df-add">+ '+(inner2!==null?inner2:esc(lb[o[2]]))+'</div>';plain.push('+ '+lb[o[2]]);}
+ });
+ $('df-result').innerHTML=html||'<div class="df-line df-same">'+esc(S.identical)+'</div>';
+ lastDiff=plain.join('\n');$('df-copy').disabled=false;$('df-out').style.display='block';
+ $('df-status').textContent=(added===0&&removed===0)?S.identical:S.done.replace('{a}',added).replace('{r}',removed).replace('{s}',sim);}
+$('df-compare').addEventListener('click',compare);
+$('df-swap').addEventListener('click',function(){var t=$('df-a').value;$('df-a').value=$('df-b').value;$('df-b').value=t;compare();});
+$('df-clear').addEventListener('click',function(){$('df-a').value='';$('df-b').value='';$('df-out').style.display='none';$('df-status').textContent='';$('df-copy').disabled=true;lastDiff='';});
+$('df-sample').addEventListener('click',function(){$('df-a').value=S.sampleA;$('df-b').value=S.sampleB;compare();});
+$('df-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText(lastDiff).then(function(){$('df-status').textContent=S.copied;},function(){$('df-status').textContent=S.copyFail;});});
+['df-ws','df-case'].forEach(function(id){$(id).addEventListener('change',function(){if($('df-out').style.display!=='none')compare();});});
+})();
+
+</script>
+</body></html>

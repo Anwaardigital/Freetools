@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>یابنده رایگان رنگ میانگین — رنگ میانگین و رنگ‌های غالب را از هر تصویری بگیرید | ابزارهای رایگان حریم خصوصی</title>
+<meta name="description" content="هر تصویری را بارگذاری یا رها کنید تا رنگ میانگین و رنگ‌های غالبش را با کدهای HEX و RGB و HSL بیابید. برای کپی کلیک کنید، پالت را دانلود کنید — رایگان و خصوصی در مرورگر شما.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="یابنده رایگان رنگ میانگین — رنگ میانگین و رنگ‌های غالب را از هر تصویری بگیرید | ابزارهای رایگان حریم خصوصی">
+<meta property="og:description" content="هر تصویری را بارگذاری یا رها کنید تا رنگ میانگین و رنگ‌های غالبش را با کدهای HEX و RGB و HSL بیابید. برای کپی کلیک کنید، پالت را دانلود کنید — رایگان و خصوصی در مرورگر شما.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/fa/tools/average-color-finder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/fa/tools/average-color-finder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/average-color-finder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/average-color-finder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/average-color-finder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "یابنده رنگ میانگین",
+      "url": "https://freetools.anwaardigital.com/fa/tools/average-color-finder.html",
+      "description": "هر تصویری را بارگذاری یا رها کنید تا رنگ میانگین و رنگ‌های غالبش را با کدهای HEX و RGB و HSL بیابید. برای کپی کلیک کنید، پالت را دانلود کنید — رایگان و خصوصی در مرورگر شما.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "fa"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا یابنده رنگ میانگین رایگان است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. استخراج رنگ، کپی کد و دانلود پالت رایگان است؛ بدون ثبت‌نام و بدون محدودیت در شمار تصویرهایی که پردازش می‌کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا تصویر من جایی بارگذاری می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. تصویر درون مرورگر شما روی بوم کشیده و پیکسل‌ها محلی خوانده می‌شوند. چیزی به سرور فرستاده نمی‌شود؛ پس برای عکس‌های خصوصی و کار مشتری امن است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "رنگ میانگین تصویر چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "میانگین هر پیکسل است: همه مقدارهای سرخ، همه مقدارهای سبز و همه مقدارهای آبی را جمع کنید، سپس بر شمار پیکسل تقسیم کنید. نتیجه تک‌رنگی است که تصویر اگر کاملاً تار شود می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "رنگ‌های غالب چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رنگ‌های غالب خانواده‌های رنگی‌اند که بزرگ‌ترین سهم تصویر را می‌پوشانند. ابزار پیکسل‌های همسان را گروه می‌کند و هشت گروه بزرگ‌تر را فهرست می‌کند؛ هر یک با میانگین خودش و درصد تصویری که می‌پوشاند نشان داده می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا میانگین خاکستری یا گل‌آلود به نظر می‌رسد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "چون رنگ‌های مخالف یکدیگر را خنثی می‌کنند. عکس با آسمان آبی و غروب نارنجی به سوی قهوه‌ای خاکستری میانگین می‌شود، هرچند هیچ رنگی خاکستری نیست. درست آن هنگام رنگ‌های غالب از میانگین تنها سودمندترند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کدام قالب‌های تصویر کار می‌کنند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هر چه مرورگرتان بتواند نشان دهد: در بیشتر مرورگرها PNG و JPG و WebP و GIF و BMP و AVIF. نخستین قاب GIF متحرک به کار می‌رود. تصویرهای بسیار بزرگ برای سرعت کوچک نمونه‌برداری می‌شوند؛ نتیجه را به‌زحمت تغییر می‌دهد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "پیکسل‌های شفاف چگونه رسیدگی می‌شوند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "پیکسل‌های تقریباً کاملاً شفاف نادیده گرفته می‌شوند؛ پس نشان با پس‌زمینه شفاف میانگین خود نشان را می‌دهد، نه آمیزه با سیاه یا سفید نامرئی. پیکسل‌های نیمه‌شفاف با رنگ ذخیره‌شده‌شان شمرده می‌شوند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HEX و RGB و HSL یعنی چه؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سه شیوه نوشتن یک رنگ. HEX (#2563EB) استاندارد وب است، RGB مقدارهای سرخ، سبز و آبی را 0 تا 255 فهرست می‌کند و HSL رنگ‌مایه، اشباع و روشنی را می‌گوید؛ تنظیم دستی‌اش آسان‌تر است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "می‌توانم به‌جای بارگذاری تصویر بچسبانم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. هرجا تصویری کپی کنید — عکس صفحه، عکس مرورگر — سپس در این صفحه Ctrl+V بفشارید. تصویر چسبانده‌شده دقیقاً مانند پرونده رهاشده یا برگزیده پردازش می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "رنگ میانگین به چه کار می‌آید؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "طراحان برای جای‌نگهدار بارگذاری، پس‌زمینه‌های هماهنگ پشت تصویرها، رنگ قالب کارت و تیتر و برگزیدن رنگ متن که راحت روی عکس بنشیند به کار می‌برند. راه سریع گفتن رنگ کلی تصویر هم هست."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا تصویرهای بزرگ کوچک نمونه‌برداری می‌شوند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "عکس 6000×4000، 24 میلیون پیکسل دارد؛ خواندن همه کند است و میانگین را تقریباً هیچ تغییر نمی‌دهد. ابزار پیش از نمونه‌برداری بلندترین ضلع را 300 پیکسل می‌کند؛ نتیجه‌ها را دقیق و بی‌درنگ نگه می‌دارد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "می‌توانم پالت را دانلود کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. پرونده TXT میانگین و رنگ‌های غالب را با کدهای HEX و RGB و HSL فهرست می‌کند. PNG نوار دیداری با هر رنگ، کد HEX و سهمش است — برای هم‌رسانی با مشتری یا تیم سودمند."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> ابزارهای رایگان حریم خصوصی</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../privacy.html">حریم خصوصی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">خانه</a> / ابزارهای تصویر / یابنده رنگ میانگین</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg> یابنده رنگ میانگین</h1><p>هر تصویری را رها کنید و بی‌درنگ رنگ میانگین و رنگ‌های غالبش را بیابید، با کدهای HEX و RGB و HSL برای هر یک. برای کپی روی هر نمونه کلیک کنید یا کل پالت را دانلود کنید. رایگان و خصوصی — تصویر هرگز مرورگر شما را ترک نمی‌کند.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="average-color-finder">
+<div class="t-drop" id="av-drop" role="button" tabindex="0"><strong>تصویر را اینجا رها کنید یا برای انتخاب کلیک کنید</strong><br>PNG یا JPG یا WebP یا GIF — یا با Ctrl+V تصویر بچسبانید. چیزی بارگذاری نمی‌شود.<input type="file" id="av-file" accept="image/*" style="display:none"></div>
+<p class="t-status" id="av-status" aria-live="polite"></p>
+<div id="av-results" style="display:none">
+<img id="av-preview" alt="" style="max-width:100%;max-height:320px;border-radius:12px;border:1px solid var(--border)">
+<p class="mc-counts" id="av-info"></p>
+<h3 style="margin-top:20px">رنگ میانگین</h3>
+<div class="t-big" id="av-big" title="برای کپی کد HEX روی هر رنگ کلیک کنید." style="cursor:pointer"></div>
+<table class="t-table"><tbody id="av-avg-table"></tbody></table>
+<h3 style="margin-top:20px">رنگ‌های غالب</h3>
+<p class="mc-counts">برای کپی کد HEX روی هر رنگ کلیک کنید.</p>
+<div class="t-swatches" id="av-swatches"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="av-txt">دانلود پالت (TXT)</button><button class="btn secondary" type="button" id="av-png">دانلود پالت (PNG)</button><button class="btn secondary" type="button" id="av-clear">پاک کردن</button></div>
+</div>
+<canvas id="av-canvas" style="display:none"></canvas>
+</div>
+<div class="howto"><h2>نحوه استفاده</h2><ol><li>تصویر را روی کادر خط‌چین بکشید، برای انتخاب پرونده روی کادر کلیک کنید یا برای چسباندن تصویر از کلیپ‌بورد <strong>Ctrl+V</strong> بفشارید.</li><li>ابزار تصویر را روی بوم در مرورگر شما نمونه‌برداری می‌کند. تصویر شما <strong>هرگز هیچ‌جا بارگذاری نمی‌شود</strong>.</li><li>نخست <strong>رنگ میانگین</strong> را بخوانید: یک نمونه بزرگ با کدهای HEX و RGB و HSL در جدول زیرش.</li><li>سپس <strong>رنگ‌های غالب</strong> را ببینید: هشت خانواده رنگ که بیشتر تصویر را می‌پوشانند، هر یک با درصد سهمش.</li><li>برای کپی <strong>کد HEX</strong> در کلیپ‌بورد روی هر نمونه کلیک کنید — میانگین یا غالب.</li><li>رنگ میانگین را پس‌زمینه، جای‌نگهدار هنگام بارگذاری تصویر یا رنگ قالبی هماهنگ با عکس به کار ببرید.</li><li>با رنگ‌های غالب برای طراحی، ارائه یا بخش وب‌سایت پیرامون تصویر پالت بسازید.</li><li><strong>دانلود پالت (TXT)</strong> را بفشارید تا هر کد را برای یادداشت‌ها یا کدتان پرونده متنی نگه دارید.</li><li><strong>دانلود پالت (PNG)</strong> را بفشارید تا نوار پالت دیداری نگه دارید که بتوانید هم‌رسانی کنید یا در طراحی بیندازید.</li><li><strong>پاک کردن</strong> را بفشارید و برای تکرار تصویر دیگری رها کنید. پیکسل‌های شفاف نادیده گرفته می‌شوند، پس نشان‌ها روی شفافیت درست کار می‌کنند.</li></ol></div>
+<div class="faq"><h2>سوالات پرتکرار</h2><details><summary>آیا یابنده رنگ میانگین رایگان است؟</summary><p>بله. استخراج رنگ، کپی کد و دانلود پالت رایگان است؛ بدون ثبت‌نام و بدون محدودیت در شمار تصویرهایی که پردازش می‌کنید.</p></details><details><summary>آیا تصویر من جایی بارگذاری می‌شود؟</summary><p>نه. تصویر درون مرورگر شما روی بوم کشیده و پیکسل‌ها محلی خوانده می‌شوند. چیزی به سرور فرستاده نمی‌شود؛ پس برای عکس‌های خصوصی و کار مشتری امن است.</p></details><details><summary>رنگ میانگین تصویر چیست؟</summary><p>میانگین هر پیکسل است: همه مقدارهای سرخ، همه مقدارهای سبز و همه مقدارهای آبی را جمع کنید، سپس بر شمار پیکسل تقسیم کنید. نتیجه تک‌رنگی است که تصویر اگر کاملاً تار شود می‌شود.</p></details><details><summary>رنگ‌های غالب چیست؟</summary><p>رنگ‌های غالب خانواده‌های رنگی‌اند که بزرگ‌ترین سهم تصویر را می‌پوشانند. ابزار پیکسل‌های همسان را گروه می‌کند و هشت گروه بزرگ‌تر را فهرست می‌کند؛ هر یک با میانگین خودش و درصد تصویری که می‌پوشاند نشان داده می‌شود.</p></details><details><summary>چرا میانگین خاکستری یا گل‌آلود به نظر می‌رسد؟</summary><p>چون رنگ‌های مخالف یکدیگر را خنثی می‌کنند. عکس با آسمان آبی و غروب نارنجی به سوی قهوه‌ای خاکستری میانگین می‌شود، هرچند هیچ رنگی خاکستری نیست. درست آن هنگام رنگ‌های غالب از میانگین تنها سودمندترند.</p></details><details><summary>کدام قالب‌های تصویر کار می‌کنند؟</summary><p>هر چه مرورگرتان بتواند نشان دهد: در بیشتر مرورگرها PNG و JPG و WebP و GIF و BMP و AVIF. نخستین قاب GIF متحرک به کار می‌رود. تصویرهای بسیار بزرگ برای سرعت کوچک نمونه‌برداری می‌شوند؛ نتیجه را به‌زحمت تغییر می‌دهد.</p></details><details><summary>پیکسل‌های شفاف چگونه رسیدگی می‌شوند؟</summary><p>پیکسل‌های تقریباً کاملاً شفاف نادیده گرفته می‌شوند؛ پس نشان با پس‌زمینه شفاف میانگین خود نشان را می‌دهد، نه آمیزه با سیاه یا سفید نامرئی. پیکسل‌های نیمه‌شفاف با رنگ ذخیره‌شده‌شان شمرده می‌شوند.</p></details><details><summary>HEX و RGB و HSL یعنی چه؟</summary><p>سه شیوه نوشتن یک رنگ. HEX (#2563EB) استاندارد وب است، RGB مقدارهای سرخ، سبز و آبی را 0 تا 255 فهرست می‌کند و HSL رنگ‌مایه، اشباع و روشنی را می‌گوید؛ تنظیم دستی‌اش آسان‌تر است.</p></details><details><summary>می‌توانم به‌جای بارگذاری تصویر بچسبانم؟</summary><p>بله. هرجا تصویری کپی کنید — عکس صفحه، عکس مرورگر — سپس در این صفحه Ctrl+V بفشارید. تصویر چسبانده‌شده دقیقاً مانند پرونده رهاشده یا برگزیده پردازش می‌شود.</p></details><details><summary>رنگ میانگین به چه کار می‌آید؟</summary><p>طراحان برای جای‌نگهدار بارگذاری، پس‌زمینه‌های هماهنگ پشت تصویرها، رنگ قالب کارت و تیتر و برگزیدن رنگ متن که راحت روی عکس بنشیند به کار می‌برند. راه سریع گفتن رنگ کلی تصویر هم هست.</p></details><details><summary>چرا تصویرهای بزرگ کوچک نمونه‌برداری می‌شوند؟</summary><p>عکس 6000×4000، 24 میلیون پیکسل دارد؛ خواندن همه کند است و میانگین را تقریباً هیچ تغییر نمی‌دهد. ابزار پیش از نمونه‌برداری بلندترین ضلع را 300 پیکسل می‌کند؛ نتیجه‌ها را دقیق و بی‌درنگ نگه می‌دارد.</p></details><details><summary>می‌توانم پالت را دانلود کنم؟</summary><p>بله. پرونده TXT میانگین و رنگ‌های غالب را با کدهای HEX و RGB و HSL فهرست می‌کند. PNG نوار دیداری با هر رنگ، کد HEX و سهمش است — برای هم‌رسانی با مشتری یا تیم سودمند.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>یابنده رنگ میانگین — راهنمای کامل</h2>
+<h3>یابنده رنگ میانگین چیست؟</h3>
+<p>یابنده رنگ میانگین کل تصویر را به رنگ‌هایی فرو می‌کاهد که آن را تعریف می‌کنند. عدد اصلی میانگین است: مقدارهای سرخ، سبز و آبی هر پیکسل جمع و بر شمار پیکسل تقسیم شده. کنارش رنگ‌های غالب چند خانواده رنگی را نشان می‌دهند که واقعاً عکس را می‌پوشانند؛ همان که طراح معمولاً واقعاً می‌خواهد.</p>
+<p>به آن عکس، نشان، عکس صفحه یا اثر هنری می‌دهید؛ کدهایی برمی‌گرداند که می‌توانید در CSS، ابزار طراحی یا سند بچسبانید. همه چیز روی بوم در مرورگر شما رخ می‌دهد، پس خود تصویر هیچ‌جا سفر نمی‌کند.</p>
+<h3>میانگین چگونه حساب می‌شود</h3>
+<p>تصویر روی بوم پنهان کشیده می‌شود، چنان کوچک‌شده که بلندترین ضلعش 300 پیکسل باشد. سپس هر پیکسل خوانده می‌شود: پیکسل‌های شفاف رد می‌شوند و کانال‌های سرخ، سبز و آبی جدا جمع می‌شوند. تقسیم هر مجموع بر شمار پیکسل شمرده‌شده رنگ میانگین را می‌دهد؛ برای کدهای HEX و RGB به عددهای کامل گرد شده.</p>
+<p>نخست کوچک کردن دادوستدی آگاهانه است: عکس 24 مگاپیکسلی و نسخه 300 پیکسلی‌اش میانگین‌هایی دارند که کسری از یک گام در 255 فرق دارند اما نسخه کوچک در میلی‌ثانیه خوانده می‌شود. همان پاسخ را بی‌درنگ می‌گیرید، حتی روی تلفن.</p>
+<h3>رنگ‌های غالب چگونه یافت می‌شوند</h3>
+<p>میانگین تنها داستان تصویر رنگی را پنهان می‌کند، پس ابزار پیکسل‌ها را در خانواده‌های رنگی هم گروه می‌کند. هر کانال به سه بیت بالاییش فروکاسته می‌شود، 512 سطل ممکن می‌دهد؛ پیکسل‌هایی که در یک سطل می‌افتند خویشاوندان نزدیک‌اند. سطل‌ها شمرده می‌شوند، هشت بزرگ‌تر می‌برند و هر یک با میانگین راستین پیکسل‌های خودش و سهمش از تصویر نشان داده می‌شود.</p>
+<p>این را کوانتش می‌نامند و همان ایده بنیادی پشت پالت‌های GIF و فشرده‌سازی تصویر است. هشت رنگ اندازه پالت عملی است: برای گرفتن آسمان، پوست، سایه و تأکید کافی، برای به‌کاربردن در طراحی بی‌غرق شدن در گزینه‌ها به‌اندازه کافی کم.</p>
+<h3>میانگین یا غالب: کدام را به کار ببریم؟</h3>
+<p>وقتی تک‌رنگی می‌خواهید که کل تصویر را نمایندگی کند میانگین را به کار ببرید: پس‌زمینه جای‌نگهدار هنگام بارگذاری عکس، زمینه نرم پشت عکس محصول یا رنگ قالب کارت. تصویر تارشده به یک رنگ است، پس همیشه هماهنگ است.</p>
+<p>وقتی پالت می‌خواهید رنگ‌های غالب را به کار ببرید: رنگ‌های برند از نشان، طرح رنگ برای ارائه ساخته‌شده پیرامون عکس یا رنگ‌های نمودار هماهنگ با تصویرسازی. درصدهای سهم می‌گویند کدام رنگ‌ها پیشرو و کدام تأکیدند.</p>
+<h3>خواندن HEX و RGB و HSL</h3>
+<p>HEX رنگ را سه جفت رقم شانزده‌شانزدهی می‌نویسد — #2563EB سرخ 0x25، سبز 0x63، آبی 0xEB است. قالبی است که CSS، ابزارهای طراحی و راهنماهای برند انتظار دارند؛ از همین رو کلیک نمونه کد HEX را کپی می‌کند.</p>
+<p>RGB همان مقدارها را دهدهی می‌گوید، در هر کانال 0 تا 255. HSL رنگ را رنگ‌مایه (زاویه روی چرخ رنگ)، اشباع (چقدر زنده) و روشنی (چقدر روشن) بازمی‌گوید. HSL تنظیمش آسان‌ترین است: رنگ‌مایه را نگه دارید، برای رنگ روشن روشنی را بالا ببرید، برای سایه پایین.</p>
+<h3>به‌کاربردن رنگ‌های میانگین در طراحی وب</h3>
+<p>ترفند کلاسیک جای‌نگهدار «تارآغاز» است: پس‌زمینه ظرف تصویر را رنگ میانگین بگذارید و چیدمان هنگام بارگذاری عکس به‌جای چشمک سفید آگاهانه به نظر می‌رسد. سایت‌های خبری و گالری‌ها برای سریع‌تر حس شدن صفحه‌ها درست همین را به کار می‌برند.</p>
+<p>رنگ‌های میانگین پس‌زمینه بخش امن هم می‌سازند. عکس را روی نواری رنگ‌شده با میانگین خودش، روشن‌شده در HSL، بگذارید و ترکیب طراحی‌شده به نظر می‌رسد نه انداخته‌شده. برای متن روی تصویرها، تضاد را در برابر رنگ غالب تیره یا روشن بسنجید، نه فقط میانگین.</p>
+<h3>ساختن پالت از عکس</h3>
+<p>با دو یا سه رنگ غالب با بزرگ‌ترین سهم‌ها آغاز کنید — آن‌ها پایه‌تان‌اند. سپس رنگ کم‌سهمی بجویید که برجسته شود؛ اغلب همان تأکیدی است که عکاس یا تصویرگر قصد داشت و دکمه‌ها و برجسته‌سازی‌ها را به تصویر پیوسته حس می‌دهد.</p>
+<p>پالت PNG را دانلود و کنار پرونده طراحی نگه دارید. پالت گل‌آلود حس شد سهم‌ها را یادتان باشد: رنگی که 2٪ عکس را می‌پوشاند باز هم می‌تواند طراحی را رهبری کند، فقط به ترفیع نیاز دارد. ساختن پالت گزینش است، نه دموکراسی.</p>
+<h3>چرا میانگین‌ها خاکستری می‌شوند</h3>
+<p>رنگ‌های مکمل یکدیگر را خنثی می‌کنند. آسمان آبی به‌علاوه پوست نارنجی به‌علاوه چمن سبز به رنگ خاکستری‌فامی میانگین می‌شود که هیچ‌جای عکس نیست. این ریاضی است، نه خرابی: میانگین رنگین‌کمان خاکستری است.</p>
+<p>میانگین کدر به نظر رسید به‌جایش به فهرست غالب اعتماد کنید. و وقتی از تصویر زنده واقعاً تک‌رنگ نماینده می‌خواهید بزرگ‌ترین رنگ غالب را برگزینید — رنگ راستین عکس است، با بزرگ‌ترین رأی پشتش.</p>
+<h3>تصویرهای شفاف و نشان‌ها</h3>
+<p>نشان‌ها معمولاً PNG با پس‌زمینه شفاف می‌رسند. اگر پیکسل‌های شفاف سیاه شمرده می‌شدند میانگین هر نشان به سوی سیاه کشیده می‌شد. این ابزار پیکسل‌های با کدری تقریباً صفر را رد می‌کند، پس میانگین خود اثر هنری را می‌گیرید.</p>
+<p>یک احتیاط: پیکسل‌های نیمه‌شفاف با رنگ ذخیره‌شده‌شان شمرده می‌شوند، چون پرونده همان داده رنگ را دارد. برای سایه نرم یا واترمارک معمولاً همان را می‌خواهید. نتیجه شگفت‌زده‌تان کرد تصویر را نخست روی سفید یا سیاه تخت و مقایسه کنید.</p>
+<h3>نمونه عملی</h3>
+<p>عکس ساحل را بگیرید: ماسه روشن، دریای فیروزه‌ای، آسمان آبی، چتر سرخ. میانگین آبی خاکستری نرم درمی‌آید — خوشایند و جای‌نگهدار بارگذاری عالی. رنگ‌های غالب داستان راستین را می‌گویند: آبی آسمان 34٪، ماسه 27٪، سبز دریا 22٪، سایه ژرف 9٪ و سرخ چتر فقط 2٪.</p>
+<p>طراحی که پیرامون این عکس صفحه می‌سازد آبی آسمان را برای تیترها، ماسه را برای پس‌زمینه بخش‌ها می‌گیرد و آن سرخ 2٪ را به دکمه و پیوند ترفیع می‌دهد. یک بارگذاری کل طرح را ساخت، کدها آماده چسباندن.</p>
+<h3>خطاهای رایج برای پرهیز</h3>
+<ul>
+<li><strong>میانگین را پالت به‌کاربردن:</strong> یک رنگ گل‌آلود پس‌زمینه است، نه طرح — رنگ‌های غالب را به کار ببرید.</li>
+<li><strong>نادیده گرفتن سهم‌ها:</strong> رنگ غالب در 40٪ و یکی در 3٪ نقش‌های متفاوت بازی می‌کنند؛ بر همان پایه طراحی کنید.</li>
+<li><strong>فراموش کردن تضاد:</strong> متن روی رنگ میانگین پیش از فرستادن باز هم سنجش تضاد می‌خواهد.</li>
+<li><strong>نمونه‌برداری ریزعکس قاب‌دار:</strong> قاب‌های سفید و نوارهای لترباکس هم پیکسل‌اند و رأی می‌دهند.</li>
+<li><strong>انتظار دقت چاپ:</strong> میانگین‌های RGB صفحه به رنگ‌های دقیق چاپ CMYK بدل نمی‌شوند.</li>
+<li><strong>بارگذاری تصویرهای خصوصی در سایت‌های تصادفی:</strong> این ابزار محلی کار می‌کند، پس هرگز لازم نیست.</li>
+</ul>
+<h3>حریم خصوصی</h3>
+<p>تصویر شما روی بوم در زبانه مرورگر خودتان پردازش می‌شود. بارگذاری، ذخیره یا هیچ‌جا فرستاده نمی‌شود — صفحه را ببندید و رفته است. این ابزار را برای عکس‌های محصول منتشرنشده، نشان‌های مشتری، عکس‌های خانوادگی و عکس‌های صفحه دارای اطلاعات خصوصی امن می‌کند.</p>
+<p>دانلودهای پالت هم محلی ساخته می‌شوند، پرونده متنی یا PNG کشیده‌شده در مرورگر. هیچ چیز درباره تصویرتان — حتی رنگ میانگینش — دستگاهتان را ترک نمی‌کند مگر خودتان هم‌رسانی پالت را برگزینید.</p>
+<h3>روند عملی برای طراحان</h3>
+<p>وقتی مشتری عکس می‌فرستد و طراحی هماهنگ می‌خواهد تصویر را نخست اینجا رها کنید. میانگین را برای پس‌زمینه‌ها، دو رنگ غالب بالا را برای ساختار و تأکید کم‌سهم را برای دکمه‌ها یادداشت کنید. پالت PNG را دانلود و در پوشه پروژه ثابت کنید تا هر تصمیم بعدی در برابر تصویر مبدأ سنجیده شود.</p>
+<p>فرایند را برای هر تصویر کلیدی مجموعه تکرار کنید — بازه محصول، گالری، کارزار — و پالت‌ها را کنار هم مقایسه کنید. تصویرهای متعلق به هم خانواده‌های غالب را هم‌رسانی می‌کنند؛ پالت پرت معمولاً یعنی تصویری که برخورد خواهد کرد، پیش از رسیدن به چیدمان گرفته‌شده.</p>
+<p>کدها دقیق‌اند اما بحثشان دشوار. هنگام هم‌رسانی پالت، هر کد HEX را با نام ساده جفت کنید — «آبی آسمان، #4A90D9» — تا مشتریان و هم‌تیمی‌ها بی‌خواندن رقم‌ها با صدای بلند درباره رنگ‌ها سخن بگویند. سهم‌های غالب هم کمک می‌کنند: «رنگ ماسه که ربع عکس را می‌پوشاند» نمونه را از هر کدی سریع‌تر مشخص می‌کند.</p>
+<p>پالت TXT را با پرونده‌های پروژه نگه دارید. ماه‌ها بعد کسی پرسید وب‌سایت چرا آن آبی خاص را به کار می‌برد پرونده پالت با سند پاسخ می‌دهد: از خود عکس آمد، سنجیده‌شده نه حدس‌زده.</p>
+<p>نتیجه نمونه‌برداری به تصویری بستگی دارد که می‌دهید. تصویر قاب، متن یا بخش‌هایی دارد که در پالت نمی‌خواهید پیش از رها کردن به ناحیه مهم ببرید. عکس محصول روی پس‌زمینه سفید بزرگ سفید غالب می‌دهد که بر رنگ‌های خود محصول چیره می‌شود و بریدن بی‌درنگ حلش می‌کند.</p>
+<p>به فشرده‌سازی سنگین هم توجه کنید: JPGهای کم‌کیفیت پیرامون لبه‌ها هاله‌های رنگی دارند که خانواده‌های غالب را اندکی آلوده می‌کنند. شک داشتید نسخه اصل باکیفیت را نمونه‌برداری کنید؛ میانگین و رنگ‌های غالب پاک‌تر و به حقیقت نزدیک‌تر می‌شوند.</p>
+<p>آموزگاران رنگ میانگین را برای توضیح چگونگی دیدن تصویرها به دست رایانه‌ها به کار می‌برند: شبکه عددها، نه صحنه. رها کردن تصویر آشنا و دیدن رنگ‌های غالبش با سهم‌ها ایده پیکسل و کانال را در ثانیه‌ها ملموس می‌کند؛ بدون نرم‌افزار پیچیده یا حساب دستی دراز.</p>
+<p>در پژوهش دیداری، مقایسه پالت‌های تصویرهای بسیار الگوها را آشکار می‌کند: رنگ‌های جلد کتاب دوره‌ای، هویت دیداری برندهای رقیب یا دگرگونی سلیقه عکاسی در سال‌ها. پالت دانلودشده به‌صورت پرونده متنی این مقایسه‌ها را بعداً نگه‌داشتنی و مرتب‌کردنی می‌کند.</p>
+</div>
+<div class="related"><h2>ابزارهای مرتبط</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>انتخاب رنگ</h3><p>هر رنگی را به صورت بصری انتخاب کنید و مقادیر HEX و RGB را فورا برای کپی بگیرید. رایگان.</p></a><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>تبدیل HEX به RGB</h3><p>کدهای رنگ HEX را به مقادیر RGB و برعکس فورا تبدیل کنید. رایگان.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>فشرده ساز تصویر</h3><p>با نوار کیفیت قابل تنظیم حجم تصویر را کم کنید، خروجی JPG و WebP. رایگان.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخرین به‌روزرسانی: 11 دسامبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> ابزارهای رایگان حریم خصوصی</h4><p>90 ابزار رایگان آنلاین. بدون ثبت نام — همه چیز در مرورگر شما اجرا می شود.</p></div>
+<div><h4>محبوب</h4><a href="./image-compressor.html.html">فشرده ساز تصویر</a><a href="./word-counter.html.html">شمارنده کلمات</a><a href="./password-generator.html.html">سازنده رمز عبور</a><a href="./pdf-merger.html.html">ادغام PDF</a><a href="./age-calculator.html.html">محاسبه گر سن</a></div>
+<div><h4>سایت</h4><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../request.html">درخواست ابزار</a><a href="../privacy.html">حریم خصوصی</a><a href="../terms.html">شرایط استفاده</a><a href="../disclaimer.html">سلب مسئولیت</a></div>
+</div>
+<div class="foot-note">© 2026 ابزارهای رایگان حریم خصوصی — همه ابزارها 100% در مرورگر شما اجرا می شوند.<br>آماده شده <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"notImage": "آن پرونده تصویر نیست. لطفاً PNG یا JPG یا WebP یا GIF برگزینید.", "readFail": "مرورگر نتوانست پیکسل‌های این تصویر را بخواند. پرونده دیگری بیازمایید.", "noPixels": "این تصویر کاملاً شفاف به نظر می‌رسد، پس رنگی برای میانگین نیست.", "loadFail": "آن تصویر بارگذاری نشد. شاید آسیب‌دیده یا در قالبی پشتیبانی‌نشده باشد.", "info": "{name} — {w}×{h}px، {n} پیکسل نمونه‌برداری شد.", "copied": "{c} در کلیپ‌بورد کپی شد.", "copyFail": "کپی ناموفق — کد را انتخاب و دستی کپی کنید.", "done": "رنگ‌ها استخراج شدند. برای کپی کد HEX روی هر نمونه کلیک کنید.", "txtHead": "پالت رنگ", "avgLabel": "میانگین", "domLabel": "غالب", "txtDone": "color-palette.txt دانلود شد.", "pngDone": "color-palette.png دانلود شد.", "cleared": "تصویر پاک شد."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('av-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hex(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+var palette=[], avgColor=null, imgName='';
+function process(file){
+  if(!file)return;
+  if(file.type.indexOf('image/')!==0){status(S.notImage,true);return;}
+  imgName=file.name||'image';
+  var url=URL.createObjectURL(file), img=new Image();
+  img.onload=function(){
+    var maxSide=300, scale=Math.min(1,maxSide/Math.max(img.naturalWidth,img.naturalHeight));
+    var w=Math.max(1,Math.round(img.naturalWidth*scale)), h=Math.max(1,Math.round(img.naturalHeight*scale));
+    var cv=$('av-canvas');cv.width=w;cv.height=h;
+    var ctx=cv.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(img,0,0,w,h);
+    var data;
+    try{data=ctx.getImageData(0,0,w,h).data;}catch(e){status(S.readFail,true);URL.revokeObjectURL(url);return;}
+    var sr=0,sg=0,sb=0,n=0,buckets={};
+    for(var i=0;i<data.length;i+=4){
+      var r=data[i],g=data[i+1],b=data[i+2],a=data[i+3];
+      if(a<16)continue;
+      sr+=r;sg+=g;sb+=b;n++;
+      var key=(r>>5)+','+(g>>5)+','+(b>>5);
+      if(!buckets[key])buckets[key]={c:0,r:0,g:0,b:0};
+      var bk=buckets[key];bk.c++;bk.r+=r;bk.g+=g;bk.b+=b;
+    }
+    if(!n){status(S.noPixels,true);URL.revokeObjectURL(url);return;}
+    avgColor=[sr/n,sg/n,sb/n];
+    var dom=Object.keys(buckets).map(function(k){var bk=buckets[k];return{r:bk.r/bk.c,g:bk.g/bk.c,b:bk.b/bk.c,share:bk.c/n*100};})
+      .sort(function(a,b){return b.share-a.share;}).slice(0,8);
+    palette=[{r:avgColor[0],g:avgColor[1],b:avgColor[2],share:100,avg:true}].concat(dom);
+    $('av-preview').src=url;
+    $('av-info').textContent=S.info.replace('{name}',imgName).replace('{w}',img.naturalWidth).replace('{h}',img.naturalHeight).replace('{n}',n.toLocaleString());
+    var ah=hex(avgColor[0],avgColor[1],avgColor[2]);
+    $('av-big').style.background=ah;
+    $('av-big').onclick=function(){copy(ah);};
+    $('av-avg-table').innerHTML=
+      '<tr><th>HEX</th><td class="t-mono">'+ah+'</td></tr>'+
+      '<tr><th>RGB</th><td class="t-mono">rgb('+Math.round(avgColor[0])+', '+Math.round(avgColor[1])+', '+Math.round(avgColor[2])+')</td></tr>'+
+      '<tr><th>HSL</th><td class="t-mono">'+hsl(avgColor[0],avgColor[1],avgColor[2])+'</td></tr>';
+    $('av-swatches').innerHTML=dom.map(function(d){
+      var hx=hex(d.r,d.g,d.b);
+      return '<div class="t-swatch" data-hex="'+hx+'"><div class="chip" style="background:'+hx+'"></div><div class="meta"><strong class="t-mono">'+hx+'</strong><br><span class="t-mono">rgb('+Math.round(d.r)+', '+Math.round(d.g)+', '+Math.round(d.b)+')</span><br><span class="t-mono">'+hsl(d.r,d.g,d.b)+'</span><br>'+d.share.toFixed(1)+'%</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('#av-swatches .t-swatch'),function(el){
+      el.addEventListener('click',function(){copy(el.getAttribute('data-hex'));});
+    });
+    $('av-results').style.display='block';
+    status(S.done);
+  };
+  img.onerror=function(){status(S.loadFail,true);URL.revokeObjectURL(url);};
+  img.src=url;
+}
+var drop=$('av-drop'), fileInput=$('av-file');
+drop.addEventListener('click',function(){fileInput.click();});
+drop.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fileInput.click();}});
+fileInput.addEventListener('change',function(){process(fileInput.files[0]);fileInput.value='';});
+['dragover','dragenter'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(e){if(e.dataTransfer.files.length)process(e.dataTransfer.files[0]);});
+document.addEventListener('paste',function(e){
+  if(!e.clipboardData)return;
+  for(var i=0;i<e.clipboardData.items.length;i++){
+    if(e.clipboardData.items[i].type.indexOf('image/')===0){process(e.clipboardData.items[i].getAsFile());break;}
+  }
+});
+function download(name,blob){
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+$('av-txt').addEventListener('click',function(){
+  if(!palette.length)return;
+  var lines=[S.txtHead+' — '+imgName,''];
+  palette.forEach(function(p,i){
+    lines.push((p.avg?S.avgLabel:S.domLabel+' '+(i))+' '+hex(p.r,p.g,p.b)+'  rgb('+Math.round(p.r)+', '+Math.round(p.g)+', '+Math.round(p.b)+')  '+hsl(p.r,p.g,p.b)+(p.avg?'':'  '+p.share.toFixed(1)+'%'));
+  });
+  download('color-palette.txt',new Blob([lines.join('\n')],{type:'text/plain'}));
+  status(S.txtDone);
+});
+$('av-png').addEventListener('click',function(){
+  if(!palette.length)return;
+  var cols=palette, cw=160, ch=200, cv=document.createElement('canvas');
+  cv.width=cw*cols.length;cv.height=ch;
+  var ctx=cv.getContext('2d');
+  cols.forEach(function(p,i){
+    ctx.fillStyle=hex(p.r,p.g,p.b);ctx.fillRect(i*cw,0,cw,ch-52);
+    ctx.fillStyle='#ffffff';ctx.fillRect(i*cw,ch-52,cw,52);
+    ctx.fillStyle='#111827';ctx.font='bold 17px monospace';ctx.textAlign='center';
+    ctx.fillText(hex(p.r,p.g,p.b),i*cw+cw/2,ch-30);
+    ctx.font='13px monospace';ctx.fillStyle='#4b5563';
+    ctx.fillText(p.avg?S.avgLabel:p.share.toFixed(1)+'%',i*cw+cw/2,ch-10);
+  });
+  cv.toBlob(function(blob){download('color-palette.png',blob);status(S.pngDone);},'image/png');
+});
+$('av-clear').addEventListener('click',function(){
+  palette=[];avgColor=null;$('av-results').style.display='none';$('av-preview').removeAttribute('src');status(S.cleared);
+});
+})();
+
+</script>
+</body></html>
