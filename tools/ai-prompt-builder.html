@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Prompt Builder — Build Better Prompts for ChatGPT, Gemini & Claude | FreeTools</title>
+<meta name="description" content="Build sharp, structured AI prompts with a role, task, context, tone and output format. Live preview, one-click copy, and ready-made examples. Free, no signup, runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Prompt Builder — Build Better Prompts for ChatGPT, Gemini & Claude | FreeTools">
+<meta property="og:description" content="Build sharp, structured AI prompts with a role, task, context, tone and output format. Live preview, one-click copy, and ready-made examples. Free, no signup, runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/ai-prompt-builder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/ai-prompt-builder.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.pb-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pb-grid .full{grid-column:1/-1}
+.pb-field label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+.pb-field select,.pb-field input,.pb-field textarea{width:100%;padding:10px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:15px;font-family:inherit;background:#fff}
+.pb-preview{background:#0f172a;color:#e2e8f0;border-radius:10px;padding:16px;white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.6;min-height:220px;margin-top:10px}
+.pb-counts{font-size:13px;color:var(--muted,#64748b);margin:10px 0 0}
+.pb-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+.pb-examples{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.pb-chip{border:1px solid var(--border,#cbd5e1);background:#fff;border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer}
+.pb-chip:hover{border-color:#2563eb;color:#2563eb}
+@media(max-width:700px){.pb-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "AI Prompt Builder",
+      "url": "https://freetools.anwaardigital.com/tools/ai-prompt-builder.html",
+      "description": "Build sharp, structured AI prompts with a role, task, context, tone and output format. Live preview, one-click copy, and ready-made examples. Free, no signup, runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What exactly is an AI prompt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A prompt is the instruction you give an AI tool. It can be one short question or a detailed brief. Clear, detailed prompts produce far better results than vague one-line questions, because the AI has more to work with and fewer guesses to make."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI tools does it work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any of them. The prompts this builder makes are plain text, so they work with ChatGPT, Gemini, Claude, Copilot, Midjourney, Stable Diffusion, Perplexity, and any other text or image AI. You copy the finished prompt and paste it wherever you like."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account to use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Like every tool on this site, the AI Prompt Builder needs no sign-up, no email, and no payment. Your text stays in your browser and is never uploaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — free forever, with no limits on how many prompts you build, copy, or download."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the role matter so much?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The role sets the AI's voice, knowledge, and point of view. Asking it to act as \"a friendly teacher\" gives a simple explanation with examples, while \"a data analyst\" gives numbers, tables, and careful wording. The same task with a different role produces a very different answer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I put in the context field?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any background the AI needs to answer well: who the reader is, what has already been decided, which facts matter, or what the result will be used for. Two or three sentences of context often improve the answer more than any other field."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should my prompt be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Long enough to remove guessing, short enough to stay clear. A good rule is one or two sentences for the task, one or two for context, and one line each for audience, tone, and format. If the AI keeps missing the point, add a constraint instead of writing a longer task."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are constraints, and when should I use them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Constraints are rules the AI must follow, such as \"use simple words\", \"no jargon\", \"keep bullets under 20 words\", or \"do not invent facts\". Use them when the AI keeps making the same mistake — for example, writing too formally, too long, or adding facts you never gave it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this for image generators like Midjourney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose \"Create an image idea\" as the task type, pick the \"Creative art director\" role, and describe the scene, lighting, colours, and mood in the task and context fields. The image example button shows a complete image prompt you can adapt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my AI answer still generic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because the task is too broad or the context is missing. Add a specific audience, a real example, and one or two constraints. \"Write about marketing\" is generic; \"Write a friendly 150-word Instagram caption for a handmade soap shop in Lahore, aimed at mothers aged 30-45\" is not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save my prompts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Press \"Download .txt\" to save the finished prompt as a text file on your device. You can keep a folder of your best prompts and reuse them whenever you need the same kind of result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the builder send my text to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The prompt is assembled by JavaScript in your browser. Nothing you type is uploaded, stored, or shared. The page works even after it has loaded, without an internet connection."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / Text Tools / AI Prompt Builder</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-caption-generator"/></svg> AI Prompt Builder</h1><p>Stop getting bland, generic AI answers. Pick a role, describe your task, set the tone and format, and get a polished prompt you can paste into ChatGPT, Gemini, Claude, Midjourney or any other AI tool.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="ai-prompt-builder">
+<div class="pb-grid">
+<div class="pb-field"><label for="pb-type">What do you want the AI to do?</label><select id="pb-type">
+<option value="write">Write something</option>
+<option value="explain">Explain a topic</option>
+<option value="brainstorm">Brainstorm ideas</option>
+<option value="code">Write or fix code</option>
+<option value="image">Create an image idea</option>
+<option value="email">Write an email</option>
+<option value="summarize">Summarize text</option>
+<option value="plan">Make a plan</option>
+<option value="review">Review and improve text</option>
+<option value="translate">Translate text</option>
+</select></div>
+<div class="pb-field"><label for="pb-role">Role — who should the AI act as?</label><select id="pb-role">
+<option value="Expert in the topic">Expert in the topic</option>
+<option value="Friendly teacher">Friendly teacher</option>
+<option value="Professional copywriter">Professional copywriter</option>
+<option value="Experienced software developer">Experienced software developer</option>
+<option value="Marketing strategist">Marketing strategist</option>
+<option value="Data analyst">Data analyst</option>
+<option value="Creative art director">Creative art director</option>
+<option value="Study coach">Study coach</option>
+<option value="Skilled editor">Skilled editor</option>
+<option value="Storyteller">Storyteller</option>
+</select></div>
+<div class="pb-field full"><label for="pb-role-custom">Custom role (optional — overrides the role above)</label><input type="text" id="pb-role-custom" placeholder="Example: A travel guide who knows Pakistan well"></div>
+<div class="pb-field full"><label for="pb-task">Task — what exactly should the AI do?</label><textarea id="pb-task" rows="3" placeholder="Example: Write a 300-word blog introduction about home gardening for beginners."></textarea></div>
+<div class="pb-field full"><label for="pb-context">Context — background the AI needs</label><textarea id="pb-context" rows="3" placeholder="Example: The readers are city dwellers with small balconies. The blog is friendly and practical."></textarea></div>
+<div class="pb-field"><label for="pb-audience">Audience — who is this for?</label><input type="text" id="pb-audience" placeholder="Example: Beginner gardeners aged 25-40"></div>
+<div class="pb-field"><label for="pb-tone">Tone</label><select id="pb-tone">
+<option value="Professional">Professional</option>
+<option value="Friendly">Friendly</option>
+<option value="Formal">Formal</option>
+<option value="Casual">Casual</option>
+<option value="Persuasive">Persuasive</option>
+<option value="Concise">Concise</option>
+<option value="Humorous">Humorous</option>
+<option value="Academic">Academic</option>
+</select></div>
+<div class="pb-field"><label for="pb-format">Output format</label><select id="pb-format">
+<option value="Clear paragraphs">Clear paragraphs</option>
+<option value="Bulleted list">Bulleted list</option>
+<option value="Numbered steps">Numbered steps</option>
+<option value="Table">Table</option>
+<option value="Email with subject line">Email with subject line</option>
+<option value="Code with comments">Code with comments</option>
+<option value="Script or dialogue">Script or dialogue</option>
+<option value="JSON">JSON</option>
+</select></div>
+<div class="pb-field"><label for="pb-length">Length</label><select id="pb-length">
+<option value="Short">Short</option>
+<option value="Medium">Medium</option>
+<option value="Detailed">Detailed</option>
+</select></div>
+<div class="pb-field full"><label for="pb-constraints">Constraints — rules the AI must follow (optional)</label><textarea id="pb-constraints" rows="2" placeholder="Example: Use simple words. No jargon. Keep every sentence under 20 words."></textarea></div>
+</div>
+<div class="pb-examples">
+<button class="pb-chip" type="button" data-example="email">Example: Follow-up email</button>
+<button class="pb-chip" type="button" data-example="blog">Example: Blog introduction</button>
+<button class="pb-chip" type="button" data-example="code">Example: Python function</button>
+<button class="pb-chip" type="button" data-example="study">Example: Study plan</button>
+<button class="pb-chip" type="button" data-example="image">Example: Image prompt</button>
+<button class="pb-chip" type="button" data-example="summary">Example: Article summary</button>
+</div>
+<h2 style="margin-top:24px">Your prompt — live preview</h2>
+<div class="pb-preview" id="pb-preview" aria-live="polite"></div>
+<p class="pb-counts" id="pb-counts">Words: 0 | Characters: 0</p>
+<div class="btn-row" style="margin-top:12px">
+<button class="btn" type="button" id="pb-copy">Copy prompt</button>
+<button class="btn secondary" type="button" id="pb-download">Download .txt</button>
+<button class="btn secondary" type="button" id="pb-clear">Clear all</button>
+</div>
+<p class="pb-status" id="pb-status" aria-live="polite"></p>
+<p class="mc-sub" style="margin-top:14px">Everything runs in your browser. Your prompt text is never uploaded, stored, or sent anywhere.</p>
+</div>
+<div class="howto"><h2>How to use the AI Prompt Builder</h2><ol><li><strong>Choose what you want the AI to do</strong> — write, explain, brainstorm, code, create an image idea, write an email, summarize, plan, review, or translate.</li><li><strong>Pick a role</strong> from the list, or type a custom role such as "a travel guide who knows Pakistan well". The role tells the AI which voice and knowledge to use.</li><li><strong>Write the task</strong> in plain words. Be specific: say what you want, not just the topic. "Write a 300-word blog introduction about balcony gardening" beats "write about gardening".</li><li><strong>Add context</strong> — the background the AI needs, such as who will read it, what has already happened, or which facts matter most.</li><li><strong>Set the audience, tone, format, and length.</strong> These four choices shape the answer more than most people expect: the same task sounds very different as a formal email or a friendly blog post.</li><li><strong>Add constraints</strong> if you have rules, such as "use simple words" or "keep every bullet under 20 words".</li><li><strong>Watch the live preview</strong> update as you type. When it looks right, press <strong>Copy prompt</strong> and paste it into ChatGPT, Gemini, Claude, or any AI tool.</li><li><strong>Try an example</strong> — the six example buttons fill the whole form at once, so you can see how a finished prompt is built, then change any field to make it yours.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>What exactly is an AI prompt?</summary><p>A prompt is the instruction you give an AI tool. It can be one short question or a detailed brief. Clear, detailed prompts produce far better results than vague one-line questions, because the AI has more to work with and fewer guesses to make.</p></details><details><summary>Which AI tools does it work with?</summary><p>Any of them. The prompts this builder makes are plain text, so they work with ChatGPT, Gemini, Claude, Copilot, Midjourney, Stable Diffusion, Perplexity, and any other text or image AI. You copy the finished prompt and paste it wherever you like.</p></details><details><summary>Do I need an account to use it?</summary><p>No. Like every tool on this site, the AI Prompt Builder needs no sign-up, no email, and no payment. Your text stays in your browser and is never uploaded.</p></details><details><summary>Is it really free?</summary><p>Yes — free forever, with no limits on how many prompts you build, copy, or download.</p></details><details><summary>Why does the role matter so much?</summary><p>The role sets the AI's voice, knowledge, and point of view. Asking it to act as "a friendly teacher" gives a simple explanation with examples, while "a data analyst" gives numbers, tables, and careful wording. The same task with a different role produces a very different answer.</p></details><details><summary>What should I put in the context field?</summary><p>Any background the AI needs to answer well: who the reader is, what has already been decided, which facts matter, or what the result will be used for. Two or three sentences of context often improve the answer more than any other field.</p></details><details><summary>How long should my prompt be?</summary><p>Long enough to remove guessing, short enough to stay clear. A good rule is one or two sentences for the task, one or two for context, and one line each for audience, tone, and format. If the AI keeps missing the point, add a constraint instead of writing a longer task.</p></details><details><summary>What are constraints, and when should I use them?</summary><p>Constraints are rules the AI must follow, such as "use simple words", "no jargon", "keep bullets under 20 words", or "do not invent facts". Use them when the AI keeps making the same mistake — for example, writing too formally, too long, or adding facts you never gave it.</p></details><details><summary>Can I use this for image generators like Midjourney?</summary><p>Yes. Choose "Create an image idea" as the task type, pick the "Creative art director" role, and describe the scene, lighting, colours, and mood in the task and context fields. The image example button shows a complete image prompt you can adapt.</p></details><details><summary>Why is my AI answer still generic?</summary><p>Usually because the task is too broad or the context is missing. Add a specific audience, a real example, and one or two constraints. "Write about marketing" is generic; "Write a friendly 150-word Instagram caption for a handmade soap shop in Lahore, aimed at mothers aged 30-45" is not.</p></details><details><summary>Can I save my prompts?</summary><p>Yes. Press "Download .txt" to save the finished prompt as a text file on your device. You can keep a folder of your best prompts and reuse them whenever you need the same kind of result.</p></details><details><summary>Does the builder send my text to any server?</summary><p>No. The prompt is assembled by JavaScript in your browser. Nothing you type is uploaded, stored, or shared. The page works even after it has loaded, without an internet connection.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>AI Prompt Builder — Complete Guide</h2>
+<h3>What is an AI prompt builder?</h3>
+<p>An AI prompt builder is a guided form that turns a vague idea into a clear, structured instruction for an AI tool. Instead of staring at an empty chat box and wondering what to type, you fill in a few fields — role, task, context, audience, tone, format, length, and constraints — and the builder assembles them into one polished prompt. You copy it, paste it into ChatGPT, Gemini, Claude, or any other AI, and get a far better answer than a one-line question would ever produce.</p>
+<p>The difference is not small. A vague prompt such as "write about gardening" leaves the AI guessing: who is reading, how long should it be, what style, what should it cover? A structured prompt answers all of those questions in advance, so the AI spends its effort on the writing instead of on guessing. Most people who say "AI gives bad answers" are really saying "I gave it a bad prompt". This tool fixes the prompt before the AI ever sees it.</p>
+<h3>Why structured prompts work better</h3>
+<p>AI tools are pattern machines. They predict the most likely good answer to the instruction they receive. When the instruction is detailed, the likely answers narrow down to the useful ones. When it is vague, the likely answers spread out across every generic article the AI has ever read, and you get the average of all of them — polite, safe, and useless.</p>
+<p>Each field in this builder removes one kind of guessing. The role removes the guess about voice and expertise. The task removes the guess about what you actually want. Context removes the guess about background facts. Audience removes the guess about reading level. Tone removes the guess about style. Format removes the guess about shape. Length removes the guess about size. Constraints remove the guess about rules. What is left is a prompt the AI can follow precisely, and an answer you can actually use.</p>
+<h3>The six building blocks of a great prompt</h3>
+<p><strong>1. Role.</strong> Tell the AI who to be: "an experienced teacher", "a senior Python developer", "a professional copywriter". A role is the fastest way to change the quality of an answer, because it changes the knowledge and style the AI draws on. If the answer feels wrong, changing the role is often the first fix to try.</p>
+<p><strong>2. Task.</strong> Say exactly what the AI should do, in one or two sentences, with a verb: write, explain, compare, list, draft, review, translate. A task with a clear verb and a clear subject beats a topic on its own every time. "Explain photosynthesis to a 12-year-old" is a task; "photosynthesis" is just a topic.</p>
+<p><strong>3. Context.</strong> Give the background that changes the answer: who will read it, what has already happened, which facts matter, what the result is for. Two sentences of honest context often improve an answer more than any other field, because they stop the AI inventing background of its own.</p>
+<p><strong>4. Audience.</strong> Name the reader. Writing for "beginner gardeners aged 25 to 40" is a different job from writing for "botany students", and the AI will choose different words, examples, and depth once it knows who is reading.</p>
+<p><strong>5. Tone and format.</strong> Tone is the feeling of the answer — friendly, formal, persuasive, concise. Format is the shape — paragraphs, bullets, steps, a table, an email, code. Picking both in advance stops the AI giving you a stiff essay when you wanted a cheerful list.</p>
+<p><strong>6. Constraints.</strong> Rules the AI must obey: "use simple words", "no jargon", "keep each bullet under 20 words", "do not invent facts or prices". Constraints are where you fix the mistakes the AI keeps making. One good constraint is worth a paragraph of extra task text.</p>
+<h3>How to use this builder, step by step</h3>
+<p>Start with the task type, because it sets the shape of the whole prompt. Then pick a role — or type a custom one that fits your exact situation, such as "a travel guide who knows northern Pakistan well". Write the task in plain words, as if you were asking a skilled colleague. Add the context the AI cannot guess: names, dates, what has already been decided, who will read the result.</p>
+<p>Next, set the audience, tone, format, and length. These four small choices do more work than most people expect. The same task — "write about our new soap" — becomes a formal product page, a friendly Instagram caption, or a short email depending on these settings alone. Then add any constraints, watch the live preview, and read the prompt once from start to finish before copying it. If a sentence feels unclear to you, it will feel unclear to the AI too — rewrite it before you paste.</p>
+<h3>Roles that work well, and when to use them</h3>
+<p><strong>Expert in the topic</strong> is the safe default for questions and explanations: it gives accurate, organized answers with the right terms explained. <strong>Friendly teacher</strong> suits anything you need to understand yourself — it uses simple words, examples, and short sentences. <strong>Professional copywriter</strong> is for anything the public will read: ads, captions, product pages, and headlines. <strong>Experienced software developer</strong> gives code with explanations and warns about common mistakes. <strong>Marketing strategist</strong> thinks in audiences, channels, and results, which suits campaigns and launches. <strong>Data analyst</strong> gives numbers, comparisons, and careful wording instead of guesses. <strong>Creative art director</strong> is the role for image prompts, because it thinks in light, colour, composition, and mood. <strong>Study coach</strong> builds plans and routines. <strong>Skilled editor</strong> reviews and tightens text you already wrote. <strong>Storyteller</strong> turns dry facts into something people remember.</p>
+<p>When none of these fit, type a custom role. The best custom roles are specific: "a Lahore shopkeeper explaining prices to a first-time customer" will always beat "a helpful assistant". The more concrete the role, the more concrete the answer.</p>
+<h3>Tone and format: small choices, big difference</h3>
+<p>Tone changes how the reader feels. A professional tone suits work emails and reports. A friendly tone suits blogs, captions, and anything meant to be enjoyed. A formal tone suits applications, complaints, and official letters. A persuasive tone suits sales pages and proposals. A concise tone suits summaries and busy readers. An academic tone suits essays and research. If you are unsure, pick "friendly" for public writing and "professional" for work writing — those two cover most everyday needs.</p>
+<p>Format changes how the reader scans. Bulleted lists suit key points and features. Numbered steps suit instructions and plans. Tables suit comparisons. Paragraphs suit stories and explanations. An email format suits anything you will send. Code with comments suits programming. Pick the format your reader will actually use, not the one that looks clever — a busy manager reads bullets, a student follows steps, and a developer copies code.</p>
+<h3>Worked examples you can copy and adapt</h3>
+<p>The six example buttons on this page fill the whole form with a complete, working prompt. The follow-up email example shows how a role, a little context, and one constraint turn a dull chore into a warm, professional message in seconds. The blog introduction example shows how naming the audience — beginner urban gardeners — changes every word choice. The Python example shows how a developer role plus a standard-library constraint keeps the code simple enough for a junior to learn from. The study plan example shows how a length of "detailed" and a format of "week-by-week plan" produce a routine you can actually follow. The image example shows how describing light, colour, and mood matters more than listing objects. The summary example shows how a short length and a bullet format turn a long article into five facts in under a minute.</p>
+<p>Use the examples as starting points, not finished products. Change the role, swap the audience, add one constraint of your own, and the prompt becomes yours. The habit of adapting a good prompt is the skill itself — after a few weeks you will find yourself writing structured prompts without the builder at all.</p>
+<h3>Common prompt mistakes to avoid</h3>
+<p><strong>Asking for a topic instead of a task.</strong> "Write about marketing" gives a school essay. "Write a friendly 150-word Instagram caption for a handmade soap shop in Lahore, aimed at mothers aged 30 to 45" gives something you can post.</p>
+<p><strong>Leaving out the audience.</strong> Without an audience, the AI writes for everyone, which means it writes for no one. Name the reader and the answer sharpens at once.</p>
+<p><strong>Forgetting the format.</strong> If you wanted a table and got an essay, the prompt never said "table". Say the shape you want in plain words.</p>
+<p><strong>Writing a wall of text.</strong> A prompt does not need to be long; it needs to be clear. One sentence per field is enough. If the AI misunderstands, add a constraint, not another paragraph.</p>
+<p><strong>Accepting the first answer.</strong> The first answer is a draft. Ask a follow-up: "make it shorter", "give three more options", "use simpler words". Good prompting is a short conversation, not a single magic sentence.</p>
+<p><strong>Letting the AI invent facts.</strong> AI tools will happily invent prices, dates, names, and statistics if you do not give them the real ones. Put real facts in the context field, and add the constraint "do not invent facts" whenever numbers matter.</p>
+<h3>Where good prompts pay off every day</h3>
+<p><strong>At work:</strong> emails, reports, meeting notes, job applications, and proposals all improve when the prompt names the reader and the tone. A good prompt turns a 30-minute writing chore into a 5-minute edit.</p>
+<p><strong>While studying:</strong> ask the AI to explain a hard topic as a friendly teacher, to quiz you on a chapter, or to build a study plan around your real timetable. Students who prompt well learn faster because they get answers at their own level.</p>
+<p><strong>For content and business:</strong> captions, product descriptions, ad ideas, and customer replies all need a consistent voice. A saved prompt that fixes the role, audience, and tone keeps every piece of content sounding like the same brand.</p>
+<p><strong>For coding:</strong> a developer role, a clear task, and a constraint such as "use only the standard library" produce code a beginner can read and a professional can trust. Always test the code the AI gives you — a prompt improves the odds, it does not remove the need to check.</p>
+<p><strong>For images:</strong> image generators follow the prompt literally, so describing light, colour, composition, and mood matters more than listing objects. A structured image prompt is the difference between a random picture and the one you imagined.</p>
+<h3>Prompting for images vs. prompting for text</h3>
+<p>Text prompts and image prompts follow the same structure but different habits. A text prompt needs a task, an audience, and a tone, because the AI is writing for a reader. An image prompt needs a subject, a setting, light, colour, composition, and mood, because the AI is painting for a viewer. Both benefit from a role and from constraints — "no people, no text" is as useful to an image generator as "no jargon" is to a writing one. This builder supports both: choose "Create an image idea" and the example shows the shape a good image prompt takes.</p>
+<h3>Privacy: your prompts stay yours</h3>
+<p>Everything on this page runs in your browser. The prompt is assembled by JavaScript on your own device, and nothing you type is uploaded, stored, or shared. That matters, because prompts often contain real business details, personal plans, and private ideas. You can use this builder for a job application, a business plan, or a personal letter without worrying that the text leaves your computer. The only thing that leaves the page is what you choose to copy or download yourself.</p>
+<h3>Limits of prompt building</h3>
+<p>A good prompt cannot make an AI know something it does not know, and it cannot make it tell the truth about facts you never gave it. If the AI invents a price or a date, the fix is not a cleverer prompt — it is putting the real fact in the context field. Prompts also cannot replace judgement: an AI can draft a contract, but it cannot sign one; it can suggest a medical explanation, but it cannot diagnose you. Use the builder to get better drafts faster, then check the result with the same care you would give any other first draft.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in any text.</p></a><a class="tool-card" href="./bio-generator.html"><h3>Bio Generator</h3><p>Write short professional bios for profiles and pages.</p></a><a class="tool-card" href="./caption-generator.html"><h3>Caption Generator</h3><p>Create captions and hooks for social media posts.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"role": "Role", "task": "Task", "context": "Context", "audience": "Audience", "tone": "Tone", "format": "Output format", "length": "Length", "constraints": "Constraints", "empty": "Your structured prompt will appear here as you fill in the fields above.", "words": "Words", "chars": "Characters", "copied": "Prompt copied to clipboard.", "downloaded": "Prompt downloaded as ai-prompt.txt.", "fillFirst": "Fill in at least the task field first.", "typeHints": {"write": "Example: Write a 300-word blog introduction about home gardening for beginners.", "explain": "Example: Explain how photosynthesis works to a 12-year-old.", "brainstorm": "Example: Give me 10 business name ideas for a handmade soap shop.", "code": "Example: Write a Python function that sorts a list of dates.", "image": "Example: A cozy bookshop at dusk, warm light, watercolor style.", "email": "Example: A polite follow-up email after a job interview.", "summarize": "Example: Summarize this article in five bullet points.", "plan": "Example: A 4-week study plan for learning basic Spanish.", "review": "Example: Review this product description and suggest improvements.", "translate": "Example: Translate this paragraph into French, keeping a formal tone."}, "examples": {"email": {"type": "email", "role": "Professional email writer", "task": "Write a polite follow-up email after a job interview for a marketing assistant role", "context": "The interview was yesterday at Bright Media. The hiring manager is Sara Khan. I have three years of social media experience.", "audience": "Hiring manager", "tone": "Professional and warm", "format": "Email with subject line", "length": "Short (under 150 words)", "constraints": "Thank the interviewer, mention one specific point from the interview, and ask about the next steps."}, "blog": {"type": "write", "role": "Experienced blog writer", "task": "Write an engaging introduction for a blog post about starting a small vegetable garden at home", "context": "The blog targets city dwellers with balconies or small yards. The post will cover herbs, tomatoes, and leafy greens.", "audience": "Beginner urban gardeners", "tone": "Friendly and encouraging", "format": "Blog introduction, 2 short paragraphs", "length": "Medium (150-250 words)", "constraints": "Use simple words, open with a question, and end with a promise of what the reader will learn."}, "code": {"type": "code", "role": "Senior Python developer", "task": "Write a Python function that reads a CSV file and returns the rows where the age column is greater than 30", "context": "The CSV has headers name, age, city. The function should handle missing values gracefully.", "audience": "A junior developer learning Python", "tone": "Clear and instructional", "format": "Code with comments and a short usage example", "length": "Medium", "constraints": "Use only the standard library. Explain each step in comments."}, "study": {"type": "plan", "role": "Experienced study coach", "task": "Create a 4-week study plan for learning basic Spanish from zero", "context": "The learner can study 30 minutes a day, five days a week, and wants to hold simple conversations while travelling.", "audience": "Adult beginner with no prior Spanish", "tone": "Encouraging and practical", "format": "Week-by-week plan with daily tasks", "length": "Detailed", "constraints": "Include free resources, daily speaking practice, and a weekly review day."}, "image": {"type": "image", "role": "Creative art director", "task": "Describe an image of a quiet mountain lake at sunrise for an image generator", "context": "The image will be used as a book cover background. It should feel calm and hopeful.", "audience": "Book cover designers", "tone": "Descriptive and vivid", "format": "One detailed image prompt, then a short negative prompt", "length": "Medium", "constraints": "Mention lighting, colours, composition, and mood. Avoid any people or text in the scene."}, "summary": {"type": "summarize", "role": "Skilled editor", "task": "Summarize a long news article about electric cars into five clear bullet points", "context": "The article covers prices, charging networks, and battery range in 2026.", "audience": "Busy readers who want the key facts fast", "tone": "Neutral and concise", "format": "Bulleted list", "length": "Short", "constraints": "Keep each bullet under 20 words and keep the original facts unchanged."}}};
+function val(id){var e=$(id);return e?e.value.trim():''}
+function buildPrompt(){
+  var parts=[];
+  var role=val('pb-role'); var custom=val('pb-role-custom');
+  if(custom) role=custom;
+  if(role) parts.push(S.role+': '+role+'.');
+  var task=val('pb-task');
+  if(task) parts.push(S.task+': '+task);
+  var ctx=val('pb-context');
+  if(ctx) parts.push(S.context+': '+ctx);
+  var aud=val('pb-audience');
+  if(aud) parts.push(S.audience+': '+aud);
+  var tone=val('pb-tone');
+  if(tone) parts.push(S.tone+': '+tone+'.');
+  var fmt=val('pb-format');
+  if(fmt) parts.push(S.format+': '+fmt+'.');
+  var len=val('pb-length');
+  if(len) parts.push(S.length+': '+len+'.');
+  var con=val('pb-constraints');
+  if(con) parts.push(S.constraints+': '+con);
+  var out=parts.join('\n\n');
+  $('pb-preview').textContent=out||S.empty;
+  var words=out?out.split(/\s+/).length:0;
+  $('pb-counts').textContent=S.words+': '+words+' | '+S.chars+': '+out.length;
+  return out;
+}
+['pb-type','pb-role','pb-role-custom','pb-task','pb-context','pb-audience','pb-tone','pb-format','pb-length','pb-constraints'].forEach(function(id){
+  var e=$(id); if(e) e.addEventListener('input',buildPrompt);
+});
+$('pb-type').addEventListener('change',function(){
+  var t=this.value;
+  if(t && S.typeHints[t]) $('pb-task').placeholder=S.typeHints[t];
+  buildPrompt();
+});
+function copyText(txt,msg){
+  function done(){$('pb-status').textContent=msg;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback();});}
+  else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+}
+$('pb-copy').addEventListener('click',function(){var p=buildPrompt();if(!p){$('pb-status').textContent=S.fillFirst;return;}copyText(p,S.copied);});
+$('pb-download').addEventListener('click',function(){var p=buildPrompt();if(!p){$('pb-status').textContent=S.fillFirst;return;}
+  var blob=new Blob([p],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ai-prompt.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},500);$('pb-status').textContent=S.downloaded;});
+$('pb-clear').addEventListener('click',function(){
+  ['pb-role-custom','pb-task','pb-context','pb-audience','pb-constraints'].forEach(function(id){$(id).value='';});
+  $('pb-type').selectedIndex=0;$('pb-role').selectedIndex=0;$('pb-tone').selectedIndex=0;$('pb-format').selectedIndex=0;$('pb-length').selectedIndex=0;
+  $('pb-status').textContent='';buildPrompt();
+});
+document.querySelectorAll('[data-example]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var ex=S.examples[b.getAttribute('data-example')]; if(!ex) return;
+    $('pb-type').value=ex.type||'';$('pb-role').value=ex.role||'';$('pb-task').value=ex.task||'';
+    $('pb-context').value=ex.context||'';$('pb-audience').value=ex.audience||'';
+    $('pb-tone').value=ex.tone||'';$('pb-format').value=ex.format||'';$('pb-length').value=ex.length||'';
+    $('pb-constraints').value=ex.constraints||'';$('pb-role-custom').value='';
+    $('pb-status').textContent='';buildPrompt();
+    $('pb-preview').scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+});
+buildPrompt();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>

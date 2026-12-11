@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI İstem Oluşturucu — ChatGPT, Gemini ve Claude için Daha İyi İstemler | FreeTools</title>
+<meta name="description" content="Rol, görev, bağlam, ton ve çıktı biçimiyle keskin, yapılandırılmış AI istemleri oluşturun. Canlı önizleme, tek tıkla kopyalama ve hazır örnekler. Ücretsiz, kayıtsız, tarayıcınızda çalışır.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI İstem Oluşturucu — ChatGPT, Gemini ve Claude için Daha İyi İstemler | FreeTools">
+<meta property="og:description" content="Rol, görev, bağlam, ton ve çıktı biçimiyle keskin, yapılandırılmış AI istemleri oluşturun. Canlı önizleme, tek tıkla kopyalama ve hazır örnekler. Ücretsiz, kayıtsız, tarayıcınızda çalışır.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/ai-prompt-builder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/ai-prompt-builder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/ai-prompt-builder.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.pb-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pb-grid .full{grid-column:1/-1}
+.pb-field label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+.pb-field select,.pb-field input,.pb-field textarea{width:100%;padding:10px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:15px;font-family:inherit;background:#fff}
+.pb-preview{background:#0f172a;color:#e2e8f0;border-radius:10px;padding:16px;white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.6;min-height:220px;margin-top:10px}
+.pb-counts{font-size:13px;color:var(--muted,#64748b);margin:10px 0 0}
+.pb-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+.pb-examples{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.pb-chip{border:1px solid var(--border,#cbd5e1);background:#fff;border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer}
+.pb-chip:hover{border-color:#2563eb;color:#2563eb}
+@media(max-width:700px){.pb-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "AI İstem Oluşturucu",
+      "url": "https://freetools.anwaardigital.com/tr/tools/ai-prompt-builder.html",
+      "description": "Rol, görev, bağlam, ton ve çıktı biçimiyle keskin, yapılandırılmış AI istemleri oluşturun. Canlı önizleme, tek tıkla kopyalama ve hazır örnekler. Ücretsiz, kayıtsız, tarayıcınızda çalışır.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI istemi tam olarak nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İstem, bir yapay zekâ aracına verdiğiniz talimattır. Tek bir kısa soru veya ayrıntılı bir özet olabilir. Açık ve ayrıntılı istemler, tek satırlık belirsiz sorulardan çok daha iyi sonuçlar verir; çünkü yapay zekânın elinde çalışacak daha fazla malzeme olur ve daha az tahminde bulunur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi yapay zekâ araçlarıyla çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hepsiyle. Bu oluşturucunun yaptığı istemler düz metindir; bu yüzden ChatGPT, Gemini, Claude, Copilot, Midjourney, Stable Diffusion, Perplexity ve diğer tüm metin veya görsel yapay zekâlarla çalışır. Bitmiş istemi kopyalayın ve dilediğiniz yere yapıştırın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kullanmak için hesap gerekli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Bu sitedeki her araç gibi AI İstem Oluşturucu da kayıt, e-posta veya ödeme istemez. Metniniz tarayıcınızda kalır ve asla yüklenmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gerçekten ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet — sonsuza dek ücretsiz; oluşturduğunuz, kopyaladığınız veya indirdiğiniz istem sayısında sınır yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rol neden bu kadar önemli?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rol, yapay zekânın sesini, bilgisini ve bakış açısını belirler. Ondan \"samimi bir öğretmen\" gibi davranmasını istemek örnekli basit bir açıklama verirken, \"veri analisti\" sayılar, tablolar ve dikkatli ifadeler verir. Aynı görev, farklı bir rolle bambaşka bir cevap üretir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bağlam alanına ne yazmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yapay zekânın iyi cevap vermesi için ihtiyaç duyduğu her arka plan: okuyucu kim, daha önce ne kararlaştırıldı, hangi gerçekler önemli, sonuç ne için kullanılacak. İki veya üç cümlelik bağlam, çoğu zaman diğer alanlardan daha fazla cevabı iyileştirir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstemim ne kadar uzun olmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tahmini ortadan kaldıracak kadar uzun, açık kalacak kadar kısa. İyi bir kural: görev için bir veya iki cümle, bağlam için bir veya iki cümle, hedef kitle, ton ve biçim için birer satır. Yapay zekâ konuyu kaçırmaya devam ederse, görevi uzatmak yerine bir kısıt ekleyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kısıtlar nedir ve ne zaman kullanmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kısıtlar, yapay zekânın uyması gereken kurallardır; örneğin \"basit kelimeler kullanın\", \"jargon yok\", \"maddeleri 20 kelimeden kısa tutun\" veya \"gerçek uydurmayın\". Yapay zekâ aynı hatayı yapmaya devam ettiğinde kullanın — örneğin çok resmî yazmak, çok uzun yazmak veya vermediğiniz gerçekleri eklemek gibi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Midjourney gibi görsel üreticiler için kullanabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Görev türü olarak \"Görsel fikri oluştur\" seçeneğini seçin, \"Yaratıcı sanat yönetmeni\" rolünü seçin ve sahneyi, ışığı, renkleri ve ruh hâlini görev ve bağlam alanlarında anlatın. Görsel örneği düğmesi, uyarlayabileceğiniz eksiksiz bir görsel istemi gösterir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yapay zekâ cevabım hâlâ neden genel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Genellikle görev çok geniş olduğu veya bağlam eksik olduğu için. Belirli bir hedef kitle, gerçek bir örnek ve bir veya iki kısıt ekleyin. \"Pazarlama hakkında yazın\" geneldir; \"Lahor'da el yapımı sabun dükkânı için 30-45 yaş arası anneleri hedefleyen 150 kelimelik samimi bir Instagram altyazısı yazın\" genel değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstemlerimi kaydedebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Bitmiş istemi cihazınıza metin dosyası olarak kaydetmek için \".txt indir\" düğmesine basın. En iyi istemlerinizin bir klasörünü tutabilir ve aynı tür sonuç gerektiğinde yeniden kullanabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Oluşturucu metnimi herhangi bir sunucuya gönderir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. İstem, tarayıcınızda JavaScript ile birleştirilir. Yazdığınız hiçbir şey yüklenmez, saklanmaz veya paylaşılmaz. Sayfa yüklendikten sonra internet bağlantısı olmadan da çalışır."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menü" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / Metin Araçları / AI İstem Oluşturucu</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-caption-generator"/></svg> AI İstem Oluşturucu</h1><p>Yapay zekâdan sıradan, genel cevaplar almayı bırakın. Bir rol seçin, görevinizi anlatın, tonu ve biçimi ayarlayın ve ChatGPT, Gemini, Claude, Midjourney veya başka bir yapay zekâ aracına yapıştırabileceğiniz cilalı bir istem alın.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="ai-prompt-builder">
+<div class="pb-grid">
+<div class="pb-field"><label for="pb-type">Yapay zekânın ne yapmasını istiyorsunuz?</label><select id="pb-type">
+<option value="write">Bir şey yazsın</option>
+<option value="explain">Bir konuyu açıklasın</option>
+<option value="brainstorm">Fikir üretsin</option>
+<option value="code">Kod yazsın veya düzeltsin</option>
+<option value="image">Görsel fikri oluştursun</option>
+<option value="email">E-posta yazsın</option>
+<option value="summarize">Metni özetlesin</option>
+<option value="plan">Plan yapsın</option>
+<option value="review">Metni incelesin ve iyileştirsin</option>
+<option value="translate">Metni çevirsin</option>
+</select></div>
+<div class="pb-field"><label for="pb-role">Rol — Yapay zekâ kim gibi davranmalı?</label><select id="pb-role">
+<option value="Konunun uzmanı">Konunun uzmanı</option>
+<option value="Samimi öğretmen">Samimi öğretmen</option>
+<option value="Profesyonel metin yazarı">Profesyonel metin yazarı</option>
+<option value="Deneyimli yazılım geliştiricisi">Deneyimli yazılım geliştiricisi</option>
+<option value="Pazarlama stratejisti">Pazarlama stratejisti</option>
+<option value="Veri analisti">Veri analisti</option>
+<option value="Yaratıcı sanat yönetmeni">Yaratıcı sanat yönetmeni</option>
+<option value="Çalışma koçu">Çalışma koçu</option>
+<option value="Usta editör">Usta editör</option>
+<option value="Hikâye anlatıcısı">Hikâye anlatıcısı</option>
+</select></div>
+<div class="pb-field full"><label for="pb-role-custom">Özel rol (isteğe bağlı — yukarıdaki rolün yerine geçer)</label><input type="text" id="pb-role-custom" placeholder="Örnek: Pakistan'ı iyi bilen bir seyahat rehberi"></div>
+<div class="pb-field full"><label for="pb-task">Görev — Yapay zekâ tam olarak ne yapmalı?</label><textarea id="pb-task" rows="3" placeholder="Örnek: Yeni başlayanlar için evde bahçecilik hakkında 300 kelimelik bir blog girişi yazın."></textarea></div>
+<div class="pb-field full"><label for="pb-context">Bağlam — Yapay zekânın ihtiyaç duyduğu arka plan</label><textarea id="pb-context" rows="3" placeholder="Örnek: Okuyucular küçük balkonlu şehir sakinleri. Blog samimi ve pratik."></textarea></div>
+<div class="pb-field"><label for="pb-audience">Hedef kitle — Bu kimin için?</label><input type="text" id="pb-audience" placeholder="Örnek: 25-40 yaş arası yeni başlayan bahçıvanlar"></div>
+<div class="pb-field"><label for="pb-tone">Ton</label><select id="pb-tone">
+<option value="Profesyonel">Profesyonel</option>
+<option value="Samimi">Samimi</option>
+<option value="Resmi">Resmi</option>
+<option value="Günlük">Günlük</option>
+<option value="İkna edici">İkna edici</option>
+<option value="Öz">Öz</option>
+<option value="Esprili">Esprili</option>
+<option value="Akademik">Akademik</option>
+</select></div>
+<div class="pb-field"><label for="pb-format">Çıktı biçimi</label><select id="pb-format">
+<option value="Açık paragraflar">Açık paragraflar</option>
+<option value="Madde listesi">Madde listesi</option>
+<option value="Numaralı adımlar">Numaralı adımlar</option>
+<option value="Tablo">Tablo</option>
+<option value="Konu satırlı e-posta">Konu satırlı e-posta</option>
+<option value="Yorumlu kod">Yorumlu kod</option>
+<option value="Senaryo veya diyalog">Senaryo veya diyalog</option>
+<option value="JSON">JSON</option>
+</select></div>
+<div class="pb-field"><label for="pb-length">Uzunluk</label><select id="pb-length">
+<option value="Kısa">Kısa</option>
+<option value="Orta">Orta</option>
+<option value="Ayrıntılı">Ayrıntılı</option>
+</select></div>
+<div class="pb-field full"><label for="pb-constraints">Kısıtlar — Yapay zekânın uyması gereken kurallar (isteğe bağlı)</label><textarea id="pb-constraints" rows="2" placeholder="Örnek: Basit kelimeler kullanın. Jargon yok. Her cümleyi 20 kelimeden kısa tutun."></textarea></div>
+</div>
+<div class="pb-examples">
+<button class="pb-chip" type="button" data-example="email">Örnek: Takip e-postası</button>
+<button class="pb-chip" type="button" data-example="blog">Örnek: Blog girişi</button>
+<button class="pb-chip" type="button" data-example="code">Örnek: Python işlevi</button>
+<button class="pb-chip" type="button" data-example="study">Örnek: Çalışma planı</button>
+<button class="pb-chip" type="button" data-example="image">Örnek: Görsel istemi</button>
+<button class="pb-chip" type="button" data-example="summary">Örnek: Makale özeti</button>
+</div>
+<h2 style="margin-top:24px">İsteminiz — canlı önizleme</h2>
+<div class="pb-preview" id="pb-preview" aria-live="polite"></div>
+<p class="pb-counts" id="pb-counts">Kelimeler: 0 | Karakterler: 0</p>
+<div class="btn-row" style="margin-top:12px">
+<button class="btn" type="button" id="pb-copy">İstemi kopyala</button>
+<button class="btn secondary" type="button" id="pb-download">.txt indir</button>
+<button class="btn secondary" type="button" id="pb-clear">Tümünü temizle</button>
+</div>
+<p class="pb-status" id="pb-status" aria-live="polite"></p>
+<p class="mc-sub" style="margin-top:14px">Her şey tarayıcınızda çalışır. İstem metniniz asla yüklenmez, saklanmaz veya bir yere gönderilmez.</p>
+</div>
+<div class="howto"><h2>AI İstem Oluşturucu nasıl kullanılır?</h2><ol><li><strong>Yapay zekânın ne yapmasını istediğinizi seçin</strong> — yazsın, açıklasın, fikir üretsin, kod yazsın, görsel fikri oluştursun, e-posta yazsın, özetlesin, plan yapsın, incelesin veya çevirsin.</li><li><strong>Bir rol seçin</strong> veya "Pakistan'ı iyi bilen bir seyahat rehberi" gibi özel bir rol yazın. Rol, yapay zekâya hangi sesi ve bilgiyi kullanacağını söyler.</li><li><strong>Görevi sade sözlerle yazın.</strong> Belirli olun: yalnızca konuyu değil, ne istediğinizi söyleyin. "Balkon bahçeciliği hakkında 300 kelimelik bir blog girişi yazın", "bahçecilik hakkında yazın"dan daha iyidir.</li><li><strong>Bağlam ekleyin</strong> — yapay zekânın ihtiyaç duyduğu arka plan, örneğin kim okuyacak, daha önce ne oldu veya hangi gerçekler en önemli.</li><li><strong>Hedef kitleyi, tonu, biçimi ve uzunluğu ayarlayın.</strong> Bu dört seçim cevabı çoğu kişinin beklediğinden daha fazla şekillendirir: aynı görev resmî bir e-posta veya samimi bir blog yazısı olarak çok farklı görünür.</li><li><strong>Kısıtlar ekleyin</strong>, örneğin "basit kelimeler kullanın" veya "her maddeyi 20 kelimeden kısa tutun" gibi kurallarınız varsa.</li><li><strong>Canlı önizlemeyi izleyin</strong>; yazdıkça güncellenir. Doğru göründüğünde <strong>İstemi kopyala</strong> düğmesine basın ve ChatGPT, Gemini, Claude veya başka bir yapay zekâ aracına yapıştırın.</li><li><strong>Bir örnek deneyin</strong> — altı örnek düğmesi formun tamamını bir anda doldurur; böylece bitmiş bir istemin nasıl kurulduğunu görür, sonra herhangi bir alanı değiştirerek onu kendinize ait yaparsınız.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>AI istemi tam olarak nedir?</summary><p>İstem, bir yapay zekâ aracına verdiğiniz talimattır. Tek bir kısa soru veya ayrıntılı bir özet olabilir. Açık ve ayrıntılı istemler, tek satırlık belirsiz sorulardan çok daha iyi sonuçlar verir; çünkü yapay zekânın elinde çalışacak daha fazla malzeme olur ve daha az tahminde bulunur.</p></details><details><summary>Hangi yapay zekâ araçlarıyla çalışır?</summary><p>Hepsiyle. Bu oluşturucunun yaptığı istemler düz metindir; bu yüzden ChatGPT, Gemini, Claude, Copilot, Midjourney, Stable Diffusion, Perplexity ve diğer tüm metin veya görsel yapay zekâlarla çalışır. Bitmiş istemi kopyalayın ve dilediğiniz yere yapıştırın.</p></details><details><summary>Kullanmak için hesap gerekli mi?</summary><p>Hayır. Bu sitedeki her araç gibi AI İstem Oluşturucu da kayıt, e-posta veya ödeme istemez. Metniniz tarayıcınızda kalır ve asla yüklenmez.</p></details><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — sonsuza dek ücretsiz; oluşturduğunuz, kopyaladığınız veya indirdiğiniz istem sayısında sınır yoktur.</p></details><details><summary>Rol neden bu kadar önemli?</summary><p>Rol, yapay zekânın sesini, bilgisini ve bakış açısını belirler. Ondan "samimi bir öğretmen" gibi davranmasını istemek örnekli basit bir açıklama verirken, "veri analisti" sayılar, tablolar ve dikkatli ifadeler verir. Aynı görev, farklı bir rolle bambaşka bir cevap üretir.</p></details><details><summary>Bağlam alanına ne yazmalıyım?</summary><p>Yapay zekânın iyi cevap vermesi için ihtiyaç duyduğu her arka plan: okuyucu kim, daha önce ne kararlaştırıldı, hangi gerçekler önemli, sonuç ne için kullanılacak. İki veya üç cümlelik bağlam, çoğu zaman diğer alanlardan daha fazla cevabı iyileştirir.</p></details><details><summary>İstemim ne kadar uzun olmalı?</summary><p>Tahmini ortadan kaldıracak kadar uzun, açık kalacak kadar kısa. İyi bir kural: görev için bir veya iki cümle, bağlam için bir veya iki cümle, hedef kitle, ton ve biçim için birer satır. Yapay zekâ konuyu kaçırmaya devam ederse, görevi uzatmak yerine bir kısıt ekleyin.</p></details><details><summary>Kısıtlar nedir ve ne zaman kullanmalıyım?</summary><p>Kısıtlar, yapay zekânın uyması gereken kurallardır; örneğin "basit kelimeler kullanın", "jargon yok", "maddeleri 20 kelimeden kısa tutun" veya "gerçek uydurmayın". Yapay zekâ aynı hatayı yapmaya devam ettiğinde kullanın — örneğin çok resmî yazmak, çok uzun yazmak veya vermediğiniz gerçekleri eklemek gibi.</p></details><details><summary>Midjourney gibi görsel üreticiler için kullanabilir miyim?</summary><p>Evet. Görev türü olarak "Görsel fikri oluştur" seçeneğini seçin, "Yaratıcı sanat yönetmeni" rolünü seçin ve sahneyi, ışığı, renkleri ve ruh hâlini görev ve bağlam alanlarında anlatın. Görsel örneği düğmesi, uyarlayabileceğiniz eksiksiz bir görsel istemi gösterir.</p></details><details><summary>Yapay zekâ cevabım hâlâ neden genel?</summary><p>Genellikle görev çok geniş olduğu veya bağlam eksik olduğu için. Belirli bir hedef kitle, gerçek bir örnek ve bir veya iki kısıt ekleyin. "Pazarlama hakkında yazın" geneldir; "Lahor'da el yapımı sabun dükkânı için 30-45 yaş arası anneleri hedefleyen 150 kelimelik samimi bir Instagram altyazısı yazın" genel değildir.</p></details><details><summary>İstemlerimi kaydedebilir miyim?</summary><p>Evet. Bitmiş istemi cihazınıza metin dosyası olarak kaydetmek için ".txt indir" düğmesine basın. En iyi istemlerinizin bir klasörünü tutabilir ve aynı tür sonuç gerektiğinde yeniden kullanabilirsiniz.</p></details><details><summary>Oluşturucu metnimi herhangi bir sunucuya gönderir mi?</summary><p>Hayır. İstem, tarayıcınızda JavaScript ile birleştirilir. Yazdığınız hiçbir şey yüklenmez, saklanmaz veya paylaşılmaz. Sayfa yüklendikten sonra internet bağlantısı olmadan da çalışır.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>AI İstem Oluşturucu — Tam Kılavuz</h2>
+<h3>AI istem oluşturucu nedir?</h3>
+<p>AI istem oluşturucu, belirsiz bir fikri bir yapay zekâ aracı için açık ve yapılandırılmış bir talimata dönüştüren yönlendirmeli bir formdur. Boş bir sohbet kutusuna bakıp ne yazacağınızı düşünmek yerine birkaç alan doldurursunuz — rol, görev, bağlam, hedef kitle, ton, biçim, uzunluk ve kısıtlar — ve oluşturucu bunları tek bir cilalı istemde birleştirir. Kopyalarsınız, ChatGPT, Gemini, Claude veya başka bir yapay zekâya yapıştırırsınız ve tek satırlık bir sorunun vereceğinden çok daha iyi bir cevap alırsınız.</p>
+<p>Fark küçük değildir. "Bahçecilik hakkında yazın" gibi belirsiz bir istem, yapay zekâyı tahminde bulunmaya bırakır: okuyucu kim, ne kadar uzun olmalı, hangi üslup, neyi kapsamalı? Yapılandırılmış bir istem tüm bu soruları önceden cevaplar; böylece yapay zekâ çabasını tahmin etmeye değil yazmaya harcar. "Yapay zekâ kötü cevap veriyor" diyen çoğu kişi aslında "Ona kötü bir istem verdim" demektedir. Bu araç, istemi yapay zekâ görmeden önce düzeltir.</p>
+<h3>Yapılandırılmış istemler neden daha iyi çalışır?</h3>
+<p>Yapay zekâ araçları örüntü makineleridir. Aldıkları talimata en olası iyi cevabı tahmin ederler. Talimat ayrıntılı olduğunda olası cevaplar faydalı olanlara daralır. Belirsiz olduğunda olası cevaplar yapay zekânın okuduğu her genel makaleye yayılır ve hepsinin ortalamasını alırsınız — kibar, güvenli ve işe yaramaz.</p>
+<p>Bu oluşturucudaki her alan bir tür tahmini ortadan kaldırır. Rol, ses ve uzmanlık hakkındaki tahmini kaldırır. Görev, gerçekte ne istediğiniz hakkındaki tahmini kaldırır. Bağlam, arka plan gerçekleri hakkındaki tahmini kaldırır. Hedef kitle, okuma düzeyi hakkındaki tahmini kaldırır. Ton, üslup hakkındaki tahmini kaldırır. Biçim, şekil hakkındaki tahmini kaldırır. Uzunluk, boyut hakkındaki tahmini kaldırır. Kısıtlar, kurallar hakkındaki tahmini kaldırır. Geriye yapay zekânın tam olarak izleyebileceği bir istem ve gerçekten kullanabileceğiniz bir cevap kalır.</p>
+<h3>Harika bir istemin altı yapı taşı</h3>
+<p><strong>1. Rol.</strong> Yapay zekâya kim olacağını söyleyin: "deneyimli bir öğretmen", "kıdemli bir Python geliştiricisi", "profesyonel bir metin yazarı". Rol, bir cevabın kalitesini değiştirmenin en hızlı yoludur; çünkü yapay zekânın yararlandığı bilgi ve üslubu değiştirir. Cevap yanlış hissettiriyorsa, rolü değiştirmek genellikle denenecek ilk düzeltmedir.</p>
+<p><strong>2. Görev.</strong> Yapay zekânın ne yapması gerektiğini bir veya iki cümleyle, bir fiille tam olarak söyleyin: yazın, açıklayın, karşılaştırın, listeleyin, taslak hazırlayın, inceleyin, çevirin. Açık fiilli ve açık konulu bir görev, tek başına bir konudan her zaman daha iyidir. "Fotosentezi 12 yaşındaki bir çocuğa açıklayın" bir görevdir; "fotosentez" yalnızca bir konudur.</p>
+<p><strong>3. Bağlam.</strong> Cevabı değiştiren arka planı verin: kim okuyacak, daha önce ne oldu, hangi gerçekler önemli, sonuç ne için. Dürüst bağlamın iki cümlesi çoğu zaman diğer alanlardan daha fazla cevabı iyileştirir; çünkü yapay zekânın kendi arka planını uydurmasını engeller.</p>
+<p><strong>4. Hedef kitle.</strong> Okuyucuyu adlandırın. "25-40 yaş arası yeni başlayan bahçıvanlar" için yazmak, "botanik öğrencileri" için yazmaktan farklı bir iştir ve yapay zekâ kimin okuduğunu bildiğinde farklı kelimeler, örnekler ve derinlik seçecektir.</p>
+<p><strong>5. Ton ve biçim.</strong> Ton, cevabın duygusudur — samimi, resmî, ikna edici, öz. Biçim, şeklidir — paragraflar, maddeler, adımlar, tablo, e-posta, kod. İkisini önceden seçmek, yapay zekânın neşeli bir liste istediğinizde size katı bir deneme vermesini engeller.</p>
+<p><strong>6. Kısıtlar.</strong> Yapay zekânın uyması gereken kurallar: "basit kelimeler kullanın", "jargon yok", "her maddeyi 20 kelimeden kısa tutun", "gerçek uydurmayın". Kısıtlar, yapay zekânın yapmaya devam ettiği hataları düzelttiğiniz yerdir. İyi bir kısıt, fazladan bir görev paragrafına bedeldir.</p>
+<h3>Bu oluşturucu adım adım nasıl kullanılır?</h3>
+<p>Görev türüyle başlayın; çünkü tüm istemin şeklini belirler. Sonra bir rol seçin — veya durumunuza tam uyan özel bir rol yazın, örneğin "kuzey Pakistan'ı iyi bilen bir seyahat rehberi". Görevi, yetenekli bir meslektaşınıza sorar gibi sade sözlerle yazın. Yapay zekânın tahmin edemeyeceği bağlamı ekleyin: isimler, tarihler, daha önce ne kararlaştırıldı, sonucu kim okuyacak.</p>
+<p>Ardından hedef kitleyi, tonu, biçimi ve uzunluğu ayarlayın. Bu dört küçük seçim, çoğu kişinin beklediğinden daha fazla iş yapar. Aynı görev — "yeni sabunumuz hakkında yazın" — yalnızca bu ayarlara bağlı olarak resmî bir ürün sayfası, samimi bir Instagram altyazısı veya kısa bir e-posta olur. Sonra kısıtları ekleyin, canlı önizlemeyi izleyin ve kopyalamadan önce istemi baştan sona bir kez okuyun. Bir cümle size belirsiz geliyorsa, yapay zekâya da belirsiz gelecektir — yapıştırmadan önce yeniden yazın.</p>
+<h3>İyi çalışan roller ve ne zaman kullanılacakları</h3>
+<p><strong>Konunun uzmanı</strong>, sorular ve açıklamalar için güvenli varsayılan roldür: doğru terimleri açıklayarak doğru ve düzenli cevaplar verir. <strong>Samimi öğretmen</strong>, kendiniz anlamanız gereken her şey için uygundur — basit kelimeler, örnekler ve kısa cümleler kullanır. <strong>Profesyonel metin yazarı</strong>, halkın okuyacağı her şey içindir: reklamlar, altyazılar, ürün sayfaları ve başlıklar. <strong>Deneyimli yazılım geliştiricisi</strong>, açıklamalı kod verir ve yaygın hatalar konusunda uyarır. <strong>Pazarlama stratejisti</strong>, hedef kitle, kanal ve sonuç açısından düşünür; bu da kampanyalara ve lansmanlara uygundur. <strong>Veri analisti</strong>, tahmin yerine sayılar, karşılaştırmalar ve dikkatli ifadeler verir. <strong>Yaratıcı sanat yönetmeni</strong>, görsel istemleri için roldür; çünkü ışık, renk, kompozisyon ve ruh hâli açısından düşünür. <strong>Çalışma koçu</strong>, planlar ve rutinler oluşturur. <strong>Usta editör</strong>, zaten yazdığınız metni inceler ve sıkılaştırır. <strong>Hikâye anlatıcısı</strong>, kuru gerçekleri insanların hatırlayacağı bir şeye dönüştürür.</p>
+<p>Bunlardan hiçbiri uymadığında özel bir rol yazın. En iyi özel roller spesifiktir: "ilk kez gelen bir müşteriye fiyatları açıklayan Lahor'lu bir dükkâncı", "yardımsever bir asistan"dan her zaman daha iyi olacaktır. Rol ne kadar somut olursa, cevap o kadar somut olur.</p>
+<h3>Ton ve biçim: küçük seçimler, büyük fark</h3>
+<p>Ton, okuyucunun nasıl hissettiğini değiştirir. Profesyonel ton iş e-postaları ve raporlar için uygundur. Samimi ton bloglar, altyazılar ve keyif için yazılan her şey için uygundur. Resmî ton başvurular, şikâyetler ve resmî mektuplar için uygundur. İkna edici ton satış sayfaları ve teklifler için uygundur. Öz ton özetler ve meşgul okuyucular için uygundur. Akademik ton denemeler ve araştırmalar için uygundur. Emin değilseniz, halka açık yazılar için "samimi", iş yazıları için "profesyonel" seçin — bu iki ton çoğu günlük ihtiyacı kapsar.</p>
+<p>Biçim, okuyucunun nasıl taradığını değiştirir. Madde listeleri temel noktalar ve özellikler için uygundur. Numaralı adımlar talimatlar ve planlar için uygundur. Tablolar karşılaştırmalar için uygundur. Paragraflar hikâyeler ve açıklamalar için uygundur. E-posta biçimi göndereceğiniz her şey için uygundur. Yorumlu kod programlama için uygundur. Okuyucunuzun gerçekten kullanacağı biçimi seçin, akıllıca görüneni değil — meşgul bir yönetici maddeleri okur, bir öğrenci adımları izler, bir geliştirici kodu kopyalar.</p>
+<h3>Kopyalayıp uyarlayabileceğiniz çalışılmış örnekler</h3>
+<p>Bu sayfadaki altı örnek düğmesi formun tamamını eksiksiz ve çalışan bir istemle doldurur. Takip e-postası örneği, bir rolün, biraz bağlamın ve tek bir kısıtın sıkıcı bir işi saniyeler içinde sıcak ve profesyonel bir mesaja nasıl dönüştürdüğünü gösterir. Blog girişi örneği, hedef kitleyi adlandırmanın — yeni başlayan şehir bahçıvanları — her kelime seçimini nasıl değiştirdiğini gösterir. Python örneği, geliştirici rolü ve standart kütüphane kısıtının kodu bir gencin öğrenebileceği kadar basit tuttuğunu gösterir. Çalışma planı örneği, "ayrıntılı" uzunluk ve "hafta hafta plan" biçiminin gerçekten izleyebileceğiniz bir rutin oluşturduğunu gösterir. Görsel örneği, ışık, renk ve ruh hâlini anlatmanın nesneleri listelemekten daha önemli olduğunu gösterir. Özet örneği, kısa uzunluk ve madde biçiminin uzun bir makaleyi bir dakikadan kısa sürede beş gerçeğe dönüştürdüğünü gösterir.</p>
+<p>Örnekleri bitmiş ürün olarak değil, başlangıç noktası olarak kullanın. Rolü değiştirin, hedef kitleyi değiştirin, kendi kısıtınızı ekleyin ve istem sizin olur. İyi bir istemi uyarlama alışkanlığı becerinin ta kendisidir — birkaç hafta sonra kendinizi oluşturucu olmadan yapılandırılmış istemler yazarken bulacaksınız.</p>
+<h3>Kaçınılması gereken yaygın istem hataları</h3>
+<p><strong>Görev yerine konu istemek.</strong> "Pazarlama hakkında yazın" bir okul denemesi verir. "Lahor'da el yapımı sabun dükkânı için 30-45 yaş arası anneleri hedefleyen 150 kelimelik samimi bir Instagram altyazısı yazın" ise yayınlayabileceğiniz bir şey verir.</p>
+<p><strong>Hedef kitleyi atlamak.</strong> Hedef kitle olmadan yapay zekâ herkes için yazar; bu da kimse için yazmadığı anlamına gelir. Okuyucuyu adlandırın ve cevap hemen keskinleşir.</p>
+<p><strong>Biçimi unutmak.</strong> Tablo istediyseniz ve deneme aldıysanız, istem hiçbir zaman "tablo" dememiştir. İstediğiniz şekli sade sözlerle söyleyin.</p>
+<p><strong>Metin duvarı yazmak.</strong> Bir istemin uzun olması gerekmez; açık olması gerekir. Alan başına bir cümle yeterlidir. Yapay zekâ yanlış anlarsa, bir paragraf daha değil bir kısıt ekleyin.</p>
+<p><strong>İlk cevabı kabul etmek.</strong> İlk cevap bir taslaktır. Bir takip sorusu sorun: "daha kısa yapın", "üç seçenek daha verin", "daha basit kelimeler kullanın". İyi istem yazmak, tek bir sihirli cümle değil, kısa bir sohbettir.</p>
+<p><strong>Yapay zekânın gerçek uydurmasına izin vermek.</strong> Yapay zekâ araçları, gerçekleri vermezseniz fiyatları, tarihleri, isimleri ve istatistikleri seve seve uydurur. Gerçek gerçekleri bağlam alanına koyun ve sayılar önemli olduğunda "gerçek uydurmayın" kısıtını ekleyin.</p>
+<h3>İyi istemler her gün nerede işe yarar?</h3>
+<p><strong>İşte:</strong> e-postalar, raporlar, toplantı notları, iş başvuruları ve teklifler, istem okuyucuyu ve tonu adlandırdığında iyileşir. İyi bir istem, 30 dakikalık bir yazma işini 5 dakikalık bir düzenlemeye dönüştürür.</p>
+<p><strong>Çalışırken:</strong> yapay zekâdan zor bir konuyu samimi bir öğretmen gibi açıklamasını, bir bölüm hakkında sizi sınamasını veya gerçek zaman çizelgenize göre bir çalışma planı oluşturmasını isteyin. İyi istem yazan öğrenciler daha hızlı öğrenir; çünkü kendi seviyelerinde cevaplar alırlar.</p>
+<p><strong>İçerik ve iş için:</strong> altyazılar, ürün açıklamaları, reklam fikirleri ve müşteri yanıtlarının hepsi tutarlı bir sese ihtiyaç duyar. Rolü, hedef kitleyi ve tonu sabitleyen kaydedilmiş bir istem, her içeriğin aynı markaya ait gibi duyulmasını sağlar.</p>
+<p><strong>Kod yazarken:</strong> geliştirici rolü, açık bir görev ve "yalnızca standart kütüphaneyi kullanın" gibi bir kısıt, bir yeni başlayanın okuyabileceği ve bir profesyonelin güvenebileceği kod üretir. Yapay zekânın verdiği kodu her zaman test edin — bir istem olasılıkları iyileştirir, denetleme ihtiyacını ortadan kaldırmaz.</p>
+<p><strong>Görseller için:</strong> görsel üreticiler istemi harfi harfine izler; bu yüzden ışık, renk, kompozisyon ve ruh hâlini anlatmak nesneleri listelemekten daha önemlidir. Yapılandırılmış bir görsel istemi, rastgele bir resim ile hayal ettiğiniz resim arasındaki farktır.</p>
+<h3>Görseller için istem yazmak ile metin için istem yazmak</h3>
+<p>Metin istemleri ve görsel istemleri aynı yapıyı izler ama farklı alışkanlıklarla. Bir metin istemi görev, hedef kitle ve ton ister; çünkü yapay zekâ bir okuyucu için yazmaktadır. Bir görsel istemi konu, ortam, ışık, renk, kompozisyon ve ruh hâli ister; çünkü yapay zekâ bir izleyici için resim yapmaktadır. İkisi de rolden ve kısıtlardan yararlanır — "insan yok, yazı yok", bir görsel üretici için "jargon yok"un yazı için olduğu kadar faydalıdır. Bu oluşturucu ikisini de destekler: "Görsel fikri oluştur" seçeneğini seçin; örnek, iyi bir görsel isteminin şeklini gösterir.</p>
+<h3>Gizlilik: istemleriniz sizindir</h3>
+<p>Bu sayfadaki her şey tarayıcınızda çalışır. İstem, kendi cihazınızda JavaScript ile birleştirilir ve yazdığınız hiçbir şey yüklenmez, saklanmaz veya paylaşılmaz. Bu önemlidir; çünkü istemler genellikle gerçek iş ayrıntıları, kişisel planlar ve özel fikirler içerir. Bu oluşturucuyu bir iş başvurusu, iş planı veya kişisel mektup için, metnin bilgisayarınızdan çıkacağı endişesi olmadan kullanabilirsiniz. Sayfadan çıkan tek şey, kendinizin kopyalamayı veya indirmeyi seçtiğinizdir.</p>
+<h3>İstem oluşturmanın sınırları</h3>
+<p>İyi bir istem, yapay zekânın bilmediği bir şeyi bilmesini sağlayamaz ve ona hiç vermediğiniz gerçekler hakkında doğruyu söyletemez. Yapay zekâ bir fiyat veya tarih uydurursa, çözüm daha akıllıca bir istem değil — gerçek gerçeği bağlam alanına koymaktır. İstemler yargının yerini de tutamaz: yapay zekâ bir sözleşme taslağı hazırlayabilir ama imzalayamaz; tıbbi bir açıklama önerebilir ama size teşhis koyamaz. Oluşturucuyu daha iyi taslakları daha hızlı almak için kullanın, ardından sonucu başka bir ilk taslağa göstereceğiniz özenle denetleyin.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>Kelime Sayacı</h3><p>Herhangi bir metindeki kelimeleri, karakterleri, cümleleri ve okuma süresini sayın.</p></a><a class="tool-card" href="./bio-generator.html"><h3>Biyografi Oluşturucu</h3><p>Profiller ve sayfalar için kısa profesyonel biyografiler yazın.</p></a><a class="tool-card" href="./caption-generator.html"><h3>Altyazı Oluşturucu</h3><p>Sosyal medya gönderileri için altyazılar ve kancalar oluşturun.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html">Resim Sıkıştırıcı</a><a href="./word-counter.html">Kelime Sayacı</a><a href="./password-generator.html">Şifre Oluşturucu</a><a href="./pdf-merger.html">PDF Birleştir</a><a href="./age-calculator.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"role": "Rol", "task": "Görev", "context": "Bağlam", "audience": "Hedef kitle", "tone": "Ton", "format": "Çıktı biçimi", "length": "Uzunluk", "constraints": "Kısıtlar", "empty": "Yukarıdaki alanları doldurdukça yapılandırılmış isteminiz burada görünecek.", "words": "Kelimeler", "chars": "Karakterler", "copied": "İstem panoya kopyalandı.", "downloaded": "İstem ai-prompt.txt olarak indirildi.", "fillFirst": "Önce en az görev alanını doldurun.", "typeHints": {"write": "Örnek: Yeni başlayanlar için evde bahçecilik hakkında 300 kelimelik bir blog girişi yazın.", "explain": "Örnek: Fotosentezin nasıl çalıştığını 12 yaşındaki bir çocuğa açıklayın.", "brainstorm": "Örnek: El yapımı sabun dükkânı için 10 işletme adı önerin.", "code": "Örnek: Tarih listesini sıralayan bir Python işlevi yazın.", "image": "Örnek: Alacakaranlıkta sıcacık bir kitapçı, sıcak ışık, suluboya tarzı.", "email": "Örnek: İş görüşmesinden sonra kibar bir takip e-postası.", "summarize": "Örnek: Bu makaleyi beş maddeyle özetleyin.", "plan": "Örnek: Temel İspanyolca öğrenmek için 4 haftalık bir çalışma planı.", "review": "Örnek: Bu ürün açıklamasını inceleyin ve iyileştirmeler önerin.", "translate": "Örnek: Bu paragrafı resmi bir tonda Fransızcaya çevirin."}, "examples": {"email": {"type": "email", "role": "Profesyonel e-posta yazarı", "task": "Pazarlama asistanı pozisyonu için yapılan iş görüşmesinden sonra kibar bir takip e-postası yazın", "context": "Görüşme dün Bright Media'da yapıldı. İşe alım yöneticisi Sara Khan. Sosyal medyada üç yıllık deneyimim var.", "audience": "İşe alım yöneticisi", "tone": "Profesyonel ve sıcak", "format": "Konu satırlı e-posta", "length": "Kısa (150 kelimeden az)", "constraints": "Görüşmeciye teşekkür edin, görüşmeden belirli bir noktaya değinin ve sonraki adımları sorun."}, "blog": {"type": "write", "role": "Deneyimli blog yazarı", "task": "Evde küçük bir sebze bahçesi kurmak hakkında bir blog yazısı için ilgi çekici bir giriş yazın", "context": "Blog, balkonu veya küçük bahçesi olan şehir sakinlerini hedefliyor. Yazı otlar, domatesler ve yapraklı yeşillikleri kapsayacak.", "audience": "Yeni başlayan şehir bahçıvanları", "tone": "Samimi ve cesaret verici", "format": "Blog girişi, 2 kısa paragraf", "length": "Orta (150-250 kelime)", "constraints": "Basit kelimeler kullanın, bir soruyla başlayın ve okuyucunun ne öğreneceğini vaat ederek bitirin."}, "code": {"type": "code", "role": "Kıdemli Python geliştiricisi", "task": "Bir CSV dosyasını okuyan ve yaş sütunu 30'dan büyük olan satırları döndüren bir Python işlevi yazın", "context": "CSV'de şu başlıklar var: ad, yaş, şehir. İşlev eksik değerleri nazikçe ele almalı.", "audience": "Python öğrenen genç bir geliştirici", "tone": "Açık ve öğretici", "format": "Yorumlu kod ve kısa bir kullanım örneği", "length": "Orta", "constraints": "Yalnızca standart kütüphaneyi kullanın. Her adımı yorumlarda açıklayın."}, "study": {"type": "plan", "role": "Deneyimli çalışma koçu", "task": "Sıfırdan temel İspanyolca öğrenmek için 4 haftalık bir çalışma planı oluşturun", "context": "Öğrenci günde 30 dakika, haftada beş gün çalışabilir ve seyahat ederken basit sohbetler yapmak istiyor.", "audience": "İspanyolca bilgisi olmayan yetişkin yeni başlayan", "tone": "Cesaret verici ve pratik", "format": "Günlük görevlerle hafta hafta plan", "length": "Ayrıntılı", "constraints": "Ücretsiz kaynaklar, günlük konuşma pratiği ve haftalık tekrar günü ekleyin."}, "image": {"type": "image", "role": "Yaratıcı sanat yönetmeni", "task": "Bir görsel üretici için gün doğumunda sessiz bir dağ gölünün görüntüsünü tanımlayın", "context": "Görsel bir kitap kapağının arka planı olarak kullanılacak. Sakin ve umutlu hissettirmeli.", "audience": "Kitap kapağı tasarımcıları", "tone": "Betimleyici ve canlı", "format": "Tek ayrıntılı görsel istemi, ardından kısa bir olumsuz istem", "length": "Orta", "constraints": "Işık, renk, kompozisyon ve ruh hâlinden bahsedin. Sahnede hiç insan veya yazı olmasın."}, "summary": {"type": "summarize", "role": "Usta editör", "task": "Elektrikli arabalar hakkındaki uzun bir haber makalesini beş açık maddeyle özetleyin", "context": "Makale 2026'daki fiyatları, şarj ağlarını ve pil menzilini kapsıyor.", "audience": "Temel gerçekleri hızlıca isteyen meşgul okuyucular", "tone": "Tarafsız ve öz", "format": "Madde listesi", "length": "Kısa", "constraints": "Her maddeyi 20 kelimeden kısa tutun ve orijinal gerçekleri değiştirmeden koruyun."}}};
+function val(id){var e=$(id);return e?e.value.trim():''}
+function buildPrompt(){
+  var parts=[];
+  var role=val('pb-role'); var custom=val('pb-role-custom');
+  if(custom) role=custom;
+  if(role) parts.push(S.role+': '+role+'.');
+  var task=val('pb-task');
+  if(task) parts.push(S.task+': '+task);
+  var ctx=val('pb-context');
+  if(ctx) parts.push(S.context+': '+ctx);
+  var aud=val('pb-audience');
+  if(aud) parts.push(S.audience+': '+aud);
+  var tone=val('pb-tone');
+  if(tone) parts.push(S.tone+': '+tone+'.');
+  var fmt=val('pb-format');
+  if(fmt) parts.push(S.format+': '+fmt+'.');
+  var len=val('pb-length');
+  if(len) parts.push(S.length+': '+len+'.');
+  var con=val('pb-constraints');
+  if(con) parts.push(S.constraints+': '+con);
+  var out=parts.join('\n\n');
+  $('pb-preview').textContent=out||S.empty;
+  var words=out?out.split(/\s+/).length:0;
+  $('pb-counts').textContent=S.words+': '+words+' | '+S.chars+': '+out.length;
+  return out;
+}
+['pb-type','pb-role','pb-role-custom','pb-task','pb-context','pb-audience','pb-tone','pb-format','pb-length','pb-constraints'].forEach(function(id){
+  var e=$(id); if(e) e.addEventListener('input',buildPrompt);
+});
+$('pb-type').addEventListener('change',function(){
+  var t=this.value;
+  if(t && S.typeHints[t]) $('pb-task').placeholder=S.typeHints[t];
+  buildPrompt();
+});
+function copyText(txt,msg){
+  function done(){$('pb-status').textContent=msg;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback();});}
+  else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+}
+$('pb-copy').addEventListener('click',function(){var p=buildPrompt();if(!p){$('pb-status').textContent=S.fillFirst;return;}copyText(p,S.copied);});
+$('pb-download').addEventListener('click',function(){var p=buildPrompt();if(!p){$('pb-status').textContent=S.fillFirst;return;}
+  var blob=new Blob([p],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ai-prompt.txt';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},500);$('pb-status').textContent=S.downloaded;});
+$('pb-clear').addEventListener('click',function(){
+  ['pb-role-custom','pb-task','pb-context','pb-audience','pb-constraints'].forEach(function(id){$(id).value='';});
+  $('pb-type').selectedIndex=0;$('pb-role').selectedIndex=0;$('pb-tone').selectedIndex=0;$('pb-format').selectedIndex=0;$('pb-length').selectedIndex=0;
+  $('pb-status').textContent='';buildPrompt();
+});
+document.querySelectorAll('[data-example]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var ex=S.examples[b.getAttribute('data-example')]; if(!ex) return;
+    $('pb-type').value=ex.type||'';$('pb-role').value=ex.role||'';$('pb-task').value=ex.task||'';
+    $('pb-context').value=ex.context||'';$('pb-audience').value=ex.audience||'';
+    $('pb-tone').value=ex.tone||'';$('pb-format').value=ex.format||'';$('pb-length').value=ex.length||'';
+    $('pb-constraints').value=ex.constraints||'';$('pb-role-custom').value='';
+    $('pb-status').textContent='';buildPrompt();
+    $('pb-preview').scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+});
+buildPrompt();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Yukarı dön" title="Yukarı dön"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>
