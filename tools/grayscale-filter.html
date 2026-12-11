@@ -55,55 +55,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+          {
+            "@type": "Question",
+            "name": "Is this photo filter tool really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All six filters are completely free with no limits, no signup and no watermark on the downloaded image. You can process as many photos as you like, one after another."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my photo uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The image is loaded into a canvas inside your own browser and every pixel is changed on your device. Nothing is sent anywhere, which makes the tool safe for personal and family photos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which image formats can I open?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Any format your browser can display, which normally includes JPG, PNG, WebP, GIF and BMP. The download is always a PNG file, whatever format you started with."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there an intensity slider for a partial effect?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Each filter here has one fixed strength, chosen to give a clear, visible result in a single click. If you want a gentler look, Vintage is the mildest of the six effects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I stack two filters on the same photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not directly. Every time you press Apply Filter, the tool starts again from the original image, so the new effect replaces the old one instead of adding to it. To combine effects, download the first result and load that file back in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I undo a filter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Press Reset and the preview returns to the original photo instantly. Your original file on your device is never changed, so you can always start over from it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the filter reduce my image quality or size?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The pixel dimensions stay exactly the same as the original. The download is a lossless PNG, so no new compression damage is added, although the file may be larger than a JPG version."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Grayscale and pure black-and-white?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Grayscale keeps up to 256 shades of gray, so skies, skin and shadows still show smooth gradation. Pure black-and-white forces every pixel to be only black or only white, which looks harsh and poster-like."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the tool keep transparency in PNG images?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The pixel filters change only the red, green and blue values and leave the transparency channel untouched, and the PNG download preserves it. Blur is the exception, because softening naturally spreads semi-transparent edges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is camera information such as location kept in the download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The PNG is created fresh from the canvas pixels, so EXIF data such as GPS location, camera model and date are not carried over. That is a useful privacy bonus when sharing photos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I filter several photos at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool works on one image at a time, which keeps the preview clear and the controls simple. Repeat the same three clicks for each photo; there is no daily limit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does Blur look the same strength on every photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blur uses a fixed 4-pixel radius. On a small image that looks strong, while on a very large photo it looks gentler, because the same 4 pixels cover a smaller share of the picture."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will converting to grayscale reduce my image quality?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The pixel dimensions stay exactly the same — only the color information is removed, leaving 256 shades of gray. Save as PNG for a lossless result; JPEG re-compression is what actually degrades quality."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between grayscale and pure black-and-white?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grayscale preserves smooth tonal gradation across 256 gray levels, keeping photos natural. Pure black-and-white (threshold) forces every pixel to either black or white, creating a harsh, high-contrast poster look."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I undo the effect after downloading?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The downloaded file contains only the filtered version, so keep your original file as a backup. To try a different intensity, just re-upload the original and process it again — it's instant."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why would I want a grayscale image?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Artistic black-and-white photography, print layouts (many printers are monochrome), checking an image's tonal contrast without color distraction, and slightly smaller file sizes for web use."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -120,18 +168,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-grayscale-filter"/></svg> Photo Filters</h1><p>Apply grayscale, sepia, invert, vintage and blur filters to photos with one click. Useful for giving your pictures a quick creative touch. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="grayscale-filter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Upload an image using the upload button or by dragging and dropping a JPG, PNG, or WebP file.</li><li>The tool instantly converts your image to grayscale — use the intensity slider if you want a partial black-and-white effect.</li><li>Compare the preview with the original to make sure the tones look right.</li><li>Click download to save the grayscale version to your device.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Will converting to grayscale reduce my image quality?</summary><p>No. The pixel dimensions stay exactly the same — only the color information is removed, leaving 256 shades of gray. Save as PNG for a lossless result; JPEG re-compression is what actually degrades quality.</p></details><details><summary>What is the difference between grayscale and pure black-and-white?</summary><p>Grayscale preserves smooth tonal gradation across 256 gray levels, keeping photos natural. Pure black-and-white (threshold) forces every pixel to either black or white, creating a harsh, high-contrast poster look.</p></details><details><summary>Can I undo the effect after downloading?</summary><p>The downloaded file contains only the filtered version, so keep your original file as a backup. To try a different intensity, just re-upload the original and process it again — it's instant.</p></details><details><summary>Why would I want a grayscale image?</summary><p>Artistic black-and-white photography, print layouts (many printers are monochrome), checking an image's tonal contrast without color distraction, and slightly smaller file sizes for web use.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Click the <strong>Select an image</strong> box, or drag and drop a photo onto it. JPG, PNG, WebP and other formats your browser can open all work, one image at a time.</li><li>Wait a moment for the preview to appear at the photo's full original size. The filter controls only show up after the image has loaded.</li><li>Open the <strong>Filter</strong> drop-down and choose one of the six effects: Grayscale, Sepia, Invert, High Contrast, Blur or Vintage.</li><li>Press <strong>Apply Filter</strong>. The effect is calculated pixel by pixel right in your browser, so even a large photo is usually ready in a second or two.</li><li>Look at the preview carefully. Check faces, skies and shadow areas, because those are where a filter shows its character most clearly.</li><li>Not happy with the result? Pick a different filter and press <strong>Apply Filter</strong> again. Every application starts from your original photo, so effects never pile up on top of each other.</li><li>Press <strong>Reset</strong> at any time to bring back the untouched original in the preview, for example to compare before and after side by side in your mind.</li><li>When the preview looks right, press <strong>Download</strong>. The result is saved as a PNG file named after your photo with <strong>-filtered</strong> added, such as holiday-filtered.png.</li><li>Want a second version in another style? Change the filter, apply it, and download again — then rename the files so you can tell the versions apart later.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this photo filter tool really free?</summary><p>Yes. All six filters are completely free with no limits, no signup and no watermark on the downloaded image. You can process as many photos as you like, one after another.</p></details><details><summary>Is my photo uploaded to a server?</summary><p>No. The image is loaded into a canvas inside your own browser and every pixel is changed on your device. Nothing is sent anywhere, which makes the tool safe for personal and family photos.</p></details><details><summary>Which image formats can I open?</summary><p>Any format your browser can display, which normally includes JPG, PNG, WebP, GIF and BMP. The download is always a PNG file, whatever format you started with.</p></details><details><summary>Is there an intensity slider for a partial effect?</summary><p>No. Each filter here has one fixed strength, chosen to give a clear, visible result in a single click. If you want a gentler look, Vintage is the mildest of the six effects.</p></details><details><summary>Can I stack two filters on the same photo?</summary><p>Not directly. Every time you press Apply Filter, the tool starts again from the original image, so the new effect replaces the old one instead of adding to it. To combine effects, download the first result and load that file back in.</p></details><details><summary>How do I undo a filter?</summary><p>Press Reset and the preview returns to the original photo instantly. Your original file on your device is never changed, so you can always start over from it.</p></details><details><summary>Will the filter reduce my image quality or size?</summary><p>The pixel dimensions stay exactly the same as the original. The download is a lossless PNG, so no new compression damage is added, although the file may be larger than a JPG version.</p></details><details><summary>What is the difference between Grayscale and pure black-and-white?</summary><p>Grayscale keeps up to 256 shades of gray, so skies, skin and shadows still show smooth gradation. Pure black-and-white forces every pixel to be only black or only white, which looks harsh and poster-like.</p></details><details><summary>Does the tool keep transparency in PNG images?</summary><p>Yes. The pixel filters change only the red, green and blue values and leave the transparency channel untouched, and the PNG download preserves it. Blur is the exception, because softening naturally spreads semi-transparent edges.</p></details><details><summary>Is camera information such as location kept in the download?</summary><p>No. The PNG is created fresh from the canvas pixels, so EXIF data such as GPS location, camera model and date are not carried over. That is a useful privacy bonus when sharing photos.</p></details><details><summary>Can I filter several photos at once?</summary><p>The tool works on one image at a time, which keeps the preview clear and the controls simple. Repeat the same three clicks for each photo; there is no daily limit.</p></details><details><summary>Why does Blur look the same strength on every photo?</summary><p>Blur uses a fixed 4-pixel radius. On a small image that looks strong, while on a very large photo it looks gentler, because the same 4 pixels cover a smaller share of the picture.</p></details></div>
 <div class="tool-guide"><h2>Grayscale Filter — Complete Guide</h2>
-<p>Color grabs attention; grayscale reveals structure. Removing color strips a photo down to light, shadow, and composition — which is why black-and-white photography remains timeless a century after color arrived. This filter converts any image to grayscale instantly in your browser, with no uploads and no quality loss.</p>
+<p>One photo can tell six different stories. In colour it is a record; in grayscale it becomes light and shadow; in sepia it feels like a memory; inverted, it turns into a strange negative. This tool gives you six classic effects — Grayscale, Sepia, Invert, High Contrast, Blur and Vintage — applied with a single click, entirely inside your browser. There is nothing to install, no account to create and no upload to wait for: pick a picture, choose a mood, and download the result as a PNG at the photo's original size.</p>
+<h3>What this photo filter tool does</h3>
+<p>The tool loads one image into a canvas — the drawing surface built into every modern browser — and then rewrites the colour of every pixel according to the filter you selected. A photo from a phone may contain ten million pixels, yet the calculation is simple arithmetic repeated many times, so it finishes quickly even on modest devices.</p>
+<p>Three buttons control everything. <strong>Apply Filter</strong> runs the chosen effect, <strong>Reset</strong> redraws the untouched original, and <strong>Download</strong> saves the current preview as a PNG. Because each application starts from the original image rather than from the previous result, you can try all six looks in a row without the picture slowly degrading.</p>
+<h3>The six filters, one by one</h3>
+<p><strong>Grayscale</strong> removes colour and leaves 256 shades of gray, the classic black-and-white photograph. <strong>Sepia</strong> replaces colours with warm brown tones, like a print from a century ago. <strong>Invert</strong> flips every colour to its opposite, producing a photographic negative. <strong>High Contrast</strong> pushes dark areas darker and bright areas brighter while keeping the colours. <strong>Blur</strong> softens detail with a 4-pixel radius. <strong>Vintage</strong> adds a gentle warm cast, lifting reds slightly and calming blues, for a faded-film feeling.</p>
+<p>The six were chosen because they cover the effects people ask for most: two monochrome moods, one creative inversion, one correction, one softening and one nostalgic tint.</p>
 <h3>How grayscale conversion works</h3>
-<p>A color pixel stores red, green, and blue values. Grayscale conversion computes a single brightness (luminance) value per pixel — typically weighting green most heavily because human eyes are most sensitive to green light. The result is 256 shades from pure black to pure white, preserving all the tonal detail of the original.</p>
-<h3>Creative and practical uses</h3>
-<p><strong>Photography:</strong> portraits gain drama, street scenes gain timelessness, and distracting color casts disappear. <strong>Design:</strong> test whether a layout works on luminosity alone — if it reads well in gray, its contrast is solid. <strong>Print:</strong> preview exactly how a color document will look on a monochrome printer before you waste paper. <strong>Accessibility checks:</strong> color-blind users perceive the world closer to luminance differences; a grayscale preview exposes information carried by color alone. <strong>Backgrounds:</strong> desaturated photos make calmer, less distracting backdrops behind text.</p>
-<h3>Tips for great black-and-white results</h3>
-<p>Not every photo converts beautifully — images that relied on color contrast (a red flower on green leaves) can turn flat, since both may map to similar grays. Photos with strong light-and-shadow patterns convert best. If your tool offers an intensity slider, partial desaturation (say 60–80%) can keep a hint of mood while gaining the monochrome feel. For maximum punch, follow conversion with a slight contrast boost — deep blacks and bright whites are the soul of the medium.</p>
-<h3>Privacy note</h3>
-<p>Photos often contain sensitive metadata and personal moments. Because conversion happens entirely on your device, your images never travel to a server — process freely without privacy worries.</p></div>
+<p>Every pixel stores three numbers: how much red, green and blue light it contains, each from 0 to 255. To turn that into a single shade of gray, the tool mixes the three values with weights that match human vision: 29.9% red, 58.7% green and 11.4% blue. Green counts most because our eyes are far more sensitive to green light than to blue.</p>
+<p>That weighting is why a bright green lawn and a deep blue sky, which look equally vivid in colour, separate into clearly different grays. A plain average of the three channels would look flat and wrong; the weighted mix preserves the brightness relationships your eyes actually perceived in the original scene.</p>
+<h3>Sepia and Vintage: two kinds of warmth</h3>
+<p>Sepia and Vintage both warm a photo, but they work very differently. Sepia is a full monochrome conversion: each pixel's new red, green and blue values are calculated from the old ones with a fixed mixing recipe that always lands in the brown family, so no original colour survives. The result resembles the chemically toned prints of the early 1900s.</p>
+<p>Vintage, by contrast, keeps the photograph in colour and only nudges it: reds are multiplied by 1.1 and blues by 0.85, while greens stay exactly as they were. That small imbalance imitates the warm cast of old film and aged paper. Choose Sepia for a complete antique transformation and Vintage when you want the scene to stay recognisable but feel nostalgic.</p>
+<h3>Invert and High Contrast explained</h3>
+<p>Invert is the simplest formula of the six: each channel value is replaced by 255 minus itself. Black becomes white, white becomes black, a blue sky turns orange and skin tones go an eerie blue-green. It is fun for creative edits, useful for checking how a design might look in a dark theme, and it can make faint pencil writing or a scanned negative readable again.</p>
+<p>High Contrast multiplies the distance of every value from middle gray by 1.6. Values below 128 slide toward black, values above slide toward white, and anything pushed past the ends is clipped. Colours become punchier and text in a photographed document often becomes easier to read, but very bright or very dark detail can be lost in the clipping.</p>
+<h3>Blur: softening with a fixed 4-pixel radius</h3>
+<p>Blur does not rewrite pixels with a formula; it asks the browser's canvas to redraw the image through a 4-pixel blur, so each point becomes an average of its neighbourhood. Fine detail, noise and sharp edges melt into a smooth softness while large shapes and colours remain recognisable.</p>
+<p>That makes Blur handy for privacy — softening a house number, a document in the background or faces you would rather not publish sharply — and for design, where a blurred photo makes a calm backdrop behind text. The radius is fixed, so the effect looks stronger on small images than on huge ones. If you need heavier softening, download the result, load it back in and blur again.</p>
+<h3>Worked example: one pixel through every filter</h3>
+<p>Take a warm orange pixel with red 200, green 100 and blue 50. Grayscale mixes it as 0.299×200 + 0.587×100 + 0.114×50, which is about 124 — a middle gray. Sepia produces roughly red 165, green 147, blue 114, a soft tan. Invert flips it to red 55, green 155, blue 205, a bright sky blue, exactly opposite on the colour wheel.</p>
+<p>High Contrast stretches each value away from 128: red jumps to about 243, green falls to about 83 and blue nearly to black at about 3, so the orange becomes far more intense. Vintage lifts red to 220, leaves green at 100 and drops blue to about 42, a warmer, more golden orange. One pixel, six personalities — the whole photo is just this arithmetic repeated millions of times.</p>
+<h3>Choosing the right filter for your photo</h3>
+<p>Portraits often shine in Grayscale, where skin texture and expression carry the picture without colour distractions, or in Vintage for a gentle, flattering warmth. Landscapes with dramatic clouds convert beautifully to black-and-white, while flat, hazy scenes may need High Contrast to find some punch. Architecture and street photography suit Sepia when you want a timeless, documentary feeling.</p>
+<p>Documents, receipts and whiteboard photos usually benefit from High Contrast, which darkens ink and whitens paper. Screenshots containing private details can be softened with Blur before sharing. Invert is the playful one: try it on sunsets, neon signs and X-ray-style artwork. When in doubt, apply each filter in turn — it costs one click and the original is never harmed.</p>
+<h3>Getting clean black-and-white results</h3>
+<p>Not every colour photo converts well. A red flower against green leaves is striking in colour because the hues oppose each other, yet both may share a similar brightness and merge into one gray mass. Photos built on strong light and shadow — window light on a face, long evening shadows, fog over a field — convert with drama intact.</p>
+<p>Before converting, look for a clear range from deep blacks to bright whites; if the original is washed out, run High Contrast first, download, then load that version and apply Grayscale. Keep an eye on skies, which can turn a dull uniform gray, and on skin, which should stay lighter than the background. Comparing with Reset a few times trains your eye faster than any rule.</p>
+<h3>File format, size and quality notes</h3>
+<p>The preview canvas matches your image's exact pixel dimensions, and the download is a PNG at that same size — nothing is resized, cropped or recompressed with lossy artefacts. PNG is lossless, which is ideal for further editing, printing and archiving.</p>
+<p>The trade-off is file size: a photographic PNG can be several times larger than the JPG it came from. If you plan to share the result online or by message, run it through an image compressor afterwards, or convert it to JPG or WebP with an image converter. Transparency, when present, survives the pixel filters and the PNG export, so logos and cut-out graphics keep their clean edges.</p>
+<h3>Privacy: your photo never leaves your device</h3>
+<p>Many online editors upload your picture to a server, process it there and send it back — meaning a copy of a private moment sits on someone else's computer. This tool works the other way: the image is read into your browser's memory, the canvas arithmetic happens on your own processor, and the PNG is generated locally for download.</p>
+<p>A welcome side effect is metadata removal. Phone photos often embed EXIF data — GPS coordinates, the exact time, your device model. Because the download is built purely from pixels, none of that information is copied across. You can share the filtered version knowing it reveals the picture and nothing else.</p>
+<h3>Common mistakes and limits to know</h3>
+<p>The most common surprise is expecting filters to stack: applying Sepia after Grayscale does not warm the gray version, it starts again from the colour original. To combine effects, download the intermediate result and load it as a new image. A second surprise is the fixed strengths — there is no slider, so Blur is always 4 pixels and contrast is always multiplied by 1.6.</p>
+<p>Very large images, such as 50-megapixel panoramas, take longer and use more memory because every pixel is visited individually; if a huge file feels slow, resize it first. Animated GIFs become a single still frame, since a canvas holds one picture. Finally, always keep your original file: the download contains only the filtered version, and colour removed by Grayscale cannot be recovered from the gray result.</p>
+</div>
 <div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-grayscale-filter-online.html">How to Apply Photo Filters Online for Free (2026 Guide)</a></p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with adjustable quality — JPG and WebP output.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with aspect-ratio lock.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Converter</h3><p>Convert images between PNG, JPG, WebP and BMP formats.</p></a></div></div>
 </div>

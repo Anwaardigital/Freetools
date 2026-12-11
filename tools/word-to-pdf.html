@@ -55,38 +55,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
+                "@type": "Question",
+                "name": "Is the Word to PDF converter really free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Converting documents is completely free, with no sign-up, no page limit set by this site, and no watermark added to your PDF. You can convert as many documents as you need."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your file never leaves your device. The document reader is downloaded once from a CDN the first time you use the tool; the conversion itself happens locally in your browser."
-          }
+                "@type": "Question",
+                "name": "Is my document uploaded to a server?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Your .docx file is read and rendered inside your own browser, and the PDF is created by your browser's print function. Only the document-reader library is downloaded from a public CDN the first time; your document itself never leaves your device."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Will my formatting survive?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mostly. Headings, bold text, lists and tables usually look right. Very complex layouts, unusual fonts and tracked changes may look different in the PDF."
-          }
+                "@type": "Question",
+                "name": "Why does a print dialog open instead of a direct download?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Because the PDF is produced by your browser's built-in “Save as PDF” printer, which is reliable and keeps text selectable. Clicking Save as PDF (Print) opens that dialog with just your document; choose Save as PDF there to get the file."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Can I convert .doc (old Word) files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "This tool reads modern .docx files. For old .doc files, open them once in Word or Google Docs and save as .docx first."
-          }
+                "@type": "Question",
+                "name": "Can I convert old .doc files?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Not directly. This tool reads the modern .docx format only. Open an old .doc file once in Microsoft Word, LibreOffice or Google Docs, save or export it as .docx, and then convert that file here."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Will my formatting survive the conversion?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mostly. Headings, bold and italic text, lists, tables and images usually render as they look in Word. Very complex layouts, floating text boxes, unusual fonts and tracked changes may shift, which is why checking the preview before saving matters."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why does the PDF look different from Word?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The preview is rendered by a browser library, not by Microsoft Word itself, so line spacing, font substitution and table layout can differ slightly. What you see in the preview is what the PDF will contain, so judge the result there."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I convert several documents at once?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The tool handles one document at a time. Convert each .docx separately, and if you need them combined afterwards, join the finished PDFs with the PDF Merger tool on this site."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Does it work on a phone?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, in a modern mobile browser, although the print dialog looks different: you may need to choose “Save as PDF” from the print or share options. For long documents, a desktop browser gives you more control over paper size and margins."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why is the preview blank or showing an error?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The file may be corrupted, password-protected, or not really a .docx despite its name. Try opening it in Word or Google Docs and saving a fresh .docx copy. A slow connection can also delay the reader library on first use."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Will the text in my PDF be selectable?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Generally yes. Because the PDF is printed from rendered text rather than scanned images, you can usually select, copy and search the text. Text that was inside images in the original document remains part of those images."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What paper size will the PDF use?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The size chosen in your browser's print dialog, commonly A4 or Letter. If the document was designed for a different size, set the matching paper size and orientation in the dialog before saving, or pages may scale or break awkwardly."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Should I keep the original Word file?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. PDF is for sharing and archiving, but editing a PDF later is much harder than editing Word. Keep the .docx as your editable master and send the PDF when you want the layout to stay exactly as you made it."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -103,9 +167,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-to-pdf"/></svg> Word to PDF</h1><p>Turn a Word (.docx) document into a clean PDF you can share anywhere.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="word-to-pdf"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Select a Word (.docx) file from your device.</li><li>Wait for the document to appear in the preview.</li><li>Check that the pages look right.</li><li>Click “Download PDF” or print to PDF.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Your file never leaves your device. The document reader is downloaded once from a CDN the first time you use the tool; the conversion itself happens locally in your browser.</p></details><details><summary>Will my formatting survive?</summary><p>Mostly. Headings, bold text, lists and tables usually look right. Very complex layouts, unusual fonts and tracked changes may look different in the PDF.</p></details><details><summary>Can I convert .doc (old Word) files?</summary><p>This tool reads modern .docx files. For old .doc files, open them once in Word or Google Docs and save as .docx first.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Word to PDF</h2><p>PDF is the format for sharing: it looks the same on every device, it cannot be edited by accident, and anyone can open it. That is why job applications, forms and final reports are sent as PDF, not Word. This tool reads your .docx in the browser, shows you a preview of the pages, and saves a clean PDF you can send anywhere. Check the preview before downloading — if a table or heading looks wrong there, it will look wrong in the PDF too. Your file never leaves your device.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF to Word</h3><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></a><a class="tool-card" href="./pdf-unlock.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Unlock</h3><p>Remove the password from a protected PDF you own, and download the unlocked file.</p></a><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document and arrange them in any order you choose. Useful for joining contracts, reports or scanned pages into a single file. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Finish and save your document in Word first, then come back here with the <strong>.docx</strong> file ready on your device.</li><li>Click the selection box, or drag the file onto it, and choose one <strong>.docx</strong> document. Old .doc files are not read.</li><li>Wait a moment while the document reader loads — the first use downloads a small library, so it can take a few seconds.</li><li>When the status says the document is ready, scroll through the <strong>preview</strong> and check headings, tables, images and page breaks.</li><li>If something looks wrong in the preview, fix it in Word and select the corrected file again; the PDF will look like the preview.</li><li>Click <strong>Save as PDF (Print)</strong>. Your browser's print dialog opens with only the document, not the whole web page.</li><li>In the dialog, choose <strong>Save as PDF</strong> as the destination or printer, instead of a physical printer.</li><li>Check the paper size, orientation and margins in the dialog, and turn off the browser's own headers and footers if they appear.</li><li>Click Save, pick a folder and file name, then open the finished PDF once to confirm every page looks right before sending it.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the Word to PDF converter really free?</summary><p>Yes. Converting documents is completely free, with no sign-up, no page limit set by this site, and no watermark added to your PDF. You can convert as many documents as you need.</p></details><details><summary>Is my document uploaded to a server?</summary><p>No. Your .docx file is read and rendered inside your own browser, and the PDF is created by your browser's print function. Only the document-reader library is downloaded from a public CDN the first time; your document itself never leaves your device.</p></details><details><summary>Why does a print dialog open instead of a direct download?</summary><p>Because the PDF is produced by your browser's built-in “Save as PDF” printer, which is reliable and keeps text selectable. Clicking Save as PDF (Print) opens that dialog with just your document; choose Save as PDF there to get the file.</p></details><details><summary>Can I convert old .doc files?</summary><p>Not directly. This tool reads the modern .docx format only. Open an old .doc file once in Microsoft Word, LibreOffice or Google Docs, save or export it as .docx, and then convert that file here.</p></details><details><summary>Will my formatting survive the conversion?</summary><p>Mostly. Headings, bold and italic text, lists, tables and images usually render as they look in Word. Very complex layouts, floating text boxes, unusual fonts and tracked changes may shift, which is why checking the preview before saving matters.</p></details><details><summary>Why does the PDF look different from Word?</summary><p>The preview is rendered by a browser library, not by Microsoft Word itself, so line spacing, font substitution and table layout can differ slightly. What you see in the preview is what the PDF will contain, so judge the result there.</p></details><details><summary>Can I convert several documents at once?</summary><p>The tool handles one document at a time. Convert each .docx separately, and if you need them combined afterwards, join the finished PDFs with the PDF Merger tool on this site.</p></details><details><summary>Does it work on a phone?</summary><p>Yes, in a modern mobile browser, although the print dialog looks different: you may need to choose “Save as PDF” from the print or share options. For long documents, a desktop browser gives you more control over paper size and margins.</p></details><details><summary>Why is the preview blank or showing an error?</summary><p>The file may be corrupted, password-protected, or not really a .docx despite its name. Try opening it in Word or Google Docs and saving a fresh .docx copy. A slow connection can also delay the reader library on first use.</p></details><details><summary>Will the text in my PDF be selectable?</summary><p>Generally yes. Because the PDF is printed from rendered text rather than scanned images, you can usually select, copy and search the text. Text that was inside images in the original document remains part of those images.</p></details><details><summary>What paper size will the PDF use?</summary><p>The size chosen in your browser's print dialog, commonly A4 or Letter. If the document was designed for a different size, set the matching paper size and orientation in the dialog before saving, or pages may scale or break awkwardly.</p></details><details><summary>Should I keep the original Word file?</summary><p>Yes. PDF is for sharing and archiving, but editing a PDF later is much harder than editing Word. Keep the .docx as your editable master and send the PDF when you want the layout to stay exactly as you made it.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Word to PDF — Complete Guide</h2>
+<h3>What this converter actually does</h3>
+<p>This tool turns a Word document into a PDF without sending the document anywhere. When you select a .docx file, a document-reader library renders it as a formatted preview inside the page — headings, paragraphs, lists, tables and images laid out as pages. When you click <strong>Save as PDF (Print)</strong>, the page isolates that preview and opens your browser's print dialog, where “Save as PDF” writes the final file.</p>
+<p>That two-step design is deliberate. The preview is your proof: what you see is what the PDF will contain, so a shifted table or a missing image is visible <em>before</em> you save, not after you have emailed the file. And because the PDF is made by the browser's own print engine, the text stays real, selectable text rather than a picture of a page.</p>
+<h3>Why Word documents need converting at all</h3>
+<p>A .docx file is editable by design, and that is exactly the problem when you share it. The recipient's Word version, fonts and settings can reflow your careful layout; they can also change the text, accidentally or otherwise. A PDF freezes the page: it looks the same on a phone, a Windows laptop and a print shop's computer, and it opens everywhere without needing Word installed.</p>
+<p>That is why job applications, invoices, contracts, assignments and final reports are sent as PDF. The Word file remains your working master, where edits are easy; the PDF is the published copy, where stability matters. Converting at the very end, after a final proofread, is the workflow this tool is built for.</p>
+<h3>DOCX versus DOC: the format matters</h3>
+<p>Modern Word files end in .docx and are, underneath, a zip archive of XML describing the document's text, styles and media. That open structure is what lets a browser library read and render the file without Microsoft Word. The older .doc format, used before Word 2007, is a binary format that browser tools cannot reliably parse, so this converter does not accept it.</p>
+<p>If your file ends in .doc, open it in Word, LibreOffice Writer or Google Docs and save a copy as .docx first — the document itself does not change, only its container. The same advice applies to files from other suites: export or save as .docx, then convert. Renaming a .doc file to .docx by hand does not work, because the contents are still the old binary format.</p>
+<h3>Formatting that survives — and what may shift</h3>
+<p>Everyday formatting travels well: heading styles, bold, italic and underline, bullet and numbered lists, simple tables, inline images, and basic alignment all render in the preview much as they appear in Word. For the letters, essays, CVs and reports most people convert, the result is clean and faithful, and the preview lets you confirm that before saving.</p>
+<p>Complex documents are where differences appear. Floating text boxes, multi-column newspaper layouts, SmartArt, embedded charts, tracked changes and comments, and precise spacing built with empty paragraphs may render differently, because the browser renderer approximates Word rather than replicating it. If a document depends on those features, simplify the layout in Word — use styles instead of manual spacing — and re-check the preview.</p>
+<h3>Fonts: the quiet cause of layout changes</h3>
+<p>A document names the fonts it wants, but the PDF can only use fonts available where it is rendered. If your document uses a font your device does not have, the browser substitutes a similar one, and because every font has slightly different letter widths, lines wrap in new places and tables can grow or shrink. This is the most common reason a converted document looks “almost right”.</p>
+<p>Two habits prevent most font trouble. Use widely available fonts for documents you will convert, or check the preview on the same device you convert on, since that is the rendering that counts. If a heading wraps onto two lines in the preview, it will do so in the PDF too — shorten it or reduce its size in Word, then select the file again.</p>
+<h3>Tables, images and lists</h3>
+<p>Tables render with their borders, shading and cell text, but very wide tables are the first thing to check in the preview: a table designed for a landscape page or narrow margins may overflow a portrait page. Images keep their position relative to the text; large images are scaled to the page width, so a huge photo will not burst the margins, though it can still push following text onto the next page.</p>
+<p>Lists — bullets and numbering — are rebuilt from the document's numbering definitions, which occasionally restarts or indents differently from Word. Scroll the whole preview, not just the first page, and pay attention to page breaks: a heading stranded at the bottom of a page, with its text on the next, is worth fixing in Word with a page break before you convert.</p>
+<h3>Page size, margins and the print dialog</h3>
+<p>The final PDF's paper size and margins come from your browser's print dialog, not from the document alone. When the dialog opens, confirm the destination is <strong>Save as PDF</strong>, then check paper size (A4 or Letter for most documents), orientation, and margins. If the preview pages look cramped or overly small in the dialog, the paper size probably does not match the document's design.</p>
+<p>Also look for the browser's own headers and footers — the date, page title and URL that browsers like to print at the edges. Turn that option off so only your document appears. Background graphics is the opposite case: if your document uses shaded boxes or coloured table headers and they vanish in the dialog preview, switch background graphics on. The dialog preview is the final truth; adjust until it matches the page preview.</p>
+<h3>Privacy: where your document goes</h3>
+<p>Your document never leaves your device. The file you select is read by JavaScript in the tab, rendered locally, and printed to PDF by the browser. There is no upload, no conversion server, and no copy kept anywhere — closing the tab discards everything. That makes the tool suitable for contracts, ID scans embedded in documents, and other files you would not send to a stranger's server.</p>
+<p>One honest detail: the first time you use the tool, your browser downloads the open-source docx-preview library from a public content-delivery network (jsDelivr), the same way it loads fonts or scripts for any website. The library code comes <em>to</em> you; your document does not go anywhere. After that first load, conversion itself works entirely on your machine.</p>
+<h3>Large documents and performance</h3>
+<p>Because rendering happens on your device, very large documents — hundreds of pages, or files heavy with high-resolution images — take longer and use more memory, especially on phones. The status line tells you when reading finishes and the document is ready; give it time rather than selecting the file repeatedly, which only restarts the work.</p>
+<p>If a huge document struggles, split it in Word into parts, convert each part, and join the PDFs afterwards with the PDF Merger. Compressing oversized images inside Word before saving also helps both rendering speed and the final PDF size. For ordinary documents of a few pages to a few dozen, conversion is effectively instant once the reader library has loaded.</p>
+<h3>Checking the finished PDF</h3>
+<p>Always open the saved PDF once before sending it. Flip through every page: look for blank pages at the end, headings separated from their text, tables split awkwardly, and images that rendered at low quality. Try selecting a sentence with the mouse or finger — selectable text confirms the PDF was printed from real text, which also means recipients can search it.</p>
+<p>Check the file size too. A text document should produce a modest PDF; an unexpectedly enormous file usually means uncompressed images, and an unexpectedly tiny one can mean pages failed to render. If anything is wrong, the fix belongs in the Word original or the print settings, not in the PDF: adjust, select the file again, and save a fresh copy.</p>
+<h3>Troubleshooting common problems</h3>
+<p>A blank preview or an error message usually means the file is not a readable .docx: it may be password-protected, corrupted, actually a .doc with a renamed extension, or a document from a suite that saved in its own format. Open it in Word, LibreOffice or Google Docs, save a fresh .docx copy, and try that. If the status never changes on first use, check your connection — the reader library needs to download once.</p>
+<p>If the print dialog shows the whole web page instead of just the document, cancel and click <strong>Save as PDF (Print)</strong> again rather than using the browser's own print shortcut, because the button prepares the page so only the document prints. And if no file is selected, the tool will remind you to choose a .docx first instead of opening an empty dialog.</p>
+<h3>A sensible workflow, start to finish</h3>
+<p>Write and edit in Word, using heading styles rather than manual bold-and-bigger text, so structure renders predictably. Proofread, then select the final .docx here and read the preview like a stranger would — first page, tables, last page. Save as PDF with the right paper size and no browser headers, open the PDF to verify, and only then send it.</p>
+<p>Keep both files: the .docx for future edits, the PDF as the version you shared. Related tools on this site cover the rest of the document cycle — PDF to Word when you need to edit a PDF's text, PDF Merger to combine finished PDFs, and PDF Unlock for protected files you own. Together they handle the everyday document jobs without uploads or accounts.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF to Word</h3><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></a><a class="tool-card" href="./pdf-unlock.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Unlock</h3><p>Remove the password from a protected PDF you own, and download the unlocked file.</p></a><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document and arrange them in any order you choose. Useful for joining contracts, reports or scanned pages into a single file. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

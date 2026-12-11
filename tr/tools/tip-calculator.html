@@ -56,54 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
+                "@type": "Question",
+                "name": "Bahşiş hesaplayıcı ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Bahşiş, toplam ve kişi başına bölme hesaplamak tamamen ücretsizdir; kayıt yok ve kaç fatura hesaplayacağınız sınırı yok."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Fatura bilgim gizli mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Hesaplama tamamen tarayıcınızda çalışır. Yazdığınız tutarlar asla yüklenmez, saklanmaz veya kimseyle paylaşılmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Hangi bahşiş yüzdesini kullanmalıyım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ABD'de oturarak yemek yenen restoranlar için %15–20 standarttır (harika hizmet için %20). Ve Avrupa'nın çoğunda %5–10 veya yalnızca tutarı yuvarlamak normaldir, çünkü hizmet ücreti genellikle dahildir. Ve Japonya ile Güney Kore'de bahşiş doğrudan reddedilebilir — şüpheniz varsa yerel geleneğe uyun."
-          }
+                "@type": "Question",
+                "name": "Hangi bahşiş yüzdesini kullanmalıyım?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ülkeye ve hizmete bağlıdır. Amerika Birleşik Devletleri'nde oturmalı restoranlar için yüzde 15 ila 20 standarttır. Avrupa'nın ve Pakistan'ın çoğunda yüzde 5 ila 10 veya yukarı yuvarlama yaygındır; özellikle hizmet bedeli faturada zaten varsa. Japonya'da bahşiş genellikle beklenmez."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Bahşiş vergiden önce mi sonra mı hesaplanmalı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Görgü kuralları, bahşişin vergi öncesi ara toplam üzerinden hesaplanacağını söyler. Çoğu makbuz her iki rakamı da gösterir; bu nedenle standart geleneğe uymak istiyorsanız ara toplamı girin."
-          }
+                "@type": "Question",
+                "name": "Vergiden önceki mi sonraki tutara mı bahşiş vermeliyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Âdet değişir ama vergi öncesi ara toplama bahşiş Kuzey Amerika'da uzun süredir standarttır. Birçok kişi kolaylık için son toplama bahşiş verir; tipik faturada fark küçüktür ve yüzde adilse iki yaklaşım da kabul edilir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Hesap bölme nasıl çalışır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yiyenlerin sayısını girin ve araç tam toplamı (hesap + bahşiş) eşit böler. Eşit olmayan siparişler için her kişinin öğeleri için hesabı ayrı çalıştırın."
-          }
+                "@type": "Question",
+                "name": "Hizmet bedeli zaten dahilse ne olur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bir şey eklemeden önce fişi kontrol edin. Yüzde 10 veya daha fazla hizmet bedeli zaten dahilse ek bahşiş genellikle isteğe bağlıdır ve küçük veya sıfır olabilir; hizmet olağanüstü değilse ve personeli doğrudan ödüllendirmek istemiyorsanız."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Hesaplayıcı yuvarlamayı doğru işler mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet. Tutarlar en yakın sente (veya para biriminizin en küçük birimine) yuvarlanır ve kişi başına rakamlar her zaman gösterilen toplam tutara tam olarak ulaşır — kayıp sent olmadan."
-          }
+                "@type": "Question",
+                "name": "Kişi başına tutar bahşişi içerir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Araç önce bahşişi faturaya ekler, sonra genel toplamı kişi sayısına böler; kişi başına rakam her kişinin ödemesi gereken tam paydır, bahşiş dahil."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Faturayı eşitsiz bölebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Doğrudan hayır; araç eşit böler. Eşitsiz paylar için o kişinin siparişini fatura tutarı ve 1'i kişi sayısı yaparak kişi başına bir kez çalıştırın veya bahşişi bir kez hesaplayıp her kişinin siparişi oranında bölün."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Paylar neden tam toplanmıyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Her rakam iki ondalık basamağa yuvarlandığı için. 33.33'lük üç pay 100.00 değil 99.99 yapar. Uygulamada bir kişi ek senti öder veya herkes biraz yukarı yuvarlar; nakit bölmeler bu yüzden genellikle uygun tutara yuvarlanır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Teslimat, taksi veya salon için kullanabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Matematik aynıdır: ücreti girin, yüzde seçin ve gerekirse bölün. Teslimat sürücüleri ve taksi şoförleri genellikle daha küçük yüzde veya yukarı yuvarlanmış ücretle ödüllendirilir; salon ve spa hizmetleri çoğu kez restoran tarzı yüzdeleri izler."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Hangi para birimini kullanır?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Her para birimi. Araç düz sayılarla çalışır ve para birimi simgesi göstermez; rupi, dolar, sterlin veya euro aynı davranır. Tutarı faturada göründüğü gibi girin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Başlangıç değerleri nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Alanlar fatura 50, bahşiş yüzde 15 ve 1 kişiyle başlar; yalnızca örnek olarak. Üçünü kendi rakamlarınızla değiştirin ve Calculate düğmesine basın; değişiklikten sonra yeniden basmak sonucu yeniler."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Hizmet kötüyse bahşiş vermeli miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bu sizin yargınızdır. Azaltılmış bahşiş bahşiş kültürlerinde hoşnutsuzluk işaret eder ama mutfağın, gecikmelerin ve personel düzeninin garsonunuzun hatası olmayabileceğini unutmayın. Bir şey ciddi yanlışsa müdürle kibarca konuşmak sessizce hiçbir şey bırakmamaktan genellikle daha çok yardım eder."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -120,8 +168,53 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-tip-calculator"/></svg> Bahşiş Hesaplayıcı</h1><p>Restoran hesaplarını bölün ve saniyeler içinde kişi başına bahşiş hesaplayın. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="tip-calculator"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Hesap tutarı</strong> nı makbuzunuzda göründüğü gibi girin (standart bahşiş için ara toplamı kullanın).</li><li> <strong>Bahşiş yüzdesi</strong> ni kaydırıcı, hızlı seçim düğmeleri veya özel değerle ayarlayın.</li><li>Hesabı bölüyorsanız  <strong>kişi sayısı</strong> nı girin; paylaşanların sayısı.</li><li>Bahşiş tutarını, toplam tutarı ve kişi başına payı anında okuyun — yazarken her şey canlı güncellenir.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Hangi bahşiş yüzdesini kullanmalıyım?</summary><p>ABD'de oturarak yemek yenen restoranlar için %15–20 standarttır (harika hizmet için %20). Ve Avrupa'nın çoğunda %5–10 veya yalnızca tutarı yuvarlamak normaldir, çünkü hizmet ücreti genellikle dahildir. Ve Japonya ile Güney Kore'de bahşiş doğrudan reddedilebilir — şüpheniz varsa yerel geleneğe uyun.</p></details><details><summary>Bahşiş vergiden önce mi sonra mı hesaplanmalı?</summary><p>Görgü kuralları, bahşişin vergi öncesi ara toplam üzerinden hesaplanacağını söyler. Çoğu makbuz her iki rakamı da gösterir; bu nedenle standart geleneğe uymak istiyorsanız ara toplamı girin.</p></details><details><summary>Hesap bölme nasıl çalışır?</summary><p>Yiyenlerin sayısını girin ve araç tam toplamı (hesap + bahşiş) eşit böler. Eşit olmayan siparişler için her kişinin öğeleri için hesabı ayrı çalıştırın.</p></details><details><summary>Hesaplayıcı yuvarlamayı doğru işler mi?</summary><p>Evet. Tutarlar en yakın sente (veya para biriminizin en küçük birimine) yuvarlanır ve kişi başına rakamlar her zaman gösterilen toplam tutara tam olarak ulaşır — kayıp sent olmadan.</p></details></div><div class="tool-guide"><h2>Bahşişler ve Hesap Bölmeye İlişkin Tam Kılavuz</h2><p>Bahşiş, herkesin farklı yaptığı şeylerdendir ve yanlış yapmak her iki yönde de sosyal olarak garip hissettirir. Bu hesaplayıcı zihinsel hesabı ortadan kaldırır; böylece yemeğe odaklanabilirsiniz: hesabı girin, yüzdeyi seçin, gerekirse bölün ve her rakam — bahşiş, toplam ve kişi başına pay — canlı güncellenir.</p><h3>Dünyada bahşişler</h3><ul><li><strong>ABD ve Kanada:</strong> Restoranlarda %15–20, barlarda içki başına 1–2 dolar ve teslimat için %10–15. Servis personeli genellikle gelirlerinin büyük bir bölümü için bahşişlere bağımlıdır.</li><li><strong>Avrupa:</strong> %5–10 cömerttir; birçok ülke hizmeti hesaba dahil eder (Fransa'da “service compris”). Hesabı yuvarlamak yaygın ve takdir edilendir.</li><li><strong>Orta Doğu ve Güney Asya:</strong> Lüks restoranlarda %10–15; küçük restoranlar genellikle tutarı yuvarlamanın ötesinde hiçbir şey beklemez.</li><li><strong>Doğu Asya:</strong> Japonya ve Güney Kore genellikle bahşiş vermez — mükemmel hizmet standart görev sayılır.</li></ul><h3>Hesabı adil bölmek</h3><p><strong>Eşit bölme</strong>  en hızlısıdır: toplam, kişi sayısına bölünür. Ve bu, herkes yaklaşık olarak aynı şeyi sipariş ettiğinde işe yarar. Oysa  <strong>eşit olmayan siparişler</strong> için her kişi kendi öğelerini vergi ve bahşişle ayrı hesaplamalıdır — hesaplayıcı her işlemi saniyeler içinde yapar. Ve yaygın bir orta yol: paylaşılan öğeleri (başlangıçlar ve şişeler) eşit bölün ve bireysel ana yemekleri ayrı atayın.</p><p><strong>Şunlara dikkat edin: </strong> Otomatik hizmet ücretleri (büyük gruplarda yaygındır — hizmet olağanüstü olmadıkça bahşişi ikiye katlamayın), makbuzlara basılı bahşiş önerileri (bazen vergi sonrası toplam üzerinden hesaplanır; bu, bahşişi şişirir) ve teslimat uygulaması ücretleri; bunlar  <em>değildir</em>  sürücünün bahşişi. Şüpheniz varsa vergi öncesi ara toplam üzerinden bahşiş verin ve kişi başına payı temiz bir sayıya yuvarlayın — cömertlik asla garip değildir.</p><h3>Restoranların dışında bahşişler</h3><ul><li><strong>Barlar:</strong> İçki başına 1–2 dolar veya masa servisi için hesabın %15–20'si.</li><li><strong>Kafeler:</strong> Bahşiş kavanozları isteğe bağlıdır — karmaşık özel bir sipariş için bir dolar hoş bir jesttir.</li><li><strong>Teslimat:</strong> %10–15, en az 3–5 dolarla; kötü havada veya büyük siparişlerde daha fazla.</li><li><strong>Oteller:</strong> Hamallar için bagaj başına 2–5 dolar, kat hizmetleri için gece başına 2–5 dolar ve oda servisi için %15–20.</li><li><strong>Uygulama taksileri:</strong> Uygulamada %10–20 — çünkü sürücüler de yolcuları puanlar.</li></ul><h3>Yüzdelerin ardındaki matematik</h3><p>Hızlı zihinsel yöntem: %10 yalnızca ondalık noktayı kaydırmaktır (48,50 doların %10'u = 4,85 dolar). %20 için ikiye katlayın (9,70 dolar). Ve %15 için %10'u alıp yarısını yeniden ekleyin (4,85 + 2,43 = 7,28 dolar). Ancak uzun bir akşamdan sonra masada zihinsel hesap hataya açıktır — ve bu hesaplayıcının tam olarak yapılma nedeni budur. Sayıları bir kez girin ve her sayı doğru olur; bu nedenle geriye kalan tek karar ne kadar cömert hissettiğinizdir.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html" data-search="Yaş Hesaplayıcı Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz. age calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html" data-search="BMI Hesaplayıcı Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz. bmi calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html" data-search="Kredi ve Taksit Hesaplayıcı Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz. loan calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Fişinize bakın ve temel tutara karar verin. Standart bahşiş için vergiden önceki ara toplamı kullanın; hizmet bedeli zaten dahilse ek bahşişin beklenip beklenmediğini kontrol edin.</li><li>O tutarı <strong>Bill amount</strong> alanına yazın. Araç örnek olarak 50 ile başlar; gerçek faturanızla değiştirin, kesin bölme isterseniz kuruş veya sent dahil.</li><li>Seçtiğiniz yüzdeyi <strong>Tip %</strong> alanına girin. Araç 15 ile başlar; hizmete ve yerel âdete uyan 10, 18, 20 veya başka tam yüzdeye değiştirin.</li><li>Birkaç kişi paylaşıyorsa <strong>People</strong> alanına kaç kişi olduklarını girin. Yalnız öderken 1 bırakın ve yalnızca bu faturayı gerçekten bölen kişileri sayın.</li><li><strong>Calculate</strong> düğmesine basın. Basana kadar hiçbir şey güncellenmez; sonra alan değiştirirseniz rakamları yenilemek için yeniden Calculate düğmesine basın.</li><li>Üç sonucu okuyun: bahşiş tutarı tek başına, fatura artı bahşişin genel toplamı ve kişi başına pay; her kişinin bahşiş payını zaten içerir.</li><li>Kişi başına rakamı grubunuzla kontrol edin. Kişiler çok farklı şeyler sipariş ettiyse eşit bölme adil olmayabilir; bunun yerine her kişinin siparişi için hesaplayıcıyı ayrı çalıştırın.</li><li>Nasıl yuvarlayacağınıza karar verin. Sonuçlar iki ondalık basamakla gösterilir; nakitte her payı uygun banknot veya madeni paraya yukarı yuvarlayıp küçük fazlayı personele bırakabilirsiniz.</li><li>Genel toplamı ödeyin veya herkesten kişi başına payı toplayın; kart ücreti kesinleşene kadar fişi saklayın ki son tutarın uyduğunu doğrulayabilesiniz.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bahşiş hesaplayıcı ücretsiz mi?</summary><p>Evet. Bahşiş, toplam ve kişi başına bölme hesaplamak tamamen ücretsizdir; kayıt yok ve kaç fatura hesaplayacağınız sınırı yok.</p></details><details><summary>Fatura bilgim gizli mi?</summary><p>Evet. Hesaplama tamamen tarayıcınızda çalışır. Yazdığınız tutarlar asla yüklenmez, saklanmaz veya kimseyle paylaşılmaz.</p></details><details><summary>Hangi bahşiş yüzdesini kullanmalıyım?</summary><p>Ülkeye ve hizmete bağlıdır. Amerika Birleşik Devletleri'nde oturmalı restoranlar için yüzde 15 ila 20 standarttır. Avrupa'nın ve Pakistan'ın çoğunda yüzde 5 ila 10 veya yukarı yuvarlama yaygındır; özellikle hizmet bedeli faturada zaten varsa. Japonya'da bahşiş genellikle beklenmez.</p></details><details><summary>Vergiden önceki mi sonraki tutara mı bahşiş vermeliyim?</summary><p>Âdet değişir ama vergi öncesi ara toplama bahşiş Kuzey Amerika'da uzun süredir standarttır. Birçok kişi kolaylık için son toplama bahşiş verir; tipik faturada fark küçüktür ve yüzde adilse iki yaklaşım da kabul edilir.</p></details><details><summary>Hizmet bedeli zaten dahilse ne olur?</summary><p>Bir şey eklemeden önce fişi kontrol edin. Yüzde 10 veya daha fazla hizmet bedeli zaten dahilse ek bahşiş genellikle isteğe bağlıdır ve küçük veya sıfır olabilir; hizmet olağanüstü değilse ve personeli doğrudan ödüllendirmek istemiyorsanız.</p></details><details><summary>Kişi başına tutar bahşişi içerir mi?</summary><p>Evet. Araç önce bahşişi faturaya ekler, sonra genel toplamı kişi sayısına böler; kişi başına rakam her kişinin ödemesi gereken tam paydır, bahşiş dahil.</p></details><details><summary>Faturayı eşitsiz bölebilir miyim?</summary><p>Doğrudan hayır; araç eşit böler. Eşitsiz paylar için o kişinin siparişini fatura tutarı ve 1'i kişi sayısı yaparak kişi başına bir kez çalıştırın veya bahşişi bir kez hesaplayıp her kişinin siparişi oranında bölün.</p></details><details><summary>Paylar neden tam toplanmıyor?</summary><p>Her rakam iki ondalık basamağa yuvarlandığı için. 33.33'lük üç pay 100.00 değil 99.99 yapar. Uygulamada bir kişi ek senti öder veya herkes biraz yukarı yuvarlar; nakit bölmeler bu yüzden genellikle uygun tutara yuvarlanır.</p></details><details><summary>Teslimat, taksi veya salon için kullanabilir miyim?</summary><p>Evet. Matematik aynıdır: ücreti girin, yüzde seçin ve gerekirse bölün. Teslimat sürücüleri ve taksi şoförleri genellikle daha küçük yüzde veya yukarı yuvarlanmış ücretle ödüllendirilir; salon ve spa hizmetleri çoğu kez restoran tarzı yüzdeleri izler.</p></details><details><summary>Hangi para birimini kullanır?</summary><p>Her para birimi. Araç düz sayılarla çalışır ve para birimi simgesi göstermez; rupi, dolar, sterlin veya euro aynı davranır. Tutarı faturada göründüğü gibi girin.</p></details><details><summary>Başlangıç değerleri nedir?</summary><p>Alanlar fatura 50, bahşiş yüzde 15 ve 1 kişiyle başlar; yalnızca örnek olarak. Üçünü kendi rakamlarınızla değiştirin ve Calculate düğmesine basın; değişiklikten sonra yeniden basmak sonucu yeniler.</p></details><details><summary>Hizmet kötüyse bahşiş vermeli miyim?</summary><p>Bu sizin yargınızdır. Azaltılmış bahşiş bahşiş kültürlerinde hoşnutsuzluk işaret eder ama mutfağın, gecikmelerin ve personel düzeninin garsonunuzun hatası olmayabileceğini unutmayın. Bir şey ciddi yanlışsa müdürle kibarca konuşmak sessizce hiçbir şey bırakmamaktan genellikle daha çok yardım eder.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Bahşiş Hesaplayıcı — Tam Kılavuz</h2>
+<h3>Bahşiş hesaplayıcı ne yapar</h3>
+<p>Bahşiş hesaplayıcı üç sayıyı — fatura, bırakmak istediğiniz yüzde ve paylaşan kişi sayısı — masada gerçekten ihtiyacınız olan üç rakama çevirir: bahşişin kendisi, genel toplam ve her kişinin payı. Aritmetik basittir ama zihninizde, gürültülü restoranda, arkadaşlar beklerken ve önünüzde kart makinesi varken yapmak hataların tam olduğu yerdir. Bu araç zihinsel matematiği ve garip duraklamayı kaldırır.</p>
+<p>Bilerek sadedir. Para birimi simgesi yoktur; yüzde rupi, dolar veya sterlinde aynı çalışır. Hesap veya geçmiş yoktur; fatura başkasının işi değildir. Tutarı girin, yüzde seçin, kaç kişinin böldüğünü söyleyin, Calculate düğmesine basın ve yanıt iki ondalık basamakla gelir; ödemeye veya gruptan toplamaya hazır.</p>
+<h3>Sonucun arkasındaki formül</h3>
+<p>Hesaplama üç kısa adımdır. Birincisi bahşiş: fatura çarpı yüzde bölü 100. Yüzde 10 bahşişli 2.000 fatura 200 verir. İkincisi toplam: fatura artı bahşiş, 2.200 olur. Üçüncüsü pay: toplam bölü kişi sayısı; dört arkadaş her biri 550 öder. Bu sayfadaki her rakam o üç işlemden gelir; gizli ücret, vergi veya yuvarlama hilesi eklenmez.</p>
+<p>Formülü bilmek sonucu akıl kontrolüne yardım eder. Bahşiş kabaca seçtiğiniz yüzde olmalıdır — onda bir, beşte bir gibi — ve kişi başına pay çarpı grup büyüklüğü, yuvarlama senti dışında genel toplamı geri vermelidir. Kontrol başarısız olursa alan muhtemelen yanlış yazılmıştır; en sık fatura tutarı eksik veya ek sıfırla.</p>
+<h3>Yüzde seçme</h3>
+<p>Doğru yüzde nerede olduğunuza ve ne tür hizmet aldığınıza bağlıdır. Garson ücretlerinin çoğu kez bahşiş varsaydığı Amerika Birleşik Devletleri'nde sıradan masa hizmeti için yüzde 15 tabandır, iyi hizmet için yüzde 18 ila 20 normaldir, fazlası olağanüstü bakım için iltifattır. Açık büfeler, tezgâh hizmeti ve paket servis genellikle daha az veya bahşiş kavanozunda küçük sabit tutar çeker.</p>
+<p>Avrupa'nın, Pakistan'ın ve başka birçok yerin çoğunda personel ücretleri bahşişe daha az bağlıdır ve hizmet bedeli fiyatlara işlenmiş veya faturaya eklenmiş olabilir. Orada yüzde 5 ila 10 veya toplamı yukarı yuvarlamak normal teşekkür işaretidir. Japonya'da ve birkaç başka ülkede bahşiş karışıklık bile yaratabilir ve genellikle yapılmaz. Seyahat ederken yerel âdetin hızlı kontrolü tahmin etmekten iyidir.</p>
+<h3>Vergi öncesi, vergi sonrası ve hizmet bedelleri</h3>
+<p>Fişler yüzde için birkaç olası temel sunar: vergiden önceki ara toplam, vergiden sonraki toplam ve bazen hizmet bedeli zaten içeren toplam. Geleneksel Kuzey Amerika standardı vergi öncesi ara toplama bahşiş vermektir; vergi hükümetin payıdır, restoranın değil. Uygulamada birçok kişi hız için son rakama bahşiş verir; tipik faturada fark iki yönde de küçük tutardır.</p>
+<p>Hizmet bedeli gerçek dikkat hak eder. Fatura hizmet için zaten yüzde 10 veya 12,5 ekliyorsa o para personeli karşılamak içindir; ikinci tam bahşiş eklemek aynı şey için iki kez ödemek demektir. Hesaplamadan önce fiş satırlarını okuyun: hizmet dahilse ek olan olağanüstü hizmet için gönüllü ikramiyedir, yükümlülük değil. Dahil değilse bahşişiniz personelin ödülüdür; bilerek seçin.</p>
+<h3>Faturayı adil bölme</h3>
+<p>Kişi başına rakam eşit bölme varsayar; herkes benzer sipariş verdiğinde veya grup kesinlikten çok basitliği yeğlediğinde adildir. Her kişinin bahşiş payını içerir; araç yalnızca faturayı değil genel toplamı böler. Bu, yemeğin bölünüp bahşişin unutulduğu ve bir kişinin karşılamak zorunda kaldığı yaygın yemek sonu karışıklığını önler.</p>
+<p>Siparişler çok farklı olduğunda eşit bölmeler adil olmaktan çıkar — bir kişinin bifteği ve içecekleri diğerinin çorbası ve suyuna karşı. O durumda her kişinin siparişi için hesaplayıcıyı ayrı çalıştırın veya bahşişi bütün faturada hesaplayıp her pay oranında bölün. Her durumda yapabilirseniz fatura gelmeden yöntemde anlaşın; bölme garip liğinin çoğu aritmetikten değil zaman baskısı altında karar vermekten gelir.</p>
+<h3>Kimseyi eksik bırakmadan yuvarlama</h3>
+<p>Sonuçlar iki ondalık basamakla gösterilir; kart ödemeleri için kesindir ama nakit için garip. Her payı sonraki uygun banknot veya madeni paraya yukarı yuvarlamak olağan çözümdür; küçük fazlalık doğal olarak biraz daha büyük bahşiş olur. Aşağı yuvarlamak ise sessizce personelden para alır veya faturayı ödeyen kişiye açığı karşılamak bırakır.</p>
+<p>Yuvarlama payların bazen neden toplanmıyor göründüğünü de açıklar. Üç yolla bölünen 100 toplamı 33,333 vb. olur; 33,33 üç kez gösterildiğinde 99,99 eder. Bir sent bir yere gitmelidir: bir kişi 33,34 öder veya herkes 33,50 ya da 34'e yukarı yuvarlar ve personel biraz kazanır. Araç dürüst yuvarlanmış rakamları gösterir ve son senti yargınıza bırakır.</p>
+<h3>Restoranların ötesinde bahşiş</h3>
+<p>Aynı üç sayı yüzde bahşişin âdet olduğu her yerde çalışır. Yemek teslimat sürücüleri çoğu kez sipariş yüzdesi veya mesafeyi ve havayı yansıtan sabit tutarla ödüllendirilir; yağmurlu gece teslimatı kısa gündüz teslimatından fazlasını hak eder. Taksi ve araç çağırma ücretleri genellikle yukarı yuvarlanır veya restoran faturalarından küçük yüzdeyle bahşişlenir; hesaplayıcı yalnızca düşük yüzde seçerek bunu karşılar.</p>
+<p>Salonlar, spalar, berberler ve benzer kişisel hizmetler bahşiş kültürlerinde çoğu kez restoran tarzı yüzdeleri izler; size hizmet eden kişi teşekkür edilen kişidir. Otel kat hizmetleri, taşıyıcılar ve rehberler genellikle yüzdeden çok gün veya çanta başına sabit tutar alır. Her durumda sorular aynıdır: temel nedir, hangi yüzde âdete uyar ve maliyeti paylaşan var mı?</p>
+<h3>Nakit, kart ve bahşişi kimin aldığı</h3>
+<p>Nasıl ödediğiniz bahşişinizi gerçekten kimin aldığını belirleyebilir. Garsonunuza verilen nakit genellikle o kişiye doğrudan ulaşır; birçok işyeri bahşişleri havuzda toplayıp mutfak ve destek personeliyle paylaşsa da — birçok kişi bunu daha adil sayar; yemek takım işidir. Kart bahşişleri işveren hesaplarından geçer ve personele ulaşmadan havuzlanabilir, gecikebilir veya bazı yerlerde kart ücretleriyle azaltılabilir.</p>
+<p>Bunların hiçbiri hesaplamayı değiştirmez ama seçiminizi değiştirebilir. Belirli kişiyi ödüllendirmek isterseniz teşekkür sözüyle nakit en emin yoldur. Fiş hizmet bedeli gösteriyorsa personele gidip gitmediğini sorun; iyi yönetilen yerlerde gider ve ek bahşişiniz küçük olabilir. Amaç hesapladığınız tutarın amaçladığınız kişilere ulaşmasıdır.</p>
+<h3>Kaçınılacak yaygın hatalar</h3>
+<p>Klasik hata iki kez bahşiş vermektir: fiş okunmadığı için dahil hizmet bedelinin üstüne tam yüzde eklemek. İkincisi yanlış temele bahşiş vermektir — ara toplamı amaçlarken büyük vergi veya ücret sonrası toplamın yüzdesi. Üçüncüsü ondalık kaymasıdır; 500 yerine 5000 girmek. “Bahşiş kabaca faturanın yüzdem mi?” akıl kontrolü bunu hemen yakalar.</p>
+<p>Grup yemekleri kendi hatalarını ekler: zaten ayrı ödeyenleri saymak, kişi başına payın bahşişi içerdiğini unutup yeniden eklemek veya faturayı bölüp bahşişi bölmemek. Büyük gruplar restoranın otomatik bahşiş ekleyip eklemediğini de kontrol etmelidir; Kuzey Amerika'da altı veya daha fazla kişilik partilerde yaygındır. Fişin on saniyelik okunması bunların hemen hepsini önler.</p>
+<h3>Çalışılmış örnek</h3>
+<p>Dört arkadaş 86,40 faturayı paylaşır ve iyi hizmet için yüzde 18 bahşişte anlaşır. Fatura olarak 86,40, yüzde olarak 18 ve kişi olarak 4 girin, sonra Calculate düğmesine basın. Bahşiş 86,40 çarpı 18 bölü 100'dür; 15,552 olur, 15,55 gösterilir. Genel toplam 101,95, her kişinin payı 101,95 bölü 4'tür; 25,49 gösterilir.</p>
+<p>Yuvarlamaya dikkat edin: 25,49'luk dört pay 101,96 yapar, toplamdan bir sent fazla; her pay 25,488'den yukarı yuvarlandı. Kart ödemeleriyle üç kişi 25,49 ve biri 25,48 gönderebilir veya herkes 25,50 gönderir ve ek birkaç sent bahşişe katılır. Örnek aracın hesaplamadan önce neden kişi istediğini de gösterir: bahşiş bir kez, bütün faturada hesaplanır, sonra paylaşılır.</p>
+<h3>Bahşişin kısa tarihi</h3>
+<p>Bahşiş erken modern İngiltere'nin kahvehanelerinde ve hanlarında yayıldı; paralar “çabukluğu sağlamak” için bırakılırdı — tip kelimesinin popüler köken öyküsü, tarihçiler kısaltmaya kuşkuyla baksa da. Âdet Atlas'ı geçti ve Amerika Birleşik Devletleri'nde İç Savaş sonrası düşük ücretli hizmet işiyle karıştı; sonunda yüzde 15 ila 20 modern beklentisini ve birçok eyalette bahşişli personel için ayrı asgari ücreti üretti.</p>
+<p>Başka yerlerde daha güçlü ücret yasaları ve işlenmiş hizmet bedelleri yüzdeleri düşük tuttu; birkaç ülke âdeti hiç benimsemedi. O tarih bugünün yamalı görünümünü açıklar: aynı yemek bir şehirde yüzde 20 beklentisi, diğerinde yukarı yuvarlama, üçüncüsünde kibar ret taşıyabilir. Hesaplayıcı yerel âdeti bilemez ama seçtiğiniz yüzdeyi kesin, adil ve paylaşması kolay yapar.</p>
+<h3>Gizlilik ve bu aracın sınırları</h3>
+<p>Her şey tarayıcınızda hesaplanır. Fatura tutarı, yüzde ve grup büyüklüğü asla yüklenmez veya saklanmaz; sayfayı kapatmak onları atar. Bu göründüğünden önemlidir: faturalar nerede yediğinizi, ne harcadığınızı ve kaç kişinin sizinle olduğunu gösterir; basit yüzde hesabının bunları sunucuya bildirmesi için neden yoktur.</p>
+<p>Sınırlar aynı ölçüde açıktır. Araç eşit böler; eşitsiz siparişler ayrı çalıştırmalar ister. Tek temel tutara tek yüzde uygular; fişinizi okuyamaz, hizmet bedelini algılayamaz veya yerel âdetinizi bilemez. İki ondalık basamak gösterir; nakit yuvarlamayı size bırakır. O sınırlar içinde kesindir: dikkatli kişinin kullanacağı formülün aynısı, anında ve zihinsel aritmetik olmadan yapılır.</p>
+<p>Türkiye'de birçok restoranda hesapta servis ücreti ayrıca yazılmaz; bahşiş gönüllüdür ve genellikle hesabın yüzde onu dolayında bırakılır ya da toplam uygun bir tutara yuvarlanır. Kredi kartıyla öderken bahşişi karta eklemek her işletmede mümkün olmayabilir; bu yüzden küçük nakit taşımak, hizmetten memnun kaldığınızda personeli doğrudan ödüllendirmenin en pratik yoludur. Emin değilseniz garsona kibarca sormak, yanlış varsayımda bulunmaktan her zaman daha iyidir.</p>
+<p>Büyük gruplarda hesabı tek kişinin kartıyla ödeyip sonra kişi başına payı toplamak, kasada uzun bölme tartışmalarını önler. Payları hesaplayıcıyla önceden belirleyin, herkes payını ödeyen kişiye göndersin ve yuvarlama farkını bahşişe bırakın. Birisi yalnızca içecek içtiyse veya erken ayrıldıysa eşit bölme yerine o kişinin siparişini ayrıca hesaplamak hem adil hem de dostluğu koruyan bir çözümdür.</p>
+<p>Bahşişi belirlerken yalnızca yüzdeye değil, hizmetin bütününe bakın: siparişin doğruluğu, bekleme süresi, personelin ilgisi ve sorun çıktığında çözüm hızı. Mutfaktan kaynaklanan gecikmeyi garsona yüklemek adil değildir; buna karşılık olağanüstü ilgi, standart yüzdenin biraz üzerini hak eder. Hesaplayıcı seçtiğiniz yüzdeyi kesin tutara çevirir, ancak yüzdeyi seçmek her zaman sizin takdirinizdir ve yerel âdet en iyi yol göstericidir.</p>
+<p>Teslimat siparişlerinde bahşişi hava koşullarına ve mesafeye göre ayarlayın. Yağmurlu veya çok sıcak günde, uzak adrese gelen kurye, kısa ve sakin bir teslimattan daha fazlasını hak eder. Uygulama üzerinden verilen bahşişin kuryeye ulaşıp ulaşmadığından emin değilseniz kapıda nakit vermek en emin yoldur. Tutarı hesaplayıcıda belirlemek, kapıda aceleyle yanlış para uzatma riskini de ortadan kaldırır.</p>
+<p>Hesabı kapatmadan önce toplamı fişle son kez karşılaştırın: bahşiş, genel toplam ve kişi başına pay birbirini tutmalıdır. Küçük bir uyumsuzluk görürseniz genellikle yuvarlamadandır; büyük uyumsuzluk ise yanlış girilmiş fatura tutarına işaret eder ve düzeltmek bir saniye sürer.</p>
+<p>Bu küçük kontrol, özellikle kalabalık masalarda ve herkesin farklı tutar gönderdiği durumlarda anlaşmazlığı ve gereksiz beklemeyi tamamen önler.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html" data-search="Yaş Hesaplayıcı Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz. age calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html" data-search="BMI Hesaplayıcı Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz. bmi calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html" data-search="Kredi ve Taksit Hesaplayıcı Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz. loan calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

@@ -56,26 +56,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this word counter really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no word limit, no signup, no watermark, and no premium tier. You can count as many drafts as you like, as often as you like."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my text private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. Counting happens locally in your browser and your text is never uploaded to a server. You can safely paste unpublished writing, exam work, or confidential documents."
           }
         },
         {
           "@type": "Question",
-          "name": "How does the tool define a \"word\"?",
+          "name": "How does the counter define a word?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A word is a sequence of letters or numbers separated by whitespace or punctuation. Hyphenated compounds like \"well-known\" count as one word, and contractions like \"don't\" count as one word \u2014 matching how most editors and publishers count."
+            "text": "A word is any unbroken sequence of characters separated by spaces, tabs, or line breaks. Hyphenated compounds, contractions, numbers, and words with punctuation attached each count as one word."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a standalone dash count as a word?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because it is a separated sequence with spaces on both sides, and the counter treats every separated sequence alike. Join the dash to a neighbouring word or remove the surrounding spaces if your style guide counts differently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Characters and No spaces?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Characters counts everything, including spaces and line breaks. No spaces removes all whitespace first, then counts the remaining letters, digits, and punctuation. Most character limits count spaces, so check which rule your platform uses."
           }
         },
         {
@@ -83,15 +99,39 @@
           "name": "How is reading time calculated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Using the standard 200\u2013225 words per minute for average adult readers. Speaking time uses roughly 150 words per minute, the average presentation pace. Dense academic or technical text will naturally take longer."
+            "text": "Words are divided by 200, an average adult reading speed in words per minute, and the result is rounded up to whole minutes. A 1,240-word article therefore shows 7 minutes."
           }
         },
         {
           "@type": "Question",
-          "name": "Does it count words in other languages?",
+          "name": "Does it show speaking time or keyword density?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes \u2014 the counter is Unicode-aware and handles Arabic, Urdu, and other scripts correctly. Note that for languages written without spaces between words (such as Chinese or Japanese), word counts are approximate."
+            "text": "No. The six tiles are words, characters, characters without spaces, sentences, paragraphs, and reading time. For speaking, divide the word count by about 140 words per minute; for keyword frequency, use the Keyword Finder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my sentence count higher than expected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abbreviations such as Dr. and e.g. end with a full stop, and decimals such as 3.14 contain one, so each can register as a sentence ending. In abbreviation-heavy text, treat the sentence count as a close estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my text show only one paragraph?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paragraphs are separated by a blank line. Single line breaks start new lines but not new paragraphs, so press Enter twice between paragraphs, as blogs and Markdown editors expect."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work for Urdu, Arabic, or Hindi text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Any language that separates words with spaces counts correctly, including Urdu, Arabic, Persian, Hindi, and Turkish. Languages written without spaces, such as Chinese or Japanese, should be measured by characters instead."
           }
         },
         {
@@ -99,7 +139,15 @@
           "name": "Is there a maximum text length?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Paste an entire novel if you like \u2014 counting runs locally in your browser and stays fast even with hundreds of thousands of words."
+            "text": "No fixed limit is imposed. You can paste a full chapter or even a book and the tiles will still update, because the counting runs on your own device. Very large pastes may feel slower on old phones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my count differ slightly from another tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tools differ on edge cases: standalone dashes, emoji, joined compounds, and abbreviations. Most differences are one or two words. If an official limit is strict, leave a small safety margin below it."
           }
         }
       ]
@@ -119,29 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg> Word Counter</h1><p>Count words, characters, sentences and reading time in real time. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="word-counter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Type directly into the editor or <strong>paste your text</strong> — counting starts instantly as you type.</li><li>Watch the live dashboard: <strong>words, characters, characters without spaces, sentences, and paragraphs</strong>.</li><li>Check the <strong>reading time</strong> and <strong>speaking time</strong> estimates for your text.</li><li>Open the <strong>keyword density</strong> panel to see your most frequently used words.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>How does the tool define a "word"?</summary><p>A word is a sequence of letters or numbers separated by whitespace or punctuation. Hyphenated compounds like "well-known" count as one word, and contractions like "don't" count as one word — matching how most editors and publishers count.</p></details><details><summary>How is reading time calculated?</summary><p>Using the standard 200–225 words per minute for average adult readers. Speaking time uses roughly 150 words per minute, the average presentation pace. Dense academic or technical text will naturally take longer.</p></details><details><summary>Does it count words in other languages?</summary><p>Yes — the counter is Unicode-aware and handles Arabic, Urdu, and other scripts correctly. Note that for languages written without spaces between words (such as Chinese or Japanese), word counts are approximate.</p></details><details><summary>Is there a maximum text length?</summary><p>No. Paste an entire novel if you like — counting runs locally in your browser and stays fast even with hundreds of thousands of words.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Word Counting</h2><p>Word counts quietly govern much of professional writing: the college essay capped at 650 words, the product description that must fit a marketplace limit, the blog post aiming for SEO-friendly depth. This counter tracks words, characters, sentences, paragraphs, reading time, and keyword density live as you type — no signup, no uploads, no waiting.</p>
-<h3>Limits you will run into</h3>
-<ul>
-<li><strong>Social media:</strong> X/Twitter posts (280 characters), Instagram captions (2,200 characters), LinkedIn posts (3,000 characters).</li>
-<li><strong>Academia:</strong> abstracts (150–300 words), essays with tolerance bands, dissertations with strict maxima.</li>
-<li><strong>Publishing:</strong> flash fiction (under 1,000 words), short stories (1,000–7,500), novels (70,000+), and the famous 50,000-word novel-writing sprint.</li>
-<li><strong>SEO:</strong> thin pages under about 300 words rarely rank; comprehensive guides typically run 1,500+ words.</li>
-</ul>
-<h3>Beyond the count: writing better</h3>
-<p>The <strong>sentence count</strong> reveals rhythm — an essay of twenty 40-word sentences reads like a legal contract. Aim for variety: mix short punchy sentences with longer flowing ones. <strong>Reading time</strong> tells you the true cost of your piece to a busy reader; if your "quick update" takes 12 minutes to read, it is not quick. <strong>Keyword density</strong> exposes crutch words — if "very" or "really" tops your list, your draft needs a pruning pass.</p>
-<p>A practical editing loop: draft freely, check the count against your target, use keyword density to spot repetition, then cut 10%. Good writing is rewriting — and precise counts make the rewriting measurable. Pair this with the <a href="./character-counter.html">Character Counter</a> for platform-specific limits and the <a href="./whitespace-remover.html">Whitespace Remover</a> to clean pasted drafts first.</p>
-<h3>Word count targets by format</h3>
-<ul>
-<li><strong>Meta descriptions:</strong> 150–160 characters (not words) — check with the character counter.</li>
-<li><strong>News articles:</strong> 300–800 words for standard reporting; 1,500+ for features.</li>
-<li><strong>Academic papers:</strong> conference papers often cap at 8,000 words including references.</li>
-<li><strong>Speeches:</strong> a 5-minute talk is roughly 750 words at a comfortable 150 wpm pace.</li>
-<li><strong>Video scripts:</strong> YouTube narration runs about 150 words per minute — a 10-minute video needs roughly 1,500 words.</li>
-</ul>
-<h3>Understanding keyword density</h3>
-<p>Keyword density — how often a word appears relative to total words — is a useful diagnostic, not a target to game. A natural 1–2% density for your main topic term is normal; anything above 3–4% starts to read as stuffed, both to humans and search engines. More valuable is spotting <em>unintentional</em> repetition: if "however" appears 40 times in a 2,000-word essay, your transitions need variety. Use the density panel as an editing mirror, rewrite the worst offenders, and watch your prose tighten up.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Click or tap the large text box at the top of the tool.</li><li>Type your text directly, or <strong>paste</strong> it from a document, web page, or notes app.</li><li>Watch the six tiles update <strong>instantly</strong> — there is no count button to press.</li><li>Read the <strong>Words</strong> tile first if you are working to an essay, article, or story limit.</li><li>Check <strong>Characters</strong> and <strong>No spaces</strong> when a platform limits characters instead of words.</li><li>Use <strong>Sentences</strong> and <strong>Paragraphs</strong> to judge rhythm: divide words by sentences for average sentence length.</li><li>Check <strong>Reading time</strong> to see how long an average reader needs, at 200 words per minute, rounded up.</li><li>Edit in the box and watch every figure change live until you reach your target.</li><li>Select all and copy your finished text back to your document; nothing is uploaded or stored.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this word counter really free?</summary><p>Yes. It is completely free with no word limit, no signup, no watermark, and no premium tier. You can count as many drafts as you like, as often as you like.</p></details><details><summary>Is my text private?</summary><p>Yes. Counting happens locally in your browser and your text is never uploaded to a server. You can safely paste unpublished writing, exam work, or confidential documents.</p></details><details><summary>How does the counter define a word?</summary><p>A word is any unbroken sequence of characters separated by spaces, tabs, or line breaks. Hyphenated compounds, contractions, numbers, and words with punctuation attached each count as one word.</p></details><details><summary>Why does a standalone dash count as a word?</summary><p>Because it is a separated sequence with spaces on both sides, and the counter treats every separated sequence alike. Join the dash to a neighbouring word or remove the surrounding spaces if your style guide counts differently.</p></details><details><summary>What is the difference between Characters and No spaces?</summary><p>Characters counts everything, including spaces and line breaks. No spaces removes all whitespace first, then counts the remaining letters, digits, and punctuation. Most character limits count spaces, so check which rule your platform uses.</p></details><details><summary>How is reading time calculated?</summary><p>Words are divided by 200, an average adult reading speed in words per minute, and the result is rounded up to whole minutes. A 1,240-word article therefore shows 7 minutes.</p></details><details><summary>Does it show speaking time or keyword density?</summary><p>No. The six tiles are words, characters, characters without spaces, sentences, paragraphs, and reading time. For speaking, divide the word count by about 140 words per minute; for keyword frequency, use the Keyword Finder.</p></details><details><summary>Why is my sentence count higher than expected?</summary><p>Abbreviations such as Dr. and e.g. end with a full stop, and decimals such as 3.14 contain one, so each can register as a sentence ending. In abbreviation-heavy text, treat the sentence count as a close estimate.</p></details><details><summary>Why does my text show only one paragraph?</summary><p>Paragraphs are separated by a blank line. Single line breaks start new lines but not new paragraphs, so press Enter twice between paragraphs, as blogs and Markdown editors expect.</p></details><details><summary>Does it work for Urdu, Arabic, or Hindi text?</summary><p>Yes. Any language that separates words with spaces counts correctly, including Urdu, Arabic, Persian, Hindi, and Turkish. Languages written without spaces, such as Chinese or Japanese, should be measured by characters instead.</p></details><details><summary>Is there a maximum text length?</summary><p>No fixed limit is imposed. You can paste a full chapter or even a book and the tiles will still update, because the counting runs on your own device. Very large pastes may feel slower on old phones.</p></details><details><summary>Why does my count differ slightly from another tool?</summary><p>Tools differ on edge cases: standalone dashes, emoji, joined compounds, and abbreviations. Most differences are one or two words. If an official limit is strict, leave a small safety margin below it.</p></details></div>
+<div class="tool-guide"><h2>Word Counter — Complete Guide</h2><p>A word counter looks simple, yet the number it shows decides whether an essay is accepted, a product description fits, a speech runs to time, or an article is deep enough to rank. This free counter updates six figures live as you type — words, characters, characters without spaces, sentences, paragraphs, and reading time — so you can watch a draft grow or shrink toward its target without pressing any button. Everything runs locally in your browser, which means unpublished manuscripts, exam answers, and client documents never leave your device.</p>
+<h3>What is a word counter?</h3>
+<p>A word counter is a small measuring instrument for text. Just as a kitchen scale tells you how much flour you have, a word counter tells you how much writing you have, and it does so instantly and repeatedly while you edit. Writers, students, teachers, marketers, and translators all work to length limits set by somebody else: a university caps an essay at 2,000 words, a marketplace caps a title at a fixed number of characters, and an editor commissions an article of about 800 words. Guessing those lengths by eye is unreliable, because a page of short paragraphs and a page of dense prose look similar yet differ by hundreds of words.</p>
+<p>This tool goes beyond a single number. The six tiles under the text box show words, characters, characters with spaces removed, sentences, paragraphs, and an estimated reading time, and every tile refreshes on each keystroke or paste. That combination turns counting into editing feedback: you can see not only whether you hit a limit, but also whether your sentences are long, your paragraphs are heavy, and your reader will need two minutes or twenty.</p>
+<h3>How this counter defines a word</h3>
+<p>Here, a word is any unbroken run of characters separated by whitespace. The counter trims the text, then counts each sequence that contains no space, tab, or line break. That simple rule has predictable consequences. A hyphenated compound such as "well-known" counts as one word because there is no space inside it. A contraction such as "don't" is one word. A number such as "2026" or "3.14" is one word, and a word with punctuation attached, such as "finished." or "(hello)", still counts once, because the punctuation travels with the letters.</p>
+<p>The same rule explains the surprises. A standalone dash surrounded by spaces — like this — counts as a "word", because it is a separated sequence. An emoji separated by spaces also counts as one. Two words joined accidentally without a space, such as "wordcounter", count as one, which is why a quick scan for missing spaces matters before you submit. Most editors, universities, and word processors use a very similar whitespace-based rule, so the figure here will normally match the figure your reader sees, usually exactly and almost always within a word or two.</p>
+<h3>Characters, with and without spaces</h3>
+<p>The Characters tile counts every character in the box, including letters, digits, punctuation, spaces, tabs, and line breaks. The No spaces tile removes all whitespace first and then counts what remains. The gap between the two numbers tells you how much of your text is spacing, which is surprisingly useful: a large gap in a short text often means double spaces after full stops, blank lines copied from a PDF, or padding added to look longer than the content really is.</p>
+<p>Character counts matter wherever space is sold or rationed. Social posts, search-engine titles and descriptions, SMS messages, ad headlines, and form fields all limit characters rather than words, and most of them count spaces too. One technical note: the count follows the browser's string length, so most letters count as one, while many emoji and some rare symbols count as two. If a platform gives a slightly different total for emoji-heavy text, that encoding difference is usually the reason. For plain prose in any language, the figures agree.</p>
+<h3>How sentences are counted</h3>
+<p>A sentence is counted each time a run of text ends with a full stop, a question mark, or an exclamation mark. Repeated endings such as "..." or "?!" are treated as one ending, so an ellipsis does not inflate the total. Text that never reaches a closing punctuation mark is not counted as a sentence, which means a heading, a fragment, or a final line without a full stop adds words but no sentence. That behaviour is deliberate: it reflects completed statements rather than lines on the page.</p>
+<p>Knowing the sentence count lets you compute your average sentence length by dividing words by sentences. Around 15 to 20 words per sentence feels comfortable for general readers; a steady diet of 35-word sentences reads like a contract, while nothing but five-word fragments feels breathless. Watch for two counting traps. Abbreviations such as "Dr." or "e.g." end with a full stop, so they add a false sentence, and decimals such as "3.14" contain a full stop that can do the same. In abbreviation-heavy academic writing, treat the sentence figure as a close estimate rather than gospel.</p>
+<h3>How paragraphs are counted</h3>
+<p>Paragraphs are separated by a blank line. A single press of Enter starts a new line but not a new paragraph in this counter; you need an empty line between blocks, which is the convention used by blogs, Markdown, and most online editors. Empty blocks are ignored, so several blank lines in a row do not create phantom paragraphs, and leading or trailing blank lines change nothing. A document with no blank lines at all counts as one paragraph however long it is.</p>
+<p>The paragraph figure is a readability signal. Dividing words by paragraphs gives your average paragraph length: online readers cope well with roughly 40 to 80 words per paragraph, while print essays often run 100 to 200. If a 900-word article shows only three paragraphs, most visitors will see a wall of text and leave before finishing. Breaking the same words into ten paragraphs changes nothing about the word count, yet it transforms how inviting the page feels. When pasted text shows far more paragraphs than you wrote, stray blank lines from the source are the usual culprit, and the <a href="./whitespace-remover.html">Whitespace Remover</a> can tidy them first.</p>
+<h3>Reading time, explained honestly</h3>
+<p>Reading time is estimated at 200 words per minute, a widely used average for adult silent reading of ordinary prose, and the result is rounded up to whole minutes. A text of 1 to 200 words shows 1 minute, 201 to 400 words shows 2 minutes, and a 1,500-word article shows 8 minutes, because 7.5 rounds up. An empty box shows 0 minutes. Rounding up is a kindness to readers: it is better to promise eight minutes and finish in seven than the reverse.</p>
+<p>Treat the figure as a planning estimate, not a stopwatch. Technical, legal, or academic text is read more slowly, perhaps 120 to 150 words per minute, while light fiction is often skimmed faster. Speaking is slower still: most presenters deliver about 130 to 150 words per minute, so a five-minute talk needs roughly 650 to 750 words, and a ten-minute video script needs about 1,300 to 1,500. This counter does not show a separate speaking time, so divide the word count by 140 for a realistic rehearsal target, then time yourself aloud once.</p>
+<h3>Word-count targets for common formats</h3>
+<p>Knowing typical lengths helps you plan before you write. A standard blog post runs 800 to 1,500 words, and a thorough guide often reaches 2,000 or more. News reports commonly sit between 300 and 800 words. A college application essay is frequently capped near 650 words, while school essays might ask for 500, 1,000, or 2,000 with a tolerance of about ten percent either way. Abstracts usually allow 150 to 300 words, which is why every sentence in an abstract must earn its place.</p>
+<p>Fiction has its own landmarks: flash fiction stays under 1,000 words, a short story runs roughly 1,000 to 7,500, a novella about 20,000 to 40,000, and most novels land between 70,000 and 120,000. A one-page cover letter is about 300 to 400 words. Social captions are measured in characters instead, which is why the character tiles sit beside the word tile. Whatever the format, check the limit that actually applies to you, because "about 1,000 words" from an editor and "maximum 1,000 words" from an exam board are very different instructions.</p>
+<h3>Using the counter while you edit</h3>
+<p>The most productive way to use this tool is as a live dashboard while editing, not as a judge at the end. Paste the draft, note the starting count, and set a target: cut ten percent, or grow a thin section by 200 words. Because the tiles update on every keystroke, you can delete a bloated paragraph and immediately see the effect, or add an example and watch the reading time move. Small, visible progress keeps editing sessions moving when motivation dips.</p>
+<p>A reliable editing loop has four passes. First, structure: check paragraph count and average paragraph length, and break up walls of text. Second, rhythm: divide words by sentences and shorten any sentence that runs past about 30 words unless the length is deliberate. Third, length: trim or expand toward the target, cutting filler phrases such as "in order to" and "due to the fact that". Fourth, polish: re-read once for meaning, because no counter can tell you whether the remaining words are the right ones. Pair this page with the <a href="./character-counter.html">Character Counter</a> when a platform limits characters and lines instead.</p>
+<h3>Worked example</h3>
+<p>Take the two sentences "The quick brown fox jumps. It is fast!" The counter reports 8 words, because each space-separated sequence counts once, including "jumps." and "fast!" with their punctuation attached. Characters total 38, counting every letter, space, and punctuation mark. Removing the seven spaces leaves 31 characters with no spaces. Sentences total 2, one ending with a full stop and one with an exclamation mark, so the average sentence length is a brisk 4 words.</p>
+<p>Paragraphs total 1, because there is no blank line, and reading time shows 1 minute, since 8 words at 200 words per minute rounds up from a fraction of a minute. Now imagine pasting a 1,240-word draft of 62 sentences and 14 paragraphs. The average sentence is exactly 20 words, the average paragraph is about 89 words, and reading time shows 7 minutes, because 1,240 divided by 200 is 6.2, rounded up. Those three derived figures tell an editor more about the draft's feel than the headline count alone.</p>
+<h3>Counting in Urdu, Arabic, and other scripts</h3>
+<p>Because words are separated by whitespace, the counter works naturally for Urdu, Arabic, Persian, Hindi, Turkish, and other languages that put spaces between words. Paste an Urdu paragraph and each space-separated word counts once, exactly as in English, and characters and paragraphs behave the same way. Right-to-left direction does not affect counting at all; the numbers are computed from the text itself, not from how it is displayed on screen.</p>
+<p>Two cautions apply across scripts. First, some writing joins words with a zero-width non-joiner instead of a visible space, especially in Persian and Urdu compounds; joined forms count as one word here, which may differ from a publisher's convention. Second, languages written without spaces between words, such as Chinese, Japanese, and Thai, cannot be word-counted by whitespace, so a whole sentence may count as one "word" — for those languages, use the character count instead. Emoji, hashtags, and mentions separated by spaces each count as one word, which is worth remembering for social captions.</p>
+<h3>Common mistakes and how to avoid them</h3>
+<p>The most common mistake is counting the wrong text: a title, headings, references, captions, or a bibliography may or may not belong in an official limit, so check the rules, then paste exactly what counts — no more, no less. The second mistake is trusting a count taken before the final edit; adding "just one sentence" at the end has pushed many essays over a strict maximum. Recheck after the last change, every time, because the live tiles make it effortless.</p>
+<p>Other traps are subtler. Text copied from a PDF may contain broken lines and missing spaces where columns were joined, merging two words into one and quietly lowering the count. Double spaces do not change the word count, but they do inflate characters. A draft padded with blank lines looks longer without containing more words, and the paragraph tile exposes that at a glance. Finally, do not confuse reading time with speaking time, and do not treat an average sentence length as a quality score: clarity, accuracy, and structure still matter more than any number on this page.</p>
+<h3>Privacy, limits, and a short history</h3>
+<p>Your text never leaves your device. The counting code runs entirely in your browser, there is no upload, no account, and no server copy of your draft, so you can safely measure an unpublished novel chapter, a confidential report, or an exam answer. There is also no practical length limit: paste a whole book if you wish, and the tiles will still update, because counting separated sequences is one of the cheapest jobs a computer can do. If an enormous paste makes typing feel sluggish on an old phone, count it in chapters instead.</p>
+<p>Writers measured length long before computers. Medieval scribes were sometimes paid by the line, printers cast off manuscripts to estimate pages, and twentieth-century journalists filed to a word count dictated by column inches. The typewriter era made "about 250 words a page" a newsroom rule of thumb, and word processors later made exact counts free. What has not changed is the reason for counting: respecting a reader's time and an editor's space. A live counter simply removes the arithmetic so you can spend your attention on the words themselves.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a><a class="tool-card" href="./remove-duplicates.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-remove-duplicates"/></svg></div><h3>Remove Duplicate Lines</h3><p>Delete duplicate lines, sort and clean up lists instantly.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

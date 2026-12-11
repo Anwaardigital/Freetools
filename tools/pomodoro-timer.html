@@ -45,14 +45,111 @@
       "operatingSystem": "Any",
       "isAccessibleForFree": true,
       "browserRequirements": "Requires JavaScript",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is it really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks." } },
-        { "@type": "Question", "name": "Is my data private?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. The timer runs locally in your browser. Nothing is uploaded to any server." } },
-        { "@type": "Question", "name": "What is the Pomodoro technique?", "acceptedAnswer": { "@type": "Answer", "text": "Work in focused 25-minute sessions, take a 5-minute break, and after four sessions take a longer 15-minute break. It keeps focus high and fatigue low." } }
+        {
+          "@type": "Question",
+          "name": "Is this Pomodoro timer free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The timer, the custom timings, the session counter and the end-of-session beep are all free, with no sign-up, no account and no limit on how many sessions you run."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Pomodoro technique?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a time-management method built on short, protected bursts of work. You focus on one task for 25 minutes, rest for 5 minutes, and after four focus sessions you take a longer break of 15 minutes. The fixed rhythm makes starting easier and stops work from expanding into endless, tiring stretches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why 25 minutes of focus and 5 minutes of break?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Twenty-five minutes is long enough to make real progress on most tasks but short enough that you can promise yourself full attention for the whole block. The 5-minute break is long enough to rest your eyes and move, but short enough that you do not lose the thread of the work. These are the classic values, and they are the defaults in the three boxes above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the focus and break lengths?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Type your own whole numbers of minutes into the Focus, Short Break and Long Break boxes — for example 50 / 10 / 30 for deep work, or 15 / 3 / 10 for a difficult task you keep avoiding. A changed value applies when the next phase starts or after Reset; it does not alter a countdown already on screen. Empty or invalid values fall back to 25, 5 and 15."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the timer start the break automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and that is deliberate. When a focus session ends, the timer beeps, adds one to your completed-session count and loads the break, but it waits for you to press Start. The same happens when a break ends. This gives you a moment to finish a sentence, save your work or stand up before the next countdown begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the long break work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The timer counts completed focus sessions. After the first, second and third sessions it loads your short break; after the fourth it loads the long break, and the same pattern repeats after the eighth, twelfth and so on. The counter under the buttons always shows how many focus sessions you have completed since the last reset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I pause in the middle of a session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pressing Pause freezes the countdown and changes the Start button to Resume, while the status line tells you whether you paused during focus, a short break or a long break. Pressing Resume continues from the exact second where you stopped. Pausing often is a sign the session length or the task size needs adjusting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I hear a sound when a session ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The timer plays a short beep through your device speakers when any phase reaches zero, so you do not have to watch the clock. Browsers only allow sound after you have interacted with the page, which pressing Start already does. If you hear nothing, check that the tab and the device are not muted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I see the time while working in another tab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The countdown is written into the browser tab title every second, so the remaining time is visible on the tab itself while you read, write or code elsewhere. Keep the timer tab open, though: closing it stops the timer, and a tab left in the background for a long time may be slowed down by the browser, which can make the countdown lag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private? Does the timer track me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The timer runs entirely in your browser. Your timings, session count and pauses are never uploaded, stored on a server or shared. Nothing is even saved on your own device, so reloading the page returns everything to the defaults — 25:00 on the clock and zero completed sessions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a task takes less or more than one session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you finish early, use the remaining minutes for a small related job — reviewing, tidying notes, planning the next step — rather than starting something big. If a task needs several sessions, that is normal: estimate it in pomodoros (for example, “this report is four pomodoros”) and let the counter show your progress through the estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Pomodoro technique work for studying and housework too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Students use it for revision, reading and problem sets because the break structure fights the urge to check a phone every few minutes. It also works for cleaning, paperwork, email and exercise routines — any job that benefits from a clear start, a clear stop and regular rest. Shorter sessions, such as 15 minutes, suit tasks you dread; longer ones suit work you already enjoy."
+          }
+        }
       ]
     }
   ]
@@ -143,9 +240,47 @@ document.getElementById('po-reset').addEventListener('click',function(){
 show();
 })();
 </script>
-<div class="howto"><h2>How to use</h2><ol><li>Keep the classic <strong>25 / 5 / 15</strong> timings, or set your own.</li><li>Press <strong>Start</strong> and work on one task until the timer rings.</li><li>Take the <strong>break</strong> when it starts — after four focus sessions you get a long break.</li><li>Press <strong>Reset</strong> any time to start over.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. The timer runs locally in your browser. Nothing is uploaded to any server.</p></details><details><summary>What is the Pomodoro technique?</summary><p>Work in focused 25-minute sessions, take a 5-minute break, and after four sessions take a longer 15-minute break. It keeps focus high and fatigue low.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to the Pomodoro Technique</h2><p>The Pomodoro technique, created by Francesco Cirillo in the 1980s, fights the two enemies of deep work: distraction and fatigue. A <strong>25-minute focus session</strong> is short enough to sustain full attention, and the <strong>5-minute break</strong> that follows lets your brain consolidate. After four sessions, a <strong>15-minute long break</strong> recharges you properly.</p><p>Three rules make it work: one task per session (no multitasking), no pausing the timer for "just one quick message" (write it down, handle it in the break), and always take the break — skipping breaks is how a productive morning becomes an exhausted afternoon. This timer runs entirely in your browser, shows the countdown in the tab title so you can watch it from another tab, and plays a gentle beep when a session ends.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Decide the one task for this session and write it down. The timer works best when a single, clear job owns the whole focus block.</li><li>Check the three numbers at the top: <strong>Focus</strong>, <strong>Short Break</strong> and <strong>Long Break</strong>, all in minutes. The classic settings are 25, 5 and 15.</li><li>If you change the timings, do it before you press Start. A new value only takes effect when the next phase begins or after you press Reset — it does not stretch a countdown that is already running.</li><li>Press <strong>Start</strong>. The big clock counts down second by second, the status line tells you which phase you are in, and the browser tab title shows the remaining time so you can glance at it from another tab.</li><li>Work on the one task until the clock reaches zero. If a distraction appears, note it on paper and return to the task instead of switching to it.</li><li>When the focus session ends you will hear a short beep, the completed-session counter goes up by one, and the timer loads your break. Press <strong>Start</strong> again when you are ready to begin the break.</li><li>Use the short break properly: stand up, look away from the screen, get water. After every fourth completed focus session the timer loads the long break instead of the short one.</li><li>If life interrupts you, press <strong>Pause</strong>; the Start button becomes <strong>Resume</strong> and the status line reminds you which phase is paused. Press Resume to continue exactly where you left off.</li><li>Press <strong>Reset</strong> to abandon the cycle and start again from a fresh focus session with the counter back at zero. Nothing is saved, so closing or reloading the page also starts over.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this Pomodoro timer free?</summary><p>Yes. The timer, the custom timings, the session counter and the end-of-session beep are all free, with no sign-up, no account and no limit on how many sessions you run.</p></details><details><summary>What is the Pomodoro technique?</summary><p>It is a time-management method built on short, protected bursts of work. You focus on one task for 25 minutes, rest for 5 minutes, and after four focus sessions you take a longer break of 15 minutes. The fixed rhythm makes starting easier and stops work from expanding into endless, tiring stretches.</p></details><details><summary>Why 25 minutes of focus and 5 minutes of break?</summary><p>Twenty-five minutes is long enough to make real progress on most tasks but short enough that you can promise yourself full attention for the whole block. The 5-minute break is long enough to rest your eyes and move, but short enough that you do not lose the thread of the work. These are the classic values, and they are the defaults in the three boxes above.</p></details><details><summary>Can I change the focus and break lengths?</summary><p>Yes. Type your own whole numbers of minutes into the Focus, Short Break and Long Break boxes — for example 50 / 10 / 30 for deep work, or 15 / 3 / 10 for a difficult task you keep avoiding. A changed value applies when the next phase starts or after Reset; it does not alter a countdown already on screen. Empty or invalid values fall back to 25, 5 and 15.</p></details><details><summary>Does the timer start the break automatically?</summary><p>No, and that is deliberate. When a focus session ends, the timer beeps, adds one to your completed-session count and loads the break, but it waits for you to press Start. The same happens when a break ends. This gives you a moment to finish a sentence, save your work or stand up before the next countdown begins.</p></details><details><summary>How does the long break work?</summary><p>The timer counts completed focus sessions. After the first, second and third sessions it loads your short break; after the fourth it loads the long break, and the same pattern repeats after the eighth, twelfth and so on. The counter under the buttons always shows how many focus sessions you have completed since the last reset.</p></details><details><summary>What happens if I pause in the middle of a session?</summary><p>Pressing Pause freezes the countdown and changes the Start button to Resume, while the status line tells you whether you paused during focus, a short break or a long break. Pressing Resume continues from the exact second where you stopped. Pausing often is a sign the session length or the task size needs adjusting.</p></details><details><summary>Will I hear a sound when a session ends?</summary><p>Yes. The timer plays a short beep through your device speakers when any phase reaches zero, so you do not have to watch the clock. Browsers only allow sound after you have interacted with the page, which pressing Start already does. If you hear nothing, check that the tab and the device are not muted.</p></details><details><summary>Can I see the time while working in another tab?</summary><p>Yes. The countdown is written into the browser tab title every second, so the remaining time is visible on the tab itself while you read, write or code elsewhere. Keep the timer tab open, though: closing it stops the timer, and a tab left in the background for a long time may be slowed down by the browser, which can make the countdown lag.</p></details><details><summary>Is my data private? Does the timer track me?</summary><p>The timer runs entirely in your browser. Your timings, session count and pauses are never uploaded, stored on a server or shared. Nothing is even saved on your own device, so reloading the page returns everything to the defaults — 25:00 on the clock and zero completed sessions.</p></details><details><summary>What if a task takes less or more than one session?</summary><p>If you finish early, use the remaining minutes for a small related job — reviewing, tidying notes, planning the next step — rather than starting something big. If a task needs several sessions, that is normal: estimate it in pomodoros (for example, “this report is four pomodoros”) and let the counter show your progress through the estimate.</p></details><details><summary>Does the Pomodoro technique work for studying and housework too?</summary><p>Yes. Students use it for revision, reading and problem sets because the break structure fights the urge to check a phone every few minutes. It also works for cleaning, paperwork, email and exercise routines — any job that benefits from a clear start, a clear stop and regular rest. Shorter sessions, such as 15 minutes, suit tasks you dread; longer ones suit work you already enjoy.</p></details></div>
+<div class="tool-guide">
+<h2>Pomodoro Timer — Complete Guide</h2>
+<h3>What is a Pomodoro timer?</h3>
+<p>A Pomodoro timer is a simple countdown clock with a specific job: it divides your work into focused sessions and enforced breaks. Instead of sitting down to “work until it is done” — a promise that invites delay, distraction and exhaustion — you commit to one short block, work on one task until the beep, and then rest on purpose. The timer on this page follows the classic pattern: 25 minutes of focus, a 5-minute short break, and a 15-minute long break after every four completed focus sessions.</p>
+<p>The name comes from the Italian word for tomato, <em>pomodoro</em>, because the technique's creator used a tomato-shaped kitchen timer. The charm of the method is that it needs no special equipment: three numbers, a start button and a beep are enough. Everything else — the discipline, the planning, the honest breaks — is supplied by you, and this guide explains how to supply it well.</p>
+<h3>How this timer works, step by step</h3>
+<p>Three boxes at the top hold your timings in minutes: Focus, Short Break and Long Break, preset to 25, 5 and 15. Below them sits the large countdown clock, a status line that names the current phase, and three buttons — Start, Pause and Reset. A counter at the bottom records how many focus sessions you have completed. When you press Start, the clock ticks down once per second and the same remaining time appears in the browser tab title.</p>
+<p>When the countdown reaches zero, three things happen: a short beep sounds, the next phase is loaded onto the clock, and the timer waits. It does not start the break by itself; you press Start when you are ready. If the phase that just ended was a focus session, the completed-session counter increases first, and if that makes the count a multiple of four, the long break is loaded instead of the short one. This manual restart is a feature, not a flaw: it gives every phase a deliberate beginning.</p>
+<h3>The classic 25 / 5 / 15 rhythm, explained</h3>
+<p>The numbers are not magic, but they are well chosen. Twenty-five minutes is roughly the span over which most people can hold full attention on a demanding task before the mind starts bargaining for a distraction. It is also long enough to get past the awkward first minutes of a hard task and into real flow. Five minutes of break lets your eyes refocus at a distance, your shoulders drop and your working memory settle, without cooling the mental engine so much that restarting feels painful.</p>
+<p>Four sessions make a set: 100 minutes of focus spread across about two hours including breaks. The 15-minute long break that follows is where genuine recovery happens — a walk, a snack, fresh air. Many people plan their day in these sets: one set before lunch, one after, and so on. If you try the classic rhythm for a week before changing anything, you will learn your own attention span from experience rather than guessing.</p>
+<h3>Choosing your own session lengths</h3>
+<p>The boxes accept your own whole numbers of minutes, and different work genuinely suits different lengths. Writers, programmers and designers in deep flow often prefer 50 minutes of focus with a 10-minute break, because their tasks have a high restart cost. Students revising dense material, or anyone facing a task they keep avoiding, often do better with 15 minutes of focus and a 3-minute break: the smaller promise is easier to keep, and starting is usually the hardest part.</p>
+<p>Two practical warnings. First, a changed value applies only when the next phase begins or after you press Reset, so set your numbers before starting a cycle. Second, if a box is empty or holds something invalid, the timer quietly falls back to the defaults of 25, 5 and 15 rather than breaking. Whatever lengths you choose, keep the break proportional — a 50-minute session followed by a 2-minute break is not rest, it is a pause in name only.</p>
+<h3>One task per session: the rule that makes it work</h3>
+<p>The timer's real power is not the countdown; it is the contract you make when you press Start: <strong>one task, nothing else, until the beep</strong>. Multitasking feels productive but mostly produces switching costs — every glance at a message forces your brain to reload the context of the real task. A named, single task turns the session into a container that distractions cannot easily enter, because you have already decided what belongs inside it.</p>
+<p>Make the task concrete and sized to the session. “Study biology” is vague; “answer the ten questions on cell division” fits a pomodoro. “Work on the report” is vague; “draft the introduction” fits. If a task is bigger than one session, split it before you start, and if it is smaller, batch several small jobs of the same kind into one session. Writing the task down — on paper, where you can see it — makes the contract visible every time your eyes wander.</p>
+<h3>Handling distractions without breaking the session</h3>
+<p>Distractions come in two kinds. Internal ones — a sudden memory, an idea, an urge to check something — are best handled with a capture pad: write the thought down in a few words and return to the task. The note promises your brain the thought will not be lost, which is usually all the urge wanted. External ones — a colleague, a family member, a notification — are handled by environment: silence the phone, close the inbox tab, and let people know you will be free at the break.</p>
+<p>The status line and tab-title countdown help here: a glance tells you “only nine minutes left”, which makes waiting feel cheap. If a genuine emergency interrupts, press Pause and deal with it; the timer will wait, and the status line will remind you which phase you left. But treat pausing as the exception. A session paused five times is not a focus session, and the honest response is a shorter session length or a better-protected environment, not more willpower.</p>
+<h3>Breaks are part of the work, not a reward</h3>
+<p>Beginners often skip breaks to “stay productive”, then wonder why the third session feels like wading through mud. The break is where the previous session consolidates: your brain files what you just did, your eyes recover from near focus, and small physical tension drains away. Skipping it borrows energy from the next session at a bad interest rate. When the beep sounds, stop — even mid-sentence, after noting where you left off — and press Start on the break.</p>
+<p>What you do in the break matters. Standing, walking, stretching, water and looking at something far away restore you. Scrolling a feed does not: it loads your mind with new inputs and makes the next session start feel like an interruption. Keep the short break screen-free if you can, and use the long break for something properly refreshing — outside air beats another tab every time. You will feel the difference by the fourth session of the day.</p>
+<h3>Planning a day in pomodoros</h3>
+<p>Once the rhythm is familiar, it becomes a planning unit. Instead of a to-do list of vague items, you estimate each job in sessions: email is one pomodoro, the invoice run is two, the chapter draft is four. A realistic day for most people holds eight to twelve focus sessions — far fewer than the hours available suggest, because meetings, meals and life take their share. Planning in pomodoros exposes overcommitment in the morning, when you can still renegotiate, instead of at midnight.</p>
+<p>A practical pattern: list the day's tasks, write an estimate beside each, then work through them in order, letting the counter under the timer track completed sessions. When a task finishes early, move on; when it overruns its estimate, note by how much. Within a couple of weeks your estimates sharpen, and the humble session counter becomes honest data about where your time actually goes. Reset the counter each morning so the number always means “today”.</p>
+<h3>Pomodoro for studying and exam revision</h3>
+<p>Studying is where the technique earns its keep, because revision has no natural stopping point and the phone is always nearby. A 25-minute session with a specific target — one topic, one past-paper question, twenty flashcards — turns “revise all evening” into a series of winnable rounds. The breaks protect memory as well as mood: spaced, rested repetition beats a single exhausted marathon for retaining facts.</p>
+<p>Match the session to the material. Reading new content may suit the classic 25 minutes; drilling problems or memorising vocabulary often suits shorter, sharper sessions of 15 minutes with 3-minute breaks. Use the long break to move and eat something, not to cram “just a bit more”. And when a session ends mid-topic, jot the next step on your capture pad — restarting is far easier when past-you left a signpost.</p>
+<h3>Common mistakes and how to fix them</h3>
+<ul><li><strong>Skipping breaks:</strong> the fastest way to burn out by mid-afternoon. The break is scheduled recovery, not a prize for finishing.</li><li><strong>Vague tasks:</strong> “work on project” invites drift. Name a finishable piece of work before pressing Start.</li><li><strong>Pausing for every message:</strong> each pause breaks the contract. Capture the thought, answer at the break.</li><li><strong>Sessions that are too long:</strong> if you dread pressing Start, shorten the focus time. A kept 15 minutes beats an avoided 50.</li><li><strong>Watching the clock:</strong> the countdown is in the tab title for a reason. Glance, do not stare; the beep will fetch you.</li><li><strong>Counting sessions as a score to beat:</strong> the counter is information, not a verdict. A day of six deep sessions beats twelve shallow ones.</li></ul>
+<p>Most of these mistakes share one root: treating the timer as a stopwatch for pressure instead of a structure for rest. The method works when the session is protected and the break is real. Fix the environment and the task size first, and the numbers usually take care of themselves.</p>
+<h3>Worked example: a morning of writing</h3>
+<p>Suppose you must draft a 1,200-word article. You estimate four pomodoros: one for the outline and sources, two for the draft, one for editing. You set the classic 25 / 5 / 15, write “outline + sources” on your pad, and press Start. At the beep you have an outline; you press Start on the 5-minute break, stand up and make tea. Sessions two and three produce a rough full draft, with two ideas captured on the pad instead of chased mid-session.</p>
+<p>After the third session the counter reads 3, so the next break is still short; after the fourth — the editing pass — it reads 4 and the timer loads the 15-minute long break. Total elapsed time is about two hours and ten minutes including breaks, the article is drafted, and you are tired in the satisfied way rather than the fried way. If the draft had needed a fifth session, the estimate would simply update: five pomodoros, noted for next time.</p>
+<h3>Privacy, limits and a short history</h3>
+<p>This timer runs entirely in your browser. Your timings and session count are never uploaded or stored anywhere; reloading the page resets everything to 25:00 and zero sessions. There is no account, no history graph and no syncing between devices — the counter lives only as long as the tab does. Two honest limits follow: closing the tab stops the timer, and browsers may slow down background tabs, so a countdown left unattended for a long stretch can lag behind real time. The beep also depends on your device not being muted.</p>
+<p>The technique was created by Francesco Cirillo in the late 1980s, when he was a university student struggling to focus, using a tomato-shaped kitchen timer — hence the name. It spread through his book <em>The Pomodoro Technique</em> and became one of the most widely used focus methods in the world, precisely because it asks so little: one task, one timer, one honest break at a time.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./timestamp-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-timestamp-converter"/></svg></div><h3>Timestamp Converter</h3><p>Convert Unix timestamps to dates and back.</p></a><a class="tool-card" href="./date-duration.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Date Duration Calculator</h3><p>Days, weeks and months between dates.</p></a><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words and reading time as you type.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

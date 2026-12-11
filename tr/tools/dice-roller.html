@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+          {
+            "@type": "Question",
+            "name": "Zar atıcı ücretsiz mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Atış tamamen ücretsizdir; kayıt, hesap ve At düğmesine kaç kez basacağınıza dair sınır yoktur. Bu sitedeki her araç için aynısı geçerlidir ve düğmenin arkasında filigran ya da ücretli katman bulunmaz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Aynı anda kaç zar atabilirim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tek atışta 1 ile 10 zar arasında. Bu, hareket için tek zardan büyük hasar atışı için on zara kadar neredeyse her masa oyunu ve rol yapma durumunu kapsar. Ondan fazlası için iki parti halinde atıp toplamları ekleyin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hangi zar boyutları destekleniyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yalnızca standart set değil, 2 ile 100 yüz arasında herhangi bir boyut. Rol yapma oyunları için 4, 6, 8, 10, 12 ya da 20 yüzlü, yüzde kontrolleri için 100 yüzlü ya da kendi oyununuz için 7, 30 ya da 57 gibi alışılmadık bir zar atabilirsiniz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Atışlar adil mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Her zar, tarayıcınızın yerleşik Math.random işleviyle üretilen, 1 ile yüz sayısı arasında bağımsız rastgele bir tam sayıdır; bu yüzden her yüzün her atışta şansı eşittir. Oyunlar için idealdir; kriptografik üreteç değildir, bu yüzden parolalar ya da güvenlik anahtarları için kullanmayın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bunu Dungeons & Dragons için kullanabilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Saldırılar, kontroller ve kurtarma atışları için yüz sayısını 20, silah ve büyü hasarı için 4, 6, 8, 10 ya da 12, yüzde tabloları için 100 yapın. Avantaj ya da dezavantaj için iki yirmi yüzlü zarı birlikte atıp kuralların anlattığı gibi yüksek ya da düşük değeri alın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "3d6 ya da 1d20 gibi gösterimler ne anlama gelir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Masa oyunu kısaltmasıdır. d harfinden önceki sayı kaç zar atılacağını, sonraki sayı her zarın yüzünü gösterir; yani 3d6 üç altı yüzlü zarın toplamı, 1d20 tek yirmi yüzlü zar demektir. Bu iki sayıyı zar ve yüz kutularına yazın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sonuç neden ayrı zarları ve toplamı birlikte gösteriyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Çünkü birçok oyun yalnızca toplamı değil ayrı değerleri de önemser. Çiftler, en yüksek zar kuralları ve başarı sayan sistemler her yüze ihtiyaç duyar; hareket ve hasar ise genellikle toplamı ister. İkisini de göstermek, kontrol için yeniden atmanız gerekmediği anlamına gelir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Araç önceki atışlarımı hatırlıyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Yalnızca en son sonuç gösterilir ve At düğmesine basmak onu değiştirir. Cihazınızda hiçbir şey saklanmaz ve sunucuya hiçbir şey gönderilmez; bu yüzden sayfayı yenilemek temiz bir başlangıç verir. Oyunun yazılı kayda ihtiyacı varsa sonuçları kendiniz not edin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Farklı boyutlarda zarları birlikte atabilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tek basışta hayır; çünkü yüz kutusu atıştaki her zara uygulanır. Her boyutu ayrı atın; örneğin hasar için iki altı yüzlü, sonra bonus için bir sekiz yüzlü zar atıp sonuçları ekleyin. Bu, birçok oyuncunun karışık zarları aşamalı atma biçimini de yansıtır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Neden aynı sayıyı arka arkaya birkaç kez attım?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Çünkü her atış bağımsızdır ve belleği yoktur. Altı yüzlü zarda arka arkaya üç altı, üç atışlık her 216 dizide yaklaşık bir kez olur; bu yüzden bütün bir oyun akşamında ara sıra beklenir. Bir seri, sonraki sonucu daha çok ya da daha az olası yapmaz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Verilerim özel mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Zarlar kendi tarayıcınızın içinde JavaScript ile atılır. Hiçbir sonuç, ayar ya da kişisel bilgi yüklenmez, saklanmaz ya da paylaşılmaz; bu, sayfa yüklendikten sonra yavaş bağlantıda da atıcının çalışmaya devam etmesi demektir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bunu sınıfta ya da kararlar için kullanabilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kesinlikle. Öğretmenler toplamların 7 çevresinde nasıl kümelendiğini göstermek için iki altı yüzlü zarı tekrar tekrar kullanır; gruplar kimin başlayacağını, hangi filmin izleneceğini ya da beraberliğin nasıl bozulacağını tek zarla seçer. Sonucun soruyu çözmesi için atmadan önce her sayının ne anlama geldiğinde anlaşın."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Atışlar gerçekten rastgele ve adil mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet. Atışlar, tarayıcınızın kriptografik olarak güvenli rastgele sayı üretecinden (crypto.getRandomValues) üretilir — güvenlik belirteçleri için kullanılan aynı rastgelelik türü. Her atışta her yüz eşit şansa sahiptir — ne bir desen, ne de önceki atışların hafızası."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bunu Dungeons &amp; Dragons için kullanabilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Elbette. Bu araç her standart D&amp;D zarını (d4, d6, d8, d10, d12, d20, d100) kapsar. Avantaj veya dezavantaj için iki kez atın ve kurallara göre yüksek ya da düşük sonucu alın."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "3d6 veya 1d20 gibi gösterimler ne anlama geliyor?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bu, masaüstü oyunlarının kısaltmasıdır: d'den önceki sayı atılacak zar sayısıdır ve sonrasındaki sayı her zarın yüzleridir. Bu yüzden 3d6, üç altı yüzlü zarı atıp toplamak demektir; ve 1d20, bir yirmi yüzlü zar atmak demektir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Araç atışlarımın geçmişini kaydeder mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Atışlar yalnızca oluşturulur ve gösterilir — cihazınızda hiçbir şey kaydedilmez ve hiçbir sunucuya bir şey gönderilmez. Sayfayı yenilerseniz geçmiş temizlenir."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -121,8 +169,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-dice-roller"/></svg> Zar Atıcı</h1><p>Herhangi sayıda zarı, herhangi sayıda yüzle anında atın. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="dice-roller"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Zar sayısı denetiminden kaç zar atacağınızı seçin (1 ile 6 arasında).</li><li>Zar türünü seçin: d4, d6, d8, d10, d12, d20 veya d100 — masaüstü oyunlarında kullanılan standart çok yüzlü zarlar.</li><li>Atış düğmesine tıklayın. Her zarın yüz değeri ve toplam anında görünür.</li><li>Ne zaman gerekirse yeniden atın; her atış bağımsızdır, bu yüzden seriler yalnızca rastlantıdır.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Atışlar gerçekten rastgele ve adil mi?</summary><p>Evet. Atışlar, tarayıcınızın kriptografik olarak güvenli rastgele sayı üretecinden (crypto.getRandomValues) üretilir — güvenlik belirteçleri için kullanılan aynı rastgelelik türü. Her atışta her yüz eşit şansa sahiptir — ne bir desen, ne de önceki atışların hafızası.</p></details><details><summary>Bunu Dungeons &amp; Dragons için kullanabilir miyim?</summary><p>Elbette. Bu araç her standart D&amp;D zarını (d4, d6, d8, d10, d12, d20, d100) kapsar. Avantaj veya dezavantaj için iki kez atın ve kurallara göre yüksek ya da düşük sonucu alın.</p></details><details><summary>3d6 veya 1d20 gibi gösterimler ne anlama geliyor?</summary><p>Bu, masaüstü oyunlarının kısaltmasıdır: d'den önceki sayı atılacak zar sayısıdır ve sonrasındaki sayı her zarın yüzleridir. Bu yüzden 3d6, üç altı yüzlü zarı atıp toplamak demektir; ve 1d20, bir yirmi yüzlü zar atmak demektir.</p></details><details><summary>Araç atışlarımın geçmişini kaydeder mi?</summary><p>Hayır. Atışlar yalnızca oluşturulur ve gösterilir — cihazınızda hiçbir şey kaydedilmez ve hiçbir sunucuya bir şey gönderilmez. Sayfayı yenilerseniz geçmiş temizlenir.</p></details></div><div class="tool-guide"><h2>Zar Atıcı — eksiksiz rehber</h2><p>Elinizde zar yok mu? Sorun değil. Bu sanal zar atıcı, altıya kadar çok yüzlü zarı — d4, d6, d8, d10, d12, d20, d100 — taklit eder; tarayıcınızın güvenli rastgele sayı motoruyla üretilen adil ve tahmin edilemez sonuçlarla. Masaüstü rol yapma oyunları, masa oyunları, sınıflar ve gerçek rastgele sayıya ihtiyaç duyduğunuz her an için idealdir.</p><h3>Dijital zar neden adildir</h3><p>fiziksel zar, üretim kusurları, aşınmış kenarlar veya yüklü ağırlık nedeniyle hafifçe yanlı olabilir. <em>crypto.getRandomValues()</em> kullanan yazılım atıcıda bu kusurlar yoktur: her atışta her zarın her yüzünün matematiksel olarak eşit şansı vardır. Rastgelelik kaynağı, tarayıcıların şifreleme anahtarları oluşturmak için kullandığı kaynaktır; bu yüzden sınanmış, standart ve tahmin edilemezdir.</p><h3>Yaygın kullanımlar</h3><p><strong>Dungeons &amp; Dragons ve rol yapma oyunları:</strong> Girişim (1d20), hasar (ör. büyük kılıç için 2d6) veya yüzde kontrolü (1d100) atın. <strong>Masa oyunları:</strong> Oyunun ortasında zar koltuğun altına mı kaçtı? Bunun yerine burada atın. <strong>Karar vermek:</strong> Seçenekleri numaralandırın ve şansın karar vermesine izin verin — akşam yemeği veya film gecesi ya da kimin önce başlayacağı. <strong>Olasılık eğitimi:</strong> 2d6'yı yüz kez atın ve toplamların 7 etrafında toplandığını görün; çan eğrisinin canlı örneği. <strong>Oyun geliştirme:</strong> Kodlamadan önce rastgele mekaniği modelleyin.</p><h3>Olasılıkları anlamak</h3><p>Bir d20 zarı 1 ile 20 arasındaki her sayıya düz %5 şans verir. Ancak birlikte atılan zarlar farklı davranır: 2d6 toplamları 2 ile 12 arasındadır ve 7 en olasıdır (36'da 6 kombinasyon, yaklaşık %16,7) ve 2 veya 12 en nadirdir (her biri yaklaşık %2,8). Bunu bilmek oyunlarda yardımcı olur — “2d6 ile 8 veya daha yüksek atmak” yaklaşık %42 oranında başarılı olur, %50 değil.</p><h3>Oyun gecesi ipuçları</h3><p>Avantaj/dezavantaj mekaniği için zarı iki kez atın ve yüksek ya da düşük olanı alın — bu araç yeniden atmayı anında yapar. Tüm masanın atışı görmesi gerektiğinde ekranınızı paylaşın veya toplamı yüksek sesle okuyun. Ve rastgeleliğin altın kuralını unutmayın: kötü atış serisi hiçbir şey söylemez — zarın hafızası yoktur ve şansınızın uzun vadede tam olarak ortalama olması matematiksel olarak garantidir.</p><p>Adım adım rehber: Bu araçta yeni misiniz? Okuyun <a href="../blog/how-to-dice-roller-online.html">Çevrimiçi zar atmanın eksiksiz rehberi</a> — pratik örneklerle.</p></div> <div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./password-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-password-generator"/></svg></div><h3>Şifre Oluşturucu</h3><p>İstediğiniz uzunluk ve karakter kümesiyle güçlü, rastgele şifreler oluşturun. Yalnızca cihazınızda.</p></a><a class="tool-card" href="./hash-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hash-generator"/></svg></div><h3>Hash Oluşturucu</h3><p>Herhangi bir metnin SHA-256 hash'ini kendi cihazınızda oluşturun. Hiçbir şey hiçbir yere gönderilmez.</p></a><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Rastgele Sayı Oluşturucu</h3><p>Herhangi bir aralıkta güvenli rastgele sayılar oluşturun; benzersiz değer seçeneğiyle. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Araçtaki iki sayı kutusuna bakın. Birinci kutu aynı anda kaç zar atılacağını belirler ve 1 ile başlar.</li><li>Zar sayısını 1 ile 10 arasında herhangi bir tam sayı yapın. Normal bir masa oyunu turu için 1 ya da 2 yeterlidir; rol yapma oyununda büyük bir hasar atışı için 6, 8 hatta 10 gerekebilir.</li><li>İkinci kutuyu, yani yüz sayısını, her zarın yüz sayısına ayarlayın. Tanıdık küp olan 6 ile başlar ve 2 ile 100 arasında herhangi bir tam sayıyı kabul eder.</li><li>Masa oyunları için standart boyutları doğrudan yazın: 4, 6, 8, 10, 12 ya da 20 yüz, yüzde atışı için 100. Bir atıştaki bütün zarlar aynı yüz sayısını paylaşır.</li><li>At düğmesine basın. Sonuç, bekleme olmadan ve sayfa yenilenmeden düğmenin altında büyük yazıyla hemen görünür.</li><li>Sonucu soldan sağa okuyun: her zar kendi değerini noktalarla ayrılmış olarak gösterir ve eşittir işaretinden sonraki sayı bütün zarların toplamıdır.</li><li>Oyununuz yalnızca en yüksek ya da en düşük zarı istiyorsa, örneğin avantaj ya da dezavantaj durumunda, iki zarı birlikte atın ve toplamı yok sayarak kurallarınızın istediği değeri seçin.</li><li>Sonraki tur ya da sonraki oyuncu için yeniden At düğmesine basın. Her basış önceki sonucu tamamen değiştirir; eski atışlar ekranda kalmaz.</li><li>Kayıt gerekiyorsa yeniden atmadan önce sonucu yazın ya da ekran görüntüsü alın; çünkü araç geçmiş tutmaz ve sayfayı yenilemek iki kutuyu da altı yüzlü tek zara döndürür.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Zar atıcı ücretsiz mi?</summary><p>Evet. Atış tamamen ücretsizdir; kayıt, hesap ve At düğmesine kaç kez basacağınıza dair sınır yoktur. Bu sitedeki her araç için aynısı geçerlidir ve düğmenin arkasında filigran ya da ücretli katman bulunmaz.</p></details><details><summary>Aynı anda kaç zar atabilirim?</summary><p>Tek atışta 1 ile 10 zar arasında. Bu, hareket için tek zardan büyük hasar atışı için on zara kadar neredeyse her masa oyunu ve rol yapma durumunu kapsar. Ondan fazlası için iki parti halinde atıp toplamları ekleyin.</p></details><details><summary>Hangi zar boyutları destekleniyor?</summary><p>Yalnızca standart set değil, 2 ile 100 yüz arasında herhangi bir boyut. Rol yapma oyunları için 4, 6, 8, 10, 12 ya da 20 yüzlü, yüzde kontrolleri için 100 yüzlü ya da kendi oyununuz için 7, 30 ya da 57 gibi alışılmadık bir zar atabilirsiniz.</p></details><details><summary>Atışlar adil mi?</summary><p>Her zar, tarayıcınızın yerleşik Math.random işleviyle üretilen, 1 ile yüz sayısı arasında bağımsız rastgele bir tam sayıdır; bu yüzden her yüzün her atışta şansı eşittir. Oyunlar için idealdir; kriptografik üreteç değildir, bu yüzden parolalar ya da güvenlik anahtarları için kullanmayın.</p></details><details><summary>Bunu Dungeons &amp; Dragons için kullanabilir miyim?</summary><p>Evet. Saldırılar, kontroller ve kurtarma atışları için yüz sayısını 20, silah ve büyü hasarı için 4, 6, 8, 10 ya da 12, yüzde tabloları için 100 yapın. Avantaj ya da dezavantaj için iki yirmi yüzlü zarı birlikte atıp kuralların anlattığı gibi yüksek ya da düşük değeri alın.</p></details><details><summary>3d6 ya da 1d20 gibi gösterimler ne anlama gelir?</summary><p>Masa oyunu kısaltmasıdır. d harfinden önceki sayı kaç zar atılacağını, sonraki sayı her zarın yüzünü gösterir; yani 3d6 üç altı yüzlü zarın toplamı, 1d20 tek yirmi yüzlü zar demektir. Bu iki sayıyı zar ve yüz kutularına yazın.</p></details><details><summary>Sonuç neden ayrı zarları ve toplamı birlikte gösteriyor?</summary><p>Çünkü birçok oyun yalnızca toplamı değil ayrı değerleri de önemser. Çiftler, en yüksek zar kuralları ve başarı sayan sistemler her yüze ihtiyaç duyar; hareket ve hasar ise genellikle toplamı ister. İkisini de göstermek, kontrol için yeniden atmanız gerekmediği anlamına gelir.</p></details><details><summary>Araç önceki atışlarımı hatırlıyor mu?</summary><p>Hayır. Yalnızca en son sonuç gösterilir ve At düğmesine basmak onu değiştirir. Cihazınızda hiçbir şey saklanmaz ve sunucuya hiçbir şey gönderilmez; bu yüzden sayfayı yenilemek temiz bir başlangıç verir. Oyunun yazılı kayda ihtiyacı varsa sonuçları kendiniz not edin.</p></details><details><summary>Farklı boyutlarda zarları birlikte atabilir miyim?</summary><p>Tek basışta hayır; çünkü yüz kutusu atıştaki her zara uygulanır. Her boyutu ayrı atın; örneğin hasar için iki altı yüzlü, sonra bonus için bir sekiz yüzlü zar atıp sonuçları ekleyin. Bu, birçok oyuncunun karışık zarları aşamalı atma biçimini de yansıtır.</p></details><details><summary>Neden aynı sayıyı arka arkaya birkaç kez attım?</summary><p>Çünkü her atış bağımsızdır ve belleği yoktur. Altı yüzlü zarda arka arkaya üç altı, üç atışlık her 216 dizide yaklaşık bir kez olur; bu yüzden bütün bir oyun akşamında ara sıra beklenir. Bir seri, sonraki sonucu daha çok ya da daha az olası yapmaz.</p></details><details><summary>Verilerim özel mi?</summary><p>Evet. Zarlar kendi tarayıcınızın içinde JavaScript ile atılır. Hiçbir sonuç, ayar ya da kişisel bilgi yüklenmez, saklanmaz ya da paylaşılmaz; bu, sayfa yüklendikten sonra yavaş bağlantıda da atıcının çalışmaya devam etmesi demektir.</p></details><details><summary>Bunu sınıfta ya da kararlar için kullanabilir miyim?</summary><p>Kesinlikle. Öğretmenler toplamların 7 çevresinde nasıl kümelendiğini göstermek için iki altı yüzlü zarı tekrar tekrar kullanır; gruplar kimin başlayacağını, hangi filmin izleneceğini ya da beraberliğin nasıl bozulacağını tek zarla seçer. Sonucun soruyu çözmesi için atmadan önce her sayının ne anlama geldiğinde anlaşın.</p></details></div><div class="tool-guide"><h2>Zar Atıcı — eksiksiz rehber</h2>
+<p>Bu zar atıcı, gerçek zarların yerini iki sayı kutusu ve tek bir düğmeyle alır. Kaç zar atacağınızı ve her zarın kaç yüzü olacağını seçer, At düğmesine basarsınız ve sayfa her zarın ayrı sonucunu, ardından toplamı gösterir. Aile masa oyunlarında kullanılan klasik altı yüzlü zarı, rol yapma oyunlarının tam çok yüzlü setini ve dükkandan satın alınması zor yedi ya da otuz yüzlü gibi alışılmadık boyutları kapsar. Her şey tarayıcınızda gerçekleşir; bu yüzden atış anında, ücretsiz ve özeldir ve oyun gerektirdikçe tekrarlayabilirsiniz. İster kaybolan bir zarın yerine, ister çevrimiçi oyunda adil bir atış için kullanın, sonuç herkesin görebileceği kadar büyük ve açıktır.</p>
+<h3>Bu zar atıcı ne yapar</h3>
+<p>Araç, her biri iki ile yüz yüz arasında olan bir ile on zarın benzetimini yapar. İki sayı kutusu adedi ve boyutu belirler, At düğmesi değerleri üretir ve ekran, eşittir işaretinden sonra toplamı vermeden önce her zarı ayrı ayrı listeler. Bu basit düzen, masaya atılan gerçek bir avuç zarın bilinçli yansımasıdır: çiftleri ya da en yüksek zarı önemseyen kurallar için ayrı yüzleri görebilir, hareket, hasar ya da puan için toplamı anında okuyabilirsiniz. Boyut sabit listeden seçilmek yerine yazıldığı için aynı sayfa, yazı tura tarzı iki yüzlü atışı, standart altı yüzlü zarı, yirmi yüzlü zarı ve yüzde yüzlü zarı araç değiştirmeden yönetir. Telefon, tablet ya da bilgisayarda aynı biçimde çalışır ve kurulum gerektirmez.</p>
+<h3>Zar gösterimini okumak</h3>
+<p>Masa oyunları atışları kısa bir kodla yazar: bir sayı, d harfi ve başka bir sayı. İlk sayı zar adedidir, ikincisi her birinin yüzüdür; yani 2d6 iki altı yüzlü zar, 1d20 tek yirmi yüzlü zar ve 4d8 dört sekiz yüzlü zardır. Koddan sonraki artı ya da eksi, örneğin 1d20+5, atıştan sonra eklenen bir değiştiricidir; bu araç ham zarları ve toplamı gösterir, değiştiriciyi kendiniz eklersiniz. Yüzdeler d100 ya da d% yazılır ve 1 ile 100 arasında sonuç anlamına gelir. Bunlardan herhangi birini araca çevirmek mekaniktir: adet zar kutusuna, yüzler yüz kutusuna gider, sonra At düğmesine basarsınız. Kural kitabındaki her satırı bu biçimde saniyeler içinde atabilirsiniz.</p>
+<h3>Standart çok yüzlü set</h3>
+<p>Rol yapma oyunları yedi standart zarda karar kıldı. Dört yüzlü piramit küçük silahlar ve iyileştirme için kullanılır, altı yüzlü tanıdık küptür, sekiz ve on yüzlüler orta silahları ve birçok tabloyu kapsar, on iki yüzlü daha seyrektir ve büyük baltalar ile barbarlarla ilişkilidir, yirmi yüzlü ise Dungeons &amp; Dragons oyununda çoğu saldırı ve kontrolü belirler. Geleneksel olarak iki on yüzlü zarla onlar ve birler okunarak atılan yüz yüzlü, doğrudan yüzde verir. Gerçek setler tam bu boyutlarda satılır; kural kitaplarında görünmelerinin nedeni budur. Burada boyutu yalnızca yazarsınız; bu yüzden ödünç setten eksik on iki yüzlü ya da koltuğun altına yuvarlanan zar oyunu asla durdurmaz.</p>
+<h3>Rastgelelik nasıl çalışır</h3>
+<p>Her zar, tarayıcınızın 0 ile 1 arasında olan Math.random değerini alıp yüz sayısıyla ölçekleyerek ve 1 ile o boyut arasında tam sayıya aşağı yuvarlayarak üretilir. Bu yüzden her yüzün olasılığı eşittir ve atıştaki her zar ayrı üretilir; bir sonuç diğerini asla etkilemez. Bu, web genelinde oyunlar, karıştırma ve benzetimler için kullanılan aynı genel amaçlı rastgeleliktir ve oyun için fazlasıyla adildir. Ancak kriptografi için tasarlanmamıştır; bu yüzden parolalar, belirteçler ya da güvenlikle ilgili her şey için zar yerine tarayıcının güvenli rastgele kaynağına dayanan özel bir üreteç kullanın. Adil oyun ile güvenlik üretimi farklı işlerdir ve doğru araç seçimi önemlidir.</p>
+<h3>Olasılıkları anlamak</h3>
+<p>Tek zar düzdür: yirmi yüzlü zarda 1 ile 20 arasındaki her sayının şansı yüzde 5, altı yüzlü zarda her yüz yaklaşık yüzde 16,7 oranındadır. Zarları toplamak biçimi değiştirir. İki altı yüzlü zar 2 ile 12 arasında toplamlar üretir; ancak 7, otuz altı birleşimden altı yolla yapılabilir, yaklaşık yüzde 16,7; oysa 2 ve 12 yalnızca birer yolla yapılabilir, yaklaşık yüzde 2,8. Bu çan biçimli eğri, iki altı yüzlü sistemlerin benzer aralığa rağmen tek on iki yüzlü zardan daha dengeli hissettirmesinin nedenidir. Biçimi bilmek riski yargılamanıza yardım eder: iki altı yüzlü zarda 8 ya da üzeri istemek zamanın yaklaşık yüzde 42 kadarında başarılı olur, yarısında değil.</p>
+<h3>Avantaj, dezavantaj ve en yüksek zar kuralları</h3>
+<p>Birçok modern oyun iki zar atıp birini tutar. Dungeons &amp; Dragons oyununda avantaj, iki yirmi yüzlü zar atıp yüksek sonucu almak, dezavantaj ise düşük sonucu almak demektir; bu, ortalamayı 10,5 değerinden sırasıyla yaklaşık 13,8 ya da 7,2 değerine taşır, hiç hesap olmadan büyük bir değişim. Başka sistemler havuzun en yükseğini tutar, kaç zarın hedefi geçtiğini sayar ya da eşleşen çiftler arar. Bu atıcı her zarı ayrı gösterdiği için bütün bu kurallar doğrudan çalışır: adedi ayarlayın, bir kez atın ve toplam yerine yüzleri okuyun. Sayıları gördükten sonra kimsenin tartışmaması için atmadan önce hangi değerin geçerli olacağında anlaşın.</p>
+<h3>Masa oyunları ve aile oyunu</h3>
+<p>Çoğu aile masa oyunu bir ya da iki altı yüzlü zara ihtiyaç duyar ve bu sayfayı açmanın en yaygın nedeni kayıp zar, eksik parçalı ikinci el oyun ya da yalnızca bir evin kutuya sahip olduğu görüntülü görüşme oyunudur. Adedi 2 ve yüzleri 6 yapın; ekran çiftleri de açıkça gösterir, bu eşleşen yüzlere bir tur daha veren oyunlarda önemlidir. Tek zarlı yarış oyunlarında büyük sonuç, masanın karşısından ya da paylaşılan ekrandan kolay okunur. Telefonu ya da tableti sonraki oyuncuya vermek ya da atış ekranını paylaşmak, herkesin sonucun gerçek olduğuna güvenmesini sağlar. Çocuklarla oynarken büyük yazı, tartışmayı azaltır ve oyunu hızlandırır.</p>
+<h3>Sınıf ve olasılık gösterimleri</h3>
+<p>Zarlar olasılığı öğretmenin klasik yoludur; çünkü matematik görünürdür. İki altı yüzlü zarı birçok kez atıp toplamları işaretlemek, çan eğrisinin 7 çevresinde oluştuğunu gösterir; tek altı yüzlü zarın işaretleri ise altı yüzü boyunca kabaca düz kalır. Büyük sayılar yasası somutlaşır: on atış dengesiz görünür, yüz atış daha adil, bin atış daha da düzgün. Öğretmenler, her sonucun eşit olası olduğu yirmi yüzlü zarı, orta toplamların baskın olduğu iki on yüzlü ya da üç altı yüzlü zarla da karşılaştırarak oyun tasarımcılarının farklı risk duyguları için neden farklı zarlar seçtiğini açıklayabilir. Sınıf ekranında sayfayı açmak dışında hazırlık gerekmez.</p>
+<h3>Kararlar, beraberlik bozma ve rastgele seçimler</h3>
+<p>Adil bir zar, küçük soruları tartışmasız çözmenin hızlı yoludur: kim önce gidecek, altı filmden hangisi izlenecek, bulaşıkları kim yıkayacak ya da bilgi yarışmasında beraberlik nasıl bozulacak. Yöntem, herkes atıştan önce anlamda anlaşırsa çalışır; örneğin tek sayılar bir seçenek, çift sayılar öteki, ya da her kişi altı yüzlü zarda bir sayı alır. 100 yüze kadar uzun listeden rastgele isim de seçebilir, okunacak sayfa seçebilir ya da ev yapımı oyun için yüzde üretebilirsiniz. Anahtar, sonuca önceden bağlı kalmaktır; cevabı beğenene kadar yeniden atmak, zarı yararlı yapan adaleti yok eder.</p>
+<h3>Seriler, şans ve kumarbaz yanılgısı</h3>
+<p>Uzun iyi ya da kötü sonuç dizileri anlamlı hissettirir; ancak bağımsız atışların belleği yoktur. Yirmi yüzlü zarda beş düşük atıştan sonra altıncı atışın şansı ilk atışla tamamen aynıdır; zar size yüksek sayı borçlu değildir ve sıcak bir seri başka yüksek atışı daha olası yapmaz. Bu yanlış inanç kumarbaz yanılgısıdır. Seriler sezginin önerdiğinden daha az seyrektir: yüzlerce atışlı uzun oturumda üç aynı yüzün bir dizisi bir yerde oldukça olasıdır. Adaleti yargılamak hatırlanabilir bir akşam değil, birçok atış ve işaretleme ister. Sonuçlar yanlış görünüyorsa bir şey sonuçlandırmadan önce birkaç yüz atış kaydedin.</p>
+<h3>Yaygın hatalar ve sınırlar</h3>
+<p>Bilmekte yarar olan üç sınır vardır. Birincisi, bir atıştaki bütün zarlar aynı boyutu paylaşır; bu yüzden bir sekiz yüzlü artı bir altı yüzlü gibi karışık atışlar iki basışta atılıp eklenmelidir. İkincisi, değiştiriciler yerleşik değildir: iki altı yüzlü artı üç için zarları atıp üçü kendiniz ekleyin. Üçüncüsü, geçmiş, canlandırma ya da ses yoktur; sonuç yalnızca görünür ve sonraki atış onu değiştirir, bu yüzden önemli her şeyi not edin. Atmadan önce kutuları da kontrol edin: masa oyunundan yüzleri 6 bırakıp yirmi yüzlü olması gereken atışı yapmak en yaygın karışıklık kaynağıdır ve 6 üzerindeki değerler bunu ele verir.</p>
+<h3>Gizlilik ve her yerde oynamak</h3>
+<p>Atış, JavaScript kullanılarak tamamen tarayıcınızda gerçekleşir; bu yüzden hiçbir sonuç ya da ayar yüklenmez, saklanmaz ya da paylaşılmaz. Bu, aracı iş ya da okul cihazında kullanmak için güvenli ve sayfa yüklendikten sonra zayıf bağlantıda güvenilir yapar; çünkü her atış hiç ağ gerektirmez. Ayrıca oluşturulacak hesap ve kurulacak bir şey olmadığı anlamına gelir: sayfayı masadaki telefonda, oyuncular arasında dolaşan tablette ya da görüşmede paylaşılan bilgisayarda açın. Oyun bittiğinde sekmeyi kapatmak her şeyi kaldırır; sonraki ziyaret altı yüzlü tek zar varsayılanından yeniden başlar. Böylece oyun hızlı, özel ve her yerde erişilebilir kalır.</p>
+</div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./password-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-password-generator"/></svg></div><h3>Şifre Oluşturucu</h3><p>İstediğiniz uzunluk ve karakter kümesiyle güçlü, rastgele şifreler oluşturun. Yalnızca cihazınızda.</p></a><a class="tool-card" href="./hash-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hash-generator"/></svg></div><h3>Hash Oluşturucu</h3><p>Herhangi bir metnin SHA-256 hash'ini kendi cihazınızda oluşturun. Hiçbir şey hiçbir yere gönderilmez.</p></a><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Rastgele Sayı Oluşturucu</h3><p>Herhangi bir aralıkta güvenli rastgele sayılar oluşturun; benzersiz değer seçeneğiyle. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-dice-roller-online.html"><h3>Çevrimiçi ücretsiz zar nasıl atılır (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Zarınızı mı kaybettiniz? Çevrimiçi ücretsiz zar atmayı öğrenin — basit d6 zarından 100 yüzlü 10 zara kadar. Masa oyunları ve rol yapma oyunları örnekleriyle adım adım rehber.</p></a><a class="tool-card" href="../blog/password-security-best-practices.html"><h3>En iyi şifre güvenliği yöntemleri (2026) | Ücretsiz Gizlilik Araçları</h3><p>En iyi şifre güvenliği yöntemleriyle her hesabı güvenceye alın. Uzunluğun neden karmaşıklıktan daha iyi olduğunu, şifre oluşturucunun nasıl kullanılacağını ve hesapların hacklenmesine yol açan hataları öğrenin.</p></a><a class="tool-card" href="../blog/how-to-hash-generator-online.html"><h3>Çevrimiçi ücretsiz SHA-256 hash'i nasıl oluşturulur (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz hash oluşturucuyla tarayıcınızda herhangi bir metnin SHA-256 hash'ini oluşturun. Adım adım 2026 rehberi: indirmeleri doğrulama, sağlama toplamı ve hash'in yapamayacakları.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

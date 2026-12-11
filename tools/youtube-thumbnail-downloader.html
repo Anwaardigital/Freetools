@@ -59,7 +59,7 @@
           "name": "Is it really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. You can download thumbnails for as many public videos as you like, in every available quality, without creating an account or installing anything."
           }
         },
         {
@@ -67,7 +67,7 @@
           "name": "Is my data private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The video ID you enter is sent to YouTube’s image server (i.ytimg.com) so it can return the thumbnail images. Nothing else is sent, and nothing is stored on this site."
+            "text": "The video ID you enter is sent to YouTube’s image server (i.ytimg.com) so it can return the thumbnail images. Nothing else is sent, nothing is stored on this site, and the download itself happens directly between your browser and YouTube."
           }
         },
         {
@@ -75,7 +75,7 @@
           "name": "Can I download any video’s thumbnail?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can download the thumbnail of any public video. Only use thumbnails you have the right to use — never reuse someone else’s thumbnail as your own."
+            "text": "You can download the thumbnail of any public video whose link you have. Only use thumbnails you have the right to use — your own, or ones you have permission for. Never reuse someone else’s thumbnail as your own cover."
           }
         },
         {
@@ -83,7 +83,71 @@
           "name": "Which quality should I choose?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use HD 1280×720 for covers and designs. If a video has no HD thumbnail, that size is hidden automatically and the next best quality is shown."
+            "text": "Use HD 1280×720 for covers, presentations and designs. If a video has no HD thumbnail, that size is hidden automatically and the next best quality is shown, so simply pick the largest card that appears for that video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which link formats work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Watch links with v=, Shorts links, youtu.be short links, embed links and live links all work, because the tool searches the link for the 11-character video ID. A bare ID without a link around it will not be recognised."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it say it could not find a video ID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That message means no 11-character ID was found after v=, youtu.be/, shorts/, embed/ or live/ in what you pasted. Check that you copied the complete video link, not a channel link, a playlist link or a search page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the HD size missing for some videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not every upload has a 1280×720 thumbnail stored. Older videos and videos uploaded in low resolution may only have smaller sizes. When an image fails to load, its card is hidden automatically instead of showing a broken picture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What sizes can I download?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to five: HD 1280×720, SD 640×480, HQ 480×360, MQ 320×180 and Default 120×90. The HD and MQ sizes are 16:9 widescreen, while SD, HQ and Default are 4:3, so they may show black bars on widescreen videos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What file format and name do I get?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every size downloads as a JPG image, exactly as YouTube stores it. The file name follows the pattern youtube-thumbnail-VIDEOID-quality.jpg, so you can tell later which video and which size each downloaded file came from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the download does not start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If fetching the image file fails, the tool opens the image in a new browser tab instead. From there you can save it with a right-click or long-press, or copy its address. This fallback keeps you from ever hitting a dead end."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a downloaded thumbnail in my own video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if it is your own thumbnail or you have the creator’s permission. A thumbnail is the creator’s artwork and is protected like any other image. Studying thumbnails for ideas is fine; re-uploading someone else’s as your cover is not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this work for Shorts and live streams?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Shorts links and live links contain the same 11-character video ID, so the tool finds it the same way. You will get the same set of sizes; for a Short, remember the stored thumbnail may be a widescreen crop of the vertical video."
           }
         }
       ]
@@ -103,9 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-youtube-thumbnail-downloader"/></svg> YouTube Thumbnail Downloader</h1><p>Download any YouTube video thumbnail in HD, SD and small sizes. Paste the link, pick a quality, save the JPG.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="youtube-thumbnail-downloader"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste a YouTube video URL — a watch link, Shorts link or youtu.be link all work.</li><li>Click “Get Thumbnails” to load every available quality.</li><li>Preview the thumbnails and pick the size you need.</li><li>Click “Download JPG” to save it, or “Copy Image URL” to use the link.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>The video ID you enter is sent to YouTube’s image server (i.ytimg.com) so it can return the thumbnail images. Nothing else is sent, and nothing is stored on this site.</p></details><details><summary>Can I download any video’s thumbnail?</summary><p>You can download the thumbnail of any public video. Only use thumbnails you have the right to use — never reuse someone else’s thumbnail as your own.</p></details><details><summary>Which quality should I choose?</summary><p>Use HD 1280×720 for covers and designs. If a video has no HD thumbnail, that size is hidden automatically and the next best quality is shown.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to YouTube Thumbnails</h2><p>A thumbnail is the first thing a viewer sees, and it decides whether your video gets clicked. YouTube shows thumbnails at 1280×720 on desktop, so an HD image looks sharp while a small one looks blurry. This tool pulls the exact image YouTube stores for a video — the same file viewers see in search results. Use it to study thumbnails that work well in your niche, to recover a thumbnail you lost, or to design a better one in the same style. Always respect the original creator: a thumbnail is their work, so use it for reference or with permission, not as your own.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with an aspect-ratio lock to avoid distortion. Useful for profile pictures, banners and thumbnails. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./video-seo-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-seo-checker"/></svg></div><h3>Video SEO Checker</h3><p>Check your video title and description against basic SEO rules before you publish.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Copy the link of the YouTube video whose thumbnail you need. A normal watch link, a Shorts link, a youtu.be short link, an embed link or a live link all work.</li><li>Paste the full link into the “YouTube video URL” box. A bare video ID on its own is not enough — the tool looks for the ID inside a link.</li><li>Click the “Get Thumbnails” button. The tool reads the 11-character video ID from your link and asks YouTube’s image server for every thumbnail size.</li><li>Wait a moment while the preview cards load. Each card is labelled with its quality and size, from HD 1280×720 down to the small Default 120×90.</li><li>If a size does not exist for that video, its card hides itself automatically. Older or low-resolution uploads often have no HD image, so fewer cards is normal.</li><li>Look at the previews and choose the size that fits your purpose: HD for covers and designs, HQ or MQ for articles and social posts, Default only for tiny icons.</li><li>Click “Download JPG” under the size you want. The image saves with a clear file name that includes the video ID and the quality, such as youtube-thumbnail-VIDEOID-maxresdefault.jpg.</li><li>Or click “Copy Image URL” if you only need the direct link to the image, for example to paste into a document, a chat or your own website.</li><li>To fetch another video’s thumbnail, paste the new link over the old one and click “Get Thumbnails” again. The previous cards are cleared and replaced.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. You can download thumbnails for as many public videos as you like, in every available quality, without creating an account or installing anything.</p></details><details><summary>Is my data private?</summary><p>The video ID you enter is sent to YouTube’s image server (i.ytimg.com) so it can return the thumbnail images. Nothing else is sent, nothing is stored on this site, and the download itself happens directly between your browser and YouTube.</p></details><details><summary>Can I download any video’s thumbnail?</summary><p>You can download the thumbnail of any public video whose link you have. Only use thumbnails you have the right to use — your own, or ones you have permission for. Never reuse someone else’s thumbnail as your own cover.</p></details><details><summary>Which quality should I choose?</summary><p>Use HD 1280×720 for covers, presentations and designs. If a video has no HD thumbnail, that size is hidden automatically and the next best quality is shown, so simply pick the largest card that appears for that video.</p></details><details><summary>Which link formats work?</summary><p>Watch links with v=, Shorts links, youtu.be short links, embed links and live links all work, because the tool searches the link for the 11-character video ID. A bare ID without a link around it will not be recognised.</p></details><details><summary>Why does it say it could not find a video ID?</summary><p>That message means no 11-character ID was found after v=, youtu.be/, shorts/, embed/ or live/ in what you pasted. Check that you copied the complete video link, not a channel link, a playlist link or a search page.</p></details><details><summary>Why is the HD size missing for some videos?</summary><p>Not every upload has a 1280×720 thumbnail stored. Older videos and videos uploaded in low resolution may only have smaller sizes. When an image fails to load, its card is hidden automatically instead of showing a broken picture.</p></details><details><summary>What sizes can I download?</summary><p>Up to five: HD 1280×720, SD 640×480, HQ 480×360, MQ 320×180 and Default 120×90. The HD and MQ sizes are 16:9 widescreen, while SD, HQ and Default are 4:3, so they may show black bars on widescreen videos.</p></details><details><summary>What file format and name do I get?</summary><p>Every size downloads as a JPG image, exactly as YouTube stores it. The file name follows the pattern youtube-thumbnail-VIDEOID-quality.jpg, so you can tell later which video and which size each downloaded file came from.</p></details><details><summary>What happens if the download does not start?</summary><p>If fetching the image file fails, the tool opens the image in a new browser tab instead. From there you can save it with a right-click or long-press, or copy its address. This fallback keeps you from ever hitting a dead end.</p></details><details><summary>Can I use a downloaded thumbnail in my own video?</summary><p>Only if it is your own thumbnail or you have the creator’s permission. A thumbnail is the creator’s artwork and is protected like any other image. Studying thumbnails for ideas is fine; re-uploading someone else’s as your cover is not.</p></details><details><summary>Does this work for Shorts and live streams?</summary><p>Yes. Shorts links and live links contain the same 11-character video ID, so the tool finds it the same way. You will get the same set of sizes; for a Short, remember the stored thumbnail may be a widescreen crop of the vertical video.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>YouTube Thumbnail Downloader — Complete Guide</h2>
+<h3>What a YouTube thumbnail downloader does</h3>
+<p>Every YouTube video has a cover image — the thumbnail — that viewers see in search results, on the home page and in the suggested column. YouTube stores that image in several sizes on its image server, and this tool fetches those exact stored files for any public video whose link you paste. There is no screenshot, no cropping and no quality loss beyond what YouTube itself stored.</p>
+<p>That matters because a screenshot of a thumbnail is always worse than the file itself: it is scaled, compressed again and often includes player edges. Downloading the stored JPG gives you the clean original, ready to study, archive, present or — for your own videos — reuse wherever you need a cover image.</p>
+<h3>How the tool finds the video ID</h3>
+<p>The tool does not need your account or an API key. It reads the link you paste and searches it for the video ID: the 11 characters made of letters, numbers, hyphens and underscores that identify every YouTube video. It recognises the ID after v= in a watch link, after youtu.be/ in a short link, and after shorts/, embed/ or live/ in those link styles.</p>
+<p>Because it searches for that pattern, extra parts of a link — timestamps, playlist parameters, sharing codes — do no harm; the ID is still found. The one thing that does not work is pasting the bare ID alone with no link around it, because then there is no marker telling the tool where the ID begins.</p>
+<h3>The five thumbnail sizes explained</h3>
+<p>For each video the tool requests up to five sizes from YouTube’s image server. HD is 1280×720, the full widescreen cover. SD is 640×480 and HQ is 480×360, both older 4:3 shapes. MQ is 320×180, a small widescreen size. Default is 120×90, the tiny image used in compact lists. Each size appears as its own preview card with its own download and copy buttons.</p>
+<p>The 4:3 sizes deserve a warning: on a widescreen video they are usually the 16:9 picture padded with black bars above and below, because the frame shape differs. If you need a clean widescreen image, choose HD when it exists or MQ when it does not, and crop only if your layout truly demands it.</p>
+<h3>Why some sizes are missing</h3>
+<p>Not every video has every size. The 1280×720 HD image exists only when the upload and its thumbnail were large enough; older videos, videos uploaded in low resolution and some automatically generated thumbnails simply never had an HD version stored. When the image server has nothing at that size, the picture fails to load.</p>
+<p>The tool handles this quietly: a card whose image fails to load hides itself, so you only ever see sizes that really exist. If you paste a link and see three cards instead of five, nothing is broken — that video genuinely has three stored sizes, and the largest visible card is the best quality available.</p>
+<h3>Downloading the JPG, and the copy-link option</h3>
+<p>Clicking “Download JPG” fetches the image file and saves it to your device with a descriptive name: youtube-thumbnail, then the video ID, then the quality name, ending in .jpg. Weeks later you can still tell which video each file belongs to and whether it was the HD or the small version, without opening it.</p>
+<p>“Copy Image URL” does the opposite job: instead of saving the file, it copies the direct i.ytimg.com address. That is the right choice when you are writing an article, building a presentation online, or sending a reference to a designer — anywhere a link is more useful than an attachment.</p>
+<h3>When the download falls back to a new tab</h3>
+<p>Occasionally a browser or network blocks the direct file fetch. Rather than failing silently, the tool catches that error and opens the image itself in a new tab. From there, saving is the familiar right-click “Save image as” on a computer, or a long-press on a phone, and the image you save is the same stored JPG.</p>
+<p>This fallback also helps on locked-down school or office networks where downloads are filtered but images display normally. If a new tab opens when you expected a download, it is not a mistake — it is the tool making sure you still get your picture.</p>
+<h3>Legitimate reasons to download thumbnails</h3>
+<p>Creators download thumbnails most often for their own catalogue: to reuse a cover on a blog post, a podcast feed, a community announcement or a portfolio, especially when the original design file is lost. The stored HD image is often the only surviving copy of a thumbnail you made years ago.</p>
+<p>The second honest use is study. Downloading the covers of successful videos in your niche and laying them side by side shows patterns — face size, word count, colour contrast — far better than memory does. Teachers, marketers and students also use thumbnails in presentations and research, with credit to the creator.</p>
+<h3>Copyright: what you may and may not do</h3>
+<p>A thumbnail is artwork, and it belongs to its creator just like the video does. Downloading a file does not transfer any rights. Using someone else’s thumbnail as your own video cover, channel art or product image without permission is copying, and it can draw copyright complaints as well as looking deceptive to viewers who recognise the original.</p>
+<p>Safe uses are your own thumbnails, thumbnails you have written permission for, and fair reference uses such as review, commentary, teaching or news reporting where the image is shown to discuss it, with credit. When in doubt, ask the creator — most small creators say yes to credited reference use, and the asking itself builds goodwill.</p>
+<h3>What makes a thumbnail worth studying</h3>
+<p>Good thumbnails share habits you can see clearly once the images are side by side at full size. One clear subject, usually a face or a single object, fills much of the frame. Text, if present, is three or four huge words that add information the title does not repeat. Contrast is strong enough that the image survives being shrunk to phone size.</p>
+<p>Downloading at HD lets you check the details that decide clicks: whether eyes look at the viewer, whether edges are clean against the background, whether small text turns to mush at MQ size. Judge your own covers the same way — download them here, shrink them, and see whether the idea still reads in one second.</p>
+<h3>A worked example</h3>
+<p>Suppose you made a cooking video last year and now want its cover for a recipe blog post, but the design file is gone. Copy the video’s watch link, paste it here and click “Get Thumbnails”. Five cards load; the HD 1280×720 preview is exactly the cover you uploaded, sharp and complete.</p>
+<p>Click “Download JPG” under HD and the file saves with the video ID in its name. Drop it into the blog post at full width, and also grab the MQ 320×180 version for the post’s preview card in listings. Two clicks replaced a redesign, and both images match the video your readers will land on.</p>
+<h3>Common problems and quick fixes</h3>
+<p>If the tool says it could not find a video ID, you probably pasted a channel link, a playlist link or a search results page rather than a video link. Open the actual video, copy the address from the browser bar or the Share button, and paste that complete link instead.</p>
+<p>If only small sizes appear, the video itself has no larger stored thumbnail; no tool can invent pixels YouTube never saved, though an image resizer can upscale the best available size for layout purposes. And if previews do not load at all, check your connection — the images come live from YouTube’s image server, so they need the network.</p>
+<h3>Privacy and honest limits</h3>
+<p>This tool sends exactly one thing anywhere: the video ID from your link, to YouTube’s image server, so it can return the pictures. It does not ask who you are, does not store your links, and cannot see private or unlisted videos you do not already have the link to. Everything else happens in your browser.</p>
+<p>Its limits are equally plain. It fetches thumbnails only — not the video, not the audio, not subtitles. It can only return sizes YouTube stored. Within those limits it does one job completely: paste a link, see every real size, and save the exact cover image in one click, free.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with an aspect-ratio lock to avoid distortion. Useful for profile pictures, banners and thumbnails. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./video-seo-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-seo-checker"/></svg></div><h3>Video SEO Checker</h3><p>Check your video title and description against basic SEO rules before you publish.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+          {
+            "@type": "Question",
+            "name": "Bu özet oluşturucu gerçekten ücretsiz mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. SHA-256 özetleri ve sağlama toplamları oluşturmak sınırsız ve kayıt gerektirmeden tamamen ücretsizdir. Dilediğiniz kadar metni özetleyin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Metnim bir sunucuya yükleniyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Özet, tarayıcınızın içinde JavaScript ile kendi cihazınızda hesaplanır. Metniniz hiçbir yere gönderilmez, saklanmaz ya da günlüğe yazılmaz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bu araç tam olarak ne çıkarır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İki değer: metninizin 64 onaltılık karakter olarak SHA-256 özeti ve onaltılık gösterilen basit 32 bitlik bir sağlama toplamı. MD5 ya da SHA-1 üretmez."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "SHA-256 neden her zaman 64 karakter uzunluğunda?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SHA-256, girdi boyutu ne olursa olsun her zaman 256 bit çıktı üretir. Her karakterin 4 bit taşıdığı onaltılık yazımda bu tam 64 karakterdir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bir özeti özgün metne geri çevirebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Özetleme tasarım gereği tek yönlüdür. Eşleşen metni bulmanın tek yolu girdileri tahmin edip biri eşleşene kadar özetlemektir; güçlü ve rastgele metin için bu olanaksızdır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Aynı metin her zaman aynı özeti verir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet, her zaman. SHA-256 belirlidir: aynı girdi her cihazda her seferinde aynı çıktıyı üretir. Bu güvenilirlik özetleri parmak izi olarak yararlı kılar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yalnızca boşluk eklediğimde özetim neden değişti?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Çünkü boşluk girdinin parçasıdır. Özetler kasıtlı olarak aşırı duyarlıdır; sondaki boşluk, satır sonu ya da büyük harf tümüyle farklı bir parmak izi yaratır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bu araçla bir dosya özetleyebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır, bu araç yalnızca yazılan ya da yapıştırılan metni özetler. Dosyalar için bilgisayarınızda dosya baytlarını doğrudan okuyan özel bir dosya özeti aracı kullanın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "SHA-256 parolaları saklamak için güvenli mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tek başına hayır. Burada SHA-256 hızlı ve tuzsuzdur; saldırganlar saniyede milyarlarca parola tahmin edebilir. Gerçek sistemler bcrypt ya da Argon2 gibi yavaş ve tuzlu işlevler kullanır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Basit sağlama toplamı ne işe yarar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hızlı karşılaştırmalar ve kazara değişiklikleri yakalamak için kullanışlı, küçük 32 bitlik bir parmak izidir. Kolayca çakışır; güvenliğin önemli olduğu yerde asla kullanmayın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Urduca, Arapça ya da emoji karakterleri doğru özetleniyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Metniniz önce standart kodlama olan UTF-8 baytları olarak kodlanır; İngilizce olmayan metin ve emojiler, öteki doğru SHA-256 araçlarındaki gibi tam özetlenir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Boş metin hangi özeti üretir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Boş dizenin e3b0c442 ile başlayan ünlü SHA-256 değeri ve 0 sağlama toplamı. Aracın doğru çalıştığını gösteren kullanışlı bir sınamadır."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Hangi karma algoritmasını seçmeliyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "SHA-256 çoğu amaç için güvenli varsayılandır. Güvenlikle ilgili herhangi bir şey için MD5 ve SHA-1'den kaçının — ikisi de çarpışma saldırılarına karşı kırıktır; yani saldırgan aynı karmaya sahip iki farklı girdi oluşturabilir. Yalnızca güvenli olmayan denetimler için kabul edilebilirler."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Karma oluşturma şifreleme gibi mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — temel bir açıdan zıttırlar. Şifreleme tersine çevrilebilir: şifrelenmiş metin anahtarla yeniden düz metne çözülebilir. Karma oluşturma tasarım gereği tek yönlüdür: karmadan girdiyi yeniden oluşturamazsınız ve bu yüzden şifreleri saklamak için kullanılır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bu araçla dosya karması oluşturabilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bu araç, yapıştırdığınız metni karmalar. Aynı algoritmalar dosyaları da karmalar — geliştiriciler genellikle dosyayı SHA-256'dan geçirir ve karmayı yayımlar; böylece indirenler aktarım sırasında dosyanın bozulmadığını veya değişmediğini doğrulayabilir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Aynı girdi neden her zaman aynı karmayı üretir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Karma işlevleri belirlenimcidir: aynı girdi her zaman aynı çıktıyı üretir. Bu özellik onları yararlı kılar — girdideki küçük bir değişiklik bile tamamen farklı karma üretir; bu yüzden uyumsuzluk değişiklikleri anında ortaya çıkarır."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -121,8 +169,53 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hash-generator"/></svg> Hash Oluşturucu</h1><p>Herhangi bir metnin SHA-256 hash'ini kendi cihazınızda oluşturun. Hiçbir şey hiçbir yere gönderilmez.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="hash-generator"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Giriş kutusuna metninizi yazın veya yapıştırın — şifreden paragrafa her şey.</li><li>Karma algoritmasını seçin: MD5, SHA-1, SHA-256 veya SHA-512.</li><li>Karmanız anında aşağıda görünür. Panonuza kopyalamak için üzerine (veya kopyala düğmesine) tıklayın.</li><li>Dosya bütünlüğünü denetlemek, metinleri karşılaştırmak veya hassas verinin tek yönlü parmak izini saklamak için karma kullanın.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Hangi karma algoritmasını seçmeliyim?</summary><p>SHA-256 çoğu amaç için güvenli varsayılandır. Güvenlikle ilgili herhangi bir şey için MD5 ve SHA-1'den kaçının — ikisi de çarpışma saldırılarına karşı kırıktır; yani saldırgan aynı karmaya sahip iki farklı girdi oluşturabilir. Yalnızca güvenli olmayan denetimler için kabul edilebilirler.</p></details><details><summary>Karma oluşturma şifreleme gibi mi?</summary><p>Hayır — temel bir açıdan zıttırlar. Şifreleme tersine çevrilebilir: şifrelenmiş metin anahtarla yeniden düz metne çözülebilir. Karma oluşturma tasarım gereği tek yönlüdür: karmadan girdiyi yeniden oluşturamazsınız ve bu yüzden şifreleri saklamak için kullanılır.</p></details><details><summary>Bu araçla dosya karması oluşturabilir miyim?</summary><p>Bu araç, yapıştırdığınız metni karmalar. Aynı algoritmalar dosyaları da karmalar — geliştiriciler genellikle dosyayı SHA-256'dan geçirir ve karmayı yayımlar; böylece indirenler aktarım sırasında dosyanın bozulmadığını veya değişmediğini doğrulayabilir.</p></details><details><summary>Aynı girdi neden her zaman aynı karmayı üretir?</summary><p>Karma işlevleri belirlenimcidir: aynı girdi her zaman aynı çıktıyı üretir. Bu özellik onları yararlı kılar — girdideki küçük bir değişiklik bile tamamen farklı karma üretir; bu yüzden uyumsuzluk değişiklikleri anında ortaya çıkarır.</p></details></div><div class="tool-guide"><h2>Hash Oluşturucu — eksiksiz rehber</h2><p>Karma, herhangi bir verinin sabit uzunluklu parmak izidir: bir kelime veya tam bir roman yazın ve kısa, görünüşte benzersiz bir dize elde edersiniz. Girdinin bir harfini değiştirin ve parmak izi tamamen değişir. Bu tek yönlü dönüşüm şifre güvenliği, dosya doğrulama ve blok zincirinin temelidir — ve bu araç, tarayıcınızda anında MD5, SHA-1, SHA-256 ve SHA-512 karmaları oluşturmanıza izin verir.</p><h3>Karma oluşturma nasıl çalışır (basit sözlerle)</h3><p>Karma işlevi, girdiyi bit karıştırma matematiğinin birkaç turundan geçirir; böylece görünüşte rastgele ama girdiyle tamamen belirlenmiş çıktı üretir. Üç önemli özellik: <strong>Belirlenimcilik</strong> (aynı girdi her zaman aynı karmayı üretir) ve <strong>Çığ etkisi</strong> (girdideki küçük değişiklik çok farklı karma üretir) ve <strong>Tek yönlülük</strong> (karmadan girdiyi çıkarmak hesaplamalı olarak anlamsızdır). Çıktı uzunluğu her algoritma için sabittir: MD5 için 32 onaltılık karakter, SHA-1 için 40, SHA-256 için 64 ve SHA-512 için 128.</p><h3>Gerçek kullanım</h3><p><strong>Şifre depolama:</strong> Sistemler şifreler yerine karmalar saklar — girişte yazdığınız şeyi karmalar ve karşılaştırırlar. Böylece veritabanı ihlali karmaları ortaya çıkarır, kullanılabilir şifreleri değil (özellikle tuzlama ile). <strong>Dosya bütünlüğü:</strong> Yazılım yayıncıları SHA-256 sağlama toplamları yayımlar; indirdikten sonra dosyayı karmalarsınız ve karşılaştırırsınız — eşleşme, bozulma veya kurcalama olmadığını kanıtlar. <strong>Veri tekilleştirme:</strong> Aynı dosyalar aynı karmayı paylaşır; bu yüzden depolama sistemleri kopyaları anında yakalar. <strong>Git ve blok zinciri:</strong> Her gönderim ve blok kendi karmasıyla tanımlanır; bu da kurcalamanın açık bir kaydını oluşturur.</p><h3>Güvenlik kılavuz ilkeleri</h3><p>Şifreler için asla ham MD5/SHA-256 kullanmayın — her kullanıcı için benzersiz tuzlarla özel şifre karma işlevleri (bcrypt ve Argon2) kullanın. Bütünlük denetimleri için SHA-256 veya SHA-512'yi tercih edin; ve MD5 ile SHA-1'i eski sayın. Ve unutmayın: karma oluşturma şifreleme değildir — veri uzunluğu desenlerini gizlemez ve “şifresi çözülemez”; bu yüzden gizlilik beklenen bir şeyi karmalamayın.</p><h3>Gizlilik notu</h3><p>Her şey yerel olarak Web Crypto API ile hesaplanır. Karmaladığınız metin — belki şifreler veya özel notlar — asla tarayıcınızdan ayrılmaz.</p></div> <div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./password-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-password-generator"/></svg></div><h3>Şifre Oluşturucu</h3><p>İstediğiniz uzunluk ve karakter kümesiyle güçlü, rastgele şifreler oluşturun. Yalnızca cihazınızda.</p></a><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Rastgele Sayı Oluşturucu</h3><p>Herhangi bir aralıkta güvenli rastgele sayılar oluşturun; benzersiz değer seçeneğiyle. Ücretsiz.</p></a><a class="tool-card" href="./coin-flip.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-coin-flip"/></svg></div><h3>Yazı Tura</h3><p>Sanal para atın ve yazı ya da tura görün; canlı istatistiklerle. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Parmak izini almak istediğiniz metni kutuya yazın ya da yapıştırın; bir kelime, bir cümle, bütün bir paragraf ya da bir kod bloğu, hepsi çalışır.</li><li>Özetlemeden önce metni dikkatle denetleyin. Sondaki bir boşluk, fazladan boş satır ya da tek büyük harf tümüyle farklı bir özet üretir.</li><li><strong>Generate Hashes</strong> düğmesine basın. Sonuç, tümüyle tarayıcınızın içinde hesaplanarak düğmenin altında neredeyse anında belirir.</li><li>Önce <strong>SHA-256</strong> değerini okuyun: tam metninizin benzersiz parmak izi olan 64 onaltılık karakter.</li><li>Altındaki <strong>Simple checksum</strong> değerine dikkat edin; yalnızca hızlı ve kaba bir parmak izi olarak yararlı kısa bir onaltılık sayıdır.</li><li>Bir özeti kopyalamak için fare ya da parmağınızla seçip her zamanki gibi kopyalayın; özetler her yere yapıştırılmaya hazır düz metindir.</li><li>Bir metni daha sonra doğrulamak için buraya yeniden yapıştırın ve yeni SHA-256 değerini sakladığınızla karşılaştırın; özdeş özetler özdeş metin demektir.</li><li>Çığ etkisini görmek isterseniz tek karakteri değiştirip yeniden üretin: yeni özet eskisiyle tümüyle ilgisiz görünecektir.</li><li>Bu araç yerel hesaplayıp hiçbir yere bir şey göndermese bile, hâlâ kullandığınız gerçek bir parolayı alışkanlıkla hiçbir web sitesine asla yapıştırmayın.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu özet oluşturucu gerçekten ücretsiz mi?</summary><p>Evet. SHA-256 özetleri ve sağlama toplamları oluşturmak sınırsız ve kayıt gerektirmeden tamamen ücretsizdir. Dilediğiniz kadar metni özetleyin.</p></details><details><summary>Metnim bir sunucuya yükleniyor mu?</summary><p>Hayır. Özet, tarayıcınızın içinde JavaScript ile kendi cihazınızda hesaplanır. Metniniz hiçbir yere gönderilmez, saklanmaz ya da günlüğe yazılmaz.</p></details><details><summary>Bu araç tam olarak ne çıkarır?</summary><p>İki değer: metninizin 64 onaltılık karakter olarak SHA-256 özeti ve onaltılık gösterilen basit 32 bitlik bir sağlama toplamı. MD5 ya da SHA-1 üretmez.</p></details><details><summary>SHA-256 neden her zaman 64 karakter uzunluğunda?</summary><p>SHA-256, girdi boyutu ne olursa olsun her zaman 256 bit çıktı üretir. Her karakterin 4 bit taşıdığı onaltılık yazımda bu tam 64 karakterdir.</p></details><details><summary>Bir özeti özgün metne geri çevirebilir miyim?</summary><p>Hayır. Özetleme tasarım gereği tek yönlüdür. Eşleşen metni bulmanın tek yolu girdileri tahmin edip biri eşleşene kadar özetlemektir; güçlü ve rastgele metin için bu olanaksızdır.</p></details><details><summary>Aynı metin her zaman aynı özeti verir mi?</summary><p>Evet, her zaman. SHA-256 belirlidir: aynı girdi her cihazda her seferinde aynı çıktıyı üretir. Bu güvenilirlik özetleri parmak izi olarak yararlı kılar.</p></details><details><summary>Yalnızca boşluk eklediğimde özetim neden değişti?</summary><p>Çünkü boşluk girdinin parçasıdır. Özetler kasıtlı olarak aşırı duyarlıdır; sondaki boşluk, satır sonu ya da büyük harf tümüyle farklı bir parmak izi yaratır.</p></details><details><summary>Bu araçla bir dosya özetleyebilir miyim?</summary><p>Hayır, bu araç yalnızca yazılan ya da yapıştırılan metni özetler. Dosyalar için bilgisayarınızda dosya baytlarını doğrudan okuyan özel bir dosya özeti aracı kullanın.</p></details><details><summary>SHA-256 parolaları saklamak için güvenli mi?</summary><p>Tek başına hayır. Burada SHA-256 hızlı ve tuzsuzdur; saldırganlar saniyede milyarlarca parola tahmin edebilir. Gerçek sistemler bcrypt ya da Argon2 gibi yavaş ve tuzlu işlevler kullanır.</p></details><details><summary>Basit sağlama toplamı ne işe yarar?</summary><p>Hızlı karşılaştırmalar ve kazara değişiklikleri yakalamak için kullanışlı, küçük 32 bitlik bir parmak izidir. Kolayca çakışır; güvenliğin önemli olduğu yerde asla kullanmayın.</p></details><details><summary>Urduca, Arapça ya da emoji karakterleri doğru özetleniyor mu?</summary><p>Evet. Metniniz önce standart kodlama olan UTF-8 baytları olarak kodlanır; İngilizce olmayan metin ve emojiler, öteki doğru SHA-256 araçlarındaki gibi tam özetlenir.</p></details><details><summary>Boş metin hangi özeti üretir?</summary><p>Boş dizenin e3b0c442 ile başlayan ünlü SHA-256 değeri ve 0 sağlama toplamı. Aracın doğru çalıştığını gösteren kullanışlı bir sınamadır.</p></details></div><div class="tool-guide"><h2>Hash Oluşturucu — eksiksiz rehber</h2>
+<p>Özet, metnin parmak izidir. Bir kelime, bir sayfa ya da bütün bir kitap verin; tam o girdiyi ve başka hiçbir şeyi temsil eden sabit uzunlukta bir karakter dizisi çıksın. Tek harfi değiştirin, parmak izi tümüyle değişsin; metni özdeş tutun, parmak izi hiç değişmesin. Bu araç, yazdığınız ya da yapıştırdığınız her şeyin SHA-256 özetini ve küçük basit bir sağlama toplamını tümüyle tarayıcınızın içinde hesaplar; metniniz asla yüklenmez, bu yüzden özel notların, kod parçalarının ve belgelerin parmak izini tam güvenlikle, her zaman ve her cihazdan, hesap açmadan ve kurulum yapmadan alabilirsiniz.</p>
+<h3>Özet işlevi nedir</h3>
+<p>Özet işlevi, her boyuttaki girdiyi sabit boyutlu çıktıya çeviren matematiksel bir tariftir. Aynı girdi her zaman aynı çıktıyı verir, farklı girdiler neredeyse her zaman farklı çıktılar verir ve süreç yalnızca tek yönde işler: parmak izi verildiğinde onu yapan metni yeniden kuramazsınız.</p>
+<p>Bunu bir zarfın üzerindeki mühür gibi düşünün. Mühür mektubu içermez ve mektubu göstermek için açılamaz; ama biri içeriği kurcalarssa mühür artık eşleşmez. Özetler dijital metne tam o kurcalamayı gösteren mührü verir; bu yüzden yazılım indirmelerinden blok zincirlerine kadar her yerde görünürler.</p>
+<p>Parmak izinin metni kısaltmadığını ya da özetlemediğini de unutmayın; kelimelerinin hiçbirini taşımaz, konusunu ya da dilini ondan okuyamazsınız. İki metin konu, üslup ve paragraf uzunluğunda ortak olabilir ve parmak izleri tümüyle farklı olabilir; iki metin her şeyde ayrılabilir ve parmak izleri karakter karakter aynı uzunlukta olabilir. Parmak izi bir kimliktir, özet değildir; ikisini karıştırmak birçok hatanın kaynağıdır.</p>
+<h3>Yalın sözlerle SHA-256</h3>
+<p>SHA-256, Amerika Birleşik Devletleri Ulusal Güvenlik Ajansı tarafından tasarlanan ve 2001 yılında yayımlanan SHA-2 ailesine aittir. Adındaki 256, çıktısının boyutudur: 0 ile 9 arasındaki rakamlar ve a ile f arasındaki harfler kullanılarak 64 onaltılık karakter olarak gösterilen 256 bit.</p>
+<p>İçeride metninizi 64 baytlık bloklar hâlinde, her girdi bitini bütün çıktıya yayan 64 tur karıştırma işleminden geçirir: toplamalar, döndürmeler ve mantıksal işlevler. O aritmetiği izlemeniz hiç gerekmez; önemli olan sonucun gücüdür. Kimse aynı SHA-256 değerine sahip iki farklı metin üretmenin ya da bir özetten metnine geri gitmenin pratik yolunu bulamadı.</p>
+<p>Bu yüzden görmediğiniz birçok sistem ona dayanır: yazılım güncellemeleri paketleri kurmadan önce bütünlüğünü onunla doğrular, yedekler neyin gerçekten değiştiğine karar vermek için dosyaları onunla karşılaştırır ve depolar içeriği onunla adlandırır, böylece aynı şey iki kez saklanmaz. Bu sistemler sessizce çalıştığında parmak izi arka planda iş görür.</p>
+<h3>Basit sağlama toplamı ve sınırları</h3>
+<p>Bu araç SHA-256 değerinin altında basit bir sağlama toplamı gösterir: çalışan toplamı art arda 31 ile çarpıp sonraki karakter kodunu ekleyerek kurulan ve sonucu onaltılık gösterilen 32 bitlik bir sayı. Programlama dillerinin özet tabloları için içeride kullandığı hızlı özet ailesindendir.</p>
+<p>Onu bir mühür değil, kaba bir etiket sayın. Yalnızca 32 bit ile yaklaşık 4,3 milyar olası değer vardır; bu yüzden çakışmalar, yani aynı sağlama toplamına sahip farklı metinler, kolay bulunur ve metin değiştiğinde değer öngörülebilir biçimde değişir. Kazara düzenlemeleri yakalamak ya da hızlı karşılaştırmalar için uygundur, güvenlik için yararsızdır. Önemli olduğunda SHA-256 değerini belirtin.</p>
+<h3>Uygulamalı örnek: abc kelimesini özetlemek</h3>
+<p>Üç harfi, abc, yazın ve Generate Hashes düğmesine basın. SHA-256 değeri ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad olur; SHA-2 standardının kendisinde yayımlanan ünlü sınama değeri, bu aracın gerçek SHA-256 hesapladığını doğrulamanızı sağlar. Basit sağlama toplamı onaltılık 17862 değeridir.</p>
+<p>Şimdi girdiyi yalnızca son harfi değiştirerek abd yapın. Sağlama toplamı 17862 değerinden 17863 değerine zar zor kıpırdar; SHA-256 ise tümüyle tanınmaz olur ve ilkiyle görünür hiçbir örüntüyü paylaşmaz. Bu karşıtlık dersin tamamıdır: sağlama toplamları sürüklenir, kriptografik özetler çığ gibi yuvarlanır.</p>
+<h3>Tek küçük değişiklik neden her şeyi çevirir</h3>
+<p>Çığ etkisi kasıtlıdır. SHA-256, tek girdi bitini çevirmenin çıktı bitlerinin yaklaşık yarısını öngörülemez biçimde çevirmesi için tasarlanmıştır. Bir belge ile tek virgülü taşınmış aynı belgenin özetleri bu yüzden tümüyle ilgisiz görünür ve yalnızca özetlerden metinlerin neredeyse özdeş olduğunu söylemenin yolu yoktur.</p>
+<p>Aynı nedenle özet, metnin nerede ya da ne kadar değiştiğini söyleyemez; yalnızca değiştiğini söyler. Uzun bir sözleşmenin iki kopyasının parmak izleri farklıysa ayrımın yerini bulmak için metinleri paragraf paragraf karşılaştırmalısınız. Özet mükemmel bir alarm zilidir ama harita değildir; aramanız gerektiğini söyler, nereye bakacağınızı söylemez.</p>
+<p>Doğrulamayı güvenilir kılan bu duyarlılıktır. İndirilen bir dosya, kopyalanan bir paragraf ya da iletilen bir ileti herhangi bir biçimde değiştirilmişse, kötü niyetle ya da kopyalama hatasıyla, özeti özgün parmak iziyle eşleşmez ve bir şeyin değiştiğini anında bilirsiniz.</p>
+<h3>Metin kodlaması: kelimeleriniz bayta nasıl dönüşür</h3>
+<p>Özetler görünür karakterlerde değil baytlarda çalışır; bu yüzden metnin önce kodlanması gerekir. Bu araç, özetlemeden önce girdinizi webin evrensel standardı UTF-8 olarak kodlar. İngilizce harfler birer bayt, Urduca, Arapça, Hintçe ve Farsça karakterler iki ya da üç bayt, emojilerin çoğu dört bayt alır.</p>
+<p>UTF-8 standart olduğu için Urduca bir şiir dizesi için burada aldığınız özet, öteki her doğru SHA-256 aracının aynı dize için ürettiği özetle eşleşir. Kodlama uyumsuzlukları iki aracın anlaşamamasının olağan nedenidir: başka bir program aynı görünür metni UTF-16 olarak özetlediyse, ekranda hiçbir şey farklı görünmese bile parmak izi farklı olur.</p>
+<h3>Özetler, şifreleme ve kodlama karşılaştırması</h3>
+<p>Bu üçü sık karıştırılır. Base64 gibi kodlama veriyi yalnızca başka bir alfabeyle yeniden yazar ve kolayca tersine döner; hiçbir şeyi gizlemez. Şifreleme veriyi bir anahtarla karıştırır, böylece yalnızca anahtar sahipleri çözebilir; tasarım gereği tersine çevrilebilir. Özetleme ikisi de değildir: anahtar da tersi de yoktur, yalnızca parmak izi vardır.</p>
+<p>Yanlışı seçmek gerçek zarar verir. Bir parolayı Base64 ile kodlamak onu hiç korumaz. Yalnızca doğrulamanız gereken veriyi şifrelemek anahtar yönetimi yükü ekler. Daha sonra geri okumanız gereken veriyi özetlemek onu yok eder. Aracı işe uydurun: taşıma için kodlayın, gizlilik için şifreleyin, bütünlük için özetleyin.</p>
+<h3>Metin özetinin gerçek kullanımları</h3>
+<p>Doğrulama gündelik kullanımdır: önemli bir duyurunun, fiyat listesinin ya da koşul kümesinin SHA-256 değerini yayımlayın; herkes daha sonra okuduğu metnin sizin yayımladığınız metin olduğunu doğrulayabilir. Geliştiriciler sürümler arasındaki sessiz değişiklikleri yakalamak için kod parçalarının, yapılandırma bloklarının ve sınama verisinin parmak izini alır.</p>
+<p>Özetler yinelenmeleri de kaldırır ve tanımlar. Aynı özete sahip iki belge aynı belgedir; saklama sistemleri tek kopya tutar. Yazarlar taslağı özel tutup özeti paylaşarak bir sürümün bir tarihte var olduğunu kanıtlayabilir. Kısa bir sağlama toplamı bile iki uzun listeyi gözle karşılaştırırken yardımcı olur: sağlama toplamları farklıysa listeler bir yerde farklıdır.</p>
+<p>Öğretmenler ve araştırmacılar için pratik bir kullanım daha vardır: soru metninin ya da yanıt anahtarının parmak izini dağıtımdan önce alın; her öğrenci daha sonra elindeki kopyanın tek kelimesi değiştirilmemiş resmî kopya olduğunu doğrulayabilir. Çevirmenler de işe başlamadan önce kaynak metnin parmak izini alır; kaynak çeviri sırasında değişirse yeni özet değişikliği paragraflarda yitmeden anında ortaya çıkarır.</p>
+<h3>Parolalar: yapılmaması gerekenler</h3>
+<p>Bir parolanın kendisi yerine SHA-256 değerini saklamak çekicidir ve bu içgüdü yarı yarıya doğrudur; ama yalın SHA-256 çok hızlıdır. Modern donanım saniyede milyarlarca tahmin dener ve yaygın parolalar anlar içinde düşer. Tuzsuz SHA-256 parola özetlerinden oluşan bir veritabanı, düz metinden ancak biraz daha güvenlidir.</p>
+<p>Doğru parola saklama, kasıtlı olarak yavaş ve tuzlu işlevler kullanır: bcrypt, scrypt ya da Argon2. Her parola kendi rastgele tuzunu alır ve her tahmin gerçek zamana mal olur. Bu aracı öğrenmek ve metin doğrulamak için kullanın, giriş sistemi kurmak için asla kullanmayın ve yerel hesaplama olsun ya da olmasın, canlı bir parolayı alışkanlıkla hiçbir web sitesine yapıştırmayın.</p>
+<h3>Metni doğrulamak ve değişiklikleri yakalamak</h3>
+<p>Pratik bir düzen: önemli bir metin aldığınızda, sözleşme sözleri, telefonda okunan banka ayrıntıları, bir forumdan kod parçası, onu özetleyin ve parmak izini tarih notuyla saklayın. Daha sonra ona göre davranmadan önce kullanacağınız kopyayı özetleyip karşılaştırın. Eşleşen özetler, metnin bayt bayt aldığınız şey olduğu anlamına gelir.</p>
+<p>Özetler farklıysa önce olağan kuşkulu kişileri arayın: kopyalamadan kalan sondaki boşluk, düzenleyicinizin eklediği satır sonu, düz tırnakların yerini alan kıvrık tırnaklar ya da otomatik düzeltmenin değiştirdiği büyük harf. Kötü bir şey varsaymadan önce metni yalın bir düzenleyiciye yapıştırın, uçlarını kırpın ve yeniden özetleyin.</p>
+<h3>Gizlilik: cihazınızda hesaplanır</h3>
+<p>Özetleme kodu tarayıcınızda çalışır. Metniniz yüklenmez, saklanmaz ve günlüğe yazılmaz; sekmeyi kapatın, gider. Bu, aracı özel belgelerin, yayımlanmamış yazıların, şirket içi sayıların ve kişisel notların parmak izini almak için güvenli kılar.</p>
+<p>Kusursuz gizlilikte bile bir uyarı kalır: kısa ve tahmin edilebilir bir metnin özeti tahminle tersine çevrilebilir. Dört basamaklı bir PIN ya da tek yaygın kelimenin SHA-256 değerini yayımlarsanız herkes bütün olasılıkları özetleyip sizinkini bulabilir. Girdi sayılabilecek kadar küçük olduğunda parmak izleri bütünlüğü korur, gizliliği değil.</p>
+<p>Benimsemeye değer son bir alışkanlık: doğrulama için bir özet paylaştığınızda onu metnin kendisinden ayrı bir kanaldan paylaşın; örneğin metin e-postayla, parmak izi mesajla gitsin. Metni aktarım sırasında değiştirebilen biri, eşlik eden özeti de uyacak biçimde değiştirebilir ve mühür hiçbir şeyi kanıtlamaz. Ayrı kanallar, parmak izini bir etiketten kanıta dönüştüren şeydir.</p>
+<h3>Bu aracın sınırları</h3>
+<p>Bu oluşturucu yazdığınız ya da yapıştırdığınız metni özetler. Dosyaları özetlemez, MD5, SHA-1 ya da SHA-512 sunmaz ve tuz eklemez; çıktı, tam girdinizin yalın ve standart SHA-256 değeridir ki öteki araçlara karşı doğrulama için tam istediğiniz budur.</p>
+<p>Özetin tarih ya da imza taşımadığını da anımsayın: iki metnin özdeş olduğunu kanıtlar, metni kimin ne zaman yazdığını kanıtlamaz. Köken ya da zaman kanıtına gereksiniminiz varsa parmak izinin üstüne dijital bir imza ya da güvenilir bir zaman damgası gerekir, yalnızca parmak izi yetmez. Aracın ne yapmadığını bilmek, onu doğru kullanmanın parçasıdır.</p>
+<p>Kopyalama düğmesi de yoktur; özeti seçip 64 karakterin tamamını aldığınızdan emin olarak elle kopyalayın. Aşırı uzun yapıştırmalar yalnızca tarayıcınızın belleğiyle sınırlıdır ve bir romanı özetlemek yine de hızla biter. Bu sınırlar içinde araç tek standart işi tam, özel ve ücretsiz yapar.</p>
+<p>Bütün bir dosyayı, indirilen bir programı ya da arşivi özetlemeniz gerekirse işletim sisteminin o iş için özel aracını kullanın; çünkü dosya baytlarını, satır sonlarını ya da kodlamayı değiştirebilecek bir metin düzenleyiciden geçirmeden olduğu gibi okur. Metinler, parçalar ve paragraflar için bu araç daha hızlıdır: yapıştırın, özetleyin ve saniyeler içinde karşılaştırın.</p>
+</div> <div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./password-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-password-generator"/></svg></div><h3>Şifre Oluşturucu</h3><p>İstediğiniz uzunluk ve karakter kümesiyle güçlü, rastgele şifreler oluşturun. Yalnızca cihazınızda.</p></a><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Rastgele Sayı Oluşturucu</h3><p>Herhangi bir aralıkta güvenli rastgele sayılar oluşturun; benzersiz değer seçeneğiyle. Ücretsiz.</p></a><a class="tool-card" href="./coin-flip.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-coin-flip"/></svg></div><h3>Yazı Tura</h3><p>Sanal para atın ve yazı ya da tura görün; canlı istatistiklerle. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-hash-generator-online.html"><h3>Çevrimiçi ücretsiz SHA-256 hash'i nasıl oluşturulur (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz hash oluşturucuyla tarayıcınızda herhangi bir metnin SHA-256 hash'ini oluşturun. Adım adım 2026 rehberi: indirmeleri doğrulama, sağlama toplamı ve hash'in yapamayacakları.</p></a><a class="tool-card" href="../blog/password-security-best-practices.html"><h3>En iyi şifre güvenliği yöntemleri (2026) | Ücretsiz Gizlilik Araçları</h3><p>En iyi şifre güvenliği yöntemleriyle her hesabı güvenceye alın. Uzunluğun neden karmaşıklıktan daha iyi olduğunu, şifre oluşturucunun nasıl kullanılacağını ve hesapların hacklenmesine yol açan hataları öğrenin.</p></a><a class="tool-card" href="../blog/how-to-random-number-online.html"><h3>Çevrimiçi ücretsiz rastgele sayı nasıl oluşturulur (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz güvenli rastgele sayılar oluşturmayı öğrenin — herhangi bir aralık, 1000 sayıya kadar, benzersiz sayılar seçeneğiyle. Çekiliş ve örnekleme örnekleriyle adım adım rehber.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

@@ -45,14 +45,111 @@
       "operatingSystem": "Any",
       "isAccessibleForFree": true,
       "browserRequirements": "Requires JavaScript",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is it really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks." } },
-        { "@type": "Question", "name": "Is my data private?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. All processing happens locally in your browser. Your numbers are never uploaded to any server." } },
-        { "@type": "Question", "name": "Does this include taxes and insurance?", "acceptedAnswer": { "@type": "Answer", "text": "No — this calculates principal and interest only. Property tax, insurance (PITI) and HOA fees are extra and vary by location." } }
+        {
+          "@type": "Question",
+          "name": "Is this mortgage calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every calculation, every scenario and every comparison is free, with no sign-up, no account and no limit on how many times you run the numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does this calculator include — and what does it leave out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It calculates principal and interest only: the loan amount, the fixed monthly payment, the total of all payments, the total interest and the interest share. It does not include property tax, homeowner's insurance, private mortgage insurance (PMI) or HOA fees, so your real monthly bill will be higher than the figure shown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the monthly payment calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With the standard amortisation formula: M = P × r(1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount (home price minus down payment), r is the monthly interest rate (annual rate divided by 12) and n is the number of monthly payments (years × 12). The payment stays the same every month for a fixed-rate loan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the default numbers show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The page opens with a $300,000 home, a $60,000 down payment, 6% interest and a 30-year term. That is a $240,000 loan costing $1,438.92 a month, $518,011.65 in total payments and $278,011.65 of interest — 53.7% of everything paid is interest. Change any number and the results update instantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a bigger down payment change things?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every extra dollar of deposit is a dollar you do not borrow, so the monthly payment and total interest both fall in proportion. On the default example, raising the deposit from $60,000 to $90,000 cuts the loan to $210,000 and the payment to about $1,259.06 a month. A deposit of 20% or more also usually avoids PMI, the extra insurance lenders charge on small deposits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a 15-year or 30-year mortgage better?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your budget. On a $240,000 loan at 6%, 30 years costs $1,438.92 a month and $278,011.65 in interest; 15 years costs $2,025.26 a month but only $124,546.15 in interest — about $153,000 saved. The shorter term builds equity faster and costs far less overall, but the higher payment must still leave room in your monthly budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much difference does the interest rate make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A large one. On a $240,000 loan over 30 years, 5% costs $1,288.37 a month, 6% costs $1,438.92 and 7% costs $1,596.73. Each extra percentage point adds roughly $150 a month and tens of thousands in total interest, which is why comparing lenders and improving your credit score before applying matters so much."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the interest share figure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It shows what percentage of all the money you will pay over the loan is interest rather than repayment of the amount borrowed. On the default 30-year example it is 53.7% — more than half of every payment, on average, goes to the lender. Shortening the term or lowering the rate brings the share down sharply; at 15 years in the same example it falls to 34.2%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this for a zero-interest or family loan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter 0 as the interest rate and the calculator simply divides the loan amount by the number of monthly payments, with total interest of zero. That is useful for family loans, employer advances or any repayment plan where no interest is charged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work for currencies other than dollars?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The arithmetic is currency-neutral: enter your price, deposit and rate in rupees, dirhams, euros or any other currency and the payment comes out in the same currency. Only the dollar sign in the display stays fixed, so read the numbers and mentally replace the symbol with your own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do early payments contain so much interest?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because interest is charged on the balance still owed, which is largest at the start. In the first years most of each fixed payment is interest and only a little reduces the loan; near the end the balance is small, so most of the payment is principal. This calculator shows the totals rather than a month-by-month schedule, but the interest share figure reveals the overall effect."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The calculation runs entirely in your browser. Your home price, deposit and rate are never uploaded, stored on a server or shared, and nothing is saved when you close the page. You can test sensitive budget scenarios without creating an account or handing your numbers to a lender's marketing list."
+          }
+        }
       ]
     }
   ]
@@ -111,9 +208,47 @@ document.getElementById('mo-calc').addEventListener('click',calc);
 calc();
 })();
 </script>
-<div class="howto"><h2>How to use</h2><ol><li>Enter the <strong>home price</strong> and your <strong>down payment</strong>.</li><li>Enter the <strong>annual interest rate</strong> and pick a <strong>loan term</strong>.</li><li>See your <strong>monthly payment</strong>, total interest and total cost instantly.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your numbers are never uploaded to any server.</p></details><details><summary>Does this include taxes and insurance?</summary><p>No — this calculates principal and interest only. Property tax, insurance (PITI) and HOA fees are extra and vary by location.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Mortgages</h2><p>A mortgage payment has two parts: <strong>principal</strong> (paying down what you borrowed) and <strong>interest</strong> (the lender's charge). Early payments are mostly interest; later ones are mostly principal. The formula is M = P × r(1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount, r the monthly rate and n the number of payments.</p><p>Two choices change everything: a <strong>larger down payment</strong> shrinks the loan (and can remove PMI, the extra insurance on small down payments), and a <strong>shorter term</strong> (15 vs 30 years) raises the monthly payment but can save tens of thousands in interest. Example: a $240,000 loan at 6% costs about $1,439/month over 30 years but about $2,026/month over 15 years — while total interest falls from roughly $278,000 to $125,000. This calculator covers principal and interest only; add local tax, insurance and HOA fees for your true monthly bill.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Enter the <strong>Home Price</strong> — the full price you expect to pay for the property, before any deposit is taken off.</li><li>Enter your <strong>Down Payment</strong>: the cash you will pay upfront. The calculator subtracts it from the price to get the loan amount, so a bigger deposit means a smaller loan.</li><li>Enter the <strong>Annual Interest Rate (%)</strong> your lender quoted, for example 6 or 6.25. Use the yearly rate, not a monthly one — the calculator converts it for you.</li><li>Pick the <strong>Loan Term</strong>: 30, 20, 15 or 10 years. A shorter term means higher monthly payments but far less interest over the life of the loan.</li><li>Read the results, which update instantly as you type: loan amount, monthly payment, total of all payments, total interest, and what share of everything you pay is interest.</li><li>Press <strong>Calculate</strong> at any time to refresh the figures after changing several boxes at once, although typing in any box already recalculates automatically.</li><li>Try a second scenario: raise the down payment or shorten the term and watch the total interest fall. Comparing two or three scenarios is where this calculator earns its keep.</li><li>Remember what is missing: the result is principal and interest only. Add property tax, homeowner's insurance, PMI and HOA fees yourself for the true monthly bill.</li><li>If you see a message that the down payment must be less than the home price, check your two numbers — the loan amount has to be above zero for a mortgage to exist.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this mortgage calculator free?</summary><p>Yes. Every calculation, every scenario and every comparison is free, with no sign-up, no account and no limit on how many times you run the numbers.</p></details><details><summary>What does this calculator include — and what does it leave out?</summary><p>It calculates principal and interest only: the loan amount, the fixed monthly payment, the total of all payments, the total interest and the interest share. It does not include property tax, homeowner's insurance, private mortgage insurance (PMI) or HOA fees, so your real monthly bill will be higher than the figure shown.</p></details><details><summary>How is the monthly payment calculated?</summary><p>With the standard amortisation formula: M = P × r(1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount (home price minus down payment), r is the monthly interest rate (annual rate divided by 12) and n is the number of monthly payments (years × 12). The payment stays the same every month for a fixed-rate loan.</p></details><details><summary>What do the default numbers show?</summary><p>The page opens with a $300,000 home, a $60,000 down payment, 6% interest and a 30-year term. That is a $240,000 loan costing $1,438.92 a month, $518,011.65 in total payments and $278,011.65 of interest — 53.7% of everything paid is interest. Change any number and the results update instantly.</p></details><details><summary>How does a bigger down payment change things?</summary><p>Every extra dollar of deposit is a dollar you do not borrow, so the monthly payment and total interest both fall in proportion. On the default example, raising the deposit from $60,000 to $90,000 cuts the loan to $210,000 and the payment to about $1,259.06 a month. A deposit of 20% or more also usually avoids PMI, the extra insurance lenders charge on small deposits.</p></details><details><summary>Is a 15-year or 30-year mortgage better?</summary><p>It depends on your budget. On a $240,000 loan at 6%, 30 years costs $1,438.92 a month and $278,011.65 in interest; 15 years costs $2,025.26 a month but only $124,546.15 in interest — about $153,000 saved. The shorter term builds equity faster and costs far less overall, but the higher payment must still leave room in your monthly budget.</p></details><details><summary>How much difference does the interest rate make?</summary><p>A large one. On a $240,000 loan over 30 years, 5% costs $1,288.37 a month, 6% costs $1,438.92 and 7% costs $1,596.73. Each extra percentage point adds roughly $150 a month and tens of thousands in total interest, which is why comparing lenders and improving your credit score before applying matters so much.</p></details><details><summary>What is the interest share figure?</summary><p>It shows what percentage of all the money you will pay over the loan is interest rather than repayment of the amount borrowed. On the default 30-year example it is 53.7% — more than half of every payment, on average, goes to the lender. Shortening the term or lowering the rate brings the share down sharply; at 15 years in the same example it falls to 34.2%.</p></details><details><summary>Can I use this for a zero-interest or family loan?</summary><p>Yes. Enter 0 as the interest rate and the calculator simply divides the loan amount by the number of monthly payments, with total interest of zero. That is useful for family loans, employer advances or any repayment plan where no interest is charged.</p></details><details><summary>Does it work for currencies other than dollars?</summary><p>The arithmetic is currency-neutral: enter your price, deposit and rate in rupees, dirhams, euros or any other currency and the payment comes out in the same currency. Only the dollar sign in the display stays fixed, so read the numbers and mentally replace the symbol with your own.</p></details><details><summary>Why do early payments contain so much interest?</summary><p>Because interest is charged on the balance still owed, which is largest at the start. In the first years most of each fixed payment is interest and only a little reduces the loan; near the end the balance is small, so most of the payment is principal. This calculator shows the totals rather than a month-by-month schedule, but the interest share figure reveals the overall effect.</p></details><details><summary>Is my data private?</summary><p>Yes. The calculation runs entirely in your browser. Your home price, deposit and rate are never uploaded, stored on a server or shared, and nothing is saved when you close the page. You can test sensitive budget scenarios without creating an account or handing your numbers to a lender's marketing list.</p></details></div>
+<div class="tool-guide">
+<h2>Mortgage Calculator — Complete Guide</h2>
+<h3>What is a mortgage calculator?</h3>
+<p>A mortgage calculator answers the question every home buyer asks first: if I borrow this much, at this rate, for this long, what will I pay each month — and what will the loan cost me in total? You give it four numbers — home price, down payment, annual interest rate and loan term — and it returns the loan amount, the fixed monthly payment of principal and interest, the total of all payments, the total interest, and the share of your money that goes to interest rather than to owning the home.</p>
+<p>Those five figures turn a vague worry into a plan. The monthly payment tells you whether the home fits your budget. The total interest tells you what the borrowing itself costs, which is often more than the house. And by changing one number at a time — a bigger deposit, a shorter term, a lower rate — you can see which lever helps you most before you ever talk to a lender.</p>
+<h3>How this calculator works</h3>
+<p>The four inputs sit at the top: Home Price and Down Payment in money, Annual Interest Rate as a yearly percentage, and Loan Term as a choice of 30, 20, 15 or 10 years. The loan amount is simply the price minus the deposit. Results appear below and recalculate instantly whenever you type in a box or change the term; the Calculate button refreshes them on demand as well. The page opens with a worked example already filled in — $300,000 price, $60,000 deposit, 6% over 30 years — so you can see the shape of the answer before entering your own numbers.</p>
+<p>Two details are worth knowing. First, if the down payment equals or exceeds the home price, there is no loan to calculate and the tool tells you so instead of showing nonsense. Second, the figures are principal and interest only, as the note under the results says: property tax, homeowner's insurance, PMI and HOA fees are not included. Treat the monthly figure as the core of your payment, then add those local costs for the true bill.</p>
+<h3>The mortgage formula, in plain words</h3>
+<p>Lenders use a standard formula called amortisation: M = P × r(1+r)^n ÷ ((1+r)^n − 1). P is the amount borrowed. r is the monthly interest rate — the annual rate divided by 100, then by 12. n is the total number of monthly payments, so a 30-year loan has n = 360. The formula finds the one fixed monthly payment that exactly pays off the loan, with interest, by the final month — no more, no less.</p>
+<p>You do not need to compute it by hand; that is what this page is for. But understanding its shape helps you read the results. The payment rises with the amount borrowed and with the rate, and falls as the term lengthens — but total interest moves the other way, growing with a longer term because the balance is owed for more months. Every mortgage decision is a trade between the monthly figure and the total figure, and the formula is where that trade is priced.</p>
+<h3>Principal and interest: where each payment goes</h3>
+<p>Every monthly payment has two parts. Principal is repayment of the money you borrowed — the part that builds your ownership, called equity. Interest is the lender's charge for letting you use their money, calculated each month on the balance you still owe. Because the balance is largest at the beginning, early payments are mostly interest; because it shrinks over time, late payments are mostly principal. The fixed payment stays the same, but its ingredients change completely across the life of the loan.</p>
+<p>This is why the total interest on a long loan shocks people. On the default example — $240,000 at 6% over 30 years — you pay $518,011.65 in total, of which $278,011.65 is interest: the interest alone is more than the amount borrowed. The interest share figure, 53.7% here, compresses that story into one number. Anything that shrinks the balance faster — a bigger deposit, a shorter term, extra payments — cuts the interest because there is less balance for it to be charged on.</p>
+<h3>The down payment: your first lever</h3>
+<p>The down payment is the cash you pay upfront, and the calculator subtracts it from the price to find the loan. Its effect is direct and proportional: borrow 10% less and the payment and total interest both fall by about 10%. On a $300,000 home at 6% over 30 years, a $30,000 deposit (10%) leaves a $270,000 loan costing about $1,618.79 a month, while a $90,000 deposit (30%) leaves $210,000 costing about $1,259.06. Same house, same rate — a difference of roughly $360 every month.</p>
+<p>The deposit has a second effect the calculator does not show: private mortgage insurance, or PMI. Lenders usually require it when the deposit is under 20% of the price, adding a monthly charge until your equity reaches that level. Reaching 20% therefore saves twice — a smaller loan and no PMI. The trade-off is cash: money locked in the deposit is not available for moving costs, repairs or an emergency fund, so the biggest possible deposit is not automatically the wisest.</p>
+<h3>Choosing the term: 10, 15, 20 or 30 years</h3>
+<p>The term menu offers four lengths, and comparing them is the most instructive thing you can do on this page. Take the $240,000 loan at 6%. Over 30 years the payment is $1,438.92 and total interest $278,011.65. Over 20 years the payment rises to $1,719.43 but interest falls to $172,664.29. Over 15 years the payment is $2,025.26 and interest $124,546.15. The pattern is consistent: each shortening raises the monthly bill by a few hundred while cutting total interest by tens of thousands.</p>
+<p>Which is right depends on your monthly budget and your other goals. A longer term keeps payments low and flexible — you can usually pay extra voluntarily, but you cannot pay less than the required amount in a hard month. A shorter term forces faster equity building and far lower total cost, and lenders often offer slightly lower rates for it. Run your own numbers at two terms and look at both figures, monthly and total, before deciding.</p>
+<h3>The interest rate: small numbers, large consequences</h3>
+<p>The rate looks like the smallest number on the page and behaves like the largest. On $240,000 over 30 years, moving from 5% to 6% raises the payment from $1,288.37 to $1,438.92; moving to 7% raises it to $1,596.73. That is roughly $150 a month per percentage point, and over 360 payments the total interest grows by more than $50,000 per point. Even a quarter-point matters: at 6.25% instead of 6%, the same loan costs about $1,477.72 a month, roughly $39 more, every month for thirty years.</p>
+<p>Two lessons follow. First, the rate you are offered is worth shopping for: quotes from several lenders, a better credit score, a larger deposit and a shorter term can all improve it, and the calculator lets you price each improvement before you commit. Second, when rates are high, the term and deposit levers matter even more, because interest is a bigger share of every payment. Enter the rate as the annual figure your lender quotes — the tool divides it into monthly terms for you.</p>
+<h3>What the calculator leaves out: tax, insurance, PMI and HOA</h3>
+<p>The result is principal and interest only, and the note under the calculator says so plainly. A real monthly housing bill usually adds property tax (often collected monthly by the lender and held in escrow), homeowner's insurance, private mortgage insurance if your deposit is under 20%, and homeowners association fees where they apply. Together these can add a substantial amount on top of the figure shown here, and they vary by location, property and lender — which is exactly why a general calculator cannot include them honestly.</p>
+<p>Use the tool in two steps. First find the principal-and-interest payment that fits your budget with room to spare. Then ask the lender or agent for the local tax, insurance, PMI and HOA figures and add them. If the total still fits comfortably, the home is affordable; if the core payment already stretches you, the extras will break the budget. Planning with the full bill, not the headline payment, is how buyers avoid the commonest mortgage mistake.</p>
+<h3>Worked example: reading a result line by line</h3>
+<p>Leave the defaults in place: home price $300,000, down payment $60,000, rate 6%, term 30 years. The first result line, loan amount $240,000, is the price minus the deposit — the sum actually borrowed. The second, monthly payment $1,438.92, is the fixed principal-and-interest amount due every month for 360 months. The third, total of 360 payments $518,011.65, is that monthly figure multiplied out. The fourth, total interest $278,011.65, is the total minus the amount borrowed: the price of the loan itself.</p>
+<p>The fifth line, interest share 53.7%, says more than half of all the money you hand over is interest. Now change only the term to 15 years: the payment becomes $2,025.26, total interest falls to $124,546.15 and the interest share drops to 34.2%. Nothing else moved, yet the loan became about $153,000 cheaper in exchange for about $586 more per month. Reading results this way — one change at a time — turns the calculator from an answer machine into a decision tool.</p>
+<h3>Using scenarios to plan a purchase</h3>
+<p>The practical way to use this page is backwards from your budget. Decide the monthly principal-and-interest payment you can comfortably carry, then adjust the price, deposit and term until the result fits. If a home is slightly out of reach, test the three levers in turn: a larger deposit if you have savings, a longer term if the monthly figure is the binding constraint, or a lower price if neither works. Each test takes seconds and updates instantly, so you can explore a whole range of homes before viewing any of them.</p>
+<p>Scenarios also prepare you for the lender conversation. Arriving knowing that 6% versus 6.25% costs you about $39 a month, or that a 20-year term saves over $100,000 in interest against 30 years on the same loan, makes you a harder negotiator and a calmer borrower. Save your two or three best scenarios — the numbers are simple enough to note down — and compare any real quote against them line by line.</p>
+<h3>Common mistakes when using a mortgage calculator</h3>
+<ul><li><strong>Forgetting the extras:</strong> tax, insurance, PMI and HOA sit on top of the figure shown. Budget for the full bill.</li><li><strong>Entering a monthly rate:</strong> the box wants the annual rate. Typing a monthly figure makes the loan look almost free.</li><li><strong>Confusing price with loan:</strong> the payment is based on price minus deposit. A $300,000 home with $60,000 down is a $240,000 loan.</li><li><strong>Judging by the monthly figure alone:</strong> a longer term lowers the payment but can double the total interest. Always read both.</li><li><strong>Stretching to the maximum:</strong> if the payment only just fits today, repairs, rate changes on other debts or a job gap will break it. Leave margin.</li><li><strong>Ignoring the deposit's second effect:</strong> under 20% down usually means PMI on top. Reaching 20% saves twice.</li></ul>
+<p>Most of these mistakes come from treating the first number the calculator shows as the whole answer. The five result lines together — especially total interest and interest share — tell the fuller story, and a minute spent comparing scenarios prevents years of overpaying.</p>
+<h3>Privacy, limits and a short history of mortgages</h3>
+<p>Your numbers never leave your browser: the calculation runs locally, nothing is uploaded or stored, and closing the page discards everything. The limits are equally plain. The tool assumes a fixed rate for the whole term, offers four standard terms, shows totals rather than a month-by-month amortisation schedule, and excludes tax, insurance, PMI and HOA. It also formats results with a dollar sign; the arithmetic itself works for any currency if you read the numbers in your own. For an exact quote, only a lender's formal offer counts.</p>
+<p>The word mortgage comes from Old French for a “death pledge” — the pledge died when the debt was paid. Long-term, level-payment home loans became widespread in the twentieth century, replacing short loans that demanded the whole balance at once, and the amortisation formula behind this page is what made those predictable monthly payments possible. The calculator simply puts that old, well-tested arithmetic in your hands before you sign anything.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Loan / EMI Calculator</h3><p>Monthly loan payments and total interest.</p></a><a class="tool-card" href="./invoice-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-invoice-generator"/></svg></div><h3>Invoice Generator</h3><p>Create professional invoices in seconds.</p></a><a class="tool-card" href="./percentage-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Percentage Calculator</h3><p>Solve any percentage problem instantly.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

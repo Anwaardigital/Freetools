@@ -55,54 +55,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if my PDF is scanned images?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Scanned PDFs are pictures of pages, not real text. This tool reads the PDF's text layer, so image-only scans will return little or nothing. For scanned documents you need OCR (optical character recognition) software first, then paste the OCR output here for cleanup."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will the original formatting be preserved?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No \u2014 this tool extracts plain text only. Fonts, columns, images, and layout are dropped. If your PDF uses multi-column layouts, lines may run together. The result is best for reading, searching, and copying quotes, not for reproducing the design."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there a file size limit?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your browser's memory is the practical limit. Most PDFs under 50 MB work smoothly. Very large files with thousands of pages may slow down or stall on low-memory phones \u2014 try splitting them with our PDF Splitter first, then extract each part."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it work with password-protected PDFs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Encrypted or password-locked PDFs cannot be opened by this tool. Remove the password with the owner's permission using a desktop PDF app first, then upload the unlocked file here."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Is it really free?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. Extract as many PDFs as you like, as often as you like."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Is my data private?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes. Your PDF is read locally in your browser and is never uploaded to any server. The only download involved is the PDF engine itself, fetched once from a public library; your document contents never leave your device."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What if my PDF is scanned images?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Scanned PDFs are pictures of pages, not real text, so there is no text layer to extract and the result will be empty or nearly empty. You first need OCR (optical character recognition) software to recognise the words in the images; afterwards you can clean the OCR output in any text editor."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Will the original formatting be preserved?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No — this tool extracts plain text only. Fonts, columns, images, colours and layout are dropped, and the words of each page are joined into flowing text. The result is ideal for reading, searching and copying quotes, not for reproducing the original design."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Why do columns and tables come out jumbled?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "The extractor reads text items in the order the PDF stores them and joins them with spaces. In multi-column pages and tables that storage order may run across columns or down a table, so lines can merge or swap. Proofread those sections against the original and rebuild tables manually if needed."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Is there a file size limit?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "There is no fixed limit set by the tool; your browser memory is the practical ceiling. Most PDFs under about 50 MB extract smoothly. Very large files with thousands of pages may slow down or stall on low-memory phones — split them into smaller parts first, then extract each part."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Does it work with password-protected PDFs?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No. Encrypted or password-locked PDFs cannot be opened by this tool, and it will show an error instead of asking for the password. If you own the document, remove the password with a desktop PDF app first, then extract the unlocked copy here."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Can I extract only some pages?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "The tool always extracts the whole document, but the --- Page N --- markers make it easy to find and copy just the pages you need from the result. Alternatively, use our PDF Splitter first to cut out the page range, then extract that smaller file."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Why does the first extraction need the internet?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "The PDF reading engine (pdf.js, the same library Firefox uses) is loaded from a public content-delivery network the first time you use the tool, so the page itself stays light. Your file is still processed locally; if the engine cannot load, the tool shows an error asking you to check your connection."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What does the Download .txt button save?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "It saves everything in the output box as a plain-text file named extracted.txt, including the page markers. Plain text opens in any editor on any device, is tiny compared with the PDF, and is perfect for searching, quoting and long-term archiving."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Will Urdu, Arabic or other right-to-left text extract correctly?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "The characters usually extract, but right-to-left scripts can come out in the wrong visual order, because PDFs store glyphs by position rather than reading order. Always proofread such passages carefully, and for important documents compare against the original page by page."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "The result shows an error — what went wrong?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Common causes are a password-protected or damaged PDF, a file that is not really a PDF despite its name, or the PDF engine failing to load without internet. Try opening the file in a normal PDF viewer first; if it opens there, split it into smaller parts and extract again."
+                      }
+              }
       ]
     }
   ]
@@ -120,27 +168,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-text"/></svg> PDF to Text</h1><p>Extract all text content from PDF files instantly so you can copy, edit or search it. Useful for students and office workers reusing report content. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="pdf-to-text"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Click <strong>Choose PDF</strong> (or drag and drop) to load your PDF file — it stays on your device.</li><li>Wait a few seconds while the tool reads every page and pulls out the text layer.</li><li>Review the extracted text in the preview pane; copy what you need to your clipboard.</li><li>Click <strong>Download</strong> to save the full result as a .txt file for editing or searching.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What if my PDF is scanned images?</summary><p>Scanned PDFs are pictures of pages, not real text. This tool reads the PDF's text layer, so image-only scans will return little or nothing. For scanned documents you need OCR (optical character recognition) software first, then paste the OCR output here for cleanup.</p></details><details><summary>Will the original formatting be preserved?</summary><p>No — this tool extracts plain text only. Fonts, columns, images, and layout are dropped. If your PDF uses multi-column layouts, lines may run together. The result is best for reading, searching, and copying quotes, not for reproducing the design.</p></details><details><summary>Is there a file size limit?</summary><p>Your browser's memory is the practical limit. Most PDFs under 50 MB work smoothly. Very large files with thousands of pages may slow down or stall on low-memory phones — try splitting them with our PDF Splitter first, then extract each part.</p></details><details><summary>Does it work with password-protected PDFs?</summary><p>No. Encrypted or password-locked PDFs cannot be opened by this tool. Remove the password with the owner's permission using a desktop PDF app first, then upload the unlocked file here.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>PDF to Text — Complete Guide</h2><p>PDF files are great for sharing documents that look the same everywhere, but they are terrible when you actually need the words inside them. A <strong>PDF to Text</strong> extractor solves that: it reads the hidden text layer of a PDF and hands you plain, editable text you can copy, search, and reformat.</p>
-<h3>How it works</h3>
-<p>Most PDFs created from Word, Google Docs, or InDesign contain an invisible text layer — the actual characters, plus their positions. This tool uses your browser's built-in PDF engine to walk through each page, collect that text, and stitch it into one continuous document. Because everything runs locally, your file never travels to a server.</p>
-<h3>When to use it</h3>
-<ul>
-<li><strong>Students &amp; researchers:</strong> pull quotes and citations from papers without retyping.</li>
-<li><strong>Office workers:</strong> reuse content from reports, contracts, and manuals in emails or slides.</li>
-<li><strong>Job seekers:</strong> extract your own resume text to paste into application forms.</li>
-<li><strong>Writers:</strong> rescue text from old PDFs when the original document is lost.</li>
-</ul>
-<h3>Tips for the best results</h3>
-<ul>
-<li><strong>Check for a text layer first:</strong> if you can select text with your mouse in a PDF viewer, extraction will work perfectly. If you can't select anything, it's a scanned image.</li>
-<li><strong>Fix line breaks:</strong> extracted text often has hard line breaks at the end of each visual line. Paste into a text editor and use find-and-replace to join paragraphs.</li>
-<li><strong>Watch for ligatures:</strong> some PDFs store "fi" and "fl" as single glyphs; the extractor usually handles these, but proofread proper nouns.</li>
-<li><strong>Split huge files:</strong> for books or reports over a few hundred pages, split into chapters first for faster, more reliable extraction.</li>
-</ul>
-<h3>Limitations to know</h3>
-<p>Tables may lose their column alignment, footnotes can land mid-sentence, and right-to-left scripts sometimes come out in the wrong order. Always proofread extracted text before publishing or submitting it. For legal or academic citations, double-check page numbers against the original PDF.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Prepare your PDF and check it contains real text: open it in a viewer and try to select a sentence with your mouse or finger. If you can select it, extraction will work well.</li><li>Click the <strong>Select a PDF file</strong> box, or drag the PDF from your file manager and drop it onto the box. One file is processed at a time.</li><li>Wait while the tool loads its PDF engine and reads every page in order. The output box first shows “Extracting text...” while it works.</li><li>When extraction finishes, the full text appears in the large box, divided by markers such as <strong>--- Page 1 ---</strong> so you always know which page text came from.</li><li>Scroll through the result and spot-check a few pages against the original, especially tables, footnotes and any non-English passages.</li><li>Click <strong>Copy Text</strong> to copy everything to your clipboard, ready to paste into Word, Google Docs, an email or a notes app.</li><li>Or click <strong>Download .txt</strong> to save the result as a plain-text file named extracted.txt for editing, searching or archiving.</li><li>If the box comes back empty or nearly empty, your PDF is probably a scanned image — see the guide below on OCR before trying again.</li><li>For a very large book or report, split it into chapters first with our <a href="./pdf-splitter.html">PDF Splitter</a>, then extract each part for a faster, more reliable result.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. Extract as many PDFs as you like, as often as you like.</p></details><details><summary>Is my data private?</summary><p>Yes. Your PDF is read locally in your browser and is never uploaded to any server. The only download involved is the PDF engine itself, fetched once from a public library; your document contents never leave your device.</p></details><details><summary>What if my PDF is scanned images?</summary><p>Scanned PDFs are pictures of pages, not real text, so there is no text layer to extract and the result will be empty or nearly empty. You first need OCR (optical character recognition) software to recognise the words in the images; afterwards you can clean the OCR output in any text editor.</p></details><details><summary>Will the original formatting be preserved?</summary><p>No — this tool extracts plain text only. Fonts, columns, images, colours and layout are dropped, and the words of each page are joined into flowing text. The result is ideal for reading, searching and copying quotes, not for reproducing the original design.</p></details><details><summary>Why do columns and tables come out jumbled?</summary><p>The extractor reads text items in the order the PDF stores them and joins them with spaces. In multi-column pages and tables that storage order may run across columns or down a table, so lines can merge or swap. Proofread those sections against the original and rebuild tables manually if needed.</p></details><details><summary>Is there a file size limit?</summary><p>There is no fixed limit set by the tool; your browser memory is the practical ceiling. Most PDFs under about 50 MB extract smoothly. Very large files with thousands of pages may slow down or stall on low-memory phones — split them into smaller parts first, then extract each part.</p></details><details><summary>Does it work with password-protected PDFs?</summary><p>No. Encrypted or password-locked PDFs cannot be opened by this tool, and it will show an error instead of asking for the password. If you own the document, remove the password with a desktop PDF app first, then extract the unlocked copy here.</p></details><details><summary>Can I extract only some pages?</summary><p>The tool always extracts the whole document, but the --- Page N --- markers make it easy to find and copy just the pages you need from the result. Alternatively, use our PDF Splitter first to cut out the page range, then extract that smaller file.</p></details><details><summary>Why does the first extraction need the internet?</summary><p>The PDF reading engine (pdf.js, the same library Firefox uses) is loaded from a public content-delivery network the first time you use the tool, so the page itself stays light. Your file is still processed locally; if the engine cannot load, the tool shows an error asking you to check your connection.</p></details><details><summary>What does the Download .txt button save?</summary><p>It saves everything in the output box as a plain-text file named extracted.txt, including the page markers. Plain text opens in any editor on any device, is tiny compared with the PDF, and is perfect for searching, quoting and long-term archiving.</p></details><details><summary>Will Urdu, Arabic or other right-to-left text extract correctly?</summary><p>The characters usually extract, but right-to-left scripts can come out in the wrong visual order, because PDFs store glyphs by position rather than reading order. Always proofread such passages carefully, and for important documents compare against the original page by page.</p></details><details><summary>The result shows an error — what went wrong?</summary><p>Common causes are a password-protected or damaged PDF, a file that is not really a PDF despite its name, or the PDF engine failing to load without internet. Try opening the file in a normal PDF viewer first; if it opens there, split it into smaller parts and extract again.</p></details></div>
+<div class="tool-guide"><h2>PDF to Text — Complete Guide</h2>
+<p>PDF is a wonderful format for documents that must look identical everywhere, and a frustrating one when you need the actual words: to quote a paragraph, search a contract, reuse a report, or paste a resume into a form. This tool reads the text layer hidden inside a PDF and hands it back as plain, editable text — page by page, with clear page markers — entirely inside your browser. Your file is never uploaded, so contracts, exam papers and personal documents stay on your device.</p>
+<h3>What a PDF to Text extractor does</h3>
+<p>A PDF page is essentially a set of drawing instructions: put this glyph at that position, draw this line, show this image. When the PDF was created from Word, Google Docs or similar software, those glyphs correspond to real characters stored inside the file — the invisible text layer. A PDF to Text tool reads that layer and reconstructs the document as ordinary, editable words.</p>
+<p>That single ability unlocks many everyday jobs: quoting a research paper without retyping, searching a 300-page manual for one clause, copying your own resume into an application form, or rescuing the text of an old report whose original document is lost. If you can select text in a PDF viewer, this tool can extract it.</p>
+<h3>How extraction works in this tool</h3>
+<p>When you choose a file, the tool loads pdf.js — the open-source PDF engine built into Firefox — and opens your document from memory, without uploading it. It then walks through the pages one by one, in order, asking each page for its text items and joining them with spaces into a single block of text.</p>
+<p>Before each page’s text it inserts a marker in the form <strong>--- Page 3 ---</strong>, so the output keeps a clear map back to the original pagination. That detail matters for citations, contracts and exam papers, where “which page said this?” is often as important as the words themselves.</p>
+<h3>Choosing your file: click or drag and drop</h3>
+<p>The dashed box at the top of the tool accepts one PDF at a time. Click it to open your device’s file picker, or drag a PDF from your file manager and drop it onto the box — the border highlights while you drag, confirming the drop zone. The picker filters for .pdf files, which prevents most accidental wrong-file choices.</p>
+<p>Processing starts immediately; there is no separate convert button. While the engine loads and pages are read, the output box shows “Extracting text...”. For a normal report this takes a second or two; for a long book, give it a little longer and keep the tab in the foreground.</p>
+<h3>Reading, copying and downloading the result</h3>
+<p>The extracted text appears in a large read-only box. Read-only is deliberate: you cannot accidentally delete part of the result while scrolling or selecting, and the Copy and Download buttons always act on the complete extraction. You can still select any portion manually if you only need a paragraph or two.</p>
+<p><strong>Copy Text</strong> places the entire result on your clipboard — the button briefly confirms “Copied!” — ready to paste wherever you work. <strong>Download .txt</strong> saves the same content as extracted.txt, a universal plain-text file that opens in Notepad, TextEdit, Word or any phone editor, and is usually a tiny fraction of the PDF’s size.</p>
+<h3>Scanned PDFs and the OCR question</h3>
+<p>The most common disappointment with any extractor is the scanned PDF: pages photographed or scanned as images, with no text layer at all. Extraction then returns nothing, or only stray characters from a stamp or signature. A quick test tells you in advance — if you cannot select a sentence in your PDF viewer, there is no text to extract.</p>
+<p>Such documents need OCR, optical character recognition, which looks at the page image and recognises letter shapes. Run the scan through OCR software first, then treat its output like extracted text: proofread it, fix recognition errors (especially numbers and names), and only then quote or submit it.</p>
+<h3>Formatting: what survives and what does not</h3>
+<p>Plain text means plain. Headings lose their size, bold and italics disappear, images and charts are omitted entirely, and hyphenated line-breaks may leave words split. Because the words of a page are joined with spaces, paragraph breaks from the original layout are not reliably preserved either.</p>
+<p>Multi-column layouts deserve special care. Newspapers, academic papers and brochures store text in blocks, and the reading order in the file may jump from the bottom of one column to the top of the next — or interleave them. Tables similarly flatten into a stream of cell values. The words are all there; reconstructing their arrangement is your job.</p>
+<h3>Password-protected and damaged files</h3>
+<p>If a PDF is encrypted with an open password, this tool cannot read it and will display an error message in the output box rather than prompting you. That is a deliberate privacy stance as much as a technical limit: you should never type a document password into a random web page.</p>
+<p>If the document is yours, open it in a desktop PDF application, save an unlocked copy, and extract that. The same advice applies to damaged files that fail here but open elsewhere: re-save or print-to-PDF from a viewer to rebuild a clean file, then extract the rebuilt copy.</p>
+<h3>Large files, memory and performance</h3>
+<p>Everything happens in your browser tab, so the practical limit is your device’s memory rather than any rule on this site. Ordinary reports, ebooks and manuals — even a few hundred pages — extract quickly because pages are processed one after another and only the text is kept.</p>
+<p>Very large scans, thousand-page archives, or low-memory phones can slow down or stall. The reliable workaround is to split the PDF into chapters or page ranges with our <a href="./pdf-splitter.html">PDF Splitter</a> and extract each part separately. Smaller jobs finish faster and, if one part fails, you lose only that part.</p>
+<h3>Privacy: your document never leaves the device</h3>
+<p>Many online converters upload your file to a server, extract the text there, and ask you to trust their deletion policy. This tool works the other way round: the file is read from your disk into your browser’s memory and processed by JavaScript on your own machine. No copy is transmitted or stored.</p>
+<p>One honest detail: the pdf.js engine itself is downloaded from a public library the first time you use the tool, which is why the first extraction needs an internet connection. That download contains code, not your document. Once loaded, extraction of further files needs no connection at all.</p>
+<h3>Cleaning up extracted text</h3>
+<p>Budget a minute for cleanup and the result becomes genuinely useful. Search the text for double spaces, stray page numbers, and running headers or footers repeated on every page, and remove them. Join sentences that were split across page markers, and re-check hyphenated words at line ends.</p>
+<p>For longer documents, paste the text into an editor and use find-and-replace for repeated fixes. Our <a href="./word-counter.html">Word Counter</a> can confirm length and reading time, and keeping the page markers until the final draft means you can always trace a quote back to its exact page.</p>
+<h3>Everyday uses: study, office and beyond</h3>
+<p>Students extract lecture slides and papers to build searchable notes and accurate citations. Office workers lift figures and clauses from reports and contracts into emails and presentations without retyping errors. Job seekers recover their resume text for application portals that demand plain text.</p>
+<p>Writers and researchers rescue content from old PDFs when the source file is gone. Accessibility is another quiet win: extracted text can be enlarged, reflowed on a phone, or read aloud by a screen reader far more easily than a fixed-layout PDF page.</p>
+<h3>Limitations and honest expectations</h3>
+<p>No extractor is magic. Mathematical formulas, musical notation, handwriting and text baked into images will be missing or garbled. Ligatures such as “fi” and “fl” occasionally survive as single odd characters, and right-to-left scripts like Urdu and Arabic may come out in reversed order.</p>
+<p>The professional habit is simple: extract, then proofread against the original before anything is published, submitted or signed. Check numbers, names, dates and negations with particular care — the words most likely to be misread are often the ones that matter most. Used that way, this tool saves hours without creating new errors.</p>
+</div>
 <div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-extract-text-from-pdfs-online.html">How to Extract Text from PDFs Online for Free (2026 Guide)</a></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document, in any order you choose.</p></a><a class="tool-card" href="./pdf-splitter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-splitter"/></svg></div><h3>PDF Splitter</h3><p>Extract specific pages or page ranges from any PDF file.</p></a><a class="tool-card" href="./pdf-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-compressor"/></svg></div><h3>PDF Compressor</h3><p>Shrink PDF file size with object-stream rebuilding, right in your browser.</p></a></div></div>
 </div>

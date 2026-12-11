@@ -56,26 +56,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this image to text tool free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. Extracting text, copying it and running the tool as many times as you like are all free, with no sign-up, no account and no watermark on the result."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "What is OCR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your image never leaves your device. The OCR engine is downloaded once from a CDN the first time you use the tool; the reading itself happens locally in your browser."
+            "text": "OCR stands for optical character recognition: software that looks at the pixels of an image, recognises the shapes of letters and words, and turns them into real text you can copy, search and edit. It is how a photo of a book page becomes a paragraph in your notes."
           }
         },
         {
           "@type": "Question",
-          "name": "Why is some text wrong?",
+          "name": "Is my image uploaded to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OCR reads pixels, not meaning. Blurry, tilted or handwritten text is misread most. A clear, well-lit, straight photo gives the best result — always check before copying."
+            "text": "No. The reading happens locally in your browser with the Tesseract OCR engine. The engine itself is downloaded once from a content delivery network the first time you use the tool, but your image never leaves your device, which makes the tool safe for documents, receipts and ID photos you would not want on someone else's server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages can it read?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three options: English, Urdu, and English + Urdu together for mixed pages. Choose the option that matches your image. It does not offer Arabic, Hindi, Turkish or Persian recognition, even though this page itself is available in those languages — for those scripts the result will be poor or empty."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is some of the extracted text wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OCR reads shapes, not meaning, so anything that distorts the shapes causes errors: blur, tilt, shadows, glare, low contrast, decorative fonts and handwriting. A clear, straight, well-lit image of printed text gives the best result. Always check the output before using it, especially numbers, names and dates, where one wrong character changes everything."
           }
         },
         {
@@ -83,7 +99,55 @@
           "name": "Does it work on handwriting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Poorly. Printed text works well; neat handwriting works sometimes; messy handwriting rarely works. For handwriting, a clear photo and short lines help."
+            "text": "Poorly. Printed text works well, neat handwriting sometimes works, and messy handwriting rarely works. If you must try handwriting, use a sharp, straight photo, short lines and the correct language setting, and expect to correct the result by hand afterwards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kinds of images work best?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Screenshots and scans of printed text work best because the letters are crisp and evenly lit. Photos work well too when taken straight-on, in good light, with the text filling most of the frame. Curved book spines, wrinkled paper, reflections on glossy pages and text photographed at a steep angle all reduce accuracy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the first run take longer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first time you press Extract Text, your browser downloads the OCR engine — about 10 MB — from a CDN, and the status line shows the loading progress. After that the engine is cached by the browser, so later runs start recognising much sooner. A slow connection makes that first download the slowest part of the whole process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I extract text from a PDF or from several images at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This tool reads one image at a time — a photo, screenshot or scan in an image format. For a PDF that already contains selectable text, use the PDF to Word tool instead. For a scanned PDF, save or screenshot each page as an image and run the pages through this tool one by one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the status line mean while it works?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It reports the engine's progress: loading stages first, then recognising with a percentage. When it finishes it either confirms that text was extracted and reminds you to check it, or tells you no text was found and suggests a clearer photo with better lighting. If something fails, the error message appears there too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit the extracted text in the box?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The result box is read-only, so you cannot type into it. Press Copy Text and paste the result into your own document, note or editor, where you can correct mistakes, restore line breaks and format it as you like. Copying first also protects the result if you run the tool again on another image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if no text is found?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retake or re-prepare the image: straighten it, move closer so the text is larger, improve the light, and remove shadows and glare. Check that the language setting matches the script in the image. If the text is very small in a large photo, crop to the text area and try again — the engine reads what you give it, so giving it less clutter helps."
           }
         }
       ]
@@ -103,9 +167,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-to-text"/></svg> Image to Text (OCR)</h1><p>Extract text from any image or photo with OCR. Upload an image and copy the text.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="image-to-text"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Select an image with text — a photo, screenshot or scan.</li><li>Pick the text language: English, Urdu or both.</li><li>Click “Extract Text” and wait for the engine to load.</li><li>Copy the extracted text from the box.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Your image never leaves your device. The OCR engine is downloaded once from a CDN the first time you use the tool; the reading itself happens locally in your browser.</p></details><details><summary>Why is some text wrong?</summary><p>OCR reads pixels, not meaning. Blurry, tilted or handwritten text is misread most. A clear, well-lit, straight photo gives the best result — always check before copying.</p></details><details><summary>Does it work on handwriting?</summary><p>Poorly. Printed text works well; neat handwriting works sometimes; messy handwriting rarely works. For handwriting, a clear photo and short lines help.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Image OCR</h2><p>OCR — optical character recognition — turns a picture of text into text you can copy, search and edit. It is the fastest way to reuse words from a photo, a screenshot, a scanned page or a whiteboard. The engine first downloads to your browser (about 10 MB, once), then reads the image locally. Clear, straight, well-lit text works best; shadows, tilt and fancy fonts cause mistakes. Use it for notes, receipts, book pages and signs — and always read the result once before you paste it anywhere important.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF to Word</h3><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./watermark-adder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-watermark-adder"/></svg></div><h3>Watermark Adder</h3><p>Add a text watermark to your photos to protect them. Set the text, position, size and opacity.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Prepare the image first: a photo, screenshot or scan where the text is straight, sharp and well lit. Crop away anything you do not need, because the tool reads the whole image you give it.</li><li>Click the dashed box to choose the image from your device, or drag and drop the file onto it. The status line confirms your choice by showing the file name.</li><li>Choose the <strong>Text language</strong>: <strong>English</strong>, <strong>Urdu</strong>, or <strong>English + Urdu</strong> for pages that mix both scripts. Matching the language to the page is the single biggest accuracy decision you make.</li><li>Press <strong>Extract Text</strong>. If you press it before choosing an image, the tool simply asks you to select an image first — nothing is uploaded either way.</li><li>On first use, wait while the OCR engine downloads (about 10 MB, once). The status line reports each stage with a percentage, so you can see it loading and then recognising.</li><li>Keep the tab open while it works. Recognition happens on your own device, so a large or dense image takes longer than a small screenshot, especially on a slower phone.</li><li>When the status line says the text is extracted, read the result in the box below. The text is trimmed and ready, but OCR can misread blurry or handwritten words, so check names, numbers and dates yourself.</li><li>Press <strong>Copy Text</strong> to put the result on your clipboard, then paste it into your document, note or message and fix any mistakes there, where editing is easier.</li><li>To read another image, choose a new file in the same box and press Extract Text again. If the result was empty or poor, try a clearer, straighter, better-lit photo before giving up.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this image to text tool free?</summary><p>Yes. Extracting text, copying it and running the tool as many times as you like are all free, with no sign-up, no account and no watermark on the result.</p></details><details><summary>What is OCR?</summary><p>OCR stands for optical character recognition: software that looks at the pixels of an image, recognises the shapes of letters and words, and turns them into real text you can copy, search and edit. It is how a photo of a book page becomes a paragraph in your notes.</p></details><details><summary>Is my image uploaded to a server?</summary><p>No. The reading happens locally in your browser with the Tesseract OCR engine. The engine itself is downloaded once from a content delivery network the first time you use the tool, but your image never leaves your device, which makes the tool safe for documents, receipts and ID photos you would not want on someone else's server.</p></details><details><summary>Which languages can it read?</summary><p>Three options: English, Urdu, and English + Urdu together for mixed pages. Choose the option that matches your image. It does not offer Arabic, Hindi, Turkish or Persian recognition, even though this page itself is available in those languages — for those scripts the result will be poor or empty.</p></details><details><summary>Why is some of the extracted text wrong?</summary><p>OCR reads shapes, not meaning, so anything that distorts the shapes causes errors: blur, tilt, shadows, glare, low contrast, decorative fonts and handwriting. A clear, straight, well-lit image of printed text gives the best result. Always check the output before using it, especially numbers, names and dates, where one wrong character changes everything.</p></details><details><summary>Does it work on handwriting?</summary><p>Poorly. Printed text works well, neat handwriting sometimes works, and messy handwriting rarely works. If you must try handwriting, use a sharp, straight photo, short lines and the correct language setting, and expect to correct the result by hand afterwards.</p></details><details><summary>What kinds of images work best?</summary><p>Screenshots and scans of printed text work best because the letters are crisp and evenly lit. Photos work well too when taken straight-on, in good light, with the text filling most of the frame. Curved book spines, wrinkled paper, reflections on glossy pages and text photographed at a steep angle all reduce accuracy.</p></details><details><summary>Why does the first run take longer?</summary><p>The first time you press Extract Text, your browser downloads the OCR engine — about 10 MB — from a CDN, and the status line shows the loading progress. After that the engine is cached by the browser, so later runs start recognising much sooner. A slow connection makes that first download the slowest part of the whole process.</p></details><details><summary>Can I extract text from a PDF or from several images at once?</summary><p>No. This tool reads one image at a time — a photo, screenshot or scan in an image format. For a PDF that already contains selectable text, use the PDF to Word tool instead. For a scanned PDF, save or screenshot each page as an image and run the pages through this tool one by one.</p></details><details><summary>What does the status line mean while it works?</summary><p>It reports the engine's progress: loading stages first, then recognising with a percentage. When it finishes it either confirms that text was extracted and reminds you to check it, or tells you no text was found and suggests a clearer photo with better lighting. If something fails, the error message appears there too.</p></details><details><summary>Can I edit the extracted text in the box?</summary><p>The result box is read-only, so you cannot type into it. Press Copy Text and paste the result into your own document, note or editor, where you can correct mistakes, restore line breaks and format it as you like. Copying first also protects the result if you run the tool again on another image.</p></details><details><summary>What should I do if no text is found?</summary><p>Retake or re-prepare the image: straighten it, move closer so the text is larger, improve the light, and remove shadows and glare. Check that the language setting matches the script in the image. If the text is very small in a large photo, crop to the text area and try again — the engine reads what you give it, so giving it less clutter helps.</p></details></div>
+<div class="tool-guide">
+<h2>Image to Text (OCR) — Complete Guide</h2>
+<h3>What is image to text (OCR)?</h3>
+<p>Image to text, usually called OCR — optical character recognition — turns a picture of writing into writing itself. A photograph of a sign, a screenshot of a chat, a scan of a letter: all of them contain words your eyes can read but your computer cannot search, copy or edit. OCR bridges that gap. It examines the image, finds the shapes that look like letters, groups them into words and lines, and hands you plain text you can paste anywhere.</p>
+<p>This tool does that job in your browser using the Tesseract engine, one of the best-known open-source OCR systems. You choose an image, pick English, Urdu or both, press Extract Text, and copy the result. The rest of this guide explains how the reading works, how to give it images it can read well, where its limits honestly lie, and how to use the output without being caught by its mistakes.</p>
+<h3>How this tool works, step by step</h3>
+<p>The tool box has four parts: a dashed area for choosing your image, a status line, a language menu, and two buttons — Extract Text and Copy Text — above a result box. Clicking the dashed area opens your device's file picker; you can also drag and drop an image file onto it. Either way the status line confirms the file name, so you know the right image is loaded before you start. Only one image is read at a time.</p>
+<p>When you press Extract Text, the tool first makes sure an image is actually selected. Then, on first use, it downloads the Tesseract engine (about 10 MB) from a CDN while the status line reports each loading stage with a percentage. Recognition then runs on your device, the progress percentage climbs, and the recognised text — trimmed of stray blank space — appears in the result box. Copy Text puts it on your clipboard. If no text is found, the status line says so and suggests a clearer photo; if something fails, the error is shown there instead of failing silently.</p>
+<h3>How OCR actually reads an image</h3>
+<p>An OCR engine does not see a page the way you do. It starts with pixels and works upward: it separates dark ink from light background, finds connected shapes, groups shapes into characters, characters into words and words into lines, and finally compares each character shape against the patterns it knows for the selected language. Modern engines like Tesseract use neural networks trained on enormous numbers of text images, which is why they cope with many fonts and some noise.</p>
+<p>That pipeline explains both the strengths and the failures. Crisp, high-contrast print is easy because every stage gets clean input. Blur merges neighbouring letters, tilt breaks the line grouping, shadows create false shapes, and decorative fonts produce characters that match nothing the engine knows. The engine also has no understanding of meaning: it cannot know that a word “should” be a name or a number, so plausible-looking mistakes slip through. Knowing this, you can predict which images will read well before you even try.</p>
+<h3>Choosing the right language: English, Urdu, or both</h3>
+<p>The language menu offers exactly three choices — English, Urdu, and English + Urdu — and choosing correctly matters more than any other setting. The engine compares letter shapes against the script it expects. English text read with the Urdu setting, or Urdu text read with the English setting, produces garbage or nothing, because the shapes simply do not match the patterns being tested.</p>
+<p>Use English + Urdu for genuinely mixed pages: a form with Urdu headings and English entries, a textbook page with English terms inside Urdu paragraphs, or a sign written in both scripts. For a page in only one script, the single-language option is usually a little more accurate, because the engine is not splitting its attention. Be honest about the limit, too: Arabic, Hindi, Turkish and Persian are not offered, so do not expect this tool to read those scripts even though the surrounding page is translated into them.</p>
+<h3>Preparing an image the engine can read</h3>
+<p>Most OCR disappointment is decided before the button is pressed. The ideal image is straight, sharp, evenly lit and filled with the text you want. Photograph pages straight-on rather than at an angle, because perspective makes lines converge and letters shrink unevenly. Use daylight or a lamp to the side rather than a flash straight at glossy paper, which creates a white glare spot that erases words. Hold the phone steady, tap to focus on the text, and move close enough that the smallest line you care about is clearly readable when you zoom in.</p>
+<p>Cropping is your other free improvement. If the text occupies a corner of a large photo, crop to that corner before uploading: the engine then spends all its resolution on the words, and background clutter — table edges, hands, other objects — cannot be mistaken for characters. Screenshots need no preparation at all, which is why they give the cleanest results. A minute spent on the image saves several minutes correcting the output.</p>
+<h3>What OCR is good at: everyday uses</h3>
+<p>The everyday wins are small but constant. A student photographs a textbook page and turns it into searchable notes. An office worker copies text from a screenshot of a notice instead of retyping it. A shopkeeper reads a supplier's price list photo into a spreadsheet-ready list. Someone receives a photo of a letter, a form or a whiteboard after a meeting and needs the words in a document. In each case the alternative is manual typing, with its own errors and tedium.</p>
+<p>OCR also makes text accessible in ways the image never was. Extracted text can be searched, translated, read aloud by a screen reader, quoted in a message or stored in a notes app where it can be found months later. For Urdu material especially — printed notices, book pages, exam papers — turning a photo into editable Urdu text saves the slow work of typing a script many keyboards handle poorly. The tool's privacy helps here: sensitive documents never leave your device.</p>
+<h3>Where OCR struggles: handwriting, decoration and damage</h3>
+<p>Handwriting is the famous weakness. Printed letters are consistent shapes; handwriting is personal, connected and variable, and even neat handwriting only sometimes reads correctly. Messy handwriting rarely works at all. If you try, use short lines, a sharp straight photo and low expectations, and budget time to correct the result. For important handwritten material, typing it yourself is often honestly faster than fixing OCR output.</p>
+<p>Decoration is the second weakness: calligraphy, logos, outlined or shadowed display fonts, text over photographs and curved text on bottles or banners all break the shape-matching the engine depends on. Damage is the third: faded print, torn pages, water stains, heavy creases and low-resolution images where letters are only a few pixels tall. In all three cases the engine still returns something — often confident-looking nonsense — which is why the checking habit in the next section matters.</p>
+<h3>Checking the result: the step nobody should skip</h3>
+<p>Treat OCR output as a fast draft, never as a finished document. Read it once against the image, paying special attention to the characters engines confuse: 0 and O, 1 and l, 5 and S, 8 and B, and in Urdu the dotted letters whose dots blur or vanish in a poor photo. Numbers deserve a second look everywhere — prices, dates, phone numbers, account figures — because a single wrong digit is invisible in a paragraph but expensive in real life.</p>
+<p>Also check the structure. Line breaks may not match the original, columns may be read across instead of down, and tables usually arrive as loose lines of text rather than a grid. That is normal: the engine reports the words it found in reading order, not the layout. Copy the text into your own editor first, then fix wording and layout there. The result box here is read-only by design, which quietly forces that safer workflow.</p>
+<h3>Privacy: your image stays on your device</h3>
+<p>Most online OCR services ask you to upload your image to their server, where it is processed — and possibly stored, logged or reviewed — under rules you cannot see. This tool works differently. The Tesseract engine is downloaded to your browser once (about 10 MB from a CDN), and from then on the recognition runs locally, on your own device. Your image is never uploaded anywhere.</p>
+<p>That makes the tool suitable for material you would hesitate to send to a stranger's server: identity documents, bank letters, medical reports, exam papers, family letters and business documents. Two honest qualifications: the first download needs an internet connection, and the browser may cache the engine afterwards, which is what makes later runs start faster. Nothing about your images is cached or sent — closing the page discards the image and the result.</p>
+<h3>Worked example: from a photographed notice to editable text</h3>
+<p>Suppose a school sends a photo of a printed Urdu notice with an English heading, slightly tilted, taken under a ceiling light. First you straighten and crop the photo in your gallery so the notice fills the frame and the table edge disappears. You open this tool, choose the image, and because the page mixes scripts you select English + Urdu. Pressing Extract Text starts the engine; on a first visit you watch the loading percentages, then the recognising percentage climbs.</p>
+<p>The result appears with the heading and body in place, but two dotted Urdu letters are wrong and the date's digits need checking against the photo. You press Copy Text, paste into your notes, fix those three spots, and you now have searchable, shareable text instead of a photo you would have to re-read every time. Total time: about a minute, most of it spent on the crop — which is exactly where the effort pays.</p>
+<h3>Common mistakes and how to fix them</h3>
+<ul><li><strong>Wrong language setting:</strong> Urdu text with English selected (or the reverse) reads as garbage. Match the menu to the script in the image.</li><li><strong>Photographing at an angle:</strong> perspective distorts letter shapes. Shoot straight-on, with the page filling the frame.</li><li><strong>Flash glare on glossy paper:</strong> the white spot erases words. Use side light or daylight instead.</li><li><strong>Text too small in a big photo:</strong> crop to the text area so the engine's resolution goes to the words.</li><li><strong>Trusting numbers unchecked:</strong> digits are misread silently. Verify prices, dates and phone numbers against the image.</li><li><strong>Expecting handwriting to work:</strong> neat handwriting sometimes reads, messy rarely does. Type important handwritten text yourself.</li><li><strong>Uploading a PDF:</strong> this tool reads one image at a time. Screenshot scanned pages, or use PDF to Word for text-based PDFs.</li></ul>
+<p>Notice the pattern: almost every failure is an input problem, not an engine problem. A straighter, closer, better-lit image with the right language selected fixes most bad results in one retry.</p>
+<h3>A short history of OCR, and this tool's honest limits</h3>
+<p>Optical character recognition is older than the personal computer. Early twentieth-century inventors built reading machines for blind users, banks adopted OCR in the 1960s to process cheques and forms, and postal services used it to sort letters by postcode. The arrival of scanners and then phone cameras turned OCR from industrial equipment into an everyday feature, and open-source engines like Tesseract — originally developed at HP and later maintained with Google's involvement — put serious recognition quality into free software that can run in a browser tab.</p>
+<p>This tool's limits follow from that design. It reads one image at a time, in English and Urdu only, with no cropping, rotating or enhancing built in — prepare the image in your gallery first. It gives no confidence scores and preserves no layout, tables or formatting. The first run needs a connection to download the engine, and large dense images take time on modest phones. Within those limits it does one job privately and well: turning a clear picture of printed English or Urdu into text you can use.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF to Word</h3><p>Convert PDF pages to an editable Word (.docx) document. Text stays selectable and editable.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with an adjustable quality slider — JPG and WebP output. Ideal for bloggers and sellers who need fast-loading pages. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./watermark-adder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-watermark-adder"/></svg></div><h3>Watermark Adder</h3><p>Add a text watermark to your photos to protect them. Set the text, position, size and opacity.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>

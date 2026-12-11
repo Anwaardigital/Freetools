@@ -56,54 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
+                "@type": "Question",
+                "name": "URL kodlayıcı ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Kodlama, kod çözme ve sonucu kopyalama tamamen ücretsizdir; kayıt yok, kullanım sınırı yok ve çıktıda filigran yok."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Metnim bir yere yükleniyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Dönüştürme tamamen tarayıcınızda JavaScript ile çalışır. Metniniz asla sunucuya gönderilmez, saklanmaz veya paylaşılmaz; bu yüzden özel bağlantıları ve kontrol ettiğiniz belirteçleri yapıştırmak güvenlidir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Yüzde kodlama nedir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bağlantılardaki özel karakterleri % işareti ve iki onaltılık basamakla gösteren bir yöntem — örneğin boşluk %20 olur. Ve bu, bağlantıların yalnızca her sunucunun ve tarayıcının anladığı güvenli ASCII karakterler içermesini sağlar."
-          }
+                "@type": "Question",
+                "name": "Yüzde kodlama nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yüzde kodlama, güvensiz karakterleri URL içinde taşımanın standart yoludur. Her güvensiz bayt yüzde işareti ve iki onaltılık basamakla yazılır: boşluk %20, soru işareti %3F ve ve işareti %26 olur."
+                }
         },
         {
-          "@type": "Question",
-          "name": "encodeURI ile encodeURIComponent arasındaki fark nedir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "encodeURI tam bağlantılar içindir: yapısal karakterleri (: / ? # &amp;) olduğu gibi bırakır. Oysa encodeURIComponent, sorgu parametreleri gibi tek değerler içindir: bu yapısal karakterleri de kodlar. Bir bağlantının içindeki değeri kodlarken bileşen modunu kullanın."
-          }
+                "@type": "Question",
+                "name": "Bu araç bütün URL'yi mi yoksa tek değeri mi kodlar?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tek değeri kodlar. Araç katı bileşen kurallarını kullanır; bu yüzden / ? # & ve = gibi yapısal karakterler de kodlanır. Bu sorgu değeri için tam doğrudur, ancak eksiksiz URL yapıştırmak eğik çizgilerini ve iki noktasını kodlar ve artık bağlantı olarak çalışmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Bağlantıyı gerçekten ne zaman kodlamam gerekir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "İçinde boşluk, ASCII olmayan karakterler (Urduca, Arapça veya emojiler) veya parametre değeri içinde ayrılmış karakterler olduğunda. Kodlanmamış bağlantılar, bağlantıları, HTML formlarını, yönlendirmeleri ve API isteklerini bozar."
-          }
+                "@type": "Question",
+                "name": "encodeURI ile encodeURIComponent arasındaki fark nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "JavaScript'te encodeURI bütün adres içindir ve : / ? # & karakterlerine dokunmaz; encodeURIComponent tek bileşen içindir ve o karakterleri de kodlar. Bu araç encodeURIComponent davranışını izler; URL içine yerleştirilen değerler için daha güvenli seçimdir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Kod çözme artı işaretini (+) boşluk sayar mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sorgu dizelerinde + geleneksel olarak boşluğu gösterir (HTML form kodlaması). Kod çözücü, sorgu dizesi tarzı girdiyi çözerken hem %20 hem de + ile doğru başa çıkar."
-          }
+                "@type": "Question",
+                "name": "Boşluk neden + değil %20 olur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Artı işareti yalnızca bazı sorgu dizilerinde kullanılan eski HTML form biçiminde boşluk anlamına gelir. Yolda, parçada veya kendiniz oluşturduğunuz değerde %20 boşluğun doğru ve açık kodlamasıdır; bu araç da onu üretir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Kod çözme + işaretini boşluğa çevirir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Buradaki kod çözme standart yüzde kurallarını izler; artı işareti artı işareti kalır. + işaretinin boşluk anlamına geldiği HTML formundan sorgu dizesi kopyaladıysanız, kod çözmeden sonra artı işaretlerini kendiniz boşluklarla değiştirin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "“Error: invalid encoding” ne anlama gelir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Metinde iki geçerli onaltılık basamak izlemeyen yüzde işareti veya geçerli UTF-8 olmayan bayt dizisi olduğu anlamına gelir. Yalnız % veya %2G gibi bir şey tetikler. Bozuk kodu düzeltin veya kaldırın ve yeniden kod çözün."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Türkçe, Urduca veya emoji metni kodlayabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. İngilizce olmayan karakterler önce UTF-8 baytlarına çevrilir ve her bayt yüzde kodlanır. Türkçe kelime %C3%BC gibi diziler içerir, emoji dört yüzde kodu olur. Kod çözme özgün karakterleri tam geri getirir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Çift kodlama nedir ve nasıl kaçınılır?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Çift kodlama, zaten kodlanmış metin yeniden kodlandığında olur: yüzde işaretinin kendisi kodlandığı için %20, %2520 olur. Sonucunuzda boşluk beklediğiniz yerde %25 varsa önce bir kez kod çözün, sonra düz metni tek kez kodlayın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Kodlama şifrelemeyle aynı mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Yüzde kodlama, bu sayfanın gösterdiği gibi herkesin tek tıklamayla tersine çevirebileceği taşıma biçimidir. Hiçbir şeyi gizlemez ve korumaz; parola, belirteç veya özel mesajı gizli tutmak için asla ona güvenmeyin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Hangi karakterler asla kodlanmaz?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Harfler, rakamlar ve - _ . ! ~ * ' ( ) işaretleri değişmeden geçer; URL'nin her bölümünde güvenlidirler. Boşluklar ve ayrılmış noktalama dahil geri kalan her şeyi bu araç yüzde kodlarına çevirir."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -120,8 +168,50 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-url-encoder"/></svg> Bağlantı Kodlama ve Kod Çözme</h1><p>Bağlantıları güvenli kullanım için yüzdeyle kodlayın veya okunabilir metne geri çözün. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="url-encoder"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Bağlantı veya metin</strong> i giriş kutusuna kodlamak istediğiniz şekilde yapıştırın.</li><li> <strong>Kodlama</strong> yı özel karakterleri yüzdeyle kodlamak için veya  <strong>kod çözme</strong> yi işlemi tersine çevirmek için seçin.</li><li> <strong>Tam bağlantı</strong> yı (: / ? # ve &amp; korunur) veya  <strong>bileşen modu</strong> nu seçin (her şeyi kodlar; sorgu değerleri için).</li><li>Sonucu kopyalayın — kod, bağlantılar veya API çağrıları için yapıştırmaya hazırdır.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Yüzde kodlama nedir?</summary><p>Bağlantılardaki özel karakterleri % işareti ve iki onaltılık basamakla gösteren bir yöntem — örneğin boşluk %20 olur. Ve bu, bağlantıların yalnızca her sunucunun ve tarayıcının anladığı güvenli ASCII karakterler içermesini sağlar.</p></details><details><summary>encodeURI ile encodeURIComponent arasındaki fark nedir?</summary><p>encodeURI tam bağlantılar içindir: yapısal karakterleri (: / ? # &amp;) olduğu gibi bırakır. Oysa encodeURIComponent, sorgu parametreleri gibi tek değerler içindir: bu yapısal karakterleri de kodlar. Bir bağlantının içindeki değeri kodlarken bileşen modunu kullanın.</p></details><details><summary>Bağlantıyı gerçekten ne zaman kodlamam gerekir?</summary><p>İçinde boşluk, ASCII olmayan karakterler (Urduca, Arapça veya emojiler) veya parametre değeri içinde ayrılmış karakterler olduğunda. Kodlanmamış bağlantılar, bağlantıları, HTML formlarını, yönlendirmeleri ve API isteklerini bozar.</p></details><details><summary>Kod çözme artı işaretini (+) boşluk sayar mı?</summary><p>Sorgu dizelerinde + geleneksel olarak boşluğu gösterir (HTML form kodlaması). Kod çözücü, sorgu dizesi tarzı girdiyi çözerken hem %20 hem de + ile doğru başa çıkar.</p></details></div><div class="tool-guide"><h2>Bağlantı Kodlamasına İlişkin Tam Kılavuz</h2><p>Bağlantılar yalnızca ASCII çağında tasarlandı, ancak modern web boşluklar, Urduca metin, emojiler ve işaretlerle doludur. <strong>Yüzde kodlama</strong>  boşluğu doldurur: güvenli olmayan herhangi bir karakter, işaretle değiştirilir:  <code>%</code> ; ardından iki basamaklı onaltılık kodu gelir. Yani boşluk şu hale gelir:  <code>%20</code>; bu nedenle “hello world” şu hale gelir:  <code>hello%20world</code>  — her tarayıcının ve sunucunun başa çıkabileceği bir bağlantı.</p><h3>Her iki mod, açıklamayla</h3><p>Bağlantının karakterleri iki gruba ayrılır. <strong>Güvenli karakterler</strong>  (<code>: / ? # [ ] @ ! $ &amp; ' ( ) * + , ; =</code> ) yapısal anlama sahiptir — protokolü, konağı, yolu ve sorguyu ayırır. Oysa  <strong>güvenli olmayan karakterler</strong>  (harfler, rakamlar ve <code>- _ . ~</code>) her zaman güvenlidir. <strong>Tam bağlantı modu</strong>  (örneğin  <code>encodeURI</code>  JavaScript'te), yalnızca güvenli olmayan karakterleri kodlar ve yapıyı korur — tam bağlantılar için kullanın. Oysa  <strong>bileşen modu</strong>  (örneğin  <code>encodeURIComponent</code>), güvenli karakterleri de kodlar — tek bir sorgu değeri için kullanın, örneğin  <code>?q=hello world &amp; friends</code>; burada aralarında karışıklık olmamalıdır:  <code>&amp;</code>  değerin içindeki ve parametre ayırıcısı arasındaki.</p><h3>Bu önlediği klasik hatalar</h3><ul><li><strong>Çift kodlama: </strong> Önceden kodlanmış bir dizeyi kodlamak şunu değiştirir:  <code>%20</code> 'i  <code>%2520</code>'ye. Emin değilseniz önce kodunu çözün.</li><li><strong>Bozuk sorgu dizeleri: </strong> İşaret  <code>&amp;</code> ; arama terimindeki kodlanmamış hali onu iki parametreye böler.</li><li><strong>İngilizce olmayan bağlantılar:</strong> Tarayıcılar Latin olmayan bağlantıları güzel gösterir ama yüzde kodlanmış olarak iletir — API'ler ve yönlendirmeler için bunları kendiniz kodlayın.</li></ul><p><strong>Kodda: </strong> JavaScript'te şu vardır:  <code>encodeURIComponent()</code>  yerleşik olarak; ve Python'da şu vardır:  <code>urllib.parse.quote()</code>. Ancak tek seferlik hızlı işler için — bağlantıyı düzeltmek, yönlendirme hazırlamak veya e-postadan kirli bir bağlantının kodunu çözmek — bu araç konsolu açmaktan daha hızlıdır.</p><h3>İngilizce olmayan metinlerin kodlanması</h3><p>Unicode karakterler önce UTF-8 baytlarına dönüştürülür, ardından her bayt yüzdeyle kodlanır. Yani Urduca bir kelime şu tür bir dizeye dönüşür:  <code>%D8%A7%D8%B1%D8%AF%D9%88</code>  — uzun, ancak kopyalamak için tamamen güvenli. Modern tarayıcılar adres çubuğunda kodu çözülmüş biçimi gösterirken kabloda kodlanmış biçimi gönderir; bu nedenle uluslararası bağlantılar kullanıcılar için “çalışır” ama kodda yine de doğru kodlama gerekir.</p><h3>Kodlamanın en önemli olduğu yerler</h3><ul><li><strong>Paylaşım bağlantıları:</strong> Mesaj metniyle önceden doldurulmuş WhatsApp veya Twitter paylaşım bağlantıları, boşlukları ve noktalama işaretlerini kodlamalıdır.</li><li><strong>Yönlendirme bağlantıları:</strong> Parametre  <code>next</code> ; kendi sorgu dizesini barındırır ve bileşen moduyla tamamen kodlanmalıdır; aksi takdirde bozulur.</li><li><strong>API imzaları:</strong> OAuth ve ödeme ağ geçitleri tam olarak standart kodlama ister — tek bir yanlış karakter imzayı geçersiz kılar.</li><li><strong>Dosya indirmeleri:</strong> Boşluk veya işaret içeren dosya adları başlıklarda  <code>Content-Disposition</code> ; doğru indirme için kodlama ister.</li></ul></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./character-counter.html" data-search="Karakter Sayacı Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz. character counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Karakter Sayacı</h3><p>Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html" data-search="Metin Büyük/Küçük Harf Dönüştürücü Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Metin Büyük/Küçük Harf Dönüştürücü</h3><p>Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Neyi kodladığınıza karar verin. Bu araç tek bir değeri veya metin parçasını kodlar — arama terimi, yönlendirme adresi, dosya adı veya paylaşım bağlantısı için mesaj — çalışan eksiksiz bir URL'yi değil.</li><li>O metni üst kutuya yapıştırın veya yazın. Boşluklar, noktalama, Türkçe, Urduca, Arapça, emoji veya bir URL'nin doğrudan taşıyamayacağı başka karakterleri ekleyebilirsiniz.</li><li><strong>Encode URL</strong> düğmesine basın. Her güvensiz karakter yüzde işareti ve iki onaltılık basamakla değiştirilir; boşluk %20, ve işareti %26 olur.</li><li>Alt kutudaki sonucu okuyun ve önemli karakterleri kontrol edin: değerinizdeki boşluklar, soru işaretleri, eşittir işaretleri ve ve işaretleri artık yüzde kodları olarak görünmelidir.</li><li><strong>Copy Result</strong> düğmesine basın ve kodlanmış değeri bağlantınıza yapıştırın; örneğin arama adresinde ?q= sonrasına veya yönlendirme adresinde ?next= sonrasına.</li><li>İşlemi tersine çevirmek için hello%20world gibi kodlanmış metni üst kutuya yapıştırın ve okunabilir metni yeniden görmek için <strong>Decode URL</strong> düğmesine basın.</li><li>Kod çözme “Error: invalid encoding” gösterirse bozuk yüzde kodu arayın: her % işaretini tam iki onaltılık basamak izlemelidir; %20 veya %D8 gibi.</li><li>Artı işaretinin burada artı işareti olarak kaldığını unutmayın. Metniniz + işaretinin boşluk anlamına geldiği bir HTML form sorgusundan geldiyse, kod çözmeden önce veya sonra o artı işaretlerini boşluklarla değiştirin.</li><li>Bitmiş bağlantıyı paylaşmadan önce kendiniz bir kez açın ve doğru arama terimi, mesaj veya yönlendirme hedefiyle doğru sayfaya ulaştığını doğrulayın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>URL kodlayıcı ücretsiz mi?</summary><p>Evet. Kodlama, kod çözme ve sonucu kopyalama tamamen ücretsizdir; kayıt yok, kullanım sınırı yok ve çıktıda filigran yok.</p></details><details><summary>Metnim bir yere yükleniyor mu?</summary><p>Hayır. Dönüştürme tamamen tarayıcınızda JavaScript ile çalışır. Metniniz asla sunucuya gönderilmez, saklanmaz veya paylaşılmaz; bu yüzden özel bağlantıları ve kontrol ettiğiniz belirteçleri yapıştırmak güvenlidir.</p></details><details><summary>Yüzde kodlama nedir?</summary><p>Yüzde kodlama, güvensiz karakterleri URL içinde taşımanın standart yoludur. Her güvensiz bayt yüzde işareti ve iki onaltılık basamakla yazılır: boşluk %20, soru işareti %3F ve ve işareti %26 olur.</p></details><details><summary>Bu araç bütün URL'yi mi yoksa tek değeri mi kodlar?</summary><p>Tek değeri kodlar. Araç katı bileşen kurallarını kullanır; bu yüzden / ? # &amp; ve = gibi yapısal karakterler de kodlanır. Bu sorgu değeri için tam doğrudur, ancak eksiksiz URL yapıştırmak eğik çizgilerini ve iki noktasını kodlar ve artık bağlantı olarak çalışmaz.</p></details><details><summary>encodeURI ile encodeURIComponent arasındaki fark nedir?</summary><p>JavaScript'te encodeURI bütün adres içindir ve : / ? # &amp; karakterlerine dokunmaz; encodeURIComponent tek bileşen içindir ve o karakterleri de kodlar. Bu araç encodeURIComponent davranışını izler; URL içine yerleştirilen değerler için daha güvenli seçimdir.</p></details><details><summary>Boşluk neden + değil %20 olur?</summary><p>Artı işareti yalnızca bazı sorgu dizilerinde kullanılan eski HTML form biçiminde boşluk anlamına gelir. Yolda, parçada veya kendiniz oluşturduğunuz değerde %20 boşluğun doğru ve açık kodlamasıdır; bu araç da onu üretir.</p></details><details><summary>Kod çözme + işaretini boşluğa çevirir mi?</summary><p>Hayır. Buradaki kod çözme standart yüzde kurallarını izler; artı işareti artı işareti kalır. + işaretinin boşluk anlamına geldiği HTML formundan sorgu dizesi kopyaladıysanız, kod çözmeden sonra artı işaretlerini kendiniz boşluklarla değiştirin.</p></details><details><summary>“Error: invalid encoding” ne anlama gelir?</summary><p>Metinde iki geçerli onaltılık basamak izlemeyen yüzde işareti veya geçerli UTF-8 olmayan bayt dizisi olduğu anlamına gelir. Yalnız % veya %2G gibi bir şey tetikler. Bozuk kodu düzeltin veya kaldırın ve yeniden kod çözün.</p></details><details><summary>Türkçe, Urduca veya emoji metni kodlayabilir miyim?</summary><p>Evet. İngilizce olmayan karakterler önce UTF-8 baytlarına çevrilir ve her bayt yüzde kodlanır. Türkçe kelime %C3%BC gibi diziler içerir, emoji dört yüzde kodu olur. Kod çözme özgün karakterleri tam geri getirir.</p></details><details><summary>Çift kodlama nedir ve nasıl kaçınılır?</summary><p>Çift kodlama, zaten kodlanmış metin yeniden kodlandığında olur: yüzde işaretinin kendisi kodlandığı için %20, %2520 olur. Sonucunuzda boşluk beklediğiniz yerde %25 varsa önce bir kez kod çözün, sonra düz metni tek kez kodlayın.</p></details><details><summary>Kodlama şifrelemeyle aynı mı?</summary><p>Hayır. Yüzde kodlama, bu sayfanın gösterdiği gibi herkesin tek tıklamayla tersine çevirebileceği taşıma biçimidir. Hiçbir şeyi gizlemez ve korumaz; parola, belirteç veya özel mesajı gizli tutmak için asla ona güvenmeyin.</p></details><details><summary>Hangi karakterler asla kodlanmaz?</summary><p>Harfler, rakamlar ve - _ . ! ~ * ' ( ) işaretleri değişmeden geçer; URL'nin her bölümünde güvenlidirler. Boşluklar ve ayrılmış noktalama dahil geri kalan her şeyi bu araç yüzde kodlarına çevirir.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Bağlantı Kodlama ve Kod Çözme — Tam Kılavuz</h2>
+<h3>URL kodlayıcı ne yapar</h3>
+<p>URL kodlayıcı sıradan metni alır ve web adresi içinde güvenle yolculuk edebilmesi için yeniden yazar. Web adresleri küçük güvenli ASCII karakter kümesi çevresinde tasarlandı; oysa gerçek metinde boşluklar, noktalama, Türkçe ve Urduca yazı, vurgulu harfler ve emoji vardır. Yüzde kodlama boşluğu kapatır: her güvensiz bayt yüzde işareti ve iki onaltılık basamakla değiştirilir; “hello world” hello%20world olur ve her tarayıcı veya sunucu karışıklık olmadan taşıyabilir.</p>
+<p>Bu araç iki yönde çalışır. Encode URL okunabilir metni yüzde kodlarına çevirir, Decode URL yüzde kodlarını okunabilir metne geri çevirir. Bilerek katıdır: URL'ye yapısını veren karakterleri kodlar; bu yüzden adres içindeki tek değer için doğrudur; arama terimi, dosya adı veya yönlendirme hedefi gibi. Her şey tarayıcınızda olur; yapıştırdığınız metin cihazınızı asla terk etmez.</p>
+<h3>URL'ler neden kodlamaya ihtiyaç duyar</h3>
+<p>Bazı karakterlerin URL'de zaten işi vardır. Soru işareti sorgu dizesini başlatır, ve işareti bir parametreyi sonrakinden ayırır, eşittir işareti adı değerine bağlar ve diyez parçayı başlatır. O karakterler gerçek verinizin içinde görünürse alıcı sunucu yapı ile içeriği ayırt edemez. Kodlanmadan gönderilen “fish &amp; chips” araması iki parametre gibi görünür ve arama sessizce bozulur.</p>
+<p>Diğer karakterlere izin yoktur. Boşlukların, tırnak işaretlerinin, açı parantezlerin ve denetim karakterlerinin adreste yeri yoktur; İngilizce olmayan yazılar özgün ASCII tasarımın parçası değildir. Kodlama iki sorunu birlikte çözer: verideki yapısal karakterler yüzde kodları olarak gizlenir, güvenli küme dışındaki karakterler kodlanmış UTF-8 baytları olarak taşınır. Sonuç insanlara çirkin görünür ama makineler için tamamen açıktır.</p>
+<h3>Yüzde kodlama nasıl çalışır</h3>
+<p>Düzenek basittir. Metin önce UTF-8 baytları olarak ifade edilir. Güvenli karakterlere karşılık gelen baytlar olduğu gibi kalır; diğer her bayt % ve ardından onaltılık değeriyle yazılır. Boşluk onlukta 32, onaltılıkta 20 baytıdır; dolayısıyla %20. Ve işareti %26, soru işareti %3F, eğik çizgi %2F ve yüzde işaretinin kendisi %25 olur. Her kod tam üç karakter olduğundan kod çözücü bir kodlanmış baytın nerede bitip sonrakının nerede başladığını her zaman söyleyebilir.</p>
+<p>ASCII ötesi karakterler için UTF-8 iki, üç veya dört bayt kullanır; görünür tek karakter birkaç yüzde kodu olur. Türkçe harf genellikle iki bayt ve dolayısıyla altı çıktı karakteri ister; çoğu emoji dört bayt ve on iki karakter ister. Bu büyüme normal ve zararsızdır. Kod çözme adımları tersine çevirir: yüzde kodları bayt olur, baytlar UTF-8 olarak okunarak özgün metin tam, karakter karakter yeniden kurulur.</p>
+<h3>Bileşen kodlama ile bütün URL kodlama</h3>
+<p>İki kodlama düzeyi vardır ve yanlışını seçmek en yaygın URL hatasıdır. Bütün URL kodlama, JavaScript'in encodeURI işlevi, eksiksiz adresiniz olduğunu varsayar ve iskeletine — iki nokta, eğik çizgiler, soru işareti, ve işaretleri — dokunmaz; yalnızca hiç görünemeyecek olanı kodlar. Bileşen kodlama, encodeURIComponent, tek veri parçanız olduğunu varsayar ve iskelet karakterlerini de kodlar; değer yerinden çıkamaz.</p>
+<p>Bu araç bileşen kodlama kullanır; bağlantı kurarken ihtiyacınız olan budur: ?q= sonrası arama terimi, paylaşım bağlantısında mesaj, ?next= sonrası dönüş adresi. Ödün, bitmiş URL yapıştırıp hayatta kalmasını beklememenizdir — :// kısmı %3A%2F%2F olur. Parçaları kodlayın, sonra adresi çevresinde birleştirin; bağlantı her yerde çalışır.</p>
+<h3>Ayrılmış ve ayrılmamış karakterler</h3>
+<p>URL standardı RFC 3986 karakterleri gruplara böler. Ayrılmamış karakterler — harfler, rakamlar, kısa çizgi, alt çizgi, nokta ve tilde — her zaman güvenlidir ve asla kodlanmamalıdır. : / ? # [ ] @ ! $ &amp; ' ( ) * + , ; = gibi ayrılmış karakterlerin URL'nin bir bölümünde yapısal anlamı vardır; bu yüzden yalnızca o işi yaparken harfi harfine görünebilirler; veride kodlanmalıdırlar.</p>
+<p>Uygulamada kodlayıcılar kenarlarda biraz ayrılır. Bu aracın kullandığı JavaScript encodeURIComponent işlevi ! ~ * ' ( ) karakterlerini de kodlamadan bırakır; hemen her durumda zararsız tarihsel tuhaflıktır. Bazı katı API imza düzenleri onların da kodlanmasını ister; ödeme veya OAuth imzası başarısız olmaya devam ederse o fark kontrol etmeye değer. Günlük bağlantılar, paylaşım URL'leri ve sorgu değerleri için buradaki çıktı her yerde kabul edilir.</p>
+<h3>İngilizce olmayan metni kodlama</h3>
+<p>Modern tarayıcılar Türkçe, Urduca, Arapça veya Çince adresleri okunabilir biçimde gösterir ama telde o karakterler her zaman yüzde kodlanmış UTF-8 olur. Böyle adresi tarayıcıdan e-postaya, belgeye veya API çağrısına kopyaladığınızda okunabilir biçim düz ASCII bekleyen sistemlerde bozulabilir. Kendiniz önce kodlamak her sistemin kabul ettiği güvenli taşıma biçimini verir; hedef sayfa özgün dili göstermeyi sürdürür.</p>
+<p>Alan adları tek istisnadır: adresin ana bilgisayar bölümü punycode denen farklı sistem kullanır; Türkçe alanı xn-- ile başlayan biçime çevirir. Yüzde kodlama yola, sorguya ve parçaya uygulanır, alana değil. Bu yüzden sayfa adını, arama terimini veya mesajı kodlayın; alanı punycode ile ilgilenen tarayıcıya veya kayıt kuruluşu araçlarına bırakın.</p>
+<h3>Kodlama en çok nerede önemlidir</h3>
+<p>Paylaşım bağlantıları günlük durumdur. WhatsApp, Telegram veya e-posta paylaşım adresi mesajınızı URL içinde taşır; o mesajdaki boşluk, satır sonu veya ve işareti kodlanmalıdır yoksa mesaj kesilir. Yönlendirme parametreleri ikinci durumdur: sizi ?next=/dashboard?tab=2 adresine gönderen giriş sayfası, o hedefin tamamının bileşen kodlanmasına ihtiyaç duyar; yoksa soru ve eşittir işaretleri dış adresin parçası okunur.</p>
+<p>API çağrıları, web kancaları ve imzalı istekler katı durumdur. Sunucular kodlanmış biçimi bayt bayt karşılaştırır; kodlanmamış tek boşluk veya %20 yerine artı işareti başarısız imza veya “bad request” hatası üretebilir. Dosya indirmeleri de önemlidir: boşluklu veya İngilizce olmayan harfli adlar, tarayıcının dosyayı bozulmuş ad yerine doğru adla kaydetmesi için adreste kodlama ister.</p>
+<h3>Artı işareti tuzağı</h3>
+<p>Artı işareti başka her karakterden çok karışıklık yaratır. HTML formlarının sorgu dizeleri için kullandığı biçimde boşluk + yazılır; “hello world” form araması q=hello+world yolculuk eder. URL'de başka her yerde + yalnızca artı işaretidir. Bu araç genel kuralı izler: boşluğu %20, gerçek artı işaretini %2B kodlar ve kod çözerken + işaretine dokunmaz.</p>
+<p>Bu, formla kurulmuş adresten kopyalanan metnin boşlukların olması gereken yerde artı işaretleriyle çözülebileceği anlamına gelir. Düzeltme basittir: kod çözdükten sonra özgün form sorgusuysa o artı işaretlerini boşluklarla değiştirin. Bağlantıyı kendiniz kurarken %20 tercih edin; her URL'nin her bölümünde boşluk anlamına gelir, hatırlanacak istisna yoktur.</p>
+<h3>Çift kodlama ve diğer klasik hatalar</h3>
+<p>Çift kodlama imza hatasıdır: zaten kodlanmış metin yeniden kodlanır; %20, %2520 ve %26, %2526 olur. Alıcı sayfa o zaman boşluklar ve ve işaretleri yerine harfi harfine yüzde kodları gösterir. Tedavi bir kez kod çözmek ve sonucun hâlâ yüzde kodları içerip içermediğini kontrol etmektir; içeriyorsa iki kez kodladınız. İyi kural tam bir kez, değeri adrese yerleştirdiğiniz anda kodlamak ve kodlanmış biçimi ana kopyanız olarak asla saklamamaktır.</p>
+<p>Diğer klasikler çok az kodlamayı — arama terimi içinde ve işaretini ham bırakıp sorguyu ikiye bölmeyi — ve yanlış şeyi kodlamayı, eksiksiz URL'yi bileşen kodlayıcıdan geçirip eğik çizgilerini kırmayı içerir. Üçüncüsü biçimleri karıştırmaktır: artı kodlanmış form sorgusunu yola yapıştırmak; artı işaretleri harfi harfine görünür. Her hata, adresin kodunu çözüp gerçekten ne dediğini okuduğunuzda kolayca görülür.</p>
+<h3>Çalışılmış örnek: paylaşım bağlantısı</h3>
+<p>“Fish &amp; chips for dinner?” mesajını taşıyan paylaşım bağlantısı istediğinizi varsayın. Ham mesaj boşluklar, ve işareti ve soru işareti içerir — adresi bozacak üç karakter. Mesajı bu araca yapıştırın ve Encode URL düğmesine basın. Sonuç Fish%20%26%20chips%20for%20dinner%3F olur. Parametre adından sonra, ?text=Fish%20%26%20chips%20for%20dinner%3F gibi yerleştirildiğinde bütün mesaj sağlam ulaşır; sunucu %26 işaretini ayırıcı değil veri okur.</p>
+<p>Şimdi aynı mesajın kodlanmadan gönderildiğini hayal edin. Sunucu text=Fish, sonra “ chips for dinner?” adlı ikinci parametre görür ve paylaşılan mesaj tek kelimeye kesilir. Hiçbir şey hata bildirmez; bağlantı yalnızca yanlış şeyi yapar. Bu sessiz başarısızlık, değerleri kodlamanın isteğe bağlı süs değil doğru bağlantı kurmanın parçası olmasının ve buradaki on saniyelik kontrolün sonraki hata ayıklamayı kurtarmasının nedenidir.</p>
+<h3>Kodlama şifreleme veya temizleme değildir</h3>
+<p>Yüzde kodlama metnin nasıl yolculuk ettiğini değiştirir, kimin okuyabileceğini değil. Herkes kodlanmış diziyi bu sayfaya yapıştırıp özgünü anında okuyabilir; kodlanmış parolayı, belirteci veya özel notu asla korunmuş saymayın. Gerçek koruma taşıma için HTTPS ve erişim için uygun kimlik doğrulamadan gelir; kodlama yalnızca adresler için noktalamadır.</p>
+<p>Kodlama doğrulamanın yerini de tutmaz. Kodlanmış yönlendirme değeri çözüldükten sonra zararlı siteye işaret edebilir; kodlanmış kullanıcı girdisi sunucu kaçış olmadan sayfaya yerleştirdiğinde hâlâ tehlikeli olabilir. Geliştiriciler hedefleri izin listesine karşı doğrulamalı ve çıktıyı bağlamı için kaçırmalıdır. Bu aracı değerlerin doğru yolculuk etmesi için, uygun güvenlik kontrollerini yolculuk edip etmemeleri gerektiğine karar vermek için kullanın.</p>
+<h3>Yüzde kodlamanın kısa tarihi</h3>
+<p>Yüzde kodlama 1990'ların erken web standartlarıyla geldi; Tim Berners-Lee'nin URL tasarımı adresleri o zamanın ASCII metin sistemlerine sığdırmak zorundaydı. 1994'te RFC 1738 % kaçışını anlattı, 2005'te RFC 3986 tarayıcıların hâlâ izlediği ayrılmış ve ayrılmamış karakterlerin modern kurallarını birleştirdi. Tasarım bilerek tutucuydu: adres e-posta, uçbirimler ve basılı kâğıttan bozulmadan kurtulmalıydı.</p>
+<p>Web o zamandan beri çok dilli oldu; tarayıcılar uluslararası adresleri okunabilir yazıyla gösterirken altta kodlanmış biçimi göndermeyi sürdürür. Bu bölünme — dostça gösterim, katı taşıma — böyle aracın yararlı kalmasının tam nedenidir. Değeri sistemler arasında her taşıdığınızda kodlanmış biçim yanlış anlaşılamayacak olandır; kod çözme, güvenmeden önce bilinmeyen adresin gerçekten ne içerdiğini kontrol etme yoludur.</p>
+<p>Bağlantıyı göndermeden önce son bir kontrol yapın: kodlanmış değeri adrese yerleştirin, bağlantıyı gizli pencerede açın ve hedef sayfanın arama terimini, mesajı veya yönlendirme adresini tam istediğiniz gibi aldığını görün. Özellikle Türkçe karakterler, boşluklar ve ve işareti içeren değerlerde bu on saniyelik kontrol, alıcının bozuk sayfayla karşılaşmasını önler. Sorun görürseniz adresin kodunu burada çözüp gerçekte ne taşıdığını okuyun.</p>
+<p>Aynı değeri birden çok yerde kullanacaksanız kodlanmış biçimi değil, düz metni saklayın ve her kullanımda bir kez kodlayın. Kodlanmış biçimi saklamak, aylar sonra yeniden kodlama yapıldığında çift kodlama hatasının en sık nedenidir. Düz metin ana kopya olduğunda hem okumak hem düzeltmek kolaydır; kodlanmış biçim yalnızca adrese yerleştirme anında üretilmelidir.</p>
+<p>Son olarak, kodlanmış değeri belgeye veya koda yapıştırırken satır sonlarının ve gizli boşlukların eklenmediğini kontrol edin. Tek bir fazladan boşluk bile imzanın veya yönlendirme adresinin bozulmasına yol açabilir; şüphedeyseniz değeri burada çözüp düz metni yeniden kodlayın.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./character-counter.html" data-search="Karakter Sayacı Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz. character counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Karakter Sayacı</h3><p>Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html" data-search="Metin Büyük/Küçük Harf Dönüştürücü Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Metin Büyük/Küçük Harf Dönüştürücü</h3><p>Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

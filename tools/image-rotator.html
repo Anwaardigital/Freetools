@@ -57,51 +57,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the image rotator really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no signup, no watermark and no limit on how many images you rotate or flip. Every button — Rotate 90°, Rotate 180°, Flip Horizontal, Flip Vertical and Download — is available to everyone, as often as you need it."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my photo private when I rotate it here?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        }
-      ,
-        {
-          "@type": "Question",
-          "name": "Why do some of my photos appear sideways?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Phone and camera photos store orientation as EXIF metadata rather than rotating the actual pixels. Some apps and websites ignore this metadata, showing the image sideways or upside down. Rotating here bakes the correct orientation into the pixels themselves, so it displays correctly everywhere."
+            "text": "Yes. Your image is read, rotated and saved entirely inside your own browser; it is never uploaded to a server. That makes the tool safe for personal photos, scanned documents and ID pictures. You can even disconnect from the internet after the page loads."
           }
         },
         {
           "@type": "Question",
-          "name": "Does rotating reduce image quality?",
+          "name": "Which way does Rotate 90° turn, and how do I rotate left?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "90-degree rotations are lossless for the pixel data \u2014 pixels are just rearranged, not recalculated. The tool re-encodes the file on download though, so for maximum fidelity download as PNG, or accept the tiny recompression if you choose JPG."
+            "text": "Rotate 90° turns clockwise, like the hands of a clock. There is no separate counterclockwise button, so to turn left click Rotate 90° three times, or click Rotate 180° once and then Rotate 90° once. Both routes reach exactly the same upright result."
           }
         },
         {
           "@type": "Question",
-          "name": "What's the difference between rotate and flip?",
+          "name": "What is the difference between rotating and flipping?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Rotate turns the image like a steering wheel (90, 180, 270 degrees). Flip mirrors it like a reflection \u2014 horizontal flip swaps left and right (useful for selfies that appear mirrored), vertical flip swaps top and bottom. They're independent operations you can combine."
+            "text": "Rotating turns the whole image like a steering wheel — 90, 180 or 270 degrees — and text stays readable. Flipping mirrors it like a reflection: horizontal flip swaps left and right, vertical flip swaps top and bottom, and any text in the picture becomes mirror writing."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I rotate by an arbitrary angle like 15 degrees?",
+          "name": "Why do my phone photos appear sideways in some apps?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This tool rotates in 90-degree steps, which are lossless. Arbitrary-angle rotation requires resampling that softens the image and adds empty corner areas needing a background fill \u2014 for that, use a full photo editor instead."
+            "text": "Phones often store orientation as EXIF metadata instead of rotating the actual pixels, and some apps and websites ignore that flag. Rotating here bakes the correct orientation into the pixels themselves and the downloaded PNG carries no orientation flag, so it displays correctly everywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does rotating or flipping reduce image quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quarter turns and flips simply rearrange pixels, so there is no resampling blur. The download is always a PNG, which is lossless, although the file may be larger than the original JPG. Repeated clicks do not keep degrading the picture the way repeated JPG saves would."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I rotate by a small angle, like 15 degrees, to straighten a photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This tool turns in exact 90-degree steps and mirrors, which keeps every pixel intact. Straightening a tilted horizon needs arbitrary-angle rotation with resampling and filled corners, which is a job for a full photo editor rather than this quick orientation fixer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What format and file name does the download use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Always PNG, whatever the original format was, named after your file with -rotated added before the extension — holiday.jpg becomes holiday-rotated.png. PNG preserves transparency and exact pixels, at the cost of a larger file than JPG for photographs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an undo or reset button if I click too many times?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No undo button exists, and each click applies on top of the previous result. The fixes are simple though: keep rotating to come full circle back to the start, flip the same way again to cancel a flip, or select the original file again for a clean restart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to transparency and animated images?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Transparency is preserved because the canvas and PNG format both support it, so a cut-out logo stays cut out after rotating. An animated GIF or WebP contributes only its first frame, since the tool works on a single still canvas image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the downloaded image keep its EXIF data and location?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The result is drawn onto a canvas and exported as a fresh PNG, so EXIF metadata — including camera details and GPS location — is stripped. Many people treat that as a privacy bonus when sharing photos, but keep the original file if you need the metadata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I rotate several images at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool handles one image at a time: select, rotate or flip, download, then select the next. That keeps the preview clear and the result predictable. For a whole folder of sideways scans, work through them one by one; each takes only a few seconds."
           }
         }
       ]
@@ -121,24 +168,45 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-rotator"/></svg> Image Rotator</h1><p>Rotate images 90° or 180°, or flip them horizontally and vertically. Useful for fixing sideways photos from your camera or phone. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="image-rotator"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Upload your image by clicking the upload area or dragging the file into the tool.</li><li>Click the rotate left (counterclockwise) or rotate right (clockwise) buttons to turn the image in 90-degree steps.</li><li>Use the flip horizontal or flip vertical buttons if you need a mirror image instead of a rotation.</li><li>Preview the result, then click Download to save your correctly oriented image.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details></div>
-<div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-image-rotator-online.html">How to Rotate and Flip Images Online for Free (2026 Guide)</a></p><details><summary>Why do some of my photos appear sideways?</summary><p>Phone and camera photos store orientation as EXIF metadata rather than rotating the actual pixels. Some apps and websites ignore this metadata, showing the image sideways or upside down. Rotating here bakes the correct orientation into the pixels themselves, so it displays correctly everywhere.</p></details><details><summary>Does rotating reduce image quality?</summary><p>90-degree rotations are lossless for the pixel data — pixels are just rearranged, not recalculated. The tool re-encodes the file on download though, so for maximum fidelity download as PNG, or accept the tiny recompression if you choose JPG.</p></details><details><summary>What&#x27;s the difference between rotate and flip?</summary><p>Rotate turns the image like a steering wheel (90, 180, 270 degrees). Flip mirrors it like a reflection — horizontal flip swaps left and right (useful for selfies that appear mirrored), vertical flip swaps top and bottom. They&#x27;re independent operations you can combine.</p></details><details><summary>Can I rotate by an arbitrary angle like 15 degrees?</summary><p>This tool rotates in 90-degree steps, which are lossless. Arbitrary-angle rotation requires resampling that softens the image and adds empty corner areas needing a background fill — for that, use a full photo editor instead.</p></details></div>
-<div class="tool-guide"><h2>Image Rotator — Complete Guide</h2>
-<p>Sideways photos are one of the most common image annoyances — you took a perfect portrait shot, but it displays lying on its side in some app. The Image Rotator fixes orientation in seconds with lossless 90-degree rotations and mirror flips, all processed privately in your browser.</p>
-<h3>How it works</h3>
-<p>Rotating by 90, 180 or 270 degrees simply remaps pixel positions — no interpolation, no quality loss in the pixel data itself. Flipping mirrors the pixel grid horizontally or vertically. The corrected orientation is written into the actual image data (not just metadata), so the result displays correctly in every app, browser and device, even ones that ignore EXIF orientation tags.</p>
-<h3>The EXIF orientation problem</h3>
-<p>When you take a photo with your phone held vertically, many cameras don't rotate the pixels — they just set an EXIF flag saying 'display this rotated.' Well-behaved software honors the flag; plenty of software doesn't, leaving you with sideways images on certain websites, email clients or older apps. The reliable fix is exactly what this tool does: physically rotate the pixels and reset the orientation flag, eliminating the ambiguity permanently.</p>
-<h3>Common use cases</h3>
-<ul>
-<li><strong>Fixing sideways phone photos</strong> before uploading to websites that ignore EXIF data.</li>
-<li><strong>Correcting scanned documents</strong> that were fed into the scanner upside down or sideways.</li>
-<li><strong>Un-mirroring selfies:</strong> front cameras often save mirrored images; a horizontal flip restores the true orientation (text on clothing reads correctly).</li>
-<li><strong>Creating variations:</strong> designers flip images to test compositions or create symmetrical layouts.</li>
-</ul>
-<h3>Tips</h3>
-<p>Fix orientation as the first step in your editing workflow — before cropping, resizing or compressing — so all subsequent operations work on correctly oriented pixels. If an image needs both rotation and flipping, the order doesn't matter for the final result. And keep the original: if you later realize a flip was wrong (mirrored text is the classic giveaway), you can redo it from the source.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Click the <strong>Select an image</strong> area and choose your photo, or drag and drop the file onto it. JPG, PNG, WebP and other formats your browser can open are accepted, one image at a time.</li><li>Check the preview that appears with the buttons underneath. The controls stay hidden until an image loads, so no buttons means the file did not load — try a different format or a smaller file.</li><li>Decide what is actually wrong: is the photo turned sideways or upside down, which needs rotation, or is it mirrored left-to-right like a selfie, which needs a flip instead?</li><li>Click <strong>Rotate 90°</strong> to turn the image a quarter turn clockwise. A portrait photo lying on its side usually needs exactly one click; a landscape photo standing on end needs it too.</li><li>If one click turned it the wrong way, click <strong>Rotate 90°</strong> twice more, or click <strong>Rotate 180°</strong> once, to reach the opposite quarter turn. There is no separate rotate-left button, so three clockwise turns equal one left turn.</li><li>Click <strong>Rotate 180°</strong> for an upside-down image, such as a scanned page fed in backwards. One click turns it fully upright without changing its width and height.</li><li>Click <strong>Flip Horizontal</strong> to mirror left and right, which fixes mirrored selfies and makes text on clothing readable again. Click <strong>Flip Vertical</strong> to mirror top and bottom, useful for reflection effects.</li><li>Remember that every click builds on the last one and there is no undo button. If you go too far, keep rotating until you come full circle, or select the original file again to start fresh.</li><li>Click the green <strong>Download</strong> button to save the result as a PNG named after your file with -rotated added, then open the downloaded copy to confirm the orientation is right before sharing it.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the image rotator really free?</summary><p>Yes. It is completely free with no signup, no watermark and no limit on how many images you rotate or flip. Every button — Rotate 90°, Rotate 180°, Flip Horizontal, Flip Vertical and Download — is available to everyone, as often as you need it.</p></details><details><summary>Is my photo private when I rotate it here?</summary><p>Yes. Your image is read, rotated and saved entirely inside your own browser; it is never uploaded to a server. That makes the tool safe for personal photos, scanned documents and ID pictures. You can even disconnect from the internet after the page loads.</p></details><details><summary>Which way does Rotate 90° turn, and how do I rotate left?</summary><p>Rotate 90° turns clockwise, like the hands of a clock. There is no separate counterclockwise button, so to turn left click Rotate 90° three times, or click Rotate 180° once and then Rotate 90° once. Both routes reach exactly the same upright result.</p></details><details><summary>What is the difference between rotating and flipping?</summary><p>Rotating turns the whole image like a steering wheel — 90, 180 or 270 degrees — and text stays readable. Flipping mirrors it like a reflection: horizontal flip swaps left and right, vertical flip swaps top and bottom, and any text in the picture becomes mirror writing.</p></details><details><summary>Why do my phone photos appear sideways in some apps?</summary><p>Phones often store orientation as EXIF metadata instead of rotating the actual pixels, and some apps and websites ignore that flag. Rotating here bakes the correct orientation into the pixels themselves and the downloaded PNG carries no orientation flag, so it displays correctly everywhere.</p></details><details><summary>Does rotating or flipping reduce image quality?</summary><p>Quarter turns and flips simply rearrange pixels, so there is no resampling blur. The download is always a PNG, which is lossless, although the file may be larger than the original JPG. Repeated clicks do not keep degrading the picture the way repeated JPG saves would.</p></details><details><summary>Can I rotate by a small angle, like 15 degrees, to straighten a photo?</summary><p>No. This tool turns in exact 90-degree steps and mirrors, which keeps every pixel intact. Straightening a tilted horizon needs arbitrary-angle rotation with resampling and filled corners, which is a job for a full photo editor rather than this quick orientation fixer.</p></details><details><summary>What format and file name does the download use?</summary><p>Always PNG, whatever the original format was, named after your file with -rotated added before the extension — holiday.jpg becomes holiday-rotated.png. PNG preserves transparency and exact pixels, at the cost of a larger file than JPG for photographs.</p></details><details><summary>Is there an undo or reset button if I click too many times?</summary><p>No undo button exists, and each click applies on top of the previous result. The fixes are simple though: keep rotating to come full circle back to the start, flip the same way again to cancel a flip, or select the original file again for a clean restart.</p></details><details><summary>What happens to transparency and animated images?</summary><p>Transparency is preserved because the canvas and PNG format both support it, so a cut-out logo stays cut out after rotating. An animated GIF or WebP contributes only its first frame, since the tool works on a single still canvas image.</p></details><details><summary>Will the downloaded image keep its EXIF data and location?</summary><p>No. The result is drawn onto a canvas and exported as a fresh PNG, so EXIF metadata — including camera details and GPS location — is stripped. Many people treat that as a privacy bonus when sharing photos, but keep the original file if you need the metadata.</p></details><details><summary>Can I rotate several images at once?</summary><p>The tool handles one image at a time: select, rotate or flip, download, then select the next. That keeps the preview clear and the result predictable. For a whole folder of sideways scans, work through them one by one; each takes only a few seconds.</p></details></div>
+<div class="tool-guide"><h2>Image Rotator — Complete Guide</h2><p>A sideways photo is one of the most common image annoyances: you took a perfect portrait shot, then it displays lying on its side in an email, a document or a website upload. This rotator fixes orientation in seconds with exact 90-degree turns and mirror flips, processed privately in your browser with nothing uploaded. This guide explains the difference between rotating and flipping, how to turn left when there is only a clockwise button, why phone photos go sideways in the first place, and what happens to quality, transparency and metadata when you download.</p>
+<h3>What this image rotator does</h3>
+<p>Select or drag in one image and five buttons appear under the preview: Rotate 90°, Rotate 180°, Flip Horizontal, Flip Vertical and a green Download button. Every click changes the preview immediately, so you see the exact orientation you will save. The download is always a PNG named after your original file with -rotated added.</p>
+<p>The tool is deliberately narrow: it fixes orientation and mirroring, nothing else. There is no cropping, resizing, filtering or arbitrary-angle straightening. That focus is its strength — the whole job from selecting a sideways photo to downloading an upright copy takes a few seconds, with no account and no upload.</p>
+<h3>Rotate versus flip: the key difference</h3>
+<p>Rotating turns the entire picture like a steering wheel. A 90-degree turn makes the top edge become the right edge; 180 degrees puts the picture upside down; 270 degrees completes the circle. Text, faces and horizons all stay natural, just pointing a different way, which is why rotation is the fix for sideways and upside-down photos.</p>
+<p>Flipping mirrors the picture as if seen in a mirror. Flip Horizontal swaps left and right, so a person facing left now faces right and any writing becomes reversed. Flip Vertical swaps top and bottom, like a reflection in water. Flips are creative and corrective tools for mirrored selfies, but they are not a substitute for rotation.</p>
+<h3>Turning clockwise, and how to turn left</h3>
+<p>The Rotate 90° button turns the image one quarter turn clockwise — the top of the photo moves to the right side. If your portrait photo is lying with its top pointing left, one clockwise click stands it upright. Judge by where the top of the scene currently points, and turn so that top ends up at the top.</p>
+<p>There is no rotate-left or counterclockwise button, but the maths is friendly: three clockwise quarter turns equal one left turn, and Rotate 180° followed by Rotate 90° reaches the same place in two clicks. Overshooting is harmless because four quarter turns bring you exactly back to the original orientation.</p>
+<h3>Rotate 180°: the upside-down fix</h3>
+<p>Rotate 180° turns the image half a circle in one click, the right medicine for scans fed into the scanner backwards, photos taken with the phone held upside down, and documents photographed from the wrong side of a desk. Width and height stay the same, so layout and framing are untouched.</p>
+<p>A useful equivalence: flipping horizontally and then vertically produces exactly the same result as rotating 180 degrees. That rarely matters in practice, but it explains why some editors offer only flips. Here the dedicated button is clearer: one click, picture upright, download. If it still looks wrong afterwards, the problem was mirroring, not rotation.</p>
+<h3>Flip Horizontal: un-mirroring selfies</h3>
+<p>Front cameras often save the mirrored preview you saw while posing, so text on clothing reads backwards, hair partings swap sides and the scene feels subtly wrong. Flip Horizontal mirrors the image left-to-right, restoring the way other people actually see you and making signs, shirts and book covers readable again.</p>
+<p>The same flip is a design tool: turning a product photo to face into the page instead of off it, making a pair of images face each other, or correcting a scanned signature that came out reversed. Just remember the side effect — any text in the frame mirrors too, so check words after flipping.</p>
+<h3>Flip Vertical: reflections and top-bottom mirrors</h3>
+<p>Flip Vertical mirrors the image top-to-bottom, as if reflected in still water below the scene. It is the least common correction but a favourite creative move: doubling a skyline into a lake reflection, making symmetrical patterns, or preparing a transfer print that must be mirrored before ironing onto fabric.</p>
+<p>As a correction it fixes the rare image that arrives flipped vertically from scanners, projectors or old photo software, where the picture is neither sideways nor upside down but mirrored through the horizontal axis. If rotating never makes text readable, a flip — horizontal, vertical or both — is usually the missing operation.</p>
+<h3>Combining operations, and the missing undo</h3>
+<p>Operations stack: each click transforms the current preview, not the original file. Rotate then flip gives a different result from flip then rotate, and the four combinations of quarter turns and mirrors cover every orientation a rectangle can take. Experiment freely on the preview, because nothing is saved until you press Download.</p>
+<p>There is no undo or reset button, so recovery is manual but simple. Extra quarter turns cancel by completing the circle of four. A flip cancels by flipping the same way again. And the cleanest restart is always available: select the original file again and the preview returns to the untouched image.</p>
+<h3>Why phone photos go sideways: EXIF orientation</h3>
+<p>When you hold a phone vertically, many cameras do not rotate the stored pixels; they save the sensor image as-is and write an EXIF orientation flag saying display this rotated. Well-behaved galleries honour the flag, but plenty of websites, email clients and older programs ignore it, leaving your portrait photo lying on its side.</p>
+<p>Physically rotating the pixels removes the ambiguity forever. The downloaded PNG contains the picture already upright and carries no orientation flag to argue about, so it shows correctly in every app and browser. This is why re-saving through a rotator fixes uploads that looked fine on the phone but sideways everywhere else.</p>
+<h3>Quality, PNG output and file size</h3>
+<p>Quarter turns and flips are exact pixel rearrangements: every pixel moves to a new position with its colour unchanged, and no interpolation invents or blends values. That is fundamentally different from rotating by 15 degrees, which must resample the whole image and softens detail. Here, the hundredth click is as sharp as the first.</p>
+<p>The download is always PNG, a lossless format that preserves exact pixels and transparency. The trade-off is size: a photographic PNG can be several times larger than the original JPG. If file size matters for email or a website, compress or convert the rotated PNG afterwards; if fidelity matters, keep it as it is.</p>
+<h3>Dimensions swap, layouts and social sizes</h3>
+<p>A 90 or 270 degree turn swaps width and height: a 4000×3000 landscape photo becomes 3000×4000 portrait. That is correct behaviour, but it changes how the image fits slides, documents and social media frames, so check the destination layout after rotating rather than before. A 180-degree turn and both flips keep dimensions unchanged.</p>
+<p>This matters for uploads with strict shape expectations, such as profile pictures, video thumbnails and print sizes. Rotate first to get the orientation right, then crop or resize the upright result to the required shape. Doing it in that order avoids cropping away the wrong edges of a sideways image.</p>
+<h3>Limits: no straightening, cropping or batch mode</h3>
+<p>Honest limits keep expectations right. There is no arbitrary-angle rotation for levelling a tilted horizon, no crop or resize controls, no filters, and no batch mode for a folder of images — one picture at a time, five buttons, PNG out. Animated GIF and WebP files contribute only their first frame.</p>
+<p>Those limits are also why the tool is fast and predictable. For straightening, cropping or batch work, use a full photo editor or the related cropper and resizer tools, then come back here for a final orientation check. Most everyday sideways-photo problems need nothing more than one or two clicks in this tool.</p>
+<h3>Privacy, metadata and a final checklist</h3>
+<p>Everything happens locally in your browser: the image is read from your device, transformed on a canvas and saved back to your device, never uploaded. The exported PNG is a fresh file without EXIF metadata, so camera details and GPS location from the original do not travel with the rotated copy — a quiet privacy benefit when sharing.</p>
+<p>Final checklist: select the image, decide rotate or flip, turn until heads and horizons are level and text reads normally, remember three clockwise clicks make a left turn, then download and open the PNG to verify before sending. Keep your original file untouched as the master, and every orientation problem stays a ten-second fix.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with adjustable quality — JPG and WebP output.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with aspect-ratio lock.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Converter</h3><p>Convert images between PNG, JPG, WebP and BMP formats.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-image-rotator-online.html"><h3>How to Rotate and Flip Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Rotate images 90 or 180 degrees and flip them horizontally or vertically right in your browser. Step-by-step guide to fixing sideways photos, mirroring selfies, and downloading the corrected image — free, no signup.</p></a><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Image Compression Guide: Shrink Photos Without Losing Quality (2026) | Free Privacy Tools</h3><p>Compress images without visible quality loss. Complete 2026 guide: JPG vs WebP vs PNG, quality settings, resizing before compressing, and free browser tools — no signup.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>How to Resize Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to resize images online for free. Set exact pixel dimensions with or without aspect-ratio lock — in your browser, no signup, no uploads.</p></a></div></div>

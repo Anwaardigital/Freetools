@@ -50,10 +50,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is it really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks." } },
-        { "@type": "Question", "name": "Is my data private?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. All processing happens locally in your browser. Your pattern and test text are never uploaded to any server." } },
-        { "@type": "Question", "name": "Which regex flavor is this?", "acceptedAnswer": { "@type": "Answer", "text": "JavaScript regular expressions, the same engine used in browsers and Node.js. Most common syntax works the same in Python, PHP and other languages." } }
-      ]
+        {
+                "@type": "Question",
+                "name": "Is the regex tester really free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Testing, highlighting and capture-group inspection are completely free, with no sign-up, no limit on how many patterns you try, and no watermark on anything you copy out."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Is my pattern or test text uploaded anywhere?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. The pattern is compiled and run by JavaScript inside your own browser. Nothing you type is sent to a server, stored, or shared, so you can safely test patterns against private log lines or sample data."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Which regex flavor does this tool use?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It uses JavaScript regular expressions, the engine built into browsers and Node.js. Most everyday syntax — classes, quantifiers, groups, anchors and alternation — behaves the same in Python, PHP and other languages, but advanced features differ between flavors."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Do I include the slashes around my pattern?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Type only the pattern itself, for example \\b\\w+@\\w+\\.com\\b, and choose flags with the g, i and m checkboxes. Slashes typed into the box are treated as literal slash characters to match."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What do the g, i and m flags do?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "g (global) finds every match instead of stopping at the first. i makes matching case-insensitive, so [a-z] also matches capital letters. m (multiline) makes ^ and $ match at the start and end of each line, not only the whole text."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why does my pattern match nothing?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Usually a character is escaped wrongly, a quantifier is applied to the wrong item, or the test text does not contain what you expect. Simplify the pattern to its first part, confirm that matches, then add pieces back one at a time."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What are capture groups, and where do I see them?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Parentheses in a pattern capture the text they match. Under the highlighted result, each match lists Group 1, Group 2 and so on, with “(not matched)” for a group that took no part in that particular match."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I test lookahead and lookbehind?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. JavaScript supports lookahead (?=...) and (?!...), and modern browsers also support lookbehind (?<=...) and (?<!...). Remember that some other languages and older Safari versions handle lookbehind differently or not at all."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why did matching stop after about 500 matches?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "To keep the page responsive, the global search stops after roughly 500 matches. If you need an exact count for a huge text, test a smaller sample here and run the final count in your own code."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Does the dot match newline characters?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. In JavaScript the dot matches any character except line terminators, and this tester offers only the g, i and m flags, so there is no s (dotAll) switch. Use [\\s\\S] when you truly need to match across lines."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why is my pattern slow or freezing the page?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nested quantifiers such as (a+)+ can cause catastrophic backtracking on text that almost matches. The browser runs the pattern on the page itself, so a bad pattern can hang the tab. Test with short text first and simplify repeated groups."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I use the pattern in Python or PHP afterwards?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Usually yes for common patterns, but check flavor differences: JavaScript \\d is ASCII-only, Python 3 matches Unicode digits by default, and named-group syntax differs. Re-test the pattern in the target language before shipping it."
+                }
+        }
+]
     }
   ]
 }
@@ -126,9 +219,46 @@ document.getElementById('rx-sample').addEventListener('click',function(){
 run();
 })();
 </script>
-<div class="howto"><h2>How to use</h2><ol><li>Type your <strong>regular expression</strong> (without surrounding / slashes).</li><li>Pick flags: <strong>g</strong> finds all matches, <strong>i</strong> ignores case, <strong>m</strong> treats each line separately.</li><li>Paste your <strong>test text</strong> and click <strong>Test Regex</strong>.</li><li>Matches are <strong>highlighted</strong> and capture groups are listed below.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your pattern and test text are never uploaded to any server.</p></details><details><summary>Which regex flavor is this?</summary><p>JavaScript regular expressions, the same engine used in browsers and Node.js. Most common syntax works the same in Python, PHP and other languages.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Regular Expressions</h2><p>Regular expressions (regex) are patterns for finding and validating text: email addresses, phone numbers, URLs, dates, or anything with a shape. A few building blocks cover most jobs: <strong>\d</strong> matches a digit, <strong>\w</strong> a word character, <strong>.</strong> any character, <strong>+</strong> means "one or more", <strong>*</strong> means "zero or more", and <strong>\b</strong> marks a word boundary. Parentheses <strong>(...)</strong> capture groups you can reuse or extract.</p><p>Two habits save hours: test against real examples, including the ones that should <em>not</em> match, and keep patterns as simple as the job allows. A pattern that matches too much is usually worse than one that matches too little. This tester runs entirely in your browser — your patterns and test data never leave your device.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Type your <strong>regular expression</strong> in the first box, without surrounding slashes: write <code>\d+</code>, not <code>/\d+/</code>.</li><li>Tick the flags you need: <strong>g</strong> finds every match, <strong>i</strong> ignores letter case, and <strong>m</strong> makes ^ and $ match at line breaks.</li><li>Paste realistic <strong>test text</strong> — include examples that should match and examples that should not, so you can spot over-matching.</li><li>Click <strong>Test Regex</strong>. The tool also runs once when the page loads, using the email example already filled in.</li><li>Read the match count at the top of the result, then scan the <strong>highlighted</strong> text to see exactly which characters were matched.</li><li>Check the list under <strong>Matches</strong>: each entry shows the matched text, its starting index, and every capture group.</li><li>Change one part of the pattern at a time and test again, so you know which change fixed or broke the result.</li><li>Use <strong>Load Email Example</strong> to restore the sample pattern and text whenever you want a known starting point.</li><li>When the highlights and groups look right on both good and bad examples, copy the pattern into your code with the same flags.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the regex tester really free?</summary><p>Yes. Testing, highlighting and capture-group inspection are completely free, with no sign-up, no limit on how many patterns you try, and no watermark on anything you copy out.</p></details><details><summary>Is my pattern or test text uploaded anywhere?</summary><p>No. The pattern is compiled and run by JavaScript inside your own browser. Nothing you type is sent to a server, stored, or shared, so you can safely test patterns against private log lines or sample data.</p></details><details><summary>Which regex flavor does this tool use?</summary><p>It uses JavaScript regular expressions, the engine built into browsers and Node.js. Most everyday syntax — classes, quantifiers, groups, anchors and alternation — behaves the same in Python, PHP and other languages, but advanced features differ between flavors.</p></details><details><summary>Do I include the slashes around my pattern?</summary><p>No. Type only the pattern itself, for example \b\w+@\w+\.com\b, and choose flags with the g, i and m checkboxes. Slashes typed into the box are treated as literal slash characters to match.</p></details><details><summary>What do the g, i and m flags do?</summary><p>g (global) finds every match instead of stopping at the first. i makes matching case-insensitive, so [a-z] also matches capital letters. m (multiline) makes ^ and $ match at the start and end of each line, not only the whole text.</p></details><details><summary>Why does my pattern match nothing?</summary><p>Usually a character is escaped wrongly, a quantifier is applied to the wrong item, or the test text does not contain what you expect. Simplify the pattern to its first part, confirm that matches, then add pieces back one at a time.</p></details><details><summary>What are capture groups, and where do I see them?</summary><p>Parentheses in a pattern capture the text they match. Under the highlighted result, each match lists Group 1, Group 2 and so on, with “(not matched)” for a group that took no part in that particular match.</p></details><details><summary>Can I test lookahead and lookbehind?</summary><p>Yes. JavaScript supports lookahead (?=...) and (?!...), and modern browsers also support lookbehind (?&lt;=...) and (?&lt;!...). Remember that some other languages and older Safari versions handle lookbehind differently or not at all.</p></details><details><summary>Why did matching stop after about 500 matches?</summary><p>To keep the page responsive, the global search stops after roughly 500 matches. If you need an exact count for a huge text, test a smaller sample here and run the final count in your own code.</p></details><details><summary>Does the dot match newline characters?</summary><p>No. In JavaScript the dot matches any character except line terminators, and this tester offers only the g, i and m flags, so there is no s (dotAll) switch. Use [\s\S] when you truly need to match across lines.</p></details><details><summary>Why is my pattern slow or freezing the page?</summary><p>Nested quantifiers such as (a+)+ can cause catastrophic backtracking on text that almost matches. The browser runs the pattern on the page itself, so a bad pattern can hang the tab. Test with short text first and simplify repeated groups.</p></details><details><summary>Can I use the pattern in Python or PHP afterwards?</summary><p>Usually yes for common patterns, but check flavor differences: JavaScript \d is ASCII-only, Python 3 matches Unicode digits by default, and named-group syntax differs. Re-test the pattern in the target language before shipping it.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Regex Tester — Complete Guide</h2>
+<h3>What a regular expression is</h3>
+<p>A regular expression, or regex, is a small language for describing the <em>shape</em> of text. Instead of searching for one exact string, you describe a pattern — “three digits, a dash, then four digits” — and the engine finds every place in the text with that shape. That makes regex ideal for validating form input, extracting emails or dates from logs, and finding-and-replacing with structure rather than fixed words.</p>
+<p>This tester lets you develop that pattern against real text before it goes into code. You type the pattern without slashes, choose flags with checkboxes, paste test text, and click <strong>Test Regex</strong>. Matches are highlighted in place, counted, and listed with their positions and capture groups, so you can see not just <em>whether</em> the pattern matched, but exactly <em>what</em> it matched.</p>
+<h3>The basic building blocks</h3>
+<p>Most patterns are built from a handful of pieces. <code>\d</code> matches a digit, <code>\w</code> matches a word character (letters, digits and underscore), <code>\s</code> matches whitespace, and their capital versions <code>\D</code>, <code>\W</code> and <code>\S</code> match the opposite. The dot <code>.</code> matches almost any single character, while a plain letter or digit matches itself. A backslash before a special character, such as <code>\.</code>, turns it back into a literal dot.</p>
+<p>Combining these pieces already covers a lot: <code>\d{4}-\d{2}-\d{2}</code> describes an ISO date, and <code>\w+@\w+\.\w+</code> is a rough email shape. When a pattern misbehaves, read it left to right and name each piece out loud. If you cannot say what a piece is for, it probably should not be there — simple patterns are easier to test and far less likely to match the wrong thing.</p>
+<h3>Character classes and ranges</h3>
+<p>Square brackets define a character class: a set of characters, any one of which may match. <code>[aeiou]</code> matches a vowel, <code>[0-9]</code> is the same as <code>\d</code>, and ranges such as <code>[a-zA-Z]</code> cover letters of both cases. A caret immediately after the opening bracket negates the class, so <code>[^0-9]</code> matches anything that is not a digit. Inside a class most special characters lose their meaning, so <code>[.]</code> is a literal dot.</p>
+<p>Classes are where precision comes from. The sample email pattern uses <code>[\w.-]</code> to allow word characters, dots and dashes in the part before the @ sign. Note the dash sits at the end of the class, where it is literal; placed between two characters it would define a range. Being explicit about allowed characters, instead of reaching for the dot, is the single best habit for patterns that must not over-match.</p>
+<h3>Quantifiers: how many times</h3>
+<p>A quantifier says how often the previous item may repeat. <code>+</code> means one or more, <code>*</code> means zero or more, <code>?</code> means zero or one, and braces give exact counts: <code>\d{3}</code> is exactly three digits, <code>\d{2,4}</code> is two to four, and <code>\d{2,}</code> is two or more. The quantifier applies to the single item before it, so <code>ab+</code> means “a, then one or more b”, not “one or more ab”.</p>
+<p>Quantifiers are greedy by default: <code>.+</code> grabs as much as it can while still letting the rest of the pattern match. Adding a question mark makes them lazy — <code>.+?</code> grabs as little as possible. Greedy matching is the usual reason a pattern swallows half a line when you expected a small piece. If a highlight in this tester stretches further than intended, a lazy quantifier or a negated class such as <code>[^&quot;]*</code> is often the fix.</p>
+<h3>Anchors and word boundaries</h3>
+<p>Anchors match positions rather than characters. <code>^</code> matches the start of the text and <code>$</code> the end, which is how validation patterns insist the <em>whole</em> input fits: <code>^\d{5}$</code> accepts exactly five digits and nothing else. With the <strong>m</strong> flag ticked, ^ and $ also match at line breaks, which is what you want when scanning multi-line logs line by line.</p>
+<p>The word boundary <code>\b</code> matches the edge between a word character and a non-word character. It stops <code>cat</code> from matching inside “category” when written as <code>\bcat\b</code>, and it frames the sample email pattern so partial addresses are not picked out of longer strings. Its opposite, <code>\B</code>, matches where there is no boundary. Many “regex matched too much” bugs are really missing anchors or boundaries.</p>
+<h3>Groups, alternation and capture</h3>
+<p>Parentheses group pieces together so a quantifier or alternation applies to the whole group: <code>(ab)+</code> repeats “ab”, and <code>(cat|dog)</code> matches either word, because <code>|</code> means “or”. Groups also <em>capture</em>: the text each group matched is remembered and reported separately. That is how you extract the parts of a date with <code>(\d{4})-(\d{2})-(\d{2})</code> instead of only knowing that a date exists.</p>
+<p>This tester lists capture groups under every match, numbered by their opening parenthesis, and shows “(not matched)” when an optional group took no part. If you need grouping without capture, use <code>(?:...)</code>, which keeps group numbers clean. JavaScript also supports named groups such as <code>(?&lt;year&gt;\d{4})</code>; they still appear in the numbered list here. Watching the groups is the fastest way to confirm a pattern is carving text up the way you intended.</p>
+<h3>Flags: g, i and m</h3>
+<p>Flags change how the whole pattern behaves, and this tester exposes the three most used as checkboxes. <strong>g</strong> (global) keeps searching after the first match and highlights them all; without it, only the first match is shown. <strong>i</strong> makes letters match in either case, useful for headings or user input. <strong>m</strong> (multiline) redefines ^ and $ to work per line instead of only at the ends of the whole text.</p>
+<p>Other JavaScript flags exist — s for dotAll, u for Unicode mode, y for sticky matching — but they are not offered here, so a pattern that depends on them needs adjustment before testing. In particular, without the s flag the dot never crosses a newline; use <code>[\s\S]</code> as a stand-in. When you copy a finished pattern into code, copy the flag choices with it: the same pattern with and without g or i is effectively two different patterns.</p>
+<h3>Reading the results</h3>
+<p>After a test, the result area states how many matches were found and shows your text with each match highlighted. Below, the <strong>Matches</strong> list gives every match in order: the matched text in quotes, its starting index in the test text, and the contents of each capture group. The index is counted in characters from zero, exactly as JavaScript string indexes work, which helps when you later slice the same text in code.</p>
+<p>Two details are worth knowing. First, an empty pattern or one that can match empty text, such as <code>a*</code>, produces matches at many positions; the tester advances one character after an empty match so it cannot loop forever. Second, the global search stops after roughly 500 matches to keep the page responsive. If the count looks suspiciously round on a huge text, test a smaller sample and treat the result as a sample, not a census.</p>
+<h3>Worked example: the email pattern</h3>
+<p>The page loads with the pattern <code>\b[\w.-]+@[\w.-]+\.\w{2,}\b</code> and a sentence containing two email addresses. Read it in pieces: a word boundary, one or more word characters, dots or dashes (the mailbox name), a literal @, the same class again for the domain, an escaped dot, at least two word characters for the top-level domain, and a closing boundary. Clicking <strong>Load Email Example</strong> restores this setup at any time.</p>
+<p>Notice what the pattern does not do: it accepts <code>a@b..com</code> and rejects addresses with a plus sign, such as <code>name+tag@example.com</code>, because + is not in the class. That is normal — a regex can check the <em>shape</em> of an email, but only sending mail proves an address exists. Try adding + to the first class and watch the highlight change. This edit-test-observe loop, on text that includes awkward cases, is exactly how reliable patterns are built.</p>
+<h3>Useful patterns to adapt</h3>
+<p>A few shapes recur constantly. A phone-like run of digits with separators: <code>\+?\d[\d\s-]{6,}\d</code>. A date in day/month/year form: <code>\b\d{1,2}/\d{1,2}/\d{4}\b</code>. A hexadecimal colour: <code>#[0-9a-fA-F]{3,6}\b</code>. A simple URL: <code>https?://[^\s]+</code>, where the negated class stops at whitespace. Each is a starting point to tighten against your own examples, not a guarantee of validity.</p>
+<p>Adaptation means testing against near-misses. Feed the date pattern “31/02/2026” and it matches, because regex knows shapes, not calendars. Feed the colour pattern “#xyz” and it correctly refuses. Deciding which near-misses matter is a product decision, not a regex decision. Keep a small set of should-match and should-not-match strings beside every pattern you ship, and re-run them here whenever the pattern changes.</p>
+<h3>Errors, backtracking and debugging</h3>
+<p>If the pattern is invalid — an unclosed bracket or parenthesis, a quantifier with nothing before it — the tester shows the browser's own error message instead of highlights. Read it literally: “Unterminated character class” points at a missing ], and “Nothing to repeat” means a +, * or ? has no item in front of it. Fixing the first error often reveals the pattern was otherwise fine.</p>
+<p>The subtler failure is catastrophic backtracking: nested quantifiers such as <code>(a+)+$</code> against a long string of a's ending in b can take effectively forever, and because matching runs in your tab, the page may freeze. Test suspicious patterns on short text first, avoid quantifying a group that itself ends in a quantifier, and prefer negated classes over <code>.*</code> where possible. A pattern that is fast on hostile input is part of correctness, not an optional extra.</p>
+<h3>Flavor differences, privacy and limits</h3>
+<p>Regex is a family of similar languages, not one language. JavaScript, used here, supports lookbehind in modern browsers; Python spells named groups <code>(?P&lt;name&gt;...)</code>; PCRE and .NET add features JavaScript lacks; and character classes such as <code>\d</code> may or may not match non-ASCII digits depending on flavor and flags. A pattern proven here is a strong draft, but always re-test it in the engine that will run it in production.</p>
+<p>Everything on this page runs locally: your pattern and test text never leave the browser, which makes it safe for log excerpts and sample customer data. The limits are the flip side of that simplicity — only the g, i and m flags, a match list capped around 500, and no replace or split preview. Within those limits, it does the one job that matters most: showing you, character by character, what your pattern actually does.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./json-formatter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-json-formatter"/></svg></div><h3>JSON Formatter</h3><p>Beautify, minify and validate JSON data.</p></a><a class="tool-card" href="./html-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Encoder</h3><p>Encode or decode HTML entities safely.</p></a><a class="tool-card" href="./meta-tag-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-meta-tag-generator"/></svg></div><h3>Meta Tag Generator</h3><p>Generate SEO and social meta tags.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

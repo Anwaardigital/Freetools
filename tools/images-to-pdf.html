@@ -55,56 +55,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+          {
+            "@type": "Question",
+            "name": "Is Images to PDF free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Creating the PDF is completely free, with no sign-up, no watermark on the pages and no limit imposed by the tool on how many documents you make. Every tool on this site works the same way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which image formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JPG (including JPEG) and PNG. Those are the two formats the PDF builder embeds directly. WebP, GIF, BMP, TIFF and HEIC photos must be converted to JPG or PNG first, otherwise creation stops with an error message."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my images uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The PDF is assembled by JavaScript inside your browser and the images never leave your device. The only network step is loading the PDF library the first time you press Create PDF, which is why that first use needs an internet connection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many images can I combine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no fixed limit in the tool, so dozens of pages are fine. Very large batches of full-resolution phone photos will take longer and produce a heavy PDF, because the images are embedded at their original size; compress them first if the file must be emailed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What order will the pages be in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Exactly the order in the numbered list shown after you select the files, which follows the order your system hands them over. Check that list before creating the PDF; if it is wrong, select the files again in the correct sequence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I reorder pages after selecting them?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no drag-to-reorder control in this tool. To change the order, rename the files so they sort correctly, or simply select them again in the sequence you want. The new selection replaces the previous list, so include all pages."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What page size will the PDF use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each page matches its image’s own dimensions, so a tall phone photo becomes a tall page and a wide screenshot becomes a wide page. There are no A4, Letter, margin or orientation settings; the image fills its page edge to edge with no white border."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my images lose quality?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No recompression is applied: JPG and PNG data are embedded into the PDF as they are, so pages stay as sharp as the originals. The trade-off is file size — a PDF made from large photos will itself be large until you compress the images beforehand."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did I get an error instead of a PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The usual causes are an unsupported format such as WebP or HEIC in the selection, a damaged image file, or no internet connection when the PDF engine loads for the first time. Remove the problem file, convert it to JPG or PNG, and try again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I add text, page numbers or a password?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This tool does one job: one image per page in a clean PDF. It does not add a searchable text layer, page numbers, annotations or password protection. Use a PDF editor afterwards if you need those features."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What will the downloaded file be called?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It downloads as images.pdf every time. Rename it before sending — for example with your name and the document type — so the recipient can find it later and so several conversions do not overwrite each other in your downloads folder."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it safe for ID documents and contracts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, because nothing is uploaded: the images are read locally and the PDF is written straight to your downloads. Still treat the finished PDF as sensitive, send it only to the intended recipient, and delete spare copies from shared devices."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        }
-      ,
-        {
-          "@type": "Question",
-          "name": "How many images can I combine into one PDF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "There's no hard limit \u2014 combine as many as you need. Very large batches (100+ high-resolution photos) may take a while to process and produce a big file, so consider compressing images first if the PDF needs to be emailed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will my images lose quality in the PDF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Images are embedded at near-original quality. If your source images are high resolution, the PDF pages will be sharp. The page-size setting scales images to fit \u2014 choosing 'fit to image' preserves each image's native dimensions exactly."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I add text or passwords to the PDF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "This tool focuses on clean image-to-PDF conversion \u2014 it doesn't add text layers, annotations or password protection. For those features, use a dedicated PDF editor after generating your document here."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are my images uploaded to a server?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The PDF is generated entirely in your browser using JavaScript \u2014 your images never leave your device. This makes the tool safe for sensitive documents like IDs, contracts or medical scans."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -121,24 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-images-to-pdf"/></svg> Images to PDF</h1><p>Convert JPG and PNG images into a single PDF document, one image per page. Useful for turning scanned pages or photos into a shareable file. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="images-to-pdf"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Upload one or more images by clicking the upload area or dragging files in — JPG, PNG and WebP are supported.</li><li>Drag the thumbnails to reorder pages exactly how you want them to appear in the PDF.</li><li>Choose your page size (A4, Letter, or fit-to-image) and orientation, plus margins if needed.</li><li>Click Generate PDF, preview it, then download your finished document.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>How many images can I combine into one PDF?</summary><p>There&#x27;s no hard limit — combine as many as you need. Very large batches (100+ high-resolution photos) may take a while to process and produce a big file, so consider compressing images first if the PDF needs to be emailed.</p></details><details><summary>Will my images lose quality in the PDF?</summary><p>Images are embedded at near-original quality. If your source images are high resolution, the PDF pages will be sharp. The page-size setting scales images to fit — choosing &#x27;fit to image&#x27; preserves each image&#x27;s native dimensions exactly.</p></details><details><summary>Can I add text or passwords to the PDF?</summary><p>This tool focuses on clean image-to-PDF conversion — it doesn&#x27;t add text layers, annotations or password protection. For those features, use a dedicated PDF editor after generating your document here.</p></details><details><summary>Are my images uploaded to a server?</summary><p>No. The PDF is generated entirely in your browser using JavaScript — your images never leave your device. This makes the tool safe for sensitive documents like IDs, contracts or medical scans.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Prepare your JPG or PNG images first. Rename or sort them in your file manager so they are easy to select in the correct page order.</li><li>Click the upload area labelled “Select images (JPG/PNG) — in page order”, or drag the image files onto it from your computer.</li><li>Select all the images for the document in one go. On most systems you can hold Ctrl, or Command on a Mac, to pick several files, or Shift to pick a range.</li><li>Check the numbered list that appears under the upload area. The numbers are the page numbers in the finished PDF, so confirm the order matches your document.</li><li>If the order is wrong, select the files again in the right sequence. A new selection replaces the old list completely rather than adding to it, so include every page each time.</li><li>Make sure every file is really a JPG or PNG. Other formats such as WebP, GIF, BMP or HEIC are not converted by this tool and will cause an error; convert them to JPG or PNG first.</li><li>Press Create PDF. The first time, the page loads its PDF engine, so an internet connection is needed for that step; afterwards the document is built on your device.</li><li>Wait for the confirmation message. It tells you the download has finished and how many pages the PDF contains, which should match the number of images you selected.</li><li>Open images.pdf from your downloads folder and flick through every page before sending it, checking order, readability and that no page is sideways or cut off. Rename the file to something meaningful for the recipient.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is Images to PDF free?</summary><p>Yes. Creating the PDF is completely free, with no sign-up, no watermark on the pages and no limit imposed by the tool on how many documents you make. Every tool on this site works the same way.</p></details><details><summary>Which image formats are supported?</summary><p>JPG (including JPEG) and PNG. Those are the two formats the PDF builder embeds directly. WebP, GIF, BMP, TIFF and HEIC photos must be converted to JPG or PNG first, otherwise creation stops with an error message.</p></details><details><summary>Are my images uploaded to a server?</summary><p>No. The PDF is assembled by JavaScript inside your browser and the images never leave your device. The only network step is loading the PDF library the first time you press Create PDF, which is why that first use needs an internet connection.</p></details><details><summary>How many images can I combine?</summary><p>There is no fixed limit in the tool, so dozens of pages are fine. Very large batches of full-resolution phone photos will take longer and produce a heavy PDF, because the images are embedded at their original size; compress them first if the file must be emailed.</p></details><details><summary>What order will the pages be in?</summary><p>Exactly the order in the numbered list shown after you select the files, which follows the order your system hands them over. Check that list before creating the PDF; if it is wrong, select the files again in the correct sequence.</p></details><details><summary>Can I reorder pages after selecting them?</summary><p>There is no drag-to-reorder control in this tool. To change the order, rename the files so they sort correctly, or simply select them again in the sequence you want. The new selection replaces the previous list, so include all pages.</p></details><details><summary>What page size will the PDF use?</summary><p>Each page matches its image’s own dimensions, so a tall phone photo becomes a tall page and a wide screenshot becomes a wide page. There are no A4, Letter, margin or orientation settings; the image fills its page edge to edge with no white border.</p></details><details><summary>Will my images lose quality?</summary><p>No recompression is applied: JPG and PNG data are embedded into the PDF as they are, so pages stay as sharp as the originals. The trade-off is file size — a PDF made from large photos will itself be large until you compress the images beforehand.</p></details><details><summary>Why did I get an error instead of a PDF?</summary><p>The usual causes are an unsupported format such as WebP or HEIC in the selection, a damaged image file, or no internet connection when the PDF engine loads for the first time. Remove the problem file, convert it to JPG or PNG, and try again.</p></details><details><summary>Can I add text, page numbers or a password?</summary><p>No. This tool does one job: one image per page in a clean PDF. It does not add a searchable text layer, page numbers, annotations or password protection. Use a PDF editor afterwards if you need those features.</p></details><details><summary>What will the downloaded file be called?</summary><p>It downloads as images.pdf every time. Rename it before sending — for example with your name and the document type — so the recipient can find it later and so several conversions do not overwrite each other in your downloads folder.</p></details><details><summary>Is it safe for ID documents and contracts?</summary><p>Yes, because nothing is uploaded: the images are read locally and the PDF is written straight to your downloads. Still treat the finished PDF as sensitive, send it only to the intended recipient, and delete spare copies from shared devices.</p></details></div>
 <div class="tool-guide"><h2>Images to PDF — Complete Guide</h2>
-<p>Whether you're digitizing receipts, compiling a portfolio, submitting scanned homework or archiving photos, PDF is the universal format that looks identical everywhere. The Images to PDF tool merges your images into a polished multi-page document in seconds — with full control over order, page size and layout, and total privacy since nothing is uploaded.</p>
-<h3>How it works</h3>
-<p>Each image becomes one PDF page, embedded at high quality. You choose the page size: <strong>A4</strong> and <strong>Letter</strong> are ideal for documents that might be printed, while <strong>fit-to-image</strong> creates pages matching each image's exact dimensions — perfect for photo collections or artwork. Reordering is drag-and-drop, so assembling a 30-page scan set takes moments.</p>
-<h3>Common use cases</h3>
-<ul>
-<li><strong>Scanning documents with your phone:</strong> photograph each page, then merge into a single PDF that's easy to email or archive — far more professional than sending 12 separate JPGs.</li>
-<li><strong>Expense reports:</strong> combine receipt photos into one PDF per trip or month for your accountant.</li>
-<li><strong>Portfolios and lookbooks:</strong> photographers and designers can assemble image collections into a shareable document.</li>
-<li><strong>School assignments:</strong> merge photos of handwritten work into one submission file.</li>
-<li><strong>Photo archiving:</strong> bundle related images (a trip, an event) into a dated PDF for long-term storage.</li>
-</ul>
-<h3>Tips for best results</h3>
-<p><strong>Order matters:</strong> arrange pages before generating — reordering after means regenerating. <strong>Watch the file size:</strong> phone photos at full resolution make huge PDFs; run images through the Image Compressor first if the PDF needs emailing (most email caps are 20–25 MB). <strong>Consistent orientation:</strong> fix any sideways images with the Image Rotator before merging, so every page reads correctly. <strong>Page size choice:</strong> use A4/Letter for anything that might be printed (consistent margins, professional look); use fit-to-image for pure digital viewing where you want zero wasted white space.</p>
-<h3>Privacy note</h3>
-<p>Because the PDF is built locally, this tool is safe for sensitive material — ID documents, signed contracts, medical records. Nothing is transmitted, stored or logged on any server. For extra security, keep the downloaded PDF in an encrypted folder if it contains personal data.</p></div>
+<p>This tool turns a set of JPG and PNG images into one PDF file, with each image on its own page, in the order you selected them. It is made for the everyday job of sending scanned pages, photographed documents, receipts or homework as a single tidy attachment instead of a scatter of separate pictures. You choose the files, check the numbered list, press Create PDF, and the finished document downloads as images.pdf. The conversion runs in your browser, so your pictures are not uploaded to a server, which matters when the pages contain identity documents, contracts, medical papers or family photographs.</p>
+<h3>What this tool does</h3>
+<p>Images to PDF takes the JPG and PNG files you select and binds them into a single PDF document, one image per page, in selection order. It replaces the awkward habit of attaching twelve separate photos to an email, where the recipient must download each one and guess the reading order. A PDF opens the same way on phones, tablets and computers, keeps the pages in sequence, and can be printed, archived or forwarded as one file. The tool is deliberately narrow: it does not edit, crop or compress your pictures, and it adds no text or decoration. That focus makes it fast and predictable — what you select, in the order shown, is exactly what the PDF contains.</p>
+<h3>Supported formats: JPG and PNG</h3>
+<p>Only JPG and PNG images are embedded, because the PDF format itself stores those two kinds of image data natively. JPG suits photographs and scanned pages, where its compression keeps files small; PNG suits screenshots, diagrams and images with sharp text or flat colour, where JPG artefacts would blur edges. Formats common on phones and the web — HEIC from iPhones, WebP from websites, GIF and BMP — are not accepted by the builder and will stop the conversion with an error. If your pictures are in one of those formats, convert them to JPG first with an image converter, then return here. Checking extensions before selecting saves a failed attempt.</p>
+<h3>Page order and the numbered list</h3>
+<p>Page order is decided at selection time. When you choose files, the tool lists them numbered from 1, and that list is the exact page sequence of the finished PDF. Your operating system usually hands files over in the order they are sorted in the picker, so naming pages 01, 02, 03 and sorting by name is the reliable way to control a long document. There is no drag-to-reorder step afterwards; to fix a mistake, select the whole set again in the right order. A fresh selection replaces the previous list rather than appending to it, which prevents accidental duplicates but means you must always select every page.</p>
+<h3>How the PDF is built</h3>
+<p>When you press Create PDF, the page loads a JavaScript PDF library called pdf-lib, reads each selected file in turn, embeds the JPG or PNG data, and creates a page sized to that image before drawing the picture to fill it. The pages are processed in sequence, so page order is preserved even for large batches, and the finished bytes are handed to your browser as a download named images.pdf. A confirmation message reports the page count. Because the image data is embedded rather than re-encoded, quality is preserved exactly; because each page takes its image’s dimensions, mixed sizes produce a document whose pages vary in shape, which PDF readers handle without complaint.</p>
+<h3>Page size, orientation and margins</h3>
+<p>There are no page-size settings in this tool: each PDF page is created with the width and height of its image, measured in pixels treated as PDF points. A 3000 by 4000 phone photo becomes a tall page, a wide screenshot becomes a wide page, and the image touches every edge with no margin or white border. On screen this looks clean and wastes no space. For printing, your printer driver or PDF reader will scale each page to fit the paper, so documents still print sensibly. If you need uniform A4 pages with margins for a formal submission, prepare the images at a consistent size first, or use a desktop PDF editor after conversion.</p>
+<h3>Quality and file size</h3>
+<p>Because images are embedded without recompression, the PDF is roughly the sum of the image files plus a small overhead. Ten phone photos of 4 MB each make a PDF near 40 MB — too large for most email limits, which commonly sit around 20 to 25 MB. The remedy is to shrink the images before converting: resize them to a sensible width, such as 1600 pixels for documents, or run them through an image compressor at a quality around 75 to 85 percent, which usually cuts size dramatically with no visible loss for text pages. Keep the originals untouched in a separate folder so you can rebuild at full quality if ever needed.</p>
+<h3>Scanning documents with your phone</h3>
+<p>The commonest use is turning phone photographs of paper into a document. Photograph each page flat, in even light, filling the frame, with the camera parallel to the page to avoid keystone distortion. Check each shot for glare, shadows and blurred small print before moving on, because the PDF cannot fix an unreadable page. Rotate any sideways images upright before converting, since this tool does not rotate pages. Then select the photos in order and create the PDF. The result — one file, pages in sequence — is far easier for a school, employer or government office to process than a bundle of loose images arriving in random order.</p>
+<h3>Everyday use cases</h3>
+<p>Receipts and expense claims become one PDF per trip or month for an accountant. Homework and handwritten assignments become a single submission file instead of a photo dump. Portfolios, lookbooks and design boards travel as one document that opens identically everywhere. Identity documents, certificates and signed forms can be bundled for an application, with the privacy advantage that nothing was uploaded to make the bundle. Photo collections — a holiday, a family event, a property’s condition before renting — gain a fixed order and a single filename for archiving. In each case the value is the same: sequence, portability and one attachment instead of many.</p>
+<h3>Preparing images for a clean result</h3>
+<p>A few minutes of preparation prevents most disappointments. Crop out desks, fingers and backgrounds so the page fills the image. Straighten and rotate anything sideways. Keep orientation consistent across pages, because a single landscape page among portraits looks like a mistake even when it is correct. Rename files with leading numbers so sorting gives the right order. Decide on size: full resolution for archives and print, reduced copies for email. Finally, remove near-duplicate shots before selecting, since deleting a page afterwards means rebuilding the PDF. The numbered list is your last checkpoint — read it against the physical document before pressing Create PDF.</p>
+<h3>Troubleshooting errors</h3>
+<p>If creation fails, read the error message shown under the button; it usually points to the cause. An unsupported format — WebP, HEIC, GIF or a PDF accidentally included in the selection — is the most frequent culprit; convert or remove that file. A corrupt or zero-byte image will also stop the process, so open suspect files to check they display. The first conversion needs internet access to load the PDF engine; on a blocked or offline connection that step fails until you reconnect. Very large batches may simply need patience, as each image is read and embedded in turn. Splitting a huge set into two PDFs is a practical fallback.</p>
+<h3>What this tool does not do</h3>
+<p>Knowing the boundaries saves time. There is no OCR, so scanned text inside the PDF is a picture of words, not searchable or copyable text. There are no page numbers, headers, watermarks, annotations or password protection, and no way to merge an existing PDF into the result or to delete a page afterwards. Images cannot be cropped, rotated or compressed here either. Those jobs belong to dedicated tools: an image compressor or rotator before conversion, and a PDF editor, merger or splitter afterwards. Used in that chain, this converter does its single step — images in, ordered PDF out — quickly and privately.</p>
+<h3>Privacy: nothing is uploaded</h3>
+<p>The conversion runs entirely in your browser. Your images are read from your device, embedded into the PDF in memory, and saved back to your downloads; at no point are they transmitted to or stored on a server. That makes the tool appropriate for passports, identity cards, bank statements, medical records and signed contracts, where uploading to an unknown website would be a real risk. The only network request is fetching the PDF library code the first time you create a document, which contains no user data. After downloading, protect the PDF itself: rename it clearly, send it only to the intended recipient, and clear spare copies from shared folders.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document, in any order you choose.</p></a><a class="tool-card" href="./pdf-splitter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-splitter"/></svg></div><h3>PDF Splitter</h3><p>Extract specific pages or page ranges from any PDF file.</p></a><a class="tool-card" href="./pdf-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-pdf-compressor"/></svg></div><h3>PDF Compressor</h3><p>Shrink PDF file size with object-stream rebuilding, right in your browser.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/text-to-pdf-complete-guide.html"><h3>Text to PDF: The Complete Guide (2026) | Free Privacy Tools</h3><p>Convert text and images to PDF for free in your browser. Complete 2026 guide: text to PDF, images to PDF, merging, compressing and splitting PDFs — no signup.</p></a><a class="tool-card" href="../blog/how-to-merge-pdfs-online.html"><h3>How to Merge PDFs Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to merge PDF files online for free. Combine two or more PDFs into one document in your browser — no signup, no uploads, no watermarks.</p></a><a class="tool-card" href="../blog/how-to-split-pdfs-online.html"><h3>How to Split PDFs Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to split PDF files online for free. Extract specific pages or page ranges into a new PDF in your browser — no signup, no uploads, no watermarks.</p></a></div></div>

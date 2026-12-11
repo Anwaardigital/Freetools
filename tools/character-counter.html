@@ -55,55 +55,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+          {
+            "@type": "Question",
+            "name": "Is the character counter free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Counting is completely free with no sign-up and no limit on how much text you check or how often. Every tool on this site is free in the same way, and there are no watermarks or premium tiers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What exactly does this tool count?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three things, updated live as you type: total characters including spaces and line breaks, characters with all whitespace removed, and the number of lines. It does not count words, sentences or paragraphs; use the word counter for those figures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do spaces count as characters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the first number, yes — every space counts, as it does on social platforms, in SMS and in most form fields. The second number removes spaces, tabs and line breaks for limits that exclude whitespace, such as some academic or translation requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are lines counted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By line breaks. Empty text shows one line, each Enter adds another, and a trailing Enter at the very end creates an extra empty line. Long sentences that wrap visually in the box still count as one line until you press Enter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do emojis count?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many emojis count as two characters here, because the counter measures the text the way JavaScript stores it, in UTF-16 units. Flags count as four and joined emojis, such as family groups, count as several more. Always check the total after adding emojis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it count Urdu, Arabic and other scripts correctly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Letters in Urdu, Arabic, Hindi, Chinese and similar scripts generally count as one character each. Combining marks, such as vowel signs or accents added to a letter, count separately, which matches how many platforms and databases measure length."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are common character limits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Well-known examples include 280 characters for an X post, 500 for Threads, 2,200 for an Instagram caption, 3,000 for a LinkedIn post, 100 for a YouTube title and about 155 to 160 for a meta description. Limits change, so confirm on the platform itself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my count differ from another tool or platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tools measure differently. Some count visible symbols, others count stored units; some treat a line break as one character and others as two. Platforms may also shorten links or count emojis their own way. Leave a small margin under any hard limit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a limit on how much text I can paste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No fixed limit is imposed by the tool, and counting is instant even for long documents because it happens locally. Extremely large pastes of many megabytes may make the browser sluggish, but essays, articles and reports are handled easily."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my text private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Counting runs entirely in your browser with JavaScript. Your text is not uploaded, stored or shared, which makes the tool safe for drafts, private messages, application answers and confidential documents. Closing the tab discards everything."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it for SMS length?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, as a guide. A single SMS segment holds 160 characters in the basic GSM alphabet but only 70 when Unicode characters such as Urdu script or emojis are used, and longer messages split into segments. Watch the total count, especially after adding symbols."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I need word count or reading time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the related word counter, which reports words, sentences and reading time. Character count and word count answer different questions: characters decide whether text fits a field or post, while words decide whether an essay or article meets its length requirement."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do spaces count as characters?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Both figures are shown: characters with spaces and characters without spaces. Social platforms and SMS count spaces, while some essay requirements exclude them — so pick the number that matches your limit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the character limits for popular platforms?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "As of 2026: X/Twitter posts 280 characters, Instagram captions 2,200, Facebook posts 63,206, LinkedIn posts 3,000, YouTube titles 100, meta descriptions ~155–160, SMS segments 160 (GSM) or 70 (Unicode). The counter helps you stay inside all of these."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is reading time calculated?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Reading time assumes an average adult speed of about 200–250 words per minute for silent reading; speaking time uses roughly 130–150 words per minute, the typical pace for presentations and voiceovers. Your audience may vary, but it is a solid planning estimate."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it count emojis and special characters correctly?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The counter is Unicode-aware, so emojis, accented characters, and non-Latin scripts (Urdu, Arabic, Chinese) are counted as single characters each — unlike naive counters that miscount multi-byte characters."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -120,19 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg> Character Counter</h1><p>Get live character, line and whitespace-free counts for any text you type or paste. Useful for posts and forms with character limits. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="character-counter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste or type your text into the input area — counting starts automatically as you type.</li><li>Watch the live stats update: characters (with and without spaces), words, sentences, paragraphs, and lines.</li><li>Check the reading time and speaking time estimates to see how long your text takes to read aloud.</li><li>Use the keyword density panel to spot overused words before publishing.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Do spaces count as characters?</summary><p>Both figures are shown: characters with spaces and characters without spaces. Social platforms and SMS count spaces, while some essay requirements exclude them — so pick the number that matches your limit.</p></details><details><summary>What are the character limits for popular platforms?</summary><p>As of 2026: X/Twitter posts 280 characters, Instagram captions 2,200, Facebook posts 63,206, LinkedIn posts 3,000, YouTube titles 100, meta descriptions ~155–160, SMS segments 160 (GSM) or 70 (Unicode). The counter helps you stay inside all of these.</p></details><details><summary>How is reading time calculated?</summary><p>Reading time assumes an average adult speed of about 200–250 words per minute for silent reading; speaking time uses roughly 130–150 words per minute, the typical pace for presentations and voiceovers. Your audience may vary, but it is a solid planning estimate.</p></details><details><summary>Does it count emojis and special characters correctly?</summary><p>Yes. The counter is Unicode-aware, so emojis, accented characters, and non-Latin scripts (Urdu, Arabic, Chinese) are counted as single characters each — unlike naive counters that miscount multi-byte characters.</p></details></div>
-<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0"> Complete Guide to Counting Characters and Words</h2><p>Character and word counts quietly govern huge parts of modern writing: a tweet that is three characters too long, a college essay that misses the word minimum, a meta description that Google truncates mid-sentence. This guide explains the counts that matter, the limits on major platforms, and how to write tightly within them.</p>
-<h3>Characters vs words vs everything else</h3>
-<p><strong>Characters</strong> are the finest-grained limit — every letter, space, and punctuation mark. <strong>Words</strong> matter for essays, articles, and assignments. <strong>Sentences and paragraphs</strong> reveal structure: a 500-word wall of two paragraphs reads very differently from ten short ones. <strong>Reading time</strong> translates abstract counts into audience experience — a "5-minute read" sets expectations instantly. Professionals check all of these, not just one number.</p>
-<h3>Limits worth memorising</h3>
-<p>Social: X/Twitter 280 characters, Threads 500, Instagram captions 2,200 (but only ~125 show before "more"), LinkedIn 3,000. Messaging: a single SMS segment holds 160 GSM characters but only 70 if you use Unicode (emojis, Urdu/Arabic script) — one emoji can triple your SMS cost by forcing multi-segment messages. Web: title tags display ~60 characters, meta descriptions ~155–160, YouTube titles 100. Academic: abstracts commonly 150–300 words; check your institution's rules on whether references count.</p>
-<h3>Writing within limits: practical tactics</h3>
-<p>Cut filler phrases ("in order to" → "to", "due to the fact that" → "because"). Prefer strong verbs over adverb-verb pairs ("ran quickly" → "sprinted"). For headlines, front-load the key words — truncation cuts from the right. For SMS and tweets, replace "and" with "&amp;" only where the tone allows. Read the text aloud: if you stumble, the sentence is too long regardless of the count.</p>
-<h3>Keyword density and SEO</h3>
-<p>The density panel shows how often each word appears relative to total words. There is no magic percentage, but if your target keyword appears in every other sentence, the text will read as stuffed to humans and search engines alike. Aim for natural variation with synonyms — and remember that modern SEO rewards covering a topic thoroughly over repeating one phrase.</p>
-<h3>Privacy note</h3>
-<p>Your text — drafts, essays, private messages — is counted entirely in your browser and never transmitted anywhere. Safe for confidential documents.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Click into the large text box in the tool. It starts empty, and the counter underneath already shows the counts for empty text.</li><li>Type your text directly, or paste it from another app with Ctrl+V, or Command+V on a Mac. Counting begins immediately; there is no button to press.</li><li>Read the first number for the total characters. Every letter, digit, punctuation mark, space and line break you entered is included in this figure.</li><li>Read the second number, labelled without spaces, if your limit excludes whitespace. Spaces, tabs and line breaks are all removed for this count.</li><li>Read the third number for lines. Each press of Enter starts a new line, so a trailing line break at the end adds one extra, empty line.</li><li>Compare the relevant number with your limit — for example 280 characters for an X post, 100 for a YouTube title, or the maximum shown on a form field.</li><li>Edit in place to fit. Delete or shorten words and watch the numbers fall in real time until you are safely under the limit, leaving a small margin for safety.</li><li>Remember that many emojis count as two characters in this counter, and flags or joined family emojis count as more, so check the total again after adding them.</li><li>When the length is right, select the text and copy it back to your post, form or document. Clear the box to count something else; nothing you typed is stored or sent anywhere.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the character counter free?</summary><p>Yes. Counting is completely free with no sign-up and no limit on how much text you check or how often. Every tool on this site is free in the same way, and there are no watermarks or premium tiers.</p></details><details><summary>What exactly does this tool count?</summary><p>Three things, updated live as you type: total characters including spaces and line breaks, characters with all whitespace removed, and the number of lines. It does not count words, sentences or paragraphs; use the word counter for those figures.</p></details><details><summary>Do spaces count as characters?</summary><p>In the first number, yes — every space counts, as it does on social platforms, in SMS and in most form fields. The second number removes spaces, tabs and line breaks for limits that exclude whitespace, such as some academic or translation requirements.</p></details><details><summary>How are lines counted?</summary><p>By line breaks. Empty text shows one line, each Enter adds another, and a trailing Enter at the very end creates an extra empty line. Long sentences that wrap visually in the box still count as one line until you press Enter.</p></details><details><summary>How do emojis count?</summary><p>Many emojis count as two characters here, because the counter measures the text the way JavaScript stores it, in UTF-16 units. Flags count as four and joined emojis, such as family groups, count as several more. Always check the total after adding emojis.</p></details><details><summary>Does it count Urdu, Arabic and other scripts correctly?</summary><p>Letters in Urdu, Arabic, Hindi, Chinese and similar scripts generally count as one character each. Combining marks, such as vowel signs or accents added to a letter, count separately, which matches how many platforms and databases measure length.</p></details><details><summary>What are common character limits?</summary><p>Well-known examples include 280 characters for an X post, 500 for Threads, 2,200 for an Instagram caption, 3,000 for a LinkedIn post, 100 for a YouTube title and about 155 to 160 for a meta description. Limits change, so confirm on the platform itself.</p></details><details><summary>Why does my count differ from another tool or platform?</summary><p>Tools measure differently. Some count visible symbols, others count stored units; some treat a line break as one character and others as two. Platforms may also shorten links or count emojis their own way. Leave a small margin under any hard limit.</p></details><details><summary>Is there a limit on how much text I can paste?</summary><p>No fixed limit is imposed by the tool, and counting is instant even for long documents because it happens locally. Extremely large pastes of many megabytes may make the browser sluggish, but essays, articles and reports are handled easily.</p></details><details><summary>Is my text private?</summary><p>Yes. Counting runs entirely in your browser with JavaScript. Your text is not uploaded, stored or shared, which makes the tool safe for drafts, private messages, application answers and confidential documents. Closing the tab discards everything.</p></details><details><summary>Can I use it for SMS length?</summary><p>Yes, as a guide. A single SMS segment holds 160 characters in the basic GSM alphabet but only 70 when Unicode characters such as Urdu script or emojis are used, and longer messages split into segments. Watch the total count, especially after adding symbols.</p></details><details><summary>What if I need word count or reading time?</summary><p>Use the related word counter, which reports words, sentences and reading time. Character count and word count answer different questions: characters decide whether text fits a field or post, while words decide whether an essay or article meets its length requirement.</p></details></div>
+<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2>Character Counter — Complete Guide</h2>
+<p>This character counter gives you three live numbers for any text you type or paste: the total characters, the characters without spaces, and the number of lines. The counts update with every keystroke, so you can trim a post, fit a form field or check a title while you write, without pressing a button. Character limits quietly govern social posts, text messages, search listings, application forms and headlines, and guessing them usually means a rejected form or a cut-off sentence. Here you see the exact length as the browser measures it, privately, because your text never leaves your device.</p>
+<h3>What this character counter shows</h3>
+<p>The tool reports three numbers and updates them on every keystroke: total characters, characters without spaces, and lines. Total characters includes absolutely everything in the box — letters, digits, punctuation, spaces, tabs and line breaks. The without-spaces figure removes all whitespace, which is the measure some essay, translation and data-entry limits use. Lines counts the rows separated by Enter, which matters for addresses, lists, poems, code snippets and form fields that restrict rows. There is deliberately no button: paste, glance, edit, and the numbers follow. It also does not pretend to count words or sentences; those are different measurements, handled by the word counter.</p>
+<h3>Characters, words and lines compared</h3>
+<p>Characters are the finest measure of length and the one computers enforce, because storage and display space are consumed character by character. Words measure content volume and suit essays and articles, where a 500-word requirement says something about substance. Lines measure vertical structure: the same paragraph is one line until Enter is pressed, however long it wraps on screen. Confusing these measures causes real problems — a text can satisfy a word limit while bursting a character limit, especially with long words, links or hashtags. Checking the measure your limit actually uses, before submitting, is the whole point of a counter like this one.</p>
+<h3>How the counting works</h3>
+<p>Under the surface, the counter reads the length of the text exactly as JavaScript stores it, in UTF-16 code units. Ordinary letters, digits, punctuation and spaces occupy one unit each, so for plain English the total matches what you would count by hand. The without-spaces figure is produced by deleting every whitespace character — spaces, tabs and line breaks — and measuring again. Lines are counted by splitting the text at line-break characters, which is why empty text is one line and a final Enter adds an empty one. The calculation runs locally on each input event, so it is instant and your text is never transmitted anywhere.</p>
+<h3>Spaces, tabs and line breaks</h3>
+<p>Whitespace is invisible but rarely free. Social platforms, SMS and almost all form fields count each space toward the limit, and a line break typically counts as one character, sometimes two in systems that store it as a carriage return plus line feed. Double spaces after full stops, trailing spaces at line ends and blank lines between paragraphs all consume budget without adding meaning. The without-spaces number shows how much of your length is whitespace; a large gap between the two figures suggests tidying. When a limit is tight, removing double spaces and unnecessary blank lines is the safest first cut, because readability barely changes.</p>
+<h3>Emojis, accents and combining marks</h3>
+<p>Modern text is more than plain letters. Many emojis are stored as two UTF-16 units and therefore count as two characters here; a flag is two regional symbols counting as four, and a family emoji is several person symbols joined together, counting as many more. Accented letters can be one character or a letter plus a combining accent counting as two, depending on how they were typed. Urdu and Arabic letters generally count once each, while added vowel marks count separately. None of this is a bug: it reflects how text is stored. The practical rule is simple — add emojis and decorated text first, then read the total, not before.</p>
+<h3>Social media limits worth knowing</h3>
+<p>Each platform sets its own ceiling, and the visible portion is often smaller than the allowed total. X posts allow 280 characters, Threads 500, Instagram captions 2,200 with only the first couple of lines shown before the fold, LinkedIn posts 3,000, and YouTube titles 100 with truncation in search results well before that. Bios and usernames are tighter still. Because limits and display rules change over time, treat these figures as planning guides and confirm on the platform. The workflow stays the same regardless: draft here, watch the total, front-load the important words, and paste only when the count fits with a little room to spare.</p>
+<h3>Titles, meta descriptions and search results</h3>
+<p>Search engines truncate by display width rather than a strict character count, but character counts remain the practical guide. Title tags typically show around 50 to 60 characters before cutting off, and meta descriptions around 155 to 160, less on mobile. A title that is cut mid-word loses its meaning and its click appeal, so writers draft titles here, keep the key phrase early, and check the total before publishing. The same discipline applies to email subject lines, where phones may show only 30 to 40 characters, and to advertisement headlines with hard limits. Counting first is cheaper than discovering truncation after publication.</p>
+<h3>SMS and messaging length</h3>
+<p>Text messages are billed and delivered in segments. With the basic GSM alphabet, one segment holds 160 characters; add a single character outside that alphabet — Urdu or Arabic script, many symbols, or an emoji — and the message switches to Unicode encoding, where a segment holds only 70 characters. Longer texts are split and rejoined, sometimes with a small overhead per segment, so a message can quietly become three segments because of one decorative symbol. Watching the total count here, and knowing which characters trigger Unicode, helps you keep messages short, predictable and cheap, especially for bulk or business messaging.</p>
+<h3>Forms, applications and academic limits</h3>
+<p>Application forms, exam portals and submission systems often enforce character maximums strictly: one character over and the form refuses to save, sometimes losing your work. Personal statements, abstracts and answers to set questions are frequent victims, because writers draft in a word processor that reports words, not characters. Pasting the draft here before submitting reveals the true length, including spaces. Academic rules vary on whether spaces and references count, which is exactly why both figures are shown. Aim to finish a little under the maximum rather than exactly on it, since the receiving system may count line breaks or special characters slightly differently.</p>
+<h3>Writing tightly within a limit</h3>
+<p>Cutting text to fit is a skill with reliable moves. Remove filler phrases: “in order to” becomes “to”, “due to the fact that” becomes “because”. Prefer strong verbs over adverb pairs, so “ran quickly” becomes “sprinted”. Delete throat-clearing openings and repeated points, shorten lists of examples to the best one, and replace long words where a short one means the same. For headlines, move the key words to the front so truncation, if it happens, cuts the least important part. Edit with the counter visible and cut in passes — big structural cuts first, then word-level tightening — until the number fits without the meaning suffering.</p>
+<h3>Why counts differ between tools</h3>
+<p>If two counters disagree, neither is necessarily broken; they are answering slightly different questions. One may count visible symbols while another counts stored UTF-16 units, so emojis and some scripts diverge. One may treat a line break as a single character and another as two. Platforms add their own rules, shortening links to a fixed length or counting certain symbols specially. Databases and programming languages differ too. The safe approach is to use this counter for drafting, respect the destination’s own counter when it shows one, and always leave a small margin under a hard limit instead of landing exactly on the maximum.</p>
+<h3>Privacy and safe use</h3>
+<p>Everything is counted in your browser. The text you type or paste is never uploaded, stored, logged or shared, and closing the tab discards it completely. That privacy matters because the texts people measure are often sensitive: job applications, personal statements, private messages, unpublished drafts, legal wording and confidential documents. A counter that sent text to a server would be a risk; this one cannot leak what it never receives. It also works on a slow connection once loaded and needs no account. For word counts, sentences and reading time, use the related word counter; for fitting text into limits, these three live numbers are the ones that matter.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a><a class="tool-card" href="./remove-duplicates.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-remove-duplicates"/></svg></div><h3>Remove Duplicate Lines</h3><p>Delete duplicate lines, sort and clean up lists instantly.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-character-counter-online.html"><h3>How to Count Characters Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count characters, spaces and lines in real time with our free character counter. Step-by-step guide — perfect for tweets, bios, essays, meta titles and SMS limits.</p></a><a class="tool-card" href="../blog/how-to-count-words-online.html"><h3>How to Count Words Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count words, characters, sentences and reading time online for free. Complete 2026 guide to word counting for essays, SEO, social media and publishing — no signup needed.</p></a><a class="tool-card" href="../blog/how-to-case-converter-online.html"><h3>How to Change Text Case Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more with our free case converter. Step-by-step guide with examples for writers, students, bloggers and coders.</p></a></div></div>

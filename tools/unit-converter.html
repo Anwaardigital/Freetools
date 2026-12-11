@@ -56,26 +56,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this unit converter really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no signup and no limits. Convert as many values, in as many categories, as often as you like."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Which categories and units are supported?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Length (m, km, cm, mm, mi, yd, ft, in), Weight (kg, g, lb, oz, t), Temperature (Celsius, Fahrenheit, Kelvin), Volume (l, ml, gal, cup), Speed (km/h, m/s, mph), and Data (B, KB, MB, GB). Area and time are not included."
           }
         },
         {
           "@type": "Question",
-          "name": "Which unit categories are supported?",
+          "name": "Does it convert instantly as I type?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Length, weight/mass, temperature, volume, speed, area, time, and digital data \u2014 covering metric (SI), imperial, and US customary units, plus specialty units like knots, acres, and bytes."
+            "text": "No. Press the Convert button after entering the value and choosing units. If you change anything afterwards, press Convert again to refresh the result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a swap button to reverse direction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Swap the From and To selections yourself and press Convert again. The same factors are used both ways, so the reverse conversion matches."
           }
         },
         {
@@ -83,23 +91,63 @@
           "name": "How accurate are the conversions?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Conversions use exact defined factors (1 inch is defined as exactly 2.54 cm), so results are as precise as your input value. Temperature uses the standard offset formulas between Celsius, Fahrenheit, and Kelvin."
+            "text": "Factors are defined values, a few rounded slightly: a mile uses 1609.34 m instead of exactly 1609.344 m. Errors are far below everyday significance. Results are rounded to six decimal places with trailing zeros dropped."
           }
         },
         {
           "@type": "Question",
-          "name": "Can it convert between metric and imperial systems?",
+          "name": "Why does my result show 0?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That is its main job \u2014 kilograms to pounds, liters to gallons, Celsius to Fahrenheit, miles to kilometers \u2014 in either direction, instantly."
+            "text": "The true result is smaller than 0.0000005 in the target unit, so it rounds to 0 at six decimals. Convert to a smaller unit instead, such as millimetres to metres rather than miles."
           }
         },
         {
           "@type": "Question",
-          "name": "Why does temperature need a formula instead of a simple factor?",
+          "name": "Why does temperature need a formula instead of a factor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because temperature scales start at different zero points. Converting degrees C to degrees F is not a multiplication but (C \u00d7 9/5) + 32. The tool applies the correct formula automatically, including the Kelvin offset of 273.15."
+            "text": "Because the scales start at different zeros. The tool converts through Celsius using the offsets 32 for Fahrenheit and 273.15 for Kelvin, so every direction stays consistent, including negative values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the gallon US or imperial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the US gallon of 3.78541 litres, and the cup is the US cup of 0.236588 litres. The older British imperial gallon is larger, about 4.546 litres, so allow roughly twenty percent more for pre-metric British sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the tonne the same as a ton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The t here is the metric tonne of exactly 1000 kg. A US short ton is about 907 kg and a British long ton about 1016 kg, so check which your source means."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are data units binary or decimal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Binary: each step multiplies by 1024, so 1 GB = 1073741824 bytes and 5 GB = 5120 MB. Storage marketed in decimal gigabytes will appear smaller under this definition; nothing is missing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert negative or very large values?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Negative temperatures convert correctly, including the −40 crossover where Celsius and Fahrenheit agree. Very large values are accepted and shown in full, without thousands separators."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Conversion runs locally in your browser; nothing is uploaded, stored, or tracked. You can convert confidential figures as safely as public ones."
           }
         }
       ]
@@ -119,28 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-unit-converter"/></svg> Unit Converter</h1><p>Convert length, weight, temperature, volume, speed and data units. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="unit-converter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Pick a <strong>category</strong>: length, weight, temperature, volume, speed, area, time, or data.</li><li>Enter the <strong>value</strong> you want to convert in the input field.</li><li>Choose the <strong>from</strong> unit and the <strong>to</strong> unit from the dropdowns (for example miles to kilometers).</li><li>The result converts instantly as you type — tap the swap button to reverse the direction.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Which unit categories are supported?</summary><p>Length, weight/mass, temperature, volume, speed, area, time, and digital data — covering metric (SI), imperial, and US customary units, plus specialty units like knots, acres, and bytes.</p></details><details><summary>How accurate are the conversions?</summary><p>Conversions use exact defined factors (1 inch is defined as exactly 2.54 cm), so results are as precise as your input value. Temperature uses the standard offset formulas between Celsius, Fahrenheit, and Kelvin.</p></details><details><summary>Can it convert between metric and imperial systems?</summary><p>That is its main job — kilograms to pounds, liters to gallons, Celsius to Fahrenheit, miles to kilometers — in either direction, instantly.</p></details><details><summary>Why does temperature need a formula instead of a simple factor?</summary><p>Because temperature scales start at different zero points. Converting degrees C to degrees F is not a multiplication but (C × 9/5) + 32. The tool applies the correct formula automatically, including the Kelvin offset of 273.15.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Unit Conversion</h2><p>Two measurement systems run the world: the <strong>metric system</strong> (meters, kilograms, liters), used by nearly every country and all of science, and the <strong>imperial/US customary system</strong> (feet, pounds, gallons), still standard in the United States and parts of the UK. Converting between them is a daily need for travelers, cooks, students, and engineers — and anyone reading an American recipe or a European car spec sheet.</p>
-<h3>Conversions you will actually use</h3>
-<ul>
-<li><strong>Travel:</strong> miles to kilometers (1 mile = 1.609 km), Fahrenheit to Celsius for weather, gallons to liters for fuel economy.</li>
-<li><strong>Cooking:</strong> cups to milliliters, ounces to grams, Fahrenheit to Celsius for oven temperatures (350°F = 177°C).</li>
-<li><strong>Health and fitness:</strong> pounds to kilograms, feet/inches to centimeters, miles to kilometers for running.</li>
-<li><strong>Tech:</strong> inches to centimeters for screen sizes, Mbps for internet speed, GB/MB for storage.</li>
-</ul>
-<h3>Why precision matters</h3>
-<p>In 1999, NASA lost the $125 million Mars Climate Orbiter because one team used metric newton-seconds while another used imperial pound-seconds — a unit mismatch that went unnoticed until the spacecraft burned up in the Martian atmosphere. The lesson: always label your units, and convert explicitly rather than guessing.</p>
-<p><strong>Quick mental tricks:</strong> Celsius to Fahrenheit is roughly double and add 30 (close enough for weather). Kilometers to miles is roughly multiply by 0.6. Kilograms to pounds is roughly double and add 10%. For anything where accuracy counts — medicine, engineering, baking — use the converter instead of approximations.</p>
-<h3>How the two systems evolved</h3>
-<p>The metric system was born in revolutionary France (1790s) from a simple idea: base everything on powers of ten. A meter was defined from the Earth itself, a kilogram from water, and every larger or smaller unit is just a prefix - milli, centi, kilo. The imperial system grew organically over centuries: a foot was literally a foot, an acre was what oxen could plow in a day. The US customary system descends from British units but diverged - a US gallon (3.785 L) is smaller than an imperial gallon (4.546 L), a classic trap for travelers.</p>
-<h3>Everyday conversion reference</h3>
-<ul>
-<li><strong>Length:</strong> 1 inch = 2.54 cm; 1 foot = 30.48 cm; 1 yard = 0.914 m; 1 mile = 1.609 km</li>
-<li><strong>Weight:</strong> 1 ounce = 28.35 g; 1 pound = 453.6 g; 1 stone = 6.35 kg</li>
-<li><strong>Volume:</strong> 1 fl oz = 29.57 ml; 1 cup = 236.6 ml; 1 pint = 473 ml</li>
-<li><strong>Temperature:</strong> 0C = 32F (freezing); 20C = 68F (room); 37C = 98.6F (body); 100C = 212F (boiling)</li>
-</ul></div>
+<div class="howto"><h2>How to use</h2><ol><li>Choose a <strong>Category</strong>: Length, Weight, Temperature, Volume, Speed, or Data.</li><li>Type the <strong>Value</strong> you want to convert; decimals and negative temperatures are fine.</li><li>Pick the <strong>From</strong> unit — the unit your value is currently in.</li><li>Pick the <strong>To</strong> unit — the unit you want the answer in.</li><li>Press <strong>Convert</strong>; results appear only when you press the button.</li><li>Read the result line, which restates your value and both units so direction mistakes are visible.</li><li>To convert back, swap the From and To selections yourself and press Convert again.</li><li>If a tiny result rounds to 0, choose a smaller To unit so meaningful digits appear.</li><li>Change the category any time; the unit lists refill automatically for the new category.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this unit converter really free?</summary><p>Yes. It is completely free with no signup and no limits. Convert as many values, in as many categories, as often as you like.</p></details><details><summary>Which categories and units are supported?</summary><p>Length (m, km, cm, mm, mi, yd, ft, in), Weight (kg, g, lb, oz, t), Temperature (Celsius, Fahrenheit, Kelvin), Volume (l, ml, gal, cup), Speed (km/h, m/s, mph), and Data (B, KB, MB, GB). Area and time are not included.</p></details><details><summary>Does it convert instantly as I type?</summary><p>No. Press the Convert button after entering the value and choosing units. If you change anything afterwards, press Convert again to refresh the result.</p></details><details><summary>Is there a swap button to reverse direction?</summary><p>No. Swap the From and To selections yourself and press Convert again. The same factors are used both ways, so the reverse conversion matches.</p></details><details><summary>How accurate are the conversions?</summary><p>Factors are defined values, a few rounded slightly: a mile uses 1609.34 m instead of exactly 1609.344 m. Errors are far below everyday significance. Results are rounded to six decimal places with trailing zeros dropped.</p></details><details><summary>Why does my result show 0?</summary><p>The true result is smaller than 0.0000005 in the target unit, so it rounds to 0 at six decimals. Convert to a smaller unit instead, such as millimetres to metres rather than miles.</p></details><details><summary>Why does temperature need a formula instead of a factor?</summary><p>Because the scales start at different zeros. The tool converts through Celsius using the offsets 32 for Fahrenheit and 273.15 for Kelvin, so every direction stays consistent, including negative values.</p></details><details><summary>Is the gallon US or imperial?</summary><p>It is the US gallon of 3.78541 litres, and the cup is the US cup of 0.236588 litres. The older British imperial gallon is larger, about 4.546 litres, so allow roughly twenty percent more for pre-metric British sources.</p></details><details><summary>Is the tonne the same as a ton?</summary><p>No. The t here is the metric tonne of exactly 1000 kg. A US short ton is about 907 kg and a British long ton about 1016 kg, so check which your source means.</p></details><details><summary>Are data units binary or decimal?</summary><p>Binary: each step multiplies by 1024, so 1 GB = 1073741824 bytes and 5 GB = 5120 MB. Storage marketed in decimal gigabytes will appear smaller under this definition; nothing is missing.</p></details><details><summary>Can I convert negative or very large values?</summary><p>Yes. Negative temperatures convert correctly, including the −40 crossover where Celsius and Fahrenheit agree. Very large values are accepted and shown in full, without thousands separators.</p></details><details><summary>Is my data private?</summary><p>Yes. Conversion runs locally in your browser; nothing is uploaded, stored, or tracked. You can convert confidential figures as safely as public ones.</p></details></div>
+<div class="tool-guide"><h2>Unit Converter — Complete Guide</h2><p>Two measurement systems run the world: the metric system of metres, kilograms, and litres, used by nearly every country and all of science, and the imperial and US customary units of feet, pounds, and gallons, still standard in the United States. This free converter handles six categories — Length, Weight, Temperature, Volume, Speed, and Data — converting in either direction with exact defined factors, entirely in your browser. Pick a category, type a value, choose the units, and press Convert.</p>
+<h3>What is a unit converter?</h3>
+<p>A unit converter translates a measurement from one unit to another without changing what it measures: 5 miles and 8.0467 kilometres are the same distance wearing different labels. The need arises constantly because the world never agreed on one system. Recipes arrive in cups and Fahrenheit, road signs in miles or kilometres depending on the country, body weight in pounds or kilograms, and file sizes in megabytes that obey binary rather than decimal rules. Mental arithmetic can approximate, but approximations compound and occasionally embarrass.</p>
+<p>This tool covers the six categories people convert most: Length (m, km, cm, mm, mi, yd, ft, in), Weight (kg, g, lb, oz, t), Temperature (Celsius, Fahrenheit, Kelvin), Volume (l, ml, gal, cup), Speed (km/h, m/s, mph), and Data (B, KB, MB, GB). It deliberately does not offer area or time; what it offers instead is correctness within its scope, using defined conversion factors and the proper offset formulas for temperature. Everything runs locally, with no account and no upload.</p>
+<h3>How the conversion maths works</h3>
+<p>For every category except temperature, each unit carries a factor relative to a base unit: metres for length, kilograms for weight, litres for volume, kilometres per hour for speed, and bytes for data. Converting multiplies your value by the source factor and divides by the target factor. Five miles become 5 × 1609.34 ÷ 1000 = 8.0467 kilometres. Seventy kilograms become 70 × 1 ÷ 0.453592 ≈ 154.323709 pounds. Because both directions use the same factors, converting there and back returns your starting value, apart from rounding.</p>
+<p>Results are rounded to six decimal places, with trailing zeros dropped, so 2 gallons show as 7.57082 litres rather than 7.570820. That precision suits everyday and most professional needs, but know its edge: a very small result, such as converting a few millimetres to miles, can round to 0 at six decimals. When that happens, convert to a smaller target unit instead — millimetres to metres rather than miles — and the meaningful digits reappear. Very large results are shown in full, without thousands separators, so read the digits carefully.</p>
+<h3>Length: metres, miles, feet, and inches</h3>
+<p>Length is the most converted quantity in daily life. The factors here are exact or near-exact definitions: 1 inch = 0.0254 m exactly, 1 foot = 0.3048 m, 1 yard = 0.9144 m, and 1 mile = 1609.34 m. Screen sizes are sold in inches almost everywhere, so a 55-inch television is 139.7 cm across the diagonal. Human height crosses systems constantly: 5 feet 9 inches is 175.26 cm, and a 180 cm athlete stands about 5.91 feet.</p>
+<p>Travel makes length conversion practical. A 100 km journey is 62.1371 miles; a marathon of 42.195 km is 26.2188 miles, which is why runners in different countries quote different-sounding numbers for the same race. For quick mental checks, kilometres to miles is roughly multiply by 0.6, and miles to kilometres roughly multiply by 1.6 — but for navigation, construction, or anything ordered to fit, use the exact conversion here rather than the approximation.</p>
+<h3>Weight: kilograms, pounds, ounces, and tonnes</h3>
+<p>Weight conversion matters for bodies, luggage, parcels, and recipes. The anchor definitions are 1 pound = 0.453592 kg in this tool (the exact international pound is 0.45359237 kg), 1 ounce = 0.0283495 kg, and 1 tonne (t) = 1000 kg. A 70 kg person weighs about 154.32 pounds; a 23 kg airline baggage allowance is about 50.71 pounds, a number worth checking before the airport scale does it for you.</p>
+<p>Watch two traps. First, the tonne (1000 kg) is not the US short ton (about 907 kg) or the British long ton (about 1016 kg); this tool's t is the metric tonne. Second, ounces for weight (oz) differ from fluid ounces for volume, which this tool does not list — a cup of flour and a cup of water weigh differently, which is why serious baking uses grams. For mental maths, kilograms to pounds is roughly double plus ten percent, close enough for luggage but not for medicine.</p>
+<h3>Temperature: why it needs a formula</h3>
+<p>Temperature is the special category because its scales start at different zeros, so conversion is a formula with an offset, not a simple multiplication. The tool first converts your value to Celsius — from Fahrenheit by subtracting 32 and multiplying by 5/9, from Kelvin by subtracting 273.15 — then converts Celsius to the target: Fahrenheit by multiplying by 9/5 and adding 32, Kelvin by adding 273.15. That two-step path makes every direction consistent.</p>
+<p>Anchor points make results sanity-checkable. Water freezes at 0 °C = 32 °F = 273.15 K and boils at 100 °C = 212 °F = 373.15 K. Room temperature near 20 °C is 68 °F, body temperature 37 °C is 98.6 °F, and a 180 °C oven is 356 °F, while the common American baking temperature 350 °F is about 176.666667 °C. Negative values work too: −40 is the famous crossover where Celsius and Fahrenheit agree exactly, and Kelvin never goes below zero in the physical world, whatever the arithmetic allows.</p>
+<h3>Volume: litres, gallons, and cups</h3>
+<p>Volume conversion is dominated by cooking and fuel. Here 1 gallon = 3.78541 litres and 1 cup = 0.236588 litres, which are the US gallon and US cup. A 2-gallon fuel can holds 7.57082 litres; a recipe calling for 2 cups of milk needs about 473.176 ml, close enough to 470 ml on a measuring jug. A 500 ml bottle is about 0.132086 gallons, which is why importing drinks by the gallon surprises people with its size.</p>
+<p>The classic trap is that the imperial gallon used historically in Britain is larger, about 4.546 litres, so older British recipes and fuel figures do not match US gallons. This tool converts the US gallon; if a source is British and pre-metric, allow roughly twenty percent more. Cups vary too by country, but the US cup used here is the one in most online recipes. For baking precision, convert volume to millilitres and weigh ingredients where possible.</p>
+<h3>Speed: km/h, mph, and metres per second</h3>
+<p>Speed connects distance and time, and its units follow local road culture: kilometres per hour across most of the world, miles per hour in the United States and Britain, and metres per second in physics and weather science. The factors are clean: 1 m/s = 3.6 km/h exactly, and 1 mph = 1.60934 km/h. A 60 mph highway limit is 96.5604 km/h, and a 100 km/h limit is about 62.1371 mph — close, but not identical, and the difference matters to speed cameras.</p>
+<p>Athletics and weather give friendlier anchors. A sprinter at 10 m/s is moving at 36 km/h, about 22.3694 mph. A 30 km/h city limit is 8.333333 m/s, which is the speed at which a car covers roughly eight metres every second — a sobering way to feel why low limits save lives. Wind reported at 15 m/s is 54 km/h, a fresh gale. Converting speed into the unit your audience feels is often the difference between a number and an understanding.</p>
+<h3>Data: bytes, kilobytes, megabytes, gigabytes</h3>
+<p>Digital data here follows the binary convention: 1 KB = 1024 B, 1 MB = 1048576 B, and 1 GB = 1073741824 B, each step multiplying by 1024. So 5 GB is exactly 5120 MB, and a 700 MB file is about 0.683594 GB. This matches how operating systems traditionally report memory and many file sizes, and it is the right arithmetic for RAM, caches, and most software limits.</p>
+<p>The confusion to know about is decimal marketing: storage manufacturers often define 1 GB as 1000000000 bytes, so a drive sold as 500 GB shows about 465.66 binary GB in many systems. Nothing is missing; two definitions are colliding. This tool uses the binary definition throughout and stops at GB — for terabytes, convert to GB and divide by 1024 yourself. When comparing a file against a limit, make sure both numbers use the same definition before concluding anything.</p>
+<h3>Worked example</h3>
+<p>Suppose a recipe from an American site asks for an oven at 375 °F, 2 cups of flour by volume, and a 9-inch pan, while your kitchen is metric. Choose Temperature, enter 375, set From to Fahrenheit and To to Celsius, and press Convert: the result is about 190.555556 °C, so set the oven to 190 °C. Choose Volume, enter 2, convert cup to ml: about 473.176 ml. Choose Length, enter 9, convert in to cm: exactly 22.86 cm, a standard round pan.</p>
+<p>Notice the rhythm of use: category first, because changing category refills the From and To lists; then value; then units; then the Convert button, because results do not update until you press it. The To list starts on the second unit of each category, a sensible default you will often change. To reverse a conversion, swap the From and To selections yourself and press Convert again — there is no swap button, and the same factors guarantee the reverse result matches.</p>
+<h3>Accuracy, rounding, and common mistakes</h3>
+<p>The factors are defined values, some rounded for practicality: a mile is exactly 1609.344 m while the tool uses 1609.34, and a pound is exactly 0.45359237 kg while the tool uses 0.453592. The resulting error is far below everyday significance — about a millimetre over a mile — but for surveying, science, or legal metrology, use full-precision definitions. Results rounded to six decimals can also hide tiny quantities entirely, as converting millimetres to miles shows.</p>
+<p>The common mistakes are human, not mathematical. Converting in the wrong direction is first: always read the result line, which restates your value and both units, before trusting the number. Forgetting to press Convert after changing a value or unit is second, since nothing updates automatically. Third is mixing definitions: US versus imperial gallons, tonnes versus tons, binary versus decimal gigabytes. Fourth is trusting mental approximations for medicine, engineering, or aviation, where this converter — or better, a professional reference — should replace the rule of thumb.</p>
+<h3>Why precision matters: a cautionary tale</h3>
+<p>In 1999 NASA lost the Mars Climate Orbiter, a spacecraft costing about 125 million dollars, because one engineering team supplied thrust data in imperial pound-seconds while the navigation software expected metric newton-seconds. The mismatch went unnoticed, the orbiter flew far too low, and it was destroyed in the Martian atmosphere. No component failed; only the units disagreed, silently, in a column of numbers that looked reasonable to everyone who saw them.</p>
+<p>Everyday stakes are smaller but the shape is identical: a dose converted wrongly, a bridge part ordered in the wrong unit, a recipe ruined by cups confused with grams. The defences are boring and effective. Always state the unit beside the number, convert explicitly with a tool rather than in your head when the result matters, and sanity-check against an anchor you know — freezing water, body temperature, a marathon, your own height. This converter exists to make the explicit step take seconds.</p>
+<h3>Privacy, limits, and a short history</h3>
+<p>Your numbers never leave your device. Conversion runs locally in your browser with no upload and no account, and there is no imposed limit on values — the field accepts very large numbers, though results are shown without thousands separators and rounded to six decimals. The honest limits are scope: six categories, the units listed in each, no area, no time, no currency, and no terabytes. Within that scope the arithmetic is exact and repeatable.</p>
+<p>The metric system was born in revolutionary France in the 1790s from a simple idea: base units on powers of ten, with prefixes from milli to kilo. Imperial units grew organically over centuries — a foot was once a foot, an acre what oxen could plough in a day — and the US customary system diverged from Britain's, most famously in the gallon. Today science is metric, most of the world is metric, and converters like this one bridge the remaining gap one number at a time.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate exact age in years, months, days — plus total days lived.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Calculator</h3><p>Compute Body Mass Index and see your health category.</p></a><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Loan / EMI Calculator</h3><p>Calculate monthly loan payments, total interest and total payable.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

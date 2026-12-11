@@ -57,10 +57,90 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
+          "name": "Bu birim dönüştürücü gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
+            "text": "Evet. Kayıt ve sınır olmadan tamamen ücretsizdir. İstediğiniz kadar değeri, istediğiniz kadar kategoride, istediğiniz sıklıkta dönüştürün."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi kategoriler ve birimler desteklenir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uzunluk (m, km, cm, mm, mi, yd, ft, in), Ağırlık (kg, g, lb, oz, t), Sıcaklık (Celsius, Fahrenheit, Kelvin), Hacim (l, ml, gal, cup), Hız (km/h, m/s, mph) ve Veri (B, KB, MB, GB). Alan ve zaman dahil değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yazarken anında dönüştürür mü?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Değeri girip birimleri seçtikten sonra Dönüştür düğmesine basın. Sonra bir şey değiştirirseniz sonucu yenilemek için Dönüştür'e yeniden basın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yönü tersine çevirmek için değiştirme düğmesi var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Kaynak ve Hedef seçimlerini kendiniz değiştirip Dönüştür'e yeniden basın. İki yönde de aynı katsayılar kullanılır, bu yüzden ters dönüştürme eşleşir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dönüştürmeler ne kadar doğru?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Katsayılar tanımlı değerlerdir, birkaçı biraz yuvarlanmıştır: mil tam 1609.344 m yerine 1609.34 m kullanır. Hatalar günlük önemin çok altındadır. Sonuçlar sondaki sıfırlar atılarak altı ondalık basamağa yuvarlanır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sonucum neden 0 gösteriyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gerçek sonuç hedef birimde 0.0000005'ten küçüktür, bu yüzden altı ondalıkta 0'a yuvarlanır. Bunun yerine daha küçük birime dönüştürün, mil yerine milimetreden metreye gibi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sıcaklık neden katsayı yerine formül ister?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çünkü ölçekler farklı sıfırlardan başlar. Araç Fahrenheit için 32 ve Kelvin için 273.15 kaydırmalarını kullanarak Celsius üzerinden dönüştürür; negatif değerler dahil her yön tutarlı kalır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Galon Amerikan mı emperyal mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3.78541 litrelik Amerikan galonudur ve fincan 0.236588 litrelik Amerikan fincanıdır. Daha eski İngiliz emperyal galonu daha büyüktür, yaklaşık 4.546 litre; metrik öncesi İngiliz kaynakları için yaklaşık yüzde yirmi fazla ayırın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Metrik ton, tonla aynı mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Buradaki t tam 1000 kg metrik tondur. Amerikan kısa tonu yaklaşık 907 kg ve İngiliz uzun tonu yaklaşık 1016 kg'dir; kaynağınızın ne demek istediğini denetleyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Veri birimleri ikili mi ondalık mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İkili: her adım 1024 ile çarpılır, böylece 1 GB = 1073741824 bayt ve 5 GB = 5120 MB. Ondalık gigabaytla pazarlanan depolama bu tanım altında daha küçük görünür; hiçbir şey eksik değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Negatif ya da çok büyük değerleri dönüştürebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Negatif sıcaklıklar, Celsius ile Fahrenheit'ın anlaştığı −40 kesişimi dahil doğru dönüştürülür. Çok büyük değerler kabul edilir ve binler ayırıcı olmadan tam gösterilir."
           }
         },
         {
@@ -68,39 +148,7 @@
           "name": "Verilerim gizli mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Hangi birim kategorileri destekleniyor?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Uzunluk, ağırlık/kütle, sıcaklık, hacim, hız, alan, zaman ve dijital veri — ve bunlar metrik (SI), emperyal ve ABD geleneksel birimlerini kapsar; ayrıca knot, akre ve bayt gibi özel birimler de vardır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dönüşümler ne kadar doğru?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dönüşümler kesin tanımlı katsayılar kullanır (örneğin bir inç tam olarak 2,54 santimetre olarak tanımlanmıştır); bu nedenle sonuçlar girdi değeriniz kadar doğrudur. Ve sıcaklık, Celsius, Fahrenheit ve Kelvin arasında standart fark formülleri kullanır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Metrik ve emperyal sistemler arasında dönüştürebilir mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yani bu, onun temel işidir — kilogramdan pounda, litreden galona, Celsius'tan Fahrenheit'a ve milden kilometreye — herhangi bir yönde, anında."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Sıcaklık neden basit bir katsayı yerine formül gerektirir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Çünkü sıcaklık ölçekleri farklı sıfır noktalarından başlar. Celsius'u Fahrenheit'a dönüştürmek çarpma değil, (Celsius × 9/5) + 32'dir. Ve araç, 273,15 Kelvin farkı dahil doğru formülü otomatik olarak uygular."
+            "text": "Evet. Dönüştürme tarayıcınızda yerel çalışır; hiçbir şey yüklenmez, saklanmaz ya da izlenmez. Gizli rakamları genel rakamlar kadar güvenle dönüştürebilirsiniz."
           }
         }
       ]
@@ -120,8 +168,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-unit-converter"/></svg> Birim Dönüştürücü</h1><p>Uzunluk, ağırlık, sıcaklık, hacim, hız ve veri birimlerini anında dönüştürün. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="unit-converter"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Kategori</strong> seçin: uzunluk, ağırlık, sıcaklık, hacim, hız, alan, zaman veya veri.</li><li> <strong>Değer</strong> i giriş alanına girin.</li><li> <strong>Kaynak</strong>  birimi ve  <strong>hedef</strong>  birimi her iki açılır listeden seçin (örneğin milden kilometreye).</li><li>Sonuç yazarken anında değişir — yönü tersine çevirmek için değiştir düğmesine tıklayın.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Hangi birim kategorileri destekleniyor?</summary><p>Uzunluk, ağırlık/kütle, sıcaklık, hacim, hız, alan, zaman ve dijital veri — ve bunlar metrik (SI), emperyal ve ABD geleneksel birimlerini kapsar; ayrıca knot, akre ve bayt gibi özel birimler de vardır.</p></details><details><summary>Dönüşümler ne kadar doğru?</summary><p>Dönüşümler kesin tanımlı katsayılar kullanır (örneğin bir inç tam olarak 2,54 santimetre olarak tanımlanmıştır); bu nedenle sonuçlar girdi değeriniz kadar doğrudur. Ve sıcaklık, Celsius, Fahrenheit ve Kelvin arasında standart fark formülleri kullanır.</p></details><details><summary>Metrik ve emperyal sistemler arasında dönüştürebilir mi?</summary><p>Yani bu, onun temel işidir — kilogramdan pounda, litreden galona, Celsius'tan Fahrenheit'a ve milden kilometreye — herhangi bir yönde, anında.</p></details><details><summary>Sıcaklık neden basit bir katsayı yerine formül gerektirir?</summary><p>Çünkü sıcaklık ölçekleri farklı sıfır noktalarından başlar. Celsius'u Fahrenheit'a dönüştürmek çarpma değil, (Celsius × 9/5) + 32'dir. Ve araç, 273,15 Kelvin farkı dahil doğru formülü otomatik olarak uygular.</p></details></div><div class="tool-guide"><h2>Birimleri Dönüştürmeye İlişkin Tam Kılavuz</h2><p>Dünya iki ölçüm sistemi kullanır:  <strong>metrik sistem</strong>  (metre, kilogram ve litre) — neredeyse her ülkenin ve tüm bilimin kullandığı — ve <strong>emperyal/ABD geleneksel sistem</strong>  (fit, pound ve galon) — ABD ve İngiltere'nin bazı bölgelerinde hâlâ standarttır. Ve bunlar arasında dönüştürmek gezginlerin, aşçıların, öğrencilerin ve mühendislerin günlük ihtiyacıdır — ve ABD tarifi veya Avrupa araba özellikleri okuyan herkesin.</p><h3>Gerçekten kullanacağınız dönüşümler</h3><ul><li><strong>Seyahat:</strong> Milden kilometreye (bir mil = 1,609 kilometre), hava durumu için Fahrenheit'tan Celsius'a ve yakıt tasarrufu için galondan litreye.</li><li><strong>Yemek pişirme:</strong> Fincandan mililitreye, onstan grama ve fırın sıcaklıkları için Fahrenheit'tan Celsius'a (350 derece Fahrenheit = 177 derece Celsius).</li><li><strong>Sağlık ve fitness:</strong> Pounddan kilograma, fit/inçten santimetreye ve koşu için milden kilometreye.</li><li><strong>Teknoloji:</strong> Ekran boyutları için inçten santimetreye, internet hızı için Mbps ve depolama için GB/MB.</li></ul><h3>Doğruluk neden önemlidir</h3><p>1999'da NASA, 125 milyon dolarlık Mars Climate Orbiter'ı kaybetti, çünkü bir ekip metrik newton-saniye kullanırken diğeri emperyal pound-saniye kullandı — birim uyumsuzluğu, uzay aracı Mars atmosferinde yanana kadar fark edilmedi. Ders: birimlerinizi her zaman etiketleyin ve tahmin yerine açıkça dönüştürün.</p><p><strong>Hızlı zihinsel kısayollar:</strong> Celsius'tan Fahrenheit'a yaklaşık olarak ikiye katlayıp 30 eklemektir (hava durumu için yeterince yakın). Ve kilometreden mile yaklaşık olarak 0,6 ile çarpmaktır. Ve kilogramdan pounda yaklaşık olarak ikiye katlayıp %10 eklemektir. Ve doğruluğun önemli olduğu her şey için — tıp, mühendislik ve fırıncılık — tahminler yerine dönüştürücüyü kullanın.</p><h3>İki sistem nasıl gelişti</h3><p>Metrik sistem, devrimci Fransa'da (on sekizinci yüzyılın doksanları) basit bir fikirden doğdu: her şeyi onun kuvvetlerine dayandırmak. Yani metre Dünya'dan tanımlandı ve kilogram sudan; her büyük veya küçük birim yalnızca bir önek — mili, santi ve kilo. Ve emperyal sistem yüzyıllar içinde doğal olarak büyüdü: fit kelimenin tam anlamıyla bir ayaktı ve akre, öküzlerin bir günde sürebildiği alandı. Ve ABD geleneksel sistemi İngiliz birimlerinden türedi ama ayrıldı — ABD galonu (3,785 litre), emperyal galondan (4,546 litre) daha küçüktür; gezginler için klasik bir tuzaktır.</p><h3>Günlük dönüşüm başvurusu</h3><ul><li><strong>Uzunluk:</strong> Bir inç = 2,54 santimetre; bir fit = 30,48 santimetre; bir yarda = 0,914 metre; bir mil = 1,609 kilometre</li><li><strong>Ağırlık:</strong> Bir ons = 28,35 gram; bir pound = 453,6 gram; bir taş = 6,35 kilogram</li><li><strong>Hacim:</strong> Bir sıvı onsu = 29,57 mililitre; bir fincan = 236,6 mililitre; bir pint = 473 mililitre</li><li><strong>Sıcaklık:</strong> 0 Celsius = 32 Fahrenheit (donma); 20 Celsius = 68 Fahrenheit (oda); 37 Celsius = 98,6 Fahrenheit (vücut); 100 Celsius = 212 Fahrenheit (kaynama)</li></ul></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html" data-search="Yaş Hesaplayıcı Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz. age calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html" data-search="BMI Hesaplayıcı Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz. bmi calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html" data-search="Kredi ve Taksit Hesaplayıcı Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz. loan calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li><strong>Kategori</strong> seçin: Uzunluk, Ağırlık, Sıcaklık, Hacim, Hız ya da Veri.</li><li>Dönüştürmek istediğiniz <strong>Değer</strong>i yazın; ondalıklar ve negatif sıcaklıklar uygundur.</li><li><strong>Kaynak</strong> birimini seçin — değerinizin şu anda içinde olduğu birim.</li><li><strong>Hedef</strong> birimini seçin — cevabı içinde istediğiniz birim.</li><li><strong>Dönüştür</strong>'e basın; sonuçlar yalnızca düğmeye bastığınızda belirir.</li><li>Değerinizi ve iki birimi yeniden belirten sonuç satırını okuyun, böylece yön hataları görünür.</li><li>Geri dönüştürmek için Kaynak ve Hedef seçimlerini kendiniz değiştirip Dönüştür'e yeniden basın.</li><li>Küçük sonuç 0'a yuvarlanırsa anlamlı basamakların belirmesi için daha küçük Hedef birimi seçin.</li><li>Kategoriyi her zaman değiştirin; birim listeleri yeni kategori için kendiliğinden yeniden dolar.</li></ol></div>
+<div class="faq"><h2>SSS</h2><details><summary>Bu birim dönüştürücü gerçekten ücretsiz mi?</summary><p>Evet. Kayıt ve sınır olmadan tamamen ücretsizdir. İstediğiniz kadar değeri, istediğiniz kadar kategoride, istediğiniz sıklıkta dönüştürün.</p></details><details><summary>Hangi kategoriler ve birimler desteklenir?</summary><p>Uzunluk (m, km, cm, mm, mi, yd, ft, in), Ağırlık (kg, g, lb, oz, t), Sıcaklık (Celsius, Fahrenheit, Kelvin), Hacim (l, ml, gal, cup), Hız (km/h, m/s, mph) ve Veri (B, KB, MB, GB). Alan ve zaman dahil değildir.</p></details><details><summary>Yazarken anında dönüştürür mü?</summary><p>Hayır. Değeri girip birimleri seçtikten sonra Dönüştür düğmesine basın. Sonra bir şey değiştirirseniz sonucu yenilemek için Dönüştür&#x27;e yeniden basın.</p></details><details><summary>Yönü tersine çevirmek için değiştirme düğmesi var mı?</summary><p>Hayır. Kaynak ve Hedef seçimlerini kendiniz değiştirip Dönüştür&#x27;e yeniden basın. İki yönde de aynı katsayılar kullanılır, bu yüzden ters dönüştürme eşleşir.</p></details><details><summary>Dönüştürmeler ne kadar doğru?</summary><p>Katsayılar tanımlı değerlerdir, birkaçı biraz yuvarlanmıştır: mil tam 1609.344 m yerine 1609.34 m kullanır. Hatalar günlük önemin çok altındadır. Sonuçlar sondaki sıfırlar atılarak altı ondalık basamağa yuvarlanır.</p></details><details><summary>Sonucum neden 0 gösteriyor?</summary><p>Gerçek sonuç hedef birimde 0.0000005&#x27;ten küçüktür, bu yüzden altı ondalıkta 0&#x27;a yuvarlanır. Bunun yerine daha küçük birime dönüştürün, mil yerine milimetreden metreye gibi.</p></details><details><summary>Sıcaklık neden katsayı yerine formül ister?</summary><p>Çünkü ölçekler farklı sıfırlardan başlar. Araç Fahrenheit için 32 ve Kelvin için 273.15 kaydırmalarını kullanarak Celsius üzerinden dönüştürür; negatif değerler dahil her yön tutarlı kalır.</p></details><details><summary>Galon Amerikan mı emperyal mı?</summary><p>3.78541 litrelik Amerikan galonudur ve fincan 0.236588 litrelik Amerikan fincanıdır. Daha eski İngiliz emperyal galonu daha büyüktür, yaklaşık 4.546 litre; metrik öncesi İngiliz kaynakları için yaklaşık yüzde yirmi fazla ayırın.</p></details><details><summary>Metrik ton, tonla aynı mı?</summary><p>Hayır. Buradaki t tam 1000 kg metrik tondur. Amerikan kısa tonu yaklaşık 907 kg ve İngiliz uzun tonu yaklaşık 1016 kg&#x27;dir; kaynağınızın ne demek istediğini denetleyin.</p></details><details><summary>Veri birimleri ikili mi ondalık mı?</summary><p>İkili: her adım 1024 ile çarpılır, böylece 1 GB = 1073741824 bayt ve 5 GB = 5120 MB. Ondalık gigabaytla pazarlanan depolama bu tanım altında daha küçük görünür; hiçbir şey eksik değildir.</p></details><details><summary>Negatif ya da çok büyük değerleri dönüştürebilir miyim?</summary><p>Evet. Negatif sıcaklıklar, Celsius ile Fahrenheit&#x27;ın anlaştığı −40 kesişimi dahil doğru dönüştürülür. Çok büyük değerler kabul edilir ve binler ayırıcı olmadan tam gösterilir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet. Dönüştürme tarayıcınızda yerel çalışır; hiçbir şey yüklenmez, saklanmaz ya da izlenmez. Gizli rakamları genel rakamlar kadar güvenle dönüştürebilirsiniz.</p></details></div>
+<div class="tool-guide"><h2>Birim Dönüştürücü — Tam Kılavuz</h2><p>İki ölçüm sistemi dünyayı yönetir: neredeyse her ülkenin ve bütün bilimin kullandığı metre, kilogram ve litre metrik sistemi ile Amerika Birleşik Devletleri'nde hâlâ standart olan fit, libre ve galon emperyal ve Amerikan geleneksel birimleri. Bu ücretsiz dönüştürücü altı kategoriyi ele alır — Uzunluk, Ağırlık, Sıcaklık, Hacim, Hız ve Veri — kesin tanımlı katsayılarla iki yönde de dönüştürür, tamamen tarayıcınızda. Kategori seçin, değer yazın, birimleri seçin ve Dönüştür'e basın. Hesap gerekmez ve sayılar cihazınızdan ayrılmaz.</p>
+<h3>Birim dönüştürücü nedir?</h3>
+<p>Birim dönüştürücü, ölçtüğü şeyi değiştirmeden ölçümü bir birimden diğerine çevirir: 5 mil ve 8.0467 kilometre farklı etiketler giymiş aynı uzaklıktır. Gereksinim sürekli doğar, çünkü dünya tek sistemde hiç anlaşmadı. Tarifler fincan ve Fahrenheit ile, yol işaretleri ülkeye göre mil ya da kilometre ile, vücut ağırlığı libre ya da kilogram ile ve dosya boyutları ondalık yerine ikili kurallara uyan megabaytlarla gelir. Zihinsel aritmetik yaklaşıklayabilir ama yaklaşıklamalar birikir ve bazen utandırır. Doğru katsayı, tahminden her zaman iyidir.</p>
+<p>Bu araç insanların en çok dönüştürdüğü altı kategoriyi kapsar: Uzunluk (m, km, cm, mm, mi, yd, ft, in), Ağırlık (kg, g, lb, oz, t), Sıcaklık (Celsius, Fahrenheit, Kelvin), Hacim (l, ml, gal, cup), Hız (km/h, m/s, mph) ve Veri (B, KB, MB, GB). Alan ya da zamanı kasıtlı sunmaz; bunun yerine tanımlı dönüştürme katsayıları ve sıcaklık için uygun kaydırma formülleri kullanarak kapsamı içinde doğruluk sunar. Her şey hesap ve yükleme olmadan yerel çalışır.</p>
+<h3>Dönüştürme matematiği nasıl çalışır</h3>
+<p>Sıcaklık dışındaki her kategoride her birim temel birime göre katsayı taşır: uzunluk için metre, ağırlık için kilogram, hacim için litre, hız için saatte kilometre ve veri için bayt. Dönüştürme, değerinizi kaynak katsayıyla çarpar ve hedef katsayıya böler. Beş mil 5 × 1609.34 ÷ 1000 = 8.0467 kilometre olur. Yetmiş kilogram 70 × 1 ÷ 0.453592 ≈ 154.323709 libre olur. İki yön de aynı katsayıları kullandığı için gidip dönmek, yuvarlama dışında başlangıç değerinizi geri verir. Bu tutarlılık, denetim yapmayı kolaylaştırır.</p>
+<p>Sonuçlar altı ondalık basamağa yuvarlanır, sondaki sıfırlar atılır; böylece 2 galon 7.570820 yerine 7.57082 litre görünür. O kesinlik günlük ve çoğu profesyonel gereksinime uygundur ama sınırını bilin: birkaç milimetreyi mile dönüştürmek gibi çok küçük sonuç altı ondalıkta 0'a yuvarlanabilir. Bu olduğunda bunun yerine daha küçük hedef birime dönüştürün — mil yerine milimetreden metreye — anlamlı basamaklar yeniden belirir. Çok büyük sonuçlar binler ayırıcı olmadan tam gösterilir, bu yüzden basamakları dikkatle okuyun.</p>
+<h3>Uzunluk: metreler, miller, fitler ve inçler</h3>
+<p>Uzunluk günlük yaşamda en çok dönüştürülen niceliktir. Buradaki katsayılar kesin ya da kesine yakın tanımlardır: 1 inç = tam 0.0254 m, 1 fit = 0.3048 m, 1 yarda = 0.9144 m ve 1 mil = 1609.34 m. Ekran boyutları neredeyse her yerde inçle satılır; 55 inç televizyon köşegen boyunca 139.7 cm'dir. İnsan boyu sistemleri sürekli geçer: 5 fit 9 inç 175.26 cm'dir ve 180 cm sporcu yaklaşık 5.91 fit durur. Boy karşılaştırmalarında bu dönüşüm her gün kullanılır.</p>
+<p>Seyahat uzunluk dönüştürmeyi pratik kılar. 100 km yolculuk 62.1371 mildir; 42.195 km maraton 26.2188 mildir, bu yüzden farklı ülkelerdeki koşucular aynı yarış için farklı görünen sayılar söyler. Hızlı zihinsel denetimler için kilometreden mile yaklaşık 0.6 ile, milden kilometreye yaklaşık 1.6 ile çarpılır — ama seyir, inşaat ya da uyacak biçimde ısmarlanan her şey için yaklaşıklama yerine buradaki kesin dönüştürmeyi kullanın.</p>
+<h3>Ağırlık: kilogramlar, libreler, onslar ve tonlar</h3>
+<p>Ağırlık dönüştürme bedenler, bagaj, koliler ve tarifler için önemlidir. Çapa tanımlar bu araçta 1 libre = 0.453592 kg (kesin uluslararası libre 0.45359237 kg), 1 ons = 0.0283495 kg ve 1 metrik ton (t) = 1000 kg'dir. 70 kg kişi yaklaşık 154.32 libre ağırlığındadır; 23 kg havayolu bagaj hakkı yaklaşık 50.71 libredir, havaalanı terazisi sizin için yapmadan önce denetlenmeye değer sayı. Fazla bagaj ücreti, bu denetimden pahalıdır.</p>
+<p>İki tuzağa dikkat edin. Birincisi, metrik ton (1000 kg) Amerikan kısa tonu (yaklaşık 907 kg) ya da İngiliz uzun tonu (yaklaşık 1016 kg) değildir; buradaki t metrik tondur. İkincisi, ağırlık onsları (oz) bu aracın listelemediği hacim sıvı onslarından farklıdır — fincan un ile fincan su farklı ağırlıktadır, bu yüzden ciddi fırıncılık gram kullanır. Zihinsel matematik için kilogramdan libreye yaklaşık iki kat artı yüzde ondur, bagaj için yeterince yakın ama ilaç için değil.</p>
+<h3>Sıcaklık: neden formül gerekir</h3>
+<p>Sıcaklık özel kategoridir, çünkü ölçekleri farklı sıfırlardan başlar; dönüştürme basit çarpma değil, kaydırmalı formüldür. Araç önce değerinizi Celsius'a dönüştürür — Fahrenheit'tan 32 çıkarıp 5/9 ile çarparak, Kelvin'den 273.15 çıkararak — sonra Celsius'u hedefe dönüştürür: Fahrenheit 9/5 ile çarpıp 32 ekleyerek, Kelvin 273.15 ekleyerek. O iki adımlı yol her yönü tutarlı kılar. Tek formül, bütün yönleri kapsar.</p>
+<p>Çapa noktaları sonuçları akıl denetimine uygun kılar. Su 0 °C = 32 °F = 273.15 K'de donar ve 100 °C = 212 °F = 373.15 K'de kaynar. 20 °C yakınında oda sıcaklığı 68 °F, vücut sıcaklığı 37 °C 98.6 °F ve 180 °C fırın 356 °F'dir; yaygın Amerikan fırın sıcaklığı 350 °F yaklaşık 176.666667 °C'dir. Negatif değerler de çalışır: −40 Celsius ile Fahrenheit'ın tam anlaştığı ünlü kesişimdir ve Kelvin fiziksel dünyada aritmetik neye izin verirse versin asla sıfırın altına inmez.</p>
+<h3>Hacim: litreler, galonlar ve fincanlar</h3>
+<p>Hacim dönüştürmeye yemek pişirme ve yakıt egemen olur. Burada 1 galon = 3.78541 litre ve 1 fincan = 0.236588 litredir; bunlar Amerikan galonu ve Amerikan fincanıdır. 2 galon yakıt bidonu 7.57082 litre tutar; 2 fincan süt isteyen tarif yaklaşık 473.176 ml ister, ölçme kabında 470 ml'ye yeterince yakın. 500 ml şişe yaklaşık 0.132086 galondur, bu yüzden içecekleri galonla ithal etmek insanları boyutuyla şaşırtır. Mutfakta mililitre, fincandan daha güvenilirdir.</p>
+<p>Klasik tuzak, Britanya'da tarihsel kullanılan emperyal galonun daha büyük, yaklaşık 4.546 litre olmasıdır; eski İngiliz tarifleri ve yakıt rakamları Amerikan galonlarıyla eşleşmez. Bu araç Amerikan galonunu dönüştürür; kaynak İngiliz ve metrik öncesi ise yaklaşık yüzde yirmi fazla ayırın. Fincanlar da ülkeye göre değişir ama burada kullanılan Amerikan fincanı çoğu çevrimiçi tariftekidir. Fırıncılık kesinliği için hacmi mililitreye dönüştürün ve mümkünse malzemeleri tartın.</p>
+<h3>Hız: km/h, mph ve saniyede metre</h3>
+<p>Hız uzaklık ile zamanı bağlar ve birimleri yerel yol kültürünü izler: dünyanın çoğunda saatte kilometre, Amerika Birleşik Devletleri ve Britanya'da saatte mil ve fizik ile hava biliminde saniyede metre. Katsayılar temizdir: 1 m/s = tam 3.6 km/h ve 1 mph = 1.60934 km/h. 60 mph otoyol sınırı 96.5604 km/h'dir ve 100 km/h sınırı yaklaşık 62.1371 mph'dir — yakın ama aynı değil ve fark hız kameraları için önemlidir. Sınırı yanlış okumak ceza demektir.</p>
+<p>Atletizm ve hava daha dost çapalar verir. 10 m/s sprinter 36 km/h hareket eder, yaklaşık 22.3694 mph. 30 km/h şehir sınırı 8.333333 m/s'dir; arabanın her saniye yaklaşık sekiz metre katettiği hız — düşük sınırların neden hayat kurtardığını hissetmenin ağırbaşlı yolu. 15 m/s bildirilen rüzgar 54 km/h'dir, taze fırtına. Hızı kitlenizin hissettiği birime dönüştürmek çoğu zaman sayı ile anlayış arasındaki farktır.</p>
+<h3>Veri: baytlar, kilobaytlar, megabaytlar, gigabaytlar</h3>
+<p>Dijital veri burada ikili kuralı izler: 1 KB = 1024 B, 1 MB = 1048576 B ve 1 GB = 1073741824 B, her adım 1024 ile çarpılır. Böylece 5 GB tam 5120 MB'dir ve 700 MB dosya yaklaşık 0.683594 GB'dir. Bu, işletim sistemlerinin geleneksel olarak belleği ve birçok dosya boyutunu nasıl bildirdiğiyle eşleşir ve RAM, önbellekler ve çoğu yazılım sınırı için doğru aritmetiktir. Bilgisayar dünyası ikili düşünür.</p>
+<p>Bilinmesi gereken karışıklık ondalık pazarlamadır: depolama üreticileri çoğu zaman 1 GB'yi 1000000000 bayt tanımlar; 500 GB diye satılan sürücü birçok sistemde yaklaşık 465.66 ikili GB görünür. Hiçbir şey eksik değildir; iki tanım çarpışır. Bu araç baştan sona ikili tanımı kullanır ve GB'de durur — terabaytlar için GB'ye dönüştürüp kendiniz 1024'e bölün. Dosyayı sınırla karşılaştırırken herhangi bir sonuç çıkarmadan önce iki sayının da aynı tanımı kullandığından emin olun.</p>
+<h3>Çözülmüş örnek</h3>
+<p>Amerikan sitesinden tarifin 375 °F fırın, hacimce 2 fincan un ve 9 inç kalıp istediğini, mutfağınızın metrik olduğunu varsayın. Sıcaklık seçin, 375 girin, Kaynak'ı Fahrenheit ve Hedef'i Celsius yapın, Dönüştür'e basın: sonuç yaklaşık 190.555556 °C'dir, fırını 190 °C yapın. Hacim seçin, 2 girin, fincandan ml'ye dönüştürün: yaklaşık 473.176 ml. Uzunluk seçin, 9 girin, inçten cm'ye dönüştürün: tam 22.86 cm, standart yuvarlak kalıp. Tarif artık mutfağınıza uyar.</p>
+<p>Kullanım ritmine dikkat edin: önce kategori, çünkü kategori değiştirmek Kaynak ve Hedef listelerini yeniden doldurur; sonra değer; sonra birimler; sonra Dönüştür düğmesi, çünkü sonuçlar basana kadar güncellenmez. Hedef listesi her kategorinin ikinci biriminde başlar, çoğu zaman değiştireceğiniz akıllıca varsayılan. Dönüştürmeyi tersine çevirmek için Kaynak ve Hedef seçimlerini kendiniz değiştirip Dönüştür'e yeniden basın — değiştirme düğmesi yoktur ve aynı katsayılar ters sonucun eşleşmesini garanti eder.</p>
+<h3>Doğruluk, yuvarlama ve yaygın hatalar</h3>
+<p>Katsayılar tanımlı değerlerdir, birkaçı pratiklik için yuvarlanmıştır: mil tam 1609.344 m iken araç 1609.34 kullanır ve libre tam 0.45359237 kg iken araç 0.453592 kullanır. Ortaya çıkan hata günlük önemin çok altındadır — mil üzerinde yaklaşık milimetre — ama ölçme, bilim ya da yasal metroloji için tam kesinlikli tanımları kullanın. Altı ondalığa yuvarlanan sonuçlar milimetreyi mile dönüştürmenin gösterdiği gibi küçük nicelikleri tamamen de saklayabilir.</p>
+<p>Yaygın hatalar matematiksel değil insanidir. Yanlış yönde dönüştürmek birincisidir: sayıya güvenmeden önce değerinizi ve iki birimi yeniden belirten sonuç satırını her zaman okuyun. Değer ya da birim değiştirdikten sonra Dönüştür'e basmayı unutmak ikincisidir, çünkü hiçbir şey kendiliğinden güncellenmez. Üçüncüsü tanımları karıştırmaktır: Amerikan ve emperyal galonlar, metrik tonlar ve tonlar, ikili ve ondalık gigabaytlar. Dördüncüsü ilaç, mühendislik ya da havacılık için zihinsel yaklaşıklamalara güvenmektir; orada bu dönüştürücü — ya da daha iyisi profesyonel başvuru — başparmak kuralının yerini almalıdır.</p>
+<h3>Doğruluk neden önemlidir: uyarıcı öykü</h3>
+<p>1999'da NASA, yaklaşık 125 milyon dolarlık uzay aracı Mars Climate Orbiter'i kaybetti, çünkü bir mühendislik ekibi emperyal libre-saniye cinsinden itki verisi sağlarken seyir yazılımı metrik newton-saniye bekliyordu. Uyumsuzluk fark edilmeden geçti, yörünge aracı çok alçaktan uçtu ve Mars atmosferinde yok oldu. Hiçbir bileşen başarısız olmadı; yalnızca birimler, gören herkese akıllıca görünen sayı sütununda sessizce anlaşamadı. Birim hatası, donanım hatası kadar yıkıcıdır.</p>
+<p>Günlük riskler daha küçüktür ama biçim aynıdır: yanlış dönüştürülen doz, yanlış birimle ısmarlanan köprü parçası, fincanların gramlarla karışmasıyla mahvolan tarif. Savunmalar sıkıcı ve etkilidir. Birimi sayının yanında her zaman belirtin, sonuç önemli olduğunda kafanızda yerine araçla açıkça dönüştürün ve bildiğiniz çapaya karşı akıl denetimi yapın — donan su, vücut sıcaklığı, maraton, kendi boyunuz. Bu dönüştürücü açık adımın saniyeler sürmesi için vardır.</p>
+<h3>Gizlilik, sınırlar ve kısa tarih</h3>
+<p>Sayılarınız cihazınızı asla terk etmez. Dönüştürme yükleme ve hesap olmadan tarayıcınızda yerel çalışır ve değerlere dayatılan sınır yoktur — alan çok büyük sayıları kabul eder, sonuçlar binler ayırıcı olmadan ve altı ondalığa yuvarlanmış gösterilse de. Dürüst sınırlar kapsamdır: altı kategori, her birinde listelenen birimler, alan yok, zaman yok, para birimi yok ve terabayt yok. O kapsam içinde aritmetik kesin ve tekrarlanabilirdir. Gizli rakamlar da güvenle dönüştürülür.</p>
+<p>Metrik sistem 1790'larda devrimci Fransa'da basit fikirden doğdu: birimleri miliden kiloya öneklerle onun kuvvetlerine dayandırmak. Emperyal birimler yüzyıllar boyunca organik büyüdü — fit bir zamanlar fitti, dönüm öküzlerin bir günde sürebileceğiydi — ve Amerikan geleneksel sistemi en ünlüsü galonda olmak üzere Britanya'dan ayrıldı. Bugün bilim metriktir, dünyanın çoğu metriktir ve bunun gibi dönüştürücüler kalan boşluğu her seferinde bir sayıyla köprüler.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html" data-search="Yaş Hesaplayıcı Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz. age calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html" data-search="BMI Hesaplayıcı Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz. bmi calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html" data-search="Kredi ve Taksit Hesaplayıcı Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz. loan calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

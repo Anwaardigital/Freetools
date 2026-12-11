@@ -57,42 +57,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this whitespace remover really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no length limit, no signup, and no watermark. Clean as much text as you like, as often as you like."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my text private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. All three modes run locally in your browser and your text is never uploaded to a server. Confidential documents, client lists, and tokens are safe to clean here."
           }
         },
         {
           "@type": "Question",
-          "name": "What exactly counts as whitespace?",
+          "name": "What exactly does Clean Up do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Spaces, tabs, newlines, carriage returns, and Unicode spaces such as non-breaking spaces (U+00A0), thin spaces, and zero-width spaces. The tool can target each category independently."
+            "text": "It collapses runs of spaces and tabs into one space, reduces three or more line breaks to one blank line, trims the start and end of every line, and trims the whole text. Paragraph structure survives."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the difference between removing and normalizing whitespace?",
+          "name": "What is the difference between Remove ALL Spaces and Single Line?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Removing deletes it entirely (\"hello   world\" becomes \"helloworld\"). Normalizing collapses each run into a single space (\"hello   world\" becomes \"hello world\"). Choose removal for compact data, normalization for readable text."
+            "text": "Remove ALL Spaces deletes every whitespace character, joining words together. Single Line replaces each whitespace run, including line breaks, with one space, keeping the text readable on a single line."
           }
         },
         {
           "@type": "Question",
-          "name": "Will it remove my line breaks?",
+          "name": "Will it remove my paragraph breaks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only if you enable the newline toggle. By default you can clean up spaces and tabs while keeping your paragraph structure completely intact."
+            "text": "Clean Up keeps one blank line between paragraphs, so breaks survive. Single Line and Remove ALL Spaces remove line breaks entirely. Choose the mode that matches your destination."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it remove non-breaking spaces?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Remove ALL Spaces and Single Line do, because they match all whitespace. Clean Up targets ordinary spaces and tabs only, so non-breaking spaces from web pages can survive it. If a comparison still fails after Clean Up, try Single Line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it remove zero-width spaces?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The zero-width space (U+200B) is not treated as whitespace by any mode, so it survives all three. If cleaned text still misbehaves invisibly, that character is a likely suspect."
           }
         },
         {
@@ -100,7 +116,39 @@
           "name": "Is it safe to use on source code?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For whitespace-insensitive languages it is fine, but be cautious: Python depends on indentation, and string literals in any language must keep their inner spacing. Prefer \"collapse\" mode over \"remove all\" for code."
+            "text": "Only surgically. Clean Up trims line starts and destroys indentation, which breaks Python and YAML, and Remove ALL Spaces joins tokens that must stay separate. Clean values, lists, and tokens freely; leave whole files to a real formatter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my clipboard empty after copying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copy Result copies the lower box, which stays empty until you press a mode button. Press Clean Up, Single Line, or Remove ALL Spaces first, check the result, then copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try a different mode on the same text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The upper box is never overwritten, so you can run all three modes on one paste, compare the results, and copy only the version you need."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a download button or a length limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no download button; the result leaves through Copy Result and your clipboard. There is also no imposed length limit, and long pastes still clean instantly on your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does cleaned text still fail a lookup or comparison?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually a non-breaking space survived Clean Up, or a zero-width space is hiding in the string. Try Single Line for the first case; for the second, retype the value or copy it from a plain-text source."
           }
         }
       ]
@@ -120,29 +168,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-whitespace-remover"/></svg> Whitespace Remover</h1><p>Clean extra spaces, blank lines and messy formatting from pasted text. Useful for tidying up copied content from PDFs or web pages. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="whitespace-remover"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste your text into the input area — messy formatting is welcome.</li><li>Choose a <strong>cleaning mode</strong>: remove all whitespace, collapse multiples into one, or trim edges only.</li><li>Toggle <strong>tabs</strong>, <strong>newlines</strong>, and <strong>non-breaking spaces</strong> separately for fine control.</li><li>Copy the cleaned text or download it — line breaks are kept or removed exactly per your settings.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What exactly counts as whitespace?</summary><p>Spaces, tabs, newlines, carriage returns, and Unicode spaces such as non-breaking spaces (U+00A0), thin spaces, and zero-width spaces. The tool can target each category independently.</p></details><details><summary>What is the difference between removing and normalizing whitespace?</summary><p>Removing deletes it entirely ("hello   world" becomes "helloworld"). Normalizing collapses each run into a single space ("hello   world" becomes "hello world"). Choose removal for compact data, normalization for readable text.</p></details><details><summary>Will it remove my line breaks?</summary><p>Only if you enable the newline toggle. By default you can clean up spaces and tabs while keeping your paragraph structure completely intact.</p></details><details><summary>Is it safe to use on source code?</summary><p>For whitespace-insensitive languages it is fine, but be cautious: Python depends on indentation, and string literals in any language must keep their inner spacing. Prefer "collapse" mode over "remove all" for code.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Cleaning Whitespace</h2><p>Stray whitespace is the invisible gremlin of digital text. Copy a paragraph from a PDF and you get random line breaks mid-sentence. Paste from a web page and non-breaking spaces sneak in. Import a spreadsheet and trailing spaces break your lookups. This tool hunts down every category of whitespace and removes or normalizes it exactly the way you specify.</p>
-<h3>The invisible characters</h3>
-<ul>
-<li><strong>Regular space (U+0020):</strong> the ordinary one. Multiples often come from justified text or sloppy typing.</li>
-<li><strong>Non-breaking space (U+00A0):</strong> looks identical but prevents line wraps — and silently breaks string comparisons and CSV imports.</li>
-<li><strong>Tab (U+0009):</strong> alignment leftover from code or tables; inconsistent width across editors.</li>
-<li><strong>Zero-width space (U+200B):</strong> completely invisible, yet it splits words for search and word counts. Common in copied web text.</li>
-<li><strong>Carriage return (U+000D):</strong> Windows-style line endings versus Unix line endings cause phantom blank lines.</li>
-</ul>
-<h3>Typical cleanup workflows</h3>
-<p><strong>PDF to document:</strong> collapse newlines into spaces, then normalize multiple spaces — paragraphs reassemble themselves. <strong>Spreadsheet prep:</strong> trim leading and trailing spaces so values match in lookups. <strong>Web scraping:</strong> strip all whitespace from extracted prices or IDs before parsing numbers. <strong>Code tidying:</strong> collapse runs of blank lines and trailing spaces without touching indentation.</p>
-<p>Under the hood, the tool uses Unicode-aware patterns covering even the zero-width characters that basic whitespace matchers miss. Because everything runs locally, you can safely clean confidential documents — nothing is ever uploaded.</p>
-<h3>Choosing the right mode</h3>
-<ul>
-<li><strong>Remove all:</strong> maximum compaction. Best for machine-readable strings like tokens, hashes, or minified data where no spaces are needed at all.</li>
-<li><strong>Collapse multiples:</strong> the safest general cleanup. "Hello&nbsp;&nbsp;&nbsp;&nbsp;world" becomes "Hello world" — readable, with accidental gaps gone.</li>
-<li><strong>Trim edges:</strong> removes leading and trailing whitespace only. Ideal before comparing strings, validating form input, or importing CSV data.</li>
-</ul>
-<h3>Real examples of whitespace damage</h3>
-<p>A trailing space in an email address ("user@example.com ") causes "invalid email" errors that users cannot see. A non-breaking space pasted from Word into a password field causes login failures with no visible cause. Extra blank lines in a CSV shift rows and corrupt imports. In each case the fix takes seconds here: paste, choose the mode, copy the clean result. For developers, the same invisible characters break JSON parsing and regex matches — cleaning input before processing is a habit worth building.</p>
-<p><strong>Pro tip:</strong> if you are preparing text for the <a href="./word-counter.html">Word Counter</a>, run it through the whitespace remover first. Stray line breaks from PDFs inflate paragraph counts and skew reading-time estimates.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste your messy text into the upper box — extra spaces, tabs, and blank lines are welcome.</li><li>Decide the destination: a document, a spreadsheet column, a one-line field, or a compact code.</li><li>Press <strong>Clean Up</strong> to collapse space and tab runs, trim every line, and keep paragraph breaks.</li><li>Or press <strong>Single Line</strong> to turn everything, line breaks included, into one flowing line.</li><li>Or press <strong>Remove ALL Spaces</strong> to delete every whitespace character and join the text into one string.</li><li>Read the result in the lower box and check that words, names, and paragraphs survived as expected.</li><li>If it is not right, press a different mode — your original text in the upper box is never changed.</li><li>Press <strong>Copy Result</strong> to copy the cleaned text to your clipboard.</li><li>Paste it into your document, sheet, or field; nothing was uploaded or stored anywhere.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this whitespace remover really free?</summary><p>Yes. It is completely free with no length limit, no signup, and no watermark. Clean as much text as you like, as often as you like.</p></details><details><summary>Is my text private?</summary><p>Yes. All three modes run locally in your browser and your text is never uploaded to a server. Confidential documents, client lists, and tokens are safe to clean here.</p></details><details><summary>What exactly does Clean Up do?</summary><p>It collapses runs of spaces and tabs into one space, reduces three or more line breaks to one blank line, trims the start and end of every line, and trims the whole text. Paragraph structure survives.</p></details><details><summary>What is the difference between Remove ALL Spaces and Single Line?</summary><p>Remove ALL Spaces deletes every whitespace character, joining words together. Single Line replaces each whitespace run, including line breaks, with one space, keeping the text readable on a single line.</p></details><details><summary>Will it remove my paragraph breaks?</summary><p>Clean Up keeps one blank line between paragraphs, so breaks survive. Single Line and Remove ALL Spaces remove line breaks entirely. Choose the mode that matches your destination.</p></details><details><summary>Does it remove non-breaking spaces?</summary><p>Remove ALL Spaces and Single Line do, because they match all whitespace. Clean Up targets ordinary spaces and tabs only, so non-breaking spaces from web pages can survive it. If a comparison still fails after Clean Up, try Single Line.</p></details><details><summary>Does it remove zero-width spaces?</summary><p>No. The zero-width space (U+200B) is not treated as whitespace by any mode, so it survives all three. If cleaned text still misbehaves invisibly, that character is a likely suspect.</p></details><details><summary>Is it safe to use on source code?</summary><p>Only surgically. Clean Up trims line starts and destroys indentation, which breaks Python and YAML, and Remove ALL Spaces joins tokens that must stay separate. Clean values, lists, and tokens freely; leave whole files to a real formatter.</p></details><details><summary>Why is my clipboard empty after copying?</summary><p>Copy Result copies the lower box, which stays empty until you press a mode button. Press Clean Up, Single Line, or Remove ALL Spaces first, check the result, then copy.</p></details><details><summary>Can I try a different mode on the same text?</summary><p>Yes. The upper box is never overwritten, so you can run all three modes on one paste, compare the results, and copy only the version you need.</p></details><details><summary>Is there a download button or a length limit?</summary><p>There is no download button; the result leaves through Copy Result and your clipboard. There is also no imposed length limit, and long pastes still clean instantly on your device.</p></details><details><summary>Why does cleaned text still fail a lookup or comparison?</summary><p>Usually a non-breaking space survived Clean Up, or a zero-width space is hiding in the string. Try Single Line for the first case; for the second, retype the value or copy it from a plain-text source.</p></details></div>
+<div class="tool-guide"><h2>Whitespace Remover — Complete Guide</h2><p>Whitespace is the invisible part of text: spaces, tabs, and line breaks that shape how words sit on a page but rarely get any attention until they go wrong. Copy a paragraph from a PDF and line breaks appear mid-sentence. Paste from a spreadsheet and trailing spaces break your lookups. This free tool gives you three precise ways to clean that mess — Clean Up, Remove ALL Spaces, and Single Line — plus a Copy Result button, all running locally in your browser so confidential documents never leave your device.</p>
+<h3>What is a whitespace remover?</h3>
+<p>A whitespace remover is a text-cleaning tool that deletes or normalizes the blank characters between visible characters. Those blank characters include the ordinary space, the tab, and the line break, and they accumulate whenever text moves between programs: a PDF viewer inserts a break at the end of every printed line, a web page adds indentation around copied paragraphs, and a spreadsheet cell quietly keeps the space someone typed after a name. The result looks almost right, which is exactly why it causes trouble later in searches, imports, and comparisons.</p>
+<p>This tool works in two boxes. You paste messy text into the upper box, press one of three mode buttons, and read the cleaned result in the lower, read-only box. Your original stays untouched, so you can try Clean Up, inspect the result, then try Single Line on the same input without pasting again. A fourth button, Copy Result, copies the output to your clipboard. There are no toggles to configure and nothing to install: the three modes cover the overwhelming majority of real cleanup jobs, from tidying an essay to flattening text for a database field.</p>
+<h3>The three modes, exactly as they behave</h3>
+<p><strong>Clean Up</strong> is the gentle, everyday mode. It collapses every run of spaces and tabs into a single space, reduces three or more consecutive line breaks to exactly two (one blank line), trims spaces from the start and end of every line, and trims the whole text. Single line breaks and paragraph breaks survive, so the structure of your document stays intact while the accidental gaps disappear. For most pasted prose, this is the right first choice.</p>
+<p><strong>Remove ALL Spaces</strong> deletes every whitespace character entirely: spaces, tabs, line breaks, and other Unicode spaces all vanish, joining everything into one unbroken string. <strong>Single Line</strong> replaces every run of whitespace, including line breaks, with one ordinary space and trims the ends, turning multi-paragraph text into a single flowing line. The difference matters: removing joins words together ("hello world" becomes "helloworld"), while Single Line keeps exactly one space between them. Choose removal for compact machine data, Single Line for readable one-line text, and Clean Up for documents.</p>
+<h3>The invisible characters, named</h3>
+<p>The ordinary space (U+0020) is the one you type with the spacebar; multiples of it often come from justified text, typewriter habits of two spaces after a full stop, or sloppy editing. The tab (U+0009) is an alignment leftover from code and tables, and its displayed width varies between editors, which is why tab-aligned text falls apart when pasted elsewhere. The line break ends a line, and a blank line between blocks marks a paragraph. Clean Up handles all three directly: space and tab runs collapse, excess blank lines shrink, and line edges are trimmed.</p>
+<p>Two sneakier characters deserve honesty about limits. The non-breaking space (U+00A0) looks identical to a space but prevents line wrapping, and it often arrives from web pages and word processors. Clean Up does not collapse it, because that mode targets ordinary spaces and tabs; Remove ALL Spaces and Single Line do remove or replace it, since they match all whitespace. The zero-width space (U+200B) is completely invisible and is not treated as whitespace by any mode here, so it survives all three. If a cleaned string still misbehaves in a comparison, one of these two characters is the usual suspect.</p>
+<h3>Cleaning text copied from a PDF</h3>
+<p>PDF copy-paste is the classic whitespace disaster. A PDF stores positioned glyphs rather than flowing paragraphs, so copying produces a line break wherever the printed line ended, extra spaces where columns were justified, and sometimes a blank line at every page turn. A three-paragraph excerpt can arrive as forty short lines. Reading it is painful, quoting it is worse, and pasting it into an essay imports the whole mess into your document.</p>
+<p>The fix is a two-step choice. If you want to keep paragraphs, press Clean Up: wrapped lines still end with single line breaks, so follow by joining lines manually where sentences were split, or accept the line breaks if your editor reflows them. If paragraph structure does not matter — for a quotation, a note, or text you will reformat anyway — press Single Line and the whole excerpt becomes one clean line you can paste and re-paragraph yourself. Either way, double spaces and ragged edges vanish, and the text becomes searchable and quotable again.</p>
+<h3>Spreadsheets, CSV files, and form data</h3>
+<p>Trailing and leading spaces are silent data poison. A cell containing "Lahore " with a trailing space does not match "Lahore" in a lookup, a filter, or a duplicate check, and the two look identical on screen. Email addresses pasted with a trailing space fail validation with an "invalid email" message that baffles users. Product codes, usernames, and phone numbers suffer the same invisible mismatch, and hours get spent hunting a difference nobody can see.</p>
+<p>Clean Up is built for this: it trims every line, so a column of values pasted one per line comes back with clean edges and single internal spaces, ready to paste back into the sheet. For a single value such as an email address or code, Single Line also works and guarantees no line break hides inside. For identifiers where spaces should never exist at all — tokens, hashes, reference numbers — Remove ALL Spaces produces the compact form. The habit worth building is simple: clean pasted data before you compare, import, or validate it, not after something breaks.</p>
+<h3>Worked example</h3>
+<p>Suppose you paste three messy lines: two leading spaces before "Hello", three spaces between "Hello" and "world", a trailing tab, then four blank lines, then "  Next   paragraph  " with its own ragged edges. Clean Up returns "Hello world", one blank line, and "Next paragraph": internal runs collapsed to single spaces, the four blank lines reduced to one paragraph break, and every edge trimmed. The words and structure are unchanged; only the accidents are gone.</p>
+<p>The same input through Single Line returns "Hello world Next paragraph" on one line, because every whitespace run, including all those line breaks, became a single space. Through Remove ALL Spaces it returns "HelloworldNextparagraph", a single unbroken string with no separators at all. Three modes, three genuinely different results from one input — which is why the original box is never overwritten. You can run all three, compare, and copy only the version your destination actually needs.</p>
+<h3>Using it on code and structured text</h3>
+<p>Source code needs caution. Clean Up trims the start of every line, which destroys indentation — and in Python, indentation is syntax, not decoration. Running Clean Up or Single Line over Python, YAML, or a Makefile can break a working file. Remove ALL Spaces is destructive to almost any code, since it joins tokens that must stay separate. None of the three modes is a code formatter, and none should be pointed at a whole program file.</p>
+<p>Used surgically, though, the tool earns its place in a developer's day. Flatten a multi-line log message or error string with Single Line before searching for it. Strip all whitespace from a copied token, key, or hash with Remove ALL Spaces so line wrapping from an email does not corrupt it. Clean a pasted list of filenames or environment values with Clean Up before feeding them to a script. The rule is scope: clean values and lists freely, but leave indented structure to a real formatter that understands the language.</p>
+<h3>Preparing text for counting, translation, and AI tools</h3>
+<p>Messy whitespace distorts every downstream measurement. Extra blank lines inflate paragraph counts, wrapped PDF lines look like separate lines to counters, and double spaces add phantom characters. If you are about to measure a draft with the <a href="./word-counter.html">Word Counter</a> or check limits with the <a href="./character-counter.html">Character Counter</a>, a pass through Clean Up first makes those numbers describe your writing rather than your source's formatting accidents.</p>
+<p>The same applies to translation tools, text-to-speech, and AI assistants. A line break in the middle of a sentence can make a translator treat fragments separately, make a speech voice pause oddly, or waste tokens on blank lines. Single Line is often the right preparation for a paragraph you are about to paste into another tool, while Clean Up suits a whole document you want to keep structured. Cleaning first takes seconds and quietly improves everything that happens to the text afterwards.</p>
+<h3>Common mistakes and how to avoid them</h3>
+<p>The most common mistake is choosing Remove ALL Spaces when you wanted readable text, then discovering every word fused to its neighbours. If the destination is human eyes, you almost certainly want Clean Up or Single Line. The second mistake is copying before pressing a mode button: Copy Result copies the lower box, which is empty until you run a mode, so an empty clipboard usually means the cleaning step was skipped. Press the mode, glance at the result, then copy.</p>
+<p>Other traps are subtler. Clean Up keeps one blank line between paragraphs, so it will not remove paragraph breaks — use Single Line if you truly want one line. Clean Up also leaves non-breaking spaces untouched, so text from a web page may still contain look-alike spaces; run Single Line or Remove ALL Spaces if a comparison still fails. And remember the output box is read-only by design: to adjust the result, edit the upper box and run the mode again, rather than fighting the lower box.</p>
+<h3>A practical cleanup workflow</h3>
+<p>A reliable routine takes under a minute. First, paste the messy text and keep the source open in case you need it again. Second, decide the destination: document, spreadsheet, single-line field, or machine string. Third, press the matching mode — Clean Up for documents and columns, Single Line for fields and quotations, Remove ALL Spaces for tokens and codes. Fourth, read the result once, checking that paragraphs, names, and numbers survived as expected.</p>
+<p>Fifth, press Copy Result and paste into the destination immediately, while the clipboard still holds the cleaned version. If the destination rejects it or a lookup still fails, return and try the stronger mode: persistent failure after Clean Up usually means a non-breaking space, which Single Line and Remove ALL Spaces both handle. Keeping the original untouched in the upper box makes this escalation free — no re-pasting, no lost source, and no risk of cleaning an already-cleaned text twice.</p>
+<h3>Privacy and limits</h3>
+<p>Your text never leaves your device. All three modes run locally in your browser with no upload, no account, and no server copy, so you can safely clean a confidential contract, a client list, a password-adjacent token, or an unpublished manuscript. There is no imposed length limit either; paste a whole chapter or a long exported list and the cleaning still happens instantly, because scanning for whitespace is among the cheapest jobs a computer can do.</p>
+<p>Know the honest limits. The tool does not remove zero-width spaces, does not convert non-breaking spaces in Clean Up mode, does not fix spelling, punctuation, or broken words where a PDF split them with a hyphen, and does not preserve indentation. It also offers no download button: the result leaves through Copy Result and your clipboard, which suits pasting into documents, sheets, and fields. Within those limits it is exact and predictable — the same input and mode always produce the same output.</p>
+<h3>A short history of spaces</h3>
+<p>Spaces between words feel eternal, but they are a medieval invention. Ancient Greek and Latin were often written in scriptio continua, one unbroken stream of letters that readers separated mentally, and Irish and Anglo-Saxon scribes gradually introduced word spacing to help readers of a foreign language. The space we now treat as nothing was once a reading aid worth inventing, and printers later standardized it with pieces of blank metal type.</p>
+<p>Computers multiplied the species: tabs for typewriter alignment, carriage returns and line feeds from teletype machines, non-breaking spaces for typography, and a whole Unicode family of widths for different scripts. Each solved a real problem, and together they created the modern cleanup problem this tool addresses. The lesson endures from the scribes: whitespace is part of writing, invisible when right and maddening when wrong, and a few seconds of cleaning respects both the text and its next reader.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

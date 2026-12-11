@@ -57,26 +57,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the case converter really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. The tool is completely free, with no signup, no word limit imposed by the site, no watermark and no premium version. You can convert a single heading or a whole document as many times as you like, and every one of the five case styles is available to everyone."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my text private when I use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. The conversion runs entirely in your own browser using JavaScript, so your text is never uploaded to a server, stored in a database or seen by anyone else. That makes it safe for drafts, manuscripts, passwords lists, office documents and other private material you would not paste into an unknown website."
           }
         },
         {
           "@type": "Question",
-          "name": "What is Title Case and how does it handle small words?",
+          "name": "Which case styles does this tool offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Title Case capitalises the first letter of each major word. Our converter follows common style-guide practice: articles, short prepositions, and conjunctions (a, an, the, and, of, in, on) stay lowercase unless they are the first or last word — matching Chicago and AP style conventions."
+            "text": "There are five buttons: UPPERCASE, lowercase, Title Case, Sentence case and aLtErNaTiNg, plus a Copy Result button. There is no inverse-case button and no camelCase or snake_case button, so if you need those programmer styles you will have to adjust the result by hand or use a code editor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Title Case keep small words like a, the and of lowercase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This converter capitalises the first letter of every word, so the lord of the rings becomes The Lord Of The Rings. Chicago and AP style would keep of and the small, so if your publication follows a strict style guide, lower those small words manually after converting."
           }
         },
         {
@@ -84,23 +92,63 @@
           "name": "What is the difference between Sentence case and Title Case?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sentence case capitalises only the first letter of each sentence (like normal prose), while Title Case capitalises most words. Use Sentence case for body text and descriptions; use Title Case for headlines, titles, and headings."
+            "text": "Sentence case capitalises only the first letter of each sentence, like ordinary writing, while Title Case capitalises the first letter of every word. Use Sentence case for paragraphs, descriptions and modern headlines, and Title Case for book titles, article headings and names of reports or presentations."
           }
         },
         {
           "@type": "Question",
-          "name": "Can it convert programming identifiers like camelCase or snake_case?",
+          "name": "I typed everything with Caps Lock on. Can this fix it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Paste camelCase, PascalCase, snake_case, or kebab-case identifiers and convert them to readable spaced text, or go the other way — handy when writing documentation from code, or cleaning up variable names for display."
+            "text": "Yes, although there is no one-click inverse button. Paste the shouting text, click lowercase to make it all small, then click Sentence case if it is prose or Title Case if it is a heading. You will still need to restore capital letters in names such as Ali, Lahore or iPhone yourself."
           }
         },
         {
           "@type": "Question",
-          "name": "Will it preserve line breaks and paragraphs?",
+          "name": "Can it convert camelCase, PascalCase or snake_case identifiers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The converter only changes letter casing and leaves all whitespace, line breaks, numbers, and punctuation exactly as they were, so multi-paragraph documents keep their structure."
+            "text": "Not directly. The buttons only change letter case; they do not insert or remove spaces, underscores or hyphens. Pasting myVariableName into lowercase gives myvariablename as one word. For documentation, first separate the words yourself, then use Title Case or Sentence case to make the phrase readable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will line breaks, paragraphs, numbers and punctuation be preserved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The converter only changes the case of letters. Spaces, line breaks, blank lines between paragraphs, numbers and punctuation marks stay exactly where they were, so a multi-paragraph document keeps its structure. The one exception to watch is Sentence case, which capitalises a letter after a full stop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on Urdu, Arabic, Hindi or Persian text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Those scripts have no capital and small letters, so their characters pass through unchanged. The tool is still useful for mixed text: English words, names, headings or abbreviations inside an Urdu, Arabic, Hindi or Persian document will be converted while the rest of the script stays exactly as it was."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Turkish i become I instead of İ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The converter uses the standard, language-neutral Unicode rules built into JavaScript, not Turkish locale rules. So i becomes I and ı becomes I, while İ lowercases to i with a combining dot. Turkish writers should check dotted and dotless i carefully and correct the few affected letters by hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I download the converted text as a file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no download button; the output box and the Copy Result button are the way out. Click Copy Result, wait for the button to show Copied, then paste into your document, email, spreadsheet or content management system. For a file, paste into a text editor and save it yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a length limit, and does my original text change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The site sets no limit; very large pastes are limited only by your browser memory and may take a moment. Your original stays unchanged in the top box and the result appears in the separate lower box, so you can compare both versions and try several styles from the same input."
           }
         }
       ]
@@ -120,19 +168,45 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg> Text Case Converter</h1><p>Convert text to UPPERCASE, lowercase, Title Case and more in one click. Useful for cleaning up headings, code or pasted text. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="case-converter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste or type your text into the input box — any length works, from a single word to a full document.</li><li>Pick a case style: UPPERCASE, lowercase, Title Case, Sentence case, aLtErNaTiNg, or InVeRsE.</li><li>Click the convert button for your chosen style — the result appears instantly in the output box.</li><li>Copy the converted text with one click, or download it as a .txt file.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What is Title Case and how does it handle small words?</summary><p>Title Case capitalises the first letter of each major word. Our converter follows common style-guide practice: articles, short prepositions, and conjunctions (a, an, the, and, of, in, on) stay lowercase unless they are the first or last word — matching Chicago and AP style conventions.</p></details><details><summary>What is the difference between Sentence case and Title Case?</summary><p>Sentence case capitalises only the first letter of each sentence (like normal prose), while Title Case capitalises most words. Use Sentence case for body text and descriptions; use Title Case for headlines, titles, and headings.</p></details><details><summary>Can it convert programming identifiers like camelCase or snake_case?</summary><p>Yes. Paste camelCase, PascalCase, snake_case, or kebab-case identifiers and convert them to readable spaced text, or go the other way — handy when writing documentation from code, or cleaning up variable names for display.</p></details><details><summary>Will it preserve line breaks and paragraphs?</summary><p>Yes. The converter only changes letter casing and leaves all whitespace, line breaks, numbers, and punctuation exactly as they were, so multi-paragraph documents keep their structure.</p></details></div>
-<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0"> Complete Guide to Text Case Styles</h2><p>Letter case is one of those invisible details that signals professionalism: a headline in proper Title Case looks intentional, while random cApItAlIsAtIoN looks like an accident. Writers, marketers, developers, and students all hit case-conversion chores regularly. This guide covers every major case style, when to use each, and the tricky edge cases.</p>
-<h3>The core styles</h3>
-<p><strong>UPPERCASE:</strong> Everything capitalised. Use sparingly — for short labels, warnings, or legal headings. Whole sentences in caps read as shouting online and are harder to scan. <strong>lowercase:</strong> Everything small. Common in modern branding, poetry, and informal contexts — plus normalising data before comparison. <strong>Title Case:</strong> Most words capitalised. The standard for headlines, book titles, and article headings in American English. <strong>Sentence case:</strong> Only the first word (and proper nouns) capitalised. The default for body text and increasingly popular for modern headlines. <strong>Alternating (aLtErNaTiNg):</strong> Every other letter flipped — pure internet-meme energy, the "mocking SpongeBob" style. <strong>Inverse:</strong> Flips the case of every letter — useful for fixing text typed with Caps Lock accidentally on.</p>
-<h3>Programmer cases</h3>
-<p>Developers live in case styles: <strong>camelCase</strong> (firstWordLowerRestUpper) dominates JavaScript; <strong>PascalCase</strong> (EveryWordCapitalised) for classes; <strong>snake_case</strong> (words_separated_by_underscores) for Python and databases; <strong>kebab-case</strong> (words-separated-by-hyphens) for URLs and CSS; <strong>SCREAMING_SNAKE_CASE</strong> for constants. Converting between these by hand is error-prone; a converter does it in one click.</p>
-<h3>Tricky edge cases</h3>
-<p>Apostrophes ("don't", "it's"), hyphenated words ("well-known"), and names with internal capitals ("McDonald", "iPhone") can all trip up naive converters. Acronyms (NASA, HTML) arguably should stay fully capitalised in Title Case. Our converter uses sensible rules for the common cases, but always proofread proper nouns in the output — no algorithm knows every brand name.</p>
-<h3>Practical uses</h3>
-<p>Fixing pasted text from PDFs that came out ALL CAPS, normalising spreadsheet columns before a mail merge, formatting video titles, cleaning up essay headings to match a style guide, generating URL slugs from headlines, and rescuing documents typed with Caps Lock stuck on. Writers: pick one headline style per project and stick to it — consistency beats cleverness.</p>
-<h3>Privacy note</h3>
-<p>All conversion happens in your browser. Drafts, manuscripts, and private notes never leave your device.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste or type your text into the top box. It can be one word, a heading, a full article or a list — the box accepts as much text as your browser can comfortably hold.</li><li>Decide what the finished text is for: a headline, normal body text, a label, a social media post or a playful alternating style. The right choice depends on where the text will be read.</li><li>Click <strong>UPPERCASE</strong> to make every letter capital, which suits short labels, warnings and headings that must stand out, but is hard to read in long sentences.</li><li>Click <strong>lowercase</strong> to make every letter small. This is the fastest way to normalise messy pasted text, prepare data for comparison, or undo text typed with Caps Lock on.</li><li>Click <strong>Title Case</strong> for headlines and titles. Every word gets a capital first letter, including small words such as a, the and of, so check the result against your style guide.</li><li>Click <strong>Sentence case</strong> for normal prose. Only the first letter of the text and the first letter after a full stop, question mark or exclamation mark become capital.</li><li>Click <strong>aLtErNaTiNg</strong> for the playful mocking style. Letters alternate capital, small, capital, small, counting every character including spaces and punctuation, so the pattern can shift after a space.</li><li>Read the result in the lower box and proofread names, brands and acronyms. The converter lowercases everything first for Title and Sentence case, so NASA becomes Nasa and McDonald becomes Mcdonald.</li><li>Click <strong>Copy Result</strong> to copy the converted text, then paste it where you need it. Your original text stays untouched in the top box, so you can try another style without pasting again.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the case converter really free?</summary><p>Yes. The tool is completely free, with no signup, no word limit imposed by the site, no watermark and no premium version. You can convert a single heading or a whole document as many times as you like, and every one of the five case styles is available to everyone.</p></details><details><summary>Is my text private when I use it?</summary><p>Yes. The conversion runs entirely in your own browser using JavaScript, so your text is never uploaded to a server, stored in a database or seen by anyone else. That makes it safe for drafts, manuscripts, passwords lists, office documents and other private material you would not paste into an unknown website.</p></details><details><summary>Which case styles does this tool offer?</summary><p>There are five buttons: UPPERCASE, lowercase, Title Case, Sentence case and aLtErNaTiNg, plus a Copy Result button. There is no inverse-case button and no camelCase or snake_case button, so if you need those programmer styles you will have to adjust the result by hand or use a code editor.</p></details><details><summary>Does Title Case keep small words like a, the and of lowercase?</summary><p>No. This converter capitalises the first letter of every word, so the lord of the rings becomes The Lord Of The Rings. Chicago and AP style would keep of and the small, so if your publication follows a strict style guide, lower those small words manually after converting.</p></details><details><summary>What is the difference between Sentence case and Title Case?</summary><p>Sentence case capitalises only the first letter of each sentence, like ordinary writing, while Title Case capitalises the first letter of every word. Use Sentence case for paragraphs, descriptions and modern headlines, and Title Case for book titles, article headings and names of reports or presentations.</p></details><details><summary>I typed everything with Caps Lock on. Can this fix it?</summary><p>Yes, although there is no one-click inverse button. Paste the shouting text, click lowercase to make it all small, then click Sentence case if it is prose or Title Case if it is a heading. You will still need to restore capital letters in names such as Ali, Lahore or iPhone yourself.</p></details><details><summary>Can it convert camelCase, PascalCase or snake_case identifiers?</summary><p>Not directly. The buttons only change letter case; they do not insert or remove spaces, underscores or hyphens. Pasting myVariableName into lowercase gives myvariablename as one word. For documentation, first separate the words yourself, then use Title Case or Sentence case to make the phrase readable.</p></details><details><summary>Will line breaks, paragraphs, numbers and punctuation be preserved?</summary><p>Yes. The converter only changes the case of letters. Spaces, line breaks, blank lines between paragraphs, numbers and punctuation marks stay exactly where they were, so a multi-paragraph document keeps its structure. The one exception to watch is Sentence case, which capitalises a letter after a full stop.</p></details><details><summary>Does it work on Urdu, Arabic, Hindi or Persian text?</summary><p>Those scripts have no capital and small letters, so their characters pass through unchanged. The tool is still useful for mixed text: English words, names, headings or abbreviations inside an Urdu, Arabic, Hindi or Persian document will be converted while the rest of the script stays exactly as it was.</p></details><details><summary>Why does Turkish i become I instead of İ?</summary><p>The converter uses the standard, language-neutral Unicode rules built into JavaScript, not Turkish locale rules. So i becomes I and ı becomes I, while İ lowercases to i with a combining dot. Turkish writers should check dotted and dotless i carefully and correct the few affected letters by hand.</p></details><details><summary>Can I download the converted text as a file?</summary><p>There is no download button; the output box and the Copy Result button are the way out. Click Copy Result, wait for the button to show Copied, then paste into your document, email, spreadsheet or content management system. For a file, paste into a text editor and save it yourself.</p></details><details><summary>Is there a length limit, and does my original text change?</summary><p>The site sets no limit; very large pastes are limited only by your browser memory and may take a moment. Your original stays unchanged in the top box and the result appears in the separate lower box, so you can compare both versions and try several styles from the same input.</p></details></div>
+<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2>Text Case Converter — Complete Guide</h2><p>Letter case looks like a small detail, but readers notice it instantly: a headline in consistent Title Case looks edited and professional, while rAnDoM capitals look like an accident. This converter gives you five styles in one click — UPPERCASE, lowercase, Title Case, Sentence case and aLtErNaTiNg — and runs entirely in your browser. This guide explains exactly what each button does, where the simple rules can surprise you with names and acronyms, and how to choose the right style for headings, documents, spreadsheets and social media.</p>
+<h3>What a case converter actually does</h3>
+<p>A case converter changes only the size of letters: capital to small or small to capital. It does not correct spelling, grammar or punctuation, and it does not add or remove words. That narrow job is exactly why it is fast and predictable — paste text in the top box, click one of the five style buttons, and the converted version appears in the lower box while your original stays untouched for comparison.</p>
+<p>Because the original is preserved, you can audition styles side by side. Convert a headline to Title Case, copy it, then try Sentence case from the same input without pasting again. Writers, students, shopkeepers preparing product titles, and office staff cleaning pasted data all use this back-and-forth to settle on the version that looks right before publishing.</p>
+<h3>UPPERCASE: loud, useful, easy to overuse</h3>
+<p>The UPPERCASE button applies the browser's standard uppercase conversion to every letter, so a short label such as "free delivery" becomes "FREE DELIVERY". Capitals work well for warnings, form labels, section markers, legal headings and short calls to action where the text must be spotted quickly. In social media and chat, however, whole sentences in capitals are read as shouting.</p>
+<p>Long uppercase text is also slower to read because word shapes become uniform rectangles; the eye loses the ascenders and descenders that help recognise words. A good rule is to keep uppercase for a few words at a time. If a whole document arrived in capitals from a PDF or an old database, convert it to lowercase first and then rebuild proper sentences with Sentence case.</p>
+<h3>lowercase: the great normaliser</h3>
+<p>The lowercase button makes every letter small, which is the single most useful cleanup step for messy text. Data copied from PDFs, government forms, spreadsheets and other websites often arrives in mixed or full capitals; normalising it to lowercase gives you a clean base before you apply Title Case or Sentence case for the final presentation.</p>
+<p>Lowercase is also the right choice for email addresses, usernames, hashtags, URL slugs and search keywords, where capitals add nothing and can even cause mismatches in strict systems. Modern branding sometimes uses all-lowercase names for a friendly, informal feel. Just remember that lowercase removes information too: proper nouns, the pronoun I and sentence starts all need restoring if the text is formal prose.</p>
+<h3>Title Case in this tool: every word capitalised</h3>
+<p>Title Case here follows a simple, predictable rule: the text is first lowercased completely, then the first character of every word — the first non-space character after a space or line break — is capitalised. So "the history of the punjab" becomes "The History Of The Punjab". Small words such as a, an, the, of, in and on are capitalised too, unlike Chicago or AP style.</p>
+<p>That simplicity is handy for product titles, video titles, file names and headings where every-word capitals look consistent, but check the details. A hyphenated word keeps its second part small, so well-known becomes Well-known, and a word starting with a digit keeps the rest small. If your style guide wants small words lowered, fix those few words by hand after converting.</p>
+<h3>Sentence case: normal prose, rebuilt automatically</h3>
+<p>Sentence case lowercases everything, then capitalises the first letter of the text and the first letter after a full stop, question mark or exclamation mark. The result reads like ordinary writing: "The train was late. Nobody complained!" It is the safest style for paragraphs, product descriptions, meta descriptions, captions and the increasingly popular modern headline style used by many news sites.</p>
+<p>Watch two side effects. First, proper nouns lose their capitals, so "Ali visited Lahore" becomes "Ali visited lahore" and needs a quick proofread. Second, abbreviations with full stops can trigger a capital mid-sentence: "e.g. this" becomes "E.g. This". Neither flaw is hard to fix, and both are the price of a fast rule that needs no dictionary.</p>
+<h3>aLtErNaTiNg case: how the pattern is counted</h3>
+<p>The alternating button walks through the text character by character: characters at even positions become capital and characters at odd positions become small. Crucially, spaces and punctuation count as positions too. That is why "hello world" becomes "HeLlO WoRlD" — the space occupies a position, so the w of world lands on an even index and turns capital.</p>
+<p>This is the famous mocking style used in memes to imitate a sarcastic voice, and it is also popular for playful usernames, gaming tags and joke posts. Because the pattern depends on every character, adding or removing one letter flips everything after it. If the result looks wrong after an edit, simply run the converter again on the edited text to rebuild a clean pattern.</p>
+<h3>What stays unchanged: numbers, punctuation and line breaks</h3>
+<p>Only letters change. Digits, currency symbols, brackets, commas, quotation marks, emoji, spaces, tabs and line breaks are copied through exactly, so a price list, a poem with deliberate line breaks or a multi-paragraph essay keeps its shape. Blank lines between paragraphs survive, which means you can convert a whole document and paste it back without reformatting.</p>
+<p>This also means the converter will not fix spacing problems: double spaces stay double, and missing spaces after full stops stay missing. If your pasted text is messy in those ways, clean the spacing first or afterwards with a whitespace tool, then apply the case style. Separating the two jobs keeps each result predictable and easy to verify.</p>
+<h3>Names, brands and acronyms: proofread these</h3>
+<p>No simple rule knows that McDonald, iPhone, eBay and NASA are spelled with internal capitals. Title Case and Sentence case lowercase the whole text first, so McDonald becomes Mcdonald, iPhone becomes Iphone in a title, and NASA becomes Nasa. UPPERCASE and lowercase are safer for such words only if you restore them afterwards, because they flatten every letter the same way.</p>
+<p>The practical habit is a ten-second proofread focused on names of people, cities, companies, products and abbreviations. Search the result for the few special spellings in your text and fix them. For documents full of brand names, consider converting only the headings with this tool and leaving the body text, where the names are already correct, completely alone.</p>
+<h3>Scripts without case, and the Turkish i problem</h3>
+<p>Urdu, Arabic, Persian and Hindi scripts do not have capital and small letters, so text in those languages passes through unchanged. That is correct behaviour, not a failure. The converter still earns its place in mixed documents: an Urdu article with English headings, a Hindi page with Latin product names, or a Persian document with English abbreviations can have its Latin parts restyled in one pass.</p>
+<p>Turkish is the famous exception among Latin alphabets: dotted i should uppercase to İ and dotless ı to I. This tool uses language-neutral Unicode rules, so i becomes I and İ lowercases to i plus a combining dot that can look odd. Turkish, Azerbaijani and similar writers should scan results for i and ı and correct those letters manually. German ß, by contrast, uppercases to SS, which is standard.</p>
+<h3>Programmer cases: camelCase, snake_case and friends</h3>
+<p>Developers use case styles as punctuation: camelCase for JavaScript variables, PascalCase for classes, snake_case for Python and database columns, kebab-case for URLs and CSS, and SCREAMING_SNAKE_CASE for constants. This converter has no buttons for those styles, and its five buttons do not insert or remove spaces, underscores or hyphens, so identifiers stay one joined word.</p>
+<p>You can still use it in a documentation workflow. Paste an identifier, separate its words yourself — userProfileName becomes user profile name — then apply Title Case for a heading or Sentence case for a label. Going the other way, lowercase a phrase, remove the spaces in your editor and capitalise the joins. Knowing the limit saves frustration: this is a text styling tool, not a code refactoring tool.</p>
+<h3>Practical workflows that save real time</h3>
+<p>For video and blog titles, paste the draft title, try Title Case, and compare it with Sentence case; many creators find Sentence case looks calmer and more trustworthy, while Title Case looks more formal. For shop listings, normalising supplier data from capitals to Title Case makes a catalogue look uniform. For essays, converting headings to one consistent style is a quick mark of careful presentation.</p>
+<p>For spreadsheets, lowercase a column of emails or city names before removing duplicates, because Ahmed@Example.com and ahmed@example.com should count as one entry. For social posts, alternating case signals a joke, while a short uppercase word can emphasise one point without shouting the whole message. In each case the pattern is the same: convert, proofread names, copy, paste.</p>
+<h3>Privacy, limits and final checks</h3>
+<p>Everything happens locally in your browser: the text you paste is processed by JavaScript on your own device and is never sent to a server. You can even disconnect from the internet after the page loads and keep converting. That privacy matters when the text is an unpublished manuscript, a client list, exam material or internal office notes.</p>
+<p>The honest limits are worth knowing. There is no download button, no inverse-case button and no dictionary, so names and abbreviations need your eye. Extremely large pastes depend on your browser's memory. Within those limits the tool is exact and repeatable: the same input always gives the same output, which is what you want from a utility you rely on every day.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a><a class="tool-card" href="./remove-duplicates.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-remove-duplicates"/></svg></div><h3>Remove Duplicate Lines</h3><p>Delete duplicate lines, sort and clean up lists instantly.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-case-converter-online.html"><h3>How to Change Text Case Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more with our free case converter. Step-by-step guide with examples for writers, students, bloggers and coders.</p></a><a class="tool-card" href="../blog/how-to-count-words-online.html"><h3>How to Count Words Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count words, characters, sentences and reading time online for free. Complete 2026 guide to word counting for essays, SEO, social media and publishing — no signup needed.</p></a><a class="tool-card" href="../blog/how-to-character-counter-online.html"><h3>How to Count Characters Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count characters, spaces and lines in real time with our free character counter. Step-by-step guide — perfect for tweets, bios, essays, meta titles and SMS limits.</p></a></div></div>

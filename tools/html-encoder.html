@@ -55,56 +55,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        }
-      ,
-        {
-          "@type": "Question",
-          "name": "What does HTML encoding actually do?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HTML encoding converts special characters like <, >, &, \" and ' into HTML entities such as &lt;, &gt;, &amp;, &quot; and &#39;. This stops the browser from treating your text as markup, which is essential when displaying user input or code samples on a web page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When should I encode instead of decode?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Encode when you want to display code or raw text safely inside HTML \u2014 for example showing <div> as visible text in a tutorial. Decode when you have entity-encoded text (like &amp;) and want the original characters back for editing or processing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does this protect against XSS attacks?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Encoding user input before inserting it into HTML is one of the standard defenses against cross-site scripting (XSS). However, proper XSS protection also depends on context (HTML body, attributes, JavaScript) \u2014 encoding alone is not a complete security solution for untrusted data."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which characters get encoded?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The tool encodes the five characters that are significant in HTML: ampersand (&), less-than (<), greater-than (>), double quote (\") and single quote ('). Named entities are used where standard (&amp;, &lt;, &gt;, &quot;) and numeric entities elsewhere."
-          }
-        }
-      ]
+                {
+                        "@type": "Question",
+                        "name": "Is the HTML Encoder free?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, completely free with no signup and no limit on how much text you encode or decode. Use it as often as your project requires."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Is my code private?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes. Encoding and decoding happen locally in your browser with JavaScript. Your text and code are never uploaded to a server, so it is safe for unpublished or client work."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Which characters does the encoder convert?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Exactly five: & becomes &amp;, < becomes &lt;, > becomes &gt;, the double quote becomes &quot;, and the single quote becomes &#39;. All other characters, including accented and non-English letters, pass through unchanged."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Why is the ampersand converted first?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Because every entity itself begins with an ampersand. If < were converted first and then ampersands were escaped, the fresh &lt; would become &amp;lt; and display wrongly. Escaping & first keeps each conversion clean and single."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "What does decoding do to real HTML tags?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Decoding parses the input as HTML and returns its text, so real tags are removed and only their text remains. For example, decoding a bold tag around a word returns just the word, while encoded entities become visible characters."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "What is double encoding and how do I avoid it?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Double encoding means encoding text that was already encoded, so &lt; becomes &amp;lt; and visitors see “&lt;” instead of “<”. Avoid it by encoding once, at the moment you output text, and decoding once if you suspect the source is already encoded."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Does encoding protect my site from XSS attacks?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Encoding user input before displaying it is a core defence against cross-site scripting, because encoded angle brackets cannot start a tag. But context matters: values inside JavaScript, CSS or URLs need their own encoding, and encoding is not a substitute for a proper sanitiser when you must allow some HTML."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Should I encode non-English text into entities?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Not on a modern UTF-8 page. Urdu, Arabic, Hindi and accented Latin characters can be written directly when the page declares UTF-8. Entities are needed for the five special characters, not for ordinary letters."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "What is the difference between named and numeric entities?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Named entities use a word, like &lt; for the less-than sign. Numeric entities use a code point, like &#60; in decimal or &#x3C; in hexadecimal. Browsers understand all three forms; this encoder produces named forms, plus &#39; for the single quote."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Can I encode a whole HTML file at once?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, paste as much as you like. The conversion is a simple text replacement, so a full page of markup encodes instantly. Just remember the result is for displaying the code, not for running it."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Why does my decoded text lose its formatting?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Because decoding returns text content only. Line breaks that were actual newline characters survive, but tags, attributes and styling are discarded. If you need the markup back, decode entity text rather than real HTML."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "How is this different from URL or Base64 encoding?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "HTML encoding makes text safe to display inside a web page. URL encoding makes text safe inside a web address, and Base64 represents binary data as plain text. They solve different problems and are not interchangeable."
+                        }
+                }
+        ]
     }
   ]
 }
@@ -121,23 +168,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-html-encoder"/></svg> HTML Encoder</h1><p>Encode or decode HTML entities safely. Useful for developers displaying code or user input on web pages. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="html-encoder"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste or type your raw HTML code into the input box — anything with &lt;, &gt;, &amp; or quotes.</li><li>Choose Encode to convert special characters into safe HTML entities (e.g. &lt; becomes &amp;lt;), or Decode to convert entities back to plain characters.</li><li>Click the Encode or Decode button to process your text instantly in your browser.</li><li>Copy the result with one click, or download it as a .txt file to use in your project.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What does HTML encoding actually do?</summary><p>HTML encoding converts special characters like &lt;, &gt;, &amp;, &quot; and &#x27; into HTML entities such as &amp;lt;, &amp;gt;, &amp;amp;, &amp;quot; and &amp;#39;. This stops the browser from treating your text as markup, which is essential when displaying user input or code samples on a web page.</p></details><details><summary>When should I encode instead of decode?</summary><p>Encode when you want to display code or raw text safely inside HTML — for example showing &lt;div&gt; as visible text in a tutorial. Decode when you have entity-encoded text (like &amp;amp;) and want the original characters back for editing or processing.</p></details><details><summary>Does this protect against XSS attacks?</summary><p>Encoding user input before inserting it into HTML is one of the standard defenses against cross-site scripting (XSS). However, proper XSS protection also depends on context (HTML body, attributes, JavaScript) — encoding alone is not a complete security solution for untrusted data.</p></details><details><summary>Which characters get encoded?</summary><p>The tool encodes the five characters that are significant in HTML: ampersand (&amp;), less-than (&lt;), greater-than (&gt;), double quote (&quot;) and single quote (&#x27;). Named entities are used where standard (&amp;amp;, &amp;lt;, &amp;gt;, &amp;quot;) and numeric entities elsewhere.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste or type your text or HTML code into the input box at the top of the tool. Anything containing characters like &lt;, &gt;, &amp; or quotes is a good candidate.</li><li>Decide which direction you need. <strong>Encode HTML</strong> turns special characters into safe entities; <strong>Decode HTML</strong> turns entities back into ordinary characters.</li><li>Click <strong>Encode HTML</strong> if you want the code to display as visible text on a page instead of being interpreted as markup by the browser.</li><li>Click <strong>Decode HTML</strong> if you have entity text such as &amp;lt;div&amp;gt; and want to read the original characters again. Note that real tags in the input are stripped, leaving their text.</li><li>Read the result in the output box and sanity-check it: encoded output should contain entities like &amp;lt; and &amp;amp;, while decoded output should read as plain characters.</li><li>Watch for double encoding. If your input already contains &amp;amp; and you encode again, it becomes &amp;amp;amp; and will display literally as &amp;amp; on the page.</li><li>Click <strong>Copy Result</strong> to copy the output to your clipboard; the button briefly confirms with “Copied!”.</li><li>Paste the result where it belongs — a web page, template, CMS field, email or document — and preview it to confirm it displays exactly as intended.</li><li>If the result looks wrong, check whether you encoded when you meant to decode, or whether the source was already encoded once, then run the opposite operation and compare.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the HTML Encoder free?</summary><p>Yes, completely free with no signup and no limit on how much text you encode or decode. Use it as often as your project requires.</p></details><details><summary>Is my code private?</summary><p>Yes. Encoding and decoding happen locally in your browser with JavaScript. Your text and code are never uploaded to a server, so it is safe for unpublished or client work.</p></details><details><summary>Which characters does the encoder convert?</summary><p>Exactly five: &amp; becomes &amp;amp;, &lt; becomes &amp;lt;, &gt; becomes &amp;gt;, the double quote becomes &amp;quot;, and the single quote becomes &amp;#39;. All other characters, including accented and non-English letters, pass through unchanged.</p></details><details><summary>Why is the ampersand converted first?</summary><p>Because every entity itself begins with an ampersand. If &lt; were converted first and then ampersands were escaped, the fresh &amp;lt; would become &amp;amp;lt; and display wrongly. Escaping &amp; first keeps each conversion clean and single.</p></details><details><summary>What does decoding do to real HTML tags?</summary><p>Decoding parses the input as HTML and returns its text, so real tags are removed and only their text remains. For example, decoding a bold tag around a word returns just the word, while encoded entities become visible characters.</p></details><details><summary>What is double encoding and how do I avoid it?</summary><p>Double encoding means encoding text that was already encoded, so &amp;lt; becomes &amp;amp;lt; and visitors see “&amp;lt;” instead of “&lt;”. Avoid it by encoding once, at the moment you output text, and decoding once if you suspect the source is already encoded.</p></details><details><summary>Does encoding protect my site from XSS attacks?</summary><p>Encoding user input before displaying it is a core defence against cross-site scripting, because encoded angle brackets cannot start a tag. But context matters: values inside JavaScript, CSS or URLs need their own encoding, and encoding is not a substitute for a proper sanitiser when you must allow some HTML.</p></details><details><summary>Should I encode non-English text into entities?</summary><p>Not on a modern UTF-8 page. Urdu, Arabic, Hindi and accented Latin characters can be written directly when the page declares UTF-8. Entities are needed for the five special characters, not for ordinary letters.</p></details><details><summary>What is the difference between named and numeric entities?</summary><p>Named entities use a word, like &amp;lt; for the less-than sign. Numeric entities use a code point, like &amp;#60; in decimal or &amp;#x3C; in hexadecimal. Browsers understand all three forms; this encoder produces named forms, plus &amp;#39; for the single quote.</p></details><details><summary>Can I encode a whole HTML file at once?</summary><p>Yes, paste as much as you like. The conversion is a simple text replacement, so a full page of markup encodes instantly. Just remember the result is for displaying the code, not for running it.</p></details><details><summary>Why does my decoded text lose its formatting?</summary><p>Because decoding returns text content only. Line breaks that were actual newline characters survive, but tags, attributes and styling are discarded. If you need the markup back, decode entity text rather than real HTML.</p></details><details><summary>How is this different from URL or Base64 encoding?</summary><p>HTML encoding makes text safe to display inside a web page. URL encoding makes text safe inside a web address, and Base64 represents binary data as plain text. They solve different problems and are not interchangeable.</p></details></div>
 <div class="tool-guide"><h2>HTML Encoder — Complete Guide</h2>
-<p>Displaying raw code or user-generated text on a web page sounds simple, but one misplaced <code>&lt;</code> can break your entire layout — or worse, open a security hole. The HTML Encoder converts special characters into <strong>HTML entities</strong>, the safe textual representations browsers display literally instead of interpreting as markup.</p>
-<h3>How it works</h3>
-<p>When you click Encode, every significant character is replaced: <code>&amp;</code> becomes <code>&amp;amp;</code>, <code>&lt;</code> becomes <code>&amp;lt;</code>, <code>&gt;</code> becomes <code>&amp;gt;</code>, and quotes become <code>&amp;quot;</code> or <code>&#39;</code>. The ampersand is always encoded first, because encoding it last would double-encode the entities you just created. Decoding reverses the process, turning entities back into their original characters.</p>
-<h3>Common use cases</h3>
-<ul>
-<li><strong>Blogging and tutorials:</strong> show HTML, CSS or JavaScript snippets as readable text inside <code>&lt;pre&gt;</code> or <code>&lt;code&gt;</code> blocks without the browser executing them.</li>
-<li><strong>Comment systems and forums:</strong> encode user-submitted content before rendering so a comment containing <code>&lt;script&gt;</code> appears as harmless text.</li>
-<li><strong>Email templates:</strong> many email clients mangle raw angle brackets; entities survive the trip intact.</li>
-<li><strong>CMS content migration:</strong> decode entities when moving content between systems that store text differently.</li>
-</ul>
-<h3>Tips for best results</h3>
-<p>Encode once, at the point of output — encoding already-encoded text produces visible garbage like <code>&amp;amp;lt;</code>. If you are building a site with a framework, check whether it auto-escapes output (React, Vue and most templating engines do); manual encoding is mainly needed for vanilla HTML/JS or legacy systems. For large documents, encode in chunks so you can spot-check the output, and always test the rendered page in a real browser rather than trusting the raw source view.</p>
-<h3>Encoding vs. escaping in JavaScript</h3>
-<p>Note that HTML entity encoding is different from JavaScript string escaping or URL encoding — each targets a different parser. Use this tool for HTML contexts; for URLs use the URL Encoder, and for JavaScript strings rely on <code>JSON.stringify</code> or your framework's built-in escaping. Mixing them up is a classic source of double-encoding bugs.</p></div>
+<h3>What HTML encoding means</h3>
+<p>HTML uses a handful of characters as instructions rather than text. The less-than and greater-than signs start and end tags, the ampersand begins a character reference, and quotes delimit attribute values. When you want those characters to appear on the page as visible symbols — showing a code sample, printing a maths inequality, or displaying something a user typed — they must be written as entities: &amp;lt; for &lt;, &amp;gt; for &gt;, &amp;amp; for &amp;, &amp;quot; for the double quote and &amp;#39; for the single quote.</p>
+<p>Encoding is that translation, and decoding is its reverse. It sounds trivial, and mechanically it is, but getting it wrong produces two classic failures: code that renders instead of displaying, so your tutorial's example tags vanish into the page, and text that displays its own entities, so visitors read “&amp;lt;div&amp;gt;” instead of “&lt;div&gt;”. This tool performs both directions instantly, in your browser.</p>
+<h3>How this encoder works</h3>
+<p>Encoding here is five careful replacements, in a deliberate order. The ampersand is replaced first, turning every &amp; into &amp;amp;. Only then are &lt;, &gt;, the double quote and the single quote replaced with their entities. The order matters because each entity introduced by the later steps begins with an ampersand; if ampersands were escaped afterwards, those fresh entities would themselves be escaped and the output would display literally instead of as symbols.</p>
+<p>Decoding uses the browser's own HTML parser: the input is placed into a temporary element and its text content is read back. That means every entity the browser understands — named, decimal and hexadecimal — is converted to its character, exactly as a page would render it. It also means real tags in the input are treated as markup and stripped, leaving only their text, a behaviour worth knowing before you decode a whole document.</p>
+<h3>A worked example</h3>
+<p>Suppose you are writing a tutorial and want to show this line of code: &lt;a href="shop?a=1&amp;b=2"&gt;Tom's "best" &lt;deal&gt;&lt;/a&gt;. Pasted into a page as-is, the browser would build a real link, the ampersand in the address might be misread, and the word deal in angle brackets would be treated as an unknown tag and hidden. Your readers would see a clickable fragment instead of the code you meant to teach.</p>
+<p>Run it through Encode HTML and every special character becomes an entity: the tags become &amp;lt;a ... &amp;gt;, the address ampersand becomes &amp;amp;, the quotes become &amp;quot; and the apostrophe becomes &amp;#39;. Placed in the page, that displays character-for-character as the original code, while remaining completely inert. Decoding the encoded version returns the original line, ready to copy and use.</p>
+<h3>Displaying code samples and technical writing</h3>
+<p>The most common everyday use is documentation. Tutorials, blog posts, help centres and forum answers constantly need to show HTML, XML or template code as readable text. Encoding the sample once and pasting it into the page guarantees that every bracket and quote survives, whatever the surrounding CMS does. It is far more reliable than hoping an editor's “code” button guessed your intention correctly.</p>
+<p>The same applies outside code. A product description mentioning “5 &lt; 10”, a legal note with quoted clauses, or a maths worksheet with inequalities all need the symbols treated as text. Wherever the characters are the content rather than instructions to the browser, encoding is the correct, boring, dependable solution — and boring is a compliment for infrastructure.</p>
+<h3>User input, comments and XSS defence</h3>
+<p>Any text that comes from a visitor — comments, names, reviews, form fields — must be encoded before it is displayed to other people. Without encoding, a comment containing a script tag or an image tag with an error handler becomes part of your page and runs in every reader's browser. That is cross-site scripting, one of the oldest and still most common web vulnerabilities, and output encoding is its primary defence.</p>
+<p>The principle is to encode at the moment of output, for the context you are outputting into. This tool covers the HTML body and quoted attribute contexts, which is where most displayed text lives. Values placed inside JavaScript strings, CSS or URLs need their own context-specific encoding in real applications, and if you deliberately allow users some HTML formatting, you need a dedicated sanitiser library rather than simple encoding.</p>
+<h3>Attributes, quotes and the five characters</h3>
+<p>Why encode quotes at all, if angle brackets are the dangerous ones? Because attribute values are wrapped in quotes. A title attribute containing an unescaped double quote ends the attribute early, and whatever follows can become new attributes — including event handlers. Encoding both quote characters makes a value safe inside single-quoted or double-quoted attributes alike, which is why careful encoders, including this one, handle all five characters rather than just three.</p>
+<p>Conversely, there is no need to encode ordinary letters, digits, punctuation or non-English scripts on a UTF-8 page. Over-encoding everything into numeric entities makes source code unreadable, bloats the page and can confuse search engines and screen readers. Encode the five characters that have structural meaning, declare UTF-8, and write everything else as itself.</p>
+<h3>Double encoding: the classic trap</h3>
+<p>Double encoding happens when already-encoded text is encoded again. The ampersand of &amp;lt; becomes &amp;amp;, producing &amp;amp;lt;, which the browser faithfully displays as the literal text “&amp;lt;”. Visitors see entity soup in titles, menus and product names, and the bug often survives because each individual step looked correct. It typically appears when a CMS, a template and a developer each encode “just to be safe”.</p>
+<p>The cure is discipline: store text raw, encode exactly once at output. If you inherit text of unknown state, decode it once and inspect the result; if entities remain visible, it was double-encoded. This tool is handy for that forensic work — paste the suspicious string, decode, and see what you actually have before deciding how to fix the pipeline that produced it.</p>
+<h3>Named, decimal and hexadecimal entities</h3>
+<p>HTML offers three ways to write a character reference. Named entities use a memorable word: &amp;lt;, &amp;gt;, &amp;amp;, &amp;quot;, &amp;copy;. Decimal numeric references use the character's Unicode code point in base ten, so the less-than sign is &amp;#60;. Hexadecimal references use base sixteen, &amp;#x3C;. All three render identically in browsers, and the decoder here understands every form, because it uses the browser's own parser.</p>
+<p>For the five structural characters, named forms are clearest for humans reading source code, which is why this encoder produces them. The single quote is the exception: its named form, &amp;apos;, is valid in XML and modern HTML but was not supported by very old browsers, so the numeric &amp;#39; became the safe convention and is what this tool emits.</p>
+<h3>HTML, XML, RSS and email templates</h3>
+<p>The same five characters matter beyond web pages. XML is stricter than HTML: a raw ampersand or less-than sign in an RSS feed, sitemap or configuration file makes the whole document invalid, and feed readers may reject it entirely. Encoding titles and descriptions before placing them in XML prevents the classic “feed broke because a headline contained an ampersand” failure.</p>
+<p>Email templates are HTML with extra quirks, and personalisation fields — a customer's name with an apostrophe, a product title with quotes — should be encoded before insertion so they cannot break the layout or the tracking links. In every one of these contexts the rule is identical: data is data, markup is markup, and encoding is the fence between them.</p>
+<h3>What decoding can and cannot recover</h3>
+<p>Decoding is perfect when the input is entity text: &amp;lt;p&amp;gt;Hello&amp;lt;/p&amp;gt; returns the exact characters of the original markup, ready to paste into an editor. It is also the fastest way to read entity-heavy text copied from a page source, an email header or a database export, turning an unreadable stream of references back into words you can proofread.</p>
+<p>But decoding is not an undo button for rendered HTML. Because the browser parses the input, real tags, attributes, comments and styling are discarded and only text survives; a decoded web page becomes its plain text, much like copying from the rendered page. That is useful for extracting copy, and surprising if you expected your markup back. Know which of the two jobs you are asking for.</p>
+<h3>Encoding is not sanitising, encrypting or compressing</h3>
+<p>Three confusions are worth clearing up. Encoding is not encryption: anyone can decode entities, so it hides nothing and protects no secrets. It is not compression: encoded text is longer, not shorter. And it is not sanitising: encoding makes all markup inert, which is safe but blunt, whereas a sanitiser selectively allows safe tags like bold and links while removing dangerous ones. Choose based on whether the content should display as text or render as formatted HTML.</p>
+<p>It is also different from URL encoding, which percent-escapes characters for web addresses, and from Base64, which represents arbitrary data in a text alphabet. A value travelling through several contexts may need several encodings in sequence — a link inside an HTML attribute is the classic case — and each layer must be applied and removed in the right order.</p>
+<h3>Privacy, limits and practical notes</h3>
+<p>Both directions run entirely in your browser. The encoder is a few lines of JavaScript replacement; the decoder borrows the browser's parser. Nothing is uploaded, logged or stored, so you can safely process unpublished code, client templates or text containing personal details. The Copy Result button puts the output on your clipboard and confirms with a brief “Copied!” label; there is no file download, so paste into your editor to save.</p>
+<p>There is no practical size limit for ordinary work — a full page of markup encodes instantly. The one caution is intent: this tool converts exactly the five structural characters and leaves everything else untouched, by design. If you need every non-ASCII character turned into numeric entities for a legacy system, or a full HTML sanitiser for user content, those are different tools for different jobs.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./css-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Minifier</h3><p>Minify or beautify CSS stylesheets.</p></a><a class="tool-card" href="./js-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JS Minifier</h3><p>Basic JavaScript minifier for smaller files.</p></a><a class="tool-card" href="./uuid-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-uuid-generator"/></svg></div><h3>UUID Generator</h3><p>Generate version-4 UUIDs in bulk.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-html-encoder-online.html"><h3>How to Encode HTML Entities Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Convert <, >, & and quotes into safe HTML entities for displaying code on web pages. Free 2026 step-by-step guide with a handy entity reference table.</p></a><a class="tool-card" href="../blog/how-to-css-minifier-online.html"><h3>How to Minify CSS Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to minify CSS online for free to shrink stylesheets and speed up websites. Step-by-step guide with before/after examples, plus when to use the beautify option.</p></a><a class="tool-card" href="../blog/how-to-js-minifier-online.html"><h3>How to Minify JavaScript Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to minify JavaScript online for free. Step-by-step guide to stripping comments and whitespace from JS, with honest advice on when a basic minifier is enough.</p></a></div></div>

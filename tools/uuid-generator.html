@@ -59,7 +59,7 @@
           "name": "Is it really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. The generator is completely free with no signup, no account and no watermark. Generate one UUID or a hundred, as many times as you like, without paying anything or registering anywhere."
           }
         },
         {
@@ -67,39 +67,87 @@
           "name": "Is my data private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. Every UUID is created locally in your browser with the Web Crypto API. Nothing is sent to a server, stored in an account, or logged, so even identifiers for private systems never leave your device."
           }
         },
         {
           "@type": "Question",
-          "name": "What is a UUID?",
+          "name": "What exactly is a UUID?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Universally Unique Identifier: a 128-bit value written as 32 hexadecimal digits in five groups, like 550e8400-e29b-41d4-a716-446655440000. It is designed to be unique without needing a central registry to hand out IDs."
+            "text": "A UUID is a Universally Unique Identifier: a 128-bit value written as 32 hexadecimal digits in five hyphenated groups, such as 550e8400-e29b-41d4-a716-446655440000. It is designed so independent computers can create identifiers that practically never clash, without asking a central authority."
           }
         },
         {
           "@type": "Question",
-          "name": "Should I use UUID v1 or v4?",
+          "name": "Which UUID version does this tool generate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use v4 (random) unless you have a specific reason not to. v1 embeds a timestamp and your device's MAC address, which leaks information; v4 is purely random, private, and the most widely used version."
+            "text": "Version 4, the random version, and only version 4. There is no version selector: the tool fills 16 bytes from the browser cryptographic random generator, stamps the version and variant bits, and formats the result in lowercase with hyphens."
           }
         },
         {
           "@type": "Question",
-          "name": "Can two UUIDs ever collide?",
+          "name": "How many UUIDs can I generate at once?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Theoretically yes, practically never. v4 has 122 random bits \u2014 you would need to generate about a billion UUIDs per second for 100 years to reach even a 50% chance of one collision."
+            "text": "The How many field starts at 5 and is set for 1 to 100, producing one UUID per line. For more than a hundred, generate another batch and copy again; each batch is independent and just as random as the last."
           }
         },
         {
           "@type": "Question",
-          "name": "Are generated UUIDs safe as database primary keys?",
+          "name": "Can two generated UUIDs ever collide?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes \u2014 that is one of their main uses, especially when merging data from multiple sources. One caveat: random UUIDs can fragment indexes in some databases, so high-write systems sometimes prefer time-ordered variants (v7)."
+            "text": "In theory yes, in practice no. A version-4 UUID carries 122 random bits, so you would need to generate roughly a billion UUIDs per second for about a hundred years before a single collision became as likely as not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these UUIDs safe to use as database primary keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that is one of their main uses, especially when merging data from several sources or creating records offline. One caveat: purely random keys can fragment indexes in some databases, so very write-heavy systems sometimes prefer time-ordered identifiers instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a UUID as a password or secret token?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A version-4 UUID has enough randomness to be unguessable, and many systems do use them as tokens. Still, a purpose-built password or token generator is clearer for credentials, because it lets you control length and character sets deliberately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does every UUID here have a 4 in the same place?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That 4 is the version marker. In a version-4 UUID the first digit of the third group is always 4, and the first digit of the fourth group is always 8, 9, a or b. Those fixed bits are how software recognises the version and variant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the UUIDs uppercase or lowercase, and does it matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This tool produces lowercase, the most common convention. UUIDs are case-insensitive when parsed correctly, so an uppercase copy represents the same value, but staying with one case avoids duplicates in systems that compare them as plain text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I download the list as a file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no download button. Click Copy All, then paste the list into a text editor, spreadsheet or seed file and save it there. The clipboard route keeps the tool simple and works the same on phones and computers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an internet connection to generate UUIDs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only to load the page the first time. Generation itself happens entirely on your device, so once the page is open you can keep producing fresh UUIDs even if your connection drops."
           }
         }
       ]
@@ -119,29 +167,45 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-uuid-generator"/></svg> UUID Generator</h1><p>Generate version-4 UUIDs in bulk. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="uuid-generator"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Choose the <strong>UUID version</strong> — v4 (random) is the right choice for almost everyone.</li><li>Set <strong>how many</strong> UUIDs you need: one for a single ID, or bulk-generate hundreds at once.</li><li>Click <strong>Generate</strong> — your UUIDs appear instantly, formatted with hyphens.</li><li>Copy a single UUID, copy all, or download the full list as a text file.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What is a UUID?</summary><p>A Universally Unique Identifier: a 128-bit value written as 32 hexadecimal digits in five groups, like 550e8400-e29b-41d4-a716-446655440000. It is designed to be unique without needing a central registry to hand out IDs.</p></details><details><summary>Should I use UUID v1 or v4?</summary><p>Use v4 (random) unless you have a specific reason not to. v1 embeds a timestamp and your device's MAC address, which leaks information; v4 is purely random, private, and the most widely used version.</p></details><details><summary>Can two UUIDs ever collide?</summary><p>Theoretically yes, practically never. v4 has 122 random bits — you would need to generate about a billion UUIDs per second for 100 years to reach even a 50% chance of one collision.</p></details><details><summary>Are generated UUIDs safe as database primary keys?</summary><p>Yes — that is one of their main uses, especially when merging data from multiple sources. One caveat: random UUIDs can fragment indexes in some databases, so high-write systems sometimes prefer time-ordered variants (v7).</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to UUIDs</h2><p>Every distributed system faces the same problem: how do independent computers create IDs that never clash, without phoning home to a central authority? The <strong>UUID</strong> (Universally Unique Identifier) is the industry-standard answer — a 128-bit number, usually shown as 32 hex digits in five hyphenated groups, with enough randomness that collisions are effectively impossible.</p>
-<h3>The versions</h3>
-<ul>
-<li><strong>v1 — timestamp + MAC:</strong> unique and sortable, but embeds your hardware address. Largely legacy now due to privacy concerns.</li>
-<li><strong>v4 — random:</strong> 122 bits of cryptographic randomness. The default choice for IDs, tokens, and keys.</li>
-<li><strong>v3/v5 — name-based:</strong> deterministic — the same namespace plus name always yields the same UUID. Great for generating stable IDs from existing data.</li>
-<li><strong>v7 — time-ordered:</strong> the modern favorite: timestamp-prefixed for database-friendly sorting plus randomness for uniqueness.</li>
-</ul>
-<h3>Where UUIDs shine</h3>
-<p><strong>Database primary keys</strong> in distributed systems — two servers can insert rows independently and merge later with zero conflicts. <strong>Session tokens and API keys</strong> — unguessable by design. <strong>File and asset naming</strong> — user uploads named by UUID can never overwrite each other. They also beat auto-incrementing integers for anything public: sequential IDs leak how many users or orders you have and invite enumeration attacks.</p>
-<p><strong>Generation quality matters:</strong> UUIDs are only as unique as their randomness source. This tool uses the browser's cryptographic RNG (<code>crypto.getRandomValues</code>) — the same primitive behind TLS — never the predictable <code>Math.random()</code>. Bulk-generate with confidence, and download the list when you need IDs for seeding a database or test suite.</p>
-<h3>UUIDs vs auto-increment IDs</h3>
-<p>Traditional databases hand out IDs 1, 2, 3... - simple, but with real drawbacks. Sequential IDs reveal business metrics, enable enumeration attacks by guessing neighboring IDs, and collide horribly when merging two databases. UUIDs solve all three: they are opaque, unguessable, and globally unique, so distributed systems, offline-first apps, and multi-region databases can all generate IDs independently.</p>
+<div class="howto"><h2>How to use</h2><ol><li>Open the tool. Five fresh version-4 UUIDs are already waiting in the result box, generated the moment the page loaded, so you may not need to click anything at all.</li><li>Find the <strong>How many</strong> field above the buttons. It starts at 5 and is set for values from 1 to 100, one UUID per line in the result.</li><li>Type the number you need: 1 for a single identifier, 20 for a page of test records, or 100 when you are seeding a database or preparing a batch of file names.</li><li>Click <strong>Generate UUIDs</strong>. The old list is replaced instantly by a brand-new set, each one 36 characters long including its four hyphens.</li><li>Check the shape of any line: eight hex digits, then four, four, four and twelve, with the third group starting with the digit 4 that marks version 4.</li><li>Click <strong>Copy All</strong> to put the whole list on your clipboard, one UUID per line. The button briefly changes to Copied! to confirm it worked.</li><li>Paste the list where it belongs: a database seed file, a spreadsheet, a configuration file, or your code. Delete any lines you do not need after pasting.</li><li>Need a different quantity or a fresh set? Change the number and click Generate UUIDs again. Every click produces new random values; nothing is reused or remembered.</li><li>Generate a new set for each separate job instead of recycling one list across projects. Fresh UUIDs cost nothing and keep unrelated systems from ever sharing identifiers.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes. The generator is completely free with no signup, no account and no watermark. Generate one UUID or a hundred, as many times as you like, without paying anything or registering anywhere.</p></details><details><summary>Is my data private?</summary><p>Yes. Every UUID is created locally in your browser with the Web Crypto API. Nothing is sent to a server, stored in an account, or logged, so even identifiers for private systems never leave your device.</p></details><details><summary>What exactly is a UUID?</summary><p>A UUID is a Universally Unique Identifier: a 128-bit value written as 32 hexadecimal digits in five hyphenated groups, such as 550e8400-e29b-41d4-a716-446655440000. It is designed so independent computers can create identifiers that practically never clash, without asking a central authority.</p></details><details><summary>Which UUID version does this tool generate?</summary><p>Version 4, the random version, and only version 4. There is no version selector: the tool fills 16 bytes from the browser cryptographic random generator, stamps the version and variant bits, and formats the result in lowercase with hyphens.</p></details><details><summary>How many UUIDs can I generate at once?</summary><p>The How many field starts at 5 and is set for 1 to 100, producing one UUID per line. For more than a hundred, generate another batch and copy again; each batch is independent and just as random as the last.</p></details><details><summary>Can two generated UUIDs ever collide?</summary><p>In theory yes, in practice no. A version-4 UUID carries 122 random bits, so you would need to generate roughly a billion UUIDs per second for about a hundred years before a single collision became as likely as not.</p></details><details><summary>Are these UUIDs safe to use as database primary keys?</summary><p>Yes, that is one of their main uses, especially when merging data from several sources or creating records offline. One caveat: purely random keys can fragment indexes in some databases, so very write-heavy systems sometimes prefer time-ordered identifiers instead.</p></details><details><summary>Can I use a UUID as a password or secret token?</summary><p>A version-4 UUID has enough randomness to be unguessable, and many systems do use them as tokens. Still, a purpose-built password or token generator is clearer for credentials, because it lets you control length and character sets deliberately.</p></details><details><summary>Why does every UUID here have a 4 in the same place?</summary><p>That 4 is the version marker. In a version-4 UUID the first digit of the third group is always 4, and the first digit of the fourth group is always 8, 9, a or b. Those fixed bits are how software recognises the version and variant.</p></details><details><summary>Are the UUIDs uppercase or lowercase, and does it matter?</summary><p>This tool produces lowercase, the most common convention. UUIDs are case-insensitive when parsed correctly, so an uppercase copy represents the same value, but staying with one case avoids duplicates in systems that compare them as plain text.</p></details><details><summary>Can I download the list as a file?</summary><p>There is no download button. Click Copy All, then paste the list into a text editor, spreadsheet or seed file and save it there. The clipboard route keeps the tool simple and works the same on phones and computers.</p></details><details><summary>Do I need an internet connection to generate UUIDs?</summary><p>Only to load the page the first time. Generation itself happens entirely on your device, so once the page is open you can keep producing fresh UUIDs even if your connection drops.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>UUID Generator — Complete Guide</h2>
+<h3>What a UUID is and why it exists</h3>
+<p>Every distributed system runs into the same problem: how do independent computers create identifiers that never clash, without phoning home to a central authority? The UUID, or Universally Unique Identifier, is the industry-standard answer. It is a 128-bit value, usually written as 32 hexadecimal digits in five hyphenated groups of 8, 4, 4, 4 and 12, with so much room inside that collisions are effectively impossible when the random bits are generated properly.</p>
+<p>The idea dates to the 1980s, when engineers building distributed computing environments needed names for objects that could be created on any machine and still be recognised everywhere. The format was later standardised in RFC 4122 and refreshed in RFC 9562, and today UUIDs appear in databases, APIs, file systems, message queues and countless configuration files. If you have seen a long hyphenated hex string in a URL or a log, you have almost certainly met one.</p>
+<h3>Anatomy of the 36 characters</h3>
+<p>A canonical UUID is 36 characters long: 32 hex digits plus four hyphens, as in 550e8400-e29b-41d4-a716-446655440000. Each hex digit carries four bits, so the digits hold 128 bits in total, or 16 bytes. The hyphens are only punctuation for human readers; the underlying value is the 16 bytes, and systems that store UUIDs natively keep them in those 16 bytes rather than in 36 characters of text.</p>
+<p>Two places in the string are not random in a version-4 UUID. The first digit of the third group is always 4, announcing the version, and the first digit of the fourth group is always 8, 9, a or b, announcing the variant defined by the standard. That leaves 122 bits of genuine randomness. When you generate a list here, scanning those two positions is a quick sanity check that every line really is a version-4 UUID.</p>
+<h3>The versions, and why this tool makes v4</h3>
+<p>Version 1 builds a UUID from a timestamp and the network card address of the generating machine. It is unique and roughly sortable, but it leaks when and where it was made, which is why it has largely fallen out of favour. Versions 3 and 5 are name-based: they hash a namespace plus a name, so the same input always yields the same UUID, which is handy for stable identifiers derived from existing data.</p>
+<p>Version 4 is the random version and the default choice for new systems: no timestamp, no hardware address, nothing to leak, just 122 random bits. Version 7, standardised more recently, puts a millisecond timestamp first so identifiers sort by creation time while keeping a large random tail, which databases appreciate. This tool generates version 4 only, because for test data, file names, session identifiers and most primary keys it is the safe, private, universally accepted option.</p>
+<h3>How this generator actually works</h3>
+<p>When the page loads, the tool immediately generates five UUIDs so the result box is never empty. The How many field starts at 5 and accepts values from 1 to 100. Each click of Generate UUIDs replaces the list with a fresh set, one per line, and Copy All places the whole list on your clipboard, briefly relabelling the button to Copied! so you know it worked. There is no download button and no version selector; the tool does one job deliberately.</p>
+<p>Under the surface, each UUID begins as 16 bytes drawn from crypto.getRandomValues, the browser cryptographic random generator. The code then forces the version bits in byte six and the variant bits in byte eight, converts every byte to two lowercase hex digits, and inserts the four hyphens at the standard positions. That is the whole recipe, and it matches how programming libraries generate version-4 UUIDs, so values from this page are interchangeable with values from your own code.</p>
+<h3>Why the randomness source matters</h3>
+<p>A UUID is only as unique as the randomness inside it. If identifiers were built from a predictable generator such as Math.random, an attacker who observed a few values could guess the next ones, turning your unguessable identifiers into a sequence anyone can enumerate. Worse, weak generators seeded with the clock can repeat across machines started in the same second, producing real collisions in exactly the distributed setting UUIDs exist to protect.</p>
+<p>This tool uses crypto.getRandomValues, the same operating-system-backed source that browsers rely on for TLS keys and other secrets. Each of the 16 bytes is unpredictable even to someone who has seen every previous UUID you generated. That quality is what lets you paste these values into production seed data, invite links or file names with confidence, rather than treating them as disposable test strings.</p>
+<h3>How unlikely a collision really is</h3>
+<p>With 122 random bits there are about 5.3 undecillion possible version-4 UUIDs, a number so large that everyday intuition fails. The birthday effect means collisions arrive sooner than exhausting the space, yet the scale remains absurd: generating a billion UUIDs every second for a hundred years gives roughly a fifty percent chance of one collision somewhere in that mountain of identifiers.</p>
+<p>For any real project the practical risk is not mathematics but implementation: a broken random source, a copied list reused across environments, or identifiers truncated to fit a short column. Generate fresh values for each environment, store the full 36 characters or the native 16-byte type, and collisions become a concern you can honestly forget. That peace of mind is the entire point of the format.</p>
+<h3>UUIDs versus auto-incrementing IDs</h3>
+<p>Traditional databases hand out identifiers 1, 2, 3 and so on. They are compact and sort beautifully, but they leak information: a customer who receives order 1042 knows roughly how many orders came before, and a competitor can estimate your growth by placing orders over time. Sequential identifiers in URLs also invite enumeration, where changing one digit reveals somebody else record if access checks are careless.</p>
+<p>UUIDs solve those problems by being opaque and unguessable, and they let many machines create records independently and merge later without renumbering. The trade-offs are size, 16 bytes instead of 4 or 8, and randomness that can scatter inserts across a database index. Many teams use UUIDs for anything public or distributed and keep sequential keys for purely internal tables, getting the benefits of both.</p>
+<h3>Where UUIDs shine in practice</h3>
+<p>Database primary keys in distributed and offline-first systems are the classic use: a phone can create records on a train with no signal and sync later, certain that its identifiers will not clash with the server. The same property suits message queues, event logs and data pipelines, where producers on several continents stamp events that must later be deduplicated and joined without a central counter slowing everyone down.</p>
+<p>Beyond databases, UUIDs name uploaded files so two users photos can never overwrite each other, identify sessions and API requests in logs so one request can be traced across services, and label test fixtures so parallel test runs never interfere. Generating a batch here and pasting it into a seed file is often the fastest way to give realistic, production-shaped identifiers to development data.</p>
 <h3>Formatting variants you may meet</h3>
-<ul>
-<li><strong>Hyphenated:</strong> 550e8400-e29b-41d4-a716-446655440000 - the canonical text form.</li>
-<li><strong>Compact:</strong> 550e8400e29b41d4a716446655440000 - hyphens stripped for URLs and filenames.</li>
-<li><strong>Braced:</strong> {550e8400-e29b-41d4-a716-446655440000} - Windows registry style.</li>
-<li><strong>URN:</strong> urn:uuid:550e8400-e29b-41d4-a716-446655440000 - for semantic-web contexts.</li>
-</ul>
-<p>All four represent the same 128-bit value - converting between them is just punctuation. When a system asks for a UUID, the hyphenated form is almost always what it wants.</p></div>
+<p>The hyphenated lowercase form this tool produces is the canonical text representation and the one almost every system expects. You may also meet the compact form with hyphens stripped, 32 hex digits in a row, used in some URLs and file names; the braced form wrapped in curly brackets, familiar from the Windows registry; and the URN form prefixed with urn:uuid:, used in semantic-web and document standards.</p>
+<p>All four represent the same 128-bit value, and converting between them is only punctuation: remove or restore the hyphens, change the case, add or drop the wrapper. Trouble starts when a system compares UUIDs as raw text while another normalises them, so one value in two costumes looks like two different records. Pick the canonical form at your boundaries, store natively where you can, and let libraries parse rather than string-matching by hand.</p>
+<h3>Using UUIDs well in databases</h3>
+<p>If your database offers a native UUID type, use it: PostgreSQL, MySQL 8 and SQL Server all store the value in 16 bytes and index it efficiently, while a 36-character text column wastes space and slows comparisons. Add a unique constraint even though collisions are practically impossible, because the constraint also catches application bugs that insert the same row twice. Generate identifiers in the application when you need them before inserting, for example to name related files.</p>
+<p>For very write-heavy tables, random keys can fragment B-tree indexes because each new row lands at a random position, causing page splits and cache misses. That is the problem time-ordered version-7 UUIDs were designed to soften. If you are starting a huge append-only table, discuss version 7 with your team; for ordinary application tables, version 4 from this generator remains perfectly serviceable.</p>
+<h3>Security notes and honest limits</h3>
+<p>Unguessable is not the same as secret. A UUID in a URL works as a capability only if nobody can find the URL, yet URLs leak through browser history, logs, analytics and referrer headers. Treat UUIDs as identifiers first; when you truly need a credential, use a dedicated token with an expiry, store only its hash, and be ready to revoke it. Never embed personal data in a name-based UUID and assume the hash hides it, because names can be guessed and rehashed.</p>
+<p>Also remember what version 4 does not give you: no creation time, no ordering, and no way to tell which of two UUIDs came first. If your design needs sorting by creation, keep a separate timestamp column rather than trying to extract meaning from random bits. And because generation here is local, there is no registry of what you made; if you lose a list, generate a new one instead of hoping to recover it.</p>
+<h3>Privacy and a practical workflow</h3>
+<p>Everything on this page runs in your browser. The count you choose and the UUIDs produced are never transmitted, which matters when identifiers are destined for private systems, unreleased products or client work. There is no account and no history; closing the tab discards the list, so copy what you need before you leave. The same local design means the tool keeps working if your connection drops after the page has loaded.</p>
+<p>A reliable workflow is simple: decide how many identifiers the job needs, generate one batch, copy it straight into its destination, and generate a fresh batch for the next job rather than reusing leftovers. Keep production, staging and test identifiers separate by generating each set independently. Follow that habit and UUIDs quietly do the job they were invented for: letting independent systems create names that never collide.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./html-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Encoder</h3><p>Encode or decode HTML entities safely.</p></a><a class="tool-card" href="./css-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Minifier</h3><p>Minify or beautify CSS stylesheets.</p></a><a class="tool-card" href="./js-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JS Minifier</h3><p>Basic JavaScript minifier for smaller files.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

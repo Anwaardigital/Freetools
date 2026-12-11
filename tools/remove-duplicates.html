@@ -55,55 +55,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+          {
+            "@type": "Question",
+            "name": "Is this duplicate remover really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Removing duplicates, sorting and reversing are all completely free with no limits, no signup and no watermark. Paste lists as often as you like."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my list uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Everything runs in your browser on your own device. Your names, emails or keywords are never sent anywhere, so private lists stay private."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which copy of a repeated line is kept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first occurrence is kept and every later repeat is removed. The surviving lines stay in the order they first appeared, so your list structure is preserved."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Case sensitive actually change?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With it ticked, Apple, apple and APPLE are three different lines. Unticked, they count as one line and only the first spelling survives in the result."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Trim whitespace do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It removes spaces and tabs from both ends of each line before comparing, and the cleaned lines are output without those edge spaces. Spaces inside a line are never touched."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it remove duplicate words inside one line?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tool compares whole lines, one entry per line. If your items are separated by commas, put each item on its own line first, then deduplicate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Sort A-Z also remove duplicates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Sort A-Z only rearranges the lines in the top box into alphabetical order and keeps repeats. Run Remove Duplicates first, paste the result back, then sort."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does 10 come before 2 when I sort numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sorting is alphabetical, character by character, not numerical. The line 10 starts with the character 1, so it sorts before 2. Pad numbers with leading zeros if you need numeric order."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to blank lines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blank lines count as lines too. The first empty line is kept and the rest are removed as duplicates, so a list full of gaps comes back with at most one empty line."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a limit on how many lines I can paste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no fixed limit in the tool. Tens of thousands of lines are handled quickly because the check is a simple lookup; extremely large pastes depend on your browser memory."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download the result as a file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no download button. Use Copy Result and paste into a text file, spreadsheet or wherever the list belongs. Copying also lets you check the result before saving it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why were two lines I expected to merge both kept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They must differ somewhere: an extra internal space, a trailing comma, different punctuation or a look-alike character. The tool matches exactly, so near-duplicates survive until you make them identical."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it keep the original order?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "By default, yes \u2014 the first occurrence of each item is kept and later duplicates are dropped, preserving your list's order. You can also choose to sort the result alphabetically instead."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is it case-sensitive?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You decide. With case-sensitive mode, 'Apple' and 'apple' count as different items. Turn it off to treat them as duplicates \u2014 useful for cleaning email lists where casing shouldn't matter."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What counts as a duplicate line?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Exact line matches after trimming whitespace. Lines that differ by trailing spaces are treated as duplicates once trimmed. Empty lines can optionally be removed too."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use it for comma-separated values?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "If your data is comma-separated rather than line-separated, first convert commas to line breaks (our Word Counter or a quick find-replace does this), dedupe here, then convert back if needed."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -120,31 +168,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-remove-duplicates"/></svg> Remove Duplicate Lines</h1><p>Delete duplicate lines from a list, and sort or clean up entries instantly. Useful for email lists and data cleaning. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="remove-duplicates"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste your list into the text box — one item per line (emails, names, URLs, anything).</li><li>Choose whether matching should be <strong>case-sensitive</strong> and whether to <strong>keep the original order</strong>.</li><li>Click <strong>Remove Duplicates</strong> — the cleaned list appears instantly with a count of removed items.</li><li>Copy the result or download it as a .txt file.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Does it keep the original order?</summary><p>By default, yes — the first occurrence of each item is kept and later duplicates are dropped, preserving your list's order. You can also choose to sort the result alphabetically instead.</p></details><details><summary>Is it case-sensitive?</summary><p>You decide. With case-sensitive mode, 'Apple' and 'apple' count as different items. Turn it off to treat them as duplicates — useful for cleaning email lists where casing shouldn't matter.</p></details><details><summary>What counts as a duplicate line?</summary><p>Exact line matches after trimming whitespace. Lines that differ by trailing spaces are treated as duplicates once trimmed. Empty lines can optionally be removed too.</p></details><details><summary>Can I use it for comma-separated values?</summary><p>If your data is comma-separated rather than line-separated, first convert commas to line breaks (our Word Counter or a quick find-replace does this), dedupe here, then convert back if needed.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>Remove Duplicates — Complete Guide</h2><p>Duplicate entries creep into every list: email subscribers who signed up twice, scraped URLs, survey responses, keyword lists. The <strong>Remove Duplicates</strong> tool cleans them in one click — paste, dedupe, done — with options that handle the tricky cases.</p>
-<h3>How it works</h3>
-<p>The tool splits your input into lines, trims whitespace, and keeps the first occurrence of each unique line while dropping later repeats. Everything runs in your browser, so even a list with your customers' emails never touches a server. It handles tens of thousands of lines comfortably.</p>
-<h3>Common use cases</h3>
-<ul>
-<li><strong>Email marketing:</strong> dedupe subscriber lists before importing to avoid double-sending and hurting deliverability.</li>
-<li><strong>SEO:</strong> clean keyword lists, backlink exports, and content inventories.</li>
-<li><strong>Data entry:</strong> merge lists from multiple spreadsheets and strip the overlaps.</li>
-<li><strong>Development:</strong> dedupe log lines, URLs, or test data quickly without writing a script.</li>
-<li><strong>Research:</strong> clean survey responses and citation lists.</li>
-</ul>
-<h3>Getting the options right</h3>
-<ul>
-<li><strong>Case sensitivity:</strong> emails and URLs are effectively case-insensitive — turn it off. Product SKUs or codes may be case-sensitive — leave it on.</li>
-<li><strong>Keep order vs. sort:</strong> keep order when sequence matters (ranked lists, timelines); sort when you want a tidy alphabetical reference.</li>
-<li><strong>Whitespace:</strong> invisible trailing spaces are a classic cause of "phantom" non-duplicates; the trim option neutralizes them.</li>
-<li><strong>Empty lines:</strong> remove them for a compact list, or keep them if blank lines separate meaningful groups.</li>
-</ul>
-<h3>Workflow tips</h3>
-<p>For spreadsheet work, copy a column, dedupe here, and paste back. For bullet-proof mailing lists, dedupe again after lowercasing everything. And always keep a backup of the original list before cleaning — deduplication is one-way.</p><h3>Near-duplicates need extra care</h3>
-<p>This tool catches exact matches. For near-duplicates — "Jon Smith" vs "John Smith", or URLs with and without trailing slashes — normalize first: lowercase everything, strip punctuation, or standardize formats. A two-pass approach (normalize, then dedupe) catches what a single pass misses.</p>
-<h3>Scale notes</h3>
-<p>Browser-based dedup handles tens of thousands of lines easily. For million-row datasets, use database DISTINCT queries or command-line tools like <code>sort -u</code>. The logic is identical; only the venue changes.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste your list into the big box, one entry per line — names, email addresses, keywords, URLs or any other lines you want cleaned.</li><li>Decide on <strong>Case sensitive</strong>. Leave it ticked if Apple and apple should count as different lines; untick it if they should be treated as the same.</li><li>Decide on <strong>Trim whitespace</strong>. Leave it ticked to ignore spaces at the start and end of lines; untick it only if those spaces are meaningful.</li><li>Press <strong>Remove Duplicates</strong>. The cleaned list appears in the result box below, keeping the first occurrence of every line in its original order.</li><li>Read through the result and check the beginning and end of the list, where pasted data most often hides stray repeats or blank lines.</li><li>Press <strong>Copy Result</strong> to put the cleaned list on your clipboard, ready to paste into a spreadsheet, document or email tool.</li><li>Want the list alphabetised as well? Paste the copied result back into the top box and press <strong>Sort A-Z</strong>, because the buttons always work on the top box.</li><li>Need the order flipped instead? Paste the result back and press <strong>Reverse Lines</strong> to turn the list upside down without retyping anything.</li><li>Keep your original list somewhere safe until you are sure the cleaned version is correct — deduplication removes lines, and there is no undo button.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this duplicate remover really free?</summary><p>Yes. Removing duplicates, sorting and reversing are all completely free with no limits, no signup and no watermark. Paste lists as often as you like.</p></details><details><summary>Is my list uploaded to a server?</summary><p>No. Everything runs in your browser on your own device. Your names, emails or keywords are never sent anywhere, so private lists stay private.</p></details><details><summary>Which copy of a repeated line is kept?</summary><p>The first occurrence is kept and every later repeat is removed. The surviving lines stay in the order they first appeared, so your list structure is preserved.</p></details><details><summary>What does Case sensitive actually change?</summary><p>With it ticked, Apple, apple and APPLE are three different lines. Unticked, they count as one line and only the first spelling survives in the result.</p></details><details><summary>What does Trim whitespace do?</summary><p>It removes spaces and tabs from both ends of each line before comparing, and the cleaned lines are output without those edge spaces. Spaces inside a line are never touched.</p></details><details><summary>Can it remove duplicate words inside one line?</summary><p>No. The tool compares whole lines, one entry per line. If your items are separated by commas, put each item on its own line first, then deduplicate.</p></details><details><summary>Does Sort A-Z also remove duplicates?</summary><p>No. Sort A-Z only rearranges the lines in the top box into alphabetical order and keeps repeats. Run Remove Duplicates first, paste the result back, then sort.</p></details><details><summary>Why does 10 come before 2 when I sort numbers?</summary><p>Sorting is alphabetical, character by character, not numerical. The line 10 starts with the character 1, so it sorts before 2. Pad numbers with leading zeros if you need numeric order.</p></details><details><summary>What happens to blank lines?</summary><p>Blank lines count as lines too. The first empty line is kept and the rest are removed as duplicates, so a list full of gaps comes back with at most one empty line.</p></details><details><summary>Is there a limit on how many lines I can paste?</summary><p>There is no fixed limit in the tool. Tens of thousands of lines are handled quickly because the check is a simple lookup; extremely large pastes depend on your browser memory.</p></details><details><summary>Can I download the result as a file?</summary><p>There is no download button. Use Copy Result and paste into a text file, spreadsheet or wherever the list belongs. Copying also lets you check the result before saving it.</p></details><details><summary>Why were two lines I expected to merge both kept?</summary><p>They must differ somewhere: an extra internal space, a trailing comma, different punctuation or a look-alike character. The tool matches exactly, so near-duplicates survive until you make them identical.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Remove Duplicates — Complete Guide</h2>
+<p>Lists grow messy. Merge two spreadsheets, collect sign-ups from three forms, copy keywords from a month of notes — and the same entry quietly appears two, three, ten times. This tool cleans that up in one click: paste your lines, press Remove Duplicates, and get back each entry exactly once, in the order it first appeared. Two simple options control how strict the matching is, and companion buttons sort or reverse the list. Everything happens in your browser, so even a private mailing list never leaves your device.</p>
+<h3>What duplicate lines are, and why they creep in</h3>
+<p>A duplicate line is the same entry appearing more than once in a list. They creep in whenever lists are merged: the customer who signed up twice, the keyword you brainstormed in January and again in March, the file path copied from two different documents. Manual checking works for twenty lines and fails completely for two thousand, because human eyes skim and repeats hide.</p>
+<p>Duplicates are not harmless. They send the same email twice, inflate counts and statistics, waste postage on double letters, and make a keyword list look broader than it is. Removing them is basic list hygiene, and it is exactly the kind of repetitive exact-match work a computer does perfectly.</p>
+<h3>How the removal works: first occurrence wins</h3>
+<p>When you press Remove Duplicates, the tool walks down your list from top to bottom, remembering every line it has seen. The first time a line appears, it is copied to the result. Every later appearance of the same line is skipped. Nothing is rearranged: the result preserves the order in which distinct entries first showed up.</p>
+<p>That first-wins rule matters when order carries meaning — a ranked keyword list, a playlist, steps in a process. Alphabetical tools destroy that order; this one keeps it. If you later decide you do want alphabetical order, the Sort A-Z button is waiting, but the choice stays yours.</p>
+<h3>Case sensitive, explained</h3>
+<p>The Case sensitive checkbox, ticked by default, decides whether capital letters make lines different. Ticked, Apple, apple and APPLE are three separate entries and all survive. Unticked, the tool lowercases every line before comparing, so the three collapse into one — and the survivor is whichever spelling appeared first in your list.</p>
+<p>For email addresses, names and keywords, unticking is usually right, because Ali@Example.com and ali@example.com reach the same inbox. For passwords, product codes, file names on case-sensitive systems and programming identifiers, keep it ticked: there, a capital letter genuinely means a different thing.</p>
+<h3>Trim whitespace, explained</h3>
+<p>Pasted data often carries invisible baggage: a space before a name, a tab after an email address, the padding a spreadsheet added. Two lines that look identical on screen then fail to match, and both survive deduplication. The Trim whitespace option, also ticked by default, strips spaces and tabs from both ends of every line before comparing, and outputs the cleaned lines without that edge padding.</p>
+<p>Only the ends are trimmed. Spaces inside a line — between a first and last name, for example — are preserved exactly, so Mary Ann and MaryAnn remain different entries. Untick trimming only when leading spaces are deliberate, such as indented code or poetry where the layout itself is content.</p>
+<h3>Worked example</h3>
+<p>Suppose your list reads: apple, Banana, apple, banana with a trailing space, Cherry, Banana. With both options ticked, the result is apple, Banana, banana, Cherry — the second apple and second Banana are repeats, while banana with its space trimmed is a new line because its case differs from Banana.</p>
+<p>Now untick Case sensitive and run it again. Banana and banana collapse into one entry, keeping the first spelling, and the result is apple, Banana, Cherry. Three clean lines from six messy ones, and the example shows why the two checkboxes deserve ten seconds of thought before you press the button: they define what same means for your data.</p>
+<h3>Sort A-Z and how its ordering works</h3>
+<p>Sort A-Z rearranges the lines in the top box into alphabetical order using the browser's standard text sorting. It compares character by character, which has consequences worth knowing: capital letters sort before lowercase ones, so Zebra comes before apple; numbers sort as text, so 10 and 100 come before 2; and lines beginning with spaces or symbols gather at the top.</p>
+<p>Sorting does not remove duplicates and does not trim spaces — it works on the raw lines exactly as pasted. Its real power is diagnostic: after sorting, repeats sit next to each other where your eye can spot them, which is a fine manual cross-check of what deduplication removed.</p>
+<h3>Reverse Lines</h3>
+<p>Reverse Lines flips the list upside down: the last line becomes first, the first becomes last, and everything in between mirrors. It sounds trivial until you need it — a log file pasted newest-first that you want oldest-first, a countdown list, a set of steps recorded backwards, or results ranked worst-to-best that should read best-to-worst.</p>
+<p>Like sorting, reversing works on the top box and changes nothing inside the lines themselves. Combined with deduplication it handles a common chore: paste a chat export or activity log, remove the repeated entries, paste the result back and reverse it into chronological order.</p>
+<h3>Combining the buttons: the paste-back workflow</h3>
+<p>All three buttons read from the top box and write to the result box. That design is deliberate — your original input is never overwritten — but it means multi-step cleaning needs one extra move: copy the result, paste it back into the top box, then press the next button.</p>
+<p>A typical full clean-up goes like this. Paste the raw list and remove duplicates with trimming on. Copy the result, paste it back, and sort A-Z for a tidy alphabetical list. Or deduplicate, paste back, and reverse for chronological order. Each step is visible and reversible because the previous result is still on your clipboard or in your source file.</p>
+<h3>Real uses: emails, keywords, code and more</h3>
+<p>Mailing lists are the classic case: merge sign-ups from a website form, a paper sheet and a partner's spreadsheet, deduplicate with case sensitivity off, and nobody receives your newsletter twice. Keyword research is another: combine suggestions from several tools, remove repeats, and your true topic list emerges. Writers dedupe reference lists and glossaries; teachers dedupe class rosters merged from several sections.</p>
+<p>Programmers clean lists of file paths, environment variables, CSS class names and test data. Shopkeepers merge supplier price lists. Event organisers merge guest lists from family members who each invited the same cousins. Anywhere entries arrive from more than one source, duplicates arrive with them.</p>
+<h3>Near-duplicates and exact matching</h3>
+<p>This tool matches lines exactly, after the case and trimming rules you choose. That precision is a strength — it never deletes something merely similar — but it means near-duplicates survive: John Smith and J. Smith, example.com and www.example.com, a line with a trailing comma and the same line without. To the tool those are different entries, and honestly, only you can decide whether they should merge.</p>
+<p>The practical approach is two passes. First deduplicate exactly as pasted. Then sort A-Z so look-alikes sit side by side, scan for variants, standardise the spellings in your source, and deduplicate again. A few minutes of that beats any fuzzy matching that silently deletes real entries.</p>
+<h3>Big lists, blank lines and edge cases</h3>
+<p>Performance is rarely an issue: remembering seen lines in a lookup table means even a hundred thousand lines process in a blink, because each line is checked once against a fast index rather than compared with every other line. The practical limit is your browser's memory for the pasted text itself.</p>
+<p>Blank lines are treated as ordinary lines, so one empty line survives and the rest vanish — usually exactly what you want. A trailing newline at the end of a paste creates one final empty line, which is why a stray blank sometimes appears at the end of results. One quirk to know: lines consisting of words like toString or constructor can be dropped by the lookup mechanism, so if such a line matters, check for it in the result.</p>
+<h3>Privacy and limits</h3>
+<p>Your list is processed entirely in your browser. Nothing is uploaded, stored or logged, which matters when the list is customer emails, student names or internal company data. You can even disconnect from the internet after the page loads and the tool keeps working.</p>
+<p>Know the limits, though. The tool sees lines, not meaning: it cannot tell that Bob and Robert are the same person, split comma-separated items, or remove duplicates inside a single line. There is no download button and no count of how many lines were removed, so note your line count before and after if that statistic matters. Within those bounds, it does one job exactly and instantly.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-remove-duplicates-online.html"><h3>How to Remove Duplicate Lines Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Delete duplicate lines from any list instantly with our free duplicate remover. Step-by-step guide with sorting, case-sensitivity options and real examples.</p></a><a class="tool-card" href="../blog/how-to-count-words-online.html"><h3>How to Count Words Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count words, characters, sentences and reading time online for free. Complete 2026 guide to word counting for essays, SEO, social media and publishing — no signup needed.</p></a><a class="tool-card" href="../blog/how-to-character-counter-online.html"><h3>How to Count Characters Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Count characters, spaces and lines in real time with our free character counter. Step-by-step guide — perfect for tweets, bios, essays, meta titles and SMS limits.</p></a></div></div>

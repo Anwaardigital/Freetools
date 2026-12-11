@@ -55,55 +55,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "The QR code won't scan \u2014 what can I try?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Use a sharper, straight-on photo with even lighting. Crop tightly around the code, make sure the white quiet-zone margin is visible, and avoid glare or shadows. Blurry or tilted photos are the #1 cause of failures."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can it read barcodes too?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No \u2014 this tool decodes QR codes only (the square 2D kind). Traditional 1D barcodes like UPC/EAN product codes need a dedicated barcode scanner."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my uploaded image sent to a server?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Decoding happens with a JavaScript library running entirely in your browser. Your image never leaves your device."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does the decoded link look suspicious?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Trust your eyes: if the URL has misspellings, odd domains, or URL shorteners you didn't expect, don't open it. QR codes can hide phishing links \u2014 when in doubt, type the official address manually instead."
-          }
-        }
-      ]
+                {
+                        "@type": "Question",
+                        "name": "Is the QR Code Reader free?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes, completely free with no signup and no limit on how many images you decode. You can read as many QR codes as you like."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Are my images uploaded to a server?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "No. The image is drawn onto a canvas and decoded locally in your browser. The picture itself never leaves your device, which matters when a screenshot contains private information."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Does it scan with my camera?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "No. This reader works from an image file — a screenshot, photo or saved picture. That is its strength: it can decode a QR code already on your screen, which a camera cannot point at."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "What kinds of QR codes can it read?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Any standard QR code whose content is text-based: website links, plain text, Wi-Fi network details, contact cards, email addresses, phone numbers, SMS drafts and map locations. The decoded content is shown exactly as stored."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Why does it say “No QR code found in this image.”?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Usually the image is too blurry, too small, cropped through the code's white border, washed out by glare, or the code is damaged. Try a sharper image, include the full white margin around the code, and avoid heavy compression."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Can it read several QR codes from one image?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "It returns one code per image. If a poster or screenshot contains several codes, crop the image around the one you want and upload the crop, then repeat for the others."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Which image formats work?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Common formats your browser can display, such as PNG, JPG, WebP and GIF screenshots and photos. If a format such as HEIC fails in your browser, convert or screenshot it first, then upload the screenshot."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Does the tool open the link automatically?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "No, and that is deliberate. The decoded text is only displayed, with a Copy button. You decide whether to visit a link after inspecting it, which protects you from malicious codes."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Is it safe to scan QR codes from strangers?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Treat unknown codes with the same caution as unknown links. Criminals stick fake codes over real ones on parking meters, menus and posters. Preview the destination, check the domain, and never pay or log in through a code you cannot verify."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Why did the first scan take a moment?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "On first use the page loads the open-source jsQR decoding library from a content delivery network, so that first read needs an internet connection. After that, decoding itself happens on your device."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Can it read a damaged or partly covered code?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Often, yes. QR codes contain error-correction data, so a code with a logo in the middle or minor damage can still decode. Severe blur, missing corners or a cropped border will defeat it, though."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "What is the difference between this and a QR generator?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "A generator creates a QR code from text or a link you provide. This reader does the reverse: it takes an existing code in an image and reveals the text or link stored inside it."
+                        }
+                }
+        ]
     }
   ]
 }
@@ -120,28 +168,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-qr-reader"/></svg> QR Code Reader</h1><p>Scan and decode QR codes from uploaded images to reveal the link or text inside. Useful when you have a QR screenshot but no scanner app handy. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="qr-reader"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Click <strong>Choose Image</strong> (or drag and drop) to load a photo or screenshot containing a QR code.</li><li>The tool scans the image automatically — no need to align anything manually.</li><li>Read the decoded text or URL shown in the result box.</li><li>Before opening any link, check that the URL looks legitimate — preview first, then visit.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>The QR code won't scan — what can I try?</summary><p>Use a sharper, straight-on photo with even lighting. Crop tightly around the code, make sure the white quiet-zone margin is visible, and avoid glare or shadows. Blurry or tilted photos are the #1 cause of failures.</p></details><details><summary>Can it read barcodes too?</summary><p>No — this tool decodes QR codes only (the square 2D kind). Traditional 1D barcodes like UPC/EAN product codes need a dedicated barcode scanner.</p></details><details><summary>Is my uploaded image sent to a server?</summary><p>No. Decoding happens with a JavaScript library running entirely in your browser. Your image never leaves your device.</p></details><details><summary>Why does the decoded link look suspicious?</summary><p>Trust your eyes: if the URL has misspellings, odd domains, or URL shorteners you didn't expect, don't open it. QR codes can hide phishing links — when in doubt, type the official address manually instead.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>QR Code Reader — Complete Guide</h2><p>Not every device has a built-in QR scanner — and sometimes you need to decode a code from a screenshot, a saved photo, or a document on your computer. This <strong>QR Code Reader</strong> decodes any QR code image right in your browser, with zero uploads.</p>
-<h3>How it works</h3>
-<p>When you load an image, a JavaScript decoding library scans it for the QR finder patterns (those three big squares in the corners), corrects for rotation and perspective, reads the data modules, and applies error correction to recover the payload — even if part of the code is smudged or damaged.</p>
-<h3>When to use it</h3>
-<ul>
-<li><strong>Desktop decoding:</strong> your phone camera can't scan your own computer screen conveniently — screenshot it and decode here.</li>
-<li><strong>Saved codes:</strong> decode QR codes from old photos, PDFs, or chat screenshots.</li>
-<li><strong>Verification:</strong> check what a QR code actually contains before sharing or printing it.</li>
-<li><strong>Research:</strong> extract URLs from presentation slides or posters you photographed.</li>
-</ul>
-<h3>Tips for reliable decoding</h3>
-<ul>
-<li><strong>Feed it a clean image:</strong> crop close to the code, keep it upright, and ensure good contrast.</li>
-<li><strong>Mind the resolution:</strong> tiny thumbnails may not contain enough pixels per module — use the original image when possible.</li>
-<li><strong>One code at a time:</strong> if an image has several QR codes, crop each one separately for best results.</li>
-</ul>
-<h3>Safety first</h3>
-<p>A decoded URL is just text until you visit it. Attackers use QR codes to hide phishing links ("quishing") because you can't preview the destination by hovering like with a normal link. Always read the decoded address carefully: check the domain spelling, beware of shorteners, and never enter passwords on a page you reached through an unexpected code.</p><h3>QR code anatomy in 30 seconds</h3>
-<p>Those three large squares are finder patterns — they let scanners locate the code at any angle. The smaller square is the alignment pattern for distortion correction. The remaining grid holds data plus error-correction codewords, which is why a code with a logo stamped in the middle can still scan: up to 30% damage is recoverable at the highest correction level.</p></div>
-<div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-scan-qr-codes-online.html">How to Scan QR Codes Online for Free (2026 Guide)</a></div>
+<div class="howto"><h2>How to use</h2><ol><li>Save or screenshot the QR code first. This tool reads a QR code from an image file; it does not use your camera, so the code needs to exist as a picture on your device.</li><li>Click the drop area that says <strong>Select an image containing a QR code</strong>, or drag and drop the image file onto it. One image is read at a time.</li><li>Wait a moment while the result box shows “Reading...”. On first use the decoder library loads, then the image is scanned automatically — there is nothing to align or crop by hand.</li><li>Read the decoded content shown under “QR content:”. It may be a web link, plain text, Wi-Fi details, contact information or another data type the code was created with.</li><li>Click <strong>Copy</strong> to copy the decoded text to your clipboard if you want to paste it into a browser, note or message instead of typing it.</li><li>Before opening any link, inspect it carefully: check the domain spelling, be suspicious of shortened URLs, and never enter passwords or payment details on a page a QR code sent you to without verifying it.</li><li>If you see “No QR code found in this image.”, try a sharper, larger or better-lit version of the image, with the whole code and its white border visible.</li><li>If several QR codes appear in one picture, crop the image so only the code you want remains, then upload the cropped version — the reader returns one code per image.</li><li>Repeat with another image whenever you need; each new upload replaces the previous result, and your images are processed in the browser, not uploaded to a server.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the QR Code Reader free?</summary><p>Yes, completely free with no signup and no limit on how many images you decode. You can read as many QR codes as you like.</p></details><details><summary>Are my images uploaded to a server?</summary><p>No. The image is drawn onto a canvas and decoded locally in your browser. The picture itself never leaves your device, which matters when a screenshot contains private information.</p></details><details><summary>Does it scan with my camera?</summary><p>No. This reader works from an image file — a screenshot, photo or saved picture. That is its strength: it can decode a QR code already on your screen, which a camera cannot point at.</p></details><details><summary>What kinds of QR codes can it read?</summary><p>Any standard QR code whose content is text-based: website links, plain text, Wi-Fi network details, contact cards, email addresses, phone numbers, SMS drafts and map locations. The decoded content is shown exactly as stored.</p></details><details><summary>Why does it say “No QR code found in this image.”?</summary><p>Usually the image is too blurry, too small, cropped through the code's white border, washed out by glare, or the code is damaged. Try a sharper image, include the full white margin around the code, and avoid heavy compression.</p></details><details><summary>Can it read several QR codes from one image?</summary><p>It returns one code per image. If a poster or screenshot contains several codes, crop the image around the one you want and upload the crop, then repeat for the others.</p></details><details><summary>Which image formats work?</summary><p>Common formats your browser can display, such as PNG, JPG, WebP and GIF screenshots and photos. If a format such as HEIC fails in your browser, convert or screenshot it first, then upload the screenshot.</p></details><details><summary>Does the tool open the link automatically?</summary><p>No, and that is deliberate. The decoded text is only displayed, with a Copy button. You decide whether to visit a link after inspecting it, which protects you from malicious codes.</p></details><details><summary>Is it safe to scan QR codes from strangers?</summary><p>Treat unknown codes with the same caution as unknown links. Criminals stick fake codes over real ones on parking meters, menus and posters. Preview the destination, check the domain, and never pay or log in through a code you cannot verify.</p></details><details><summary>Why did the first scan take a moment?</summary><p>On first use the page loads the open-source jsQR decoding library from a content delivery network, so that first read needs an internet connection. After that, decoding itself happens on your device.</p></details><details><summary>Can it read a damaged or partly covered code?</summary><p>Often, yes. QR codes contain error-correction data, so a code with a logo in the middle or minor damage can still decode. Severe blur, missing corners or a cropped border will defeat it, though.</p></details><details><summary>What is the difference between this and a QR generator?</summary><p>A generator creates a QR code from text or a link you provide. This reader does the reverse: it takes an existing code in an image and reveals the text or link stored inside it.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>QR Code Reader — Complete Guide</h2>
+<h3>What a QR code reader does</h3>
+<p>A QR code is a two-dimensional barcode: a square grid of black and white modules that stores text — most often a web address, but also Wi-Fi credentials, contact details, payment information or a plain message. A reader reverses the encoding. It locates the code in an image, samples the grid, corrects errors using the redundancy built into the code, and hands you back the original text.</p>
+<p>This tool performs that job on an image file rather than through a camera. That solves a common modern problem: the QR code is already on your screen — in a screenshot, a PDF, an email or a chat message — and you cannot point your phone camera at your own phone. Upload the picture, and the hidden link or text is revealed in plain, copyable form.</p>
+<h3>How this reader works, step by step</h3>
+<p>When you choose or drop an image, the browser loads it and draws it at full size onto an invisible canvas. The pixel data from that canvas is passed to jsQR, a well-known open-source decoding library, which searches the image for the distinctive square finder patterns in three corners of every QR code. Once it finds them, it works out the code's orientation and size, samples each module, and decodes the data.</p>
+<p>If decoding succeeds, the content appears under “QR content:” with a Copy button. If no code is found, you get a clear “No QR code found in this image.” message instead of a silent failure, and if the image itself cannot be loaded you see an error explaining why. The decoder library is fetched from a CDN the first time you scan, so that first use needs internet; your image, however, is never uploaded anywhere.</p>
+<h3>What can be stored inside a QR code?</h3>
+<p>Far more than links. A code can hold a Wi-Fi network name and password, so guests join without typing; a vCard with a name, phone number and email; a pre-written SMS or email; a phone number to dial; a geographic location; a calendar event; or payment details used by banking and wallet apps. In every case the underlying payload is structured text, and this reader shows you that text exactly as stored.</p>
+<p>Seeing the raw payload is genuinely useful. Before joining a Wi-Fi network or saving a contact, you can verify the details. Before opening a link, you can read the real destination instead of trusting the poster around the code. And if you created a code yourself with a generator, decoding it here is a quick way to confirm it contains what you intended, with no typo in the address.</p>
+<h3>QR code anatomy in thirty seconds</h3>
+<p>Three large squares in the corners are finder patterns; they let a decoder spot the code and determine which way up it is, even in a rotated photo. Smaller alignment patterns help correct perspective distortion when the code is photographed at an angle. Timing patterns — alternating black and white modules between the finders — tell the decoder how large the grid is. The white margin around the code, called the quiet zone, separates it from its surroundings.</p>
+<p>The remaining modules carry the data plus error-correction codewords. QR codes come in versions from 1 (21×21 modules) upward, with larger versions holding more text in a denser grid. Density is a trade-off: a code storing a long URL has tiny modules that need a sharp, large image to decode, while a short link produces a coarse grid that survives blur, distance and cheap printing.</p>
+<h3>Error correction: why damaged codes still scan</h3>
+<p>Every QR code includes Reed–Solomon error-correction data, at one of four levels: L, M, Q and H, which can restore roughly 7, 15, 25 and 30 percent of the code respectively. That redundancy is why a code with a logo printed in its centre, a coffee stain, or a torn corner often still decodes perfectly. The decoder reconstructs the missing modules mathematically instead of guessing.</p>
+<p>Error correction has limits, and knowing them helps you troubleshoot. It repairs damaged modules inside the grid, but it cannot invent a missing finder pattern or a cropped quiet zone, because then the decoder cannot even locate the code. If your image fails, the cause is more often framing — a cut-off border, glare across a corner, or extreme blur — than damage to the data area itself.</p>
+<h3>Getting a clean decode: image tips</h3>
+<p>Sharpness matters most. A screenshot is ideal because the modules are pixel-perfect; a photo should be taken straight-on, in even light, filling much of the frame without cropping the white border. Avoid photographing a screen at an angle, which adds moiré patterns and reflections. If the code is small in a large image, crop tightly around it before uploading, so the decoder spends its resolution on the code itself.</p>
+<p>Contrast is the second factor. Black on white decodes best; pale colours, inverted codes or codes printed over busy backgrounds are harder, and heavy JPEG compression smears module edges together. If one attempt fails, do not just retry the same file — change something: crop, increase size, improve light, or screenshot instead of photographing. Each change attacks a different failure cause.</p>
+<h3>Troubleshooting common failures</h3>
+<p>“No QR code found” with a visibly clear code usually means the quiet zone was cropped, the code is inverted or very low contrast, or the image was downscaled by a messaging app until modules merged. Ask the sender for the original file, or screenshot the code at the largest size available. Codes inside PDFs often decode better from a zoomed screenshot than from a small embedded image.</p>
+<p>An error message instead of “not found” points at the file itself: an unsupported format, a corrupted download, or no internet connection for the first-time library load. Convert unusual formats to PNG or JPG, re-download the file, or check your connection and try again. Very large images can also be slow on older phones, because the full picture is processed; cropping helps there too.</p>
+<h3>Safety first: QR codes and scams</h3>
+<p>A QR code is just a link you cannot read by eye, and criminals exploit that. Fake stickers are placed over genuine codes on parking meters, restaurant tables, EV chargers and posters, sending victims to look-alike payment pages. Codes also arrive by email and message, impersonating banks, delivery firms and IT departments, precisely because they bypass the link-scanning that email filters perform on normal URLs.</p>
+<p>This reader is a safety tool because it never opens anything automatically. Decode first, then read the destination with your own eyes. Check the domain letter by letter, distrust shortened URLs from unknown sources, and be alarmed if a code asks for payment, card details or login credentials. When money is involved, navigate to the service yourself through its official app or typed address instead of trusting the code.</p>
+<h3>Everyday uses for an image-based reader</h3>
+<p>The classic case is a screenshot: a friend sends a QR code in a chat, a ticket arrives with a code in an email, or a website shows a code meant for your phone while you are already on your phone. Saving the image and decoding it here reveals the link without needing a second device. The same applies to codes in documents, slides and PDFs you are reading on a computer with no camera pointed at the screen.</p>
+<p>It is also a verification tool. Designers proofing a poster, menu or business card can decode the final artwork before printing thousands of copies. Developers testing a generator can confirm the payload byte for byte. And anyone handed a printed code can check where it really leads before scanning it with a banking app. Thirty seconds of decoding prevents the expensive mistakes.</p>
+<h3>QR codes versus barcodes and NFC</h3>
+<p>Traditional barcodes store a short number in one direction and need a clear line of sight with a laser or camera aligned to the stripes. QR codes store far more — up to a few thousand characters — in two directions, decode from any rotation, and tolerate damage. That capacity is why QR codes carry URLs and Wi-Fi credentials while shop barcodes still carry only product numbers looked up in a database.</p>
+<p>NFC, the tap-to-pay technology in phones and cards, solves a different problem: very short range, no aiming, but special hardware on both sides and nothing printable. A QR code needs only ink and a camera, which is why it won for menus, tickets, posters and payments in much of the world. Knowing the payload, as this reader shows you, is the transparency NFC taps rarely offer before acting.</p>
+<h3>A short history of the QR code</h3>
+<p>The QR code was invented in 1994 by Masahiro Hara and his team at Denso Wave, a Toyota subsidiary, to track car parts through factories faster than barcodes allowed. The “QR” stands for Quick Response, because the finder patterns let scanners locate and read the code almost instantly, from any angle, even on moving conveyor belts. Denso Wave chose not to enforce its patent, which let the format spread freely.</p>
+<p>Adoption outside Japan was slow until smartphones put a camera and decoder in every pocket. Boarding passes, restaurant menus, contactless payments and pandemic-era check-ins and menus turned the QR code into everyday infrastructure. The same openness that made it universal also means anyone can create one — which is why a reader that shows you the contents before you act remains worth having.</p>
+<h3>Privacy and limits of this tool</h3>
+<p>Your image stays on your device. It is read into the browser, drawn to a canvas and decoded by JavaScript running locally; no upload takes place, and closing the tab discards everything. That is the right behaviour for screenshots that may contain ticket details, Wi-Fi passwords or personal messages around the code. The one network request is the first-time download of the jsQR library itself, which contains no data about you or your image.</p>
+<p>The honest limits: one code per image, no camera scanning, and no automatic action on the result — no opening links, joining networks or saving contacts. Those are deliberate safety and simplicity choices. What you get is the exact stored text, ready to copy, so the decision about what to do next is always yours and always informed.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with adjustable quality — JPG and WebP output.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with aspect-ratio lock.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Converter</h3><p>Convert images between PNG, JPG, WebP and BMP formats.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-scan-qr-codes-online.html"><h3>How to Scan QR Codes Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to scan QR codes online for free. Decode any QR code from a photo or screenshot in your browser — no app install, no signup, no uploads.</p></a><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Image Compression Guide: Shrink Photos Without Losing Quality (2026) | Free Privacy Tools</h3><p>Compress images without visible quality loss. Complete 2026 guide: JPG vs WebP vs PNG, quality settings, resizing before compressing, and free browser tools — no signup.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>How to Resize Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to resize images online for free. Set exact pixel dimensions with or without aspect-ratio lock — in your browser, no signup, no uploads.</p></a></div></div>

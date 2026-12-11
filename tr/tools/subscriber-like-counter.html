@@ -60,7 +60,7 @@
           "name": "Gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
+            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır. Hedef, beğeni oranı ve kilometre taşı hesaplarını istediğiniz kadar, istediğiniz sayıda kanal veya video için, hesap açmadan çalıştırabilirsiniz."
           }
         },
         {
@@ -68,7 +68,7 @@
           "name": "Verilerim gizli mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
+            "text": "Kesinlikle. Üç hesaplayıcı da yalnızca kutulara yazdığınız sayıları kullanarak tarayıcınızda yerel olarak çalışır. Hiçbir şey bir sunucuya yüklenmez, bu site hiçbir şey saklamaz ve sekmeyi kapatmak sayıları sayfadan tamamen kaldırır."
           }
         },
         {
@@ -76,15 +76,79 @@
           "name": "Abone verileri nereden geliyor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Girdiğiniz sayılardan. Bu araç YouTube, TikTok veya başka bir hizmete bağlanmaz ve bir kanalın canlı sayısını çekemez — kendi sayılarınızdan hesap yapar."
+            "text": "Kendinizin yazdığı sayılardan. Bu araç YouTube, TikTok veya başka bir hizmete bağlanmaz ve bir kanalın canlı sayısını getiremez — yalnızca verdiğiniz rakamlardan günleri, yüzdeleri ve kilometre taşlarını hesaplar; bu da sonuçları dürüst ve gizli tutar."
           }
         },
         {
           "@type": "Question",
-          "name": "Bir sonraki dönüm noktası nasıl seçiliyor?",
+          "name": "Sonraki kilometre taşı nasıl seçiliyor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mevcut sayınızın üzerindeki bir sonraki yuvarlak sayıdır — 1.000, 5.000, 10.000, 50.000, 100.000, 500.000, 1 milyon ve benzerleri."
+            "text": "Sabit bir merdivenden mevcut sayınızın üzerindeki sonraki yuvarlak sayıdır: 100, 500, 1.000, 5.000, 10.000, 50.000, 100.000, 500.000, 1 milyon, 5 milyon, 10 milyon, 50 milyon ve 100 milyon. 100 milyonun üzerinde sonraki 100 milyon katı kullanılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hedefime kalan günler nasıl hesaplanıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Araç mevcut abonelerinizi hedefinizden çıkarır, farkı günde kazandığınız yeni abonelere böler ve sonucu tam günlere yukarı yuvarlar. Sonra o günleri bugünün tarihine ekleyerek hedefe ulaştığınız tahmini tarihi gösterir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi günlük büyüme sayısını girmeliyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bir zirve değil, bir ortalama kullanın. Son 14 ila 28 gündeki abone kazancınızı alın ve gün sayısına bölün. Tek bir viral gün tahmini fazla iyimser, sessiz bir hafta ise fazla karamsar yapar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İyi bir beğeni yüzdesi nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Araç %90 ve üzerini mükemmel, %80 ile %89 arasını iyi ve sağlıklı, %60 ile %79 arasını iyileştirme alanı olan ortalama ve %60 altını düşük olarak derecelendirir. Düşük puan çoğu zaman videonun amaçlanan izleyicisi olmayan kişilere ulaştığı anlamına gelir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Beğeni-beğenmeme oranı ne anlama geliyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beğenileriniz ve beğenmemelerinizin en küçük tam sayılara indirgenmiş hâlidir; böylece 90 beğeni ve 10 beğenmeme 9:1 olur — her beğenmemeye dokuz beğeni. Sıfır beğenmemede oran 1:0, sıfır beğenide 0:1 görünür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Neden bu hedefe zaten ulaştığımı söylüyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu mesaj, hedefiniz mevcut abone sayınıza eşit ya da ondan düşük olduğunda görünür, çünkü kapatılacak fark kalmamıştır. Hedefi mevcut sayınızın üzerine çıkarın ve gün tahmini almak için “Calculate Goal” düğmesine yeniden tıklayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bunu TikTok, Instagram veya başka platformlar için kullanabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Matematik platformdan bağımsızdır: mevcut takipçiler, günde yeni takipçiler ve bir hedef; TikTok, Instagram, Facebook veya bir bülten listesi için de aynı çalışır. Yalnızca etiketler abone der; hesabın kendisi hiçbir platforma bağlı değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tahmini tarihim neden gerçeklikten farklı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çünkü tahmin, günlük büyümenizin her gün tam aynı kaldığını varsayar. Gerçek büyüme popüler bir videodan sonra hızlanır, yüklemeler arasında yavaşlar ve aboneler abonelikten de çıkar. Temponuz belirgin biçimde her değiştiğinde taze bir ortalamayla yeniden hesaplayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boş kutular hesabı bozar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Boş bir kutu sıfır sayılır. Bu yüzden boş günlük kutu sıfırdan büyük bir kazanç girmenizi ister; boş beğeni ve beğenmeme kutuları da yanıltıcı bir yüzde göstermek yerine önce sayıları girmenizi ister."
           }
         }
       ]
@@ -104,8 +168,51 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-subscriber-like-counter"/></svg> Abone ve Beğeni Sayacı</h1><p>Kanal büyümenizi takip edin: bir sonraki abone hedefinize kaç gün kaldı, beğeni yüzdeniz ve bir sonraki dönüm noktası.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="subscriber-like-counter"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Mevcut abone sayınızı ve günde kaç yeni abone kazandığınızı girin.</li><li>Hedef abone sayınızı girin ve “Calculate Goal” düğmesine tıklayın.</li><li>Beğeni yüzdenizi ve oranınızı görmek için beğeni ve beğenmeme sayılarını girin.</li><li>Kaç abone daha gerektiğini görmek için bir sonraki dönüm noktasına bakın.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Abone verileri nereden geliyor?</summary><p>Girdiğiniz sayılardan. Bu araç YouTube, TikTok veya başka bir hizmete bağlanmaz ve bir kanalın canlı sayısını çekemez — kendi sayılarınızdan hesap yapar.</p></details><details><summary>Bir sonraki dönüm noktası nasıl seçiliyor?</summary><p>Mevcut sayınızın üzerindeki bir sonraki yuvarlak sayıdır — 1.000, 5.000, 10.000, 50.000, 100.000, 500.000, 1 milyon ve benzerleri.</p></details></div><div class="tool-guide"><h2>Abone Hedefleri ve Beğeni Oranı Tam Kılavuzu</h2><p>Bir kanalın nasıl gittiğini iki sayı söyler: abonelerin ne kadar hızlı geldiği ve kaç izleyicinin beğenmeye zahmet ettiği. Hedefe kalan farkı günlük büyümenize bölün ve kalan günleri bulursunuz — hedef hesabının tamamı budur ve her kanal büyüklüğünde işe yarar. Beğeni oranı daha da basittir: beğenileri beğeni artı beğenmeme toplamına bölün. %90’ın üzeri sağlıklıdır; %80’in altı genellikle videonun yanlış kitleye ulaştığı anlamına gelir. Dönüm noktaları da aynı şekilde çalışır: bir sonraki yuvarlak sayı hedeftir ve fark hâlâ ihtiyacınız olan şeydir. Bunların hiçbiri canlı bağlantı gerektirmez — kendi sayılarınızı yazın ve cevaplar dürüst olur, çünkü kanalınızdan gelirler, bir tahminden değil.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./engagement-calculator.html" data-search="Etkileşim Oranı Hesaplayıcı Beğeni, yorum, paylaşım ve görüntülenmeden herhangi bir gönderi, Reel veya videonun etkileşim oranını hesaplayın. engagement calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-engagement-calculator"/></svg></div><h3>Etkileşim Oranı Hesaplayıcı</h3><p>Beğeni, yorum, paylaşım ve görüntülenmeden herhangi bir gönderi, Reel veya videonun etkileşim oranını hesaplayın.</p></a><a class="tool-card" href="./fake-follower-checker.html" data-search="Sahte Takipçi Denetleyici Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden. fake follower checker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Sahte Takipçi Denetleyici</h3><p>Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden.</p></a><a class="tool-card" href="./best-posting-time.html" data-search="En İyi Paylaşım Zamanı Instagram, YouTube, TikTok ve Facebook’ta paylaşmak için en iyi zamanları öğrenin — güne ve platforma göre. best posting time"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-best-posting-time"/></svg></div><h3>En İyi Paylaşım Zamanı</h3><p>Instagram, YouTube, TikTok ve Facebook’ta paylaşmak için en iyi zamanları öğrenin — güne ve platforma göre.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Kanalınızın analizlerini açın ve üç sayıyı not edin: mevcut abone sayınız, sıradan bir günde yaklaşık kaç yeni abone kazandığınız ve ulaşmak istediğiniz hedef.</li><li>Abone hedefi hesaplayıcısında ilk kutuya mevcut abone sayınızı yazın. Sayfa örnek olarak 1.000 ile başlar, bu yüzden onu gerçek sayınızla değiştirin.</li><li>İkinci kutuya günde kazandığınız yeni abonelerin ortalamasını yazın. En iyi tek gününüzü değil, son iki ila dört haftanın ortalamasını kullanın; tahmin dürüst kalsın.</li><li>Üçüncü kutuya hedef abone sayısını yazın, sonra kalan günleri, tahmini tarihi ve hâlâ kaç abone kaldığını görmek için “Calculate Goal” düğmesine tıklayın.</li><li>Sonuç hedefe zaten ulaştığınızı söylüyorsa hedefi yükseltin. Sıfırdan büyük günlük kazanç istiyorsa günlük kutu boştur ya da 0 ayarlıdır.</li><li>Beğeni oranı hesaplayıcısı için bir video açın ve beğeni ile beğenmeme sayılarını Likes ve Dislikes kutularına kopyalayın. Örnek değerler 90 beğeni ve 10 beğenmemedir.</li><li>Beğeni yüzdesini, sadeleştirilmiş beğeni-beğenmeme oranını ve mükemmelden düşüğe kısa bir yorumu görmek için “Calculate Like Ratio” düğmesine tıklayın.</li><li>Kilometre taşı izleyicisi için mevcut abone sayınızı yeniden yazın ve sonraki yuvarlak sayıyı ve ondan tam kaç abone uzakta olduğunuzu görmek için “Find Next Milestone” düğmesine tıklayın.</li><li>Sayılarınız her değiştiğinde üç hesabı da tekrarlayın — bir video tuttıktan sonra, her ayın sonunda ya da izleyicinize bir hedef duyurmadan önce.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır. Hedef, beğeni oranı ve kilometre taşı hesaplarını istediğiniz kadar, istediğiniz sayıda kanal veya video için, hesap açmadan çalıştırabilirsiniz.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Üç hesaplayıcı da yalnızca kutulara yazdığınız sayıları kullanarak tarayıcınızda yerel olarak çalışır. Hiçbir şey bir sunucuya yüklenmez, bu site hiçbir şey saklamaz ve sekmeyi kapatmak sayıları sayfadan tamamen kaldırır.</p></details><details><summary>Abone verileri nereden geliyor?</summary><p>Kendinizin yazdığı sayılardan. Bu araç YouTube, TikTok veya başka bir hizmete bağlanmaz ve bir kanalın canlı sayısını getiremez — yalnızca verdiğiniz rakamlardan günleri, yüzdeleri ve kilometre taşlarını hesaplar; bu da sonuçları dürüst ve gizli tutar.</p></details><details><summary>Sonraki kilometre taşı nasıl seçiliyor?</summary><p>Sabit bir merdivenden mevcut sayınızın üzerindeki sonraki yuvarlak sayıdır: 100, 500, 1.000, 5.000, 10.000, 50.000, 100.000, 500.000, 1 milyon, 5 milyon, 10 milyon, 50 milyon ve 100 milyon. 100 milyonun üzerinde sonraki 100 milyon katı kullanılır.</p></details><details><summary>Hedefime kalan günler nasıl hesaplanıyor?</summary><p>Araç mevcut abonelerinizi hedefinizden çıkarır, farkı günde kazandığınız yeni abonelere böler ve sonucu tam günlere yukarı yuvarlar. Sonra o günleri bugünün tarihine ekleyerek hedefe ulaştığınız tahmini tarihi gösterir.</p></details><details><summary>Hangi günlük büyüme sayısını girmeliyim?</summary><p>Bir zirve değil, bir ortalama kullanın. Son 14 ila 28 gündeki abone kazancınızı alın ve gün sayısına bölün. Tek bir viral gün tahmini fazla iyimser, sessiz bir hafta ise fazla karamsar yapar.</p></details><details><summary>İyi bir beğeni yüzdesi nedir?</summary><p>Araç %90 ve üzerini mükemmel, %80 ile %89 arasını iyi ve sağlıklı, %60 ile %79 arasını iyileştirme alanı olan ortalama ve %60 altını düşük olarak derecelendirir. Düşük puan çoğu zaman videonun amaçlanan izleyicisi olmayan kişilere ulaştığı anlamına gelir.</p></details><details><summary>Beğeni-beğenmeme oranı ne anlama geliyor?</summary><p>Beğenileriniz ve beğenmemelerinizin en küçük tam sayılara indirgenmiş hâlidir; böylece 90 beğeni ve 10 beğenmeme 9:1 olur — her beğenmemeye dokuz beğeni. Sıfır beğenmemede oran 1:0, sıfır beğenide 0:1 görünür.</p></details><details><summary>Neden bu hedefe zaten ulaştığımı söylüyor?</summary><p>Bu mesaj, hedefiniz mevcut abone sayınıza eşit ya da ondan düşük olduğunda görünür, çünkü kapatılacak fark kalmamıştır. Hedefi mevcut sayınızın üzerine çıkarın ve gün tahmini almak için “Calculate Goal” düğmesine yeniden tıklayın.</p></details><details><summary>Bunu TikTok, Instagram veya başka platformlar için kullanabilir miyim?</summary><p>Evet. Matematik platformdan bağımsızdır: mevcut takipçiler, günde yeni takipçiler ve bir hedef; TikTok, Instagram, Facebook veya bir bülten listesi için de aynı çalışır. Yalnızca etiketler abone der; hesabın kendisi hiçbir platforma bağlı değildir.</p></details><details><summary>Tahmini tarihim neden gerçeklikten farklı?</summary><p>Çünkü tahmin, günlük büyümenizin her gün tam aynı kaldığını varsayar. Gerçek büyüme popüler bir videodan sonra hızlanır, yüklemeler arasında yavaşlar ve aboneler abonelikten de çıkar. Temponuz belirgin biçimde her değiştiğinde taze bir ortalamayla yeniden hesaplayın.</p></details><details><summary>Boş kutular hesabı bozar mı?</summary><p>Hayır. Boş bir kutu sıfır sayılır. Bu yüzden boş günlük kutu sıfırdan büyük bir kazanç girmenizi ister; boş beğeni ve beğenmeme kutuları da yanıltıcı bir yüzde göstermek yerine önce sayıları girmenizi ister.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Abone ve Beğeni Sayacı — Tam Kılavuz</h2>
+<h3>Bu sayaç aslında ne yapıyor</h3>
+<p>Bu sayfada, içerik üreticilerinin en çok sorduğu üç soruyu yanıtlayan üç küçük hesaplayıcı var: abone hedefime ne kadar sürede ulaşırım, bu video ne kadar beğenildi ve sonraki kilometre taşım nedir. Her biri yazdığınız sayıları alır ve net bir yanıt verir — günler ve bir tarih, bir yüzde ve bir oran ya da sonraki yuvarlak sayı ve ona olan fark.</p>
+<p>Buradaki hiçbir şey YouTube, TikTok veya başka bir platforma bağlanmaz. Kanal arama, giriş yapma ve canlı sayı yoktur; çünkü dürüst girdiler, kendi analizlerinizde zaten görebildiğiniz sayılardır. Rakamları siz getirirsiniz; araç hesabı tarayıcınızda anında, gerektiği kadar sık yapar.</p>
+<p>Üç hesaplayıcının tamamen bağımsız olduğuna dikkat edin: ayı planlamak için yalnızca hedef hesaplayıcısını, her yüklemeden sonra yalnızca beğeni oranını ya da bir topluluk gönderisinden önce yalnızca kilometre taşı izleyicisini kullanabilirsiniz. Her kutuyu doldurmak gerekmez ve bir hesap diğerini etkilemez; bugün sorunuzu yanıtlayan bölümü kullanın, gerisini bırakın.</p>
+<h3>Abone hedefi formülü, adım adım</h3>
+<p>Hedef hesabı tek bir bölmedir. Farkı bulmak için mevcut abonelerinizi hedefinizden çıkarın, sonra o farkı günde kazandığınız yeni abonelere bölün. 1.000 aboneniz varsa, günde 10 kazanıyorsanız ve 2.000 hedefliyorsanız fark 1.000, yanıt 100 gündür. Sonuç her zaman tam günlere yukarı yuvarlanır; çünkü anlamlı bir biçimde günün kesrinde hedefe ulaşılmaz.</p>
+<p>Araç o günleri bugüne ekleyerek takvim tarihine de çevirir ve hâlâ kaç abone kaldığını belirtir. Sayıyı yararlı kılan o tarihtir: “100 gün” soyuttur, ama takvimdeki bir tarih; yüklemeleri, duyuruları ve kutlamaları çevresinde planlayabileceğiniz bir şeydir.</p>
+<h3>Dürüst bir günlük büyüme sayısı seçmek</h3>
+<p>Her tahmin günlük rakama bağlıdır. En yaygın hata, gelmiş geçmiş en iyi gününüzün kazancını — bir videonun patladığı günü — girmek ve sonra tahmini tarihin neden geriye kaydığını merak etmektir. Son iki ila dört haftanın günlük ortalaması çok daha doğrudur; çünkü sessiz günleri, yükleme günlerini ve aradaki her şeyi içerir.</p>
+<p>Kanalınız yeniyse ve sayılar küçükse günde bir iki abone bile girilmeye değer gerçek bir tempodur. Büyüme açıkça değiştiyse — yeni bir seri tutuyorsa ya da Shorts yayınlamaya başladıysanız — yalnızca değişimden sonraki yakın dönemi kullanın ve yeni temponun sürüp sürmediğini görmek için iki hafta sonra yeniden hesaplayın.</p>
+<p>Ortalamayı hesaplamanın pratik bir yolu: son 28 günün analizlerini açın, o dönemdeki net yeni aboneleri alın ve 28’e bölün. Net 280 aboneyse ortalamanız tam günde 10’dur. Haftada bir yüklüyorsanız büyümenin yükleme günü ve ertesi günde yoğunlaştığını görürsünüz; ama ortalama o yoğunlaşmayı bütün aya adil biçimde yayar.</p>
+<h3>Hedef sonucunu okumak: günler, tarih ve fark</h3>
+<p>Sonuç kutusu üç şey verir: gün sayısı, tahmini tarih ve abone cinsinden kalan fark. Bunları birlikte okuyun. Fark işin büyüklüğünü, günler mevcut temponuzdaki bekleyişi söyler; tarih ise o bekleyişin planlarınıza uyup uymadığını değerlendirmenizi sağlar — örneğin kanal yıldönümünden ya da planlanan bir seri lansmanından önce 10.000’i geçip geçmeyeceğinizi.</p>
+<p>İki koruma mesajı sizi anlamsız girdilerden korur. Hedefiniz mevcut sayınızda ya da altındaysa araç sıfır veya negatif gün göstermek yerine hedefe zaten ulaştığınızı söyler. Günlük kazancınız sıfır ya da boşsa, hiçliğe bölmek yerine sıfırdan büyük bir sayı ister.</p>
+<h3>Beğeni yüzdesi nasıl hesaplanıyor</h3>
+<p>Beğeni yüzdesi, beğenilerin beğeniler artı beğenmemelere bölünüp 100 ile çarpılmasıdır. Doksan beğeni ve on beğenmeme, 90 bölü 100 verir; bu tam %90,00’dır. Araç iki ondalık basamak gösterir; bu, birbirine yakın videoları karşılaştırırken önemlidir: %94,25 ile %94,80 tam sayı olarak aynı görünür ama aynı karşılama değildir.</p>
+<p>Yüzdenin neyi görmezden geldiğine dikkat edin: görüntülenmeleri. 200 görüntülenmeden 90 beğeni alan bir video ile 20.000 görüntülenmeden 90 beğeni alan bir video aynı beğeni yüzdesini paylaşabilir; oysa anlamları çok farklıdır. Beğeni yüzdesi, tepki vermeye zahmet edenler arasındaki onayı ölçer; kaç izleyicinin tepki verdiğini değil — onun için etkileşim oranı daha iyi bir ölçümdür.</p>
+<p>Her zaman aynı türden ve kabaca aynı büyüklükte videoları karşılaştırın. Binlerce tepkili kısa bir video ile yüzlerce tepkili uzun bir video oranda doğal olarak farklı olabilir; çünkü kısa video izleyicisi daha hızlı kaydırır ve daha az tepki verir. Adil karşılaştırma, biçim, konu ve süre bakımından benzer videolar arasında yapılır.</p>
+<h3>Beğeni-beğenmeme oranı ve yorum aralıkları</h3>
+<p>Yüzdenin yanında araç, beğenilerinizi ve beğenmemelerinizi en basit oranlarına indirger. İki sayıyı da en büyük ortak bölenlerine böler; böylece 450 beğeni ve 50 beğenmeme 9:1 olur, 90 beğeni ile 10 beğenmeme de 9:1 olur. Oranları söylemek kolaydır — “her beğenmemeye dokuz beğeni” — üreticilerin topluluk gönderilerinde ve sponsor sunumlarında bunları aktarmasının nedeni budur.</p>
+<p>Yorum satırı sabit aralıklar kullanır: %90 ve üzeri mükemmel, %80 ve üzeri iyi ve sağlıklı, %60 ve üzeri iyileştirme alanı olan ortalama ve %60 altı her şey düşüktür. Uç durumlar da akıllıca davranır: sıfır beğenmeme 1:0 oranı verir, sıfır beğeni 0:1 verir ve iki kutu da boşsa önce sayıları girmeniz istenir.</p>
+<h3>Düşük beğeni oranı genellikle ne anlama gelir</h3>
+<p>Düşük beğeni yüzdesi, videonun yalnızca kötü olduğu anlamına nadiren gelir. Daha sık olarak video yanlış izleyiciye ulaşmıştır: yanıltıcı bir başlık veya küçük resim başka bir şey isteyen izleyicileri çekmiş, konu değişimi düzenli aboneleri şaşırtmış ya da video, izleyicisi onunla anlaşamayan içeriğin yanında önerilmiştir. Beğenmeme düğmesi çoğu zaman bir uyumsuzluk işaretidir, kalite hükmü değil.</p>
+<p>Sayıyı tanısal kullanın. Videoyu mutlak bir ideale göre değil, kanalınızın olağan yüzdesine göre karşılaştırın. Tek bir video normalinizin yirmi puan altına düşerse başlığına, küçük resmine ve ilk otuz saniyesine bakın. Her video altmışlarda oturuyorsa sorun muhtemelen konumlandırmadır — kanalın kimin için olduğu — tek bir yükleme değil.</p>
+<p>Ölçüm zamanlamasına da dikkat edin. İlk saatlerdeki beğeni oranı çoğu zaman sadık abonelerinizden gelir ve yüksek görünür; sonra video sizi tanımayan daha geniş bir izleyiciye ulaşınca düşebilir. Bu yüzden oranı görüntülenmeler durulduktan sonra ölçün ve videolarınızı farklı yaşlarda değil, benzer yaşlarda karşılaştırın.</p>
+<h3>Kilometre taşları: yuvarlak sayıların merdiveni</h3>
+<p>Kilometre taşı izleyicisi sabit bir yuvarlak sayı merdiveni kullanır: 100, 500, 1.000, 5.000, 10.000, 50.000, 100.000, 500.000, 1 milyon, 5 milyon, 10 milyon, 50 milyon ve 100 milyon. Mevcut sayınızı yazın; üstünüzdeki ilk basamağı ve sizi ondan tam kaç abonenin ayırdığını döndürür. 100 milyonu geçtiyseniz sonraki 100 milyon katına ilerler.</p>
+<p>Yuvarlak sayılar aritmetiklerinin ötesinde önemlidir. İzleyiciler “neredeyse 10.000”i anında anlar, sponsorlar bunları ölçek kanıtı olarak okur ve platformlar bazılarına gerçek ayrıcalıklar bağlar — örneğin 1.000 abone, üreticilerin para kazanma yolunda izlediği tanıdık eşiklerden biridir. Tam farkınızı bilmek, belirsiz bir umudu sayılabilir bir mesafeye çevirir.</p>
+<h3>Baştan sona çözülmüş bir örnek</h3>
+<p>Bir yemek kanalının 8.400 abonesi olduğunu, günde yaklaşık 35 kazandığını ve 10.000 istediğini varsayın. Fark 1.600’dür; 35’e bölününce 45,7 olur, yukarı yuvarlanınca 46 gün; tarih yaklaşık altı buçuk hafta sonradır. Kilometre taşı izleyicisi aynı hikâyeyi bağımsız olarak doğrular: 8.400’ün üzerindeki sonraki kilometre taşı 10.000’dir ve hâlâ 1.600 abone kalmıştır.</p>
+<p>Şimdi en yeni video: 1.240 beğeni ve 85 beğenmeme. Toplam tepki 1.325’tir; beğeni yüzdesi %93,58’dir — aracın aralıklarına göre mükemmel. Oran, en büyük ortak bölen 5 ile 248:17’ye iner; kabaca her beğenmemeye on beş beğeni. Üç yanıt birlikte şunu söyler: istikrarlı büyüme, güçlü beğeni ve beş basamaklı bir kilometre taşına yaklaşık altı hafta.</p>
+<p>Örneği kendi sayılarınızla bir dakikada tekrarlayabilirsiniz: mevcut sayınızı, günlük kazancınızı ve hedefinizi, sonra en yeni videonun beğeni ve beğenmeme sayılarını, ardından kilometre taşı izleyicisine mevcut sayınızı yazın. Üç tıklama, giriş yapmadan hızınızın, karşılamanızın ve sonraki yuvarlak sayıya mesafenizin tam resmini verir.</p>
+<h3>Hedef tarihi çevresinde içerik planlamak</h3>
+<p>Tahmini tarih bir planlama aracıdır. Hedef 46 gün sonraysa en güçlü serinizi o haftalara planlayabilir, geçiş için özel bir video saklayabilir ve izleyicinize hedefi söyleyerek sizi geçmeye itmelerine yardım etmelerini sağlayabilirsiniz. Kalan farkı gösteren topluluk gönderileri — kilometre taşı izleyicisindeki tam sayı — sıradan izleyicileri düzenli olarak aboneye çevirir.</p>
+<p>Geriye doğru da çalışın. Hedefe sabit bir tarihe kadar ulaşmak istiyorsanız farkı eldeki günlere bölerek gereken günlük tempoyu bulun, sonra onu mevcut ortalamanızla karşılaştırın. Gereken tempo gerçek temponuzun iki katıysa dürüst seçenekler daha çok yükleme, farklı bir biçim ya da daha geç bir tarihtir — temenni aritmetiği değil.</p>
+<h3>Yaygın hatalar ve bunlardan kaçınma</h3>
+<p>İlk hata, tek bir günün sıçramasını günlük ortalamaymış gibi araca vermektir; ikincisi abonelerin ayrıldığını da unutmaktır; bu yüzden girdiğiniz kazanç, analizlerin bildirdiği gibi, abonelikten çıkışlardan sonraki net kazancınız olmalıdır. Üçüncüsü, on iki tepkili bir video ile on iki bin tepkili bir videonun beğeni yüzdelerini karşılaştırmaktır — küçük örnekler şiddetle savrulur ve pek anlam taşımaz.</p>
+<p>Aracın göremediklerini de hatırlayın. Yükleme programınızı, alanınızın mevsimselliğini ya da gelecek ay bir iş birliğinin geldiğini bilmez. Tarihi bugünkü temponuzdan düz çizgi bir öngörü sayın, her belirgin değişimden sonra yeniden hesaplayın ve tahmini bir sponsora asla garanti gibi sunmayın.</p>
+<p>Son bir hata, izleyici yerine sayıyı kovalamaktır. Abone satın almak veya karşılıklı abonelik değiş tokuşu sayıyı geçici olarak yükseltir ama beğeni oranını ve gerçek görüntülenmeleri yok eder; çünkü o hesaplar izlemez ve tepki vermez. Dürüst yavaş sayılar, boş büyük sayılardan her zaman iyidir ve bu araç dürüst sayılar için tasarlanmıştır.</p>
+<h3>Gizlilik, sınırlar ve dürüst beklentiler</h3>
+<p>Bu sayfadaki her şey tarayıcınızda çalışır. Yazdığınız sayılar asla yüklenmez, saklanmaz veya paylaşılmaz ve açılacak bir hesap yoktur. O gizlilik aynı zamanda sınırdır: araç canlı veri getirmediği için yalnızca ona söylediklerinizi bilir; bu yüzden güvenebileceğiniz yanıtlar istiyorsanız girdilerinizi analizlerinizden taze tutun.</p>
+<p>Böyle kullanıldığında üç hesaplayıcı küçük, dürüst bir pano oluşturur: tarihli bir hedef, yorumlu bir karşılama puanı ve tam farklı bir kilometre taşı. Bunları ayda bir kontrol edin, basamakları geçerken kutlayın ve sayıların sonraki yüklemenize yol göstermesine izin verin, tersine değil.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./engagement-calculator.html" data-search="Etkileşim Oranı Hesaplayıcı Beğeni, yorum, paylaşım ve görüntülenmeden herhangi bir gönderi, Reel veya videonun etkileşim oranını hesaplayın. engagement calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-engagement-calculator"/></svg></div><h3>Etkileşim Oranı Hesaplayıcı</h3><p>Beğeni, yorum, paylaşım ve görüntülenmeden herhangi bir gönderi, Reel veya videonun etkileşim oranını hesaplayın.</p></a><a class="tool-card" href="./fake-follower-checker.html" data-search="Sahte Takipçi Denetleyici Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden. fake follower checker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Sahte Takipçi Denetleyici</h3><p>Herhangi bir hesapta sahte takipçi veya bot işaretlerini tespit edin — etkileşim, kalıp ve aktiviteden.</p></a><a class="tool-card" href="./best-posting-time.html" data-search="En İyi Paylaşım Zamanı Instagram, YouTube, TikTok ve Facebook’ta paylaşmak için en iyi zamanları öğrenin — güne ve platforma göre. best posting time"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-best-posting-time"/></svg></div><h3>En İyi Paylaşım Zamanı</h3><p>Instagram, YouTube, TikTok ve Facebook’ta paylaşmak için en iyi zamanları öğrenin — güne ve platforma göre.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

@@ -45,14 +45,111 @@
       "operatingSystem": "Any",
       "isAccessibleForFree": true,
       "browserRequirements": "Requires JavaScript",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is it really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks." } },
-        { "@type": "Question", "name": "Is my data private?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. All processing happens locally in your browser. Your numbers are never uploaded to any server." } },
-        { "@type": "Question", "name": "Are these rates official?", "acceptedAnswer": { "@type": "Answer", "text": "These are standard VAT rates. Reduced rates may apply to some goods (food, books, medicine) and rates can change — verify before official invoices." } }
+        {
+          "@type": "Question",
+          "name": "Is it really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. You can add or remove VAT as many times as you like, for any country or custom rate, without creating an account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. All processing happens locally in your browser. Your numbers are never uploaded to any server, nothing is stored by this site, and closing the tab removes the amounts from the page completely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these rates official?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These are standard VAT rates for the listed countries. Reduced rates may apply to some goods such as food, books and medicine, and rates can change over time — always verify the rate that applies to your case before issuing official invoices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between net and gross?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The net amount excludes VAT; it is the price before tax and the figure businesses record as revenue. The gross amount includes VAT; it is what the customer actually pays. Adding VAT turns net into gross, removing VAT turns gross back into net."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add VAT to an amount?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the net amount, pick the country or type a custom rate, and click “Add VAT”. The tool multiplies the amount by the rate to get the VAT, then adds it. At 20%, a net 100 gives VAT of 20 and a gross of 120."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I remove VAT from an amount?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the gross amount, pick the country or type a custom rate, and click “Remove VAT”. The tool divides by one plus the rate, so at 20% a gross 120 gives a net of 100 and contained VAT of 20."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is removing VAT not just subtracting the percentage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the percentage was added to the smaller net amount, not to the gross. Subtracting 20% from 120 gives 96, which is wrong. Dividing 120 by 1.20 gives the correct net of 100. This is the most common VAT mistake."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which countries are included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Twenty: Germany, France, Italy, Spain, Netherlands, Belgium, Poland, Ireland, Austria, Sweden, Denmark, Finland, Portugal, Greece, Czechia, Hungary, Croatia, Romania, Bulgaria and the United Kingdom, each with its standard rate shown beside the name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my country or rate is not listed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Type the rate yourself into the custom rate box. It accepts decimals, so a reduced rate such as 5.5 or 9 can be entered exactly. While the box has any value, it overrides the country list; clear it to use the country rate again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the result always show euros?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The calculator formats every result with the euro sign and two decimal places, whichever country you pick — including the United Kingdom. Treat the figures as amounts in your own currency; only the symbol is fixed, the arithmetic is the same."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the United States have VAT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The United States has no VAT; instead, sales tax varies by state and often by city and county. This calculator covers EU countries and the UK. For a US rate, you could still type that sales tax percentage as a custom rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the results rounded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each figure is shown rounded to two decimal places, the way money is written on invoices. The VAT amount and the total are each rounded for display, so on very small amounts the shown lines may differ by a cent from adding the rounded figures by hand."
+          }
+        }
       ]
     }
   ]
@@ -124,9 +221,46 @@ document.getElementById('vat-remove').addEventListener('click',function(){calc('
 calc('add');
 })();
 </script>
-<div class="howto"><h2>How to use</h2><ol><li>Enter the <strong>amount</strong>.</li><li>Pick a <strong>country</strong> for its standard VAT rate, or type a <strong>custom rate</strong>.</li><li>Click <strong>Add VAT</strong> to go from net to gross, or <strong>Remove VAT</strong> to go from gross to net.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your numbers are never uploaded to any server.</p></details><details><summary>Are these rates official?</summary><p>These are standard VAT rates. Reduced rates may apply to some goods (food, books, medicine) and rates can change — verify before official invoices.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to VAT</h2><p>VAT (Value Added Tax) is a consumption tax added to most goods and services in the EU and UK. When a price is shown "excluding VAT" (net), you add the rate to get the price the customer pays (gross). When a price already includes VAT, you divide by (1 + rate) to recover the net amount — the figure businesses use for their own accounts.</p><p>Standard rates differ by country: Hungary (27%) is the highest in the EU, while Germany (19%) and Romania (19%) are among the lowest. Many countries also have <strong>reduced rates</strong> for essentials like food, books and medicine, so the standard rate is not always the right one. This calculator uses standard rates for quick estimates; for official invoices, confirm the rate that applies to your specific goods.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Decide which direction you need. If your amount excludes VAT and you want the price including VAT, you will use “Add VAT”. If your amount already includes VAT, you will use “Remove VAT”.</li><li>Type the amount into the Amount box. The page starts with 100 as an example, and you can use decimals such as 49.99 for prices with cents.</li><li>Choose the country from the list to use its standard VAT rate. Twenty countries are listed, from Germany at 19% to Hungary at 27%, with France at 20% selected by default.</li><li>Or type your own rate into the “Or custom rate (%)” box — for a reduced rate, a rate from a country not listed, or any rate you need to test. A custom rate always overrides the country choice.</li><li>Leave the custom rate box empty if you want the country’s standard rate. Even a custom rate of 0 counts as a rate you chose, so clear the box completely to return to the country rate.</li><li>Click “Add VAT” to go from net to gross. The result shows the net amount, the VAT amount at your rate, and the gross total including VAT.</li><li>Or click “Remove VAT” to go from gross to net. The result shows the gross amount, the VAT contained in it, and the net amount without VAT.</li><li>Read all three lines together, not just the total. On an invoice you usually need the net, the VAT amount and the gross shown separately, and this result gives you exactly those three figures.</li><li>Before using the figures on an official invoice, confirm that the standard rate really applies to your goods or services, because reduced rates and rule changes can make the correct rate different.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. You can add or remove VAT as many times as you like, for any country or custom rate, without creating an account.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your numbers are never uploaded to any server, nothing is stored by this site, and closing the tab removes the amounts from the page completely.</p></details><details><summary>Are these rates official?</summary><p>These are standard VAT rates for the listed countries. Reduced rates may apply to some goods such as food, books and medicine, and rates can change over time — always verify the rate that applies to your case before issuing official invoices.</p></details><details><summary>What is the difference between net and gross?</summary><p>The net amount excludes VAT; it is the price before tax and the figure businesses record as revenue. The gross amount includes VAT; it is what the customer actually pays. Adding VAT turns net into gross, removing VAT turns gross back into net.</p></details><details><summary>How do I add VAT to an amount?</summary><p>Enter the net amount, pick the country or type a custom rate, and click “Add VAT”. The tool multiplies the amount by the rate to get the VAT, then adds it. At 20%, a net 100 gives VAT of 20 and a gross of 120.</p></details><details><summary>How do I remove VAT from an amount?</summary><p>Enter the gross amount, pick the country or type a custom rate, and click “Remove VAT”. The tool divides by one plus the rate, so at 20% a gross 120 gives a net of 100 and contained VAT of 20.</p></details><details><summary>Why is removing VAT not just subtracting the percentage?</summary><p>Because the percentage was added to the smaller net amount, not to the gross. Subtracting 20% from 120 gives 96, which is wrong. Dividing 120 by 1.20 gives the correct net of 100. This is the most common VAT mistake.</p></details><details><summary>Which countries are included?</summary><p>Twenty: Germany, France, Italy, Spain, Netherlands, Belgium, Poland, Ireland, Austria, Sweden, Denmark, Finland, Portugal, Greece, Czechia, Hungary, Croatia, Romania, Bulgaria and the United Kingdom, each with its standard rate shown beside the name.</p></details><details><summary>What if my country or rate is not listed?</summary><p>Type the rate yourself into the custom rate box. It accepts decimals, so a reduced rate such as 5.5 or 9 can be entered exactly. While the box has any value, it overrides the country list; clear it to use the country rate again.</p></details><details><summary>Why does the result always show euros?</summary><p>The calculator formats every result with the euro sign and two decimal places, whichever country you pick — including the United Kingdom. Treat the figures as amounts in your own currency; only the symbol is fixed, the arithmetic is the same.</p></details><details><summary>Does the United States have VAT?</summary><p>No. The United States has no VAT; instead, sales tax varies by state and often by city and county. This calculator covers EU countries and the UK. For a US rate, you could still type that sales tax percentage as a custom rate.</p></details><details><summary>How are the results rounded?</summary><p>Each figure is shown rounded to two decimal places, the way money is written on invoices. The VAT amount and the total are each rounded for display, so on very small amounts the shown lines may differ by a cent from adding the rounded figures by hand.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>VAT Calculator — Complete Guide</h2>
+<h3>What VAT is, in plain words</h3>
+<p>VAT — Value Added Tax — is a consumption tax charged on most goods and services in the European Union and the United Kingdom. The customer pays it as part of the price, the seller collects it, and the seller passes it to the tax authority after subtracting the VAT they themselves paid on business purchases. That chain of collecting and subtracting is why it is called value added tax.</p>
+<p>For everyday price work you only need two ideas. A price excluding VAT is called net, and a price including VAT is called gross. Shops usually display gross prices because that is what you pay; businesses quote net prices to each other because VAT is not their revenue. This calculator converts between the two in both directions.</p>
+<h3>Adding VAT: from net to gross</h3>
+<p>Adding VAT is a multiplication and an addition. Multiply the net amount by the rate to find the tax, then add the tax to the net to get the gross. With a net price of 100 and France’s standard rate of 20%, the VAT is 20 and the customer pays 120. The tool shows all three lines — net, VAT and gross — because invoices need them separately.</p>
+<p>Try the default page values to see it: the amount starts at 100, France at 20% is selected, and the result is already calculated when the page loads. Change the amount to 250 and click “Add VAT” and you get VAT of 50 and a gross of 300. Every figure is shown with two decimal places, ready to copy onto a quote or invoice.</p>
+<h3>Removing VAT: from gross back to net</h3>
+<p>Removing VAT is where most mistakes happen, because it is not the mirror image people expect. If a gross price of 120 includes 20% VAT, the VAT inside it is not 20% of 120. The 20% was calculated on the net 100, so the tax portion is 20 out of 120 — one sixth of the gross, not one fifth.</p>
+<p>The correct method is division: divide the gross by one plus the rate. At 20% that means dividing by 1.20, which turns 120 back into exactly 100 net, with 20 of VAT contained in the price. The “Remove VAT” button does this division for any amount and rate, and shows the gross, the contained VAT and the net.</p>
+<h3>The standard rates in the country list</h3>
+<p>The list holds twenty countries with their standard rates. At the lower end are Germany and Romania at 19%. France, Austria, Bulgaria and the United Kingdom sit at 20%. Spain, the Netherlands, Belgium and Czechia charge 21%, Italy 22%, and Poland, Ireland and Portugal 23%. Greece is 24%, Sweden, Denmark and Croatia 25%, Finland 25.5%, and Hungary has the highest standard rate in the list at 27%.</p>
+<p>Those differences are not trivia. The same net price of 100 becomes 119 in Germany, 120 in France and 127 in Hungary. If you sell across borders, choosing the right country before clicking is the whole calculation — the arithmetic is identical, only the rate changes. The rate is printed beside each country name so you can sanity-check your choice.</p>
+<h3>When to use a custom rate</h3>
+<p>The custom rate box exists for every case the standard list does not cover: a reduced rate for food, books or medicine, a country that is not among the twenty, a temporary rate, or a what-if calculation for a price you are planning. Type the percentage — decimals such as 5.5 or 9 are accepted — and it overrides the country selection completely.</p>
+<p>Two details matter. First, the override lasts as long as the box contains anything, even 0, which is a legitimate rate for zero-rated goods. Second, to return to the country’s standard rate you must clear the box entirely; an empty box is the signal to use the list. Forgetting a leftover custom rate is a classic source of wrong totals, so glance at that box before trusting a result.</p>
+<h3>Reduced rates and why “standard” is a warning</h3>
+<p>Most VAT countries do not charge the standard rate on everything. Food, books, medicine, public transport, hotel stays and children’s items often carry reduced rates, and some supplies are zero-rated or exempt. The standard rate in this calculator is therefore a starting point, not a promise that it is the rate for your product.</p>
+<p>That is why the page itself carries the reminder to verify before official invoices, and why the custom rate box is there: once you know the reduced rate that applies, type it in and the same add and remove calculations work exactly. For a quick estimate the standard rate is fine; for a tax document, the correct rate is the one your tax authority specifies for that supply.</p>
+<h3>A worked example in both directions</h3>
+<p>Suppose you are a freelancer in Spain quoting 800 net for a design job. Spain’s standard rate is 21%, so the VAT is 168 and the client pays a gross of 968. Enter 800, choose Spain, click “Add VAT”, and the three lines are ready for your invoice: net 800, VAT 168, gross 968.</p>
+<p>Now reverse it. A client hands you a receipt for 968 including VAT and you need the net for your accounts. Enter 968, keep Spain selected, click “Remove VAT”, and the tool divides by 1.21 to give net 800 with 168 of VAT contained. Notice that subtracting 21% of 968 would have given a wrong, smaller net — division is the only correct way back.</p>
+<h3>VAT on invoices: the three figures</h3>
+<p>A proper VAT invoice separates the money into the same three figures this calculator shows: the net amount, the VAT rate and amount, and the gross total. Your customer needs that separation to reclaim the VAT they paid, and your tax authority needs it to check what you collected. A single total with no breakdown is not enough for either of them.</p>
+<p>Use the calculator as the arithmetic check behind the invoice, not as the invoice itself. It does not add your business details, invoice number, date or the customer’s VAT number, all of which official documents require. What it guarantees is that the three money figures agree with each other at the rate you selected.</p>
+<h3>Cross-border sales inside and outside the EU</h3>
+<p>Where VAT is charged depends on who buys and where they are. Sales to consumers in another EU country generally carry the VAT rate of the consumer’s country, which is why the country list matters for online shops. Sales between VAT-registered businesses in different EU countries often use the reverse charge, where the buyer accounts for the VAT instead of the seller charging it.</p>
+<p>Exports outside the EU and the UK are usually zero-rated, and imports attract VAT at the border. The rules have many exceptions, so treat this calculator as the arithmetic tool it is: once you know which country’s rate — or zero — applies to your sale, it converts the amounts correctly. Deciding which rate applies is a tax question, not a calculation.</p>
+<h3>Rounding, cents and small amounts</h3>
+<p>Money is written to two decimal places, so every result here is rounded to cents. On a net of 9.99 at 20%, the exact VAT is 1.998, shown as 2.00, and the gross 11.988 is shown as 11.99. The displayed lines are each rounded from the exact values, which is the normal invoice convention.</p>
+<p>On very small amounts this can make the shown VAT plus the shown net differ from the shown gross by one cent. That is not an error in the calculation; it is rounding doing its job. If your accounting system rounds differently — for example per line item rather than per invoice — expect occasional one-cent differences and follow your system’s rule for official documents.</p>
+<h3>Common VAT mistakes to avoid</h3>
+<p>The first mistake is subtracting the percentage to remove VAT, which always understates the net. The second is applying the seller’s country rate to a consumer sale that should carry the buyer’s country rate. The third is using the standard rate for goods that qualify for a reduced rate, overcharging the customer and complicating the tax return.</p>
+<p>The fourth is forgetting what is in the custom rate box from a previous calculation. The fifth is treating the euro symbol in the result as a currency conversion — it is not; the tool formats amounts in euros but converts nothing, so a UK calculation still needs you to read the figures as pounds. A ten-second check of amount, country and custom box prevents nearly all of these.</p>
+<h3>Privacy, limits and honest expectations</h3>
+<p>Everything happens in your browser. The amounts and rates you type are never uploaded or stored, there is no account, and the calculation runs the moment you click. When the page first loads it even runs an example — 100 with France’s 20% added — so you can see the result format before typing anything.</p>
+<p>Its limits are plain. It knows standard rates for twenty countries, not every reduced rate, exemption or rule change, and it cannot decide which rate your sale legally needs. Used with the correct rate — from the list or typed by you — its arithmetic is exact in both directions, which is the part people most often get wrong by hand.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./invoice-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-invoice-generator"/></svg></div><h3>Invoice Generator</h3><p>Create professional invoices in seconds.</p></a><a class="tool-card" href="./percentage-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Percentage Calculator</h3><p>Solve any percentage problem instantly.</p></a><a class="tool-card" href="./currency-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-currency-converter"/></svg></div><h3>Currency Converter</h3><p>Convert between world currencies.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>

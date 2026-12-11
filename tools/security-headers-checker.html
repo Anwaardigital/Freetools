@@ -57,26 +57,50 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this security headers checker really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no limits and no signup. Check your own site as often as you like, for example after every deployment or configuration change."
           }
         },
         {
           "@type": "Question",
-          "name": "Why are some sites not checkable?",
+          "name": "Which headers does the tool check?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A few sites block cross-origin header checks. For a deeper scan, try securityheaders.com as well."
+            "text": "Exactly six: Strict-Transport-Security (HSTS), Content-Security-Policy (CSP), X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy. These are the widely recommended baseline headers for ordinary websites."
           }
         },
         {
           "@type": "Question",
-          "name": "Why are some sites not checkable?",
+          "name": "Does a Pass mean the header is configured well?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Some sites block cross-origin header reads, require JavaScript rendering, or sit behind aggressive bot protection. Very large corporate sites and those with strict CORS policies may refuse the check \u2014 try again later or test a staging copy."
+            "text": "No. The tool checks presence: a header that exists is marked Pass and its value is shown so you can judge its quality yourself. A weak value, such as a very short HSTS max-age or an overly permissive CSP, still passes, so always read the displayed value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the score out of six mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is simply how many of the six checked headers were present in the response. It is a useful checklist, not a security grade: a site can score six out of six and still have other problems, and a low score means missing browser protections rather than a proven vulnerability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the check work, and is it private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your browser sends the host name you entered to the free hackertarget.com header-lookup API, which fetches the site's response headers and returns them for display. Only the domain is sent — no page content or personal data — but the checked domain itself is visible to that service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the check fail for some sites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lookup service may be unable to reach the site, the domain may be misspelled, or the site may block automated requests or sit behind aggressive bot protection. Very large sites with strict protections sometimes refuse. Try again later, or test a staging copy of the site."
           }
         },
         {
@@ -84,23 +108,47 @@
           "name": "What is the single most important header?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Strict-Transport-Security (HSTS). It forces browsers to use HTTPS always, killing SSL-stripping attacks. One line, enormous protection \u2014 but test carefully, because misconfigured HSTS can lock visitors out."
+            "text": "Strict-Transport-Security (HSTS). It tells browsers to use HTTPS for every future visit, which defeats protocol-downgrade and SSL-stripping attacks. It is one line of configuration with enormous benefit — but test carefully, because a wrong HSTS setup with a long duration can lock visitors out of a broken HTTPS setup."
           }
         },
         {
           "@type": "Question",
-          "name": "Will adding headers break my site?",
+          "name": "Will adding these headers break my site?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Rarely, but Content-Security-Policy is the exception \u2014 an overly strict CSP blocks your own scripts, fonts, or embeds. Deploy new headers in report-only mode first, watch the console, then enforce."
+            "text": "Most are safe one-liners: X-Content-Type-Options, Referrer-Policy and X-Frame-Options rarely break anything. Content-Security-Policy is the exception, since an overly strict policy blocks your own scripts, fonts or embeds. Deploy CSP in report-only mode first, watch for violations, then enforce it."
           }
         },
         {
           "@type": "Question",
-          "name": "Do these headers replace a WAF or updates?",
+          "name": "Where do I add security headers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Headers are one layer of defense-in-depth. They don't patch vulnerable software, stop DDoS, or replace a web application firewall \u2014 they harden the browser's behavior when visiting your already-secured site."
+            "text": "In your server or CDN configuration — Nginx, Apache, Cloudflare or your hosting panel — so they are sent with every response site-wide. That is cleaner and more reliable than adding meta tags page by page, and one change then covers the whole site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do security headers replace updates, a WAF or backups?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Headers are one layer of defence in depth: they harden how browsers behave when visiting your site. They do not patch vulnerable software, stop denial-of-service attacks or replace a web application firewall, strong passwords and regular backups."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My site scored low — am I hacked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A low score does not mean you are hacked. It means some browser-level protections are missing, which raises risk — for example clickjacking or MIME-sniffing attacks become easier. Add the missing headers, starting with HSTS and X-Content-Type-Options, and re-check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I re-check my headers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After every major deployment, migration or CDN change, and otherwise every few months as routine hygiene. Headers can silently vanish during framework upgrades or hosting moves, and a two-minute check catches that regression before an attacker benefits from it."
           }
         }
       ]
@@ -120,32 +168,34 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-security-headers-checker"/></svg> Security Headers Checker</h1><p>Check a website's HTTP security headers — HSTS, Content-Security-Policy, X-Frame-Options and more — with plain-language explanations. Useful for webmasters hardening their sites. Free, unlimited.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="security-headers-checker"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Enter a website URL (e.g. example.com) — http:// or https:// both work.</li><li>Click <strong>Check Headers</strong> — we fetch the site's response headers for you.</li><li>Green means the header is present and well-configured; red means it's missing or weak.</li><li>Expand each result to read what the header does and how to add it on your server.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Why are some sites not checkable?</summary><p>A few sites block cross-origin header checks. For a deeper scan, try <a href="https://securityheaders.com" target="_blank" rel="noopener">securityheaders.com</a> as well.</p></details><details><summary>Why are some sites not checkable?</summary><p>Some sites block cross-origin header reads, require JavaScript rendering, or sit behind aggressive bot protection. Very large corporate sites and those with strict CORS policies may refuse the check — try again later or test a staging copy.</p></details><details><summary>What is the single most important header?</summary><p>Strict-Transport-Security (HSTS). It forces browsers to use HTTPS always, killing SSL-stripping attacks. One line, enormous protection — but test carefully, because misconfigured HSTS can lock visitors out.</p></details><details><summary>Will adding headers break my site?</summary><p>Rarely, but Content-Security-Policy is the exception — an overly strict CSP blocks your own scripts, fonts, or embeds. Deploy new headers in report-only mode first, watch the console, then enforce.</p></details><details><summary>Do these headers replace a WAF or updates?</summary><p>No. Headers are one layer of defense-in-depth. They don't patch vulnerable software, stop DDoS, or replace a web application firewall — they harden the browser's behavior when visiting your already-secured site.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>Security Headers Checker — Complete Guide</h2><p>HTTP security headers are invisible instructions your server sends with every page, telling browsers how to behave: enforce HTTPS, block clickjacking, stop MIME sniffing, and sandbox scripts. Most sites miss several. This <strong>Security Headers Checker</strong> grades any URL in seconds and explains each finding.</p>
-<h3>The essential headers</h3>
-<ul>
-<li><strong>Strict-Transport-Security (HSTS):</strong> forces HTTPS on all future visits. Include subdomains and preload for maximum effect.</li>
-<li><strong>Content-Security-Policy (CSP):</strong> whitelists where scripts, styles, and images may load from — the strongest XSS defense available.</li>
-<li><strong>X-Frame-Options / frame-ancestors:</strong> stops other sites embedding your pages in invisible iframes (clickjacking).</li>
-<li><strong>X-Content-Type-Options:</strong> <code>nosniff</code> prevents browsers from misinterpreting file types.</li>
-<li><strong>Referrer-Policy:</strong> controls how much of your URL leaks to other sites via the Referer header.</li>
-<li><strong>Permissions-Policy:</strong> disables browser features (camera, mic, geolocation) your site doesn't need.</li>
-</ul>
-<h3>How to read your grade</h3>
-<p>Green means present and correctly configured. Red means missing — each red row is a concrete hardening task, not abstract advice. Amber or warnings usually mean the header exists but with a weak value (like a short HSTS max-age). Fix reds first, then tune ambers.</p>
-<h3>Deployment tips</h3>
-<ul>
-<li><strong>Start with the easy wins:</strong> HSTS, X-Content-Type-Options, and Referrer-Policy are one-liners with near-zero breakage risk.</li>
-<li><strong>CSP needs staging:</strong> build your policy with <code>Content-Security-Policy-Report-Only</code> first, collect violation reports, then enforce.</li>
-<li><strong>Server config, not code:</strong> set headers in Nginx/Apache/Cloudflare once and they apply site-wide — cleaner than per-page meta tags.</li>
-<li><strong>Recheck after changes:</strong> run this tool again after each deployment to confirm the headers actually shipped.</li>
-</ul>
-<h3>Beyond headers</h3>
-<p>Headers complement — never replace — patching, WAFs, and secure coding. Think of them as seatbelts: essential, but you still need brakes. Pair a clean header report with HTTPS everywhere, updated software, and regular backups for a genuinely hardened site.</p><h3>Scoring context</h3>
-<p>A missing header is not a vulnerability by itself — it's a missing seatbelt. Your risk depends on what your site does: a static blog needs fewer headers than a banking app handling sessions and payments. Prioritize based on your threat model, but treat HSTS and X-Content-Type-Options as universal.</p>
-<h3>Keep improving</h3>
-<p>Re-run this check after every major deployment and quarterly as routine hygiene. Headers can silently vanish during migrations, CDN changes, or framework upgrades — a two-minute check catches regressions before attackers do.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Type the website you want to check into the <strong>Website URL</strong> field, for example <code>example.com</code>. You may include <code>https://</code> or leave it off — both work.</li><li>Only the host name is checked. Anything after the first slash, such as a page path, is ignored, so checking <code>example.com/blog</code> tests the same host as <code>example.com</code>.</li><li>Click <strong>Check Headers</strong>. The tool asks a header-lookup service for the site's response headers, which takes a moment, so wait for the "Fetching headers…" message to be replaced.</li><li>Read the six result rows. Each is marked <strong>Pass</strong> in green if that header was present in the response, or <strong>Fail</strong> in red if it was missing.</li><li>Under each passing header you can see its actual value, so you can judge for yourself whether the setting looks sensible or merely present.</li><li>Note the summary line at the bottom: your score out of six security headers present. Treat it as a checklist count, not a grade of overall safety.</li><li>For every red row, read the plain-language explanation of what the header does, then add it in your server or CDN configuration and deploy.</li><li>Run the check again after deploying to confirm the new headers actually shipped — a configuration typo means they silently never arrive.</li><li>If the lookup fails, check the spelling of the domain and your connection, then try again; some sites also block this kind of automated check.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this security headers checker really free?</summary><p>Yes. It is completely free with no limits and no signup. Check your own site as often as you like, for example after every deployment or configuration change.</p></details><details><summary>Which headers does the tool check?</summary><p>Exactly six: Strict-Transport-Security (HSTS), Content-Security-Policy (CSP), X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy. These are the widely recommended baseline headers for ordinary websites.</p></details><details><summary>Does a Pass mean the header is configured well?</summary><p>No. The tool checks presence: a header that exists is marked Pass and its value is shown so you can judge its quality yourself. A weak value, such as a very short HSTS max-age or an overly permissive CSP, still passes, so always read the displayed value.</p></details><details><summary>What does the score out of six mean?</summary><p>It is simply how many of the six checked headers were present in the response. It is a useful checklist, not a security grade: a site can score six out of six and still have other problems, and a low score means missing browser protections rather than a proven vulnerability.</p></details><details><summary>How does the check work, and is it private?</summary><p>Your browser sends the host name you entered to the free hackertarget.com header-lookup API, which fetches the site's response headers and returns them for display. Only the domain is sent — no page content or personal data — but the checked domain itself is visible to that service.</p></details><details><summary>Why does the check fail for some sites?</summary><p>The lookup service may be unable to reach the site, the domain may be misspelled, or the site may block automated requests or sit behind aggressive bot protection. Very large sites with strict protections sometimes refuse. Try again later, or test a staging copy of the site.</p></details><details><summary>What is the single most important header?</summary><p>Strict-Transport-Security (HSTS). It tells browsers to use HTTPS for every future visit, which defeats protocol-downgrade and SSL-stripping attacks. It is one line of configuration with enormous benefit — but test carefully, because a wrong HSTS setup with a long duration can lock visitors out of a broken HTTPS setup.</p></details><details><summary>Will adding these headers break my site?</summary><p>Most are safe one-liners: X-Content-Type-Options, Referrer-Policy and X-Frame-Options rarely break anything. Content-Security-Policy is the exception, since an overly strict policy blocks your own scripts, fonts or embeds. Deploy CSP in report-only mode first, watch for violations, then enforce it.</p></details><details><summary>Where do I add security headers?</summary><p>In your server or CDN configuration — Nginx, Apache, Cloudflare or your hosting panel — so they are sent with every response site-wide. That is cleaner and more reliable than adding meta tags page by page, and one change then covers the whole site.</p></details><details><summary>Do security headers replace updates, a WAF or backups?</summary><p>No. Headers are one layer of defence in depth: they harden how browsers behave when visiting your site. They do not patch vulnerable software, stop denial-of-service attacks or replace a web application firewall, strong passwords and regular backups.</p></details><details><summary>My site scored low — am I hacked?</summary><p>A low score does not mean you are hacked. It means some browser-level protections are missing, which raises risk — for example clickjacking or MIME-sniffing attacks become easier. Add the missing headers, starting with HSTS and X-Content-Type-Options, and re-check.</p></details><details><summary>How often should I re-check my headers?</summary><p>After every major deployment, migration or CDN change, and otherwise every few months as routine hygiene. Headers can silently vanish during framework upgrades or hosting moves, and a two-minute check catches that regression before an attacker benefits from it.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Security Headers Checker — Complete Guide</h2>
+<p>HTTP security headers are invisible instructions your server sends with every page, telling the visitor's browser how to behave: always use HTTPS, refuse to be framed by other sites, do not guess file types, and restrict where scripts may load from. They cost nothing, need no visitor action, and yet most websites are missing several. This checker fetches a site's response headers, tests them against the six most widely recommended baseline headers, and explains each result in plain language so you know exactly what to fix.</p>
+<h3>What the tool checks, exactly</h3>
+<p>The check covers six headers: Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy. For each one the tool reports Pass if the header was present in the response and Fail if it was absent, shows the actual value when present, and finishes with a score out of six. It is important to understand the limit of this test: it verifies presence, not quality. A Content-Security-Policy that allows everything, or an HSTS header with a five-minute duration, still counts as present. That is why the values are displayed — reading them is part of the check, and the sections below explain what good values look like.</p>
+<h3>How the lookup works</h3>
+<p>When you click <strong>Check Headers</strong>, the tool takes the host name you typed — stripping any <code>http://</code> or <code>https://</code> prefix and ignoring any page path after the first slash — and asks the free hackertarget.com API to fetch that site's response headers. The returned header lines are then matched against the six names, case-insensitively, and rendered as the green and red rows you see. Because the fetch is done by that service rather than your browser, the check works even though browsers normally forbid reading another site's headers directly. The trade-off is that the domain you check is sent to that third-party service, so do not use the tool to probe private internal host names.</p>
+<h3>Strict-Transport-Security (HSTS)</h3>
+<p>HSTS tells the browser: for the next stated period, only ever contact this site over HTTPS, even if the visitor types or clicks an <code>http://</code> link. This kills protocol-downgrade and SSL-stripping attacks, where a network attacker tries to push a victim back to unencrypted HTTP. A good value looks like <code>max-age=31536000; includeSubDomains</code> — one year, covering subdomains too. Start with a shorter max-age while you confirm HTTPS works everywhere, then raise it. Be careful: once a browser has stored a long HSTS policy it will refuse plain HTTP for that duration, so a broken certificate afterwards can lock visitors out until it is fixed.</p>
+<h3>Content-Security-Policy (CSP)</h3>
+<p>CSP is the strongest header on the list and the hardest to get right. It whitelists where the page may load scripts, styles, images, fonts and frames from, so even if an attacker injects markup into your page, the browser refuses to run scripts from unlisted sources — a powerful defence against cross-site scripting. A strict policy might read <code>default-src 'self'</code> with narrow exceptions for the services you genuinely use. Because an overly strict CSP breaks your own features, deploy it first as <code>Content-Security-Policy-Report-Only</code>, collect the violation reports, adjust, and only then enforce. Note that a present-but-permissive policy, such as one allowing <code>'unsafe-inline'</code> everywhere, gives far less protection than its Pass here suggests.</p>
+<h3>X-Frame-Options and clickjacking</h3>
+<p>X-Frame-Options controls whether other sites may embed your pages in a frame or iframe. Without it, an attacker can place your site invisibly inside a decoy page and trick visitors into clicking buttons they cannot see — clickjacking, used to hijack logged-in actions such as transfers or settings changes. The values <code>DENY</code> (never frameable) or <code>SAMEORIGIN</code> (only your own site may frame it) are the sensible choices for almost every site. Modern CSP offers the same control through <code>frame-ancestors</code>, but sending X-Frame-Options as well costs nothing and covers older browsers.</p>
+<h3>X-Content-Type-Options and MIME sniffing</h3>
+<p>This header has exactly one correct value: <code>nosniff</code>. It forbids the browser from guessing a file's type when the server has declared one. Without it, a browser might sniff an uploaded text file or image, decide it looks like HTML or script, and execute it in your site's origin — turning a harmless upload feature into a cross-site scripting hole. It is a one-line, zero-risk addition for virtually every site, which is why it belongs in the first batch of headers you add alongside HSTS. If this row shows Fail, fixing it should take minutes.</p>
+<h3>Referrer-Policy and URL leakage</h3>
+<p>When a visitor clicks a link from your site to another, the browser may send a Referer header revealing the page they came from. Full URLs can leak sensitive details — password-reset tokens, private document names, search terms — to third parties and their logs. Referrer-Policy controls how much is shared. Values such as <code>strict-origin-when-cross-origin</code> (send only the domain to other sites, the full URL within your own) or <code>no-referrer</code> (send nothing) are good defaults. Choose based on whether your analytics or partners genuinely need referrer data, and remember the leak also happens through embedded images and scripts, not only clicked links.</p>
+<h3>Permissions-Policy and browser features</h3>
+<p>Permissions-Policy lets your site switch off powerful browser features it does not use — camera, microphone, geolocation, payment APIs and more — for the page itself and for anything embedded in it. If your site never needs the camera, declaring <code>camera=()</code> means even injected or third-party code cannot ask for it. A typical starter value disables several features at once, for example <code>camera=(), microphone=(), geolocation=()</code>. Like CSP it rewards a little thought about what your pages actually do, but the risk of breakage is low when you only disable features you are sure you do not use.</p>
+<h3>Reading your score sensibly</h3>
+<p>Treat the score out of six as a checklist, not a verdict. Six out of six with weak values can be worse than four out of six with excellent ones, and a missing header is a missing seatbelt, not proof of a crash: your real risk depends on what your site does. A static brochure site mainly needs the easy wins; a site with logins, uploads or payments should treat all six as mandatory and their values as worth reviewing carefully. Fix red rows first, then read the values on the green rows and tighten anything that looks permissive, short-lived or copied blindly from a tutorial.</p>
+<h3>Adding headers on common platforms</h3>
+<p>Headers belong in server or CDN configuration so every response carries them. In Nginx they are <code>add_header</code> lines in the server block; in Apache, <code>Header set</code> directives in the configuration or <code>.htaccess</code>; on Cloudflare, a Transform Rule or Worker can add them at the edge; most hosting panels and frameworks offer an equivalent setting. One caution with Nginx: <code>add_header</code> directives are not inherited into location blocks that define their own, a classic cause of headers that exist on some pages and vanish on others. After any change, re-run this check against the live domain rather than assuming the configuration took effect.</p>
+<h3>Headers are one layer, not the whole defence</h3>
+<p>A clean report here does not make a site secure by itself. Headers harden the browser's behaviour; they do not patch an outdated CMS, choose strong passwords, stop credential stuffing, absorb a denial-of-service attack or restore a deleted database. Pair them with HTTPS everywhere, prompt software updates, unique passwords with two-factor authentication for admin accounts, and tested backups. Equally, do not let a low score panic you: it identifies concrete, usually quick improvements, and each header you add closes a specific, named attack route. Re-check after deployments and migrations, because headers have a habit of silently disappearing exactly when a site changes hands or platforms.</p>
+<h3>Other headers you may see mentioned</h3>
+<p>Beyond the six checked here, you may meet Cross-Origin-Opener-Policy and Cross-Origin-Resource-Policy, which isolate your pages from other origins and matter most for sites handling sensitive data or powerful browser features. Older advice sometimes mentions X-XSS-Protection and Expect-CT, but both are deprecated: modern browsers ignore them, and a good Content-Security-Policy does the real work instead. You may also see servers revealing software versions in a Server or X-Powered-By header; hiding those banners is tidy housekeeping rather than real protection. None of these change your score here — the six baseline headers remain the right place to start, and the cross-origin pair is the natural next step for higher-risk sites.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./ip-lookup.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-ip-lookup"/></svg></div><h3>IP Lookup</h3><p>Look up any IP address or domain — city, country, ISP.</p></a><a class="tool-card" href="./phishing-url-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-phishing-url-checker"/></svg></div><h3>Phishing URL Checker</h3><p>Analyze a URL for phishing risk with client-side heuristics.</p></a><a class="tool-card" href="./password-strength-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-password-strength-checker"/></svg></div><h3>Password Strength Checker</h3><p>Score your password live with crack-time estimates.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-security-headers-checker-online.html"><h3>How to Check Website Security Headers Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Audit any website's HTTP security headers — HSTS, CSP, X-Frame-Options and more — with a free checker. Step-by-step 2026 guide for owners and the curious.</p></a><a class="tool-card" href="../blog/how-to-ip-lookup-online.html"><h3>How to Look Up an IP Address Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Find the approximate location, ISP and timezone of any IP or domain with a free IP lookup tool. Step-by-step 2026 guide with honest accuracy notes.</p></a><a class="tool-card" href="../blog/how-to-phishing-url-checker-online.html"><h3>How to Check a URL for Phishing Risk Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Screen suspicious links with a free phishing URL checker. Step-by-step 2026 guide: heuristic checks, reading the risk score, and what to do when a link looks dangerous.</p></a></div></div>
