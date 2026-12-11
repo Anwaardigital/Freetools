@@ -57,54 +57,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
+                "@type": "Question",
+                "name": "Rastgele renk oluşturucu ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Palet oluşturmak ve HEX kodlarını kopyalamak tamamen ücretsizdir; kayıt gerekmez ve oluşturacağınız palet sayısında sınır bulunmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Her palette kaç renk bulunur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Altı. “Palet Oluştur” düğmesinin her tıklanışı tam altı örnek üretir; her biri kendi HEX koduyla örneğin üzerinde gösterilir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Rastgelelik nasıl üretilir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Renkler, tarayıcınızdaki kriptografik olarak güvenli rastgele sayı üreteciyle (crypto.getRandomValues) seçilir; bu nedenle 16,7 milyon olası renkten her biri eşit şansa sahiptir — kalıp yok ve tekrar yanlılığı yok."
-          }
+                "@type": "Question",
+                "name": "Bir renk kodunu nasıl kopyalarım?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Örneğin kendisine tıklayın. # işareti dahil HEX kodu panonuza kopyalanır ve etiket kısa süre “Kopyalandı!” okunur. Sonra gerektiği yere yapıştırın."
+                }
         },
         {
-          "@type": "Question",
-          "name": "HEX, RGB ve HSL ne anlama gelir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HEX (#FF5733), CSS için web standardıdır. RGB (255, 87, 51), kırmızı/yeşil/mavi kanal değerlerini verir. HSL (11°, %100, %60) tonu, doygunluğu ve açıklığı tanımlar — ve tasarımcılar tonları ayarlamak için genellikle HSL'yi tercih eder."
-          }
+                "@type": "Question",
+                "name": "Renkler uyumlu mu, birbirleriyle eşleşiyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır; altı rengin her biri renk kuramı kuralları uygulanmadan bağımsız ve rastgele oluşturulur. Amaç budur: beklenmedik bileşimler yaratıcı tıkanıklığı kırar ama çoğu paletten yalnızca bir ya da iki renk saklayıp çevresini kendiniz kurmayı beklemelisiniz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Yalnızca belirli türde renkler alabilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Filtreleri kullanın: yumuşak arayüz arka planları için pastel renkler, cesur vurgular için parlak renkler ve karanlık temalar için koyu renkler. Filtreleme, 16,7 milyon renk arasından seçmek yerine rastgele aralığı daraltır."
-          }
+                "@type": "Question",
+                "name": "Bir rengi kilitleyip geri kalanını yeniden oluşturabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır, kilitleme özelliği yoktur. Yeniden oluşturmak altı rengin tamamını değiştirir; bu yüzden yeniden tıklamadan önce saklamak istediğiniz kodu kopyalayın ya da yazın."
+                }
         },
         {
-          "@type": "Question",
-          "name": "İki rengin birlikte çalışıp çalışmadığını nasıl denetlerim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Birkaç aday oluşturun, ardından metin okunabilirliği için kontrast oranlarını denetleyin (WCAG'ye göre normal metin için en az 4,5:1). Tamamlayıcı renkler renk çemberinde birbirinin karşısındadır; benzer komşular daha sakindir."
-          }
+                "@type": "Question",
+                "name": "RGB ya da HSL değerleri gösterir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır, yalnızca HEX kodları gösterilir. Kırmızı-yeşil-mavi değerleri gerekirse kodu HEX-RGB dönüştürücüsüne yapıştırın ya da HEX kodunun tam desteklendiği CSS içinde doğrudan kullanın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Aynı renk iki kez görünebilir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "İlkede evet, çünkü her örnek 16 milyondan çok olasılıktan bağımsız çekilir ama altılı bir paletin içinde tam yineleme olasılığı son derece küçüktür. Yakın yinelemeler, örneğin birbirine çok benzeyen iki mavi, daha sık olur ve ton olarak gerçekten yararlı olabilir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Paletim bir yere kaydediliyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Hiçbir şey sunucuda ya da tarayıcınızda saklanmaz; palet siz başka bir palet oluşturana ya da ayrılana kadar yalnızca sayfada var olur. Beğendiğiniz kodları kendi notlarınıza ya da proje dosyalarınıza kopyalayın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Renkler gerçekte ne kadar rastgele?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tarayıcınızın olağan rastgele sayı oluşturucusundan gelirler ve #000000 ile #fffffe arasındaki tam HEX aralığına yayılırlar. Bu tasarım esini için yeterince rastgeledir; parola ya da güvenlik belirteçleri için isteyeceğiniz şifresel rastgelelik değildir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Açık bir örnekteki kodu okumak neden zor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Her örnek etiketi beyaz kalın metinle basılır. Soluk sarılarda, açık grilerde ya da beyaza yakın renklerde beyaz metnin karşıtlığı zayıftır; metin renginin arka planına karşı seçilmesi gerektiğinin düzgün canlı gösterimidir. Okuması zor olsa bile tıkladığınızda kod yine doğru kopyalanır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Bu renkleri ticari olarak kullanabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "HEX kodu yalnızca bir rengi tanımlayan sayıdır; oluşturduğunuz renkleri kendi web sitenizde, uygulamanızda, sanatınızda ya da ürünlerinizde kullanmak olağan amaçlanan kullanımdır. Her tasarımda olduğu gibi, tek tek renkler çakışsa bile başka bir markanın ayırt edici genel kimliğini kopyalamaktan kaçının."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Beğendiğim bir renk bulduktan sonra ne yapmalıyım?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kodu not edin, arka plan ve metin renklerinize karşı karşıtlığını sınayın ve çevresinde küçük bir aile kurun: vurgu için daha koyu bir ton, arka planlar için daha açık bir renk, gözü dinlendirmek için yansız bir gri ya da kırık beyaz. Aşağıdaki ilgili araçlar dönüştürmeye, geçişlere ve tam tonları seçmeye yardım eder."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -121,8 +169,56 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-color"/></svg> Rastgele Renk Paleti</h1><p>Tek tıkla güzel rastgele renk paletleri oluşturun; kopyalamak için herhangi bir renge tıklayın. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="random-color"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Oluştur</strong>  düğmesine tıklayın (veya yeni rastgele renk döndürmek için düğmeye tekrar tekrar basın).</li><li>HEX, RGB ve HSL değerleriyle renk önizlemesinin ekranı doldurduğunu görün.</li><li>CSS veya tasarım araçlarında kullanmak üzere herhangi bir değere tıklayarak doğrudan panonuza kopyalayın.</li><li>Beğendiğiniz renkleri kilitleyin ve palet oluşturmak için oluşturmaya devam edin, ardından listeyi dışa aktarın.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Rastgelelik nasıl üretilir?</summary><p>Renkler, tarayıcınızdaki kriptografik olarak güvenli rastgele sayı üreteciyle (crypto.getRandomValues) seçilir; bu nedenle 16,7 milyon olası renkten her biri eşit şansa sahiptir — kalıp yok ve tekrar yanlılığı yok.</p></details><details><summary>HEX, RGB ve HSL ne anlama gelir?</summary><p>HEX (#FF5733), CSS için web standardıdır. RGB (255, 87, 51), kırmızı/yeşil/mavi kanal değerlerini verir. HSL (11°, %100, %60) tonu, doygunluğu ve açıklığı tanımlar — ve tasarımcılar tonları ayarlamak için genellikle HSL'yi tercih eder.</p></details><details><summary>Yalnızca belirli türde renkler alabilir miyim?</summary><p>Filtreleri kullanın: yumuşak arayüz arka planları için pastel renkler, cesur vurgular için parlak renkler ve karanlık temalar için koyu renkler. Filtreleme, 16,7 milyon renk arasından seçmek yerine rastgele aralığı daraltır.</p></details><details><summary>İki rengin birlikte çalışıp çalışmadığını nasıl denetlerim?</summary><p>Birkaç aday oluşturun, ardından metin okunabilirliği için kontrast oranlarını denetleyin (WCAG'ye göre normal metin için en az 4,5:1). Tamamlayıcı renkler renk çemberinde birbirinin karşısındadır; benzer komşular daha sakindir.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Rastgele Renk Oluşturucu — Tam Kılavuz</h2><p>Boş bir palete bakıp hangi rengi seçeceğinizi bilmemek, tasarımcıların evrensel sorunudur. Ve bu  <strong>rastgele renk oluşturucu</strong>  tıkanıklığı kırar: tek tık size kopyalamaya hazır kodlarla gerçek rastgele renk verir ve “yalnızca pastel” gibi kısıtlamalar rastgeleliği yararlı tutar.</p><h3>Renk kodlarını anlamak</h3><ul><li><strong>HEX (#3A86FF):</strong> Altı onaltılık basamak — CSS'de web'in ortak dili. Stil sayfalarına ve Figma veya Canva'ya doğrudan kopyalayıp yapıştırın.</li><li><strong>RGB (58, 134, 255):</strong> Ne kadar kırmızı, yeşil ve mavi ışık karıştırılır. Her ekran renginin temeli.</li><li><strong>HSL (217°, %100, %62):</strong> Ton (çemberdeki yer), doygunluk (yoğunluk) ve açıklık. İnsanlar için ayarlaması en kolay model — daha koyu mu istiyorsunuz? Açıklığı azaltın.</li></ul><h3>Pratik kullanım durumları</h3><ul><li><strong>Web tasarımı:</strong> Düğmeler, bağlantılar ve vurgular için bilinçli olarak seçmeyeceğiniz vurgu renklerini keşfedin.</li><li><strong>Marka arayışı:</strong> Hızla düzinelerce aday oluşturun, ilginç olanları eleyin, sonra iyileştirin.</li><li><strong>Veri görselleştirme:</strong> Her serinin kendi tanınabilir rengine ihtiyaç duyduğu grafikler için öne çıkan paletler oluşturun.</li><li><strong>Yaratıcı kodlama ve oyunlar:</strong> Parçacık efektlerini, avatarları veya üretken sanatı düzenli rastgelelikle rastgeleleştirin.</li><li><strong>CSS gradyanları:</strong> İki rastgele renk alın ve anında arka planlar için doğrusal gradyana yerleştirin.</li></ul><h3>Rastgele renklerle profesyonel çalışmak</h3><ul><li><strong>Aralığı sınırlayın:</strong> Sınırsız rastgelelik genellikle çamur gibi kahverengiler üretir. Pastel, parlak veya koyu filtreler çok daha kullanılabilir sonuçlar verir.</li><li><strong>Kontrastı denetleyin:</strong> Metin okunamıyorsa güzelliğin anlamı yoktur. Normal metin için WCAG AA kontrastını (4,5:1) hedefleyin.</li><li><strong>Paletler oluşturun:</strong> Sevdiğiniz bir rengi kilitleyin, sonra eşlikçiler oluşturun. Kilitle ve döndür iş akışı tam olarak bu nedenle icat edildi.</li><li><strong>Kodları not edin:</strong> HEX değerlerini hemen tasarım sisteminize kopyalayın — yoksa “o ilk güzel mavi” sonsuza kadar kaybolur.</li></ul><h3>Renk psikolojisine hızlı başvuru</h3><p>Mavi güven ve sakinlik çağrıştırır (bankalar ve sağlık hizmetleri); kırmızı aciliyet ve iştah yaratır (satışlar ve yiyecek); yeşil büyüme ve çevre dostluğu çağrıştırır; mor yaratıcı ve lüks görünür; sarı dikkat çeker ancak büyük alanlarda gözleri yorar. Keşif için rastgele oluşturmayı kullanın, sonra son seçim için psikolojiyi uygulayın.</p><h3>Erişilebilirlik hatırlatması</h3><p>Yaklaşık her 12 erkekten 1'i bir tür renk görme eksikliği yaşar. Anlam iletmek için asla yalnızca renge güvenmeyin — etiketler, simgeler veya desenlerle birleştirin ve göndermeden önce paletleri renk körlüğü simülatöründen test edin.</p></div> <div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Adım adım kılavuz:</strong> <a href="../blog/how-to-random-color-online.html">Rastgele Renk Paletlerini Çevrimiçi Ücretsiz Nasıl Oluşturursunuz (2026 Rehberi)</a></p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./color-picker.html" data-search="Renk Seçici Herhangi bir rengi görsel olarak seçin ve kopyalamak için anında HEX ve RGB değerleri alın. Ücretsiz. color picker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Renk Seçici</h3><p>Herhangi bir rengi görsel olarak seçin ve kopyalamak için anında HEX ve RGB değerleri alın. Ücretsiz.</p></a><a class="tool-card" href="./hex-to-rgb.html" data-search="HEX&#x27;ten RGB&#x27;ye Dönüştürücü HEX renk kodlarını anında RGB değerlerine ve tersine dönüştürün. Ücretsiz. hex to rgb"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX'ten RGB'ye Dönüştürücü</h3><p>HEX renk kodlarını anında RGB değerlerine ve tersine dönüştürün. Ücretsiz.</p></a><a class="tool-card" href="./gradient-generator.html" data-search="Gradyan Oluşturucu Canlı önizleme ve kopyalamaya hazır kodla CSS gradyanları tasarlayın. Ücretsiz. gradient generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>Gradyan Oluşturucu</h3><p>Canlı önizleme ve kopyalamaya hazır kodla CSS gradyanları tasarlayın. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>“Palet Oluştur” düğmesine tıklayın. Altı renk örneği bir sırada görünür; her biri #3fa7c2 gibi kendi HEX koduyla etiketlenmiştir.</li><li>Altı renge bakın. Tamamen rastgeledirler; bu yüzden paleti bitmiş bir tasarım düzeni değil ham esin sayın.</li><li>HEX kodunu panonuza kopyalamak için herhangi bir örneğe tıklayın. Etiket kısa süre “Kopyalandı!” olur; tıklamanın işe yaradığını anlarsınız.</li><li>Yeniden oluşturmadan önce kodu güvenli bir yere yapıştırın: notlarınıza, bir tasarım dosyasına ya da stil sayfasına. Yeni bir palet eskisini tamamen değiştirir.</li><li>Altı yeni renk için “Palet Oluştur” düğmesine yeniden basın. Dilediğiniz kadar yineleyin; sınır yoktur ve kayıt gerekmez.</li><li>Sizi gerçekten heyecanlandıran bir ya da iki rengi kısa listeye alın. Kullanılabilir bir paletin altı rastgele rengin tamamına tam güçte gereksinimi pek olmaz.</li><li>Seçtiğiniz renkleri üzerinde duracakları arka plana karşı denetleyin; özellikle üstlerine metin konacaksa bir karşıtlık denetleyicisi kullanın.</li><li>Tasarım yazılımınız ya da CSS o biçimleri gerektiriyorsa HEX kodunu bir dönüştürücü araçla RGB ya da HSL değerlerine çevirin.</li><li>Renkleri projenizde uygulayın; paletin sayfalar, görseller ve baskı boyunca tutarlı kalması için tam kodların notlarını saklayın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Rastgele renk oluşturucu ücretsiz mi?</summary><p>Evet. Palet oluşturmak ve HEX kodlarını kopyalamak tamamen ücretsizdir; kayıt gerekmez ve oluşturacağınız palet sayısında sınır bulunmaz.</p></details><details><summary>Her palette kaç renk bulunur?</summary><p>Altı. “Palet Oluştur” düğmesinin her tıklanışı tam altı örnek üretir; her biri kendi HEX koduyla örneğin üzerinde gösterilir.</p></details><details><summary>Bir renk kodunu nasıl kopyalarım?</summary><p>Örneğin kendisine tıklayın. # işareti dahil HEX kodu panonuza kopyalanır ve etiket kısa süre “Kopyalandı!” okunur. Sonra gerektiği yere yapıştırın.</p></details><details><summary>Renkler uyumlu mu, birbirleriyle eşleşiyor mu?</summary><p>Hayır; altı rengin her biri renk kuramı kuralları uygulanmadan bağımsız ve rastgele oluşturulur. Amaç budur: beklenmedik bileşimler yaratıcı tıkanıklığı kırar ama çoğu paletten yalnızca bir ya da iki renk saklayıp çevresini kendiniz kurmayı beklemelisiniz.</p></details><details><summary>Bir rengi kilitleyip geri kalanını yeniden oluşturabilir miyim?</summary><p>Hayır, kilitleme özelliği yoktur. Yeniden oluşturmak altı rengin tamamını değiştirir; bu yüzden yeniden tıklamadan önce saklamak istediğiniz kodu kopyalayın ya da yazın.</p></details><details><summary>RGB ya da HSL değerleri gösterir mi?</summary><p>Hayır, yalnızca HEX kodları gösterilir. Kırmızı-yeşil-mavi değerleri gerekirse kodu HEX-RGB dönüştürücüsüne yapıştırın ya da HEX kodunun tam desteklendiği CSS içinde doğrudan kullanın.</p></details><details><summary>Aynı renk iki kez görünebilir mi?</summary><p>İlkede evet, çünkü her örnek 16 milyondan çok olasılıktan bağımsız çekilir ama altılı bir paletin içinde tam yineleme olasılığı son derece küçüktür. Yakın yinelemeler, örneğin birbirine çok benzeyen iki mavi, daha sık olur ve ton olarak gerçekten yararlı olabilir.</p></details><details><summary>Paletim bir yere kaydediliyor mu?</summary><p>Hayır. Hiçbir şey sunucuda ya da tarayıcınızda saklanmaz; palet siz başka bir palet oluşturana ya da ayrılana kadar yalnızca sayfada var olur. Beğendiğiniz kodları kendi notlarınıza ya da proje dosyalarınıza kopyalayın.</p></details><details><summary>Renkler gerçekte ne kadar rastgele?</summary><p>Tarayıcınızın olağan rastgele sayı oluşturucusundan gelirler ve #000000 ile #fffffe arasındaki tam HEX aralığına yayılırlar. Bu tasarım esini için yeterince rastgeledir; parola ya da güvenlik belirteçleri için isteyeceğiniz şifresel rastgelelik değildir.</p></details><details><summary>Açık bir örnekteki kodu okumak neden zor?</summary><p>Her örnek etiketi beyaz kalın metinle basılır. Soluk sarılarda, açık grilerde ya da beyaza yakın renklerde beyaz metnin karşıtlığı zayıftır; metin renginin arka planına karşı seçilmesi gerektiğinin düzgün canlı gösterimidir. Okuması zor olsa bile tıkladığınızda kod yine doğru kopyalanır.</p></details><details><summary>Bu renkleri ticari olarak kullanabilir miyim?</summary><p>HEX kodu yalnızca bir rengi tanımlayan sayıdır; oluşturduğunuz renkleri kendi web sitenizde, uygulamanızda, sanatınızda ya da ürünlerinizde kullanmak olağan amaçlanan kullanımdır. Her tasarımda olduğu gibi, tek tek renkler çakışsa bile başka bir markanın ayırt edici genel kimliğini kopyalamaktan kaçının.</p></details><details><summary>Beğendiğim bir renk bulduktan sonra ne yapmalıyım?</summary><p>Kodu not edin, arka plan ve metin renklerinize karşı karşıtlığını sınayın ve çevresinde küçük bir aile kurun: vurgu için daha koyu bir ton, arka planlar için daha açık bir renk, gözü dinlendirmek için yansız bir gri ya da kırık beyaz. Aşağıdaki ilgili araçlar dönüştürmeye, geçişlere ve tam tonları seçmeye yardım eder.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Rastgele Renk Oluşturucu — Tam Kılavuz</h2>
+<h3>Rastgele renk paleti oluşturucu ne yapar</h3>
+<p>Bu araç basit bir işi çok hızlı yapar: “Palet Oluştur” düğmesinin her tıklanışı altı örneği altı tamamen rastgele renkle doldurur ve her birini HEX koduyla etiketler. Ayar, tema ve hesap yoktur. Bir örneğe tıklayın, kodu kopyalanır; CSS içine, bir tasarım uygulamasına ya da notlarınıza yapıştırmaya hazırdır. Hız özelliğin kendisidir: bir dakikada bilerek hiç seçmeyeceğiniz düzinelerce bileşime göz atabilirsiniz.</p>
+<p>Rastgelelik boş sayfanın bilinen ilacıdır. Tasarımcılar alışkanlıklara düşer: aynı güvenli mavi, aynı gri, her projede aynı vurgu rengi. Rastgele bir palet yanık turuncuyu hiç eşleştirmeyeceğiniz bir deniz yeşilinin yanına koyarak o döngüyü kırar ve bazen o kaza tam projenin gereksindiği kıvılcımdır. Altı rengin tamamını, hatta herhangi birini kullanmak zorunda değilsiniz; bir başlangıç noktası alışverişi yapıyorsunuz.</p>
+<h3>Altı renk nasıl oluşturulur</h3>
+<p>Düğmenin arkasında araç tarayıcınızdan rastgele bir sayı ister, onu olası renkler aralığına ölçekler ve sonucu altı basamaklı onaltılık kod olarak biçimlendirir. Altı örneğin her biri bağımsız çekilir; bu yüzden hiçbir örnek komşularının nasıl göründüğünü bilmez ve umursamaz. 16.7 milyondan çok olası HEX rengiyle palet içindeki yinelemeler yok denecek kadar seyrektir ve her tıklama gerçekte bütün renk uzayından yeni bir çekiliştir.</p>
+<p>O yöntemden iki dürüst ayrıntı çıkar. Birincisi, rastgelelik tarayıcınızın olağan rastgele oluşturucusudur; tasarım esini için tamamen uygundur ama parolalar için kullanılan şifresel tür değildir. İkincisi, çekiliş tekdüze olduğu için donuk renkler canlı renkler kadar olasıdır: mücevherlerin yanında çamurlu kahveler, soluk griler ve garip yeşiller bekleyin. Bu olağandır. Yalnızca güzel renkler üreten bir oluşturucu size gerçek çeşitliliği değil, tasarımcısının zevkini gösteriyor olurdu.</p>
+<h3>HEX renk kodunu okumak</h3>
+<p>#3fa7c2 gibi bir HEX kodu # işaretinden sonra üç çift onaltılık basamaktır: kırmızı için 3f, yeşil için a7, mavi için c2. Her çift 00 değerinden, o renkten hiç yok, ff değerine, en çok ve onlukta 255, kadar gider. Bu yüzden #ff0000 saf kırmızı, #00ff00 saf yeşil, #0000ff saf mavi, #000000 siyah ve #ffffff beyazdır. Üç çift eşit olduğunda, #808080 örneğindeki gibi, sonuç renk eğilimi olmayan yansız bir gridir.</p>
+<p>Çiftleri okuyabildiğinizde kodlar büyü olmaktan çıkar. Kırmızının yüksek, öbürlerinin düşük olduğu #e4572e gibi bir kod sıcak ve turuncu-kırmızı olur. Üç değerin de yüksek olduğu #f2e8cf gibi bir kod soluk ve krem rengi olur. Üçünün de düşük olduğu bir kod, tonu ne olursa olsun koyu olur. O hızlı okuma rastgele bir paleti taramanıza ve her örneğin arka plan, düğme ya da metin rengi olarak nasıl davranacağını kestirmenize yardım eder.</p>
+<h3>HEX kodundan RGB ve HSL değerlerine</h3>
+<p>HEX webin yerli kısaltmasıdır ama tasarım araçları çoğu zaman başka biçimler ister. RGB aynı üç değeri onluk olarak yazar: #3fa7c2 kırmızı 63, yeşil 167, mavi 194 demektir. CSS iki biçimi de kabul eder; bu yüzden dönüştürmek çoğunlukla yazılımınızın neyi yeğlediği sorunudur. İlgili HEX-RGB dönüştürücüsü bir örnekten kod yapıştırırsanız bu çeviriyi hemen yapar.</p>
+<p>HSL rengi başka türlü tanımlar: renk çemberinde açı olarak ton, canlılık olarak doygunluk, koyuluk olarak açıklık. Beğendiğiniz bir rengi ayarlamak için en dost biçimdir. Tonu ve doygunluğu koruyup açıklığı yükseltmek arka planlar için açık bir renk verir; açıklığı düşürmek metin ya da kenarlıklar için koyu bir ton verir. Rastgele oluşturucular size tohum rengi verir; HSL düşüncesi o tohumdan karakterini yitirmeden ilişkili tonlar ailesi büyütmenin yoludur.</p>
+<h3>Rastgele paletler neden garip görünür, bu neden yardım eder</h3>
+<p>Renk uyumu kuralları bazı bileşimlerin göze gerçekten öbürlerinden çok hoş geldiği için vardır ve salt rastgele bir çekiliş hepsini yok sayar. Çarpışan tonlar, dikkat için savaşan eşit güçlü renkler ve çamurlu bir rengin yanında neon bir örnek hep yaygındır. Rastgele bir paleti bitmiş bir düzen sayarsanız genellikle düş kırıklığı yaratır. Ham madde kutusu sayılırsa çok daha cömerttir: çoğu palette çalmaya değer en az bir renk bulunur.</p>
+<p>Numara beklentinizi altı renkten bir ya da iki renge indirmektir. Her paleti yalnızca “Burada düşünmeyeceğim, projeme uyan bir renk var mı?” diye sorarak tarayın. Onu saklayın, geri kalanını pişman olmadan atın ve yeniden oluşturun. Deneyimli tasarımcılar rastgeleliği tam böyle kullanır: yanıt değil uyarıcı olarak. Atılan yığın başarısızlık değildir; tasarımı taze hissettiren ara sıra bileşimin bedelidir.</p>
+<h3>Tek rastgele rengi kullanılabilir bir palete dönüştürmek</h3>
+<p>Pratik bir paletin yalnızca renklere değil görevlere gereksinimi vardır. Yaygın bir reçete geniş alanlar için bir baskın renk, bir destek rengi, düğmeler ve vurgular için az kullanılan bir vurgu rengi, ayrıca metin ve nefes alanı için yansızlardır: kırık beyaz, orta gri, siyaha yakın. 60-30-10 kılavuzu yaklaşık yüzde altmış baskın, yüzde otuz destek ve yüzde on vurgu önerir; vurguyu gürültülü yerine özel tutar.</p>
+<p>Rastgele bir tohumdan başlayarak o görevleri bilerek kurun: tohumu vurgu olarak kullanın, bölüm arka planları için soluk bir rengini, başlıklar için derin bir tonunu türetin ve dürüst yansızlarla eşleştirin. Aynı paletten ikinci bir rastgele renk birincinin yanında iyi duruyorsa destek görevine yükseltin; durmuyorsa daha çok palet oluşturup ortakları deneyin. Son kodları görevleriyle yazmak bir siteyi ya da belgeyi oluşturma oturumundan çok sonra da tutarlı tutar.</p>
+<h3>Elle uygulayabileceğiniz renk uyumu temelleri</h3>
+<ul>
+<li>Tamamlayıcı: çemberde karşıt renkler, mavi ve turuncu gibi; yüksek enerji, biri baskın öbürü vurgu olduğunda en iyisidir.</li>
+<li>Benzer: çemberde komşular, deniz yeşili, yeşil ve limon gibi; sakin ve tutarlı ama öğeler ayrı kalsın diye açıklıkta karşıtlık ekleyin.</li>
+<li>Üçlü: eşit aralıklı üç renk, kırmızı, sarı ve mavi gibi; biri önderlik ettiğinde oyuncu ve dengelidir.</li>
+<li>Tek renkli: birkaç açıklık basamağında tek ton; en güvenli düzen ve tek rastgele tohumdan kurması kolaydır.</li>
+</ul>
+<p>Yararlanmak için açıları tam hesaplamanız gerekmez. Rastgele bir palet size sevdiğiniz bir mavi verirse tamamlayıcısı turuncuların bir yerinde olur; birkaç palet daha oluşturmak yanında denenecek bir turuncu getirme olasılığı taşır. Uyum, rastgelelik başlangıç noktanızı seçtikten sonra ortakları bilerek seçmenin yoludur.</p>
+<h3>Karşıtlık ve erişilebilirlik: pazarlıksız sınama</h3>
+<p>Kimsenin okuyamadığı güzel bir renk başarısız bir renktir. Metnin arka planına karşı yeterli karşıtlığa gereksinimi vardır: WCAG kılavuzları olağan metin için en az 4.5 bölü 1, büyük başlıklar için 3 bölü 1 karşıtlık oranı ister. Bu aracın kendisi sorunu gösterir: her örnek etiketi beyaz metindir ve soluk renklerde neredeyse yok olur. Metin, düğmeler ya da bağlantılar için rastgele bir rengi benimsemeden önce amaçlanan arka planına karşı bir karşıtlık denetleyicisinden geçirin.</p>
+<p>Erişilebilirlik karşıtlık oranlarından geniştir. Yaklaşık on iki erkekten birinde bir tür renk görme eksikliği vardır, en yaygını kırmızı ile yeşili karıştırmaktır; bu yüzden anlamı asla yalnızca renkle kodlamayın: kırmızı hata rengini bir simge ya da sözlerle, yeşil başarı rengini de aynı biçimde eşleştirin. Paleti gri tonlamada sınamak hızlı bir sağduyu denetimidir: tasarım renksiz de anlaşılıyorsa yapısı sağlamdır ve renk koltuk değneği değil süstür.</p>
+<h3>Renklerinizi CSS ve tasarım araçlarında kullanmak</h3>
+<p>CSS içinde kopyalanmış bir HEX kodu her renk özelliğine doğrudan düşer: color, background, border-color ve geri kalanı. Birkaç renkli bir projede onları bir kez özel özellikler olarak tanımlayın, örneğin --accent: #3fa7c2; yazın ve her yerde değişkene başvurun; böylece daha sonra fikir değiştirmek stil sayfasında avlanmak yerine tek satırı düzenlemek demektir. Aynı kodlar Figma, Canva, Photoshop ve ofis yazılımlarına yapışır çünkü HEX ekran renginin ortak dilidir.</p>
+<p>Her projeyle küçük bir palet kaydı tutun: kodlar, görevleri ve her birinin nerede kullanıldığı. Rastgele oluşturmak bilerek unutkandır; bu araç hiçbir şey saklamaz, bu yüzden yazdığınız not paletin tek belleğidir. Ekranlar da değişir: telefonunuzda parlayan bir renk eski bir ekranda düz görünebilir, baskı renkleri yeniden kaydırır. Önemli işi ona bağlanmadan önce ikinci bir cihazda denetleyin.</p>
+<h3>Renk psikolojisi, biraz kuşkuyla</h3>
+<p>Renkler çağrışımlar taşır: maviler güven ve sakinlik çağrıştırır, bankalar ve teknoloji şirketleri bu yüzden onlarda kalabalıklaşır; yeşiller doğa, sağlık ve “git” çağrıştırır; kırmızılar ivedilik, iştah ve uyarı işaret eder; sarılar iyimser hissettirir ama geniş alanlarda gözü yorar; morlar yaratıcı ya da gösterişli yana eğilir; turuncular dost ve enerjiktir. İletiniz için “yanlış” çağrışımla inen rastgele bir palet, çocuk partisi için cenaze grisi ya da hukuk bürosu için oyuncu pembe, size işitmeye değer bir şey söyler.</p>
+<p>Bu çağrışımları yasa değil eğilim sayın. Kültür, bağlam ve komşu renkler anlamı büker: kırmızı bazı geleneklerde kutlamacı, bazılarında kaygı vericidir; aynı mavi grinin yanında kurumsal, kumun yanında tropik okunur. Rastgele paletleri tararken psikolojiyi ilk süzgeç olarak kullanın, sonra karşıtlığın, uyumun ve kendi yargınızın son kararı vermesine izin verin.</p>
+<h3>Rastgele paletlerle sık yapılan hatalar</h3>
+<ul>
+<li>Altı rengin tamamını eşit güçte kullanmak; düzen yerine görsel bağırma üretir.</li>
+<li>Yeniden oluşturmadan önce beğenilen kodu kopyalamayı unutmak; eski palet sonsuza dek gitmiştir.</li>
+<li>Karşıtlık denetimi olmadan metin için soluk bir renk ya da soluk renk üzerinde beyaz metin seçmek.</li>
+<li>Oluşturucunun uyumlu düzenler üretmesini bekleyip dürüst rastgeleliği için onu suçlamak.</li>
+<li>Tek ekranda bir kez görülen renk üzerine bütün bir marka kurmak, başka yerde ya da baskıda denetlemeden.</li>
+<li>Anlamı yalnızca renkle kodlamak, etiketsiz kırmızıya karşı yeşil durum gibi.</li>
+</ul>
+<h3>Gizlilik, sınırlar ve sonra kullanılacak araçlar</h3>
+<p>Oluşturduğunuz hiçbir şey cihazınızı terk etmez: renkler tarayıcınızda çekilir, kopyalamak panonuzu kullanır, hiçbir palet yüklenmez, saklanmaz ve izlenmez. Sınırlar da aynı ölçüde açıktır. Sevilen bir örneği kilitlemek, geçmiş paletlerin geçmişi, RGB ya da HSL okuması ve uyum motoru yoktur; araç bir zar atışıdır, tasarım bölümü değildir ve öyle saydığınızda en yararlıdır.</p>
+<p>İyi bir iş akışı komşu araçları zincirler: bir renk bir şey tutuşturana kadar burada oluşturun, kodunu kopyalayın, gerekirse HEX-RGB aracıyla dönüştürün, eşleşmeleri karşıtlık denetleyicisinde sınayın, geçişleri geçiş oluşturucusunda keşfedin ve tam tonları renk seçiciyle inceltin. Rastgelelik önerir; o araçlar elden çıkarmanıza yardım eder. Bu iş bölümü sürpriz eğlencesini korurken savunabileceğiniz bir paletle biter.</p>
+</div> <div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Adım adım kılavuz:</strong> <a href="../blog/how-to-random-color-online.html">Rastgele Renk Paletlerini Çevrimiçi Ücretsiz Nasıl Oluşturursunuz (2026 Rehberi)</a></p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./color-picker.html" data-search="Renk Seçici Herhangi bir rengi görsel olarak seçin ve kopyalamak için anında HEX ve RGB değerleri alın. Ücretsiz. color picker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Renk Seçici</h3><p>Herhangi bir rengi görsel olarak seçin ve kopyalamak için anında HEX ve RGB değerleri alın. Ücretsiz.</p></a><a class="tool-card" href="./hex-to-rgb.html" data-search="HEX&#x27;ten RGB&#x27;ye Dönüştürücü HEX renk kodlarını anında RGB değerlerine ve tersine dönüştürün. Ücretsiz. hex to rgb"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX'ten RGB'ye Dönüştürücü</h3><p>HEX renk kodlarını anında RGB değerlerine ve tersine dönüştürün. Ücretsiz.</p></a><a class="tool-card" href="./gradient-generator.html" data-search="Gradyan Oluşturucu Canlı önizleme ve kopyalamaya hazır kodla CSS gradyanları tasarlayın. Ücretsiz. gradient generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>Gradyan Oluşturucu</h3><p>Canlı önizleme ve kopyalamaya hazır kodla CSS gradyanları tasarlayın. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili kılavuzlar</h2><div class="grid"><a class="tool-card" href="../blog/how-to-random-color-online.html" data-search="Rastgele Renk Paletlerini Çevrimiçi Ücretsiz Nasıl Oluşturursunuz (2026 Rehberi) | Ücretsiz Gizlilik Araçları Ücretsiz aracımızla tek tıkla güzel rastgele renk paletleri oluşturun. Web siteleri, markalar ve tasarım projeleri için renk paletleri kullanmayı öğrenin — kayıt yok, herhangi bir renge tıklayarak kopyalayın. ../blog/how to random color online"><h3>Rastgele Renk Paletlerini Çevrimiçi Ücretsiz Nasıl Oluşturursunuz (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz aracımızla tek tıkla güzel rastgele renk paletleri oluşturun. Web siteleri, markalar ve tasarım projeleri için renk paletleri kullanmayı öğrenin — kayıt yok, herhangi bir renge tıklayarak kopyalayın.</p></a><a class="tool-card" href="../blog/how-to-color-picker-online.html" data-search="Rengi Çevrimiçi Nasıl Seçersiniz ve HEX ile RGB Kodlarını Ücretsiz Nasıl Alırsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Herhangi bir rengi seçin ve ücretsiz renk seçici aracıyla anında HEX ve RGB değerleri alın. Tasarımcılar, geliştiriciler ve marka renkleri eşleştiren herkes için adım adım kılavuz — kayıt yok. ../blog/how to color picker online"><h3>Rengi Çevrimiçi Nasıl Seçersiniz ve HEX ile RGB Kodlarını Ücretsiz Nasıl Alırsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Herhangi bir rengi seçin ve ücretsiz renk seçici aracıyla anında HEX ve RGB değerleri alın. Tasarımcılar, geliştiriciler ve marka renkleri eşleştiren herkes için adım adım kılavuz — kayıt yok.</p></a><a class="tool-card" href="../blog/how-to-hex-to-rgb-online.html" data-search="HEX&#x27;i RGB&#x27;ye Çevrimiçi Ücretsiz Nasıl Dönüştürürsünüz (2026 Rehberi) | Ücretsiz Gizlilik Araçları Ücretsiz dönüştürücüyle HEX renk kodlarını anında RGB&#x27;ye ve tersine dönüştürün. HEX ve RGB&#x27;nin ne anlama geldiğini, her biçimin ne zaman kullanılacağını ve kısa kodlar ile saydamlıkla nasıl başa çıkılacağını öğrenin. ../blog/how to hex to rgb online"><h3>HEX'i RGB'ye Çevrimiçi Ücretsiz Nasıl Dönüştürürsünüz (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz dönüştürücüyle HEX renk kodlarını anında RGB'ye ve tersine dönüştürün. HEX ve RGB'nin ne anlama geldiğini, her biçimin ne zaman kullanılacağını ve kısa kodlar ile saydamlıkla nasıl başa çıkılacağını öğrenin.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

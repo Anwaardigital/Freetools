@@ -57,10 +57,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the IP lookup free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. Looking up your own address or any other IP address or domain is free, with no sign-up and no account. The lookup uses the free ipapi.co geolocation API, which can rate-limit very heavy use, so an occasional retry may be needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does the location data come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you press Look Up or My IP, your browser sends the address to ipapi.co, a public IP geolocation service, and displays the JSON answer it returns: city, region, country, organisation, timezone and coordinates. The data is not calculated on this page."
           }
         },
         {
@@ -68,24 +76,15 @@
           "name": "Is the location exact?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. IP geolocation shows the approximate location of your internet provider's server — usually correct to the city, sometimes only the region."
-          }
-        }
-      ,
-        {
-          "@type": "Question",
-          "name": "How accurate is the location shown?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Country-level data is very accurate (99%+). City-level accuracy varies \u2014 typically correct within 25\u201350 km in urban areas, but it shows the ISP's registered location, not your GPS position. Mobile and VPN connections are often geolocated to a distant city."
+            "text": "No. IP geolocation is approximate. Country results are usually right, city results are often close but can be off by tens of kilometres or point to a provider hub in another city. The coordinates are an approximate centre, never a GPS position."
           }
         },
         {
           "@type": "Question",
-          "name": "Why does it show a different city than where I am?",
+          "name": "Why does it show a different city from where I am?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IP geolocation reflects where your internet provider routes your traffic, not your physical location. VPNs, corporate networks, and mobile carriers commonly exit through hubs in other cities. This is normal and doesn't mean anything is wrong."
+            "text": "Because the database records where your internet provider registers and routes that address block, not where you are sitting. Mobile networks, corporate networks and VPNs commonly exit through hubs in other cities, so a different city is normal."
           }
         },
         {
@@ -93,15 +92,63 @@
           "name": "What is the difference between IPv4 and IPv6?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IPv4 addresses look like 192.0.2.1 (four number groups) \u2014 the classic format, now largely exhausted. IPv6 addresses look like 2001:db8::1 (eight hexadecimal groups) \u2014 the modern replacement with vastly more addresses. The tool handles both formats."
+            "text": "IPv4 addresses look like 192.0.2.1, four number groups, and the supply of them has largely run out. IPv6 addresses look like 2001:db8::1, hexadecimal groups separated by colons, and provide vastly more addresses. This tool accepts both formats."
           }
         },
         {
           "@type": "Question",
-          "name": "Can someone find my exact address from my IP?",
+          "name": "Can someone find my exact home address from my IP?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. IP geolocation cannot reveal a street address or precise location \u2014 only an approximate area based on ISP records. Your exact address is not encoded in your IP address, and this tool only displays what public geolocation databases contain."
+            "text": "No. An IP address does not encode a street address, and geolocation databases only hold approximate area information from provider records. At most, someone sees a rough city area and the provider name, which is what this tool shows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the tool look up my IP automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Nothing is fetched when the page loads. A lookup happens only when you press My IP, which asks the service about the address your connection comes from, or Look Up, which asks about the address you typed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the ISP / Org row tell me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It names the organisation that the address block is registered to — usually an internet provider, but sometimes a hosting company, a VPN provider, a university or a large company network. That helps judge what kind of connection an address belongs to."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do some rows show a dash?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dash means the geolocation database returned no value for that field, which happens for some address ranges, newly allocated blocks or addresses with incomplete records. The other rows are still usable, and the record may fill in over time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I look up a domain instead of an IP address?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Type a domain name, with or without https:// in front, and the tool passes it to the service. The result describes the server address the domain resolves to, which shows where the site is hosted, not where its owner lives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my lookup fail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common causes are a mistyped or private address such as 192.168.1.1, which has no public location, a temporary rate limit on the free API, or a lost internet connection. The tool shows the reason it received; wait a moment and try again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is looking up an IP address private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not completely, and this tool is honest about that: the address you look up is sent to ipapi.co, and that service also sees your own IP address, as any website does. Nothing else from your device is sent, and no account is involved."
           }
         }
       ]
@@ -121,24 +168,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-ip-lookup"/></svg> IP Lookup</h1><p>Look up any IP address or domain — city, country, ISP and timezone. Useful for network troubleshooting and understanding where a connection comes from. Free, unlimited — the lookup uses a public geolocation API.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="ip-lookup"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Your own public IP address is detected and looked up automatically when the page loads.</li><li>To check a different address, type or paste any IPv4 or IPv6 address into the input box.</li><li>Click the Lookup button to fetch geolocation and network details for that address.</li><li>Review the results: country, city, ISP, timezone and network information displayed below.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is the location exact?</summary><p>No. IP geolocation shows the approximate location of your internet provider's server — usually correct to the city, sometimes only the region.</p></details><details><summary>How accurate is the location shown?</summary><p>Country-level data is very accurate (99%+). City-level accuracy varies — typically correct within 25–50 km in urban areas, but it shows the ISP&#x27;s registered location, not your GPS position. Mobile and VPN connections are often geolocated to a distant city.</p></details><details><summary>Why does it show a different city than where I am?</summary><p>IP geolocation reflects where your internet provider routes your traffic, not your physical location. VPNs, corporate networks, and mobile carriers commonly exit through hubs in other cities. This is normal and doesn&#x27;t mean anything is wrong.</p></details><details><summary>What is the difference between IPv4 and IPv6?</summary><p>IPv4 addresses look like 192.0.2.1 (four number groups) — the classic format, now largely exhausted. IPv6 addresses look like 2001:db8::1 (eight hexadecimal groups) — the modern replacement with vastly more addresses. The tool handles both formats.</p></details><details><summary>Can someone find my exact address from my IP?</summary><p>No. IP geolocation cannot reveal a street address or precise location — only an approximate area based on ISP records. Your exact address is not encoded in your IP address, and this tool only displays what public geolocation databases contain.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Decide what you want to check: your own connection, or another IP address or domain. Nothing is looked up automatically when the page loads — the lookup only runs when you press a button.</li><li>To see your own public IP address and its location, press the <strong>My IP</strong> button. The input box is cleared and the service reports the address your connection appears from.</li><li>To check a different address, type or paste an IPv4 address such as 8.8.8.8, an IPv6 address, or a domain name into the <strong>IP or domain</strong> box.</li><li>If you paste a full web address, the tool removes the http:// or https:// part and everything after the first slash for you, leaving just the domain to look up.</li><li>Press the <strong>Look Up</strong> button. The result area shows a short 'Looking up…' message while the request is sent to the geolocation service.</li><li>Read the table that appears: IP address, city, region, country with its country code, ISP or organisation, timezone, and latitude and longitude.</li><li>Treat the city and the coordinates as approximate. They describe where the internet provider registers that address block, not the exact building or device using it.</li><li>If a row shows a dash, the database simply has no value for that field for this address. Try the lookup again later, or check a different address to compare.</li><li>If you see a failure message instead of a table, check that the address is typed correctly and that you are online, wait a moment, and press the button again.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the IP lookup free?</summary><p>Yes. Looking up your own address or any other IP address or domain is free, with no sign-up and no account. The lookup uses the free ipapi.co geolocation API, which can rate-limit very heavy use, so an occasional retry may be needed.</p></details><details><summary>Where does the location data come from?</summary><p>When you press Look Up or My IP, your browser sends the address to ipapi.co, a public IP geolocation service, and displays the JSON answer it returns: city, region, country, organisation, timezone and coordinates. The data is not calculated on this page.</p></details><details><summary>Is the location exact?</summary><p>No. IP geolocation is approximate. Country results are usually right, city results are often close but can be off by tens of kilometres or point to a provider hub in another city. The coordinates are an approximate centre, never a GPS position.</p></details><details><summary>Why does it show a different city from where I am?</summary><p>Because the database records where your internet provider registers and routes that address block, not where you are sitting. Mobile networks, corporate networks and VPNs commonly exit through hubs in other cities, so a different city is normal.</p></details><details><summary>What is the difference between IPv4 and IPv6?</summary><p>IPv4 addresses look like 192.0.2.1, four number groups, and the supply of them has largely run out. IPv6 addresses look like 2001:db8::1, hexadecimal groups separated by colons, and provide vastly more addresses. This tool accepts both formats.</p></details><details><summary>Can someone find my exact home address from my IP?</summary><p>No. An IP address does not encode a street address, and geolocation databases only hold approximate area information from provider records. At most, someone sees a rough city area and the provider name, which is what this tool shows.</p></details><details><summary>Does the tool look up my IP automatically?</summary><p>No. Nothing is fetched when the page loads. A lookup happens only when you press My IP, which asks the service about the address your connection comes from, or Look Up, which asks about the address you typed.</p></details><details><summary>What does the ISP / Org row tell me?</summary><p>It names the organisation that the address block is registered to — usually an internet provider, but sometimes a hosting company, a VPN provider, a university or a large company network. That helps judge what kind of connection an address belongs to.</p></details><details><summary>Why do some rows show a dash?</summary><p>A dash means the geolocation database returned no value for that field, which happens for some address ranges, newly allocated blocks or addresses with incomplete records. The other rows are still usable, and the record may fill in over time.</p></details><details><summary>Can I look up a domain instead of an IP address?</summary><p>Yes. Type a domain name, with or without https:// in front, and the tool passes it to the service. The result describes the server address the domain resolves to, which shows where the site is hosted, not where its owner lives.</p></details><details><summary>Why did my lookup fail?</summary><p>Common causes are a mistyped or private address such as 192.168.1.1, which has no public location, a temporary rate limit on the free API, or a lost internet connection. The tool shows the reason it received; wait a moment and try again.</p></details><details><summary>Is looking up an IP address private?</summary><p>Not completely, and this tool is honest about that: the address you look up is sent to ipapi.co, and that service also sees your own IP address, as any website does. Nothing else from your device is sent, and no account is involved.</p></details></div>
 <div class="tool-guide"><h2>IP Lookup — Complete Guide</h2>
-<p>Every device on the internet has an IP address — the return address that lets data find its way back to you. The IP Lookup tool reveals what the public internet knows about any address: its approximate location, internet provider, timezone and network details. Note that unlike most tools on this site, lookups query a public geolocation API, since this data can't be computed locally.</p>
-<h3>How it works</h3>
-<p>When you run a lookup, the tool sends the IP address to a geolocation database service, which matches it against records of how address blocks are allocated to ISPs and regions worldwide. The database returns the country, region, city, latitude/longitude, ISP name, timezone and connection type. Your own IP is detected automatically via the same kind of service every website uses to see your public address.</p>
-<h3>Understanding your results</h3>
-<ul>
-<li><strong>IP address:</strong> your public address as the internet sees it. (Your private home-network addresses like 192.168.x.x are not publicly visible.)</li>
-<li><strong>Location:</strong> the ISP's registered location for that address block — approximate, not GPS-precise.</li>
-<li><strong>ISP / Organization:</strong> the company providing the connection — useful for identifying whether an address belongs to a hosting provider, VPN service or residential ISP.</li>
-<li><strong>Timezone:</strong> derived from the location; handy for scheduling across regions.</li>
-<li><strong>ASN:</strong> the Autonomous System Number identifying the network operator — the same identifier network engineers use.</li>
-</ul>
-<h3>Common use cases</h3>
-<p><strong>Checking your VPN:</strong> confirm your VPN is working by verifying the lookup shows the VPN server's location, not yours. <strong>Debugging geo-issues:</strong> if a website shows the wrong country or currency, an IP lookup reveals what location the site thinks you're in. <strong>Email header analysis:</strong> look up sender IPs from suspicious emails to see if the claimed origin matches reality. <strong>Developers:</strong> test geolocation features by checking addresses from different regions.</p>
-<h3>Privacy notes</h3>
-<p>Websites log your IP on every visit — that's how this lookup works in reverse. If the location feels too revealing, a reputable VPN masks your real address. Also note: because this tool queries an external API, the IP you look up is sent to that geolocation service (standard for any IP lookup tool). Your other data and files never leave your browser.</p></div>
+<p>Every connection on the internet arrives from an IP address, and public databases know a surprising amount about each one: roughly where it is, which provider operates it, and which timezone it sits in. This guide explains exactly what this IP lookup tool shows, where its data really comes from, how accurate geolocation can and cannot be, and how to use the results sensibly — whether you are checking your own connection, testing a VPN, or investigating an unfamiliar address.</p>
+<h3>What this tool shows</h3>
+<p>The tool displays a simple seven-row table for any public IP address or domain: the <strong>IP address</strong> itself, <strong>city</strong>, <strong>region</strong>, <strong>country</strong> with its two-letter country code, <strong>ISP / Org</strong> (the organisation operating the address), <strong>timezone</strong>, and <strong>latitude / longitude</strong>. If the database has no value for a row, the tool shows a dash rather than guessing.</p>
+<p>Nothing happens automatically when the page loads. Pressing <strong>My IP</strong> looks up the public address your own connection appears from, while typing an address or domain and pressing <strong>Look Up</strong> checks that one instead. If you paste a full web address, the tool strips the http:// or https:// prefix and any page path before sending the lookup, so pasting a link works fine.</p>
+<h3>Where the data comes from: the ipapi.co API</h3>
+<p>Unlike most tools on this site, an IP lookup cannot be computed in your browser, because the answer lives in databases that map address blocks to providers and places. So when you press a button, this page sends the address you entered to <strong>ipapi.co</strong>, a public IP geolocation API, using a normal HTTPS request, and then formats the JSON reply into the table you see. The note under the tool says the same thing.</p>
+<p>For <strong>My IP</strong>, the request is sent with no address attached, so the service answers about the public IP address your request arrived from — the same address every website you visit can see. This also means the service sees your IP address and the address you look up, which the privacy section below discusses honestly. No other information from your device is sent.</p>
+<h3>Public and private IP addresses</h3>
+<p>Your home or office network uses private addresses such as 192.168.1.1 or 10.0.0.5, which only have meaning inside that network and are reused in millions of homes. Your router translates them into one public address for the wider internet, and that public address is what this tool, and every website, sees. That is why the result never shows your 192.168 address.</p>
+<p>Because private and reserved addresses have no public location, looking one up returns an error from the service rather than a place, and the tool shows that failure reason. The same applies to addresses reserved for documentation and testing. If you want the location of a device on your own network, the honest answer is that the internet cannot see it individually at all.</p>
+<h3>IPv4 and IPv6 addresses</h3>
+<p>IPv4, the classic format, writes an address as four numbers separated by dots, such as 192.0.2.1. It provides about 4.3 billion addresses, which the world has essentially exhausted, so providers increasingly share one public IPv4 address among many customers. IPv6 is the modern replacement, written in hexadecimal groups separated by colons, such as 2001:db8::1, with enough addresses for every device many times over.</p>
+<p>This tool accepts both formats, because it simply passes what you type to the geolocation service. Results for IPv6 can sometimes be less precise at city level, because allocation records are newer and blocks are larger. If your own connection uses IPv6, the My IP result may show an IPv6 address even if you are used to seeing an IPv4 one.</p>
+<h3>How accurate is IP geolocation?</h3>
+<p>Accuracy depends heavily on the level you ask about. Country-level results are right the great majority of the time, because address blocks are allocated country by country. Region and city results are a best estimate from provider records: often the correct city or a nearby one in well-mapped urban areas, but sometimes a provider hub tens or hundreds of kilometres away, especially for mobile connections.</p>
+<p>The latitude and longitude look precise because they carry decimal places, but they are really an approximate centre point for the area the database believes the address is in — sometimes the centre of a city, sometimes the centre of a whole region. Never treat them as the location of a person or a building, and never use them to confront anyone about where they supposedly are.</p>
+<h3>Why the city can be wrong</h3>
+<p>The database records where the provider registers and routes an address block, which is not always where the user sits. Mobile carriers often route whole regions through a few gateway cities, so a phone in one town can appear in a city far away. Corporate networks and school networks exit through a head-office connection, so every branch appears to be at headquarters.</p>
+<p>A VPN deliberately changes the answer: your traffic exits at the VPN server, so the lookup shows that server's city and country, which is exactly how you confirm a VPN is working. Shared addressing adds another twist — when a provider shares one public address among many customers, the recorded location may reflect the provider's equipment rather than any individual household.</p>
+<h3>Reading the ISP / Org row</h3>
+<p>The ISP / Org row names the organisation the address block is registered to. For a home connection that is usually the internet provider. For a website server it is typically a hosting or cloud company. For a VPN exit it is often the VPN company or its hosting partner. Universities, governments and large companies frequently appear under their own names.</p>
+<p>This row is often the most useful one for judging an unfamiliar address. An address claiming to be a local customer but registered to a foreign hosting company deserves suspicion in a login log, while an address registered to a well-known residential provider in the expected country is unremarkable. The tool shows the organisation name only; it does not show an autonomous system number or a connection type.</p>
+<h3>Latitude, longitude and timezone</h3>
+<p>The coordinates are best used as a rough map pin for the area, useful for sanity-checking that a result is in the expected part of a country, and for nothing more exact. Two different addresses in the same city often return identical coordinates, which is a clear sign they are an area centre rather than a measured position. Treat any tool that promises a street address from an IP as dishonest.</p>
+<p>The timezone row is derived from the located area and is genuinely handy: it tells you the local time zone associated with that address, which helps when scheduling calls, reading server logs recorded in another region, or checking why a website shows prices, language or content for a particular country. If the city is a provider hub, the timezone follows the hub, so allow for that.</p>
+<h3>Checking your own connection and your VPN</h3>
+<p>The My IP button is the quickest way to see what the internet sees: your current public address, the provider it belongs to, and the place databases associate with it. Run it before connecting a VPN and again afterwards; the address, organisation and usually the country should all change to the VPN server's details. If they do not change, the VPN is not carrying your traffic.</p>
+<p>It is also useful when a website insists you are in the wrong country, shows the wrong currency, or blocks content by region. The lookup shows the location that such sites are probably seeing. Remember that your public address can change when your router reconnects or your provider reassigns it, so a different result next week is normal and not a sign of a problem.</p>
+<h3>Looking up domains and server addresses</h3>
+<p>You can type a domain name instead of an address; the tool removes any https:// prefix and page path, then passes the domain to the service, which resolves it and reports on the server address behind it. The result therefore describes where the site is hosted — often a data centre in another country — and says nothing about where the site's owner lives or works.</p>
+<p>That is still useful. It can show whether a site is hosted by a large cloud provider or a small host, which country its server sits in for latency or legal questions, and whether a suspicious site's infrastructure matches its story. Large sites use content delivery networks with many addresses worldwide, so results for them can vary between lookups and countries.</p>
+<h3>Errors, rate limits and empty fields</h3>
+<p>If the service cannot answer — for a private or reserved address, a mistyped address, or a domain that does not resolve — it returns an error reason, and the tool displays 'Lookup failed' with that reason and suggests trying again in a moment. If your browser cannot reach the service at all, for example with no connection, a different message asks you to check your internet and retry.</p>
+<p>The free ipapi.co service also rate-limits heavy use from one address, so after many rapid lookups you may need to wait before more succeed. Empty fields are shown as a dash: some ranges simply lack a city or coordinates in the database. None of these outcomes means the tool is broken; they are honest reflections of what the underlying data contains.</p>
+<h3>Privacy and responsible use</h3>
+<p>Be clear-eyed about privacy here: unlike the calculators on this site, this lookup sends data out. The address you type goes to ipapi.co, and that service sees your own public IP address with the request, as every website does. Do not paste anything sensitive into the box — it is meant for IP addresses and domains only — and understand that looking up someone else's address shares that address with the service.</p>
+<p>Used responsibly, IP lookup is a legitimate troubleshooting and learning tool: verifying a VPN, understanding logs, checking hosting, and seeing what websites see about your connection. It cannot identify a person, reveal a home address, or prove where someone physically is, and it should never be used to harass or accuse. For real anonymity questions, a reputable VPN and good browser hygiene matter far more than any single lookup.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./security-headers-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-security-headers-checker"/></svg></div><h3>Security Headers Checker</h3><p>Check a website's security headers and learn what they mean.</p></a><a class="tool-card" href="./phishing-url-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-phishing-url-checker"/></svg></div><h3>Phishing URL Checker</h3><p>Analyze a URL for phishing risk with client-side heuristics.</p></a><a class="tool-card" href="./password-strength-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-password-strength-checker"/></svg></div><h3>Password Strength Checker</h3><p>Score your password live with crack-time estimates.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-ip-lookup-online.html"><h3>How to Look Up an IP Address Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Find the approximate location, ISP and timezone of any IP or domain with a free IP lookup tool. Step-by-step 2026 guide with honest accuracy notes.</p></a><a class="tool-card" href="../blog/how-to-security-headers-checker-online.html"><h3>How to Check Website Security Headers Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Audit any website's HTTP security headers — HSTS, CSP, X-Frame-Options and more — with a free checker. Step-by-step 2026 guide for owners and the curious.</p></a><a class="tool-card" href="../blog/how-to-phishing-url-checker-online.html"><h3>How to Check a URL for Phishing Risk Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Screen suspicious links with a free phishing URL checker. Step-by-step 2026 guide: heuristic checks, reading the risk score, and what to do when a link looks dangerous.</p></a></div></div>

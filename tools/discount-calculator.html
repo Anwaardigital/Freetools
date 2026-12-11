@@ -57,18 +57,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is the discount calculator really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. The calculator is completely free, with no sign-up, no account, no limit on how many calculations you run and no watermark or locked result. You can use it as many times as you like while shopping."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my data private when I use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. The calculation runs entirely in your own browser using JavaScript on this page. The prices you type are never uploaded, stored or sent to any server, so nobody can see what you are shopping for."
           }
         },
         {
@@ -76,31 +76,79 @@
           "name": "How is the final price calculated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Final price = original price × (1 − discount ÷ 100). For example, an $80 item at 25% off: $80 × 0.75 = $60. The discount amount ($20) is shown separately so you can see exactly what you save."
+            "text": "First the saving is worked out as original price multiplied by discount percentage divided by 100. Then that saving is subtracted from the original price. For example, 80 at 25% off saves 20, so you pay 60."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I calculate two stacked discounts, like 20% + 10%?",
+          "name": "How do I calculate two stacked discounts, like 20% plus 10%?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Apply them sequentially, not by adding. First apply 20% to get the intermediate price, then apply 10% to that result. Note that 20% + 10% stacked equals a 28% total discount — not 30% — because the second discount applies to the already-reduced price."
+            "text": "Apply them one after the other, never by adding them together. Run the calculator with 20% first, then run it again using that reduced price with 10%. Together they equal 28% off in total, not 30%."
           }
         },
         {
           "@type": "Question",
-          "name": "Does the calculator include sales tax or VAT?",
+          "name": "Does the calculator include sales tax, VAT or GST?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the tool shows a tax field, enter your local VAT/GST rate and it will be added to the discounted price. If not, multiply the final price by (1 + tax rate) yourself — for example, add 17% GST by multiplying by 1.17."
+            "text": "No. There is no tax field, so the result is the discounted price before tax. If tax is added at checkout, multiply the You pay figure by one plus your tax rate — for 17% GST, multiply by 1.17."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the difference between discount amount and sale price?",
+          "name": "What is the difference between You save and You pay?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The discount amount is the money you save (original − final). The sale price is what you actually pay at the register. Both numbers matter: the first tells you the deal's size, the second tells you the cost."
+            "text": "You save is the discount amount, the money removed from the original price. You pay is what is left, the amount you actually hand over. The two figures always add back up to the original price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which currency does the calculator use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any currency you like. The tool works with plain numbers and shows no currency symbol, so the same calculation works for dollars, rupees, pounds, euros or any other money. Just enter amounts in one currency consistently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I enter 0% or 100%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 0% there is no discount, so You pay equals the original price and You save is zero. At 100% the item is free and You pay becomes zero. Percentages above 100 would give a negative price, which never happens in a real shop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I work backwards to find the original price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with a little algebra. Divide the sale price by one minus the discount as a decimal. If something costs 60 after 25% off, then 60 divided by 0.75 gives the original price of 80. You can check it here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I handle buy-one-get-one-free offers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you genuinely need both items, buy-one-get-one-free is the same as 50% off each item, so enter the price of one item with 50%. If the second item would go to waste, the real saving is much smaller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my result differ slightly from the shop receipt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because of rounding to the nearest cent, or because the shop added tax, a delivery fee or a service charge after the discount. The calculator rounds both figures to two decimal places, just like most receipts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to install anything or create an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculator runs in your web browser on phone, tablet or computer, with nothing to download and no account to create. Open the page, type two numbers, press Calculate and read the result."
           }
         }
       ]
@@ -120,18 +168,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-discount-calculator"/></svg> Discount Calculator</h1><p>See the final sale price and exactly how much you save on any discount. Useful for shoppers comparing deals. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="discount-calculator"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Enter the original price of the item in the price field.</li><li>Enter the discount percentage (for example, type 25 for 25% off).</li><li>The tool instantly shows the discount amount (what you save) and the final sale price (what you pay).</li><li>If there's a tax or VAT field, enter your local rate to see the true total at checkout.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>How is the final price calculated?</summary><p>Final price = original price × (1 − discount ÷ 100). For example, an $80 item at 25% off: $80 × 0.75 = $60. The discount amount ($20) is shown separately so you can see exactly what you save.</p></details><details><summary>How do I calculate two stacked discounts, like 20% + 10%?</summary><p>Apply them sequentially, not by adding. First apply 20% to get the intermediate price, then apply 10% to that result. Note that 20% + 10% stacked equals a 28% total discount — not 30% — because the second discount applies to the already-reduced price.</p></details><details><summary>Does the calculator include sales tax or VAT?</summary><p>If the tool shows a tax field, enter your local VAT/GST rate and it will be added to the discounted price. If not, multiply the final price by (1 + tax rate) yourself — for example, add 17% GST by multiplying by 1.17.</p></details><details><summary>What is the difference between discount amount and sale price?</summary><p>The discount amount is the money you save (original − final). The sale price is what you actually pay at the register. Both numbers matter: the first tells you the deal's size, the second tells you the cost.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Look at the price tag or product page and note the original price before any discount is applied. Use the full, undiscounted price, not a price that already has part of the offer removed.</li><li>Type that original price into the <strong>Original price</strong> field. The box starts with 100 as an example, so replace it with your own amount. Decimals are fine, for example 49.99.</li><li>Type the discount percentage into the <strong>Discount %</strong> field as a plain number. For 25% off, type 25 — you do not need to type the percent sign.</li><li>Press the <strong>Calculate</strong> button. The result does not update while you type, so press the button again every time you change either number.</li><li>Read the large <strong>You pay</strong> figure first. That is the sale price after the discount, shown rounded to two decimal places, exactly as it would appear on a receipt.</li><li>Read the green <strong>You save</strong> figure underneath it. That is the discount amount itself — the money that stays in your pocket compared with the original price.</li><li>For two stacked discounts, such as 20% off plus an extra 10% off, run the calculator twice: first with the original price and 20%, then again using the first result as the new price with 10%.</li><li>Remember that tax, VAT or GST and delivery charges are not included in the result. If your shop adds them at checkout, add them to the You pay figure afterwards to get the true total.</li><li>To compare a second deal, simply change the price and percentage and press Calculate again. Compare the final You pay amounts, not just the headline percentages, before you decide.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the discount calculator really free?</summary><p>Yes. The calculator is completely free, with no sign-up, no account, no limit on how many calculations you run and no watermark or locked result. You can use it as many times as you like while shopping.</p></details><details><summary>Is my data private when I use it?</summary><p>Yes. The calculation runs entirely in your own browser using JavaScript on this page. The prices you type are never uploaded, stored or sent to any server, so nobody can see what you are shopping for.</p></details><details><summary>How is the final price calculated?</summary><p>First the saving is worked out as original price multiplied by discount percentage divided by 100. Then that saving is subtracted from the original price. For example, 80 at 25% off saves 20, so you pay 60.</p></details><details><summary>How do I calculate two stacked discounts, like 20% plus 10%?</summary><p>Apply them one after the other, never by adding them together. Run the calculator with 20% first, then run it again using that reduced price with 10%. Together they equal 28% off in total, not 30%.</p></details><details><summary>Does the calculator include sales tax, VAT or GST?</summary><p>No. There is no tax field, so the result is the discounted price before tax. If tax is added at checkout, multiply the You pay figure by one plus your tax rate — for 17% GST, multiply by 1.17.</p></details><details><summary>What is the difference between You save and You pay?</summary><p>You save is the discount amount, the money removed from the original price. You pay is what is left, the amount you actually hand over. The two figures always add back up to the original price.</p></details><details><summary>Which currency does the calculator use?</summary><p>Any currency you like. The tool works with plain numbers and shows no currency symbol, so the same calculation works for dollars, rupees, pounds, euros or any other money. Just enter amounts in one currency consistently.</p></details><details><summary>What happens if I enter 0% or 100%?</summary><p>At 0% there is no discount, so You pay equals the original price and You save is zero. At 100% the item is free and You pay becomes zero. Percentages above 100 would give a negative price, which never happens in a real shop.</p></details><details><summary>Can I work backwards to find the original price?</summary><p>Yes, with a little algebra. Divide the sale price by one minus the discount as a decimal. If something costs 60 after 25% off, then 60 divided by 0.75 gives the original price of 80. You can check it here.</p></details><details><summary>How do I handle buy-one-get-one-free offers?</summary><p>If you genuinely need both items, buy-one-get-one-free is the same as 50% off each item, so enter the price of one item with 50%. If the second item would go to waste, the real saving is much smaller.</p></details><details><summary>Why does my result differ slightly from the shop receipt?</summary><p>Usually because of rounding to the nearest cent, or because the shop added tax, a delivery fee or a service charge after the discount. The calculator rounds both figures to two decimal places, just like most receipts.</p></details><details><summary>Do I need to install anything or create an account?</summary><p>No. The calculator runs in your web browser on phone, tablet or computer, with nothing to download and no account to create. Open the page, type two numbers, press Calculate and read the result.</p></details></div>
 <div class="tool-guide"><h2>Discount Calculator — Complete Guide</h2>
-<p>Sale signs are designed to make you feel like you're winning — but is 40% off actually a good deal? This discount calculator cuts through the marketing: enter any price and discount percentage to see exactly what you save and what you pay, instantly and privately in your browser.</p>
-<h3>The math behind every sale</h3>
-<p>Discount math is simple but easy to fumble mentally. A 30% discount on a $150 jacket means you pay 70%: $150 × 0.70 = $105, saving $45. The classic mental-math trap is stacked discounts: "extra 10% off already-reduced prices" does not mean 40% total. A $200 item at 30% off becomes $140; an extra 10% off takes it to $126 — a total saving of 37%, not 40%.</p>
-<h3>Spotting fake discounts</h3>
-<p>Retailers sometimes inflate the "original" price before a sale so the discount looks bigger. Protect yourself: check the item's price history with a price-tracker, compare the same product at two or three stores, and compute the <em>unit price</em> (price per 100g, per ml) for groceries and household goods — the biggest-looking discount isn't always the cheapest option.</p>
-<h3>Common discount formats decoded</h3>
-<p><strong>Percentage off:</strong> straightforward — use this calculator. <strong>Buy-one-get-one (BOGO):</strong> effectively 50% off each if you'd buy two anyway, worthless if the second item goes to waste. <strong>Fixed-amount off ($20 off $100):</strong> equals a 20% discount at exactly $100, but a smaller percentage on larger carts. <strong>Tiered discounts</strong> (10% off $50, 20% off $100): calculate each tier to find the real sweet spot — sometimes adding a small item unlocks a tier that saves more than the item costs.</p>
-<h3>Smart shopping tips</h3>
-<p>Set a target price <em>before</em> you shop and let the calculator tell you which discount actually reaches it. Factor in shipping — "free shipping over $75" can erase a discount if it tempts you to overspend. And remember taxes: a 25% discount in a 17%-VAT region still leaves you paying more than the sticker suggests. Run the numbers here first, then buy with confidence.</p></div>
+<p>A sale sign shouting 40% off feels like a win, but the only numbers that matter are what you actually pay and what you actually save. This guide explains exactly how this discount calculator works, the simple formula behind every sale price, how stacked and buy-one-get-one offers really behave, and how to spot a discount that is not as generous as it looks — so you can check any deal in seconds before you spend.</p>
+<h3>What this calculator does</h3>
+<p>This tool answers one question precisely: given an original price and a discount percentage, how much do you pay and how much do you save? It has just two input fields — <strong>Original price</strong> and <strong>Discount %</strong> — which start filled with the example values 100 and 20 so you can see the layout straight away. Replace them with your own numbers and press the <strong>Calculate</strong> button.</p>
+<p>The result appears in two lines: a large <strong>You pay</strong> figure, which is the final sale price, and a smaller green <strong>You save</strong> figure, which is the discount amount. Both are rounded to two decimal places. There is deliberately no currency symbol, tax field or delivery charge built in, because those differ by country and shop; the guide below shows how to add them yourself when they apply.</p>
+<h3>The formula behind every discount</h3>
+<p>Every percentage discount uses the same two-step formula. First, saving = original price × discount ÷ 100. Second, sale price = original price − saving. You can also combine them into one step: sale price = original price × (1 − discount ÷ 100). The part in brackets is the share of the price you still pay — at 25% off you pay 75% of the price, so you multiply by 0.75.</p>
+<p>For example, a jacket priced at 80 with 25% off saves 80 × 25 ÷ 100 = 20, so you pay 80 − 20 = 60. A quick mental check helps too: 10% of any price is just the price divided by ten, so 30% off 150 means saving three lots of 15, which is 45, leaving 105 to pay. The calculator simply does this arithmetic instantly and without slips.</p>
+<h3>Worked examples you can check</h3>
+<p>Trying a few known examples is the fastest way to trust any calculator. Enter each pair below and press Calculate; you should see exactly these results.</p>
+<ul><li><strong>50 at 10% off:</strong> you save 5.00 and pay 45.00.</li><li><strong>199 at 40% off:</strong> you save 79.60 and pay 119.40.</li><li><strong>1,250 at 15% off:</strong> you save 187.50 and pay 1,062.50.</li><li><strong>999 at 33% off:</strong> you save 329.67 and pay 669.33.</li><li><strong>49.99 at 20% off:</strong> you save 10.00 (9.998 rounded) and pay 39.99.</li></ul>
+<p>Notice the last example: real prices rarely divide neatly, which is why the tool rounds to two decimal places, the smallest unit of most currencies. A difference of one cent against a shop receipt is normally just the shop rounding at a different step.</p>
+<h3>Percentage off versus money off</h3>
+<p>Shops present discounts in two main ways: a percentage off, such as 30% off, or a fixed amount off, such as 20 off when you spend 100. They are not directly comparable until you convert one into the other. A fixed 20 off a 100 basket is exactly 20%, but the same 20 off a 250 basket is only 8%, because the fixed amount is spread over a bigger total.</p>
+<p>To convert money off into a percentage, divide the amount saved by the original price and multiply by 100. Saving 15 on a 60 item is 15 ÷ 60 × 100 = 25%. Once everything is expressed the same way, you can feed the percentage into this calculator and compare offers from different shops on equal terms.</p>
+<h3>Stacked discounts: why 20% plus 10% is not 30%</h3>
+<p>The most common discount trap is the extra discount on already-reduced prices: 20% off, then an extra 10% off at the till. Adding them to make 30% is wrong, because the second discount applies to the smaller, already-reduced price, not the original. On a 100 item, 20% off brings it to 80, and 10% off 80 removes only 8 more, leaving 72 — a total saving of 28, which is 28%, not 30%.</p>
+<p>The order makes no difference to the final price: 10% then 20% also ends at 72. To check a stacked offer with this tool, run it twice — first with the original price and the first percentage, then with that result as the price and the second percentage. The same method works for three or more layers of discount.</p>
+<h3>Working backwards: original price and discount rate</h3>
+<p>Sometimes the sale price is known but the original is not, and you want to know whether the claimed discount is honest. Divide the sale price by the share you paid. If an item sells for 60 after a claimed 25% off, you paid 75% of the original, so the original was 60 ÷ 0.75 = 80. If the shop claims the original was 100, the real discount is only 40%, not the advertised figure.</p>
+<p>You can also find the true percentage when you know both prices: discount % = (original − sale) ÷ original × 100. An item reduced from 120 to 90 has dropped by 30, and 30 ÷ 120 × 100 = 25% off. Enter 120 and 25 into the calculator and it confirms you pay 90.00 and save 30.00.</p>
+<h3>Tax, VAT, GST and delivery charges</h3>
+<p>This calculator intentionally has no tax field, because sales tax, VAT and GST rules vary widely: some countries include tax in the shelf price, others add it at checkout, and rates differ by product. The result here is always the discounted price before any tax or delivery fee is added, so treat You pay as the starting point for your final total, not always the last word.</p>
+<p>If tax is added afterwards, multiply the discounted price by one plus the rate. A 60 sale price with 17% GST becomes 60 × 1.17 = 70.20 at the till. Add any delivery charge after that, and compare shops on that complete figure — a bigger discount with expensive delivery can easily cost more overall than a smaller discount with free shipping.</p>
+<h3>Buy-one-get-one and tiered offers</h3>
+<p>Buy-one-get-one-free sounds unbeatable, but its value depends entirely on whether you need the second item. If you would have bought two anyway, it is effectively 50% off each, and you can model it here by entering one item's price at 50%. Buy-two-get-one-free is about 33% off each. If the extra item will sit unused or expire, the honest saving is close to zero, whatever the sign says.</p>
+<p>Tiered offers — 10% off over 50, 20% off over 100 — reward bigger baskets, and occasionally adding a small item to cross a threshold saves more than the item costs. Run the calculator for each tier with your actual basket total before adding anything, and only add items you genuinely want; spending extra to unlock a discount is only smart when the maths, not the marketing, says so.</p>
+<h3>Spotting fake or inflated discounts</h3>
+<p>Not every crossed-out price is real. Some sellers raise the 'original' price shortly before a sale so that a modest reduction looks dramatic, and some advertise a huge percentage off a price nobody ever paid. The defence is comparison: check the same item at two or three other shops, look at its price history where a tracker is available, and judge the final You pay figure rather than the size of the percentage.</p>
+<p>For groceries and household goods, compare the unit price — the cost per 100 grams or per litre — because a discounted large pack is not always cheaper per unit than a regular small one. A genuine bargain survives all three checks: the final price is low, the unit price is low, and the original price was real. If only the percentage looks impressive, walk away.</p>
+<h3>Rounding, cents and small differences</h3>
+<p>Money is rounded to two decimal places, so this calculator shows both results rounded to the nearest cent, paisa or penny using standard rounding. That is why 33% off 999 shows a saving of 329.67 rather than the exact 329.67 exactly — in this case it divides cleanly — while 20% off 49.99 saves 9.998, displayed as 10.00, and you pay 39.99.</p>
+<p>Shops may round at slightly different moments: some round the discount, some round the final price, and some round each item in a basket separately before adding them up. Differences of a cent or two between this tool and a receipt are normal and are not a sign that either is wrong. For budgeting, always plan around the You pay figure, and keep a small margin for tax and fees.</p>
+<h3>Comparing two deals fairly</h3>
+<p>A bigger percentage does not always mean a cheaper purchase. Fifty percent off an inflated price of 200 leaves 100 to pay, while 30% off a fair price of 130 leaves 91 — the smaller headline discount wins. That is why this calculator shows the final amount so prominently: compare deals by what leaves your wallet, including delivery and tax, not by the excitement of the sign.</p>
+<p>Quantity matters as well. A discount on a larger pack, a bundle or a longer subscription should be compared per unit or per month against the smaller option. Run each option through the calculator, divide by the quantity, and choose the lower unit cost — provided you will actually use the extra quantity before it expires or becomes obsolete.</p>
+<h3>Privacy, limits and smart shopping habits</h3>
+<p>Everything happens locally in your browser: the two numbers you type are used by the page's JavaScript and are never sent anywhere, stored or shared. There is no account, no installation and no limit on calculations, so you can check every item in a basket, one by one, while you shop. The price field accepts decimals, and the percentage field is designed for values from 0 to 100.</p>
+<p>Use the tool as part of a simple habit: decide your target price before you shop, check the real final price here, add tax and delivery, and compare at least one other shop. A discount is only a saving if you needed the item at that final price anyway. When the numbers say yes, buy with confidence; when only the percentage says yes, keep your money.</p></div>
 <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Step-by-step tutorial</h2><p style="margin:0">New to this tool? Read our <a href="../blog/how-to-discount-calculator-online.html">step-by-step guide to calculating discounts and sale prices online</a> — with worked examples and practical tips.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate exact age in years, months, days — plus total days lived.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Calculator</h3><p>Compute Body Mass Index and see your health category.</p></a><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Loan / EMI Calculator</h3><p>Calculate monthly loan payments, total interest and total payable.</p></a></div></div>
 </div>

@@ -57,50 +57,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this JSON formatter really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no limits, no signup and no watermarks. Format, minify and validate as much JSON as you like, as often as you like, on phone or computer, without creating an account."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "Is my JSON data private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. Everything runs locally in your browser with the built-in JSON parser. Your text is never uploaded to a server, stored, or logged, so it is safe to paste API responses and configuration files containing sensitive values."
           }
         },
         {
           "@type": "Question",
-          "name": "What does the Format / Beautify button do?",
+          "name": "What indentation does the formatter use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It parses your JSON and re-prints it with clean 2-space indentation — one key-value pair per line and properly nested objects — so deep structures are easy to read and scan."
+            "text": "It uses two spaces per nesting level, the most widely used convention. Each object field and array item gets its own line, and nested structures step inward, which makes the shape of the data easy to scan without wasting horizontal space."
           }
         },
         {
           "@type": "Question",
-          "name": "What's the difference between beautify and minify?",
+          "name": "What is the difference between Format and Minify?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Beautify expands JSON into human-readable, indented text. Minify strips all unnecessary whitespace and line breaks into a single compact line, ideal when size matters — for example, embedding data in URLs or sending payloads over an API."
+            "text": "Format adds line breaks and indentation so humans can read the data. Minify removes all unnecessary whitespace so the same data takes the fewest bytes, which suits API requests and storage. Both produce valid JSON carrying identical information."
           }
         },
         {
           "@type": "Question",
-          "name": "How do the error messages help me find mistakes?",
+          "name": "Why does the tool say my JSON is invalid?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When parsing fails, the tool shows the exact reason and character position, e.g. 'Unexpected token } in JSON at position 42'. The usual culprits are trailing commas, single quotes instead of double quotes, unquoted keys, or comments — JSON allows none of those."
+            "text": "The usual causes are trailing commas, single quotes instead of double quotes, unquoted keys, comments, or values like undefined and NaN, none of which JSON allows. The error message after Invalid JSON points at the first problem; fix it and validate again."
           }
         },
         {
           "@type": "Question",
-          "name": "Does it validate my JSON against a schema?",
+          "name": "Can JSON contain comments or trailing commas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No — this tool validates JSON syntax (correct structure), not schema or meaning. It confirms your JSON is well-formed so any parser will accept it, but it doesn't check whether the fields match what your API expects."
+            "text": "No. Unlike JavaScript, strict JSON allows neither comments nor a comma after the last item in an object or array. If your source has them, remove them before validating, or the parser will reject the document."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does formatting change my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The meaning stays the same, but the round-trip through a parser can normalise details: duplicate keys collapse to the last value, numbers are reprinted in standard form, and unicode escapes may become real characters. Keep the original if you need an exact byte-for-byte copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the Validate button actually check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It checks syntax only — whether the text obeys JSON grammar. It cannot check meaning, such as whether a required field exists or a price has the right type. That kind of checking needs a JSON schema, which is a separate step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I format a single value like a number or a string?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A bare number, a double-quoted string, true, false, null, or a top-level array are all valid JSON documents, and the tool will format, minify and validate them just like a full object."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my large number change after formatting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JavaScript numbers cannot represent every integer exactly beyond about 9 quadrillion. Very large IDs can lose precision when parsed. If exact big integers matter, keep them as strings in the JSON so they pass through untouched."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I copy the formatted result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press the Copy button and the current contents of the result box are copied to your clipboard. Check the box first: if it shows an error message, that is what will be copied. The result box is read-only, so make edits in the input box above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the formatter work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Once the page has loaded, formatting, minifying and validating all happen locally with no network requests, so the tool keeps working without an internet connection and your data stays on your device."
           }
         }
       ]
@@ -120,9 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-json-formatter"/></svg> JSON Formatter</h1><p>Beautify, minify and validate JSON data with clear error messages. Useful for developers debugging APIs and config files. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="json-formatter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste your JSON into the input box above — copy it straight from an API response, a config file or your code editor.</li><li>Click <strong>Format / Beautify</strong> to expand it into readable, 2-space-indented JSON, or <strong>Minify</strong> to compress it into one compact line.</li><li>If your JSON is broken, you'll see an exact error message (like "Unexpected token } in JSON at position 42") showing where the mistake is — fix it and re-run.</li><li>Use <strong>Validate</strong> to check correctness without reformatting, then hit <strong>Copy</strong> to grab the clean result.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What does the Format / Beautify button do?</summary><p>It parses your JSON and re-prints it with clean 2-space indentation — one key-value pair per line and properly nested objects — so deep structures are easy to read and scan.</p></details><details><summary>What's the difference between beautify and minify?</summary><p>Beautify expands JSON into human-readable, indented text. Minify does the opposite: it strips all unnecessary whitespace and line breaks into a single compact line, which is ideal when size matters — for example, embedding data in URLs or sending payloads over an API.</p></details><details><summary>How do the error messages help me find mistakes?</summary><p>When parsing fails, the tool shows the exact reason and character position, e.g. "Unexpected token } in JSON at position 42". The usual culprits are trailing commas, single quotes instead of double quotes, unquoted keys, or comments — JSON allows none of those.</p></details><details><summary>Does it validate my JSON against a schema?</summary><p>No — this tool validates JSON syntax (correct structure), not schema or meaning. It confirms your JSON is well-formed so any parser will accept it, but it doesn't check whether the fields match what your API expects.</p></details></div>
-<div class="tool-guide"><h2>Understanding JSON Formatting, Minifying and Validation</h2><p>JSON (JavaScript Object Notation) is the most common way data travels between servers, APIs and apps today. Whenever you fetch data from an API, edit a config file, or work with a database export, you are probably looking at JSON. The problem is that raw JSON is rarely readable: APIs return it as one giant line, and a single misplaced character can break an entire integration. That is what a JSON formatter is for — it turns unreadable blobs into clean, structured text you can actually work with.</p><p>This tool gives you three modes. <strong>Format / Beautify</strong> takes compact or messy JSON and re-prints it with 2-space indentation, one key-value pair per line, so nested objects and arrays unfold visually and you can trace the structure at a glance. <strong>Minify</strong> does the reverse: it strips every unnecessary space and line break, producing the smallest possible string. Minified JSON is ideal when payload size matters — sending data over an API, embedding it in a URL parameter, or storing it in a size-limited field. <strong>Validate</strong> simply checks whether your JSON is structurally correct without changing anything, giving you a clear "Valid JSON" confirmation or a precise error.</p><h3>Common JSON mistakes that break parsing</h3><p>JSON is stricter than JavaScript, and most validation failures come from a small set of mistakes. Trailing commas — a comma after the last item in an object or array — are the number one cause. Single quotes instead of double quotes around strings and keys are another; JSON requires double quotes, always. Unquoted keys, comments (which JSON does not support at all), and control characters inside strings also break parsing. When the tool reports an error like "Unexpected token } in JSON at position 42", look exactly at that character: the real mistake is usually just before it — a missing comma, an extra brace, or an unterminated string.</p><h3>Pro tips for working with JSON</h3><p>Always validate an API response before writing code against it — many "bugs" are just malformed data, not broken logic. When debugging, beautify first to see the structure, fix the data, then minify before sending it back. Watch out for duplicate keys: JSON technically allows them, but most parsers keep only the last one, silently dropping data. And keep privacy in mind: unlike many online formatters, this tool runs entirely in your browser, so API keys, tokens and personal data in your JSON are never uploaded anywhere.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Copy the JSON you want to work with, for example from an API response or a config file.</li><li>Paste it into the top text box of the tool, replacing anything already there.</li><li>Press Format / Beautify to see the data laid out with two-space indentation.</li><li>Read the formatted result in the lower box, following the nesting from the top level down.</li><li>If you only need a syntax check, press Validate instead and read the verdict in the result box.</li><li>If it reports Invalid JSON, use the error message to find and fix the first problem, then retry.</li><li>To shrink the data for sending or storing, press Minify to remove all unnecessary whitespace.</li><li>Press Copy to copy the current result box contents to your clipboard.</li><li>Paste the result where you need it, remembering that edits belong in the top box, not the read-only result.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this JSON formatter really free?</summary><p>Yes. It is completely free with no limits, no signup and no watermarks. Format, minify and validate as much JSON as you like, as often as you like, on phone or computer, without creating an account.</p></details><details><summary>Is my JSON data private?</summary><p>Yes. Everything runs locally in your browser with the built-in JSON parser. Your text is never uploaded to a server, stored, or logged, so it is safe to paste API responses and configuration files containing sensitive values.</p></details><details><summary>What indentation does the formatter use?</summary><p>It uses two spaces per nesting level, the most widely used convention. Each object field and array item gets its own line, and nested structures step inward, which makes the shape of the data easy to scan without wasting horizontal space.</p></details><details><summary>What is the difference between Format and Minify?</summary><p>Format adds line breaks and indentation so humans can read the data. Minify removes all unnecessary whitespace so the same data takes the fewest bytes, which suits API requests and storage. Both produce valid JSON carrying identical information.</p></details><details><summary>Why does the tool say my JSON is invalid?</summary><p>The usual causes are trailing commas, single quotes instead of double quotes, unquoted keys, comments, or values like undefined and NaN, none of which JSON allows. The error message after Invalid JSON points at the first problem; fix it and validate again.</p></details><details><summary>Can JSON contain comments or trailing commas?</summary><p>No. Unlike JavaScript, strict JSON allows neither comments nor a comma after the last item in an object or array. If your source has them, remove them before validating, or the parser will reject the document.</p></details><details><summary>Does formatting change my data?</summary><p>The meaning stays the same, but the round-trip through a parser can normalise details: duplicate keys collapse to the last value, numbers are reprinted in standard form, and unicode escapes may become real characters. Keep the original if you need an exact byte-for-byte copy.</p></details><details><summary>What does the Validate button actually check?</summary><p>It checks syntax only — whether the text obeys JSON grammar. It cannot check meaning, such as whether a required field exists or a price has the right type. That kind of checking needs a JSON schema, which is a separate step.</p></details><details><summary>Can I format a single value like a number or a string?</summary><p>Yes. A bare number, a double-quoted string, true, false, null, or a top-level array are all valid JSON documents, and the tool will format, minify and validate them just like a full object.</p></details><details><summary>Why did my large number change after formatting?</summary><p>JavaScript numbers cannot represent every integer exactly beyond about 9 quadrillion. Very large IDs can lose precision when parsed. If exact big integers matter, keep them as strings in the JSON so they pass through untouched.</p></details><details><summary>How do I copy the formatted result?</summary><p>Press the Copy button and the current contents of the result box are copied to your clipboard. Check the box first: if it shows an error message, that is what will be copied. The result box is read-only, so make edits in the input box above.</p></details><details><summary>Does the formatter work offline?</summary><p>Yes. Once the page has loaded, formatting, minifying and validating all happen locally with no network requests, so the tool keeps working without an internet connection and your data stays on your device.</p></details></div>
+<div class="tool-guide"><h2>JSON Formatter — Complete Guide</h2>
+<p>JSON is the plain-text format that APIs, configuration files and web apps use to exchange structured data, and sooner or later everyone meets a wall of it compressed into a single unreadable line. This free JSON formatter takes that wall and makes it readable, checks whether it is valid, or squeezes it back down for sending — entirely inside your browser, so API keys and private payloads never leave your device. This guide explains what each button really does, why JSON breaks, and how to fix the errors you will actually meet.</p>
+<h3>What JSON is, in plain words</h3>
+<p>JSON, short for JavaScript Object Notation, is a text format for structured data built from just a few pieces: objects wrapped in curly braces holding name and value pairs, arrays wrapped in square brackets holding ordered lists, and values that can be strings in double quotes, numbers, the words true and false, or null. A small example is an object with a name field and an age field. Because JSON is plain text, humans can read it and almost every programming language can parse it, which is why it became the default language of web APIs, mobile apps and configuration files everywhere.</p>
+<h3>Why raw JSON is so hard to read</h3>
+<p>Servers usually send JSON minified: every unnecessary space and line break removed, so a response with fifty fields arrives as one enormous line. That is efficient for machines but miserable for people, because nested objects hide inside other objects and you cannot tell where one section ends and the next begins. Formatting, also called beautifying or pretty-printing, puts each field on its own line and indents nested levels, turning the wall into a tree you can scan. The data does not change at all; only the whitespace does, and whitespace between tokens means nothing in JSON.</p>
+<h3>What the Format / Beautify button does</h3>
+<p>Paste your JSON into the top box and press Format / Beautify. Behind the button, the tool hands your text to the browser's built-in JSON parser and, if parsing succeeds, prints the resulting data back out with two-space indentation. Two spaces per nesting level is the most common convention: deep enough to see structure, narrow enough that deeply nested data does not march off the right edge of the screen. The formatted result appears in the lower, read-only box. Because the data passes through a real parser, formatting also quietly normalises things like number spellings and string escapes, as explained below.</p>
+<h3>What Minify does, and when you want it</h3>
+<p>Minify does the opposite journey: it parses your JSON and prints it back with no indentation and no spaces, producing the smallest valid text that carries the same data. Minified JSON is what you want inside an API request body, a stored configuration value, or anywhere bytes cost money or time, because whitespace can easily make up a third of a formatted document. Minifying is also a safe way to prepare JSON for pasting into a single-line field. Never minify by deleting spaces by hand, though: spaces inside string values are real data, and only a parser knows which spaces are safe to remove.</p>
+<h3>What Validate does — and what it cannot do</h3>
+<p>The Validate button parses your text and reports either Valid JSON with a tick, or Invalid JSON followed by the browser's own error message. That message usually names the problem and roughly where it occurred, such as an unexpected token at a certain position. Validation here checks syntax only: that the text obeys JSON's grammar. It cannot tell you whether the data makes sense — a price stored as a string, a missing required field, or a date in the wrong format are all syntactically valid. Checking meaning requires a schema, which is a separate step this simple tool deliberately does not attempt.</p>
+<h3>The most common JSON errors, explained</h3>
+<p>A handful of mistakes cause nearly every invalid JSON report. Trailing commas after the last item in an object or array are allowed in JavaScript but forbidden in JSON. Single quotes around strings are invalid; JSON demands double quotes. Comments are not allowed anywhere. Keys must be double-quoted strings, so unquoted keys fail. Values like undefined and NaN do not exist in JSON; use null instead. Finally, a stray unescaped quote or newline inside a string breaks it. When validation fails, fix the first reported problem and validate again, because one early error often makes everything after it look broken too.</p>
+<h3>Reading the browser's error message</h3>
+<p>The error text after Invalid JSON comes from your browser's parser, so its exact wording differs slightly between Chrome, Firefox and Safari, but it always points at the first place the grammar broke. An unexpected token message means the parser met a character it could not accept there — often a single quote, a trailing comma's closing brace, or plain text pasted by accident. A message about unexpected end of input usually means something is unclosed: a missing closing brace, bracket or quote, common when copying only part of a response. Formatting a valid prefix is impossible, so find the missing piece rather than deleting at random.</p>
+<h3>Things formatting silently changes</h3>
+<p>Because formatting round-trips your data through a parser, a few details can change even though the meaning stays identical. Duplicate keys in one object collapse to the last value, since a parsed object can hold each name only once. Numbers are reprinted in standard form, so 1.0 may become 1 and large integers beyond JavaScript's safe range can lose precision. Unicode escape sequences may be printed as the actual characters. Key order is mostly preserved, except that integer-like keys are moved first in numeric order by JavaScript engines. None of this matters for reading data, but know it before diffing formatted output against an original file.</p>
+<h3>JSON versus JavaScript objects</h3>
+<p>JSON looks like JavaScript because it was derived from it, but JSON is the stricter of the two. A JavaScript object literal may use single quotes, unquoted keys, trailing commas, comments, functions and undefined; none of those survive in JSON, which is pure data with no behaviour. This is why pasting code from a JavaScript file into a JSON tool so often fails validation, and why the fix is to quote every key, switch to double quotes, remove functions and replace undefined with null. Treat JSON as a data document, not a program, and most surprises disappear.</p>
+<h3>A practical workflow for API debugging</h3>
+<p>When an API response looks wrong, copy the raw body, paste it here, and format it before reading anything. Scan the top level first to learn the shape: is it an object, an array, or an error envelope with a message field? Then walk down the nesting to the field you care about, checking types as you go — a number arriving as a string is a classic cause of sorting and maths bugs. If you need to send a corrected payload back, edit the formatted version, validate it, minify it, and copy the minified text into your request. This loop catches most integration problems in minutes.</p>
+<h3>Copying the result safely</h3>
+<p>The Copy button copies whatever is currently in the result box — formatted output, minified output, or even an error message if that is what is showing — so glance at the box before copying. The result box is read-only, which protects your output from accidental typing but also means edits belong in the top input box; change the input and press the button again to regenerate. For very large documents, formatting in the browser is still fast because the parser is native code, but pasting many megabytes into any web page can make the tab sluggish, so trim huge arrays to a sample when you only need the structure.</p>
+<h3>Privacy: your JSON never leaves the page</h3>
+<p>API responses often contain tokens, email addresses, order details or internal identifiers, and pasting them into a random website that uploads them for processing is a genuine risk. This formatter runs entirely in your browser using the built-in JSON parser: your text is never sent to a server, stored, or logged, and the tool keeps working offline once the page has loaded. That makes it safe for production payloads and configuration files you would not email to a stranger. As a habit, still redact live secrets before sharing screenshots of formatted JSON with colleagues or posting them in public forums.</p>
+</div>
 <div class="tut-box" style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 18px;margin:18px 0"><p style="margin:0"><strong>Step-by-step tutorial:</strong> New to this tool? Read our <a href="../blog/how-to-json-formatter-online.html">complete guide to formatting and validating JSON online</a> — with practical examples.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Live character, line and whitespace-free counts.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Text Case Converter</h3><p>Convert text to UPPERCASE, lowercase, Title Case and more.</p></a></div></div>
 </div>

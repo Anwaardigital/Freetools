@@ -60,7 +60,7 @@
           "name": "Is it really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. You can flip as many times as you like, with no signup, no account and no limit on flips or sessions."
           }
         },
         {
@@ -68,15 +68,23 @@
           "name": "Is my data private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. The flip happens entirely in your browser. Nothing about your flips, counts or choices is uploaded, stored on a server or shared with anyone."
           }
         },
         {
           "@type": "Question",
-          "name": "Is the coin flip truly random?",
+          "name": "How random is the flip?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It uses your browser's cryptographically secure random number generator (crypto.getRandomValues), the same source of randomness used for security keys — far better than a basic Math.random() and effectively unpredictable."
+            "text": "Each flip uses your browser's built-in Math.random() function and calls heads when the value falls below 0.5, giving each side an equal chance. That is plenty for decisions and games, though it is not a security-grade random source."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a cryptographically secure random generator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and it does not need to be. The tool uses ordinary Math.random(), which is designed for everyday randomness such as games and shuffling. For passwords or security keys, use a dedicated password generator instead."
           }
         },
         {
@@ -84,7 +92,7 @@
           "name": "Can I use this to make decisions fairly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely — that is what it is for. Settling debates, picking who goes first, choosing between two restaurants: a fair coin has no memory and no bias, which makes it the simplest impartial judge."
+            "text": "Yes — that is exactly what it is for. Settling who goes first, choosing between two restaurants or breaking a tie works well, provided everyone agrees beforehand to accept the result."
           }
         },
         {
@@ -92,15 +100,55 @@
           "name": "Do the odds change after several heads in a row?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No — this is the gambler's fallacy. Each flip is independent with a 50/50 chance. Five heads in a row does not make tails 'due'; the coin has no memory of past flips."
+            "text": "No. Each flip is independent, so heads stays at a 50% chance no matter what came before. Believing tails is \"due\" after a run of heads is the well-known gambler's fallacy."
           }
         },
         {
           "@type": "Question",
-          "name": "Why do the percentages drift from 50/50?",
+          "name": "Why do my counts drift away from exactly half and half?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Short runs vary a lot — 7 heads out of 10 flips is completely normal. The percentages converge toward 50/50 only over hundreds or thousands of flips (the law of large numbers). The tally panel lets you watch this happen live."
+            "text": "Short runs naturally vary: seven heads in ten flips is completely ordinary. The split only settles close to 50/50 over hundreds or thousands of flips, a pattern called the law of large numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the tool show percentages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It shows the running counts of heads and tails, not percentages. Divide a count by the total flips and multiply by 100 if you want the percentage; for example, 37 heads in 100 flips is 37%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reset the counts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Refresh the page. There is no separate reset button; reloading clears the heads and tails totals and brings back the starting question mark, ready for a fresh session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a keyboard shortcut or a history list?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The flip is made with the \"Flip Coin\" button, and the tool keeps running totals rather than a list of past results. If you need the sequence, write each result down as you flip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I run a fair best-of-three?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the format first, then flip until one side has two wins; the counts under the coin make the score obvious. Best-of-five works the same way, with the first side to three wins taking it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the result be predicted or rigged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In normal use, no: the outcome is chosen by the browser's random function at the moment you click, and the spinning animation is only decoration. Still, treat it as a casual decision tool, not something to settle gambling or anything of real value."
           }
         }
       ]
@@ -120,19 +168,33 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-coin-flip"/></svg> Coin Flip</h1><p>Flip a virtual coin — heads or tails — with live running stats. Useful for settling small decisions and games. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="coin-flip"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Click the 'Flip Coin' button — or just press the spacebar — to flip.</li><li>Watch the animated coin spin and land on heads or tails.</li><li>Check the running tally showing total flips, heads count, tails count, and percentages.</li><li>Click 'Reset' anytime to clear the history and start a fresh session.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Is the coin flip truly random?</summary><p>It uses your browser's cryptographically secure random number generator (crypto.getRandomValues), the same source of randomness used for security keys — far better than a basic Math.random() and effectively unpredictable.</p></details><details><summary>Can I use this to make decisions fairly?</summary><p>Absolutely — that is what it is for. Settling debates, picking who goes first, choosing between two restaurants: a fair coin has no memory and no bias, which makes it the simplest impartial judge.</p></details><details><summary>Do the odds change after several heads in a row?</summary><p>No — this is the gambler's fallacy. Each flip is independent with a 50/50 chance. Five heads in a row does not make tails 'due'; the coin has no memory of past flips.</p></details><details><summary>Why do the percentages drift from 50/50?</summary><p>Short runs vary a lot — 7 heads out of 10 flips is completely normal. The percentages converge toward 50/50 only over hundreds or thousands of flips (the law of large numbers). The tally panel lets you watch this happen live.</p></details></div>
-<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0"> The Humble Coin Flip: Fairness, Probability & Fun</h2><p>Few tools are simpler than a coin flip, and few are more useful for settling life's small disputes. But behind the simplicity sits genuinely interesting mathematics — and a few famous misconceptions. This guide covers fair decision-making, the probability behind streaks, and creative ways to use a virtual coin.</p>
-<h3>Why coin flips are fair</h3>
-<p>A fair coin has exactly two properties that matter: each side has equal probability (1/2), and each flip is independent of the last. That combination makes it the gold standard of impartiality — no arguments about technique, no "best of three" renegotiations. Courts have literally used coin flips to settle legal ties, from sports drafts to (in at least one documented case) a tied election. When both parties agree to the flip beforehand, the result carries a moral weight that arguing never achieves.</p>
+<div class="howto"><h2>How to use</h2><ol><li>Decide before flipping what heads and tails each mean, for example heads for the first option and tails for the second.</li><li>Agree with everyone involved that the result will stand, so nobody asks for a re-flip just because they lost.</li><li>Click or tap the "Flip Coin" button once and let the animation finish.</li><li>Read the large word in the result box: it shows "Heads" or "Tails" for that flip.</li><li>Check the line underneath, which announces the latest result and keeps the running counts of heads and tails.</li><li>For a best-of-three or best-of-five contest, keep flipping and watch the two counts until one side reaches the target.</li><li>If the exact order of results matters, note each flip down yourself, because the tool keeps totals rather than a history list.</li><li>To see percentages, divide each count by the total flips; the tool shows counts, so a quick calculation gives the share.</li><li>To start again from zero, refresh the page, which clears both counts and returns the coin to its question-mark starting state.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes. You can flip as many times as you like, with no signup, no account and no limit on flips or sessions.</p></details><details><summary>Is my data private?</summary><p>Yes. The flip happens entirely in your browser. Nothing about your flips, counts or choices is uploaded, stored on a server or shared with anyone.</p></details><details><summary>How random is the flip?</summary><p>Each flip uses your browser's built-in Math.random() function and calls heads when the value falls below 0.5, giving each side an equal chance. That is plenty for decisions and games, though it is not a security-grade random source.</p></details><details><summary>Is this a cryptographically secure random generator?</summary><p>No, and it does not need to be. The tool uses ordinary Math.random(), which is designed for everyday randomness such as games and shuffling. For passwords or security keys, use a dedicated password generator instead.</p></details><details><summary>Can I use this to make decisions fairly?</summary><p>Yes — that is exactly what it is for. Settling who goes first, choosing between two restaurants or breaking a tie works well, provided everyone agrees beforehand to accept the result.</p></details><details><summary>Do the odds change after several heads in a row?</summary><p>No. Each flip is independent, so heads stays at a 50% chance no matter what came before. Believing tails is "due" after a run of heads is the well-known gambler's fallacy.</p></details><details><summary>Why do my counts drift away from exactly half and half?</summary><p>Short runs naturally vary: seven heads in ten flips is completely ordinary. The split only settles close to 50/50 over hundreds or thousands of flips, a pattern called the law of large numbers.</p></details><details><summary>Does the tool show percentages?</summary><p>It shows the running counts of heads and tails, not percentages. Divide a count by the total flips and multiply by 100 if you want the percentage; for example, 37 heads in 100 flips is 37%.</p></details><details><summary>How do I reset the counts?</summary><p>Refresh the page. There is no separate reset button; reloading clears the heads and tails totals and brings back the starting question mark, ready for a fresh session.</p></details><details><summary>Is there a keyboard shortcut or a history list?</summary><p>The flip is made with the "Flip Coin" button, and the tool keeps running totals rather than a list of past results. If you need the sequence, write each result down as you flip.</p></details><details><summary>How do I run a fair best-of-three?</summary><p>Agree the format first, then flip until one side has two wins; the counts under the coin make the score obvious. Best-of-five works the same way, with the first side to three wins taking it.</p></details><details><summary>Can the result be predicted or rigged?</summary><p>In normal use, no: the outcome is chosen by the browser's random function at the moment you click, and the spinning animation is only decoration. Still, treat it as a casual decision tool, not something to settle gambling or anything of real value.</p></details></div><div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0">Coin Flip — Complete Guide</h2>
+<h3>What this coin flipper does</h3>
+<p>This tool replaces the physical coin in your pocket. Before the first flip it shows a question mark; click "Flip Coin" and it displays "Heads" or "Tails" in large letters while the word spins briefly for effect. Underneath, a running line announces the latest result — "HEADS!" or "TAILS!" — followed by the total counts for each side in the current session. That is the whole interface, deliberately: no settings, no accounts, no history to manage. It is built for the small, everyday moments when two options are equally good and somebody has to choose: who kicks off, who washes up, which film to watch, or which of two equally matched teams bats first.</p>
+<h3>How the randomness actually works</h3>
+<p>Each click asks your browser for a random number using Math.random(), which returns a value from 0 up to but not including 1. If the value is below 0.5 the result is heads; otherwise it is tails. Because the split point is exactly halfway, each side has a 50% chance on every flip, and the counts are updated immediately. It is worth being precise about what this is not: Math.random() is an everyday pseudo-random generator, excellent for games, shuffling and decisions, but it is not the cryptographically secure generator used for passwords and security keys. For settling a friendly argument that distinction is irrelevant; for anything involving money or security, use tools designed for that purpose.</p>
+<h3>Why a coin flip feels fair</h3>
+<p>A fair coin has two properties that make it the classic impartial judge. First, both outcomes are equally likely, so neither side starts with an advantage. Second, each flip is independent: the coin has no memory, no mood and no favourite. When both people agree to the flip in advance, the loser has nothing to argue with — not the technique, not the timing, not the referee. That is why coin tosses settle real disputes, from which team kicks off in a football final to, occasionally, tied votes and deadlocked decisions in official settings. The fairness is procedural rather than magical: the flip does not choose the better option, it chooses in a way nobody can call biased.</p>
 <h3>The gambler's fallacy</h3>
-<p>The most famous coin-flip trap: after four heads, most people feel tails is "due." It is not. The coin does not remember. The probability of heads on the next flip is still exactly 50% — always. Casinos profit enormously from this intuition failure (watch a roulette board's history display sometime). What <em>is</em> true: the probability of five heads <em>in a row from the start</em> is 1 in 32 — but once four heads have already happened, that history is sunk and the next flip stands alone.</p>
-<h3>Streaks are normal</h3>
-<p>In 100 flips, a run of 6+ heads or tails in a row is not just possible but <em>expected</em> — it would be suspicious if it never happened. Humans are terrible at intuiting randomness: when asked to invent a "random" sequence, people alternate too neatly (HTHTHT), while real randomness clumps. If your results look "streaky," that is evidence the flipper is working correctly, not broken.</p>
-<h3>Creative uses</h3>
-<p>Beyond decisions: use flips to randomise turn order in board games, assign chores, break ties in voting, generate binary sequences for simple experiments, or teach kids probability — have them predict, flip 50 times, and compare the tally to their gut feeling. Teachers: the live percentage display is a perfect classroom demo of the law of large numbers.</p>
-<h3>How this flipper works</h3>
-<p>Each flip draws from <code>crypto.getRandomValues()</code>, your browser's cryptographically secure RNG — the same entropy source behind HTTPS keys and password generators. The animation is just theatre; the outcome is decided by real randomness the moment you click. No servers, no tracking, no rigging — refresh the page and the history clears completely.</p></div>
+<p>The most famous trap in coin flipping is the feeling that after four heads in a row, tails must be "due". It is not. The probability of heads on the next flip is still exactly 50%, because previous flips do not change the coin. Casinos benefit from this intuition failure at roulette tables, where boards display recent numbers as if they carried information. One related statement is true, and it causes the confusion: the chance of five heads in a row, predicted in advance, is 1 in 32. But once four heads have already landed, that history is spent. The fifth flip stands alone, a fresh 50/50, however strong the feeling that the run must break.</p>
+<h3>Streaks are normal, not suspicious</h3>
+<p>In a hundred flips, a run of six or more of the same side is not merely possible, it is expected; a long sequence with no streak at all would be the suspicious outcome. Human intuition is poor here. Asked to invent a "random" sequence, people alternate far too neatly — heads, tails, heads, tails — while real randomness clumps, repeats and produces patterns that look meaningful but are not. So when this tool gives you five tails in a row, that is evidence it is behaving like a real coin, not evidence that it is broken. Judging randomness by whether it looks tidy is exactly backwards: genuine randomness is lumpy, and the tally only smooths out over large numbers of flips.</p>
+<h3>The law of large numbers, in the tally</h3>
+<p>Flip ten times and a 7–3 split is unremarkable; flip a thousand times and the split will almost certainly sit within a few percent of half. That convergence is the law of large numbers: individual flips stay unpredictable, while proportions become steadier as the sample grows. The counter under the coin lets you watch this happen, although it shows counts rather than percentages, so divide by the total to get the share — 37 heads from 100 flips is 37%, while 503 from 1,000 is 50.3%. Teachers use exactly this demonstration to show why small samples mislead: a class flipping ten coins each will see wild individual results that combine into a calm overall proportion.</p>
+<h3>Agreeing the rules before you flip</h3>
+<p>A coin flip settles disputes only when the rules are fixed before the result is known. Say out loud what heads and tails mean, how many flips count, and that the result stands. The most common failure is the instant re-flip: the loser declares "best of three" only after losing the first toss, which quietly converts a fair procedure into "flip until I win". If a single flip feels too abrupt for the decision, choose a format in advance — best of three, first to five, or one flip per option in a list. The running counts make these formats easy to follow, and agreeing them beforehand preserves the one thing the coin provides: a result both sides accept.</p>
+<h3>Probability combinations worth knowing</h3>
+<p>Single flips are simple, but combinations reward a moment's thought. Two flips have four equally likely sequences — heads-heads, heads-tails, tails-heads, tails-tails — so the chance of at least one heads is 3 in 4, or 75%, not the 100% people sometimes assume. Three flips have eight sequences; all heads is 1 in 8, while exactly two heads happens in three of the eight, or 37.5%. These numbers matter in games and in judging claims: a friend who "always" wins tosses may simply be remembering the wins. They also explain best-of formats — in a best of three between equals, each side still wins the contest exactly half the time; the extra flips change the drama, not the fairness.</p>
+<h3>Everyday and creative uses</h3>
+<p>Beyond settling arguments, a virtual coin is a small randomising engine. Use it to assign chores without negotiation, choose a starting player, break ties in a vote, pick between two equally good restaurants, or decide the order of practice questions. In classrooms it teaches probability better than definitions do: have students predict the tally, flip fifty times, and compare the result with their gut feeling, then discuss streaks and the gambler's fallacy with real numbers in front of them. Writers and game designers use flips to break creative deadlocks — which character acts first, which of two plot turns to draft — because a decision made by coin today can always be revised tomorrow, while a decision never made stalls the work.</p>
+<h3>A short history of tossing coins</h3>
+<p>Coin tossing is ancient. Roman players called "navia aut caput" — ship or head — after the designs on their coins, and the habit of deciding by tossed coin runs through centuries of games, duels of honour over who chose weapons, and sporting contests. The words changed with the coinage: heads for the portrait side, tails for the reverse, whatever picture it carried. What never changed is the social contract around the toss: both parties watch the same coin, accept the same result, and move on. A browser flipper keeps that contract while removing the physical problems — no coin under the sofa, no argument about whether it landed flat, and a tally that nobody has to keep on paper.</p>
+<h3>Limitations to keep in mind</h3>
+<p>This is a deliberately simple tool, and its limits follow from that. It keeps running totals only, not a list of past flips, so record the sequence yourself if the order matters. It shows counts, not percentages. There is no reset button; refreshing the page clears the session and restores the question mark. The spin animation is decoration — the result is decided by the random draw the moment you click, and the word simply rotates for about six-tenths of a second. Most importantly, Math.random() is not suitable for gambling, lotteries, passwords or anything where someone profits from predicting the outcome. For friendly decisions, games and teaching, it is exactly the right level of randomness.</p>
+<h3>Privacy and getting started</h3>
+<p>Nothing leaves your device. The flips, the counts and the animation all happen locally in your browser; there is no account, no upload and no record kept after you close or refresh the page. That makes the tool safe to use for classroom demonstrations, family decisions and quick tie-breaks anywhere. To begin, decide what heads and tails mean, agree that the result stands, and click "Flip Coin". Watch the tally rather than any single flip if you are curious about probability, and remember the two lessons the coin teaches better than any lecture: streaks are normal, and the next flip owes you nothing. Fair, instant and free — that is the whole appeal of the humble coin flip.</p>
+</div>
 <div class="tut-box" style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 18px;margin:18px 0"><p style="margin:0"><strong>Step-by-step tutorial:</strong> New to this tool? Read our <a href="../blog/how-to-coin-flip-online.html">complete guide to flipping a coin online</a> — with practical examples.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./password-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-password-generator"/></svg></div><h3>Password Generator</h3><p>Create strong cryptographically-random passwords.</p></a><a class="tool-card" href="./hash-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hash-generator"/></svg></div><h3>Hash Generator</h3><p>Generate SHA-256 hashes of any text, locally.</p></a><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Random Number Generator</h3><p>Secure random numbers in any range, with unique option.</p></a></div></div>
 </div>

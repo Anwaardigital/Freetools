@@ -56,54 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
+                "@type": "Question",
+                "name": "Is the percentage calculator free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. All four modes are free, with no sign-up and no limit on how many calculations you run."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
+                "@type": "Question",
+                "name": "Are my numbers uploaded anywhere?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. The calculation runs entirely in your browser. Salaries, prices, marks and other figures you type are never sent to a server or stored."
+                }
         },
         {
-          "@type": "Question",
-          "name": "How do I calculate a discount price?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Choose the decrease mode, enter the original price and the discount percent. The tool shows the discount amount and the final price. Example: 25% off a $80 item = $20 off, final price $60."
-          }
+                "@type": "Question",
+                "name": "What is the formula for X% of Y?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Multiply Y by X and divide by 100: result = Y × X ÷ 100. So 20% of 200 is 200 × 20 ÷ 100 = 40, which is the example the tool starts with."
+                }
         },
         {
-          "@type": "Question",
-          "name": "How do I find what percent one number is of another?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Divide the part by the whole and multiply by 100. For example, 45 out of 60 is (45 \u00f7 60) \u00d7 100 = 75%. Use the percentage-change mode to do this automatically."
-          }
+                "@type": "Question",
+                "name": "How do I find what percentage X is of Y?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Divide X by Y and multiply by 100: result = X ÷ Y × 100. If you scored 35 out of 50, then 35 ÷ 50 × 100 = 70, so your score is 70%. Choose the “X is what % of Y?” mode for this."
+                }
         },
         {
-          "@type": "Question",
-          "name": "How do I calculate a salary raise?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Use the increase mode: enter your current salary and the raise percent. A 10% raise on $50,000 gives $5,000 more, for a new salary of $55,000."
-          }
+                "@type": "Question",
+                "name": "How do I increase or decrease a number by a percentage?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Use the third or fourth mode. Increasing 200 by 15% gives 200 × 1.15 = 230. Decreasing 200 by 15% gives 200 × 0.85 = 170. The tool does this multiplication for you; just enter the starting value as X and the percentage as Y."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Why do successive discounts not add up?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Because each discount applies to a shrinking base. A 20% discount followed by 10% off is not 30% off \u2014 it's 1 \u2212 (0.80 \u00d7 0.90) = 28% off. Our calculator handles each step so you see the true final price."
-          }
+                "@type": "Question",
+                "name": "Can it calculate percentage change between two values?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "There is no separate percentage-change mode, but it takes one extra step: subtract the old value from the new value, then use “X is what % of Y?” with X as that difference and Y as the old value. Rising from 80 to 100 is a difference of 20, and 20 is 25% of 80, so the increase is 25%."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "How do I reverse a percentage — find the original price?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Divide instead of multiplying. If a price rose 20% to 240, the original was 240 ÷ 1.20 = 200. If a price fell 20% to 160, the original was 160 ÷ 0.80 = 200. The common mistake is subtracting 20% of 240, which gives 192 and is wrong, because the 20% was calculated on the original, not on 240."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What happens if Y is zero in “X is what % of Y?”",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Division by zero has no meaningful answer, so the tool shows 0% rather than an error. In real terms, “what percentage of nothing” is undefined — check whether you have swapped X and Y, which is the usual cause."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can percentages be more than 100%?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. 150% of 200 is 300, and 300 is 150% of 200. Percentages above 100 simply mean “more than the whole”, which is normal for growth, mark-ups and comparisons where the part is bigger than the reference value."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I use decimals or negative numbers?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Values like 12.5% or 99.99 work in every mode, and negative numbers are accepted too — decreasing by a negative percentage is the same as increasing. An empty box is treated as 0, so fill both boxes before calculating."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "How is the result rounded?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Percentage answers are shown with two decimal places, such as 33.33%. The other modes show at most two decimal places and use thousands separators, so 1234.5 appears as 1,234.5 depending on your locale. For money, round the final figure to the nearest cent or paisa yourself."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What is the difference between percent and percentage points?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "If a rate rises from 10% to 12%, it rose by 2 percentage points, but by 20% relative to its old value (2 is 20% of 10). News reports often confuse the two. Use percentage points for the simple subtraction and this calculator when you want the relative change."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -120,31 +168,63 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-percentage-calculator"/></svg> Percentage Calculator</h1><p>Solve any percentage problem: of, change, increase, decrease. Useful for shoppers, students and business owners. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="percentage-calculator"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Pick your calculation type: <strong>X% of Y</strong>, <strong>percentage change</strong>, <strong>increase</strong>, or <strong>decrease</strong>.</li><li>Enter the two numbers — for example 20 and 150 to find 20% of 150.</li><li>The answer appears instantly as you type; no button needed.</li><li>Use the result in your shopping, grading, or budgeting — everything stays in your browser.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>How do I calculate a discount price?</summary><p>Choose the decrease mode, enter the original price and the discount percent. The tool shows the discount amount and the final price. Example: 25% off a $80 item = $20 off, final price $60.</p></details><details><summary>How do I find what percent one number is of another?</summary><p>Divide the part by the whole and multiply by 100. For example, 45 out of 60 is (45 ÷ 60) × 100 = 75%. Use the percentage-change mode to do this automatically.</p></details><details><summary>How do I calculate a salary raise?</summary><p>Use the increase mode: enter your current salary and the raise percent. A 10% raise on $50,000 gives $5,000 more, for a new salary of $55,000.</p></details><details><summary>Why do successive discounts not add up?</summary><p>Because each discount applies to a shrinking base. A 20% discount followed by 10% off is not 30% off — it's 1 − (0.80 × 0.90) = 28% off. Our calculator handles each step so you see the true final price.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>Percentage Calculator — Complete Guide</h2><p>Percentages show up everywhere: sale tags, exam scores, tax rates, tips, interest, and salary negotiations. A <strong>Percentage Calculator</strong> removes the mental arithmetic so you get exact answers in seconds — and understanding the few core formulas makes you faster even without the tool.</p>
-<h3>The three core formulas</h3>
+<div class="howto"><h2>How to use</h2><ol><li>Choose a Mode first. The four modes are: “What is X% of Y?”, “X is what % of Y?”, “Increase X by Y%” and “Decrease X by Y%”.</li><li>Read the mode sentence and decide which of your two numbers is X and which is Y. This is the step where most mistakes happen, so take a second over it.</li><li>Type the first number into the X box. The boxes start with X = 20 and Y = 200 as a ready-made example you can overwrite.</li><li>Type the second number into the Y box. Decimals such as 12.5 are fine, and so are negative numbers when the problem really calls for them.</li><li>Click “Calculate”. The answer appears in the large result box below the button; it does not update while you type, so click again after any change.</li><li>If you chose “X is what % of Y?”, the result is shown as a percentage with two decimal places, for example 35.00%.</li><li>For the other three modes the result is a plain number, rounded to at most two decimal places, with thousands separators where they help.</li><li>Sanity-check the answer against a rough mental estimate — for instance, 10% of a number is just that number divided by 10, so 20% should be about double that.</li><li>To solve another problem, change the mode or the numbers and click “Calculate” again. Nothing you type is sent anywhere; it stays in your browser.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the percentage calculator free?</summary><p>Yes. All four modes are free, with no sign-up and no limit on how many calculations you run.</p></details><details><summary>Are my numbers uploaded anywhere?</summary><p>No. The calculation runs entirely in your browser. Salaries, prices, marks and other figures you type are never sent to a server or stored.</p></details><details><summary>What is the formula for X% of Y?</summary><p>Multiply Y by X and divide by 100: result = Y × X ÷ 100. So 20% of 200 is 200 × 20 ÷ 100 = 40, which is the example the tool starts with.</p></details><details><summary>How do I find what percentage X is of Y?</summary><p>Divide X by Y and multiply by 100: result = X ÷ Y × 100. If you scored 35 out of 50, then 35 ÷ 50 × 100 = 70, so your score is 70%. Choose the “X is what % of Y?” mode for this.</p></details><details><summary>How do I increase or decrease a number by a percentage?</summary><p>Use the third or fourth mode. Increasing 200 by 15% gives 200 × 1.15 = 230. Decreasing 200 by 15% gives 200 × 0.85 = 170. The tool does this multiplication for you; just enter the starting value as X and the percentage as Y.</p></details><details><summary>Can it calculate percentage change between two values?</summary><p>There is no separate percentage-change mode, but it takes one extra step: subtract the old value from the new value, then use “X is what % of Y?” with X as that difference and Y as the old value. Rising from 80 to 100 is a difference of 20, and 20 is 25% of 80, so the increase is 25%.</p></details><details><summary>How do I reverse a percentage — find the original price?</summary><p>Divide instead of multiplying. If a price rose 20% to 240, the original was 240 ÷ 1.20 = 200. If a price fell 20% to 160, the original was 160 ÷ 0.80 = 200. The common mistake is subtracting 20% of 240, which gives 192 and is wrong, because the 20% was calculated on the original, not on 240.</p></details><details><summary>What happens if Y is zero in “X is what % of Y?”</summary><p>Division by zero has no meaningful answer, so the tool shows 0% rather than an error. In real terms, “what percentage of nothing” is undefined — check whether you have swapped X and Y, which is the usual cause.</p></details><details><summary>Can percentages be more than 100%?</summary><p>Yes. 150% of 200 is 300, and 300 is 150% of 200. Percentages above 100 simply mean “more than the whole”, which is normal for growth, mark-ups and comparisons where the part is bigger than the reference value.</p></details><details><summary>Can I use decimals or negative numbers?</summary><p>Yes. Values like 12.5% or 99.99 work in every mode, and negative numbers are accepted too — decreasing by a negative percentage is the same as increasing. An empty box is treated as 0, so fill both boxes before calculating.</p></details><details><summary>How is the result rounded?</summary><p>Percentage answers are shown with two decimal places, such as 33.33%. The other modes show at most two decimal places and use thousands separators, so 1234.5 appears as 1,234.5 depending on your locale. For money, round the final figure to the nearest cent or paisa yourself.</p></details><details><summary>What is the difference between percent and percentage points?</summary><p>If a rate rises from 10% to 12%, it rose by 2 percentage points, but by 20% relative to its old value (2 is 20% of 10). News reports often confuse the two. Use percentage points for the simple subtraction and this calculator when you want the relative change.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Percentage Calculator — Complete Guide</h2>
+<h3>What a percentage really means</h3>
+<p>A percentage is a fraction with a fixed denominator: “per cent” means “per hundred”, so 35% is 35 out of every 100, the fraction 35/100, and the decimal 0.35 — three costumes for the same number. That fixed denominator is what makes percentages so useful for comparison. Saying one class scored 42 out of 60 and another 35 out of 50 is hard to compare at a glance; saying 70% and 70% settles it instantly.</p>
+<p>Every percentage problem is really a question about a part, a whole and a rate, and knowing any two lets you find the third. The four modes of this calculator cover the combinations people actually meet: finding a part from a rate and a whole, finding the rate from a part and a whole, and growing or shrinking a value by a given rate. Once you see which piece is missing, choosing the mode is easy.</p>
+<h3>The four modes, and choosing the right one</h3>
 <ul>
-<li><strong>X% of Y:</strong> (X ÷ 100) × Y. Example: 15% of 200 = 0.15 × 200 = 30.</li>
-<li><strong>What percent is A of B:</strong> (A ÷ B) × 100. Example: 30 is what percent of 200? (30 ÷ 200) × 100 = 15%.</li>
-<li><strong>Percentage change:</strong> ((New − Old) ÷ Old) × 100. A price rising from $50 to $65 is a 30% increase.</li>
+<li>What is X% of Y? — you know the rate and the whole, and want the part. Example: the tax amount on a bill.</li>
+<li>X is what % of Y? — you know the part and the whole, and want the rate. Example: your marks as a percentage.</li>
+<li>Increase X by Y% — you know a starting value and a growth rate, and want the new value. Example: a price after a rise.</li>
+<li>Decrease X by Y% — the same, downwards. Example: a price after a discount.</li>
 </ul>
-<h3>Everyday use cases</h3>
+<p>Notice that X and Y swap jobs between modes. In the first mode X is the percentage and Y is the amount; in the increase and decrease modes X is the amount and Y is the percentage. Reading the mode sentence aloud with your numbers substituted — “What is 20% of 200?” or “Increase 200 by 15%” — takes two seconds and prevents nearly every wrong answer this kind of calculator ever produces.</p>
+<h3>Mode 1: What is X% of Y?</h3>
+<p>The formula is Y × X ÷ 100. Twenty percent of 200 is 200 × 20 ÷ 100 = 40. The order does not matter — X% of Y always equals Y% of X, a handy shortcut: 8% of 50 feels awkward, but 50% of 8 is obviously 4, and the answers are identical. This mode answers questions like the tip on a meal, the tax inside a price, a commission on a sale, or how many students a 30% pass rate means in a class of 40.</p>
+<p>Mental shortcuts help you check the tool. Ten percent is the number divided by 10, 5% is half of that, 25% is a quarter, 50% is half, and 1% is the number divided by 100. So 15% of 80 is 10% (8) plus 5% (4), giving 12. If the calculator ever disagrees wildly with such an estimate, you have probably typed a number into the wrong box.</p>
+<h3>Mode 2: X is what % of Y?</h3>
+<p>Here the formula is X ÷ Y × 100. Scoring 35 out of 50 gives 35 ÷ 50 × 100 = 70%. This is the mode for exam marks, completion rates, market share, “what percentage of my salary is rent?”, and any “how much of the whole is this part?” question. The result is displayed with a percent sign and two decimal places, so a third shows as 33.33% rather than a long repeating decimal.</p>
+<p>Two cautions belong to this mode. First, Y is the whole, so it must be the bigger reference number in most everyday cases; swapping X and Y gives the reciprocal relationship, such as 50 being 142.86% of 35. Second, Y cannot be zero — a percentage of nothing is undefined, and the tool shows 0% in that case rather than pretending otherwise. If you get a strange answer, check the swap first.</p>
+<h3>Mode 3: Increase X by Y%</h3>
+<p>Increasing a value by a percentage means keeping the original 100% and adding the extra: new value = X × (1 + Y ÷ 100). A salary of 50,000 rising by 8% becomes 50,000 × 1.08 = 54,000. A price of 200 rising by 15% becomes 230. The multiplier — 1.08, 1.15 — is the heart of the method, because it lets increases chain correctly: two rises of 10% multiply by 1.10 twice, giving 1.21, a 21% total rise, not 20%.</p>
+<p>This mode suits pay rises, price inflation, population growth, interest added to savings, and mark-ups where a seller adds a percentage to cost. Remember that the percentage is always taken from the starting value X, never from the result. That single fact explains most percentage surprises, including why a 50% rise followed by a 50% fall does not bring you back to where you started.</p>
+<h3>Mode 4: Decrease X by Y%</h3>
+<p>Decreasing works symmetrically: new value = X × (1 − Y ÷ 100). A jacket priced at 200 with 15% off costs 200 × 0.85 = 170, and you save 30. A phone battery, a car's value, a population or a bank balance after fees all shrink the same way. The multiplier is always below 1, and a 100% decrease lands exactly on zero; decreasing by more than 100% pushes the result negative, which is meaningful for balances but nonsense for prices.</p>
+<p>Discounts deserve a second look because shops stack them. “50% off, then an extra 20% off” is not 70% off: 200 becomes 100, then 80, which is 60% off in total. Running the decrease mode twice, feeding each result back as the new X, shows the true final price. The same chaining applies to successive falls in value, depreciation, or repeated percentage fees.</p>
+<h3>Percentage change and percentage points</h3>
+<p>Percentage change compares a difference with the starting value: change = (new − old) ÷ old × 100. This calculator has no dedicated mode for it, but “X is what % of Y?” does the job if you enter the difference as X and the old value as Y. A rise from 80 to 100 is a difference of 20, and 20 is 25% of 80. A fall from 100 to 80 is a difference of −20 against a start of 100, a 20% decrease — note how the same 20 units are 25% one way and 20% the other, because the base changed.</p>
+<p>Percentage points are different again. An interest rate moving from 10% to 12% has risen by 2 percentage points, which is a 20% relative increase. Saying “rates rose 2%” when you mean 2 points understates the change tenfold. Keeping the two ideas separate — points for subtraction, percent for relative change — makes financial news and exam questions far less confusing.</p>
+<h3>Reverse percentages: finding the original value</h3>
+<p>Reverse problems give you the value after a change and ask for the value before it. The method is to divide by the same multiplier that created the change. If a price including 20% tax is 240, the pre-tax price is 240 ÷ 1.20 = 200, and the tax is 40. If a sale price after 25% off is 150, the original was 150 ÷ 0.75 = 200. Division undoes the multiplication exactly.</p>
+<p>The trap is applying the percentage to the final figure: taking 20% off 240 gives 192, not 200, because the original 20% was calculated on 200, a smaller base. Whenever a question says “after a rise of…”, “including tax”, or “after discount, the price is…”, reach for division. You can verify any reverse answer by running it forwards through the increase or decrease mode and checking that you land back on the given figure.</p>
+<h3>Worked examples from everyday life</h3>
 <ul>
-<li><strong>Shopping:</strong> verify that the "70% off" tag really gives the advertised price — retailers sometimes inflate the original.</li>
-<li><strong>Grades:</strong> convert raw marks to percentages and work out what you need on the final to hit your target.</li>
-<li><strong>Finance:</strong> compare interest rates, compute tax, and sanity-check investment returns.</li>
-<li><strong>Business:</strong> calculate margins, markups, and year-over-year growth for reports.</li>
+<li>Shopping — a 2,500 item at 30% off: decrease mode, X = 2500, Y = 30, gives 1,750. You save 750.</li>
+<li>Marks — 437 out of 550: mode 2 gives 79.45%, a first-division style result in many systems.</li>
+<li>Rent burden — rent of 18,000 from a salary of 60,000: 18,000 is 30% of 60,000, the classic affordability boundary.</li>
+<li>Tip — 12% of a 3,400 bill: mode 1 gives 408, so the total to pay is 3,808.</li>
+<li>Growth — savings of 100,000 growing 9% in a year: increase mode gives 109,000 before any further compounding.</li>
 </ul>
-<h3>Common traps</h3>
+<p>Each example follows the same pattern: name the whole, name the part or the rate, then pick the mode whose sentence matches the question. Writing the sentence with real numbers before touching the boxes — “437 is what percent of 550?” — is the single most reliable habit, for students and for adults checking a bill.</p>
+<h3>Decimals, fractions, over 100% and negatives</h3>
+<p>Percentages convert freely: 0.5 is 50%, 0.125 is 12.5%, one third is about 33.33%, and 1.5 is 150%. Values above 100% are legitimate whenever the part exceeds the reference whole — production at 120% of target, a price that has risen to 250% of its old level. The calculator accepts them in every mode without complaint, as it should.</p>
+<p>Decimals and negatives also work. A 2.5% fee, a 0.75% interest rate, or a decrease of −5% (which is really a 5% increase) all calculate correctly. An empty box counts as 0, which can silently produce a 0 answer, so glance at both boxes before clicking. Very large or very small inputs are handled by ordinary browser arithmetic, with results rounded for display to two decimal places.</p>
+<h3>Rounding, and reading the result sensibly</h3>
+<p>Mode 2 always shows two decimal places — 70.00%, 33.33% — while the other modes show at most two, trimming needless zeros and adding thousands separators according to your device's locale. Rounding is display-only; the underlying calculation keeps full precision, but if you copy a rounded result into a second calculation, tiny differences can accumulate. For money, round once at the end to the nearest cent or paisa, not at every step.</p>
+<p>Also keep a sense of proportion about precision. A percentage computed from rough inputs — “about 300 people, roughly 40 of them…” — does not become exact because the calculator prints 13.33%. Report such results as “about 13%”. Conversely, when inputs are exact, as with marks or prices, two decimals are genuinely informative and worth keeping, especially when comparing close results.</p>
+<h3>Common mistakes, mental checks and privacy</h3>
 <ul>
-<li><strong>Percentage points vs. percent:</strong> a rate rising from 5% to 7% is a 2-percentage-point rise, but a 40% relative increase. Politicians and advertisers mix these up — now you won't.</li>
-<li><strong>Compounding:</strong> a 10% gain followed by a 10% loss doesn't return you to start: $100 → $110 → $99. Losses hurt more than equal gains help.</li>
-<li><strong>Base confusion:</strong> "50% more" and "50% off" are not symmetric. Always ask: percent <em>of what</em>?</li>
+<li>Swapping X and Y, because their roles change between modes — read the mode sentence with your numbers in it.</li>
+<li>Adding percentages that apply to different bases, like stacked discounts or successive rises.</li>
+<li>Reversing a change by applying the percentage to the final value instead of dividing by the multiplier.</li>
+<li>Confusing percentage points with percent when a rate itself changes.</li>
+<li>Forgetting to click Calculate again after editing a number, since the result does not update as you type.</li>
 </ul>
-<h3>Pro tips</h3>
-<p>For quick mental math, remember 10% is just moving the decimal point one place: 10% of 240 is 24, so 5% is 12 and 15% is 36. For tips, compute 10% and double it for 20%. And when a store stacks coupons, multiply the remaining fractions (0.8 × 0.9) rather than adding the percents.</p><h3>Reverse percentages</h3>
-<p>Sometimes you know the result and need the original. If a $68 bill includes 15% tax, the pre-tax price is 68 ÷ 1.15 = $59.13. If your investment grew 40% to $7,000, it started at 7,000 ÷ 1.40 = $5,000. Dividing by (1 + rate) reverses any percentage increase; dividing by (1 − rate) reverses a decrease.</p></div>
+<p>Finally, the practical comforts: the tool is free, needs no account, and runs entirely in your browser, so figures about salary, debt, prices or marks never leave your device. Pair it with a rough mental estimate — 10% by moving the decimal point, 25% by quartering — and you have both speed and a built-in error check for almost any percentage question daily life produces.</p>
+</div>
 <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Step-by-step tutorial</h2><p style="margin:0">New to this tool? Read our <a href="../blog/how-to-percentage-calculator-online.html">step-by-step guide to solving percentage problems online</a> — with worked examples and practical tips.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate exact age in years, months, days — plus total days lived.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Calculator</h3><p>Compute Body Mass Index and see your health category.</p></a><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Loan / EMI Calculator</h3><p>Calculate monthly loan payments, total interest and total payable.</p></a></div></div>
 </div>

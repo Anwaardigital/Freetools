@@ -56,54 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
+                "@type": "Question",
+                "name": "Is the random colour generator free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Generating palettes and copying HEX codes is completely free, with no sign-up and no limit on how many palettes you generate."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
+                "@type": "Question",
+                "name": "How many colours does each palette contain?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Six. Every click of “Generate Palette” produces exactly six swatches, each with its own HEX code displayed on the swatch."
+                }
         },
         {
-          "@type": "Question",
-          "name": "How is the randomness generated?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Colors are picked using your browser's cryptographically secure random number generator (crypto.getRandomValues), so every one of the 16.7 million possible colors has an equal chance \u2014 no patterns, no repeats bias."
-          }
+                "@type": "Question",
+                "name": "How do I copy a colour code?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Click the swatch itself. Its HEX code, including the # sign, is copied to your clipboard and the label briefly reads “Copied!”. Then paste it wherever you need it."
+                }
         },
         {
-          "@type": "Question",
-          "name": "What do HEX, RGB, and HSL mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HEX (#FF5733) is the web standard for CSS. RGB (255, 87, 51) gives red/green/blue channel values. HSL (11\u00b0, 100%, 60%) describes hue, saturation, and lightness \u2014 designers often prefer HSL for tweaking shades."
-          }
+                "@type": "Question",
+                "name": "Are the colours harmonious or matched to each other?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No — each of the six colours is generated independently at random, with no colour-theory rules applied. That is the point: unexpected combinations break creative blocks, but you should expect to keep only one or two colours from most palettes and build around them yourself."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Can I get only certain kinds of colors?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Use the filters: pastels for soft UI backgrounds, vivid for bold accents, dark for moody themes. Filtering narrows the random range instead of picking from all 16.7 million colors."
-          }
+                "@type": "Question",
+                "name": "Can I lock one colour and regenerate the rest?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No, there is no locking feature. Generating again replaces all six colours, so copy or write down any code you want to keep before clicking again."
+                }
         },
         {
-          "@type": "Question",
-          "name": "How do I check if two colors work together?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Generate a few candidates, then check their contrast ratio for text readability (4.5:1 minimum for body text per WCAG). Complementary colors sit opposite on the color wheel; analogous neighbors feel calmer."
-          }
+                "@type": "Question",
+                "name": "Does it show RGB or HSL values?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No, only HEX codes are shown. Paste a code into a HEX to RGB converter if you need red-green-blue values, or use it directly in CSS, where HEX is fully supported."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can the same colour appear twice?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "In principle yes, because each swatch is drawn independently from over 16 million possibilities, but the chance of an exact duplicate within one palette of six is extremely small. Near-duplicates — two very similar blues, say — happen more often and can actually be useful as shades."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Is my palette saved anywhere?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Nothing is stored on a server or in your browser; the palette exists only on the page until you generate another or leave. Copy the codes you like into your own notes or project files."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "How random are the colours, really?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "They come from your browser's standard random number generator, spread across the full HEX range from #000000 to #fffffe. That is plenty random for design inspiration, though it is not the cryptographic randomness you would want for passwords or security tokens."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Why is the code on a light swatch hard to read?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Every swatch label is printed in white bold text. On pale yellows, light greys or near-white colours, white text has poor contrast — a neat live demonstration of why text colour must be chosen against its background. The code is still copied correctly when you click, even if it is hard to read."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I use these colours commercially?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "A HEX code is just a number describing a colour, and using colours you generate in your own website, app, artwork or products is the normal intended use. As with any design, avoid copying another brand's distinctive overall identity, even if individual colours coincide."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What should I do after finding a colour I like?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Note the code, test it for contrast against your background and text colours, and build a small family around it: a darker shade for emphasis, a lighter tint for backgrounds, and a neutral grey or off-white to rest the eye. The related tools below help with conversion, gradients and picking exact shades."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -120,33 +168,57 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-color"/></svg> Random Color Palette</h1><p>Generate beautiful random color palettes with one click — click any color to copy. Useful for designers looking for fresh color ideas. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="random-color"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Click <strong>Generate</strong> (or press the button repeatedly) to roll a new random color.</li><li>See the color preview fill the screen along with its HEX, RGB, and HSL values.</li><li>Click any value to copy it straight to your clipboard for use in CSS or design tools.</li><li>Lock colors you like and keep generating to build a palette, then export the list.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>How is the randomness generated?</summary><p>Colors are picked using your browser's cryptographically secure random number generator (crypto.getRandomValues), so every one of the 16.7 million possible colors has an equal chance — no patterns, no repeats bias.</p></details><details><summary>What do HEX, RGB, and HSL mean?</summary><p>HEX (#FF5733) is the web standard for CSS. RGB (255, 87, 51) gives red/green/blue channel values. HSL (11°, 100%, 60%) describes hue, saturation, and lightness — designers often prefer HSL for tweaking shades.</p></details><details><summary>Can I get only certain kinds of colors?</summary><p>Use the filters: pastels for soft UI backgrounds, vivid for bold accents, dark for moody themes. Filtering narrows the random range instead of picking from all 16.7 million colors.</p></details><details><summary>How do I check if two colors work together?</summary><p>Generate a few candidates, then check their contrast ratio for text readability (4.5:1 minimum for body text per WCAG). Complementary colors sit opposite on the color wheel; analogous neighbors feel calmer.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>Random Color Generator — Complete Guide</h2><p>Staring at a blank canvas not knowing which color to pick is a universal designer problem. A <strong>Random Color Generator</strong> breaks the block: one click gives you a genuinely random color with copy-ready codes, and constraints like "pastels only" keep the chaos useful.</p>
-<h3>Understanding color codes</h3>
+<div class="howto"><h2>How to use</h2><ol><li>Click the “Generate Palette” button. Six colour swatches appear in a row, each labelled with its HEX code, such as #3fa7c2.</li><li>Look over the six colours. They are completely random, so treat the palette as raw inspiration rather than a finished design scheme.</li><li>Click any swatch to copy its HEX code to your clipboard. The label briefly changes to “Copied!” so you know the click worked.</li><li>Paste the code somewhere safe — your notes, a design file or a stylesheet — before generating again, because a new palette replaces the old one completely.</li><li>Click “Generate Palette” again for six fresh colours. Repeat as often as you like; there is no limit and nothing to sign up for.</li><li>Shortlist the one or two colours that genuinely excite you. A usable palette rarely needs all six random colours at full strength.</li><li>Check your shortlisted colours against the background they will sit on, especially if text will be placed over them, using a contrast checker.</li><li>Convert a HEX code to RGB or HSL values with a converter tool if your design software or CSS needs those formats instead.</li><li>Apply the colours in your project, keeping notes of the exact codes so the palette stays consistent across pages, images and print.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the random colour generator free?</summary><p>Yes. Generating palettes and copying HEX codes is completely free, with no sign-up and no limit on how many palettes you generate.</p></details><details><summary>How many colours does each palette contain?</summary><p>Six. Every click of “Generate Palette” produces exactly six swatches, each with its own HEX code displayed on the swatch.</p></details><details><summary>How do I copy a colour code?</summary><p>Click the swatch itself. Its HEX code, including the # sign, is copied to your clipboard and the label briefly reads “Copied!”. Then paste it wherever you need it.</p></details><details><summary>Are the colours harmonious or matched to each other?</summary><p>No — each of the six colours is generated independently at random, with no colour-theory rules applied. That is the point: unexpected combinations break creative blocks, but you should expect to keep only one or two colours from most palettes and build around them yourself.</p></details><details><summary>Can I lock one colour and regenerate the rest?</summary><p>No, there is no locking feature. Generating again replaces all six colours, so copy or write down any code you want to keep before clicking again.</p></details><details><summary>Does it show RGB or HSL values?</summary><p>No, only HEX codes are shown. Paste a code into a HEX to RGB converter if you need red-green-blue values, or use it directly in CSS, where HEX is fully supported.</p></details><details><summary>Can the same colour appear twice?</summary><p>In principle yes, because each swatch is drawn independently from over 16 million possibilities, but the chance of an exact duplicate within one palette of six is extremely small. Near-duplicates — two very similar blues, say — happen more often and can actually be useful as shades.</p></details><details><summary>Is my palette saved anywhere?</summary><p>No. Nothing is stored on a server or in your browser; the palette exists only on the page until you generate another or leave. Copy the codes you like into your own notes or project files.</p></details><details><summary>How random are the colours, really?</summary><p>They come from your browser's standard random number generator, spread across the full HEX range from #000000 to #fffffe. That is plenty random for design inspiration, though it is not the cryptographic randomness you would want for passwords or security tokens.</p></details><details><summary>Why is the code on a light swatch hard to read?</summary><p>Every swatch label is printed in white bold text. On pale yellows, light greys or near-white colours, white text has poor contrast — a neat live demonstration of why text colour must be chosen against its background. The code is still copied correctly when you click, even if it is hard to read.</p></details><details><summary>Can I use these colours commercially?</summary><p>A HEX code is just a number describing a colour, and using colours you generate in your own website, app, artwork or products is the normal intended use. As with any design, avoid copying another brand's distinctive overall identity, even if individual colours coincide.</p></details><details><summary>What should I do after finding a colour I like?</summary><p>Note the code, test it for contrast against your background and text colours, and build a small family around it: a darker shade for emphasis, a lighter tint for backgrounds, and a neutral grey or off-white to rest the eye. The related tools below help with conversion, gradients and picking exact shades.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Random Color Generator — Complete Guide</h2>
+<h3>What a random colour palette generator does</h3>
+<p>This tool does one simple thing very quickly: each click of “Generate Palette” fills six swatches with six completely random colours and labels each with its HEX code. There are no settings, no themes and no accounts. Click a swatch and its code is copied, ready to paste into CSS, a design app or your notes. The speed is the feature — in a minute you can glance at dozens of combinations you would never have chosen deliberately.</p>
+<p>Randomness is a well-known cure for the blank page. Designers fall into habits: the same safe blue, the same grey, the same accent colour on every project. A random palette interrupts that loop by putting a burnt orange next to a teal you would never have paired, and occasionally that accident is exactly the spark a project needed. You are not obliged to use all six colours, or even any of them; you are shopping for a starting point.</p>
+<h3>How the six colours are generated</h3>
+<p>Behind the button, the tool asks your browser for a random number, scales it across the range of possible colours, and formats the result as a six-digit hexadecimal code. Each of the six swatches is drawn independently, so no swatch knows or cares what its neighbours look like. With over 16.7 million possible HEX colours, repeats within a palette are vanishingly rare, and every click is effectively a brand-new draw from the whole colour space.</p>
+<p>Two honest details follow from that method. First, the randomness is your browser's ordinary random generator — perfectly suitable for design inspiration, but not the cryptographic kind used for passwords. Second, because the draw is uniform, dull colours are as likely as vivid ones: expect muddy browns, pale greys and awkward greens alongside the gems. That is normal. A generator that only produced pretty colours would just be showing you its designer's taste, not true variety.</p>
+<h3>Reading a HEX colour code</h3>
+<p>A HEX code like #3fa7c2 is three pairs of hexadecimal digits after the # sign: 3f for red, a7 for green and c2 for blue. Each pair runs from 00 (none of that colour) to ff (the maximum, 255 in decimal). So #ff0000 is pure red, #00ff00 pure green, #0000ff pure blue, #000000 black and #ffffff white. When all three pairs are equal, as in #808080, the result is a neutral grey with no colour cast.</p>
+<p>Once you can read the pairs, codes stop being magic. A code where red is high and the others are low, such as #e4572e, will be warm and orange-red. A code where all three values are high, such as #f2e8cf, will be pale and creamy. A code where all three are low will be dark, whatever its hue. That quick reading helps you scan a random palette and predict how each swatch will behave as a background, a button or a text colour.</p>
+<h3>From HEX to RGB and HSL</h3>
+<p>HEX is the web's native shorthand, but design tools often ask for other formats. RGB simply spells out the same three values in decimal: #3fa7c2 is red 63, green 167, blue 194. CSS accepts both forms, so converting is mostly a matter of what your software prefers. The related HEX to RGB converter does this translation instantly if you paste a code from a swatch.</p>
+<p>HSL describes colour differently — hue as an angle on the colour wheel, saturation as vividness, lightness as darkness — and it is the friendliest format for adjusting a colour you like. Keeping the hue and saturation while raising lightness gives a tint for backgrounds; lowering lightness gives a shade for text or borders. Random generators give you the seed colour; HSL thinking is how you grow a family of related shades from that seed without losing its character.</p>
+<h3>Why random palettes look strange — and why that helps</h3>
+<p>Colour harmony rules exist because some combinations genuinely please the eye more than others, and a purely random draw ignores all of them. Clashing hues, equal-strength colours fighting for attention, and a neon swatch beside a muddy one are all common. If you judge a random palette as a finished scheme, it will usually disappoint. Judged as a box of raw material, it is far more generous: most palettes contain at least one colour worth stealing.</p>
+<p>The trick is to lower your expectation from six colours to one or two. Scan each palette asking only, “Is there a colour here I would not have thought of, that fits my project?” Keep that one, discard the rest without regret, and generate again. Experienced designers use randomness exactly this way — as a prompt, not an answer — and the discard pile is not failure; it is the cost of the occasional combination that makes a design feel fresh.</p>
+<h3>Turning one random colour into a usable palette</h3>
+<p>A practical palette needs roles, not just colours. A common recipe is one dominant colour for large areas, one supporting colour, one accent used sparingly for buttons and highlights, plus neutrals — an off-white, a mid grey, a near-black — for text and breathing room. The 60-30-10 guideline suggests roughly sixty percent dominant, thirty percent supporting and ten percent accent, which keeps the accent special instead of noisy.</p>
+<p>Starting from a random seed, build those roles deliberately: use the seed as the accent, derive a pale tint of it for section backgrounds, a deep shade for headings, and pair them with honest neutrals. If a second random colour from the same palette happens to sit well beside the first, promote it to supporting role; if not, generate more palettes and audition partners. Writing the final codes down, with their roles, keeps a site or document consistent long after the generating session.</p>
+<h3>Colour harmony basics you can apply by hand</h3>
 <ul>
-<li><strong>HEX (#3A86FF):</strong> six hexadecimal digits — the lingua franca of web CSS. Copy-paste straight into stylesheets, Figma, or Canva.</li>
-<li><strong>RGB (58, 134, 255):</strong> how much red, green, and blue light to mix. The foundation of every screen color.</li>
-<li><strong>HSL (217°, 100%, 62%):</strong> hue (position on the wheel), saturation (intensity), lightness. Easiest model for humans to adjust — want it darker? Lower the L.</li>
+<li>Complementary — colours opposite on the wheel, like blue and orange; high energy, best with one dominant and the other as accent.</li>
+<li>Analogous — neighbours on the wheel, like teal, green and lime; calm and cohesive, but add contrast in lightness so elements stay distinct.</li>
+<li>Triadic — three colours evenly spaced, like red, yellow and blue; playful and balanced when one leads.</li>
+<li>Monochromatic — one hue in several lightness steps; the safest scheme, and easy to build from a single random seed.</li>
 </ul>
-<h3>Practical use cases</h3>
+<p>You do not need to calculate angles precisely to benefit. If a random palette gives you a blue you love, its complement will be somewhere in the oranges; generating a few more palettes will likely throw up an orange to test beside it. Harmony is a way of choosing partners on purpose after randomness has chosen your starting point.</p>
+<h3>Contrast and accessibility: the non-negotiable test</h3>
+<p>A beautiful colour that nobody can read is a failed colour. Text needs sufficient contrast against its background: the WCAG guidelines ask for a contrast ratio of at least 4.5 to 1 for normal text and 3 to 1 for large headings. This very tool demonstrates the problem — every swatch label is white text, and on pale colours it nearly vanishes. Before adopting a random colour for text, buttons or links, run it through a contrast checker against its intended background.</p>
+<p>Accessibility is broader than contrast ratios. Around one in twelve men has some colour-vision deficiency, most commonly confusing reds and greens, so never encode meaning by colour alone: pair a red error colour with an icon or words, and a green success colour likewise. Testing a palette in greyscale is a quick sanity check — if the design still makes sense without colour, its structure is sound and colour is decoration rather than a crutch.</p>
+<h3>Using your colours in CSS and design tools</h3>
+<p>In CSS, a copied HEX code drops straight into any colour property: color, background, border-color and the rest. For a project with several colours, define them once as custom properties — for example --accent: #3fa7c2; — and refer to the variable everywhere, so a later change of mind means editing one line instead of hunting through a stylesheet. The same codes paste into Figma, Canva, Photoshop and office software, since HEX is the common language of screen colour.</p>
+<p>Keep a small palette record with each project: the codes, their roles, and where each is used. Random generation is deliberately forgetful — this tool saves nothing — so the note you make is the only memory the palette has. Screens also vary: a colour that glows on your phone may look flat on an older monitor, and print shifts colours again, so check important work on a second device before committing to it.</p>
+<h3>Colour psychology, with a pinch of salt</h3>
+<p>Colours carry associations: blues suggest trust and calm, which is why banks and technology firms crowd into them; greens suggest nature, health and “go”; reds signal urgency, appetite and warning; yellows feel optimistic but tire the eye in large areas; purples lean creative or luxurious; oranges are friendly and energetic. A random palette that lands on the “wrong” association for your message — a funereal grey for a children's party, a playful pink for a law firm — is telling you something worth hearing.</p>
+<p>Treat these associations as tendencies, not laws. Culture, context and neighbouring colours all bend meaning: red is celebratory in some traditions and alarming in others, and the same blue reads corporate beside grey but tropical beside sand. Use psychology as a first filter when scanning random palettes, then let contrast, harmony and your own judgement make the final decision.</p>
+<h3>Common mistakes with random palettes</h3>
 <ul>
-<li><strong>Web design:</strong> discover accent colors for buttons, links, and highlights that you wouldn't have picked deliberately.</li>
-<li><strong>Branding exploration:</strong> generate dozens of candidates fast, shortlist the interesting ones, then refine.</li>
-<li><strong>Data visualization:</strong> build distinct palettes for charts where every series needs its own recognizable color.</li>
-<li><strong>Creative coding &amp; games:</strong> randomize particle effects, avatars, or generative art with uniform randomness.</li>
-<li><strong>CSS gradients:</strong> grab two random colors and drop them into a linear-gradient for instant backgrounds.</li>
+<li>Using all six colours at equal strength, which produces visual shouting instead of a scheme.</li>
+<li>Forgetting to copy a liked code before generating again — the old palette is gone for good.</li>
+<li>Choosing a pale colour for text, or white text on a pale colour, without a contrast check.</li>
+<li>Expecting the generator to produce harmonious schemes, then blaming it for honest randomness.</li>
+<li>Building a whole brand on a colour seen once on one screen, without checking it elsewhere or in print.</li>
+<li>Encoding meaning by colour alone, such as red-versus-green status with no labels.</li>
 </ul>
-<h3>Working with random colors like a pro</h3>
-<ul>
-<li><strong>Constrain the range:</strong> unlimited randomness often yields muddy browns. Pastel, vivid, or dark filters produce usable results far more often.</li>
-<li><strong>Check contrast:</strong> beautiful means nothing if text is unreadable. Aim for WCAG AA contrast (4.5:1) for body text.</li>
-<li><strong>Build palettes:</strong> lock one color you love, then generate companions. Tools like coolors-style lock-and-roll workflows were invented for exactly this.</li>
-<li><strong>Note the codes:</strong> copy HEX values into your design system immediately — "that nice blue from earlier" is otherwise lost forever.</li>
-</ul><h3>Color psychology quick reference</h3>
-<p>Blues signal trust and calm (banks, healthcare); reds create urgency and appetite (sales, food); greens suggest growth and eco-friendliness; purples feel creative and premium; yellows grab attention but tire the eyes in large areas. Use random generation for discovery, then apply psychology for the final pick.</p>
-<h3>Accessibility reminder</h3>
-<p>About 1 in 12 men has some color-vision deficiency. Never rely on color alone to convey meaning — pair it with labels, icons, or patterns, and test palettes with a color-blindness simulator before shipping.</p></div>
+<h3>Privacy, limits and the tools to use next</h3>
+<p>Nothing you generate leaves your device: the colours are drawn in your browser, copying uses your clipboard, and no palette is uploaded, saved or tracked. The limits are equally clear. There is no locking a favourite swatch, no history of past palettes, no RGB or HSL readout, and no harmony engine — the tool is a dice roll, not a design department, and it is most useful when you treat it that way.</p>
+<p>A good workflow chains the neighbouring tools: generate here until a colour sparks something, copy its code, convert it with the HEX to RGB tool if needed, test pairings in the contrast checker, explore blends in the gradient generator, and fine-tune exact shades with the colour picker. Randomness proposes; those tools help you dispose. That division of labour keeps the fun of surprise while ending with a palette you can defend.</p>
+</div>
 <div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-random-color-online.html">How to Generate Random Color Palettes Online for Free (2026 Guide)</a></p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Color Picker</h3><p>Pick colors and get instant HEX + RGB values.</p></a><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX to RGB Converter</h3><p>Convert HEX colors to RGB and back.</p></a><a class="tool-card" href="./gradient-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>Gradient Generator</h3><p>Design CSS gradients with live preview and copy-ready code.</p></a></div></div>
 </div>

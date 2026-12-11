@@ -57,18 +57,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this currency converter really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Yes. The converter is completely free with no limits, no signup, no account and no watermarks. You can run as many conversions as you like, on phone or computer, without paying anything or handing over an email address."
           }
         },
         {
@@ -76,7 +68,7 @@
           "name": "Are these live exchange rates?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The rates built into this tool are indicative rates meant for quick estimates and travel planning. Live mid-market rates move every second; for an actual money transfer, always check your bank's or transfer provider's quoted rate including fees."
+            "text": "No, and the page says so openly. The rates are static indicative values stored in the tool's code, not a live market feed. They are meant for estimates and planning. For an actual transfer or payment, always confirm the live rate and fees with your bank or transfer provider."
           }
         },
         {
@@ -84,15 +76,23 @@
           "name": "Which currencies can I convert between?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The tool supports 12 major world currencies: US Dollar (USD), Euro (EUR), British Pound (GBP), Pakistani Rupee (PKR), Indian Rupee (INR), UAE Dirham (AED), Saudi Riyal (SAR), Chinese Yuan (CNY), Japanese Yen (JPY), Australian Dollar (AUD), Canadian Dollar (CAD) and Turkish Lira (TRY)."
+            "text": "Twelve currencies are supported: USD, EUR, GBP, PKR, INR, AED, SAR, CNY, JPY, CAD, AUD and CHF — the US dollar, euro, pound, Pakistani and Indian rupees, UAE dirham, Saudi riyal, Chinese yuan, Japanese yen, Canadian and Australian dollars, and Swiss franc. Any pair among them can be converted."
           }
         },
         {
           "@type": "Question",
-          "name": "Why does my bank show a different rate?",
+          "name": "How does the converter calculate a cross rate like PKR to AED?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Banks and money-transfer services add a spread (margin) on top of the mid-market rate, plus flat fees. The difference between the indicative rate here and your bank's rate is how they make money on the exchange — always compare the final amount you receive, not just the rate."
+            "text": "It converts through the US dollar. Your amount is divided by the source currency's stored rate to get dollars, then multiplied by the target currency's stored rate. For example, 10,000 rupees divided by 278 is about 35.97 dollars, times 3.67 gives about 132.02 dirhams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my bank give me less than this tool shows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Banks and transfer services add a spread, meaning a margin inside the rate, and often a flat fee as well. The difference between an indicative estimate and the amount finally credited is how the provider earns money. Compare providers by the final amount received, not the advertised rate."
           }
         },
         {
@@ -100,7 +100,55 @@
           "name": "Does the converter work offline?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. All conversion math runs locally in your browser, so the tool works without an internet connection. Note the rates are bundled reference values, so they won't reflect live market movements while you're offline."
+            "text": "Yes. The maths and the stored rates live inside the page, so once it has loaded the converter keeps working without an internet connection. Remember that offline results use the same frozen reference rates and cannot reflect any market movement happening meanwhile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private when I convert amounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All processing happens locally in your browser. Your amounts and currency choices are never uploaded, stored on a server, or linked to an identity. You can convert salary or business figures without them leaving your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the result rounded to two decimal places?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two decimals match how most currencies are actually paid, down to cents, pence or paisa. The tool rounds the final figure to two places for readability. For very large amounts, remember this rounding is tiny compared with the difference a live rate and fees will make."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert Turkish lira or other currencies not listed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with this tool. It supports only the twelve listed currencies, and Turkish lira is not among them. For other currencies, check your bank or a live-rate provider, and apply the same caution about spreads and fees before transacting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the mid-market rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The mid-market rate is the midpoint between the global buy and sell prices for a currency pair, and it is the fairest reference rate. Consumers rarely receive it exactly; providers quote a customer rate with a margin added. Indicative tools like this one sit near mid-market levels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I not rely on this converter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not rely on it for signing a contract, sending a large transfer, paying tuition, or any decision where a one or two percent difference matters. In those cases get a live quote, in writing, showing the final amount to be credited after all fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I get the best real exchange rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare at least two or three providers on the final received amount, avoid airport kiosks, consider specialist transfer services for remittances, and beware of zero-fee offers that hide a wide spread. For card spending abroad, choose to pay in the local currency rather than your home currency."
           }
         }
       ]
@@ -120,20 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-currency-converter"/></svg> Currency Converter</h1><p>Convert between 12 world currencies with indicative rates — for quick estimates, not official transactions. Useful for shopping and travel planning. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="currency-converter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Enter the amount you want to convert in the amount field at the top of the tool.</li><li>Select your source currency (for example USD) and your target currency (for example EUR) from the dropdown menus.</li><li>The converted result appears instantly. Use the swap button to reverse the currencies with one click.</li><li>Remember these are indicative rates for quick estimates — banks and transfer services add their own fees and margins on real transactions.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Are these live exchange rates?</summary><p>No. The rates built into this tool are indicative rates meant for quick estimates and travel planning. Live mid-market rates move every second; for an actual money transfer, always check your bank's or transfer provider's quoted rate including fees.</p></details><details><summary>Which currencies can I convert between?</summary><p>The tool supports 12 major world currencies: US Dollar (USD), Euro (EUR), British Pound (GBP), Pakistani Rupee (PKR), Indian Rupee (INR), UAE Dirham (AED), Saudi Riyal (SAR), Chinese Yuan (CNY), Japanese Yen (JPY), Australian Dollar (AUD), Canadian Dollar (CAD) and Turkish Lira (TRY).</p></details><details><summary>Why does my bank show a different rate?</summary><p>Banks and money-transfer services add a spread (margin) on top of the mid-market rate, plus flat fees. The difference between the indicative rate here and your bank's rate is how they make money on the exchange — always compare the final amount you receive, not just the rate.</p></details><details><summary>Does the converter work offline?</summary><p>Yes. All conversion math runs locally in your browser, so the tool works without an internet connection. Note the rates are bundled reference values, so they won't reflect live market movements while you're offline.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Open the converter and find the Amount field at the top of the tool box.</li><li>Type the amount you want to convert, replacing the default value of 100 if needed.</li><li>Open the From dropdown and select the currency you are converting from, such as PKR.</li><li>Open the To dropdown and select the currency you want the answer in, such as AED.</li><li>Read the note under the dropdowns reminding you that the rates are indicative and static.</li><li>Press the Convert button; the result does not update automatically as you type.</li><li>Read the result line, which shows your amount, both currency codes, and the converted figure.</li><li>Check the direction makes sense: converting into a stronger currency should give a smaller number.</li><li>To reverse the pair, swap the From and To selections yourself and press Convert again.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this currency converter really free?</summary><p>Yes. The converter is completely free with no limits, no signup, no account and no watermarks. You can run as many conversions as you like, on phone or computer, without paying anything or handing over an email address.</p></details><details><summary>Are these live exchange rates?</summary><p>No, and the page says so openly. The rates are static indicative values stored in the tool's code, not a live market feed. They are meant for estimates and planning. For an actual transfer or payment, always confirm the live rate and fees with your bank or transfer provider.</p></details><details><summary>Which currencies can I convert between?</summary><p>Twelve currencies are supported: USD, EUR, GBP, PKR, INR, AED, SAR, CNY, JPY, CAD, AUD and CHF — the US dollar, euro, pound, Pakistani and Indian rupees, UAE dirham, Saudi riyal, Chinese yuan, Japanese yen, Canadian and Australian dollars, and Swiss franc. Any pair among them can be converted.</p></details><details><summary>How does the converter calculate a cross rate like PKR to AED?</summary><p>It converts through the US dollar. Your amount is divided by the source currency's stored rate to get dollars, then multiplied by the target currency's stored rate. For example, 10,000 rupees divided by 278 is about 35.97 dollars, times 3.67 gives about 132.02 dirhams.</p></details><details><summary>Why does my bank give me less than this tool shows?</summary><p>Banks and transfer services add a spread, meaning a margin inside the rate, and often a flat fee as well. The difference between an indicative estimate and the amount finally credited is how the provider earns money. Compare providers by the final amount received, not the advertised rate.</p></details><details><summary>Does the converter work offline?</summary><p>Yes. The maths and the stored rates live inside the page, so once it has loaded the converter keeps working without an internet connection. Remember that offline results use the same frozen reference rates and cannot reflect any market movement happening meanwhile.</p></details><details><summary>Is my data private when I convert amounts?</summary><p>Yes. All processing happens locally in your browser. Your amounts and currency choices are never uploaded, stored on a server, or linked to an identity. You can convert salary or business figures without them leaving your device.</p></details><details><summary>Why is the result rounded to two decimal places?</summary><p>Two decimals match how most currencies are actually paid, down to cents, pence or paisa. The tool rounds the final figure to two places for readability. For very large amounts, remember this rounding is tiny compared with the difference a live rate and fees will make.</p></details><details><summary>Can I convert Turkish lira or other currencies not listed?</summary><p>Not with this tool. It supports only the twelve listed currencies, and Turkish lira is not among them. For other currencies, check your bank or a live-rate provider, and apply the same caution about spreads and fees before transacting.</p></details><details><summary>What is the mid-market rate?</summary><p>The mid-market rate is the midpoint between the global buy and sell prices for a currency pair, and it is the fairest reference rate. Consumers rarely receive it exactly; providers quote a customer rate with a margin added. Indicative tools like this one sit near mid-market levels.</p></details><details><summary>When should I not rely on this converter?</summary><p>Do not rely on it for signing a contract, sending a large transfer, paying tuition, or any decision where a one or two percent difference matters. In those cases get a live quote, in writing, showing the final amount to be credited after all fees.</p></details><details><summary>How can I get the best real exchange rate?</summary><p>Compare at least two or three providers on the final received amount, avoid airport kiosks, consider specialist transfer services for remittances, and beware of zero-fee offers that hide a wide spread. For card spending abroad, choose to pay in the local currency rather than your home currency.</p></details></div>
 <div class="tool-guide"><h2>Currency Converter — Complete Guide</h2>
-<p>Whether you're planning a trip abroad, shopping from an international store, or sending money to family, a quick currency conversion helps you understand what things really cost in your own money. This free currency converter turns any amount between 12 major world currencies instantly — right in your browser, with no signup and no data leaving your device.</p>
-<h3>How currency conversion works</h3>
-<p>Every conversion multiplies your amount by an exchange rate: the price of one currency expressed in another. If 1 USD = 278 PKR, then 50 USD converts to 13,900 PKR. Rates are quoted as pairs (USD/PKR, EUR/USD) and move constantly with global markets, interest-rate decisions, and economic news.</p>
-<h3>Indicative rates vs. real transaction rates</h3>
-<p>The rates in this tool are <strong>indicative</strong> — good enough for estimates, shopping comparisons, and travel budgeting. They are not the rate you'll get at a bank counter. Real transactions use either the <em>mid-market rate</em> (the midpoint between buy and sell prices, which you almost never get as a consumer) or a <em>customer rate</em> that includes the provider's margin. Banks typically add 1–4% over mid-market; airport kiosks can add far more. Money-transfer apps tend to be cheaper than banks but still take a cut.</p>
-<h3>Practical use cases</h3>
-<p><strong>Travel budgeting:</strong> Convert hotel prices, meal costs, and tour fees into your home currency before you fly, so there are no surprises. <strong>Online shopping:</strong> That gadget priced in dollars or dirhams — what does it really cost you after conversion? <strong>Freelancing:</strong> If clients pay in USD, EUR, or AED, convert invoices to your local currency to plan your month. <strong>Education:</strong> Students comparing tuition fees across countries can normalize everything into one currency.</p>
-<h3>Tips for getting the best rate</h3>
-<p>Compare at least two providers before any large transfer — the cheapest headline rate isn't always cheapest after fees. Avoid exchanging cash at airports unless you must. For recurring transfers (salary, family support), look at specialist transfer services rather than your bank. And never make a big financial decision on an indicative rate alone: confirm the final credited amount in writing first.</p>
-<h3>Privacy note</h3>
-<p>Unlike bank apps and rate websites that log every conversion you run, this tool processes everything locally. Your amounts and currency pairs never touch a server — handy when you're converting salary figures or business amounts you'd rather keep private.</p></div>
+<p>Whether you are pricing a hotel room abroad, checking what a freelance invoice is worth at home, or estimating how much money will reach your family, a currency converter answers one simple question: what is this amount worth in another currency? This free converter handles twelve major world currencies instantly in your browser, with no signup and no data leaving your device. This guide explains honestly where its rates come from, how the maths works, and when you should trust the result and when you should check a bank instead.</p>
+<h3>What a currency converter actually does</h3>
+<p>A currency converter multiplies an amount in one currency by an exchange rate to express the same value in another currency. An exchange rate is simply the price of one currency written in terms of another: if one US dollar buys 278 Pakistani rupees, the USD/PKR rate is 278, and 50 dollars convert to 13,900 rupees. Nothing physical changes hands inside the tool; it is arithmetic, not a transaction. That distinction matters, because the number you see is an estimate of value at a particular rate, while actually exchanging money involves a provider, a fee, and a rate that provider chooses to offer you.</p>
+<h3>Where this tool's rates come from — the honest answer</h3>
+<p>The rates in this converter are static, indicative reference values built directly into the page's code. They are not fetched live from a bank, an exchange, or a market data feed, and they do not update while you watch. Each currency is stored as a fixed figure against the US dollar — for example the euro at 0.92, the pound at 0.79, the Pakistani rupee at 278 and the Japanese yen at 149.8. Because the values are frozen in the code, they slowly drift away from the real market over weeks and months. Treat every result as a planning estimate, never as a quote you can transact at.</p>
+<h3>The twelve supported currencies</h3>
+<p>The converter covers twelve widely used currencies: the US dollar (USD), euro (EUR), British pound (GBP), Pakistani rupee (PKR), Indian rupee (INR), UAE dirham (AED), Saudi riyal (SAR), Chinese yuan (CNY), Japanese yen (JPY), Canadian dollar (CAD), Australian dollar (AUD) and Swiss franc (CHF). These cover the most common travel, trade, remittance and freelancing routes for this site's visitors, especially money moving between Pakistan, India, the Gulf states, Europe and North America. If you need a currency outside this list — Turkish lira, for example, is not included — you will need a bank or a live-rate service for that pair.</p>
+<h3>How the conversion maths works</h3>
+<p>Every conversion passes through the US dollar as a common base. The tool divides your amount by the stored rate of the source currency, which converts it into dollars, then multiplies by the stored rate of the target currency. Converting 10,000 Pakistani rupees to UAE dirhams therefore works as 10,000 divided by 278, giving about 35.97 dollars, multiplied by 3.67, giving about 132.02 dirhams. This cross-rate method means any pair among the twelve currencies can be converted, even pairs like yen to rupees that are rarely quoted directly. The result is rounded to two decimal places, the standard for most currencies.</p>
+<h3>Reading the result correctly</h3>
+<p>When you press Convert, the tool shows a line such as 100 USD = 92.00 EUR, using the amount you typed and the two currencies you selected. The default view starts with 100 US dollars converting to euros, so change the amount and both dropdowns before trusting what you see. There is no automatic recalculation and no swap button: if you change a field after converting, press Convert again to refresh the answer, and to reverse a pair simply exchange the From and To selections yourself. Always sanity-check the direction — converting rupees to dollars should produce a much smaller number, not a larger one.</p>
+<h3>Indicative rates versus real transaction rates</h3>
+<p>Real exchange rates come in layers. The mid-market rate is the midpoint between global buy and sell prices and is the fairest reference, but ordinary customers almost never receive it. Banks, exchange bureaus and transfer apps each add a spread — a margin hidden inside the rate — plus sometimes a flat fee. A bank might add one to four percent over mid-market, an airport kiosk far more, while specialist transfer services usually sit somewhere in between. This tool's frozen reference rates sit near historical mid-market levels, so the gap between its answer and a provider's final credited amount is roughly the provider's margin plus fees.</p>
+<h3>Why your bank shows a different number</h3>
+<p>If your bank's figure differs from this converter, that is expected and does not mean either number is broken. The bank is quoting a customer rate that includes its profit margin, may have moved since this page's rates were set, and may subtract a sending or receiving fee before the money lands. Card payments add another layer: your card network converts at its own rate and your bank may add a foreign-transaction percentage on top. The only fair comparison between providers is the final amount that arrives in the recipient's hands for the same amount sent, including every fee, not the headline rate alone.</p>
+<h3>Planning travel money with estimates</h3>
+<p>For travel, an indicative converter is exactly the right tool. Convert hotel nightly rates, train fares, meal prices and attraction tickets into your home currency while planning, and you can build a realistic daily budget before you fly. A room at 120 euros, meals at 40 euros a day and transport at 15 euros becomes a clear weekly total in rupees or dollars. Add a safety margin of five to ten percent for rate movement and card fees, carry a small amount of local cash for places that refuse cards, and avoid airport exchange counters where the spread is usually the worst you will be offered.</p>
+<h3>Freelancing, shopping and tuition use cases</h3>
+<p>Freelancers paid in dollars, euros or dirhams can convert an invoice into local currency to judge whether a project covers rent and bills, remembering that the bank will credit slightly less than the estimate. Online shoppers can check what a price in pounds or yuan really means before paying, then add shipping, customs duty and card fees for the true landed cost. Students comparing tuition in Canada, Australia or Germany can normalise every fee into one currency and compare fairly. In each case the converter's job is comparison and planning; the final contract, invoice or payment should always use the provider's live figure.</p>
+<h3>Common mistakes to avoid</h3>
+<p>The most frequent error is converting in the wrong direction and budgeting with a number that is wildly too large or small, so check that strong currencies produce smaller figures when converting into them. A second mistake is treating an indicative result as guaranteed money and committing to a purchase or transfer without confirming the live rate. A third is forgetting fees: a transfer that looks cheaper by rate can cost more after flat charges, especially on small amounts. Finally, do not compare a rate from one day with a quote from another and call the difference a fee — markets move, sometimes sharply, on economic news.</p>
+<h3>Privacy: your amounts stay on your device</h3>
+<p>Every calculation in this converter runs locally in your browser using the rates stored in the page. The amounts you type and the currency pairs you choose are never sent to a server, logged, or tied to an account, because there is no account and no network request behind the Convert button. That matters when you are converting a salary, a business invoice or a family remittance you would rather keep to yourself. The page also keeps working without an internet connection once loaded, although its frozen rates obviously cannot reflect market movements while you are offline.</p>
+<h3>A short history of exchange rates</h3>
+<p>For most of the twentieth century, major currencies were pegged to gold or to the US dollar under the Bretton Woods system, so rates barely moved and conversion was simple. That system collapsed in the early 1970s, and most large currencies now float, their prices set every second by global trading. Some currencies remain pegged — the UAE dirham and Saudi riyal are fixed against the dollar, which is why their rates in this tool stay accurate for long periods. Floating currencies like the rupee, pound and yen move daily, which is precisely why a static reference rate must be read as an estimate.</p>
+</div>
 <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Step-by-step tutorial</h2><p style="margin:0">New to this tool? Read our <a href="../blog/how-to-currency-converter-online.html">step-by-step guide to converting currencies online</a> — with worked examples and practical tips.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate exact age in years, months, days — plus total days lived.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Calculator</h3><p>Compute Body Mass Index and see your health category.</p></a><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Loan / EMI Calculator</h3><p>Calculate monthly loan payments, total interest and total payable.</p></a></div></div>
 </div>

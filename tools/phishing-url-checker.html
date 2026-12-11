@@ -60,39 +60,79 @@
           "name": "Is it really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. The checker is free to use as often as you need, with no signup, no account and no limit on the number of links you test."
           }
         },
         {
           "@type": "Question",
-          "name": "Is a \"Safe\" result a guarantee?",
+          "name": "Is the link I paste sent to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. This is a first-pass heuristic check only — it cannot guarantee a site is legitimate. When in doubt, never enter passwords or payment details."
+            "text": "No. The address is analysed locally in your browser by a set of pattern checks. The tool does not upload the URL, and it does not visit the website for you."
           }
         },
         {
           "@type": "Question",
-          "name": "Is a \"Safe\" result a guarantee?",
+          "name": "Is a \"Looks Safe\" result a guarantee?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. This is a first-pass heuristic check only \u2014 it cannot guarantee a site is legitimate. When in doubt, never enter passwords or payment details."
+            "text": "No. It only means none of the built-in warning patterns were found. A brand-new scam site can still look clean, so never enter passwords or payment details just because a link scored well."
           }
         },
         {
           "@type": "Question",
-          "name": "What tricks do phishing links use?",
+          "name": "Does the checker open or visit the suspicious site?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Common tricks include lookalike characters (paypa1.com), extra subdomains (secure.paypal.evil.com), URL shorteners hiding the destination, IP addresses instead of domain names, and urgent language pressuring you to act fast."
+            "text": "No. It reads the text of the address only. It never loads the page, follows redirects or downloads anything, which is why checking a link here is safer than clicking it to see where it goes."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I check shortened URLs like bit.ly links?",
+          "name": "Can I check shortened links such as bit.ly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes \u2014 paste the shortened link and the tool will flag the hidden destination as a risk factor. For extra safety, use a URL expander to reveal the real address before deciding to visit it."
+            "text": "Yes. Paste the short link and the tool adds risk points because the real destination is hidden. It cannot reveal where the short link leads, so treat a shortened address from an unknown sender with extra caution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does HTTPS mean a site is genuine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. HTTPS only means the connection is encrypted; scammers can get certificates for fake sites too. This checker rewards HTTPS with no risk points, but the other checks still matter just as much."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is an IP address instead of a domain name flagged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Legitimate banks, shops and email services almost always use a recognisable domain name. A bare number address hides who owns the site and is a classic phishing shortcut, so it adds 25 risk points."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the \"@\" warning mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a web address, everything before an \"@\" sign can be decoration, while the browser actually goes to the host after it. A link can therefore display a trusted name first and still lead somewhere else, which is why \"@\" adds 25 points."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I read the risk score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Below 25 is labelled \"Looks Safe\", 25 to 59 is \"Suspicious\", and 60 or more is \"Dangerous\". Always read the individual warnings too, because one serious warning can matter more than the total suggests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I paste an address without \"https://\" at the start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool adds \"http://\" automatically so it can still parse the address, but that also means the HTTPS check will warn. For the fairest result, paste the link exactly as you received it."
           }
         },
         {
@@ -100,7 +140,15 @@
           "name": "What should I do if a link is flagged as risky?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Don't click it. If it claims to be from your bank or a service you use, open that service's official site or app yourself by typing the address manually. Report phishing emails to your email provider and, for financial scams, to your local cybercrime authority."
+            "text": "Do not click it and do not enter any details. If it claims to be from your bank or another service, open that service's official app or type its known address yourself, and report the message as phishing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a clean-looking domain still be a phishing site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Attackers register fresh domains that contain no obvious tricks, and they can also compromise real websites. This checker is a first screen, not a verdict, so sender, context and urgency still deserve your judgement."
           }
         }
       ]
@@ -120,28 +168,33 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-phishing-url-checker"/></svg> Phishing URL Checker</h1><p>Analyze a URL for phishing risk with client-side heuristics — suspicious TLDs, IP hosts, URL shorteners and more. A useful first-pass check before clicking unknown links. Free, unlimited, private.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="phishing-url-checker"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste the suspicious URL into the box — include the full address, starting with http.</li><li>Click <strong>Check URL</strong> to run the heuristic analysis in your browser.</li><li>Read the risk score and each individual check (lookalike characters, IP address, suspicious TLD, etc.).</li><li>If anything looks risky, do NOT visit the link — verify the sender through an official channel instead.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is a "Safe" result a guarantee?</summary><p>No. This is a first-pass heuristic check only — it cannot guarantee a site is legitimate. When in doubt, never enter passwords or payment details.</p></details><details><summary>Is a "Safe" result a guarantee?</summary><p>No. This is a first-pass heuristic check only — it cannot guarantee a site is legitimate. When in doubt, never enter passwords or payment details.</p></details><details><summary>What tricks do phishing links use?</summary><p>Common tricks include lookalike characters (paypa1.com), extra subdomains (secure.paypal.evil.com), URL shorteners hiding the destination, IP addresses instead of domain names, and urgent language pressuring you to act fast.</p></details><details><summary>Can I check shortened URLs like bit.ly links?</summary><p>Yes — paste the shortened link and the tool will flag the hidden destination as a risk factor. For extra safety, use a URL expander to reveal the real address before deciding to visit it.</p></details><details><summary>What should I do if a link is flagged as risky?</summary><p>Don't click it. If it claims to be from your bank or a service you use, open that service's official site or app yourself by typing the address manually. Report phishing emails to your email provider and, for financial scams, to your local cybercrime authority.</p></details></div>
-<div class="tool-guide" style="margin:24px 0"><h2>Phishing URL Checker — Complete Guide</h2><p>Phishing is the most common way accounts get stolen: a fake login page that looks exactly like your bank, email, or social media. A <strong>Phishing URL Checker</strong> gives you a fast first opinion on any suspicious link before you risk clicking it.</p>
-<h3>How the check works</h3>
-<p>The tool runs a set of heuristic tests entirely in your browser — nothing is sent anywhere. It looks for red flags that real phishers rely on: IP addresses used instead of domain names, lookalike Unicode characters, excessive subdomains, suspicious top-level domains, mismatched brand names, URL shorteners, and dangerous patterns like "@" tricks or punycode. Each failed check raises the risk score.</p>
-<h3>Reading the result</h3>
-<ul>
-<li><strong>Low risk:</strong> no obvious tricks found — still stay alert, since new phishing domains appear every hour.</li>
-<li><strong>Medium risk:</strong> one or two suspicious traits. Treat the link as guilty until proven innocent.</li>
-<li><strong>High risk:</strong> multiple phishing hallmarks. Do not visit, do not enter any credentials.</li>
-</ul>
-<h3>Real-world scenarios</h3>
-<ul>
-<li><strong>"Your account will be suspended" emails:</strong> paste the link before clicking. Legitimate companies never ask you to log in from an email link under threat.</li>
-<li><strong>Package delivery SMS:</strong> scammers impersonate couriers with "pay a small fee" links. Check the URL, then track your parcel on the courier's real site.</li>
-<li><strong>Social media DMs:</strong> "Is this you in this video?" links from friends whose accounts were hijacked. Verify with the friend first.</li>
-</ul>
-<h3>Limitations</h3>
-<p>Heuristics can't catch everything — a freshly registered clean-looking domain can still host a phishing page, and a legitimate site can trip a heuristic. This tool is a safety net, not a verdict. Your best defenses remain: type addresses manually, use a password manager (it won't autofill on fake domains), and enable two-factor authentication everywhere.</p><h3>Why phishing works</h3>
-<p>Phishing exploits trust and urgency, not technical brilliance. Attackers impersonate brands you already trust, manufacture deadlines ("verify within 24 hours"), and rely on the fact that most people skim links instead of reading them. Knowing the playbook — authority, scarcity, fear — makes the tricks visible before you click.</p>
-<h3>Beyond the link check</h3>
-<p>Pair this tool with good habits: hover to preview links on desktop, long-press on mobile, and check the sender's actual address — not just the display name. Keep your browser updated, since modern browsers block many known phishing domains automatically.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Copy the suspicious link without opening it: right-click it on a computer, or long-press it on a phone, and choose the copy-link option.</li><li>Paste the complete address into the "URL to analyze" box, including any part after the domain name, because the checks read the whole address.</li><li>Look at the pasted text once before checking, so you can spot a cut-off link or extra words copied from the message around it.</li><li>Click "Check URL" and wait for the coloured result panel to appear below the button; the analysis itself runs instantly in your browser.</li><li>Read the headline first: "Looks Safe", "Suspicious" or "Dangerous", together with the risk score out of 100.</li><li>Then read every line underneath, because each check is labelled "Pass" or "Warning" and warnings show how many risk points they added.</li><li>Compare the domain spelling letter by letter with the real service you expected, especially where a warning mentions brands, hyphens or unusual characters.</li><li>If anything is flagged, do not sign in through that link; open the official app or type the known address yourself instead.</li><li>Delete or report the message through your email or messaging app, and check any other link from the same sender separately before trusting it.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes. The checker is free to use as often as you need, with no signup, no account and no limit on the number of links you test.</p></details><details><summary>Is the link I paste sent to a server?</summary><p>No. The address is analysed locally in your browser by a set of pattern checks. The tool does not upload the URL, and it does not visit the website for you.</p></details><details><summary>Is a "Looks Safe" result a guarantee?</summary><p>No. It only means none of the built-in warning patterns were found. A brand-new scam site can still look clean, so never enter passwords or payment details just because a link scored well.</p></details><details><summary>Does the checker open or visit the suspicious site?</summary><p>No. It reads the text of the address only. It never loads the page, follows redirects or downloads anything, which is why checking a link here is safer than clicking it to see where it goes.</p></details><details><summary>Can I check shortened links such as bit.ly?</summary><p>Yes. Paste the short link and the tool adds risk points because the real destination is hidden. It cannot reveal where the short link leads, so treat a shortened address from an unknown sender with extra caution.</p></details><details><summary>Does HTTPS mean a site is genuine?</summary><p>No. HTTPS only means the connection is encrypted; scammers can get certificates for fake sites too. This checker rewards HTTPS with no risk points, but the other checks still matter just as much.</p></details><details><summary>Why is an IP address instead of a domain name flagged?</summary><p>Legitimate banks, shops and email services almost always use a recognisable domain name. A bare number address hides who owns the site and is a classic phishing shortcut, so it adds 25 risk points.</p></details><details><summary>What does the "@" warning mean?</summary><p>In a web address, everything before an "@" sign can be decoration, while the browser actually goes to the host after it. A link can therefore display a trusted name first and still lead somewhere else, which is why "@" adds 25 points.</p></details><details><summary>How should I read the risk score?</summary><p>Below 25 is labelled "Looks Safe", 25 to 59 is "Suspicious", and 60 or more is "Dangerous". Always read the individual warnings too, because one serious warning can matter more than the total suggests.</p></details><details><summary>What if I paste an address without "https://" at the start?</summary><p>The tool adds "http://" automatically so it can still parse the address, but that also means the HTTPS check will warn. For the fairest result, paste the link exactly as you received it.</p></details><details><summary>What should I do if a link is flagged as risky?</summary><p>Do not click it and do not enter any details. If it claims to be from your bank or another service, open that service's official app or type its known address yourself, and report the message as phishing.</p></details><details><summary>Can a clean-looking domain still be a phishing site?</summary><p>Yes. Attackers register fresh domains that contain no obvious tricks, and they can also compromise real websites. This checker is a first screen, not a verdict, so sender, context and urgency still deserve your judgement.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Phishing URL Checker — Complete Guide</h2>
+<h3>What this checker does</h3>
+<p>Phishing is the trick of imitating a trusted service — a bank, a courier, an email provider — so that you hand over your password or card details on a fake page. The link is usually where the trick is visible, because the attacker controls the page design but cannot use the real company's exact domain name. This tool examines the text of a web address and looks for the patterns attackers rely on: hidden destinations, lookalike names, raw number addresses and pressure-built domains. It gives you a risk score and a plain-language list of what it found, so you can decide before you click rather than after you have typed your password into the wrong place.</p>
+<h3>Anatomy of a web address</h3>
+<p>Every URL has parts, and knowing them makes the warnings below easy to read. In "https://www.example.com/login", "https" is the scheme, "www.example.com" is the host, and "/login" is the path. The host is the part that decides whose computer you are really talking to, so it deserves the closest look. Attackers decorate the path and subdomains with reassuring words such as "secure" and "verify", hoping your eye stops there. The registrable domain — "example.com" in this case — is the identity that matters. Read addresses from the right of the host backwards: the ending tells you the true owner, not the comforting words placed in front of it.</p>
+<h3>The HTTPS check</h3>
+<p>The first test asks whether the address uses HTTPS, the encrypted form of the web protocol. If it does, the check passes with no points; if the link uses plain HTTP, it adds 25 risk points, because anything you type — passwords included — would travel unencrypted. Treat this as a hygiene signal, not proof of honesty. Certificates are free and automated, so a convincing fake bank page can happily show a padlock. The absence of HTTPS is a strong reason to stop, especially on any page asking you to sign in or pay. Its presence simply removes one problem; the remaining checks decide whether the address itself looks trustworthy.</p>
+<h3>Raw IP addresses as hosts</h3>
+<p>Normal services publish a domain name you can recognise and remember. When the host is instead a bare number such as "192.168.1.1", the checker adds 25 points. A number address hides the owner, costs the attacker nothing to abandon, and is almost never how a real bank or shop invites customers to sign in. There are harmless technical uses for IP addresses, such as reaching a router's settings page on your own network, but a login or payment request arriving by message should never point to one. If a delivery, banking or account-warning message links to numbers rather than a name, treat it as hostile until the real company confirms otherwise through its official channels.</p>
+<h3>Too many subdomains</h3>
+<p>Subdomains are the labels before the main domain, and they are free for the domain owner to invent. That makes them a favourite disguise: "secure.paypal.evil-example.com" puts a famous brand where a hurried reader looks first, while the true domain sits at the end. This checker counts the parts of the host and adds 15 points when there are more than three. Ordinary addresses such as "www.example.com" or "mail.example.com" pass, while stacked labels such as "login.secure.account.example-verify.com" warn. The warning alone does not prove fraud — some large services use deep subdomains legitimately — but combined with a brand name that is not the final domain, it is one of the clearest phishing signatures there is.</p>
+<h3>Suspicious top-level domains</h3>
+<p>The ending of a domain — ".com", ".org", ".pk" — is its top-level domain. Some endings are cheap, lightly policed and therefore heavily abused for throwaway scam sites. This checker keeps a list of them, including .tk, .ml, .ga, .cf, .gq, .xyz, .top, .click, .link, .work and .loan, and adds 20 points when a host ends with one. That is a statistical warning, not an accusation: honest small sites also use these endings because they are inexpensive. The point is context. A neighbourhood blog on a .xyz address is unremarkable; a message claiming your bank account is locked, linking to a .xyz address, has two strikes against it before you read another word.</p>
+<h3>The "@" trick and brand-like hyphens</h3>
+<p>Two checks target deliberate impersonation. The first looks for an "@" anywhere in the address and adds 25 points, because browsers treat the text before "@" as user information and connect to the host after it — so "https://yourbank.com@evil-example.com" goes to the attacker's site while displaying your bank's name first. The second check fires when a host contains a hyphen together with words such as paypal, apple, google, amazon, bank, login, secure, account or verify, adding 25 points for patterns like "paypal-secure-login". Real companies occasionally use hyphens, but a hyphenated string of trust words is how attackers register names that read as official at a glance. Either warning on a sign-in link should end the conversation.</p>
+<h3>Shortened links hide the destination</h3>
+<p>Services such as bit.ly, tinyurl.com, t.co, goo.gl, ow.ly, is.gd, buff.ly, adf.ly and shorte.st turn a long address into a short one that redirects elsewhere. The checker recognises these hosts and adds 15 points, because the one thing you need to judge — the final domain — is exactly what a shortener conceals. Short links have honest uses in social posts and printed material, so the warning is about blindness, not guilt. Notice the arithmetic: a short HTTPS link with no other problems scores 15, which still falls in the "Looks Safe" band. That is why you should read the warning lines, not just the headline. From an unknown sender, a hidden destination deserves suspicion whatever the total says.</p>
+<h3>Length, non-Latin characters and mixed numbers</h3>
+<p>Three smaller checks catch addresses built to confuse. A URL longer than 120 characters adds 10 points, because very long addresses can push the real domain out of sight on a phone screen. Characters from Cyrillic, Greek, Japanese or Chinese scripts in the address add 20 points, since lookalike letters from other alphabets are used in homograph attacks that imitate a famous name almost perfectly. Finally, digits mixed into a host that also contains login, secure, verify, account or bank add 10 points, catching names like "secure-login2" style imitations. None of these is decisive alone — long links with tracking codes are common in real email — but each one is a reason to slow down and read the domain carefully.</p>
+<h3>Reading the score and the findings</h3>
+<p>Each warning adds its points, the total is capped at 100, and the headline follows three bands: under 25 "Looks Safe", 25 to 59 "Suspicious", and 60 or above "Dangerous". Underneath, every check is listed as "Pass" in green or "Warning" in red, with the points each warning contributed, so you can see exactly why the score is what it is. A plain "https://www.example.com/login" passes everything and scores 0. A link like "https://paypal-secure-login.xyz" collects 25 for the brand-hyphen pattern and 20 for the ending, scoring 45 — firmly suspicious. Use the bands as a triage: safe means no known tricks, suspicious means verify through official channels, dangerous means do not visit at all.</p>
+<h3>Worked examples worth remembering</h3>
+<p>Consider three addresses. First, "http://192.168.1.1/login": no HTTPS adds 25, a raw IP host adds 25, and the four number parts also trip the subdomain check for 15 more — 65 in total, labelled "Dangerous". Second, "https://secure.paypal.evil-example.com": HTTPS passes, but four host parts add 15 and the hyphen combined with "secure" adds 25, giving 40, "Suspicious" — exactly right, because the real domain is not PayPal at all. Third, a shortened "https://bit.ly/abc123" scores only 15 for the hidden destination. The lesson across all three is that the individual warnings tell the story; the score is a summary, and a low score with a warning still deserves a second thought.</p>
+<h3>Limitations, privacy and what to do next</h3>
+<p>This checker reads the address text only. It does not visit the site, follow redirects, check domain age or compare against live blocklists, so a fresh scam domain with a clean name can pass, and an honest site can occasionally warn. If you paste something that is not a recognisable address at all, it simply replies that the URL does not look valid. Everything runs locally in your browser: the link is never sent anywhere, which matters when the link itself contains personal tokens. Whatever the result, keep the habits that actually protect accounts — open banking and email through their official apps, use a password manager that refuses to autofill on the wrong domain, keep two-factor authentication on, and treat urgency in a message as a warning sign in itself.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./security-headers-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-security-headers-checker"/></svg></div><h3>Security Headers Checker</h3><p>Check a website's security headers and learn what they mean.</p></a><a class="tool-card" href="./ip-lookup.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-ip-lookup"/></svg></div><h3>IP Lookup</h3><p>Look up any IP address or domain — city, country, ISP.</p></a><a class="tool-card" href="./password-strength-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-password-strength-checker"/></svg></div><h3>Password Strength Checker</h3><p>Score your password live with crack-time estimates.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-phishing-url-checker-online.html"><h3>How to Check a URL for Phishing Risk Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Screen suspicious links with a free phishing URL checker. Step-by-step 2026 guide: heuristic checks, reading the risk score, and what to do when a link looks dangerous.</p></a><a class="tool-card" href="../blog/how-to-security-headers-checker-online.html"><h3>How to Check Website Security Headers Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Audit any website's HTTP security headers — HSTS, CSP, X-Frame-Options and more — with a free checker. Step-by-step 2026 guide for owners and the curious.</p></a><a class="tool-card" href="../blog/how-to-ip-lookup-online.html"><h3>How to Look Up an IP Address Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Find the approximate location, ISP and timezone of any IP or domain with a free IP lookup tool. Step-by-step 2026 guide with honest accuracy notes.</p></a></div></div>

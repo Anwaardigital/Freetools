@@ -57,50 +57,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is it really free?",
+          "name": "Is this colour picker really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes. It is completely free with no limits, no signup and no watermarks. Pick as many colours as you like and copy their codes without creating an account or paying anything."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my data private?",
+          "name": "What colour does the picker start with?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "It starts on a medium blue, HEX #2563eb, which is RGB 37, 99, 235. Click or tap the colour control to open your browser's native picker and choose any other colour; the preview and codes update live as you move."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the difference between HEX, RGB, and HSL?",
+          "name": "What is the difference between HEX and RGB?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "HEX (#FF5733) is a compact way to write RGB values — the same color in three notations. RGB (255, 87, 51) describes red/green/blue light intensities. HSL (11°, 100%, 60%) describes hue, saturation, and lightness, which many designers find more intuitive for adjusting colors. They are interchangeable; pick whichever your tool needs."
+            "text": "They are two spellings of the same colour. HEX writes red, green and blue as hexadecimal pairs, like #2563eb. RGB writes the same three channels as decimal numbers from 0 to 255, like 37, 99, 235. CSS accepts both forms."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I pick colors that go well together?",
+          "name": "How do I copy the colour code?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Start with one base color, then try its complement (opposite on the color wheel) for high contrast, analogous neighbors for harmony, or a triadic trio for vibrant balance. The palette generator beside the picker can build these schemes automatically from your chosen color."
+            "text": "Press the Copy HEX button and the current HEX code, including the hash sign, is placed on your clipboard. Paste it into your CSS, design tool or document. The RGB values are shown in the result line if you need those instead."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the eyedropper tool and how do I use it?",
+          "name": "Can I pick a colour with transparency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The eyedropper lets you sample any color visible on your screen — click it, then click any pixel in the browser window to capture that exact color's codes. Perfect for matching brand colors from a logo or borrowing inspiration from a website you admire."
+            "text": "Not directly. The browser's native colour control chooses fully opaque colours in the sRGB space. If you need transparency, take the RGB values shown and use them in CSS with an alpha channel, for example rgba(37, 99, 235, 0.5) for half-transparent blue."
           }
         },
         {
           "@type": "Question",
-          "name": "Why does my color look different on another screen?",
+          "name": "Why does the picker look different on my phone and computer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Displays vary in brightness, contrast, and color calibration — a color tuned on a phone may look washed out on a cheap monitor. For critical brand work, check colors on multiple devices and consider formal color profiles (sRGB is the safe web standard)."
+            "text": "The tool uses your browser and operating system's built-in colour control, so its appearance and extras, such as recent-colour palettes, depend on your device. The HEX and RGB results mean exactly the same thing everywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the picker give HSL or CMYK values?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, it reports HEX and RGB, the two formats web work needs most. For print, remember CMYK inks cannot reproduce every screen colour, so use the screen code as a starting point and request a printed proof from your printer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I choose colours that are easy to read?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep strong contrast between text and background: dark text on light colours, white text on deep colours, and a contrast ratio of at least 4.5 to 1 for normal text. Avoid light grey text on white, however stylish it looks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I type a HEX code instead of picking visually?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The native control on most systems lets you type or paste a HEX value inside the picker dialog itself. Open the control and look for a hex field; the preview and readout here will update to match what you enter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private while picking colours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Everything runs locally in your browser. Your chosen colours are never uploaded, stored or tracked, and the tool works offline once the page has loaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my colour look different when printed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Screens mix red, green and blue light, while printers mix cyan, magenta, yellow and black ink, which covers a smaller range. Vivid screen colours often print duller, so always proof important print work before a full run."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes a colour palette look professional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small set of related colours used consistently: one primary, one accent, dark and light neutrals, plus darker and lighter shades of the primary for states and backgrounds. Reusing exact codes everywhere matters more than finding a perfect single shade."
           }
         }
       ]
@@ -120,19 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-color-picker"/></svg> Color Picker</h1><p>Pick colors visually and get instant HEX + RGB values to copy. Useful for designers and developers matching brand colors. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="color-picker"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Click anywhere on the color spectrum or drag the selector to pick a hue visually.</li><li>Fine-tune with the brightness/saturation slider, or type exact values into the HEX, RGB, or HSL fields.</li><li>See your color displayed large with all its codes (HEX, RGB, HSL, CMYK) ready to copy.</li><li>Click any code to copy it, or save colors to your palette for the session.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What is the difference between HEX, RGB, and HSL?</summary><p>HEX (#FF5733) is a compact way to write RGB values — the same color in three notations. RGB (255, 87, 51) describes red/green/blue light intensities. HSL (11°, 100%, 60%) describes hue, saturation, and lightness, which many designers find more intuitive for adjusting colors. They are interchangeable; pick whichever your tool needs.</p></details><details><summary>How do I pick colors that go well together?</summary><p>Start with one base color, then try its complement (opposite on the color wheel) for high contrast, analogous neighbors for harmony, or a triadic trio for vibrant balance. The palette generator beside the picker can build these schemes automatically from your chosen color.</p></details><details><summary>What is the eyedropper tool and how do I use it?</summary><p>The eyedropper lets you sample any color visible on your screen — click it, then click any pixel in the browser window to capture that exact color's codes. Perfect for matching brand colors from a logo or borrowing inspiration from a website you admire.</p></details><details><summary>Why does my color look different on another screen?</summary><p>Displays vary in brightness, contrast, and color calibration — a color tuned on a phone may look washed out on a cheap monitor. For critical brand work, check colors on multiple devices and consider formal color profiles (sRGB is the safe web standard).</p></details></div>
-<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0"> Complete Guide to Picking Colors Like a Designer</h2><p>Color is the fastest emotional signal in design — visitors form opinions about a website in milliseconds, and color does most of that talking. Yet most people pick colors by vague feeling and hope. This guide gives you the working knowledge: color models, harmony rules, accessibility, and practical workflows.</p>
-<h3>Color models, demystified</h3>
-<p><strong>HEX</strong> (#3B82F6) is RGB written compactly — six hexadecimal digits for red, green, blue. It is the lingua franca of web CSS. <strong>RGB</strong> (59, 130, 246) is the same data in decimal, used in design tools and canvas code. <strong>HSL</strong> (217°, 91%, 60%) reframes color as hue (position on the wheel), saturation (intensity), and lightness — far easier for humans: "make it a bit darker" is just lowering L. <strong>CMYK</strong> is for print, not screens — ignore it unless you are sending something to a printer. Convert freely; the color is identical, only the notation changes.</p>
-<h3>Harmony: colors that belong together</h3>
-<p>The color wheel is your cheat sheet. <strong>Complementary</strong> pairs (opposites: blue/orange) create maximum energy and contrast — great for CTAs. <strong>Analogous</strong> groups (neighbors: blue/teal/green) feel calm and cohesive — great for backgrounds. <strong>Triadic</strong> trios (evenly spaced: red/yellow/blue) feel playful and bold. <strong>Monochromatic</strong> schemes (one hue, varied lightness) look effortlessly sophisticated. Rule of thumb: pick one dominant color, one supporting color, and one accent — then stop. Most ugly palettes fail from too many colors, not wrong ones.</p>
-<h3>The 60-30-10 rule</h3>
-<p>Interior designers swear by it and it works on screens too: 60% dominant color (backgrounds), 30% secondary (sections, cards), 10% accent (buttons, links, highlights). It guarantees balance no matter which hues you choose.</p>
-<h3>Accessibility is not optional</h3>
-<p>About 1 in 12 men has some color-vision deficiency. Never encode meaning in color alone — pair it with labels, icons, or patterns. For text, check contrast ratios (4.5:1 minimum for body text per WCAG); our Contrast Checker tool verifies this in one click. Dark text on light backgrounds remains the most readable combination ever tested.</p>
-<h3>Workflow tips</h3>
-<p>Sample real-world inspiration with the eyedropper — brand logos, photographs, movie posters. Build a small palette (3–5 colors) and reuse it everywhere for instant visual consistency. Name your colors ("brand blue", "alert red") in your notes so the whole team uses the same values. And when in doubt, steal from nature: sunsets, forests, and oceans have perfected palettes over millions of years.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Look at the colour control at the top of the tool; it starts on a medium blue, #2563eb.</li><li>Click or tap the control to open your browser or device's native colour picker.</li><li>Move within the spectrum or shade area until the colour looks close to what you want.</li><li>Watch the large preview block below the control; it updates live as you adjust.</li><li>Read the result line to see the exact HEX code and the RGB numbers for your colour.</li><li>Fine-tune in the picker if the preview looks too bright, too dark or too saturated at full size.</li><li>Close the picker when you are satisfied; the preview and codes stay on screen.</li><li>Press Copy HEX to copy the code, including the hash sign, to your clipboard.</li><li>Paste the code into your CSS, design tool or document, and note it down for consistent reuse.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this colour picker really free?</summary><p>Yes. It is completely free with no limits, no signup and no watermarks. Pick as many colours as you like and copy their codes without creating an account or paying anything.</p></details><details><summary>What colour does the picker start with?</summary><p>It starts on a medium blue, HEX #2563eb, which is RGB 37, 99, 235. Click or tap the colour control to open your browser's native picker and choose any other colour; the preview and codes update live as you move.</p></details><details><summary>What is the difference between HEX and RGB?</summary><p>They are two spellings of the same colour. HEX writes red, green and blue as hexadecimal pairs, like #2563eb. RGB writes the same three channels as decimal numbers from 0 to 255, like 37, 99, 235. CSS accepts both forms.</p></details><details><summary>How do I copy the colour code?</summary><p>Press the Copy HEX button and the current HEX code, including the hash sign, is placed on your clipboard. Paste it into your CSS, design tool or document. The RGB values are shown in the result line if you need those instead.</p></details><details><summary>Can I pick a colour with transparency?</summary><p>Not directly. The browser's native colour control chooses fully opaque colours in the sRGB space. If you need transparency, take the RGB values shown and use them in CSS with an alpha channel, for example rgba(37, 99, 235, 0.5) for half-transparent blue.</p></details><details><summary>Why does the picker look different on my phone and computer?</summary><p>The tool uses your browser and operating system's built-in colour control, so its appearance and extras, such as recent-colour palettes, depend on your device. The HEX and RGB results mean exactly the same thing everywhere.</p></details><details><summary>Does the picker give HSL or CMYK values?</summary><p>No, it reports HEX and RGB, the two formats web work needs most. For print, remember CMYK inks cannot reproduce every screen colour, so use the screen code as a starting point and request a printed proof from your printer.</p></details><details><summary>How do I choose colours that are easy to read?</summary><p>Keep strong contrast between text and background: dark text on light colours, white text on deep colours, and a contrast ratio of at least 4.5 to 1 for normal text. Avoid light grey text on white, however stylish it looks.</p></details><details><summary>Can I type a HEX code instead of picking visually?</summary><p>The native control on most systems lets you type or paste a HEX value inside the picker dialog itself. Open the control and look for a hex field; the preview and readout here will update to match what you enter.</p></details><details><summary>Is my data private while picking colours?</summary><p>Yes. Everything runs locally in your browser. Your chosen colours are never uploaded, stored or tracked, and the tool works offline once the page has loaded.</p></details><details><summary>Why does my colour look different when printed?</summary><p>Screens mix red, green and blue light, while printers mix cyan, magenta, yellow and black ink, which covers a smaller range. Vivid screen colours often print duller, so always proof important print work before a full run.</p></details><details><summary>What makes a colour palette look professional?</summary><p>A small set of related colours used consistently: one primary, one accent, dark and light neutrals, plus darker and lighter shades of the primary for states and backgrounds. Reusing exact codes everywhere matters more than finding a perfect single shade.</p></details></div>
+<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2>Color Picker — Complete Guide</h2>
+<p>Every design starts with choosing a colour, and every colour on the web is ultimately a code: a HEX value for CSS, or red, green and blue numbers for everything else. This free colour picker lets you choose visually with your browser's own colour control, shows a large preview, and gives you the exact HEX and RGB values to copy into your project — no signup, and nothing leaves your device. This guide explains how screen colour codes work, how to pick colours that look professional, and how to avoid the contrast and consistency mistakes beginners make.</p>
+<h3>What a colour picker does</h3>
+<p>A colour picker turns a visual choice into precise numbers. You drag through a spectrum or tap a shade, and the tool reports the exact code for that colour so you can reuse it in a website, an app, a document or a presentation. This picker uses your browser's built-in colour input, the same control your operating system provides, which means it feels familiar on every device and may include extra options your system offers, such as a palette of recent colours. Below the control, a large preview block shows the colour at real size, and the result line gives its HEX and RGB values.</p>
+<h3>HEX codes explained</h3>
+<p>A HEX code such as #2563eb is three pairs of hexadecimal digits after a hash sign, one pair each for red, green and blue. Each pair runs from 00, meaning none of that colour, to ff, meaning the maximum 255. In #2563eb, red is 25 in hex, which is 37 in decimal; green is 63, or 99; blue is eb, or 235 — a strong, slightly deep blue. HEX is the most common way to write colours in CSS and design tools because it is compact and easy to copy. This tool always shows HEX in lowercase, which CSS accepts happily.</p>
+<h3>RGB values explained</h3>
+<p>RGB describes the same colour as three decimal numbers from 0 to 255: how much red, green and blue light to mix. Screens emit light, so colour mixing on a display is additive — red plus green makes yellow, all three at full strength make white, and all three at zero make black. The picker's default blue, HEX #2563eb, is RGB 37, 99, 235. You will meet RGB in CSS rgb() functions, in image editors, and in office software that asks for custom colours. HEX and RGB are two spellings of one identical colour; converting between them loses nothing.</p>
+<h3>How this picker behaves</h3>
+<p>The tool starts on a medium blue, #2563eb. Click or tap the colour control and your browser or operating system opens its native picker; as you move within it, the preview block and the HEX and RGB readout update live, on every change, with no button to press. When the colour looks right, press Copy HEX to put the code on your clipboard ready for your stylesheet or design file. The native control works in the sRGB colour space that web pages use, and it does not offer transparency: every colour here is fully opaque, so for alpha effects you would add an alpha value in CSS yourself.</p>
+<h3>Choosing colours that look professional</h3>
+<p>Professional palettes are usually built, not stumbled into. Start with one main brand colour, then derive supporting shades by darkening or lightening it rather than inventing unrelated hues. Keep the total palette small — a primary, an accent, a dark neutral for text and a light neutral for backgrounds covers most interfaces. Pure saturated colours everywhere look amateur; slightly muted versions of the same hues look designed. Use the preview block to judge a colour at large size, because a shade that looks rich in a tiny swatch can feel overwhelming across a full banner or background.</p>
+<h3>Colour harmony in simple terms</h3>
+<p>Harmony means choosing hues that sit in a deliberate relationship on the colour wheel. Complementary pairs, opposite each other like blue and orange, create energy and are good for accents and call-to-action buttons. Analogous colours, neighbours like blue, teal and green, feel calm and unified. A triad, three evenly spaced hues, is playful and needs careful balancing. Whichever scheme you choose, let one colour dominate, use the second for support, and reserve the third for small highlights. The classic sixty-thirty-ten split of visual weight keeps almost any scheme from looking chaotic.</p>
+<h3>Contrast: the rule you must not break</h3>
+<p>Text must stand out from its background or people simply cannot read it. Accessibility guidelines ask for a contrast ratio of at least 4.5 to 1 for normal text, and light grey text on white, however fashionable, fails that test badly. Dark text on light backgrounds and white text on deep colours are the safe patterns. When you pick a brand colour here, immediately ask what text colour will sit on it: mid-tone blues and greens often work with white text, while yellows and pale shades demand dark text. If in doubt, darken the background colour a step and test again.</p>
+<h3>Colour psychology and brand meaning</h3>
+<p>Colours carry associations that designers use deliberately. Blue suggests trust and competence, which is why banks, technology firms and this site's own buttons lean on it. Green signals growth, health and permission — the universal go. Red creates urgency and appetite, useful for sales and warnings but exhausting in large areas. Orange feels friendly and energetic, purple creative or premium, black and gold luxurious. These meanings vary by culture, so know your audience, but ignoring them entirely is how a funeral service ends up with a party palette. Pick the feeling first, then the exact shade.</p>
+<h3>Screens, print and why colours shift</h3>
+<p>The HEX and RGB values from this picker describe light on a screen in the sRGB space. Print works differently: printers lay down cyan, magenta, yellow and black inks, a smaller range of colours, so vivid screen blues and greens often print duller. If your colour is headed for print, treat the screen code as a starting point and ask the printer for a proof. Even between screens, brightness, night-mode filters and cheap panels shift appearance, which is another reason to choose colours with comfortable contrast margins rather than borderline ones that only work on your own display.</p>
+<h3>Building a small palette from one colour</h3>
+<p>One good colour can generate a whole interface. Take your picked HEX and create a darker shade for hover states and headings, a lighter tint for backgrounds and highlights, and keep the original for buttons and links. Pair those with a near-black for body text, a mid grey for secondary text, and white or off-white for the page. Write the codes down in one place — a comment at the top of your stylesheet or a note in your design file — and reuse them exactly. Consistency of a few repeated codes is what makes a site look like one product instead of a collage.</p>
+<h3>Common colour mistakes to avoid</h3>
+<p>Beginners often use too many unrelated bright colours, put coloured text on coloured backgrounds with weak contrast, and choose a new near-identical blue for every element instead of reusing one code. Another trap is judging colour only on a phone at full brightness, then discovering it looks washed out on a laptop. Avoid pure black text on pure white for long reading if a softer near-black is available, and never rely on colour alone to convey meaning — a red error message should also say what is wrong, for readers who cannot distinguish red from green.</p>
+<h3>Privacy and offline use</h3>
+<p>Picking a colour here involves no upload and no account. The control, the preview and the HEX and RGB calculation all run locally in your browser, and the Copy HEX button simply places text on your clipboard. Nothing about your palette, your project or your device is sent anywhere, and once the page has loaded the picker keeps working without an internet connection. That makes it handy in a design meeting, on a train, or anywhere you need an exact code quickly without handing your brand colours to a tracking-heavy website.</p>
+</div>
 <div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-color-picker-online.html">How to Pick Colors Online and Get HEX &amp; RGB Codes for Free (2026 Guide)</a></p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX to RGB Converter</h3><p>Convert HEX colors to RGB and back.</p></a><a class="tool-card" href="./random-color.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-color"/></svg></div><h3>Random Color Palette</h3><p>Generate beautiful random color palettes, click to copy.</p></a><a class="tool-card" href="./gradient-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>Gradient Generator</h3><p>Design CSS gradients with live preview and copy-ready code.</p></a></div></div>
 </div>

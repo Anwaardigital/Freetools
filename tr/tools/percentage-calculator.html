@@ -57,54 +57,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
+                "@type": "Question",
+                "name": "Yüzde hesaplayıcı ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Dört modun tamamı ücretsizdir; kayıt gerekmez ve yapacağınız hesap sayısında sınır bulunmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Sayılarım bir yere yükleniyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Hesap tamamen tarayıcınızda çalışır. Yazdığınız maaşlar, fiyatlar, notlar ve diğer rakamlar hiçbir sunucuya gönderilmez ve saklanmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "İndirim sonrası fiyatı nasıl hesaplarım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Azalış modunu seçin, orijinal fiyatı ve indirim yüzdesini girin. Araç indirim tutarını ve son fiyatı gösterir. Örnek: 80 dolarlık bir üründe %25 indirim = 20 dolar indirim, son fiyat 60 dolar."
-          }
+                "@type": "Question",
+                "name": "Y sayısının %X kadarının formülü nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Y sayısını X ile çarpıp 100 sayısına bölün: sonuç = Y × X ÷ 100. Bu yüzden 200 sayısının %20 kadarı 200 × 20 ÷ 100 = 40 olur; aracın başladığı örnek budur."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Bir sayının diğerinin yüzde kaçı olduğunu nasıl anlarım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Parçayı bütüne bölün ve 100 ile çarpın. Örneğin, 60 içinde 45, yani (45 ÷ 60) × 100 = %75. Bunu otomatik yapmak için yüzde değişimi modunu kullanın."
-          }
+                "@type": "Question",
+                "name": "X sayısının Y sayısının yüzde kaçı olduğunu nasıl bulurum?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "X sayısını Y sayısına bölüp 100 ile çarpın: sonuç = X ÷ Y × 100. 50 üzerinden 35 aldıysanız 35 ÷ 50 × 100 = 70 olur; puanınız %70 demektir. Bunun için “X, Y sayısının yüzde kaçıdır?” modunu seçin."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Maaş artışını nasıl hesaplarım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Artış modunu kullanın: mevcut maaşınızı ve artış yüzdesini girin. 50.000 dolarda %10 artış 5.000 dolar ek getirir; yeni maaş 55.000 dolar olur."
-          }
+                "@type": "Question",
+                "name": "Bir sayıyı yüzdeyle nasıl artırır ya da azaltırım?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Üçüncü ya da dördüncü modu kullanın. 200 sayısını %15 artırmak 200 × 1.15 = 230 verir. 200 sayısını %15 azaltmak 200 × 0.85 = 170 verir. Araç bu çarpmayı sizin için yapar; başlangıç değerini X, yüzdeyi Y olarak girmeniz yeterlidir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Art arda indirimler neden toplanmaz?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Çünkü her indirim daha küçük bir tabana uygulanır. %20 indirimden sonra %10 indirim, %30 indirime eşit değildir — 1 − (0,80 × 0,90) = %28 indirim olur. Hesaplayıcımız her adımı işler; böylece gerçek son fiyatı görürsünüz."
-          }
+                "@type": "Question",
+                "name": "İki değer arasındaki yüzde değişimini hesaplayabilir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ayrı bir yüzde değişimi modu yoktur ama iş bir ek adım sürer: eski değeri yeni değerden çıkarın, sonra farkı X ve eski değeri Y yaparak “X, Y sayısının yüzde kaçıdır?” modunu kullanın. 80 değerinden 100 değerine çıkmak 20 farktır ve 20, 80 sayısının %25 kadarıdır; artış %25 olur."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Yüzdeyi tersine çevirip özgün fiyatı nasıl bulurum?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Çarpmak yerine bölün. Bir fiyat %20 artıp 240 olduysa özgünü 240 ÷ 1.20 = 200 idi. Bir fiyat %20 düşüp 160 olduysa özgünü 160 ÷ 0.80 = 200 idi. Sık yapılan hata 240 sayısının %20 kadarını çıkarmaktır; 192 verir ve yanlıştır çünkü %20, 240 üzerinden değil özgün üzerinden hesaplanmıştı."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "“X, Y sayısının yüzde kaçıdır?” modunda Y sıfır olursa ne olur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sıfıra bölmenin anlamlı bir yanıtı yoktur; bu yüzden araç hata yerine %0 gösterir. Gerçekte “hiçbir şeyin yüzde kaçı” tanımsızdır; X ile Y değerlerini değiştirip değiştirmediğinizi denetleyin, olağan neden budur."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Yüzdeler %100 değerinden büyük olabilir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. 200 sayısının %150 kadarı 300 olur ve 300, 200 sayısının %150 kadarıdır. 100 üzerindeki yüzdeler yalnızca “bütünden çok” demektir; büyüme, kâr marjı ve parçanın başvuru değerinden büyük olduğu karşılaştırmalar için olağandır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Ondalık ya da negatif sayılar kullanabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. %12.5 ya da 99.99 gibi değerler her modda çalışır, negatif sayılar da kabul edilir; negatif yüzdeyle azaltmak artırmakla aynıdır. Boş bir kutu 0 sayılır; bu yüzden hesaplamadan önce iki kutuyu da doldurun."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Sonuç nasıl yuvarlanır?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yüzde yanıtları iki ondalık basamakla gösterilir, örneğin 33.33% gibi. Diğer modlar en çok iki ondalık basamak gösterir ve binlik ayraçları kullanır; bu yüzden 1234.5, yerel ayarınıza göre 1,234.5 olarak görünür. Para için son rakamı kendiniz en yakın kuruşa yuvarlayın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Yüzde ile yüzde puanı arasındaki fark nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bir oran %10 değerinden %12 değerine çıkarsa 2 yüzde puanı yükselmiştir ama eski değerine göre %20 yükselmiştir (2, 10 sayısının %20 kadarıdır). Haberler ikisini sık karıştırır. Basit çıkarma için yüzde puanını, göreli değişimi istediğinizde bu hesaplayıcıyı kullanın."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -121,8 +169,62 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-percentage-calculator"/></svg> Yüzde Hesaplayıcı</h1><p>Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="percentage-calculator"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Hesaplama türünü seçin: <strong>Y'nin X%'i</strong> veya <strong>yüzde değişimi</strong> veya <strong>artış</strong> veya <strong>azalış</strong>.</li><li>Her iki sayıyı girin — örneğin 150'nin %20'sini bulmak için 20 ve 150.</li><li>Cevap yazarken anında görünür; düğmeye gerek yoktur.</li><li>Sonucu alışverişinizde, notlarınızda veya bütçenizde kullanın — her şey tarayıcınızda kalır.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>İndirim sonrası fiyatı nasıl hesaplarım?</summary><p>Azalış modunu seçin, orijinal fiyatı ve indirim yüzdesini girin. Araç indirim tutarını ve son fiyatı gösterir. Örnek: 80 dolarlık bir üründe %25 indirim = 20 dolar indirim, son fiyat 60 dolar.</p></details><details><summary>Bir sayının diğerinin yüzde kaçı olduğunu nasıl anlarım?</summary><p>Parçayı bütüne bölün ve 100 ile çarpın. Örneğin, 60 içinde 45, yani (45 ÷ 60) × 100 = %75. Bunu otomatik yapmak için yüzde değişimi modunu kullanın.</p></details><details><summary>Maaş artışını nasıl hesaplarım?</summary><p>Artış modunu kullanın: mevcut maaşınızı ve artış yüzdesini girin. 50.000 dolarda %10 artış 5.000 dolar ek getirir; yeni maaş 55.000 dolar olur.</p></details><details><summary>Art arda indirimler neden toplanmaz?</summary><p>Çünkü her indirim daha küçük bir tabana uygulanır. %20 indirimden sonra %10 indirim, %30 indirime eşit değildir — 1 − (0,80 × 0,90) = %28 indirim olur. Hesaplayıcımız her adımı işler; böylece gerçek son fiyatı görürsünüz.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Yüzde Hesaplayıcı — Tam Kılavuz</h2><p>Yüzdeler her yerde görünür: indirim kartlarında, sınav notlarında, vergi oranlarında, bahşişlerde, faizlerde ve maaş görüşmelerinde.  <strong>Yüzde hesaplayıcı</strong>  zihinsel hesabı ortadan kaldırır; böylece saniyeler içinde doğru cevaplar alırsınız — ve birkaç temel formülü anlamak, araç olmadan da sizi hızlı kılar.</p><h3>Üç temel formül</h3><ul><li><strong>Y'nin X%'i:</strong> (X ÷ 100) × Y. Örnek: 200'ün %15'i = 0,15 × 200 = 30.</li><li><strong>B'de A'nın yüzdesi nedir:</strong> (A ÷ B) × 100. Örnek: 200 içinde 30'un yüzdesi nedir? (30 ÷ 200) × 100 = %15.</li><li><strong>Yüzde değişimi:</strong> ((yeni − eski) ÷ eski) × 100. Fiyatın 50 dolardan 65 dolara çıkması %30 artıştır.</li></ul><h3>Günlük kullanım</h3><ul><li><strong>Alışveriş:</strong> “%70 indirim” kartının gerçekten reklamı yapılan fiyatı verip vermediğini doğrulayın — satıcılar bazen orijinal fiyatı abartır.</li><li><strong>Notlar:</strong> Ham notları yüzdeye çevirin ve final sınavında hedefinize ulaşmak için neye ihtiyacınız olduğunu bilin.</li><li><strong>Finans:</strong> Faiz oranlarını karşılaştırın, vergi hesaplayın ve yatırım getirilerini doğrulayın.</li><li><strong>İş:</strong> Raporlar için marjları, artışları ve yıllık büyümeyi hesaplayın.</li></ul><h3>Yaygın hatalar</h3><ul><li><strong>Yüzde puanları ile yüzdeler:</strong> Bir oranın %5'ten %7'ye çıkması 2 yüzde puanlık artıştır, ancak göreli olarak %40 artıştır. Politikacılar ve reklamcılar bunları karıştırır — artık siz karıştırmayacaksınız.</li><li><strong>Birikme:</strong> %10 kârdan sonra %10 düşüş sizi başlangıca döndürmez: 100 dolar ← 110 dolar ← 99 dolar. Düşüşler, eşit kârlarla karşılaştırıldığında daha çok acıtır.</li><li><strong>Taban karmaşası:</strong> “%50 daha fazla” ile “%50 indirim” aynı şey değildir. Her zaman sorun: yüzde kaç <em></em>?</li></ul><h3>Uzman ipuçları</h3><p>Hızlı zihinsel hesap için 10%'un yalnızca ondalık noktayı bir basamak kaydırmak olduğunu unutmayın: 240'ın %10'u 24'tür; bu nedenle %5'i 12 ve %15'i 36'dır. Bahşişler için %10 hesaplayın ve %20 için ikiye katlayın. Ve mağaza kuponları biriktirdiğinde yüzdeleri toplamak yerine kalan kesirleri çarpın (0,8 × 0,9).</p><h3>Ters yüzde</h3><p>Bazen sonucu bilir ve orijinali istersiniz. 68 dolarlık bir faturada %15 vergi varsa vergi öncesi fiyat 68 ÷ 1,15 = 59,13 dolardır. Ve yatırımınız %40 büyüyerek 7.000 dolar olduysa 7.000 ÷ 1,40 = 5.000 dolardan başlamıştır. (1 + oran) ile bölmek herhangi bir yüzde artışını tersine çevirir; (1 − oran) ile bölmek herhangi bir azalışı tersine çevirir.</p></div> <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Adım adım kılavuz</h2><p style="margin:0">Bu araçta yeni misiniz? Okuyun: <a href="../blog/how-to-percentage-calculator-online.html">Yüzde problemlerini çevrimiçi çözmeye ilişkin adım adım kılavuz</a> — uygulamalı örnekler ve faydalı ipuçlarıyla.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html" data-search="Yaş Hesaplayıcı Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz. age calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html" data-search="BMI Hesaplayıcı Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz. bmi calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html" data-search="Kredi ve Taksit Hesaplayıcı Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz. loan calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Önce modu seçin. Dört mod şunlardır: “Y sayısının %X kadarı nedir?”, “X, Y sayısının yüzde kaçıdır?”, “X sayısını %Y artır” ve “X sayısını %Y azalt”.</li><li>Mod cümlesini okuyup iki sayınızdan hangisinin X, hangisinin Y olduğuna karar verin. Çoğu hata bu adımda olur; bu yüzden bir saniye ayırın.</li><li>İlk sayıyı X kutusuna yazın. Kutular X = 20 ve Y = 200 ile başlar; üzerine yazabileceğiniz hazır bir örnektir.</li><li>İkinci sayıyı Y kutusuna yazın. 12.5 gibi ondalıklar uygundur; sorun gerçekten gerektiriyorsa negatif sayılar da uygundur.</li><li>“Hesapla” düğmesine tıklayın. Yanıt düğmenin altındaki büyük sonuç kutusunda görünür; yazarken güncellenmez, bu yüzden her değişiklikten sonra yeniden tıklayın.</li><li>“X, Y sayısının yüzde kaçıdır?” modunu seçtiyseniz sonuç iki ondalık basamakla yüzde olarak gösterilir, örneğin 35.00% biçiminde.</li><li>Diğer üç modda sonuç sıradan bir sayıdır; en çok iki ondalık basamağa yuvarlanır ve yardımcı olduğunda binlik ayraçları taşır.</li><li>Yanıtı kaba bir zihinsel tahminle denetleyin; örneğin bir sayının %10 kadarı o sayının 10 sayısına bölümüdür, bu yüzden %20 yaklaşık onun iki katı olmalıdır.</li><li>Başka bir sorunu çözmek için modu ya da sayıları değiştirip “Hesapla” düğmesine yeniden basın. Yazdığınız hiçbir şey bir yere gönderilmez; tarayıcınızda kalır.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Yüzde hesaplayıcı ücretsiz mi?</summary><p>Evet. Dört modun tamamı ücretsizdir; kayıt gerekmez ve yapacağınız hesap sayısında sınır bulunmaz.</p></details><details><summary>Sayılarım bir yere yükleniyor mu?</summary><p>Hayır. Hesap tamamen tarayıcınızda çalışır. Yazdığınız maaşlar, fiyatlar, notlar ve diğer rakamlar hiçbir sunucuya gönderilmez ve saklanmaz.</p></details><details><summary>Y sayısının %X kadarının formülü nedir?</summary><p>Y sayısını X ile çarpıp 100 sayısına bölün: sonuç = Y × X ÷ 100. Bu yüzden 200 sayısının %20 kadarı 200 × 20 ÷ 100 = 40 olur; aracın başladığı örnek budur.</p></details><details><summary>X sayısının Y sayısının yüzde kaçı olduğunu nasıl bulurum?</summary><p>X sayısını Y sayısına bölüp 100 ile çarpın: sonuç = X ÷ Y × 100. 50 üzerinden 35 aldıysanız 35 ÷ 50 × 100 = 70 olur; puanınız %70 demektir. Bunun için “X, Y sayısının yüzde kaçıdır?” modunu seçin.</p></details><details><summary>Bir sayıyı yüzdeyle nasıl artırır ya da azaltırım?</summary><p>Üçüncü ya da dördüncü modu kullanın. 200 sayısını %15 artırmak 200 × 1.15 = 230 verir. 200 sayısını %15 azaltmak 200 × 0.85 = 170 verir. Araç bu çarpmayı sizin için yapar; başlangıç değerini X, yüzdeyi Y olarak girmeniz yeterlidir.</p></details><details><summary>İki değer arasındaki yüzde değişimini hesaplayabilir mi?</summary><p>Ayrı bir yüzde değişimi modu yoktur ama iş bir ek adım sürer: eski değeri yeni değerden çıkarın, sonra farkı X ve eski değeri Y yaparak “X, Y sayısının yüzde kaçıdır?” modunu kullanın. 80 değerinden 100 değerine çıkmak 20 farktır ve 20, 80 sayısının %25 kadarıdır; artış %25 olur.</p></details><details><summary>Yüzdeyi tersine çevirip özgün fiyatı nasıl bulurum?</summary><p>Çarpmak yerine bölün. Bir fiyat %20 artıp 240 olduysa özgünü 240 ÷ 1.20 = 200 idi. Bir fiyat %20 düşüp 160 olduysa özgünü 160 ÷ 0.80 = 200 idi. Sık yapılan hata 240 sayısının %20 kadarını çıkarmaktır; 192 verir ve yanlıştır çünkü %20, 240 üzerinden değil özgün üzerinden hesaplanmıştı.</p></details><details><summary>“X, Y sayısının yüzde kaçıdır?” modunda Y sıfır olursa ne olur?</summary><p>Sıfıra bölmenin anlamlı bir yanıtı yoktur; bu yüzden araç hata yerine %0 gösterir. Gerçekte “hiçbir şeyin yüzde kaçı” tanımsızdır; X ile Y değerlerini değiştirip değiştirmediğinizi denetleyin, olağan neden budur.</p></details><details><summary>Yüzdeler %100 değerinden büyük olabilir mi?</summary><p>Evet. 200 sayısının %150 kadarı 300 olur ve 300, 200 sayısının %150 kadarıdır. 100 üzerindeki yüzdeler yalnızca “bütünden çok” demektir; büyüme, kâr marjı ve parçanın başvuru değerinden büyük olduğu karşılaştırmalar için olağandır.</p></details><details><summary>Ondalık ya da negatif sayılar kullanabilir miyim?</summary><p>Evet. %12.5 ya da 99.99 gibi değerler her modda çalışır, negatif sayılar da kabul edilir; negatif yüzdeyle azaltmak artırmakla aynıdır. Boş bir kutu 0 sayılır; bu yüzden hesaplamadan önce iki kutuyu da doldurun.</p></details><details><summary>Sonuç nasıl yuvarlanır?</summary><p>Yüzde yanıtları iki ondalık basamakla gösterilir, örneğin 33.33% gibi. Diğer modlar en çok iki ondalık basamak gösterir ve binlik ayraçları kullanır; bu yüzden 1234.5, yerel ayarınıza göre 1,234.5 olarak görünür. Para için son rakamı kendiniz en yakın kuruşa yuvarlayın.</p></details><details><summary>Yüzde ile yüzde puanı arasındaki fark nedir?</summary><p>Bir oran %10 değerinden %12 değerine çıkarsa 2 yüzde puanı yükselmiştir ama eski değerine göre %20 yükselmiştir (2, 10 sayısının %20 kadarıdır). Haberler ikisini sık karıştırır. Basit çıkarma için yüzde puanını, göreli değişimi istediğinizde bu hesaplayıcıyı kullanın.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Yüzde Hesaplayıcı — Tam Kılavuz</h2>
+<h3>Yüzde gerçekte ne demektir</h3>
+<p>Yüzde, paydası sabit bir kesirdir: “yüzde” her yüz için demektir; bu yüzden %35 her 100 içinden 35, 35/100 kesri ve 0.35 ondalığıdır; aynı sayının üç kılığı. O sabit payda yüzdeleri karşılaştırma için bu kadar yararlı yapar. Bir sınıfın 60 üzerinden 42, diğerinin 50 üzerinden 35 aldığını söylemek bir bakışta karşılaştırması zordur; %70 ve %70 demek işi hemen bitirir.</p>
+<p>Her yüzde sorunu gerçekte bir parça, bir bütün ve bir oran hakkındaki sorudur; herhangi ikisini bilmek üçüncüyü buldurur. Bu hesaplayıcının dört modu insanların gerçekten karşılaştığı bileşimleri kapsar: oran ve bütünden parçayı bulmak, parça ve bütünden oranı bulmak, bir değeri verilen oranla büyütmek ya da küçültmek. Hangi parçanın eksik olduğunu gördüğünüzde modu seçmek kolaylaşır.</p>
+<h3>Dört mod ve doğru olanı seçmek</h3>
+<ul>
+<li>Y sayısının %X kadarı nedir? Oranı ve bütünü bilirsiniz, parçayı istersiniz. Örnek: bir faturadaki vergi tutarı.</li>
+<li>X, Y sayısının yüzde kaçıdır? Parçayı ve bütünü bilirsiniz, oranı istersiniz. Örnek: notlarınızın yüzde olarak karşılığı.</li>
+<li>X sayısını %Y artır. Başlangıç değerini ve büyüme oranını bilirsiniz, yeni değeri istersiniz. Örnek: artıştan sonra fiyat.</li>
+<li>X sayısını %Y azalt. Aynısı, aşağı yönde. Örnek: indirimden sonra fiyat.</li>
+</ul>
+<p>X ile Y değerlerinin modlar arasında görev değiştirdiğine dikkat edin. İlk modda X yüzde, Y tutardır; artırma ve azaltma modlarında X tutar, Y yüzdedir. Sayılarınızı yerine koyarak mod cümlesini sesli okumak, örneğin “200 sayısının %20 kadarı nedir?” ya da “200 sayısını %15 artır” demek iki saniye sürer ve bu tür bir hesaplayıcının ürettiği neredeyse her yanlış yanıtı önler.</p>
+<h3>Mod 1: Y sayısının %X kadarı nedir?</h3>
+<p>Formül Y × X ÷ 100 biçimindedir. 200 sayısının yüzde yirmisi 200 × 20 ÷ 100 = 40 olur. Sıra önemli değildir; Y sayısının %X kadarı her zaman X sayısının %Y kadarına eşittir ve bu yararlı bir kısayoldur: 50 sayısının %8 kadarı garip görünür ama 8 sayısının %50 kadarı açıkça 4 olur, yanıtlar aynıdır. Bu mod bir yemeğin bahşişi, fiyatın içindeki vergi, satış komisyonu ya da 40 kişilik sınıfta %30 başarı oranının kaç öğrenci demek olduğu gibi soruları yanıtlar.</p>
+<p>Zihinsel kısayollar aracı denetlemenize yardım eder. Yüzde on sayının 10 sayısına bölümüdür, %5 onun yarısı, %25 çeyreği, %50 yarısı, %1 ise sayının 100 sayısına bölümüdür. Bu yüzden 80 sayısının %15 kadarı %10 (8) artı %5 (4) olup 12 verir. Hesaplayıcı böyle bir tahminden çok uzaklaşırsa sayıyı yanlış kutuya yazmış olmanız olasıdır.</p>
+<h3>Mod 2: X, Y sayısının yüzde kaçıdır?</h3>
+<p>Burada formül X ÷ Y × 100 biçimindedir. 50 üzerinden 35 almak 35 ÷ 50 × 100 = %70 verir. Bu sınav notları, tamamlanma oranları, pazar payı, “maaşımın yüzde kaçı kira?” ve her “bütünün ne kadarı bu parça?” sorusunun modudur. Sonuç yüzde işareti ve iki ondalık basamakla gösterilir; bu yüzden üçte bir, uzun yinelenen bir ondalık yerine 33.33% olarak görünür.</p>
+<p>Bu moda iki uyarı eşlik eder. Birincisi, Y bütündür; bu yüzden çoğu günlük durumda daha büyük başvuru sayısı olmalıdır. X ile Y değerlerini değiştirmek ters ilişkiyi verir, örneğin 50 sayısının 35 sayısının %142.86 kadarı olması gibi. İkincisi, Y sıfır olamaz; hiçbir şeyin yüzdesi tanımsızdır ve araç o durumda başka türlü davranmak yerine %0 gösterir. Garip bir yanıt alırsanız önce değiş tokuşu denetleyin.</p>
+<h3>Mod 3: X sayısını %Y artır</h3>
+<p>Bir değeri yüzdeyle artırmak özgün %100 oranını koruyup fazlayı eklemek demektir: yeni değer = X × (1 + Y ÷ 100). %8 artan 50,000 maaş 50,000 × 1.08 = 54,000 olur. %15 artan 200 fiyat 230 olur. Çarpan, yani 1.08 ve 1.15, yöntemin kalbidir çünkü artışların doğru zincirlenmesini sağlar: %10 oranındaki iki artış 1.10 ile iki kez çarpılır, 1.21 verir; toplam artış %20 değil %21 olur.</p>
+<p>Bu mod ücret artışlarına, fiyat enflasyonuna, nüfus büyümesine, birikime eklenen faize ve satıcının maliyete yüzde eklediği kâr marjlarına uygundur. Yüzdenin her zaman başlangıç değeri X üzerinden alındığını, sonuç üzerinden hiç alınmadığını unutmayın. Bu tek gerçek çoğu yüzde sürprizini açıklar; %50 artışın ardından gelen %50 düşüşün sizi başladığınız yere getirmemesi de buna dahildir.</p>
+<h3>Mod 4: X sayısını %Y azalt</h3>
+<p>Azaltmak bakışımlı çalışır: yeni değer = X × (1 − Y ÷ 100). 200 fiyatlı bir ceket %15 indirimle 200 × 0.85 = 170 olur, 30 tasarruf edersiniz. Telefon pili, araba değeri, nüfus ya da ücretlerden sonra banka bakiyesi aynı biçimde küçülür. Çarpan her zaman 1 değerinin altındadır ve %100 azalma tam sıfıra iner; %100 oranından çok azaltmak sonucu negatife iter, bu bakiyeler için anlamlı, fiyatlar için saçmadır.</p>
+<p>İndirimler ikinci bakışı hak eder çünkü mağazalar onları üst üste koyar. “%50 indirim, sonra ek %20 indirim” %70 indirim değildir: 200 önce 100, sonra 80 olur; toplamda %60 indirimdir. Azaltma modunu iki kez çalıştırmak ve her sonucu yeni X olarak geri vermek gerçek son fiyatı gösterir. Aynı zincirleme değerdeki ardışık düşüşlere, yıpranmaya ya da yinelenen yüzde ücretlerine de uygulanır.</p>
+<h3>Yüzde değişimi ve yüzde puanları</h3>
+<p>Yüzde değişimi bir farkı başlangıç değeriyle karşılaştırır: değişim = (yeni − eski) ÷ eski × 100. Bu hesaplayıcının bunun için özel modu yoktur ama farkı X, eski değeri Y olarak girerseniz “X, Y sayısının yüzde kaçıdır?” modu işi görür. 80 değerinden 100 değerine çıkmak 20 farktır ve 20, 80 sayısının %25 kadarıdır. 100 değerinden 80 değerine düşmek 100 başlangıcına karşı −20 farktır, %20 azalmadır; aynı 20 birimin bir yönde %25, öbür yönde %20 olduğuna dikkat edin çünkü taban değişmiştir.</p>
+<p>Yüzde puanları yine başkadır. %10 değerinden %12 değerine giden bir faiz oranı 2 yüzde puanı yükselmiştir; bu %20 göreli artıştır. 2 puan demek isterken “oranlar %2 yükseldi” demek değişimi on kat küçük gösterir. İki düşünceyi ayrı tutmak, çıkarma için puanlar ve göreli değişim için yüzde kullanmak, finans haberlerini ve sınav sorularını çok daha az karıştırıcı yapar.</p>
+<h3>Ters yüzdeler: özgün değeri bulmak</h3>
+<p>Ters sorunlar size değişimden sonraki değeri verir ve öncekini sorar. Yöntem, değişimi yaratan aynı çarpana bölmektir. %20 vergi dahil fiyat 240 ise vergi öncesi fiyat 240 ÷ 1.20 = 200, vergi 40 olur. %25 indirimden sonra satış fiyatı 150 ise özgünü 150 ÷ 0.75 = 200 idi. Bölme çarpmayı tam geri alır.</p>
+<p>Tuzak, yüzdeyi son rakama uygulamaktır: 240 değerinden %20 çıkarmak 200 değil 192 verir çünkü özgün %20, 200 üzerinden, daha küçük bir taban üzerinden hesaplanmıştı. Bir soru “artıştan sonra”, “vergi dahil” ya da “indirimden sonra fiyat” dediğinde bölmeye yönelin. Her ters yanıtı artırma ya da azaltma modundan ileri çalıştırıp verilen rakama geri indiğinizi denetleyerek doğrulayabilirsiniz.</p>
+<h3>Günlük yaşamdan çalışılmış örnekler</h3>
+<ul>
+<li>Alışveriş: %30 indirimle 2,500 tutarındaki ürün; azaltma modu, X = 2500 ve Y = 30, 1,750 verir. 750 tasarruf edersiniz.</li>
+<li>Notlar: 550 üzerinden 437; Mod 2, 79.45% verir, birçok sistemde birinci sınıf benzeri bir sonuçtur.</li>
+<li>Kira yükü: 60,000 maaştan 18,000 kira; 18,000, 60,000 sayısının %30 kadarıdır, klasik karşılanabilirlik sınırıdır.</li>
+<li>Bahşiş: 3,400 faturanın %12 kadarı; Mod 1, 408 verir, ödenecek toplam 3,808 olur.</li>
+<li>Büyüme: bir yılda %9 büyüyen 100,000 birikim; artırma modu, daha fazla bileşiklenmeden önce 109,000 verir.</li>
+</ul>
+<p>Her örnek aynı örüntüyü izler: bütünü adlandırın, parçayı ya da oranı adlandırın, sonra cümlesi soruyla eşleşen modu seçin. Kutulara dokunmadan önce gerçek sayılarla cümleyi yazmak, örneğin “437, 550 sayısının yüzde kaçıdır?” demek, öğrenciler ve fatura denetleyen yetişkinler için en güvenilir alışkanlıktır.</p>
+<h3>Ondalıklar, kesirler, %100 üzeri ve negatifler</h3>
+<p>Yüzdeler özgürce dönüşür: 0.5, %50 olur; 0.125, %12.5 olur; üçte bir yaklaşık %33.33 olur; 1.5, %150 olur. %100 üzerindeki değerler parça başvuru bütününü aştığında meşrudur: hedefin %120 kadarı üretim ya da eski düzeyinin %250 kadarına yükselmiş bir fiyat. Hesaplayıcı bunları her modda yakınmadan kabul eder, etmesi gerektiği gibi.</p>
+<p>Ondalıklar ve negatifler de çalışır. %2.5 ücret, %0.75 faiz oranı ya da −%5 azalma, gerçekte %5 artış, hepsi doğru hesaplanır. Boş bir kutu 0 sayılır; bu sessizce 0 yanıtı üretebilir, bu yüzden tıklamadan önce iki kutuya da bakın. Çok büyük ya da çok küçük girdiler olağan tarayıcı aritmetiğiyle işlenir, sonuçlar gösterim için iki ondalık basamağa yuvarlanır.</p>
+<h3>Yuvarlama ve sonucu akıllıca okumak</h3>
+<p>Mod 2 her zaman iki ondalık basamak gösterir: 70.00%, 33.33%. Diğer modlar en çok iki gösterir; gereksiz sıfırları keser ve cihazınızın yerel ayarına göre binlik ayraçları ekler. Yuvarlama yalnızca gösterim içindir; alttaki hesap tam kesinliği korur ama yuvarlanmış bir sonucu ikinci bir hesaba kopyalarsanız küçük farklar birikebilir. Para için her adımda değil, sonda bir kez en yakın kuruşa yuvarlayın.</p>
+<p>Kesinlik konusunda oran duygusunu da koruyun. Kaba girdilerden hesaplanan bir yüzde, örneğin “yaklaşık 300 kişi, kabaca 40 tanesi”, hesaplayıcı 13.33% yazdırdığı için kesin olmaz. Böyle sonuçları “yaklaşık %13” diye bildirin. Tersine girdiler notlar ya da fiyatlar gibi kesin olduğunda iki ondalık gerçekten bilgilendiricidir ve saklanmaya değerdir; özellikle yakın sonuçları karşılaştırırken.</p>
+<h3>Sık yapılan hatalar, zihinsel denetimler ve gizlilik</h3>
+<ul>
+<li>X ile Y değerlerini değiştirmek, çünkü görevleri modlar arasında değişir; mod cümlesini sayılarınızla okuyun.</li>
+<li>Üst üste indirimler ya da ardışık artışlar gibi farklı tabanlara uygulanan yüzdeleri toplamak.</li>
+<li>Çarpana bölmek yerine son değere yüzde uygulayarak değişimi tersine çevirmek.</li>
+<li>Oranın kendisi değiştiğinde yüzde puanlarını yüzdeyle karıştırmak.</li>
+<li>Bir sayıyı düzenledikten sonra yeniden Hesapla düğmesine basmayı unutmak, çünkü sonuç yazarken güncellenmez.</li>
+</ul>
+<p>Son olarak pratik rahatlıklar: araç ücretsizdir, hesap gerekmez ve tamamen tarayıcınızda çalışır; maaş, borç, fiyat ya da not rakamları cihazınızı hiç terk etmez. Onu kaba bir zihinsel tahminle birleştirin, ondalık noktayı kaydırarak %10 ve dörtte birini alarak %25 bulun; günlük yaşamın ürettiği neredeyse her yüzde sorusu için hem hız hem yerleşik hata denetimi elde edersiniz.</p>
+</div> <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Adım adım kılavuz</h2><p style="margin:0">Bu araçta yeni misiniz? Okuyun: <a href="../blog/how-to-percentage-calculator-online.html">Yüzde problemlerini çevrimiçi çözmeye ilişkin adım adım kılavuz</a> — uygulamalı örnekler ve faydalı ipuçlarıyla.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html" data-search="Yaş Hesaplayıcı Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz. age calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıllar, aylar ve günler olarak tam yaşınızı ve yaşanmış toplam günleri öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html" data-search="BMI Hesaplayıcı Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz. bmi calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi öğrenin ve hangi sağlık kategorisine girdiğini görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html" data-search="Kredi ve Taksit Hesaplayıcı Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz. loan calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili kılavuzlar</h2><div class="grid"><a class="tool-card" href="../blog/how-to-percentage-calculator-online.html" data-search="Yüzdeyi Çevrimiçi Ücretsiz Nasıl Hesaplarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Her türlü yüzde problemini çevrimiçi ücretsiz çözün: Y&#x27;nin X%&#x27;i, yüzde değişimi, artış ve azalış. Notlar, indirimler ve maaş artışları için uygulamalı örneklerle adım adım kılavuz. ../blog/how to percentage calculator online"><h3>Yüzdeyi Çevrimiçi Ücretsiz Nasıl Hesaplarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Her türlü yüzde problemini çevrimiçi ücretsiz çözün: Y'nin X%'i, yüzde değişimi, artış ve azalış. Notlar, indirimler ve maaş artışları için uygulamalı örneklerle adım adım kılavuz.</p></a><a class="tool-card" href="../blog/how-to-age-calculator-online.html" data-search="Yaşınızı Çevrimiçi Ücretsiz Nasıl Hesaplarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Yaşınızı yıllar, aylar ve günler olarak çevrimiçi ücretsiz tam olarak hesaplayın. Uygulamalı örneklerle adım adım kılavuz; ayrıca yaşamış olduğunuz toplam günler ve bir sonraki doğum gününüze geri sayım. ../blog/how to age calculator online"><h3>Yaşınızı Çevrimiçi Ücretsiz Nasıl Hesaplarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Yaşınızı yıllar, aylar ve günler olarak çevrimiçi ücretsiz tam olarak hesaplayın. Uygulamalı örneklerle adım adım kılavuz; ayrıca yaşamış olduğunuz toplam günler ve bir sonraki doğum gününüze geri sayım.</p></a><a class="tool-card" href="../blog/how-to-bmi-calculator-online.html" data-search="BMI&#x27;yı Çevrimiçi Ücretsiz Nasıl Hesaplarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Adım adım kılavuzla BMI&#x27;nızı çevrimiçi ücretsiz hesaplayın. BMI formülünü öğrenin, uygulamalı örnekleri görün, kilo kategorilerini anlayın ve BMI&#x27;nın sınırlarını bilin. ../blog/how to bmi calculator online"><h3>BMI'yı Çevrimiçi Ücretsiz Nasıl Hesaplarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Adım adım kılavuzla BMI'nızı çevrimiçi ücretsiz hesaplayın. BMI formülünü öğrenin, uygulamalı örnekleri görün, kilo kategorilerini anlayın ve BMI'nın sınırlarını bilin.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

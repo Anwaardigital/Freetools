@@ -57,54 +57,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
-          }
+                "@type": "Question",
+                "name": "Görsel kırpıcı ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Kırpmak ve indirmek tamamen ücretsizdir; kayıt gerekmez, filigran yoktur ve kırpabileceğiniz görsel sayısında sınır bulunmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim güvende mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Görselim bir sunucuya yükleniyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Dosya tamamen tarayıcınızın içinde, kendi cihazınızda okunur ve kırpılır. Hiçbir sunucuya gönderilmez, saklanmaz ve paylaşılmaz; bu da aracı kişisel fotoğraflar ve belgeler için güvenli yapar."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Kırpmak görüntümün kalitesini düşürür mü?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kırpmanın kendisi kayıpsızdır — yalnızca seçiminizin dışındaki pikselleri atar. Kalan pikseller tam korunur. Kalite yalnızca kırpılmış bölümü orijinal boyutundan büyüttüğünüzde düşer; bu yüzden en iyi orijinal çözünürlüğünüzden kırpın."
-          }
+                "@type": "Question",
+                "name": "Tam piksel boyutunda kırpabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet, araç tam olarak böyle çalışır. Yazdığınız Genişlik ve Yükseklik, kırpma dikdörtgeni görselin içinde kaldığı sürece indirilen PNG dosyasının piksel boyutlarıdır. Örneğin Genişlik 1200 ve Yükseklik 630, 1200 × 630 boyutunda bir görsel verir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "En boy oranları nedir ve hangisini kullanmalıyım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En boy oranı, genişlik ile yükseklik arasındaki orantılı ilişkidir. Instagram gönderileri ve profil görüntüleri için 1:1, YouTube küçük resimleri ve geniş bannerlar için 16:9, standart fotoğraflar için 4:3 ve hikâyeler ile klipler için 9:16 kullanın. Bir platform şekli belirlemediğinde serbest kırpma en iyisidir."
-          }
+                "@type": "Question",
+                "name": "Sürükleme kutusu ya da en-boy oranı hazır ayarları var mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Bu kırpıcı bunun yerine sayılar kullanır: başlangıç köşesi için X ve Y, boyut için Genişlik ve Yükseklik. Sayısal kırpma kaba kadraj için daha yavaştır ama tam boyut gerektiğinde ya da aynı kırpmayı birkaç görselde yinelemek istediğinizde çok daha kesindir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Tam piksel boyutuna kadar kırpabilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kırpma kutusu oranı belirler; çıktı, seçilen bölümün orijinal çözünürlüğünü korur. Tam boyutlara ihtiyacınız varsa (ör. sosyal önizleme görüntüleri için tam 1200×630), önce kompozisyon için kırpın, ardından tam piksel boyutlarına ulaşmak için görüntü yeniden boyutlandırıcıyı kullanın."
-          }
+                "@type": "Question",
+                "name": "1:1 ya da 16:9 gibi bir orana nasıl kırparım?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Genişlik ve Yüksekliği o oranda seçin. 1:1 için eşit yapın, örneğin 800 × 800. 16:9 için 1280 × 720 ya da 1920 × 1080 gibi boyutlar kullanın. 9:16 hikâyeler için 1080 × 1920, 4:3 için 1200 × 900 kullanın."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Kırpıcı saydam PNG dosyalarında çalışır mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — PNG olarak indirdiğinizde saydamlık korunur. JPG olarak indirirseniz saydam kısımlar dolar (genellikle beyazla); çünkü JPG saydamlığı desteklemez."
-          }
+                "@type": "Question",
+                "name": "Kırpmak görsel kalitemi düşürür mü?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dikdörtgeninizin içindeki pikseller özgün çözünürlükleriyle kopyalanır ve PNG olarak kaydedilir; yeniden sıkıştırılmaz ve bulanıklaşmazlar. Kalite yalnızca kırpılan alan küçükse ve onu daha sonra gerçek piksel boyutundan daha büyük gererseniz zarar görür."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "İndirme hangi biçimde olur ve adı nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sonuç her zaman PNG olur ve adı, özgün dosyanızın adına “-cropped” eklenerek oluşur; örneğin holiday-cropped.png. JPG ya da WebP gerekirse PNG dosyasını daha sonra Görsel Dönüştürücü ya da Görsel Sıkıştırıcıdan geçirin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Saydamlığı korur mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Çıktı PNG olduğu için saydam bir PNG ya da WebP içindeki saydam alanlar saydam kalır. Bir JPG özgününde korunacak saydamlık bulunmadığını unutmayın; arka planı olduğu gibi kalır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "X + Genişlik görselin dışına taşarsa ne olur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Öngörülebilir bir sonuç için dikdörtgeni fotoğrafın içinde tutun. X + Genişlik sağ kenarı ya da Y + Yükseklik alt kenarı aşarsa dikdörtgenin bir bölümü fotoğrafın dışına düşer ve çıktı beklediğiniz kadrajı göstermez. Genişliği ya da Yüksekliği azaltın veya X ve Y değerlerini geri alın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Hareketli bir GIF kırpabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Açabilirsiniz ama kırpma, tarayıcının çizdiği görselden alınan durağan bir PNG olur; hareket korunmaz. Yalnızca tek kare gerektiğinde kullanın; hareketli sonuçlar için özel bir GIF düzenleyicisi gerekir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "En büyük görsel boyutu sınırı var mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Aracın kendi koyduğu bir boyut sınırı yoktur. Çok büyük fotoğraflar yalnızca cihazınızın belleği ve tarayıcınızla sınırlıdır; bu yüzden son derece yüksek çözünürlüklü bir görsel eski bir telefonda yavaş olabilir. Elinizdeki en büyük özgünden kırpmak yine de en keskin sonucu verir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Aynı görseli birkaç kez kırpabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Özgün yüklü kalır; X, Y, Genişlik ya da Yüksekliği değiştirip başka bir sürüm için “Kırp ve İndir” düğmesine yeniden basın. Farklı bir fotoğraf kırpmak için seçim alanına yeniden tıklayıp yeni dosyayı seçin."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -121,8 +169,51 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-cropper"/></svg> Görsel Kırpıcı</h1><p>Görselleri, seçtiğiniz herhangi bir dikdörtgen bölüme basit seçimle kırpın. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="image-cropper"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Yükleme alanına tıklayarak veya görüntünüzü araca sürükleyerek yükleyin.</li><li>Tutacağınız bölümü seçmek için seçim kutusunun köşelerini veya kenarlarını sürükleyin — veya 1:1, 4:3 ya da 16:9 gibi hazır bir en boy oranı seçin.</li><li>Kutuyu görüntünüzün üzerinde yeniden konumlandırmak için sürükleyerek seçimi ince ayarlayın.</li><li>Kırp'a tıklayın, sonucu görün, ardından kırpılmış görüntünüzü indirin.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim güvende mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Kırpmak görüntümün kalitesini düşürür mü?</summary><p>Kırpmanın kendisi kayıpsızdır — yalnızca seçiminizin dışındaki pikselleri atar. Kalan pikseller tam korunur. Kalite yalnızca kırpılmış bölümü orijinal boyutundan büyüttüğünüzde düşer; bu yüzden en iyi orijinal çözünürlüğünüzden kırpın.</p></details><details><summary>En boy oranları nedir ve hangisini kullanmalıyım?</summary><p>En boy oranı, genişlik ile yükseklik arasındaki orantılı ilişkidir. Instagram gönderileri ve profil görüntüleri için 1:1, YouTube küçük resimleri ve geniş bannerlar için 16:9, standart fotoğraflar için 4:3 ve hikâyeler ile klipler için 9:16 kullanın. Bir platform şekli belirlemediğinde serbest kırpma en iyisidir.</p></details><details><summary>Tam piksel boyutuna kadar kırpabilir miyim?</summary><p>Kırpma kutusu oranı belirler; çıktı, seçilen bölümün orijinal çözünürlüğünü korur. Tam boyutlara ihtiyacınız varsa (ör. sosyal önizleme görüntüleri için tam 1200×630), önce kompozisyon için kırpın, ardından tam piksel boyutlarına ulaşmak için görüntü yeniden boyutlandırıcıyı kullanın.</p></details><details><summary>Kırpıcı saydam PNG dosyalarında çalışır mı?</summary><p>Evet — PNG olarak indirdiğinizde saydamlık korunur. JPG olarak indirirseniz saydam kısımlar dolar (genellikle beyazla); çünkü JPG saydamlığı desteklemez.</p></details></div><div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Adım adım rehber:</strong> <a href="../blog/how-to-crop-images-online.html">Çevrimiçi ücretsiz görselleri kırpma yöntemi (2026 rehberi)</a></div> <div class="tool-guide"><h2>Görsel Kırpıcı — eksiksiz rehber</h2><p>Çoğu zaman en iyi fotoğraflar sıradan fotoğrafların içinde gizlidir — dikkat dağıtan şeyleri kesmek, kompozisyonu düzeltmek ve konuya odaklanmak bir fotoğrafı saniyeler içinde değiştirebilir. Görsel Kırpıcı, tutmak istediğiniz bölümü tam seçmenize izin verir; her büyük platform için hazır en boy oranlarıyla ve tümü tarayıcınızda gizlilikle işlenir.</p><h3>Nasıl çalışır</h3><p>Bir görüntü yüklediğinizde üzerinde etkileşimli bir seçim kutusu belirir. Kutuyu yeniden boyutlandırmak için tutamaçları sürükleyin ve taşımak için içinden sürükleyin; araç size son görüntüde ne olacağının canlı önizlemesini gösterir. Onayda yalnızca kutunun içindeki pikseller korunur — geri kalanı atılır. Bu işlem orijinal üzerinde tam çözünürlükle çalışır; bu yüzden kırpılmış sonuç, kaynağın izin verdiği kadar keskindir.</p><h3>Kompozisyon ipuçları</h3><ul><li><strong>Üçte bir kuralı:</strong> Çerçeveyi 3×3 ızgaraya bölünmüş hayal edin ve önemli konuları tam merkez yerine çizgilere veya kesişimlere yerleştirin.</li><li><strong>Dağınıklığı kesin:</strong> Sıkışık, dağınık arka planlar ve boş gökyüzü nadiren bir şey katar — onları acımasızca kesin.</li><li><strong>Nefes alma alanı bırakın:</strong> Portre kırparken eklemlerden (dirsekler ve dizler) kesmeyin; konunun çevresinde biraz alan bırakın.</li><li><strong>Platformu göz önünde bulundurun:</strong> Görüntünün kalacağı en boy oranında kırpın — Instagram için ideal 1:1 kırpma, 16:9 bannera gerilince tuhaf görünür.</li></ul><h3>Yaygın kullanımlar</h3><p><strong>Profil görüntüleri:</strong> Kafa görüntülerini 1:1'de kırpın; yüzü merkezden biraz yukarıda ortalayın. <strong>Küçük resimler:</strong> Büyük konulu ve yüksek kontrastlı 16:9 kırpmalar küçük boyutta daha iyi okunur. <strong>Ürün görüntüleri:</strong> Ürünle çerçeveyi dolduran dar kırpmalar, boş arka planlı geniş görüntülerden daha iyi dönüşür. <strong>Belge taraması:</strong> Temiz ve profesyonel görünümlü taramalar için masa kenarlarını ve gölgeleri kesin.</p><h3>İş akışı ipuçları</h3><p>Sıkıştırmadan veya boyut değiştirmeden önce kırpın — atacağınız pikselleri iyileştirmenin faydası yoktur. Kalite kaybının birikmesini önlemek için önceden kırpılmış kopya yerine orijinal dosyayla çalışın. Dar kırpmadan emin değilseniz geniş bir kopyayı da saklayın; daha sonra her zaman daha fazla kırpabilirsiniz ama kırpmayı geri alamazsınız.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Görsel Yeniden Boyutlandırıcı</h3><p>Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Görsel Dönüştürücü</h3><p>Görselleri PNG, JPG, WebP ve BMP biçimleri arasında saniyeler içinde dönüştürün. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>“Bir görsel seç” alanına tıklayın ya da görsel dosyanızı onun üzerine sürükleyip bırakın. JPG, PNG, WebP ve tarayıcınızın açabildiği diğer biçimler kabul edilir.</li><li>Önizlemenin görünmesini bekleyin. Görsel yüklenene kadar denetimler gizli kalır, sonra X, Y, Genişlik ve Yükseklik kutuları altında belirir.</li><li>Fotoğrafın hangi dikdörtgen bölümünü saklamak istediğinize karar verin. O bölümün yaklaşık nereden başladığını ve piksel olarak ne kadar geniş ve yüksek olduğunu tahmin edin.</li><li>X değerini yazın: görselin sol kenarından kırpmanızın sol kenarına olan uzaklık, piksel cinsinden. X = 0 en soldan başlamak demektir.</li><li>Y değerini yazın: görselin üst kenarından kırpmanızın üst kenarına olan uzaklık, piksel cinsinden. Y = 0 en üstten başlamak demektir.</li><li>Genişlik ve Yüksekliği yazın: kırpılan sonucun tam piksel boyutu. Bunlar 400 değerinden, görsel daha küçükse görselin boyutundan başlar.</li><li>Sayılarınızın fotoğrafın içine sığıp sığmadığını denetleyin: X + Genişlik görsel genişliğini, Y + Yükseklik de görsel yüksekliğini aşmamalıdır.</li><li>“Kırp ve İndir” düğmesine tıklayın. Asıl adınıza “-cropped” eklenmiş bir PNG dosyası hemen cihazınıza kaydedilir.</li><li>İndirilen PNG dosyasını açıp kadrajı denetleyin. Doğru değilse sayıları değiştirip düğmeye yeniden basın; bunu dilediğiniz kadar yineleyebilirsiniz.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Görsel kırpıcı ücretsiz mi?</summary><p>Evet. Kırpmak ve indirmek tamamen ücretsizdir; kayıt gerekmez, filigran yoktur ve kırpabileceğiniz görsel sayısında sınır bulunmaz.</p></details><details><summary>Görselim bir sunucuya yükleniyor mu?</summary><p>Hayır. Dosya tamamen tarayıcınızın içinde, kendi cihazınızda okunur ve kırpılır. Hiçbir sunucuya gönderilmez, saklanmaz ve paylaşılmaz; bu da aracı kişisel fotoğraflar ve belgeler için güvenli yapar.</p></details><details><summary>Tam piksel boyutunda kırpabilir miyim?</summary><p>Evet, araç tam olarak böyle çalışır. Yazdığınız Genişlik ve Yükseklik, kırpma dikdörtgeni görselin içinde kaldığı sürece indirilen PNG dosyasının piksel boyutlarıdır. Örneğin Genişlik 1200 ve Yükseklik 630, 1200 × 630 boyutunda bir görsel verir.</p></details><details><summary>Sürükleme kutusu ya da en-boy oranı hazır ayarları var mı?</summary><p>Hayır. Bu kırpıcı bunun yerine sayılar kullanır: başlangıç köşesi için X ve Y, boyut için Genişlik ve Yükseklik. Sayısal kırpma kaba kadraj için daha yavaştır ama tam boyut gerektiğinde ya da aynı kırpmayı birkaç görselde yinelemek istediğinizde çok daha kesindir.</p></details><details><summary>1:1 ya da 16:9 gibi bir orana nasıl kırparım?</summary><p>Genişlik ve Yüksekliği o oranda seçin. 1:1 için eşit yapın, örneğin 800 × 800. 16:9 için 1280 × 720 ya da 1920 × 1080 gibi boyutlar kullanın. 9:16 hikâyeler için 1080 × 1920, 4:3 için 1200 × 900 kullanın.</p></details><details><summary>Kırpmak görsel kalitemi düşürür mü?</summary><p>Dikdörtgeninizin içindeki pikseller özgün çözünürlükleriyle kopyalanır ve PNG olarak kaydedilir; yeniden sıkıştırılmaz ve bulanıklaşmazlar. Kalite yalnızca kırpılan alan küçükse ve onu daha sonra gerçek piksel boyutundan daha büyük gererseniz zarar görür.</p></details><details><summary>İndirme hangi biçimde olur ve adı nedir?</summary><p>Sonuç her zaman PNG olur ve adı, özgün dosyanızın adına “-cropped” eklenerek oluşur; örneğin holiday-cropped.png. JPG ya da WebP gerekirse PNG dosyasını daha sonra Görsel Dönüştürücü ya da Görsel Sıkıştırıcıdan geçirin.</p></details><details><summary>Saydamlığı korur mu?</summary><p>Evet. Çıktı PNG olduğu için saydam bir PNG ya da WebP içindeki saydam alanlar saydam kalır. Bir JPG özgününde korunacak saydamlık bulunmadığını unutmayın; arka planı olduğu gibi kalır.</p></details><details><summary>X + Genişlik görselin dışına taşarsa ne olur?</summary><p>Öngörülebilir bir sonuç için dikdörtgeni fotoğrafın içinde tutun. X + Genişlik sağ kenarı ya da Y + Yükseklik alt kenarı aşarsa dikdörtgenin bir bölümü fotoğrafın dışına düşer ve çıktı beklediğiniz kadrajı göstermez. Genişliği ya da Yüksekliği azaltın veya X ve Y değerlerini geri alın.</p></details><details><summary>Hareketli bir GIF kırpabilir miyim?</summary><p>Açabilirsiniz ama kırpma, tarayıcının çizdiği görselden alınan durağan bir PNG olur; hareket korunmaz. Yalnızca tek kare gerektiğinde kullanın; hareketli sonuçlar için özel bir GIF düzenleyicisi gerekir.</p></details><details><summary>En büyük görsel boyutu sınırı var mı?</summary><p>Aracın kendi koyduğu bir boyut sınırı yoktur. Çok büyük fotoğraflar yalnızca cihazınızın belleği ve tarayıcınızla sınırlıdır; bu yüzden son derece yüksek çözünürlüklü bir görsel eski bir telefonda yavaş olabilir. Elinizdeki en büyük özgünden kırpmak yine de en keskin sonucu verir.</p></details><details><summary>Aynı görseli birkaç kez kırpabilir miyim?</summary><p>Evet. Özgün yüklü kalır; X, Y, Genişlik ya da Yüksekliği değiştirip başka bir sürüm için “Kırp ve İndir” düğmesine yeniden basın. Farklı bir fotoğraf kırpmak için seçim alanına yeniden tıklayıp yeni dosyayı seçin.</p></details></div><div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Adım adım rehber:</strong> <a href="../blog/how-to-crop-images-online.html">Çevrimiçi ücretsiz görselleri kırpma yöntemi (2026 rehberi)</a></div> <div class="tool-guide"><h2>Görsel Kırpıcı — eksiksiz rehber</h2>
+<h3>Görsel kırpmak ne yapar, ne yapmaz</h3>
+<p>Kırpmak, bir fotoğrafın dikdörtgen bir bölümünü saklamak ve dışındaki her şeyi atmak demektir. Dikdörtgenin içindeki hiçbir şey gerilmez, döndürülmez ve yeniden boyanmaz; kalan pikseller tam olarak orada olan piksellerdir, yalnızca çevrelerinde daha az kalabalık vardır. Bu yüzden kırpmak, fotoğrafın kenarındaki bir yabancıyı kaldırmanın, boş gökyüzünü kesmenin ya da geniş bir grup fotoğrafını tek kişinin odaklanmış portresine dönüştürmenin en hızlı yoludur.</p>
+<p>Kırpmak yeniden boyutlandırmak değildir. Yeniden boyutlandırmak bütün fotoğrafı büyütür ya da küçültür; kırpmak fotoğrafın hangi bölümünün var olacağını ve onunla birlikte sonucun biçimini, yani en-boy oranını değiştirir. Bu araç yalnızca kırpar. Farklı son boyutlar da gerekirse önce kompozisyon için kırpın, sonra boyutlandırın; çünkü atacağınız pikselleri özenle ölçeklemenin anlamı yoktur.</p>
+<h3>Bu kırpıcı nasıl çalışır: X, Y, Genişlik ve Yükseklik</h3>
+<p>Bir görsel seçtiğinizde tarayıcınızda bir tuval üzerine tam çözünürlükle çizilir ve önizleme olarak gösterilir. Sonra dört sayı kutusu kırpma dikdörtgeninizi tanımlar: X sol kenarının görselin solundan ne kadar uzakta olduğunu, Y üst kenarının üstten ne kadar uzakta olduğunu, Genişlik ve Yükseklik ise dikdörtgenin boyutunu söyler. Dördü de ekran santimetreleriyle değil özgün görselin pikselleriyle ölçülür; bu yüzden sayılar telefonda ve büyük bir ekranda aynı anlama gelir.</p>
+<p>Genişlik ve Yükseklik 400 pikselden, görsel daha küçükse görselin kendi boyutundan başlar; X ve Y ise 0 değerinden, yani sol üst köşeden başlar. “Kırp ve İndir” düğmesine bastığınızda araç o tam dikdörtgeni yeni bir tuvale kopyalar ve PNG olarak kaydeder. Sürükleme tutamacı ve hazır ayar listesi yoktur; arayüzün tamamı sayılardır ve bu sonuçları yinelenebilir yapar: aynı dört sayı her zaman aynı kırpmayı verir.</p>
+<h3>Başlangıç köşesini seçmek: X ve Y</h3>
+<p>X ve Y değerlerini kırpmanın sol üst köşesinin adresi gibi düşünün. X sol kenardan sağa doğru pikselleri sayar; Y üst kenardan aşağı doğru pikselleri sayar. Sol yarıyı saklamak için X 0 kalır. 2000 piksel genişliğindeki bir görselin sağ yarısını saklamak için X yaklaşık 1000 olur. Üstte uzanan bir başlık ya da açıklama şeridini kaldırmak için Y değerini şeridin yüksekliği kadar artırın ve Yüksekliği aynı ölçüde azaltın; böylece alt bölüm yerinde kalır.</p>
+<p>Merkezlenmiş kırpmalar için yararlı bir numara basit çıkarmadır. Görsel W piksel genişliğinde ve kırpmanız w piksel genişliğindeyse X = (W − w) ÷ 2 onu yatay olarak merkezler. Aynı şey yüksekliklerle dikey olarak da çalışır. Örneğin 800 piksellik bir kareyi 2000 × 1200 görselde merkezlemek X = 600 ve Y = 200 verir. O merkezlenmiş başlangıçtan küçük ayarlamalar, örneğin bir yüz için Y değerini biraz yukarı taşımak, genellikle sıfırdan tahmin etmekten daha iyidir.</p>
+<h3>Genişlik ve Yüksekliği belirlemek, en-boy oranlarını doğru tutmak</h3>
+<p>Genişlik ve Yükseklik yalnızca bir boyut değildir; birlikte sonucun biçimini, yani en-boy oranını belirlerler. Kare bir profil fotoğrafı 1:1 olur, bu yüzden Genişlik Yüksekliğe eşittir. Geniş ekran küçük resmi 16:9 olur, örneğin 1280 × 720. Dikey bir hikâye ya da reels kapağı 9:16 olur, örneğin 1080 × 1920. Klasik fotoğraf baskıları çoğu zaman 3:2 (1800 × 1200) ya da 4:3 (1600 × 1200) olur. Görselin yaşayacağı yerin oranını seçmek, platformların sizin yerinize ve genellikle kötü biçimde kırpmasını önler.</p>
+<p>Tam sayılar yazdığınız için kaba kırpıp sonra boyutlandırmak yerine platformun önerilen piksellerine doğrudan ulaşabilirsiniz. Yalnızca kırpmanın ayrıntı uyduramayacağını unutmayın: 1000 piksellik bir fotoğrafın küçük köşesinden 1920 × 1080 istemek o boyutta bir dosya verir ama ek pikseller o kadar bilgiyi hiç taşımamış bir bölgeden kopyalanır ve yumuşak görünür. Önce oranı eşleştirin, sonra boyutu özgün bölgenin gerçekten içerdiği ölçüde ya da altında tutun.</p>
+<h3>Adım adım çalışılmış bir örnek</h3>
+<p>4000 × 3000 boyutunda bir fotoğrafınız olduğunu ve merkezden biraz solda duran bir yüze merkezlenmiş kare profil fotoğrafı istediğinizi varsayın. 2400 × 2400 kare yüksekliğe rahatça sığar. Yatay olarak merkezlenirse X = (4000 − 2400) ÷ 2 = 800 olur ama yüz merkezden solda olduğu için kare ona doğru kaysın diye X değerini 500 değerine indirirsiniz. Dikey olarak Y = (3000 − 2400) ÷ 2 = 300 kareyi merkezler; yüzler genellikle merkezden biraz yukarıda daha iyi görünür, bu yüzden başın üstündeki boşluğu biraz azaltmak için Y değerini 200 tutabilirsiniz.</p>
+<p>İndirmeden önce sığmayı denetleyin: X + Genişlik = 500 + 2400 = 2900, 4000 değerinin epey içinde; Y + Yükseklik = 200 + 2400 = 2600, 3000 değerinin içinde. “Kırp ve İndir” düğmesine basın, 2400 × 2400 PNG alırsınız. Yüz bir kenara çok yakın biterse X değerini 100 ya da 200 piksel kaydırıp yeniden indirin; her deneme saniyeler sürer ve sayfadaki özgün denemelerinizle asla değişmez.</p>
+<h3>Kompozisyon: kırpmayı kasıtlı göstermek</h3>
+<p>İyi bir kırpma iyi bir fotoğrafın kurallarını izler. Üçler kuralı konuyu tam merkez yerine kenardan üçte bir uzaktaki hayalî bir çizgiye koymayı önerir; bu genellikle daha canlı hissettirir. Konunun çevresinde nefes alacak yer bırakın: saça, dirseklere ya da bir ürünün üstüne yapışık kırpma rastlantısal görünür, küçük bir boşluk ise seçilmiş görünür. Portrelerde tam eklemlerden kesmekten kaçının; uyluk ortası ya da omuzların hemen altı, dizleri ya da bilekleri yarmaktan daha iyi okunur.</p>
+<p>Dikdörtgeninizin kenarlarında yarım nesnelere de dikkat edin: yarım bir tabela, yarım bir kişi, birinin kolundan bir şerit. Böyle şeyleri ya doğru dürüst katın ya da tümüyle dışarıda bırakın; aradaki durum kırpmayı özensiz gösteren şeydir. Son olarak konunun baktığı ya da ilerlediği yöne dikkat edin. Sola bakan bir kişinin başının arkasından çok, bakışının önünde, çerçevenin sol yanında daha çok yere gereksinimi vardır.</p>
+<h3>Profiller, küçük resimler ve sosyal gönderiler için kırpmak</h3>
+<p>Her platform görselleri kendi biçiminde gösterir ve yanlış biçimi yüklemek kırpma kararını platformun otomatik merkez kesimine bırakır; o da başları seve seve kaldırır. Profil fotoğrafları karedir; bu yüzden yüz merkezden biraz yukarıda olacak biçimde 1:1 kırpın ve dairesel maskenin çeneyi ya da saçı kesmeyeceği kadar boşluk bırakın. Video küçük resimleri 16:9 olur; konu büyük olacak biçimde kırpın çünkü görsel çoğunlukla küçük görülecek ve daha sonra başlık metninin oturabileceği daha sakin bir alan bırakın.</p>
+<p>Hikâyeler, reels ve dikey kapaklar 9:16 olur; bu yatay bir fotoğraftan dar dikey bir dilim saklamak demektir. Dilimi ana konunun çevresinde seçin ve yanların gideceğini kabul edin. Bağlantı önizleme görselleri yaygın olarak 1200 × 630 olur, 1.91:1 oranına yakındır. Varış yeri ne olursa olsun, cömert bir piksel boyutunda onun oranına kendiniz kırpmak neyin kalacağı konusunda sizi denetimde tutar.</p>
+<h3>Ürün fotoğraflarını, belgeleri ve ekran görüntülerini kırpmak</h3>
+<p>Ürün fotoğrafları için sıkı ve tutarlı bir kırpma mağaza ızgarasını profesyonel gösterir: her ürün için aynı Genişlik ve Yüksekliği kullanın, her parçayı merkezleyin ve benzer boşluk bırakın; böylece hiçbir şey komşularından büyük ya da küçük görünmez. Bu araç tam sayılar aldığı için aynı konumdan çekilmiş bütün bir parti üzerinde tek değer kümesini yeniden kullanabilirsiniz; bu her görseli ayrı ayrı göz kararıyla ayarlamaktan çok daha hızlıdır.</p>
+<p>Belgeler ve ekran görüntüleri de aynı ölçüde yararlanır. Fotoğraflanmış bir sayfanın çevresindeki masayı, gölgeleri ve parmakları yalnızca sayfa kalacak biçimde kırpın; bütün ekranı göndermek yerine ekran görüntüsünü önemli olan tek iletişim kutusuna ya da hata iletisine kırpın. Çevreyi kaldırmak paylaşmak istemeyebileceğiniz bilgiyi de kaldırır: başka sekmeler, bildirimler, bir formun kenarındaki adlar. Bu yüzden özenli bir kırpma düzen kadar küçük bir gizlilik adımıdır da.</p>
+<h3>Kalite, çözünürlük ve PNG indirmesi</h3>
+<p>Seçtiğiniz dikdörtgen tam çözünürlüklü özgünden piksel piksel kopyalanır ve kayıpsız bir biçim olan PNG olarak kaydedilir; böylece kırpılan alan keskinliğini ve renklerini tam korur. Karşılığı dosya boyutudur: fotoğrafik bir PNG aynı görselin JPG hâlinden birkaç kat büyük olabilir. Kırpılan dosya bir web sitesine ya da e-postaya gidiyorsa daha sonra bir görsel sıkıştırıcıdan geçirmek genellikle görünür kayıp olmadan onu çok küçültür.</p>
+<p>Çözünürlük bir uyarıyı hak eder. Kırpmak pikselleri atar; bu yüzden büyük bir fotoğraftan küçük bir kırpma yine de yeterli olabilir, 1000 × 1000 çoğu ekran için iyidir. Ama daha sonra büyütülen küçücük bir kırpma bulanık görünür çünkü büyütmek hiç yakalanmamış ayrıntıyı yeniden yaratamaz. Her zaman elinizdeki en büyük, en az sıkıştırılmış özgünden başlayın ve zaten kırpılmış bir kopyayı tekrar tekrar kırpmak yerine bir kez, kararlı biçimde kırpın.</p>
+<h3>Saydamlık ve görsel biçimleri</h3>
+<p>Araç tarayıcınızın gösterebildiği görsel biçimlerini kabul eder, genellikle JPG, PNG, WebP, GIF ve BMP, ve her zaman PNG indirir. Bu seçim saydamlığı korur: logolar, çıkartmalar ve saydam arka planlı kesilmiş ürün çekimleri saydam alanlarını korur, herhangi bir rengin üzerine konmaya hazır olur. Buna karşılık bir JPG özgününün katı arka planı içine pişmiştir ve kırpmak onu saydam yapamaz; bunun için arka plan kaldırma aracı gerekir.</p>
+<p>Biçimlerle ilgili iki tuhaflık bilinmeye değerdir. Hareketli bir GIF ya da WebP tek durağan kare olarak kırpılır çünkü PNG hareket taşımaz. Telefonda çekilmiş bir fotoğraf bazı görüntüleyicilerin uyduğu, bazılarının yok saydığı döndürme bilgisi taşıyabilir; kırpmanız yan yatmış bir görselden gelmiş gibi görünürse önce fotoğrafı döndürün, sonra kırpın. Kuşkuda kaldığınızda indirilen PNG dosyasını önemli bir yere göndermeden önce açıp bakın.</p>
+<h3>Sık yapılan hatalar ve bunlardan kaçınma</h3>
+<ul>
+<li>X + Genişlik ya da Y + Yüksekliğin görsel kenarını aşmasına izin vermek, böylece dikdörtgenin bir bölümü fotoğrafın dışına düşer; iki toplamı da her zaman denetleyin.</li>
+<li>Küçücük bir bölge kırpıp sonra büyük göstermek; bu yumuşak, pikselli bir sonucu garantiler.</li>
+<li>Küçük bir boşluk bırakmak yerine dikdörtgenin kenarında başları, eklemleri, metni ya da logoları kesmek.</li>
+<li>Özgün dosya yerine zaten sıkıştırılmış bir ekran görüntüsünü ya da indirmeyi kırpmak.</li>
+<li>İndirmenin PNG olduğunu unutup fotoğraf dosyasının neden bu kadar büyük olduğunu merak etmek; boyut önemliyse daha sonra sıkıştırın ya da dönüştürün.</li>
+<li>Tek kopyanızın üzerine yazmak: araç özgününüzü asla değiştirmez, öyle bırakın ve kırpmayı yeni bir dosya sayın.</li>
+</ul>
+<h3>Gizlilik, sınırlar ve akıllıca bir iş akışı</h3>
+<p>Her şey yerel olarak olur: görsel tarayıcınızda okunur, tuvale çizilir, kırpılır ve hiç yükleme olmadan indirilir. Bu kimlik belgeleri, aile fotoğrafları ve müşteri işi için önemlidir; sayfa yüklendikten sonra aracın yavaş bir bağlantıda da çalışmayı sürdürmesi demektir. Dürüst sınırlar kesinliğinin öbür yüzüdür: burada sürükleme kutusu, döndürme, düzeltme ve filtre yoktur, çok büyük görseller de cihazınızın belleğine bağlıdır.</p>
+<p>Güvenilir bir işlem sırası şudur: gerekirse önce döndürün ya da düzeltin, ikinci olarak kompozisyon ve oran için kırpın, üçüncü olarak tam son boyutlar gerekirse boyutlandırın, son olarak dosya boyutu için sıkıştırın. Aşağıdaki ilgili araçlar o komşu adımları kapsar. O sırayla kullanıldığında her adım görselin en küçük, en temiz sürümü üzerinde çalışır ve son dosya olabildiğince keskin ve hafif olur.</p>
+</div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Görsel Yeniden Boyutlandırıcı</h3><p>Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Görsel Dönüştürücü</h3><p>Görselleri PNG, JPG, WebP ve BMP biçimleri arasında saniyeler içinde dönüştürün. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-crop-images-online.html"><h3>Çevrimiçi ücretsiz görselleri kırpma yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz görselleri kırpmayı öğrenin. Tam piksel X/Y koordinatlarıyla tam istediğiniz bölümü kesin — tarayıcınızda, kayıtsız ve yüklemesiz.</p></a><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Görsel sıkıştırma rehberi: kalite kaybetmeden görselleri küçültün (2026) | Ücretsiz Gizlilik Araçları</h3><p>Görünür kalite kaybetmeden görselleri sıkıştırın. Eksiksiz 2026 rehberi: JPG, WebP ve PNG karşılaştırması, kalite ayarları, sıkıştırmadan önce boyut değiştirme ve ücretsiz tarayıcı araçları — kayıtsız.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>Çevrimiçi ücretsiz görselleri yeniden boyutlandırma yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz görselleri yeniden boyutlandırmayı öğrenin. En boy oranı kilidiyle veya kilitsiz tam piksel boyutları ayarlayın — tarayıcınızda, kayıtsız ve yüklemesiz.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

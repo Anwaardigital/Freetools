@@ -58,18 +58,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
+          "name": "İndirim hesaplayıcı gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+            "text": "Evet. Hesaplayıcı tamamen ücretsizdir; kayıt yok, hesap yok, çalıştırdığınız hesap sayısında sınır yok, filigran ya da kilitli sonuç yok. Alışveriş yaparken istediğiniz kadar çok kullanabilirsiniz."
           }
         },
         {
           "@type": "Question",
-          "name": "Verilerim gizli mi?",
+          "name": "Kullanırken verilerim gizli mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
+            "text": "Evet. Hesap tamamen kendi tarayıcınızda, bu sayfadaki JavaScript ile yapılır. Yazdığınız fiyatlar asla yüklenmez, saklanmaz ya da bir sunucuya gönderilmez; bu yüzden kimse ne satın aldığınızı göremez."
           }
         },
         {
@@ -77,31 +77,79 @@
           "name": "Son fiyat nasıl hesaplanır?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Son fiyat = orijinal fiyat × (1 − indirim ÷ 100). Ör. 80 dolarlık üründe %25 indirim: 80 × 0,75 = 60 dolar. Ve indirim tutarı (20 dolar) ayrı gösterilir; böylece tam olarak ne kadar tasarruf ettiğinizi görürsünüz."
+            "text": "Önce tasarruf, asıl fiyat çarpı indirim yüzdesi bölü 100 olarak bulunur. Sonra bu tasarruf asıl fiyattan çıkarılır. Örneğin 80, yüzde 25 indirimle 20 tasarruf ettirir, bu yüzden 60 ödersiniz."
           }
         },
         {
           "@type": "Question",
-          "name": "İki birleşik indirimi, ör. %20 + %10, nasıl hesaplarım?",
+          "name": "Yüzde 20 artı yüzde 10 gibi iki üst üste indirimi nasıl hesaplarım?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Onları sırayla uygulayın, toplayarak değil. Önce %20 uygulayın; böylece ara fiyat elde edersiniz, ardından bu sonuca %10 uygulayın. Birlikte %20 + %10 indirimlerin toplam %28 indirime eşit olduğunu unutmayın — %30 değil — çünkü ikinci indirim zaten düşürülmüş fiyata uygulanır."
+            "text": "Onları asla toplamadan, birbiri ardına uygulayın. Hesaplayıcıyı önce yüzde 20 ile çalıştırın, sonra o indirilmiş fiyatla yüzde 10 ile yeniden çalıştırın. İkisi birlikte toplamda yüzde 30 değil, yüzde 28 indirime eşittir."
           }
         },
         {
           "@type": "Question",
-          "name": "Hesaplayıcı satış vergisi veya KDV ekler mi?",
+          "name": "Hesaplayıcı satış vergisini, KDV'yi içeriyor mu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Araç bir vergi kutusu gösteriyorsa yerel KDV/GST oranınızı yazın; indirim sonrası fiyata eklenecektir. Göstermiyorsa son fiyatı kendiniz (1 + vergi oranı) ile çarpın — ör. %17 GST eklemek için 1,17 ile çarpın."
+            "text": "Hayır. Vergi alanı yoktur, bu yüzden sonuç vergiden önceki indirimli fiyattır. Vergi kasada ekleniyorsa ödeyeceğiniz tutarı bir artı vergi oranınızla çarpın; yüzde 17 vergi için 1.17 ile çarpın."
           }
         },
         {
           "@type": "Question",
-          "name": "İndirim tutarı ile satış fiyatı arasındaki fark nedir?",
+          "name": "Tasarruf edeceğiniz ile ödeyeceğiniz arasındaki fark nedir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "İndirim tutarı, tasarruf ettiğiniz paradır (orijinal − son). Ve satış fiyatı, kasada gerçekte ödediğinizdir. İki sayı da önemlidir: ilki fırsatın ne kadar büyük olduğunu söyler, ikincisi maliyetin ne olduğunu söyler."
+            "text": "Tasarruf edeceğiniz indirim tutarıdır, asıl fiyattan çıkarılan paradır. Ödeyeceğiniz geriye kalandır, gerçekten verdiğiniz tutardır. İki rakam her zaman toplamda asıl fiyatı verir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hesaplayıcı hangi para birimini kullanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İstediğiniz her para birimini. Araç düz sayılarla çalışır ve para birimi simgesi göstermez; bu yüzden aynı hesap dolar, lira, sterlin, euro ya da başka her para için geçerlidir. Tutarları tek para biriminde tutarlı girin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yüzde 0 ya da yüzde 100 girersem ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yüzde 0'da indirim yoktur, bu yüzden ödeyeceğiniz asıl fiyata eşittir ve tasarruf sıfırdır. Yüzde 100'de ürün ücretsiz olur ve ödeyeceğiniz sıfır olur. Yüzdenin üstü negatif fiyat verir; bu gerçek bir mağazada asla olmaz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geriye doğru çalışıp asıl fiyatı bulabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, biraz cebirle. Satış fiyatını bir eksi indirimin ondalık hâline bölün. Bir şey yüzde 25 indirimden sonra 60 ise, 60 bölü 0.75 asıl fiyat olan 80'i verir. Burada denetleyebilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir alana bir bedava tekliflerini nasıl ele alırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İki ürüne de gerçekten ihtiyacınız varsa, bir alana bir bedava her birinde yüzde 50 indirime eşittir; bu yüzden bir ürünün fiyatını yüzde 50 ile girin. İkinci ürün boşa gidecekse gerçek tasarruf çok daha küçüktür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sonucum mağaza fişinden neden biraz farklı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Genellikle en yakın kuruşa yuvarlama yüzünden ya da mağaza indirimden sonra vergi, teslimat ücreti ya da hizmet bedeli eklediği için. Hesaplayıcı iki rakamı da çoğu fiş gibi iki ondalık basamağa yuvarlar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir şey kurmam ya da hesap oluşturmam gerekir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Hesaplayıcı telefon, tablet ya da bilgisayarda web tarayıcınızda çalışır; indirilecek bir şey ve oluşturulacak hesap yoktur. Sayfayı açın, iki sayı yazın, hesapla düğmesine basın ve sonucu okuyun."
           }
         }
       ]
@@ -121,8 +169,49 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-discount-calculator"/></svg> İndirim Hesaplayıcı</h1><p>Herhangi bir indirimde son satış fiyatını ve tasarrufunuzun tam tutarını öğrenin. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="discount-calculator"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Fiyat kutusuna ürünün orijinal fiyatını yazın.</li><li>İndirim yüzdesini yazın (ör. %25 indirim için 25 yazın).</li><li>Araç, indirim tutarını (tasarruf ettiğiniz) ve son satış fiyatını (ödediğiniz) anında gösterir.</li><li>Bir vergi veya KDV kutusu varsa ödemede gerçek toplamı görmek için yerel oranınızı yazın.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Son fiyat nasıl hesaplanır?</summary><p>Son fiyat = orijinal fiyat × (1 − indirim ÷ 100). Ör. 80 dolarlık üründe %25 indirim: 80 × 0,75 = 60 dolar. Ve indirim tutarı (20 dolar) ayrı gösterilir; böylece tam olarak ne kadar tasarruf ettiğinizi görürsünüz.</p></details><details><summary>İki birleşik indirimi, ör. %20 + %10, nasıl hesaplarım?</summary><p>Onları sırayla uygulayın, toplayarak değil. Önce %20 uygulayın; böylece ara fiyat elde edersiniz, ardından bu sonuca %10 uygulayın. Birlikte %20 + %10 indirimlerin toplam %28 indirime eşit olduğunu unutmayın — %30 değil — çünkü ikinci indirim zaten düşürülmüş fiyata uygulanır.</p></details><details><summary>Hesaplayıcı satış vergisi veya KDV ekler mi?</summary><p>Araç bir vergi kutusu gösteriyorsa yerel KDV/GST oranınızı yazın; indirim sonrası fiyata eklenecektir. Göstermiyorsa son fiyatı kendiniz (1 + vergi oranı) ile çarpın — ör. %17 GST eklemek için 1,17 ile çarpın.</p></details><details><summary>İndirim tutarı ile satış fiyatı arasındaki fark nedir?</summary><p>İndirim tutarı, tasarruf ettiğiniz paradır (orijinal − son). Ve satış fiyatı, kasada gerçekte ödediğinizdir. İki sayı da önemlidir: ilki fırsatın ne kadar büyük olduğunu söyler, ikincisi maliyetin ne olduğunu söyler.</p></details></div><div class="tool-guide"><h2>İndirim Hesaplayıcı — eksiksiz rehber</h2><p>Satış afişleri, kazandığınızı hissetmeniz için tasarlanır — ama %40 indirim gerçekten iyi bir fırsat mı? Bu indirim hesaplayıcı pazarlamayı deşer: herhangi bir fiyat ve indirim yüzdesi yazın ve tam olarak ne kadar tasarruf ettiğinizi ve ne ödediğinizi görün; anında ve tarayıcınızda gizli şekilde.</p><h3>Her indirimin ardındaki matematik</h3><p>İndirim matematiği basittir ama akılda hata yapmak kolaydır. 150 dolarlık cekette %30 indirim, %70 ödediğiniz demektir: 150 × 0,70 = 105 dolar ve 45 dolar tasarruf edersiniz. Klasik zihinsel tuzak birleşik indirimlerdir: “önceden düşürülmüş fiyatlara ek %10 indirim” toplam %40 indirim demek değildir. 200 dolarlık ürün %30 indirimden sonra 140 dolar olur; ek %10 onu 126 dolara indirir — toplam tasarruf %37, %40 değil.</p><h3>Sahte indirimleri tanımak</h3><p>Mağazalar bazen satıştan önce “orijinal” fiyatı yükseltir; böylece indirim daha büyük görünür. Kendinizi koruyun: fiyat takip aracıyla ürünün fiyat geçmişini kontrol edin, aynı ürünü iki veya üç mağazada karşılaştırın ve market ile ev eşyaları için <strong>Birim fiyat</strong> (100 gram başına veya mililitre başına fiyat) hesaplayın — en büyük görünen indirim her zaman en ucuz seçenek değildir.</p><h3>Yaygın indirim formüllerinin açıklaması</h3><p><strong>Yüzde indirimi:</strong> doğrudan — bu hesaplayıcıyı kullanın. <strong>Bir alana bir bedava (BOGO):</strong> Zaten iki tane alacaksanız her birinde etkili olarak %50 indirime eşittir ve ikincisi boşa giderse hiçbir değeri yoktur. <strong>Sabit tutar indirimi (100 dolardan 20 dolar eksik):</strong> tam olarak 100 dolarda %20 indirime eşittir, ancak daha büyük sepetlerde daha düşük bir yüzdedir. <strong>Kademeli indirimler</strong> (50 dolarda %10 indirim, 100 dolarda %20): gerçek en iyi noktayı bulmak için her kademeyi hesaplayın — bazen küçük bir ürün eklemek, ürünün fiyatından daha fazla tasarruf sağlayan bir kademe açar.</p><h3>Akıllı alışveriş ipuçları</h3><p>Satın almadan <strong>önce</strong> hedef fiyatı belirleyin ve hesaplayıcının hangi indirimin oraya gerçekten ulaştığını söylemesine izin verin. Kargoyu hesaba katın — “75 dolar üzeri ücretsiz kargo”, daha fazla harcamanıza neden olursa indirimi silebilir. Ve vergiyi unutmayın: %17 KDV'li bir bölgede %25 indirimden sonra bile etiketin ima ettiğinden daha fazla ödersiniz. Önce sayıları burada çalıştırın, sonra güvenle satın alın.</p></div> <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Adım adım rehber</h2><p style="margin:0">Bu araçta yeni misiniz? Okuyun <a href="../blog/how-to-discount-calculator-online.html">Çevrimiçi indirimleri ve satış fiyatlarını hesaplamanın adım adım rehberi</a> — pratik örnekler ve faydalı ipuçlarıyla.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıl, ay ve gün olarak tam yaşınızı hesaplayın; ayrıca yaşadığınız toplam gün sayısıyla birlikte. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi hesaplayın ve sağlık kategorinizi görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi / EMI Hesaplayıcı</h3><p>Aylık kredi taksitini, toplam faizi ve toplam ödenecek tutarı hesaplayın. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Fiyat etiketine ya ürün sayfasına bakın ve herhangi bir indirim uygulanmadan önceki asıl fiyatı not edin. Tam, indirimsiz fiyatı kullanın; teklifin bir kısmı zaten çıkarılmış fiyatı değil.</li><li>O asıl fiyatı <strong>Asıl fiyat</strong> alanına yazın. Kutu örnek olarak 100 ile başlar, bu yüzden yerine kendi tutarınızı yazın. Ondalıklar da olur, örneğin 49.99.</li><li>İndirim yüzdesini <strong>İndirim %</strong> alanına düz bir sayı olarak yazın. Yüzde 25 indirim için 25 yazın; yüzde işareti yazmanıza gerek yoktur.</li><li><strong>Hesapla</strong> düğmesine basın. Sonuç siz yazarken kendiliğinden güncellenmez, bu yüzden sayılardan birini her değiştirdiğinizde düğmeye yeniden basın.</li><li>Önce büyük <strong>Ödeyeceğiniz</strong> rakamını okuyun. Bu, indirimden sonraki satış fiyatıdır ve fişteki gibi iki ondalık basamağa yuvarlanmış olarak gösterilir.</li><li>Altındaki yeşil <strong>Tasarruf edeceğiniz</strong> rakamını okuyun. Bu, indirimin tutarının kendisidir; asıl fiyata kıyasla cebinizde kalan paradır.</li><li>Yüzde 20 indirim ve üstüne ek yüzde 10 indirim gibi iki üst üste indirim için hesaplayıcıyı iki kez çalıştırın: önce asıl fiyat ve yüzde 20 ile, sonra ilk sonucu yeni fiyat alıp yüzde 10 ile.</li><li>Verginin, KDV'nin ve teslimat ücretlerinin sonuca dahil olmadığını unutmayın. Mağaza bunları kasada ekliyorsa, gerçek toplamı bulmak için sonra ödeyeceğiniz tutara ekleyin.</li><li>İkinci bir teklifi karşılaştırmak için fiyatı ve yüzdeyi değiştirip yeniden hesaplayın. Karar vermeden önce yalnızca duyurulan yüzdeleri değil, son ödeme tutarlarını karşılaştırın.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>İndirim hesaplayıcı gerçekten ücretsiz mi?</summary><p>Evet. Hesaplayıcı tamamen ücretsizdir; kayıt yok, hesap yok, çalıştırdığınız hesap sayısında sınır yok, filigran ya da kilitli sonuç yok. Alışveriş yaparken istediğiniz kadar çok kullanabilirsiniz.</p></details><details><summary>Kullanırken verilerim gizli mi?</summary><p>Evet. Hesap tamamen kendi tarayıcınızda, bu sayfadaki JavaScript ile yapılır. Yazdığınız fiyatlar asla yüklenmez, saklanmaz ya da bir sunucuya gönderilmez; bu yüzden kimse ne satın aldığınızı göremez.</p></details><details><summary>Son fiyat nasıl hesaplanır?</summary><p>Önce tasarruf, asıl fiyat çarpı indirim yüzdesi bölü 100 olarak bulunur. Sonra bu tasarruf asıl fiyattan çıkarılır. Örneğin 80, yüzde 25 indirimle 20 tasarruf ettirir, bu yüzden 60 ödersiniz.</p></details><details><summary>Yüzde 20 artı yüzde 10 gibi iki üst üste indirimi nasıl hesaplarım?</summary><p>Onları asla toplamadan, birbiri ardına uygulayın. Hesaplayıcıyı önce yüzde 20 ile çalıştırın, sonra o indirilmiş fiyatla yüzde 10 ile yeniden çalıştırın. İkisi birlikte toplamda yüzde 30 değil, yüzde 28 indirime eşittir.</p></details><details><summary>Hesaplayıcı satış vergisini, KDV&#x27;yi içeriyor mu?</summary><p>Hayır. Vergi alanı yoktur, bu yüzden sonuç vergiden önceki indirimli fiyattır. Vergi kasada ekleniyorsa ödeyeceğiniz tutarı bir artı vergi oranınızla çarpın; yüzde 17 vergi için 1.17 ile çarpın.</p></details><details><summary>Tasarruf edeceğiniz ile ödeyeceğiniz arasındaki fark nedir?</summary><p>Tasarruf edeceğiniz indirim tutarıdır, asıl fiyattan çıkarılan paradır. Ödeyeceğiniz geriye kalandır, gerçekten verdiğiniz tutardır. İki rakam her zaman toplamda asıl fiyatı verir.</p></details><details><summary>Hesaplayıcı hangi para birimini kullanır?</summary><p>İstediğiniz her para birimini. Araç düz sayılarla çalışır ve para birimi simgesi göstermez; bu yüzden aynı hesap dolar, lira, sterlin, euro ya da başka her para için geçerlidir. Tutarları tek para biriminde tutarlı girin.</p></details><details><summary>Yüzde 0 ya da yüzde 100 girersem ne olur?</summary><p>Yüzde 0&#x27;da indirim yoktur, bu yüzden ödeyeceğiniz asıl fiyata eşittir ve tasarruf sıfırdır. Yüzde 100&#x27;de ürün ücretsiz olur ve ödeyeceğiniz sıfır olur. Yüzdenin üstü negatif fiyat verir; bu gerçek bir mağazada asla olmaz.</p></details><details><summary>Geriye doğru çalışıp asıl fiyatı bulabilir miyim?</summary><p>Evet, biraz cebirle. Satış fiyatını bir eksi indirimin ondalık hâline bölün. Bir şey yüzde 25 indirimden sonra 60 ise, 60 bölü 0.75 asıl fiyat olan 80&#x27;i verir. Burada denetleyebilirsiniz.</p></details><details><summary>Bir alana bir bedava tekliflerini nasıl ele alırım?</summary><p>İki ürüne de gerçekten ihtiyacınız varsa, bir alana bir bedava her birinde yüzde 50 indirime eşittir; bu yüzden bir ürünün fiyatını yüzde 50 ile girin. İkinci ürün boşa gidecekse gerçek tasarruf çok daha küçüktür.</p></details><details><summary>Sonucum mağaza fişinden neden biraz farklı?</summary><p>Genellikle en yakın kuruşa yuvarlama yüzünden ya da mağaza indirimden sonra vergi, teslimat ücreti ya da hizmet bedeli eklediği için. Hesaplayıcı iki rakamı da çoğu fiş gibi iki ondalık basamağa yuvarlar.</p></details><details><summary>Bir şey kurmam ya da hesap oluşturmam gerekir mi?</summary><p>Hayır. Hesaplayıcı telefon, tablet ya da bilgisayarda web tarayıcınızda çalışır; indirilecek bir şey ve oluşturulacak hesap yoktur. Sayfayı açın, iki sayı yazın, hesapla düğmesine basın ve sonucu okuyun.</p></details></div>
+<div class="tool-guide"><h2>İndirim Hesaplayıcı — eksiksiz rehber</h2>
+<p>Yüzde 40 indirim diye bağıran bir indirim tabelası kazanç gibi hissettirir, ama gerçekten önemli olan tek rakamlar aslında ne ödediğiniz ve aslında ne tasarruf ettiğinizdir. Bu rehber, bu indirim hesaplayıcının tam olarak nasıl çalıştığını, her satış fiyatının arkasındaki basit formülü, üst üste indirimlerin ve bir alana bir bedava tekliflerinin gerçekte nasıl davrandığını ve göründüğü kadar cömert olmayan bir indirimi nasıl fark edeceğinizi açıklar; böylece para harcamadan önce her teklifi saniyeler içinde denetleyebilirsiniz.</p>
+<h3>Bu hesaplayıcı ne yapar</h3>
+<p>Bu araç tek bir soruyu kesin olarak yanıtlar: asıl fiyat ve indirim yüzdesi verildiğinde ne ödersiniz ve ne tasarruf edersiniz? Yalnızca iki giriş alanı vardır: <strong>Asıl fiyat</strong> ve <strong>İndirim %</strong>. Bunlar, düzeni hemen görebilmeniz için örnek değerler olan 100 ve 20 ile dolu başlar. Yerine kendi sayılarınızı yazın ve <strong>Hesapla</strong> düğmesine basın.</p>
+<p>Sonuç iki satırda görünür: büyük bir <strong>Ödeyeceğiniz</strong> rakamı, yani son satış fiyatı ve daha küçük yeşil bir <strong>Tasarruf edeceğiniz</strong> rakamı, yani indirim tutarı. İkisi de iki ondalık basamağa yuvarlanır. Bilerek para birimi simgesi, vergi alanı ya da teslimat ücreti yoktur, çünkü bunlar ülkeye ve mağazaya göre değişir; aşağıdaki rehber, geçerli olduklarında bunları kendiniz nasıl ekleyeceğinizi gösterir.</p>
+<h3>Her indirimin arkasındaki formül</h3>
+<p>Her yüzde indirimi aynı iki adımlı formülü kullanır. Birinci adım: tasarruf = asıl fiyat × indirim ÷ 100. İkinci adım: satış fiyatı = asıl fiyat − tasarruf. Bunları tek adımda da birleştirebilirsiniz: satış fiyatı = asıl fiyat × (1 − indirim ÷ 100). Parantez içindeki kısım, fiyatın hâlâ ödediğiniz payıdır; yüzde 25 indirimde fiyatın yüzde 75'ini ödersiniz, bu yüzden 0.75 ile çarparsınız.</p>
+<p>Örneğin, fiyatı 80 olan bir ceket yüzde 25 indirimle 80 × 25 ÷ 100 = 20 tasarruf ettirir, bu yüzden 80 − 20 = 60 ödersiniz. Hızlı bir zihinsel denetim de yardım eder: herhangi bir fiyatın yüzde 10'u, fiyatın ona bölümüdür; bu yüzden 150'de yüzde 30 indirim, 15'in üç katı, yani 45 tasarruf demektir ve ödenecek 105 kalır. Hesaplayıcı bu hesabı anında ve kayma olmadan yapar.</p>
+<h3>Denetleyebileceğiniz çözülmüş örnekler</h3>
+<p>Birkaç bilinen örneği denemek, herhangi bir hesaplayıcıya güvenmenin en hızlı yoludur. Aşağıdaki her çifti girip hesapla düğmesine basın; tam olarak bu sonuçları görmelisiniz.</p>
+<ul><li><strong>50'de yüzde 10 indirim:</strong> 5.00 tasarruf eder, 45.00 ödersiniz.</li><li><strong>199'da yüzde 40 indirim:</strong> 79.60 tasarruf eder, 119.40 ödersiniz.</li><li><strong>1250'de yüzde 15 indirim:</strong> 187.50 tasarruf eder, 1062.50 ödersiniz.</li><li><strong>999'da yüzde 33 indirim:</strong> 329.67 tasarruf eder, 669.33 ödersiniz.</li><li><strong>49.99'da yüzde 20 indirim:</strong> 10.00 tasarruf eder (9.998 yuvarlanmış), 39.99 ödersiniz.</li></ul>
+<p>Son örneğe dikkat edin: gerçek fiyatlar nadiren düzgün bölünür; bu yüzden araç, çoğu para biriminin en küçük birimi olan iki ondalık basamağa yuvarlar. Bir mağaza fişine karşı bir kuruşluk fark, genellikle mağazanın farklı bir adımda yuvarlamasıdır.</p>
+<h3>Yüzde indirimi ile para indirimi karşılaştırması</h3>
+<p>Mağazalar indirimleri iki ana biçimde sunar: yüzde 30 indirim gibi bir yüzde indirimi ya da 100 harcadığınızda 20 indirim gibi sabit bir tutar indirimi. Biri öbürüne çevrilmeden doğrudan karşılaştırılamazlar. 100'lük bir sepette sabit 20 indirim tam olarak yüzde 20'dir, ama 250'lik bir sepette aynı 20 yalnızca yüzde 8'dir, çünkü sabit tutar daha büyük bir toplama yayılır.</p>
+<p>Para indirimini yüzdeye çevirmek için tasarruf edilen tutarı asıl fiyata bölüp 100 ile çarpın. 60'lık bir üründe 15 tasarruf etmek, 15 ÷ 60 × 100 = yüzde 25 demektir. Her şey aynı biçimde ifade edildiğinde, yüzdeyi bu hesaplayıcıya girip farklı mağazalardaki teklifleri eşit koşullarda karşılaştırabilirsiniz.</p>
+<h3>Üst üste indirimler: yüzde 20 artı yüzde 10 neden yüzde 30 değildir</h3>
+<p>En yaygın indirim tuzağı, zaten indirilmiş fiyatlara ek indirimdir: yüzde 20 indirim, sonra kasada ek yüzde 10 indirim. Bunları toplayıp yüzde 30 yapmak yanlıştır, çünkü ikinci indirim asıl fiyata değil, daha küçük, zaten indirilmiş fiyata uygulanır. 100'lük bir üründe yüzde 20 indirim fiyatı 80'e getirir ve 80'de yüzde 10 indirim yalnızca 8 daha çıkarır, 72 kalır; toplam tasarruf 28'dir, bu da yüzde 30 değil yüzde 28'dir.</p>
+<p>Sıra son fiyatı değiştirmez: önce yüzde 10 sonra yüzde 20 de 72'de biter. Bu araçla üst üste bir teklifi denetlemek için iki kez çalıştırın; önce asıl fiyat ve ilk yüzdeyle, sonra o sonucu fiyat alıp ikinci yüzdeyle. Aynı yöntem üç ya da daha çok indirim katmanı için de çalışır.</p>
+<h3>Geriye doğru çalışma: asıl fiyat ve indirim oranı</h3>
+<p>Bazen satış fiyatı bilinir ama asıl fiyat bilinmez ve duyurulan indirimin dürüst olup olmadığını bilmek istersiniz. Satış fiyatını ödediğiniz paya bölün. Bir ürün duyurulan yüzde 25 indirimden sonra 60'a satılıyorsa, asıl fiyatın yüzde 75'ini ödemişsinizdir; bu yüzden asıl fiyat 60 ÷ 0.75 = 80 idi. Mağaza asıl fiyatın 100 olduğunu söylüyorsa, gerçek indirim duyurulan rakam değil, yalnızca yüzde 40'tır.</p>
+<p>İki fiyatı da bildiğinizde gerçek yüzdeyi de bulabilirsiniz: indirim % = (asıl − satış) ÷ asıl × 100. 120'den 90'a inen bir ürün 30 düşmüştür ve 30 ÷ 120 × 100 = yüzde 25 indirimdir. Hesaplayıcıya 120 ve 25 girin; 90.00 ödediğinizi ve 30.00 tasarruf ettiğinizi doğrular.</p>
+<h3>Vergi, KDV ve teslimat ücretleri</h3>
+<p>Bu hesaplayıcıda bilerek vergi alanı yoktur, çünkü satış vergisi ve KDV kuralları çok değişir: bazı ülkeler vergiyi raf fiyatına dahil eder, bazıları kasada ekler ve oranlar ürüne göre değişir. Buradaki sonuç her zaman herhangi bir vergi ya da teslimat ücreti eklenmeden önceki indirimli fiyattır; bu yüzden ödeyeceğiniz tutarı son toplamınızın başlangıcı sayın, her zaman son söz değil.</p>
+<p>Vergi sonradan ekleniyorsa, indirimli fiyatı bir artı oranla çarpın. Yüzde 17 vergiyle 60'lık bir satış fiyatı kasada 60 × 1.17 = 70.20 olur. Bundan sonra teslimat ücretini ekleyin ve mağazaları bu tam rakam üzerinden karşılaştırın; pahalı teslimatı olan daha büyük bir indirim, toplamda ücretsiz kargolu daha küçük bir indirimden kolayca daha pahalıya gelebilir.</p>
+<h3>Bir alana bir bedava ve kademeli teklifler</h3>
+<p>Bir alana bir bedava yenilmez görünür, ama değeri tamamen ikinci ürüne ihtiyacınız olup olmadığına bağlıdır. Zaten iki tane alacaktıysanız, bu aslında her birinde yüzde 50 indirimdir ve burada bir ürünün fiyatını yüzde 50 ile girerek modelleyebilirsiniz. İki alana bir bedava, her birinde yaklaşık yüzde 33 indirimdir. Ek ürün kullanılmadan duracak ya da süresi dolacaksa, tabela ne derse desin dürüst tasarruf sıfıra yakındır.</p>
+<p>50 üstünde yüzde 10, 100 üstünde yüzde 20 gibi kademeli teklifler daha büyük sepetleri ödüllendirir ve bazen bir eşiği aşmak için küçük bir ürün eklemek, ürünün maliyetinden daha çok tasarruf ettirir. Bir şey eklemeden önce, gerçek sepet toplamınızla her kademe için hesaplayıcıyı çalıştırın ve yalnızca gerçekten istediğiniz ürünleri ekleyin; indirimi açmak için ek harcama, yalnızca hesap öyle dediğinde akıllıcadır, pazarlama dediğinde değil.</p>
+<h3>Sahte ya da şişirilmiş indirimleri fark etmek</h3>
+<p>Üstü çizili her fiyat gerçek değildir. Bazı satıcılar, mütevazı bir indirim dramatik görünsün diye indirimden hemen önce 'asıl' fiyatı yükseltir ve bazıları kimsenin hiç ödemediği bir fiyattan kocaman bir yüzde indirimi duyurur. Savunma karşılaştırmadır: aynı ürünü iki üç başka mağazada denetleyin, izleyici varsa fiyat geçmişine bakın ve yüzdenin büyüklüğünü değil son ödeme rakamını değerlendirin.</p>
+<p>Market ve ev ürünleri için birim fiyatı karşılaştırın; yani 100 gram başına ya da litre başına maliyeti. Çünkü indirimli büyük bir paket, birim başına her zaman normal küçük paketten ucuz değildir. Gerçek bir fırsat üç denetimden de sağ çıkar: son fiyat düşüktür, birim fiyat düşüktür ve asıl fiyat gerçekti. Yalnızca yüzde etkileyici görünüyorsa uzaklaşın.</p>
+<h3>Yuvarlama, kuruşlar ve küçük farklar</h3>
+<p>Para iki ondalık basamağa yuvarlanır; bu yüzden bu hesaplayıcı iki sonucu da standart yuvarlamayla en yakın kuruşa yuvarlanmış gösterir. Bu yüzden 999'da yüzde 33 indirim 329.67 tasarruf gösterirken, 49.99'da yüzde 20 indirim 9.998 tasarruf ettirir, 10.00 olarak gösterilir ve 39.99 ödersiniz.</p>
+<p>Mağazalar biraz farklı anlarda yuvarlayabilir: bazıları indirimi yuvarlar, bazıları son fiyatı, bazıları da sepetteki her ürünü ayrı ayrı yuvarlayıp toplar. Bu araç ile bir fiş arasında bir iki kuruşluk farklar normaldir ve birinin yanlış olduğunun işareti değildir. Bütçe için her zaman ödeme rakamının çevresinde plan yapın ve vergi ile ücretler için küçük bir pay bırakın.</p>
+<h3>İki teklifi adil karşılaştırmak</h3>
+<p>Daha büyük bir yüzde her zaman daha ucuz bir satın alma anlamına gelmez. Şişirilmiş 200 fiyatında yüzde elli indirim ödenecek 100 bırakırken, adil 130 fiyatında yüzde 30 indirim 91 bırakır; daha küçük başlık indirimi kazanır. Bu hesaplayıcının son tutarı bu kadar belirgin göstermesinin nedeni budur: teklifleri tabelanın heyecanıyla değil, teslimat ve vergi dahil cüzdanınızdan çıkanla karşılaştırın.</p>
+<p>Miktar da önemlidir. Daha büyük bir pakette, bir pakette ya da daha uzun bir abonelikte indirim, daha küçük seçenekle birim başına ya da ay başına karşılaştırılmalıdır. Her seçeneği hesaplayıcıdan geçirin, miktara bölün ve daha düşük birim maliyeti seçin; yeter ki ek miktarı süresi dolmadan ya da eskimesinden önce gerçekten kullanın.</p>
+<h3>Gizlilik, sınırlar ve akıllı alışveriş alışkanlıkları</h3>
+<p>Her şey yerel olarak tarayıcınızda olur: yazdığınız iki sayıyı sayfanın JavaScript'i kullanır ve bunlar asla bir yere gönderilmez, saklanmaz ya da paylaşılmaz. Hesap yok, kurulum yok ve hesap sayısında sınır yok; bu yüzden alışveriş yaparken sepetteki her ürünü tek tek denetleyebilirsiniz. Fiyat alanı ondalıkları kabul eder ve yüzde alanı 0 ile 100 arasındaki değerler için tasarlanmıştır.</p>
+<p>Aracı basit bir alışkanlığın parçası yapın: alışverişten önce hedef fiyatınıza karar verin, gerçek son fiyatı burada denetleyin, vergi ve teslimatı ekleyin ve en az bir başka mağazayla karşılaştırın. Bir indirim, yalnızca o son fiyatta ürüne zaten ihtiyacınız varsa tasarruftur. Sayılar evet dediğinde güvenle satın alın; yalnızca yüzde evet dediğinde paranızı kendinizde tutun.</p></div>
+<div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:16px 20px;margin:24px 0"><h2 style="margin:0 0 8px;font-size:1.15em"> Adım adım rehber</h2><p style="margin:0">Bu araçta yeni misiniz? Okuyun <a href="../blog/how-to-discount-calculator-online.html">Çevrimiçi indirimleri ve satış fiyatlarını hesaplamanın adım adım rehberi</a> — pratik örnekler ve faydalı ipuçlarıyla.</p></div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Yıl, ay ve gün olarak tam yaşınızı hesaplayın; ayrıca yaşadığınız toplam gün sayısıyla birlikte. Ücretsiz.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Hesaplayıcı</h3><p>Vücut kitle indeksinizi hesaplayın ve sağlık kategorinizi görün. Ücretsiz.</p></a><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi / EMI Hesaplayıcı</h3><p>Aylık kredi taksitini, toplam faizi ve toplam ödenecek tutarı hesaplayın. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-discount-calculator-online.html"><h3>Çevrimiçi ücretsiz indirimler nasıl hesaplanır (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz satış fiyatları ve tasarruf hesaplayın. Pratik örnekleriyle adım adım rehber — herhangi bir indirimde tam olarak ne ödediğinizi ve ne kadar tasarruf ettiğinizi görün.</p></a><a class="tool-card" href="../blog/how-to-age-calculator-online.html"><h3>Çevrimiçi ücretsiz yaşınızı nasıl hesaplarsınız (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz olarak yıl, ay ve gün cinsinden tam yaşınızı hesaplayın. Pratik örnekli adım adım rehber; ayrıca yaşanan toplam gün ve sonraki doğum gününe geri sayımla birlikte.</p></a><a class="tool-card" href="../blog/how-to-bmi-calculator-online.html"><h3>Çevrimiçi ücretsiz BMI'nizi nasıl hesaplarsınız (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz vücut kitle indeksinizi hesaplayın; adım adım rehber eşliğinde. BMI formülünü öğrenin, pratik örnekleri görün, kilo kategorilerini anlayın ve BMI'nin sınırlarını öğrenin.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

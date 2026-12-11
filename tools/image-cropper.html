@@ -56,55 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
+                "@type": "Question",
+                "name": "Is the image cropper free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Cropping and downloading are completely free, with no sign-up, no watermark and no limit on how many images you crop."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
+                "@type": "Question",
+                "name": "Is my image uploaded to a server?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. The file is read and cropped entirely inside your browser, on your own device. It is never sent to a server, stored or shared, which makes the tool safe for personal photos and documents."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I crop to an exact pixel size?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes — that is exactly how this tool works. The Width and Height you type are the pixel dimensions of the downloaded PNG, as long as the crop rectangle stays inside the image. For example, Width 1200 and Height 630 gives a 1200 × 630 image."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Is there a drag box or aspect-ratio presets?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. This cropper uses numbers instead: X and Y for the starting corner, Width and Height for the size. Numeric cropping is slower for rough framing but far more precise when you need an exact size or the same crop repeated on several images."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "How do I crop to a ratio like 1:1 or 16:9?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Choose Width and Height in that proportion. For 1:1 make them equal, such as 800 × 800. For 16:9 use sizes like 1280 × 720 or 1920 × 1080. For 9:16 stories use 1080 × 1920, and for 4:3 use 1200 × 900."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Will cropping reduce my image quality?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The pixels inside your rectangle are copied at their original resolution and saved as a PNG, so they are not re-compressed or blurred. Quality only suffers if the cropped area is small and you later stretch it bigger than its real pixel size."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What format is the download, and what is it called?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The result is always a PNG, named after your original file with “-cropped” added — for example, holiday-cropped.png. If you need JPG or WebP instead, run the PNG through the Image Converter or Image Compressor afterwards."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Does it preserve transparency?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Because the output is PNG, transparent areas in a transparent PNG or WebP stay transparent. Note that a JPG original has no transparency to preserve, so its background stays as it was."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What happens if X + Width goes beyond the image?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keep the rectangle inside the picture for a predictable result. If X + Width passes the right edge, or Y + Height passes the bottom, part of the rectangle falls outside the photo and the output will not show the framing you expected. Reduce Width or Height, or move X and Y back."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I crop an animated GIF?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "You can open one, but the crop is a still PNG taken from the image the browser draws, so the animation is not preserved. Use it when you only need one frame; for animated results you need a dedicated GIF editor."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Is there a maximum image size?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The tool sets no size limit of its own. Very large photos are limited only by your device's memory and browser, so an extremely high-resolution image may be slow on an old phone. Cropping from the largest original you have still gives the sharpest result."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can I crop the same image several times?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. The original stays loaded, so change X, Y, Width or Height and click “Crop & Download” again for another version. To crop a different photo, click the select area again and choose the new file."
+                }
         }
-      ,
-        {
-          "@type": "Question",
-          "name": "Will cropping reduce my image quality?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cropping itself is lossless \u2014 it simply discards pixels outside your selection. The remaining pixels are untouched. Quality only drops if you then upscale the cropped region beyond its original size, so crop from the highest-resolution original you have."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are aspect ratios and which should I use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An aspect ratio is the proportional relationship between width and height. Use 1:1 for Instagram posts and profile pictures, 16:9 for YouTube thumbnails and widescreen banners, 4:3 for standard photos, and 9:16 for stories and reels. Free-form cropping is best when no platform dictates the shape."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I crop to an exact pixel size?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The crop box defines proportions; the output keeps the original resolution of the selected area. If you need exact dimensions (e.g. exactly 1200x630 for Open Graph images), crop first for composition, then use the Image Resizer to hit precise pixel dimensions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the cropper work on transparent PNGs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes \u2014 transparency is preserved when you download as PNG. If you download as JPG, transparent areas will be filled (usually white), since JPG doesn't support transparency."
-          }
-        }
-      ]
+]
     }
   ]
 }
@@ -121,24 +168,53 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-cropper"/></svg> Image Cropper</h1><p>Crop images to any rectangular region you choose with a simple selection. Useful for removing unwanted edges or focusing on the subject. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="image-cropper"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Upload your image by clicking the upload area or dragging it into the tool.</li><li>Drag the corners or edges of the selection box to choose the area you want to keep — or pick a preset aspect ratio like 1:1, 4:3 or 16:9.</li><li>Fine-tune the selection by dragging the box itself to reposition it over your image.</li><li>Click Crop, preview the result, then download your cropped image.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details></div>
-<div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-crop-images-online.html">How to Crop Images Online for Free (2026 Guide)</a><details><summary>Will cropping reduce my image quality?</summary><p>Cropping itself is lossless — it simply discards pixels outside your selection. The remaining pixels are untouched. Quality only drops if you then upscale the cropped region beyond its original size, so crop from the highest-resolution original you have.</p></details><details><summary>What are aspect ratios and which should I use?</summary><p>An aspect ratio is the proportional relationship between width and height. Use 1:1 for Instagram posts and profile pictures, 16:9 for YouTube thumbnails and widescreen banners, 4:3 for standard photos, and 9:16 for stories and reels. Free-form cropping is best when no platform dictates the shape.</p></details><details><summary>Can I crop to an exact pixel size?</summary><p>The crop box defines proportions; the output keeps the original resolution of the selected area. If you need exact dimensions (e.g. exactly 1200x630 for Open Graph images), crop first for composition, then use the Image Resizer to hit precise pixel dimensions.</p></details><details><summary>Does the cropper work on transparent PNGs?</summary><p>Yes — transparency is preserved when you download as PNG. If you download as JPG, transparent areas will be filled (usually white), since JPG doesn&#x27;t support transparency.</p></details></div>
+<div class="howto"><h2>How to use</h2><ol><li>Click the “Select an image” area, or drag and drop your image file onto it. JPG, PNG, WebP and other formats your browser can open are accepted.</li><li>Wait for the preview to appear. The controls stay hidden until the image has loaded, then the X, Y, Width and Height boxes are shown below it.</li><li>Decide which rectangular part of the picture you want to keep. Note roughly where that part starts and how wide and tall it is, in pixels.</li><li>Type X: the distance in pixels from the left edge of the image to the left edge of your crop. X = 0 starts at the very left.</li><li>Type Y: the distance in pixels from the top edge of the image to the top edge of your crop. Y = 0 starts at the very top.</li><li>Type Width and Height: the exact pixel size of the cropped result. They start at 400, or at the image size if the image is smaller than that.</li><li>Check your numbers fit inside the picture: X + Width should not pass the image width, and Y + Height should not pass the image height.</li><li>Click “Crop &amp; Download”. A PNG file named after your original, with “-cropped” added, is saved to your device straight away.</li><li>Open the downloaded PNG and check the framing. If it is not right, change the numbers and click the button again — you can repeat this as often as you like.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the image cropper free?</summary><p>Yes. Cropping and downloading are completely free, with no sign-up, no watermark and no limit on how many images you crop.</p></details><details><summary>Is my image uploaded to a server?</summary><p>No. The file is read and cropped entirely inside your browser, on your own device. It is never sent to a server, stored or shared, which makes the tool safe for personal photos and documents.</p></details><details><summary>Can I crop to an exact pixel size?</summary><p>Yes — that is exactly how this tool works. The Width and Height you type are the pixel dimensions of the downloaded PNG, as long as the crop rectangle stays inside the image. For example, Width 1200 and Height 630 gives a 1200 × 630 image.</p></details><details><summary>Is there a drag box or aspect-ratio presets?</summary><p>No. This cropper uses numbers instead: X and Y for the starting corner, Width and Height for the size. Numeric cropping is slower for rough framing but far more precise when you need an exact size or the same crop repeated on several images.</p></details><details><summary>How do I crop to a ratio like 1:1 or 16:9?</summary><p>Choose Width and Height in that proportion. For 1:1 make them equal, such as 800 × 800. For 16:9 use sizes like 1280 × 720 or 1920 × 1080. For 9:16 stories use 1080 × 1920, and for 4:3 use 1200 × 900.</p></details><details><summary>Will cropping reduce my image quality?</summary><p>The pixels inside your rectangle are copied at their original resolution and saved as a PNG, so they are not re-compressed or blurred. Quality only suffers if the cropped area is small and you later stretch it bigger than its real pixel size.</p></details><details><summary>What format is the download, and what is it called?</summary><p>The result is always a PNG, named after your original file with “-cropped” added — for example, holiday-cropped.png. If you need JPG or WebP instead, run the PNG through the Image Converter or Image Compressor afterwards.</p></details><details><summary>Does it preserve transparency?</summary><p>Yes. Because the output is PNG, transparent areas in a transparent PNG or WebP stay transparent. Note that a JPG original has no transparency to preserve, so its background stays as it was.</p></details><details><summary>What happens if X + Width goes beyond the image?</summary><p>Keep the rectangle inside the picture for a predictable result. If X + Width passes the right edge, or Y + Height passes the bottom, part of the rectangle falls outside the photo and the output will not show the framing you expected. Reduce Width or Height, or move X and Y back.</p></details><details><summary>Can I crop an animated GIF?</summary><p>You can open one, but the crop is a still PNG taken from the image the browser draws, so the animation is not preserved. Use it when you only need one frame; for animated results you need a dedicated GIF editor.</p></details><details><summary>Is there a maximum image size?</summary><p>The tool sets no size limit of its own. Very large photos are limited only by your device's memory and browser, so an extremely high-resolution image may be slow on an old phone. Cropping from the largest original you have still gives the sharpest result.</p></details><details><summary>Can I crop the same image several times?</summary><p>Yes. The original stays loaded, so change X, Y, Width or Height and click “Crop &amp; Download” again for another version. To crop a different photo, click the select area again and choose the new file.</p></details></div>
+<div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Step-by-step tutorial:</strong> <a href="../blog/how-to-crop-images-online.html">How to Crop Images Online for Free (2026 Guide)</a></div>
 <div class="tool-guide"><h2>Image Cropper — Complete Guide</h2>
-<p>Great photos are often hiding inside mediocre ones — cropping out distractions, straightening the composition and focusing on the subject can transform an image in seconds. The Image Cropper lets you select exactly the region you want to keep, with preset aspect ratios for every major platform, all processed privately in your browser.</p>
-<h3>How it works</h3>
-<p>Upload an image and an interactive selection box appears over it. Drag the handles to resize the box, drag inside it to move it, and the tool shows you a live preview of what the final image will contain. When you confirm, only the pixels inside the box are kept — everything else is discarded. The operation runs on the full-resolution original, so the cropped result is as sharp as the source allows.</p>
-<h3>Composition tips</h3>
+<h3>What image cropping does — and what it does not do</h3>
+<p>Cropping means keeping one rectangular part of a picture and discarding everything outside it. Nothing inside the rectangle is stretched, rotated or repainted: the surviving pixels are exactly the pixels that were there, just with less company around them. That is why cropping is the fastest way to remove a stranger at the edge of a photo, cut away empty sky, or turn a wide group shot into a focused portrait of one person.</p>
+<p>Cropping is not resizing. Resizing scales the whole picture up or down; cropping changes which part of the picture exists at all, and with it the shape — the aspect ratio — of the result. This tool only crops. If you also need different final dimensions, crop first for composition, then resize, because there is no sense carefully scaling pixels you are about to throw away.</p>
+<h3>How this cropper works: X, Y, Width and Height</h3>
+<p>When you select an image, it is drawn at full resolution onto a canvas in your browser and shown as a preview. Four number boxes then describe your crop rectangle: X is how far its left edge sits from the left of the image, Y is how far its top edge sits from the top, and Width and Height are the rectangle's size. All four are measured in pixels of the original image, not in screen centimetres, so the numbers mean the same thing on a phone and on a large monitor.</p>
+<p>Width and Height start at 400 pixels, or at the image's own size when the image is smaller, and X and Y start at 0, the top-left corner. When you click “Crop &amp; Download”, the tool copies that exact rectangle onto a new canvas and saves it as a PNG. There is no drag handle and no preset list — the numbers are the whole interface, which makes results repeatable: the same four numbers always produce the same crop.</p>
+<h3>Choosing the starting corner: X and Y</h3>
+<p>Think of X and Y as the address of the crop's top-left corner. X counts pixels rightwards from the left edge; Y counts pixels downwards from the top edge. To keep the left half of a photo, X stays 0. To keep the right half of a 2000-pixel-wide image, X is about 1000. To remove a banner or caption strip across the top, increase Y by roughly the strip's height and reduce Height by the same amount so the bottom stays where it was.</p>
+<p>A useful trick for centred crops is simple subtraction. If the image is W pixels wide and your crop is w pixels wide, then X = (W − w) ÷ 2 centres it horizontally. The same works vertically with the heights. For example, centring an 800-pixel square in a 2000 × 1200 image gives X = 600 and Y = 200. Small adjustments from that centred start — moving Y up a little for a face, for instance — usually beat guessing from scratch.</p>
+<h3>Setting Width and Height, and getting aspect ratios right</h3>
+<p>Width and Height are not just a size; together they fix the shape of the result, its aspect ratio. A square profile picture is 1:1, so Width equals Height. A widescreen thumbnail is 16:9, such as 1280 × 720. A vertical story or reel cover is 9:16, such as 1080 × 1920. Classic photo prints are often 3:2 (1800 × 1200) or 4:3 (1600 × 1200). Choosing the ratio of the place the image will live prevents platforms from cropping it for you, usually badly.</p>
+<p>Because you type exact numbers, you can hit a platform's recommended pixels directly instead of cropping roughly and resizing afterwards. Just remember the crop cannot invent detail: asking for 1920 × 1080 from a small corner of a 1000-pixel photo gives a 1920 × 1080 file, but the extra pixels are copied from a region that never held that much information, and it will look soft. Match the ratio first, then keep the size at or below what the original region really contains.</p>
+<h3>A worked example, step by step</h3>
+<p>Suppose you have a 4000 × 3000 photo and want a square profile picture centred on a face that sits a little left of middle. A square of 2400 × 2400 fits comfortably inside the height. Centred horizontally, X would be (4000 − 2400) ÷ 2 = 800, but because the face is left of centre you reduce X to 500 so the square shifts towards it. Vertically, Y = (3000 − 2400) ÷ 2 = 300 centres the square; faces usually look better slightly above centre, so you might keep Y at 200 to leave a little less empty space above the head.</p>
+<p>Check the fit before downloading: X + Width = 500 + 2400 = 2900, well inside 4000, and Y + Height = 200 + 2400 = 2600, inside 3000. Click “Crop &amp; Download” and you receive a 2400 × 2400 PNG. If the face ends up too close to one edge, nudge X by 100 or 200 pixels and download again — each attempt takes seconds, and the original on the page is never altered by your experiments.</p>
+<h3>Composition: making the crop look deliberate</h3>
+<p>A good crop follows the same rules as a good photograph. The rule of thirds suggests placing the subject along an imaginary line one third from an edge rather than dead centre, which usually feels more alive. Leave breathing room around the subject: cropping tight against hair, elbows or the top of a product looks accidental, while a small margin looks chosen. For portraits, avoid cutting exactly at joints — mid-thigh or just below the shoulders reads better than slicing through knees or wrists.</p>
+<p>Also watch the edges of your rectangle for half-objects: half a sign, half a person, a sliver of someone's arm. Either include such things properly or exclude them completely; the in-between state is what makes a crop look careless. Finally, mind the direction a subject faces or moves. A person looking left needs more space on the left side of the frame, in front of their gaze, than behind their head.</p>
+<h3>Cropping for profiles, thumbnails and social posts</h3>
+<p>Each platform displays images in its own shape, and uploading the wrong shape hands the cropping decision to the platform's automatic centre-cut, which happily removes heads. Profile pictures are square, so crop 1:1 with the face slightly above centre and enough margin that a circular mask will not clip the chin or hair. Video thumbnails are 16:9; crop with the subject large, because the image will mostly be seen small, and leave one calmer area where title text can sit if you add it later.</p>
+<p>Stories, reels and vertical covers are 9:16, which from a landscape photo means keeping a narrow vertical slice — choose the slice around the main subject and accept that the sides go. Link-preview images are commonly 1200 × 630, close to 1.91:1. Whatever the destination, cropping to its ratio yourself, at a generous pixel size, keeps you in control of what survives.</p>
+<h3>Cropping product photos, documents and screenshots</h3>
+<p>For product photos, a tight, consistent crop makes a shop grid look professional: use the same Width and Height for every product, centre each item, and keep a similar margin so nothing looks bigger or smaller than its neighbours. Because this tool takes exact numbers, you can reuse one set of values across a whole batch shot from the same position, which is much faster than eyeballing each image separately.</p>
+<p>Documents and screenshots benefit just as much. Crop away the desk, shadows and fingers around a photographed page so only the page remains; crop a screenshot to the one dialog or error message that matters instead of sending a whole screen. Removing the surroundings also removes information you may not want to share — other tabs, notifications, names at the edge of a form — so a careful crop is a small privacy step as well as a tidy one.</p>
+<h3>Quality, resolution and the PNG download</h3>
+<p>The rectangle you choose is copied pixel for pixel from the full-resolution original and saved as PNG, a lossless format, so the cropped area keeps its sharpness and colours exactly. The trade-off is file size: a photographic PNG can be several times larger than the same image as JPG. If the cropped file is going on a website or into an email, passing it through an image compressor afterwards usually shrinks it a lot with no visible loss.</p>
+<p>Resolution deserves one warning. Cropping throws pixels away, so a small crop from a big photo may still be plenty — 1000 × 1000 is fine for most screens — but a tiny crop enlarged later will look blurry, because enlargement cannot recreate detail that was never captured. Always start from the largest, least-compressed original you have, and crop once, decisively, rather than cropping an already cropped copy again and again.</p>
+<h3>Transparency and image formats</h3>
+<p>The tool accepts the image formats your browser can display — typically JPG, PNG, WebP, GIF and BMP — and always downloads PNG. That choice protects transparency: logos, stickers and cut-out product shots with transparent backgrounds keep their see-through areas, ready to place over any colour. A JPG original, by contrast, has a solid background baked in, and cropping cannot make it transparent; you would need a background-removal tool for that.</p>
+<p>Two format quirks are worth knowing. An animated GIF or WebP is cropped as a single still frame, since PNG has no animation. And a photo taken on a phone may carry rotation information that some viewers honour and others ignore; if your crop seems to come from a sideways image, rotate the photo first, then crop. When in doubt, open the downloaded PNG and look at it before sending it anywhere important.</p>
+<h3>Common mistakes and how to avoid them</h3>
 <ul>
-<li><strong>Rule of thirds:</strong> imagine the frame divided into a 3x3 grid and place key subjects along the lines or intersections rather than dead center.</li>
-<li><strong>Cut the clutter:</strong> photobombers, messy backgrounds and empty sky rarely add anything — crop them out ruthlessly.</li>
-<li><strong>Leave breathing room:</strong> when cropping portraits, don't slice through joints (elbows, knees); leave a little space around the subject.</li>
-<li><strong>Mind the platform:</strong> crop to the aspect ratio of where the image will live — a perfect 1:1 Instagram crop looks awkward stretched into a 16:9 banner.</li>
+<li>Letting X + Width or Y + Height run past the edge of the image, so part of the rectangle falls outside the photo — always check the two sums.</li>
+<li>Cropping a tiny region and then displaying it large, which guarantees a soft, pixelated result.</li>
+<li>Cutting through heads, joints, text or logos at the rectangle's edge instead of leaving a small margin.</li>
+<li>Cropping a screenshot or download that was already compressed, instead of the original file.</li>
+<li>Forgetting that the download is PNG and wondering why a photo file is so large — compress or convert it afterwards if size matters.</li>
+<li>Overwriting your only copy: the tool never changes your original, so keep it that way and treat the crop as a new file.</li>
 </ul>
-<h3>Common use cases</h3>
-<p><strong>Profile pictures:</strong> crop headshots to 1:1, centering the face slightly above middle. <strong>Thumbnails:</strong> 16:9 crops with the subject large and high-contrast read best at tiny sizes. <strong>Product photos:</strong> tight crops that fill the frame with the product convert better than wide shots with empty background. <strong>Document scans:</strong> crop away desk edges and shadows for clean, professional-looking scans.</p>
-<h3>Workflow advice</h3>
-<p>Crop before you compress or resize — there's no point optimizing pixels you're about to throw away. Work from the original file, not a previously cropped copy, to avoid compounding quality loss. And if you're unsure about a tight crop, save a looser version too; you can always crop more later, but you can't uncrop.</p></div>
+<h3>Privacy, limits and a sensible workflow</h3>
+<p>Everything happens locally: the image is read into your browser, drawn on a canvas, cropped and downloaded without any upload. That matters for ID documents, family photos and client work, and it also means the tool keeps working on a slow connection once the page has loaded. The honest limits are the flip side of its precision — there is no drag box, no rotation, no straightening and no filters here, and very large images depend on your device's memory.</p>
+<p>A reliable order of operations is: rotate or straighten first if needed, crop second for composition and ratio, resize third if exact final dimensions are required, and compress last for file size. The related tools below cover those neighbouring steps. Used in that order, each step works on the smallest, cleanest version of the image, and the final file is as sharp and as light as it can reasonably be.</p>
+</div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Image Compressor</h3><p>Reduce image file size with adjustable quality — JPG and WebP output.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with aspect-ratio lock.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Converter</h3><p>Convert images between PNG, JPG, WebP and BMP formats.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/how-to-crop-images-online.html"><h3>How to Crop Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to crop images online for free. Cut out exactly the region you want with pixel-precise X/Y coordinates — in your browser, no signup, no uploads.</p></a><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Image Compression Guide: Shrink Photos Without Losing Quality (2026) | Free Privacy Tools</h3><p>Compress images without visible quality loss. Complete 2026 guide: JPG vs WebP vs PNG, quality settings, resizing before compressing, and free browser tools — no signup.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>How to Resize Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to resize images online for free. Set exact pixel dimensions with or without aspect-ratio lock — in your browser, no signup, no uploads.</p></a></div></div>

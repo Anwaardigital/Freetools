@@ -58,34 +58,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
+          "name": "IP sorgulama ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+            "text": "Evet. Kendi adresinizi ya da başka bir IP adresini veya alanı sorgulamak ücretsizdir; kayıt ve hesap yoktur. Sorgu, ücretsiz ipapi.co konum API'sini kullanır; bu çok ağır kullanımı hız sınırlayabilir, bu yüzden ara sıra yeniden denemek gerekebilir."
           }
         },
         {
           "@type": "Question",
-          "name": "Konum doğru mu?",
+          "name": "Konum verisi nereden gelir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hayır. IP coğrafi konumu, internet sağlayıcınızın sunucusunun yaklaşık konumunu gösterir — genellikle şehre kadar ve bazen yalnızca bölgeye kadar doğrudur."
+            "text": "Sorgula ya da IP'm düğmesine bastığınızda tarayıcınız adresi, genel bir IP konum hizmeti olan ipapi.co'ya gönderir ve döndürdüğü JSON yanıtını gösterir: şehir, bölge, ülke, kuruluş, saat dilimi ve koordinatlar. Veri bu sayfada hesaplanmaz."
           }
         },
         {
           "@type": "Question",
-          "name": "Gösterilen konum ne kadar doğru?",
+          "name": "Konum kesin mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ülke düzeyinde veri çok doğrudur (%99+). Şehir düzeyinde doğruluk değişir — genellikle kentsel alanlarda 25–50 kilometre içinde doğrudur ama GPS konumunuz yerine kayıtlı internet sağlayıcının konumunu gösterir. Mobil ve VPN bağlantıları sık sık uzak bir şehrin coğrafi konumunu gösterir."
+            "text": "Hayır. IP konumu yaklaşıktır. Ülke sonuçları genellikle doğrudur; şehir sonuçları çoğu kez yakındır ama onlarca kilometre uzakta olabilir ya da başka şehirdeki sağlayıcı merkezine işaret edebilir. Koordinatlar yaklaşık bir merkezdir, asla GPS konumu değildir."
           }
         },
         {
           "@type": "Question",
-          "name": "Neden yerimden farklı bir şehir gösteriyor?",
+          "name": "Neden bulunduğum yerden farklı bir şehir gösteriyor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IP coğrafi konumu, gerçek konumunuz yerine internet sağlayıcınızın trafiğinizi yönlendirdiği yeri yansıtır. VPN'ler, kurumsal ağlar ve mobil şirketler genellikle diğer şehirlerdeki merkezlerden çıkar. Bu normaldir ve arıza anlamına gelmez."
+            "text": "Çünkü veritabanı, internet sağlayıcınızın o adres bloğunu nerede kaydettiğini ve yönlendirdiğini yazar; sizin nerede oturduğunuzu değil. Mobil ağlar, şirket ağları ve VPN'ler genellikle başka şehirlerdeki merkezlerden çıkar; bu yüzden farklı şehir normaldir."
           }
         },
         {
@@ -93,15 +93,63 @@
           "name": "IPv4 ile IPv6 arasındaki fark nedir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IPv4 adresleri 192.0.2.1 gibi görünür (dört sayı grubu) — bu, artık büyük ölçüde tükenmiş klasik formattır. IPv6 adresleri 2001:db8::1 gibi görünür (sekiz hex grubu) — bu, çok daha fazla adrese sahip modern alternatiftir. Araç her iki formatı da işler."
+            "text": "IPv4 adresleri 192.0.2.1 gibi görünür, dört sayı grubudur ve arzları büyük ölçüde tükenmiştir. IPv6 adresleri 2001:db8::1 gibi görünür, iki noktayla ayrılmış onaltılık gruplardır ve çok daha fazla adres sağlar. Bu araç iki biçimi de kabul eder."
           }
         },
         {
           "@type": "Question",
-          "name": "Biri IP'mden tam adresimi öğrenebilir mi?",
+          "name": "Birisi IP'mden tam ev adresimi bulabilir mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hayır. IP coğrafi konumu sokak adresi veya tam konum gösteremez — yalnızca internet sağlayıcı kayıtlarına dayalı yaklaşık bölge. Tam adresiniz IP adresinizde kodlanmaz, ve bu araç yalnızca genel coğrafi konum veritabanlarında olanı gösterir."
+            "text": "Hayır. IP adresi sokak adresini kodlamaz ve konum veritabanları sağlayıcı kayıtlarından yalnızca yaklaşık alan bilgisi tutar. En fazla birisi kaba bir şehir alanı ve sağlayıcı adını görür; bu aracın gösterdiği de budur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Araç IP'mi kendiliğinden sorgular mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Sayfa yüklendiğinde hiçbir şey getirilmez. Sorgu yalnızca IP'm düğmesine bastığınızda olur; bu, hizmete bağlantınızın geldiği adresi sorar. Ya da Sorgula düğmesi, yazdığınız adresi sorar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İSS / Kuruluş satırı bana ne söyler?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adres bloğunun kayıtlı olduğu kuruluşu adlandırır; genellikle internet sağlayıcısı, ama bazen barındırma şirketi, VPN sağlayıcısı, üniversite ya da büyük şirket ağı. Bu, adresin ne tür bağlantıya ait olduğunu değerlendirmeye yardım eder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bazı satırlar neden tire gösterir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tire, konum veritabanının o alan için değer döndürmediği anlamına gelir; bu bazı adres aralıkları, yeni ayrılmış bloklar ya da eksik kayıtlı adresler için olur. Diğer satırlar hâlâ kullanılabilir ve kayıt zamanla dolabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "IP adresi yerine alan sorgulayabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Önünde https:// ile ya da olmadan bir alan adı yazın; araç onu hizmete iletir. Sonuç, alanın çözüldüğü sunucu adresini anlatır; bu, sitenin nerede barındırıldığını gösterir, sahibinin nerede yaşadığını değil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sorgum neden başarısız oldu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yaygın nedenler, yanlış yazılmış ya da 192.168.1.1 gibi genel konumu olmayan özel adres, ücretsiz API'de geçici hız sınırı ya da kopmuş internet bağlantısıdır. Araç aldığı nedeni gösterir; bir an bekleyip yeniden deneyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "IP adresi sorgulamak gizli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tamamen değil ve bu araç bu konuda dürüsttür: sorguladığınız adres ipapi.co'ya gönderilir ve o hizmet, her web sitesi gibi, kendi IP adresinizi de görür. Aygıtınızdan başka bir şey gönderilmez ve hesap yoktur."
           }
         }
       ]
@@ -121,8 +169,48 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-ip-lookup"/></svg> IP Sorgulama</h1><p>Herhangi bir IP adresini veya alan adını sorgulayarak şehrini, ülkesini, sağlayıcısını ve saat dilimini görün. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="ip-lookup"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Sayfa yüklendiğinde genel IP adresiniz otomatik keşfedilir ve sorgulanır.</li><li>Farklı bir adresi denetlemek için giriş kutusuna herhangi bir IPv4 veya IPv6 adresi yazın veya yapıştırın.</li><li>Bu adresin coğrafi konumunu ve ağ ayrıntılarını getirmek için Ara düğmesine tıklayın.</li><li>Sonuçları inceleyin: ülke, şehir, internet sağlayıcı, saat dilimi ve ağ bilgileri aşağıda gösterilir.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Konum doğru mu?</summary><p>Hayır. IP coğrafi konumu, internet sağlayıcınızın sunucusunun yaklaşık konumunu gösterir — genellikle şehre kadar ve bazen yalnızca bölgeye kadar doğrudur.</p></details><details><summary>Gösterilen konum ne kadar doğru?</summary><p>Ülke düzeyinde veri çok doğrudur (%99+). Şehir düzeyinde doğruluk değişir — genellikle kentsel alanlarda 25–50 kilometre içinde doğrudur ama GPS konumunuz yerine kayıtlı internet sağlayıcının konumunu gösterir. Mobil ve VPN bağlantıları sık sık uzak bir şehrin coğrafi konumunu gösterir.</p></details><details><summary>Neden yerimden farklı bir şehir gösteriyor?</summary><p>IP coğrafi konumu, gerçek konumunuz yerine internet sağlayıcınızın trafiğinizi yönlendirdiği yeri yansıtır. VPN'ler, kurumsal ağlar ve mobil şirketler genellikle diğer şehirlerdeki merkezlerden çıkar. Bu normaldir ve arıza anlamına gelmez.</p></details><details><summary>IPv4 ile IPv6 arasındaki fark nedir?</summary><p>IPv4 adresleri 192.0.2.1 gibi görünür (dört sayı grubu) — bu, artık büyük ölçüde tükenmiş klasik formattır. IPv6 adresleri 2001:db8::1 gibi görünür (sekiz hex grubu) — bu, çok daha fazla adrese sahip modern alternatiftir. Araç her iki formatı da işler.</p></details><details><summary>Biri IP'mden tam adresimi öğrenebilir mi?</summary><p>Hayır. IP coğrafi konumu sokak adresi veya tam konum gösteremez — yalnızca internet sağlayıcı kayıtlarına dayalı yaklaşık bölge. Tam adresiniz IP adresinizde kodlanmaz, ve bu araç yalnızca genel coğrafi konum veritabanlarında olanı gösterir.</p></details></div><div class="tool-guide"><h2>IP Sorgulama — eksiksiz rehber</h2><p>İnternetteki her cihazın bir IP adresi vardır — bu, verinin size ulaşmasını sağlayan dönüş adresidir. IP Sorgulama aracı, genel internetin herhangi bir adres hakkında ne bildiğini gösterir: yaklaşık konumu, internet sağlayıcısı, saat dilimi ve ağ ayrıntıları. Bu sitenin çoğu aracının aksine, sorguların genel bir coğrafi konum API'sine sorduğunu unutmayın; çünkü bu veri yerel olarak hesaplanamaz.</p><h3>Nasıl çalışır</h3><p>Arama çalıştırıldığında araç IP adresini coğrafi konum veritabanı hizmetine gönderir; bu da onu adres bloklarının dünya çapında internet sağlayıcılarına ve bölgelere nasıl tahsis edildiği kaydıyla eşleştirir. Veritabanı ülke, bölge, şehir, enlem/boylam, internet sağlayıcı adı, saat dilimi ve bağlantı türü döndürür. IP'niz, tüm sitelerin genel adresinizi görmek için kullandığı aynı tür hizmetle otomatik keşfedilir.</p><h3>Sonuçlarınızı anlama</h3><ul><li><strong>IP adresi:</strong> İnternetin gördüğü gibi genel adresiniz. (Ve ev ağınızın 192.168.x.x gibi özel adresleri genel olarak görünmez.)</li><li><strong>Konum:</strong> Bu adres bloğu için kayıtlı internet sağlayıcının konumu — yaklaşık, GPS hassas değil.</li><li><strong>İnternet sağlayıcı / kuruluş:</strong> Bağlantıyı sağlayan şirket — bir adresin barındırma sağlayıcısına, VPN hizmetine veya konut internet sağlayıcısına ait olup olmadığını belirlemede yararlıdır.</li><li><strong>Saat dilimi:</strong> Konumdan türetilmiştir; bölgelerde zamanlama için yararlıdır.</li><li><strong>ASN:</strong> Ağ operatörünü tanımlayan otonom sistem numarası — ağ mühendislerinin kullandığı aynı tanımlayıcı.</li></ul><h3>Yaygın kullanımlar</h3><p><strong>VPN'inizi denetleyin:</strong> VPN'in çalıştığını, aramanın konumunuz yerine VPN sunucusunun konumunu gösterdiğini doğrulayarak emin olun. <strong>Coğrafi sorunları düzeltin:</strong> Bir site yanlış ülke veya para birimi gösterirse IP Sorgulama, sitenin sizi sandığı konumu gösterir. <strong>E-posta başlıklarını analiz edin:</strong> İddia edilen kaynağın gerçekle uyuşup uyuşmadığını görmek için şüpheli mesajlardan gönderenlerin IP'lerini sorgulayın. <strong>Geliştiriciler:</strong> Farklı bölgelerin adreslerini denetleyerek coğrafi konum özelliklerini test edin.</p><h3>Gizlilik notu</h3><p>Siteler her ziyarette IP'nizi kaydeder — ve bu arama aynı şekilde tersine çalışır. Bir sitenin çok fazla gösterdiğini düşünüyorsanız güvenilir bir VPN gerçek adresinizi gizler. Ve şunu da not edin: bu araç harici bir API'ye sorduğundan aradığınız IP o coğrafi konum hizmetine gönderilir (herhangi bir IP sorgulama aracı için normaldir). Geri kalan verileriniz ve dosyalarınız asla tarayıcınızdan çıkmaz.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./security-headers-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-security-headers-checker"/></svg></div><h3>Güvenlik Başlığı Denetleyici</h3><p>Basit dil açıklamalarıyla herhangi bir sitenin HTTP güvenlik başlıklarını denetleyin. Ücretsiz.</p></a><a class="tool-card" href="./phishing-url-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-phishing-url-checker"/></svg></div><h3>Kimlik Avı Bağlantı Denetleyici</h3><p>Tıklamadan önce herhangi bir şüpheli bağlantının kimlik avı risk analizini yapın. Yalnızca ilk denetim. Ücretsiz.</p></a><a class="tool-card" href="./password-strength-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-password-strength-checker"/></svg></div><h3>Şifre Güç Denetleyici</h3><p>Kırma süresi tahminleri ve iyileştirme ipuçlarıyla şifrenizi hemen test edin. Gizli.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Neyi denetlemek istediğinize karar verin: kendi bağlantınızı mı, yoksa başka bir IP adresini ya da alanı mı. Sayfa yüklendiğinde hiçbir şey kendiliğinden sorgulanmaz; sorgu yalnızca bir düğmeye bastığınızda çalışır.</li><li>Kendi genel IP adresinizi ve konumunu görmek için <strong>IP'm</strong> düğmesine basın. Giriş kutusu temizlenir ve hizmet, bağlantınızın göründüğü adresi bildirir.</li><li>Farklı bir adresi denetlemek için <strong>IP ya da alan</strong> kutusuna 8.8.8.8 gibi bir IPv4 adresi, bir IPv6 adresi ya da bir alan adı yazın veya yapıştırın.</li><li>Tam bir web adresi yapıştırırsanız araç, http:// ya da https:// kısmını ve ilk eğik çizgiden sonraki her şeyi sizin için kaldırır; sorgulanacak yalnızca alan kalır.</li><li><strong>Sorgula</strong> düğmesine basın. İstek konum hizmetine gönderilirken sonuç alanı kısa bir 'Sorgulanıyor…' iletisi gösterir.</li><li>Görünen tabloyu okuyun: IP adresi, şehir, bölge, ülke kodu ile ülke, İSS ya da kuruluş, saat dilimi ve enlem ile boylam.</li><li>Şehri ve koordinatları yaklaşık sayın. Bunlar, internet sağlayıcısının o adres bloğunu nerede kaydettiğini anlatır; onu kullanan tam binayı ya da aygıtı değil.</li><li>Bir satır tire gösteriyorsa, veritabanında bu adres için o alanın değeri yoktur. Sorguyu sonra yeniden deneyin ya da karşılaştırmak için farklı bir adres denetleyin.</li><li>Tablo yerine başarısızlık iletisi görürseniz, adresin doğru yazıldığını ve çevrimiçi olduğunuzu denetleyin, bir an bekleyin ve düğmeye yeniden basın.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>IP sorgulama ücretsiz mi?</summary><p>Evet. Kendi adresinizi ya da başka bir IP adresini veya alanı sorgulamak ücretsizdir; kayıt ve hesap yoktur. Sorgu, ücretsiz ipapi.co konum API&#x27;sini kullanır; bu çok ağır kullanımı hız sınırlayabilir, bu yüzden ara sıra yeniden denemek gerekebilir.</p></details><details><summary>Konum verisi nereden gelir?</summary><p>Sorgula ya da IP&#x27;m düğmesine bastığınızda tarayıcınız adresi, genel bir IP konum hizmeti olan ipapi.co&#x27;ya gönderir ve döndürdüğü JSON yanıtını gösterir: şehir, bölge, ülke, kuruluş, saat dilimi ve koordinatlar. Veri bu sayfada hesaplanmaz.</p></details><details><summary>Konum kesin mi?</summary><p>Hayır. IP konumu yaklaşıktır. Ülke sonuçları genellikle doğrudur; şehir sonuçları çoğu kez yakındır ama onlarca kilometre uzakta olabilir ya da başka şehirdeki sağlayıcı merkezine işaret edebilir. Koordinatlar yaklaşık bir merkezdir, asla GPS konumu değildir.</p></details><details><summary>Neden bulunduğum yerden farklı bir şehir gösteriyor?</summary><p>Çünkü veritabanı, internet sağlayıcınızın o adres bloğunu nerede kaydettiğini ve yönlendirdiğini yazar; sizin nerede oturduğunuzu değil. Mobil ağlar, şirket ağları ve VPN&#x27;ler genellikle başka şehirlerdeki merkezlerden çıkar; bu yüzden farklı şehir normaldir.</p></details><details><summary>IPv4 ile IPv6 arasındaki fark nedir?</summary><p>IPv4 adresleri 192.0.2.1 gibi görünür, dört sayı grubudur ve arzları büyük ölçüde tükenmiştir. IPv6 adresleri 2001:db8::1 gibi görünür, iki noktayla ayrılmış onaltılık gruplardır ve çok daha fazla adres sağlar. Bu araç iki biçimi de kabul eder.</p></details><details><summary>Birisi IP&#x27;mden tam ev adresimi bulabilir mi?</summary><p>Hayır. IP adresi sokak adresini kodlamaz ve konum veritabanları sağlayıcı kayıtlarından yalnızca yaklaşık alan bilgisi tutar. En fazla birisi kaba bir şehir alanı ve sağlayıcı adını görür; bu aracın gösterdiği de budur.</p></details><details><summary>Araç IP&#x27;mi kendiliğinden sorgular mı?</summary><p>Hayır. Sayfa yüklendiğinde hiçbir şey getirilmez. Sorgu yalnızca IP&#x27;m düğmesine bastığınızda olur; bu, hizmete bağlantınızın geldiği adresi sorar. Ya da Sorgula düğmesi, yazdığınız adresi sorar.</p></details><details><summary>İSS / Kuruluş satırı bana ne söyler?</summary><p>Adres bloğunun kayıtlı olduğu kuruluşu adlandırır; genellikle internet sağlayıcısı, ama bazen barındırma şirketi, VPN sağlayıcısı, üniversite ya da büyük şirket ağı. Bu, adresin ne tür bağlantıya ait olduğunu değerlendirmeye yardım eder.</p></details><details><summary>Bazı satırlar neden tire gösterir?</summary><p>Tire, konum veritabanının o alan için değer döndürmediği anlamına gelir; bu bazı adres aralıkları, yeni ayrılmış bloklar ya da eksik kayıtlı adresler için olur. Diğer satırlar hâlâ kullanılabilir ve kayıt zamanla dolabilir.</p></details><details><summary>IP adresi yerine alan sorgulayabilir miyim?</summary><p>Evet. Önünde https:// ile ya da olmadan bir alan adı yazın; araç onu hizmete iletir. Sonuç, alanın çözüldüğü sunucu adresini anlatır; bu, sitenin nerede barındırıldığını gösterir, sahibinin nerede yaşadığını değil.</p></details><details><summary>Sorgum neden başarısız oldu?</summary><p>Yaygın nedenler, yanlış yazılmış ya da 192.168.1.1 gibi genel konumu olmayan özel adres, ücretsiz API&#x27;de geçici hız sınırı ya da kopmuş internet bağlantısıdır. Araç aldığı nedeni gösterir; bir an bekleyip yeniden deneyin.</p></details><details><summary>IP adresi sorgulamak gizli mi?</summary><p>Tamamen değil ve bu araç bu konuda dürüsttür: sorguladığınız adres ipapi.co&#x27;ya gönderilir ve o hizmet, her web sitesi gibi, kendi IP adresinizi de görür. Aygıtınızdan başka bir şey gönderilmez ve hesap yoktur.</p></details></div>
+<div class="tool-guide"><h2>IP Sorgulama — eksiksiz rehber</h2>
+<p>İnternetteki her bağlantı bir IP adresinden gelir ve genel veritabanları her biri hakkında şaşırtıcı miktarda şey bilir: yaklaşık nerede olduğu, hangi sağlayıcının işlettiği ve hangi saat diliminde bulunduğu. Bu rehber, bu IP sorgulama aracının tam olarak ne gösterdiğini, verisinin gerçekten nereden geldiğini, konum belirlemenin ne kadar doğru olabileceğini ve olamayacağını ve sonuçları akıllıca nasıl kullanacağınızı açıklar; ister kendi bağlantınızı denetleyin, ister VPN sınayın, ister tanıdık olmayan bir adresi araştırın.</p>
+<h3>Bu araç ne gösterir</h3>
+<p>Araç, herhangi bir genel IP adresi ya da alan için yedi satırlık basit bir tablo gösterir: <strong>IP adresinin</strong> kendisi, <strong>şehir</strong>, <strong>bölge</strong>, iki harfli ülke koduyla <strong>ülke</strong>, <strong>İSS / Kuruluş</strong> (adresi işleten kuruluş), <strong>saat dilimi</strong> ve <strong>enlem / boylam</strong>. Veritabanında bir satırın değeri yoksa, araç tahmin etmek yerine tire gösterir.</p>
+<p>Sayfa yüklendiğinde hiçbir şey kendiliğinden olmaz. <strong>IP'm</strong> düğmesine basmak, kendi bağlantınızın göründüğü genel adresi sorgular; adres ya da alan yazıp <strong>Sorgula</strong> düğmesine basmak onu denetler. Tam bir web adresi yapıştırırsanız araç, sorguyu göndermeden önce http:// ya da https:// önekini ve sayfa yolunu kaldırır; bu yüzden bağlantı yapıştırmak iyi çalışır.</p>
+<h3>Veri nereden gelir: ipapi.co API&#x27;si</h3>
+<p>Bu sitedeki çoğu aracın aksine, IP sorgusu tarayıcınızda hesaplanamaz, çünkü yanıt, adres bloklarını sağlayıcılara ve yerlere eşleyen veritabanlarında yaşar. Bu yüzden bir düğmeye bastığınızda bu sayfa, girdiğiniz adresi genel bir IP konum API'si olan <strong>ipapi.co</strong>'ya normal bir HTTPS isteğiyle gönderir ve sonra JSON yanıtını gördüğünüz tabloya biçimlendirir. Aracın altındaki not da aynı şeyi söyler.</p>
+<p><strong>IP'm</strong> için istek, ekli adres olmadan gönderilir; bu yüzden hizmet, isteğinizin geldiği genel IP adresi hakkında yanıt verir; bu, ziyaret ettiğiniz her web sitesinin görebildiği adrestir. Bu, hizmetin IP adresinizi ve sorguladığınız adresi gördüğü anlamına da gelir; aşağıdaki gizlilik bölümü bunu dürüstçe tartışır. Aygıtınızdan başka bilgi gönderilmez.</p>
+<h3>Genel ve özel IP adresleri</h3>
+<p>Ev ya da ofis ağınız, yalnızca o ağ içinde anlamı olan ve milyonlarca evde yeniden kullanılan 192.168.1.1 ya da 10.0.0.5 gibi özel adresler kullanır. Yönlendiriciniz bunları daha geniş internet için tek bir genel adrese çevirir ve bu araç ile her web sitesi o genel adresi görür. Sonucun 192.168 adresinizi hiç göstermemesinin nedeni budur.</p>
+<p>Özel ve ayrılmış adreslerin genel konumu olmadığı için, birini sorgulamak yer yerine hizmetten hata döndürür ve araç o başarısızlık nedenini gösterir. Aynı şey belgeleme ve sınama için ayrılmış adresler için de geçerlidir. Kendi ağınızdaki bir aygıtın konumunu istiyorsanız, dürüst yanıt internetin onu tek başına hiç göremediğidir.</p>
+<h3>IPv4 ve IPv6 adresleri</h3>
+<p>Klasik biçim olan IPv4, adresi 192.0.2.1 gibi noktalarla ayrılmış dört sayı olarak yazar. Yaklaşık 4.3 milyar adres sağlar; dünya bunları temelde tüketmiştir, bu yüzden sağlayıcılar tek bir genel IPv4 adresini giderek daha çok müşteri arasında paylaşır. IPv6 modern yedektir; 2001:db8::1 gibi iki noktayla ayrılmış onaltılık gruplarla yazılır ve her aygıt için kat kat yeterli adresi vardır.</p>
+<p>Bu araç iki biçimi de kabul eder, çünkü yazdığınızı basitçe konum hizmetine iletir. IPv6 sonuçları bazen şehir düzeyinde daha az kesin olabilir, çünkü ayırma kayıtları daha yenidir ve bloklar daha büyüktür. Kendi bağlantınız IPv6 kullanıyorsa, IP'm sonucu IPv4 görmeye alışık olsanız bile IPv6 adresi gösterebilir.</p>
+<h3>IP konumu ne kadar doğrudur?</h3>
+<p>Doğruluk, sorduğunuz düzeye çok bağlıdır. Ülke düzeyi sonuçları çoğu zaman doğrudur, çünkü adres blokları ülke ülke ayrılır. Bölge ve şehir sonuçları sağlayıcı kayıtlarından en iyi tahmindir: iyi haritalanmış kent alanlarında çoğu kez doğru şehir ya da yakını, ama bazen onlarca ya da yüzlerce kilometre uzakta bir sağlayıcı merkezi; özellikle mobil bağlantılar için.</p>
+<p>Enlem ve boylam, ondalık basamakları olduğu için kesin görünür, ama gerçekten veritabanının adresin içinde olduğuna inandığı alanın yaklaşık merkez noktasıdır; bazen bir şehrin merkezi, bazen bütün bir bölgenin merkezi. Bunları asla bir kişinin ya da binanın konumu saymayın ve birisiyle sözde bulunduğu yer hakkında yüzleşmek için asla kullanmayın.</p>
+<h3>Şehir neden yanlış olabilir</h3>
+<p>Veritabanı, sağlayıcının adres bloğunu nerede kaydettiğini ve yönlendirdiğini yazar; bu her zaman kullanıcının oturduğu yer değildir. Mobil operatörler çoğu kez bütün bölgeleri birkaç ağ geçidi şehri üzerinden yönlendirir; bu yüzden bir kasabadaki telefon uzak bir şehirde görünebilir. Şirket ağları ve okul ağları genel merkez bağlantısından çıkar; bu yüzden her şube genel merkezde görünür.</p>
+<p>VPN yanıtı bilerek değiştirir: trafiğiniz VPN sunucusunda çıkar, bu yüzden sorgu o sunucunun şehrini ve ülkesini gösterir; VPN'in çalıştığını doğrulamanın yolu tam olarak budur. Paylaşılan adresleme başka bir karmaşıklık ekler: sağlayıcı tek bir genel adresi çok müşteri arasında paylaştığında, kayıtlı konum tek bir evi değil sağlayıcının donanımını yansıtabilir.</p>
+<h3>İSS / Kuruluş satırını okumak</h3>
+<p>İSS / Kuruluş satırı, adres bloğunun kayıtlı olduğu kuruluşu adlandırır. Ev bağlantısı için bu genellikle internet sağlayıcısıdır. Web sitesi sunucusu için genellikle barındırma ya da bulut şirketidir. VPN çıkışı için çoğu kez VPN şirketi ya da barındırma ortağıdır. Üniversiteler, hükümetler ve büyük şirketler sıklıkla kendi adlarıyla görünür.</p>
+<p>Bu satır, tanıdık olmayan bir adresi değerlendirmek için çoğu kez en yararlı satırdır. Yerel müşteri olduğunu söyleyen ama yabancı barındırma şirketine kayıtlı bir adres, giriş günlüğünde kuşku hak eder; beklenen ülkede tanınmış bir konut sağlayıcısına kayıtlı adres ise olağandır. Araç yalnızca kuruluş adını gösterir; özerk sistem numarası ya da bağlantı türü göstermez.</p>
+<h3>Enlem, boylam ve saat dilimi</h3>
+<p>Koordinatlar, alan için kaba bir harita iğnesi olarak en iyi kullanılır; sonucun bir ülkenin beklenen kısmında olduğunu denetlemek için yararlıdır ve daha kesin hiçbir şey için değil. Aynı şehirdeki iki farklı adres çoğu kez aynı koordinatları döndürür; bu, ölçülen bir konum değil alan merkezi olduklarının açık işaretidir. IP'den sokak adresi vaat eden her aracı dürüst olmayan sayın.</p>
+<p>Saat dilimi satırı, bulunan alandan türetilir ve gerçekten kullanışlıdır: o adresle ilişkili yerel saat dilimini söyler; bu, aramaları planlarken, başka bölgede kaydedilmiş sunucu günlüklerini okurken ya da bir web sitesinin belirli bir ülke için fiyat, dil ya da içerik göstermesinin nedenini denetlerken yardım eder. Şehir bir sağlayıcı merkeziyse, saat dilimi merkezi izler; bunu hesaba katın.</p>
+<h3>Kendi bağlantınızı ve VPN&#x27;inizi denetlemek</h3>
+<p>IP'm düğmesi, internetin ne gördüğünü görmenin en hızlı yoludur: geçerli genel adresiniz, ait olduğu sağlayıcı ve veritabanlarının ilişkilendirdiği yer. VPN bağlamadan önce ve sonra yeniden çalıştırın; adres, kuruluş ve genellikle ülke, VPN sunucusunun ayrıntılarına değişmelidir. Değişmezlerse, VPN trafiğinizi taşımıyordur.</p>
+<p>Bir web sitesi yanlış ülkede olduğunuzda ısrar ettiğinde, yanlış para birimi gösterdiğinde ya da içeriği bölgeye göre engellediğinde de yararlıdır. Sorgu, bu tür sitelerin muhtemelen gördüğü konumu gösterir. Yönlendiriciniz yeniden bağlandığında ya da sağlayıcınız yeniden ayırdığında genel adresinizin değişebileceğini unutmayın; bu yüzden gelecek hafta farklı sonuç normaldir ve sorun işareti değildir.</p>
+<h3>Alanları ve sunucu adreslerini sorgulamak</h3>
+<p>Adres yerine alan adı yazabilirsiniz; araç https:// önekini ve sayfa yolunu kaldırır, sonra alanı hizmete iletir; hizmet onu çözer ve arkasındaki sunucu adresini bildirir. Sonuç bu yüzden sitenin nerede barındırıldığını anlatır; çoğu kez başka ülkede bir veri merkezi. Site sahibinin nerede yaşadığı ya da çalıştığı hakkında hiçbir şey söylemez.</p>
+<p>Bu yine de yararlıdır. Sitenin büyük bir bulut sağlayıcısı mı yoksa küçük bir barındırıcı tarafından mı barındırıldığını, gecikme ya da yasal sorular için sunucusunun hangi ülkede bulunduğunu ve kuşkulu bir sitenin altyapısının hikâyesine uyup uymadığını gösterebilir. Büyük siteler dünya çapında çok adresli içerik dağıtım ağları kullanır; bu yüzden sonuçları sorgular ve ülkeler arasında değişebilir.</p>
+<h3>Hatalar, hız sınırları ve boş alanlar</h3>
+<p>Hizmet yanıt veremezse; özel ya da ayrılmış adres, yanlış yazılmış adres ya da çözülmeyen alan için hata nedeni döndürür ve araç o nedenle birlikte 'Sorgu başarısız' gösterir ve bir an sonra yeniden denemeyi önerir. Tarayıcınız hizmete hiç ulaşamazsa, örneğin bağlantı yokken, farklı bir ileti internetinizi denetleyip yeniden denemenizi ister.</p>
+<p>Ücretsiz ipapi.co hizmeti, tek adresten ağır kullanımı da hız sınırlar; bu yüzden çok hızlı sorgudan sonra daha fazlası başarılı olmadan önce beklemeniz gerekebilir. Boş alanlar tire olarak gösterilir: bazı aralıkların veritabanında basitçe şehri ya da koordinatları yoktur. Bu sonuçların hiçbiri aracın bozuk olduğu anlamına gelmez; temel verinin ne içerdiğinin dürüst yansımalarıdır.</p>
+<h3>Gizlilik ve sorumlu kullanım</h3>
+<p>Burada gizlilik konusunda açık olun: bu sitedeki hesaplayıcıların aksine, bu sorgu veri dışarı gönderir. Yazdığınız adres ipapi.co'ya gider ve o hizmet, her web sitesi gibi, isteğinizle birlikte kendi genel IP adresinizi görür. Kutuya duyarlı bir şey yapıştırmayın; yalnızca IP adresleri ve alanlar içindir. Başkasının adresini sorgulamanın o adresi hizmetle paylaştığını anlayın.</p>
+<p>Sorumlu kullanıldığında IP sorgulama, meşru bir sorun giderme ve öğrenme aracıdır: VPN doğrulamak, günlükleri anlamak, barındırmayı denetlemek ve web sitelerinin bağlantınız hakkında ne gördüğünü görmek. Bir kişiyi tanımlayamaz, ev adresini açıklayamaz ya da birisinin fiziksel olarak nerede olduğunu kanıtlayamaz ve asla taciz ya da suçlama için kullanılmamalıdır. Gerçek anonimlik soruları için, saygın bir VPN ve iyi tarayıcı temizliği tek bir sorgudan çok daha önemlidir.</p>
+<p>Son olarak, sonuçları her zaman başka kanıtlarla birlikte değerlendirin: bir günlük kaydındaki tek IP adresi, tek başına kimsenin kim olduğunu ya da nerede olduğunu kanıtlamaz. Sağlayıcı adı, saat dilimi ve zaman damgası birlikte okunduğunda tablo netleşir; tek satıra bakarak hüküm vermek ise çoğu kez yanlış sonuca götürür.</p></div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./security-headers-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-security-headers-checker"/></svg></div><h3>Güvenlik Başlığı Denetleyici</h3><p>Basit dil açıklamalarıyla herhangi bir sitenin HTTP güvenlik başlıklarını denetleyin. Ücretsiz.</p></a><a class="tool-card" href="./phishing-url-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-phishing-url-checker"/></svg></div><h3>Kimlik Avı Bağlantı Denetleyici</h3><p>Tıklamadan önce herhangi bir şüpheli bağlantının kimlik avı risk analizini yapın. Yalnızca ilk denetim. Ücretsiz.</p></a><a class="tool-card" href="./password-strength-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-password-strength-checker"/></svg></div><h3>Şifre Güç Denetleyici</h3><p>Kırma süresi tahminleri ve iyileştirme ipuçlarıyla şifrenizi hemen test edin. Gizli.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-ip-lookup-online.html"><h3>Çevrimiçi ücretsiz IP adresi sorgulama yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz IP sorgulama aracıyla herhangi bir IP veya alan adının yaklaşık konumunu, sağlayıcısını ve saat dilimini öğrenin. Dürüst doğruluk notuyla adım adım 2026 rehberi.</p></a><a class="tool-card" href="../blog/how-to-security-headers-checker-online.html"><h3>Çevrimiçi ücretsiz web sitesi güvenlik başlığı denetleme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz denetleyiciyle herhangi bir sitenin HTTP güvenlik başlıklarını — HSTS, CSP, X-Frame-Options vb. — inceleyin. Sahipler ve meraklılar için adım adım 2026 rehberi.</p></a><a class="tool-card" href="../blog/how-to-phishing-url-checker-online.html"><h3>Çevrimiçi ücretsiz kimlik avı riski için bağlantı denetleme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz kimlik avı bağlantı denetleyiciyle şüpheli bağlantıları denetleyin. Adım adım 2026 rehberi: sezgisel denetimler, risk sonucunu okuma ve bağlantı tehlikeli göründüğünde ne yapmalı.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
