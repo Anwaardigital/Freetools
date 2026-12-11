@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بررسی‌کننده رایگان محتوای هوش مصنوعی — برآورد الگوهای نوشتار شبیه هوش مصنوعی | ابزارهای رایگان حریم خصوصی</title>
+<meta name="description" content="هر متنی را بچسبانید و الگوهای نوشتار شبیه هوش مصنوعی را بسنجید: یکنواختی جمله، تنوع واژگان، تکرار و نشانه‌گذاری. برآورد رایگان — کاملاً در مرورگر شما اجرا می‌شود.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="بررسی‌کننده رایگان محتوای هوش مصنوعی — برآورد الگوهای نوشتار شبیه هوش مصنوعی | ابزارهای رایگان حریم خصوصی">
+<meta property="og:description" content="هر متنی را بچسبانید و الگوهای نوشتار شبیه هوش مصنوعی را بسنجید: یکنواختی جمله، تنوع واژگان، تکرار و نشانه‌گذاری. برآورد رایگان — کاملاً در مرورگر شما اجرا می‌شود.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/fa/tools/ai-content-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/fa/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "بررسی‌کننده محتوای هوش مصنوعی",
+      "url": "https://freetools.anwaardigital.com/fa/tools/ai-content-checker.html",
+      "description": "هر متنی را بچسبانید و الگوهای نوشتار شبیه هوش مصنوعی را بسنجید: یکنواختی جمله، تنوع واژگان، تکرار و نشانه‌گذاری. برآورد رایگان — کاملاً در مرورگر شما اجرا می‌شود.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "fa"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا بررسی‌کننده محتوای هوش مصنوعی رایگان است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. بررسی، جدول نشانه‌ها و کپی گزارش رایگان است؛ بدون ثبت‌نام و بدون محدودیت در شمار متن‌ها یا طول آن‌ها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا متن من جایی بارگذاری می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. هر سنجش در مرورگر شما با جاوااسکریپت اجرا می‌شود. متن شما هرگز به سرور فرستاده، ذخیره یا هم‌رسانی نمی‌شود؛ پس برای پیش‌نویس‌ها و سندهای خصوصی امن است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا این ابزار می‌تواند ثابت کند متنی را هوش مصنوعی نوشته؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه و هیچ ابزاری صادقانه نمی‌تواند. الگوهای آماری را می‌سنجد که متن هوش مصنوعی اغلب نشان می‌دهد. نمره بالا یعنی «این الگوها هستند»، نه «ماشین این را نوشته». همیشه خود محتوا را بسنجید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "نمره چقدر دقیق است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برآوردی تقریبی است، نه آزمون آزمایشگاهی. بر نثر بلند و ساده بهترین کار را می‌کند. شعر، فهرست‌ها، راهنماهای فنی، متن ترجمه‌شده و متن هوش مصنوعی بسیار ویرایش‌شده می‌توانند در هر سو نمره گمراه‌کننده بگیرند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چقدر متن لازم است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای اجرا دست‌کم 20 کلمه در 2 جمله، اما برای نمره خواندنی 150 کلمه یا بیشتر. با 300+ کلمه آمار پایدار و نشانه‌ها بسیار معنادارتر می‌شوند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "یکنواختی طول جمله یعنی چه؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "می‌سنجد طول جمله‌ها چقدر تغییر می‌کند. نویسندگان انسانی ضربه‌های کوتاه را با جمله‌های بلند پیچ‌درپیچ می‌آمیزند. مدل‌های هوش مصنوعی اغلب جمله‌هایی با طول بسیار همسان پشت سر هم می‌سازند؛ روان اما تخت حس می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تنوع واژگان چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سهم کلمات متفاوت در متن است. اگر 300 کلمه فقط 120 کلمه متفاوت داشته باشد تنوع 40٪ است. تنوع پایین — همان کلمات بازیافت‌شده — الگویی است که متن تولیدشده اغلب نشان می‌دهد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا عبارت‌های تکراری مهم‌اند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "عبارت سه‌کلمه‌ای که بارها برمی‌گردد نوشتار قالبی را نشان می‌دهد. انسان‌ها هم عبارت‌های محبوبشان را تکرار می‌کنند، پس این نشانه پشتیبان است نه داوری نهایی."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا نوشتار انسانی می‌تواند نمره بالا بگیرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. گزارش‌های رسمی، نوشتار حقوقی، نوشتار غیربومی با واژگان محدود و متن نوشته‌شده با قالب سخت همه یکنواخت و تکراری به نظر می‌رسند. نمره بالا دلیل خواندن دقیق است، نه اتهام."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا نوشتار هوش مصنوعی می‌تواند نمره پایین بگیرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. متن هوش مصنوعی ویرایش‌شده به دست انسان، نوشته‌شده با درخواست‌های نامعمول یا آمیخته با بندهای انسانی اغلب الگوهای معمول را از دست می‌دهد. نمره پایین ثابت نمی‌کند انسان نوشته باشد نیز."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا در زبان‌های دیگر کار می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سنجش‌ها — طول جمله، تنوع کلمه، تکرار، نشانه‌گذاری — در هر زبانی با فاصله و نشانه‌گذاری جمله کار می‌کند؛ عربی، اردو، هندی، ترکی و فارسی. فهرست پیونددهنده‌های رسمی انگلیسی‌پایه است، پس آن نشانه در زبان‌های دیگر کم‌اهمیت‌تر است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "با نمره بالا چه کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "متن را خودتان بخوانید. واقعیت‌ها را بررسی کنید، پرکننده عمومی بجویید، از نویسنده روشش را بپرسید و با نوشتار شناخته‌شده‌اش مقایسه کنید. نمره را انگیزه پرسش کنید، هرگز پاسخ نهایی نه."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> ابزارهای رایگان حریم خصوصی</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../privacy.html">حریم خصوصی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">خانه</a> / ابزارهای متن / بررسی‌کننده محتوای هوش مصنوعی</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg> بررسی‌کننده محتوای هوش مصنوعی</h1><p>هر متنی را بچسبانید و بسنجید الگوهای آماری معمول متن نوشته‌شده با هوش مصنوعی چقدر پررنگ‌اند: طول جمله‌های یکنواخت، واژگان محدود، عبارت‌های تکراری و نشانه‌گذاری ساده. رایگان و خصوصی — همه چیز در مرورگر شما اجرا می‌شود.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="ai-content-checker">
+<div class="field"><label for="ai-text">متن شما</label><textarea id="ai-text" rows="10" placeholder="مقاله، انشا یا بند مورد بررسی را اینجا بچسبانید… (150+ کلمه بهترین است)"></textarea></div>
+<p class="mc-counts" id="ai-count"></p>
+<div class="btn-row"><button class="btn" type="button" id="ai-analyze">بررسی متن</button><button class="btn secondary" type="button" id="ai-sample">آزمودن متن نمونه</button><button class="btn secondary" type="button" id="ai-clear">پاک کردن</button></div>
+<p class="t-status" id="ai-status" aria-live="polite"></p>
+<div class="t-note"><strong>مهم:</strong> این ابزار برآوردی راهنماست، نه سند قطعی. الگوهای آماری متن را می‌سنجد؛ نمی‌تواند بداند چه کسی یا چه چیزی آن را نوشته است. نوشتار انسانی می‌تواند نمره بالا و نوشتار هوش مصنوعی نمره پایین بگیرد. هرگز تنها بر پایه نمره کسی را متهم نکنید — متن را بخوانید و واقعیت‌ها را خودتان بررسی کنید.</div>
+<div id="ai-results" style="display:none">
+<h3 style="margin-top:20px">نتیجه</h3>
+<div class="t-stats"><div class="t-stat"><b class="t-score" id="ai-score">–</b><span>نمره الگوهای شبیه هوش مصنوعی</span></div><div class="t-stat"><b id="ai-verdict" style="font-size:17px">–</b><span>برداشت کلی</span></div></div>
+<div class="t-bar" style="height:16px"><i id="ai-score-bar" style="width:0%"></i></div>
+<h3 style="margin-top:20px">نشانه‌های سنجیده‌شده</h3>
+<table class="t-table"><thead><tr><th>نشانه</th><th>مقدار سنجیده‌شده</th><th>قدرت شباهت به هوش مصنوعی</th><th>معنای آن</th></tr></thead><tbody id="ai-signals"></tbody></table>
+<h3 style="margin-top:20px">آمار متن</h3>
+<div class="t-stats" id="ai-stats"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="ai-copy">کپی گزارش</button></div>
+</div>
+</div>
+<div class="howto"><h2>نحوه استفاده</h2><ol><li>متن مورد بررسی را در کادر بزرگ بچسبانید — مقاله، انشا، توضیح محصول یا هر بند.</li><li>اگر می‌توانید دست‌کم <strong>150 کلمه</strong> به کار ببرید. متن‌های کوتاه‌تر عددهای ناپایدار می‌دهند و ابزار هشدار می‌دهد.</li><li><strong>بررسی متن</strong> را بفشارید. تحلیل بی‌درنگ در مرورگر شما اجرا می‌شود؛ چیزی هیچ‌جا بارگذاری نمی‌شود.</li><li>نخست <strong>نمره الگوهای شبیه هوش مصنوعی</strong> را بخوانید: 0٪ یعنی الگوها بسیار انسانی، 100٪ یعنی بسیار ماشینی.</li><li>سپس <strong>جدول نشانه‌ها</strong> را بخوانید. هر ردیف یک الگوی سنجیده‌شده، مقدارش و میزان اشاره‌اش به نوشتار هوش مصنوعی را نشان می‌دهد.</li><li><strong>آمار متن</strong> را بررسی کنید — کلمات، جمله‌ها، میانگین طول جمله و کلمات یکتا — تا بفهمید نمره بر چه پایه است.</li><li>نمره بالا بود ببینید کدام نشانه‌ها آن را بالا می‌برند. جمله‌های یکنواخت و عبارت‌های تکراری مظنون‌های معمول‌اند.</li><li>با متنی که یقین دارید انسانی است، مانند نوشتار خودتان، مقایسه کنید تا تفاوت عددها را ببینید.</li><li>با <strong>کپی گزارش</strong> نمره و نشانه‌ها را در یادداشت‌هایتان نگه دارید.</li><li>برای بررسی متن دیگر <strong>پاک کردن</strong> را بفشارید. هشدار را یادتان باشد: نمره برآورد است، هرگز سند نیست.</li></ol></div>
+<div class="faq"><h2>سوالات پرتکرار</h2><details><summary>آیا بررسی‌کننده محتوای هوش مصنوعی رایگان است؟</summary><p>بله. بررسی، جدول نشانه‌ها و کپی گزارش رایگان است؛ بدون ثبت‌نام و بدون محدودیت در شمار متن‌ها یا طول آن‌ها.</p></details><details><summary>آیا متن من جایی بارگذاری می‌شود؟</summary><p>نه. هر سنجش در مرورگر شما با جاوااسکریپت اجرا می‌شود. متن شما هرگز به سرور فرستاده، ذخیره یا هم‌رسانی نمی‌شود؛ پس برای پیش‌نویس‌ها و سندهای خصوصی امن است.</p></details><details><summary>آیا این ابزار می‌تواند ثابت کند متنی را هوش مصنوعی نوشته؟</summary><p>نه و هیچ ابزاری صادقانه نمی‌تواند. الگوهای آماری را می‌سنجد که متن هوش مصنوعی اغلب نشان می‌دهد. نمره بالا یعنی «این الگوها هستند»، نه «ماشین این را نوشته». همیشه خود محتوا را بسنجید.</p></details><details><summary>نمره چقدر دقیق است؟</summary><p>برآوردی تقریبی است، نه آزمون آزمایشگاهی. بر نثر بلند و ساده بهترین کار را می‌کند. شعر، فهرست‌ها، راهنماهای فنی، متن ترجمه‌شده و متن هوش مصنوعی بسیار ویرایش‌شده می‌توانند در هر سو نمره گمراه‌کننده بگیرند.</p></details><details><summary>چقدر متن لازم است؟</summary><p>برای اجرا دست‌کم 20 کلمه در 2 جمله، اما برای نمره خواندنی 150 کلمه یا بیشتر. با 300+ کلمه آمار پایدار و نشانه‌ها بسیار معنادارتر می‌شوند.</p></details><details><summary>یکنواختی طول جمله یعنی چه؟</summary><p>می‌سنجد طول جمله‌ها چقدر تغییر می‌کند. نویسندگان انسانی ضربه‌های کوتاه را با جمله‌های بلند پیچ‌درپیچ می‌آمیزند. مدل‌های هوش مصنوعی اغلب جمله‌هایی با طول بسیار همسان پشت سر هم می‌سازند؛ روان اما تخت حس می‌شود.</p></details><details><summary>تنوع واژگان چیست؟</summary><p>سهم کلمات متفاوت در متن است. اگر 300 کلمه فقط 120 کلمه متفاوت داشته باشد تنوع 40٪ است. تنوع پایین — همان کلمات بازیافت‌شده — الگویی است که متن تولیدشده اغلب نشان می‌دهد.</p></details><details><summary>چرا عبارت‌های تکراری مهم‌اند؟</summary><p>عبارت سه‌کلمه‌ای که بارها برمی‌گردد نوشتار قالبی را نشان می‌دهد. انسان‌ها هم عبارت‌های محبوبشان را تکرار می‌کنند، پس این نشانه پشتیبان است نه داوری نهایی.</p></details><details><summary>آیا نوشتار انسانی می‌تواند نمره بالا بگیرد؟</summary><p>بله. گزارش‌های رسمی، نوشتار حقوقی، نوشتار غیربومی با واژگان محدود و متن نوشته‌شده با قالب سخت همه یکنواخت و تکراری به نظر می‌رسند. نمره بالا دلیل خواندن دقیق است، نه اتهام.</p></details><details><summary>آیا نوشتار هوش مصنوعی می‌تواند نمره پایین بگیرد؟</summary><p>بله. متن هوش مصنوعی ویرایش‌شده به دست انسان، نوشته‌شده با درخواست‌های نامعمول یا آمیخته با بندهای انسانی اغلب الگوهای معمول را از دست می‌دهد. نمره پایین ثابت نمی‌کند انسان نوشته باشد نیز.</p></details><details><summary>آیا در زبان‌های دیگر کار می‌کند؟</summary><p>سنجش‌ها — طول جمله، تنوع کلمه، تکرار، نشانه‌گذاری — در هر زبانی با فاصله و نشانه‌گذاری جمله کار می‌کند؛ عربی، اردو، هندی، ترکی و فارسی. فهرست پیونددهنده‌های رسمی انگلیسی‌پایه است، پس آن نشانه در زبان‌های دیگر کم‌اهمیت‌تر است.</p></details><details><summary>با نمره بالا چه کنم؟</summary><p>متن را خودتان بخوانید. واقعیت‌ها را بررسی کنید، پرکننده عمومی بجویید، از نویسنده روشش را بپرسید و با نوشتار شناخته‌شده‌اش مقایسه کنید. نمره را انگیزه پرسش کنید، هرگز پاسخ نهایی نه.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>بررسی‌کننده محتوای هوش مصنوعی — راهنمای کامل</h2>
+<h3>بررسی‌کننده محتوای هوش مصنوعی چیست؟</h3>
+<p>بررسی‌کننده محتوای هوش مصنوعی متنی را می‌خواند و برآورد می‌کند چقدر به نوشتار ماشین‌ساخته می‌ماند. به معنا نگاه نمی‌کند؛ به شکل نگاه می‌کند — جمله‌ها چقدر بلندند، واژگان چقدر متنوع است، عبارت‌ها چقدر تکرار می‌شوند و نشانه‌گذاری چقدر ساده است. این شکل‌ها به‌طور میانگین میان نوشتار انسانی و هوش مصنوعی فرق دارند و بررسی‌کننده تفاوت را به نمره بدل می‌کند.</p>
+<p>این ابزار درباره چیستی‌اش صادق است: برآوردگری که در مرورگر شما اجرا می‌شود. همان سنجش‌هایی را به کار می‌برد که پژوهشگران نوشتار هنگام توصیف ساده «جهش‌مندی» و «سردرگمی» استفاده می‌کنند؛ بدون سرور، بدون حساب و بدون ادعای یقینی که ندارد.</p>
+<h3>چرا متن هوش مصنوعی شکلی شناختنی دارد</h3>
+<p>مدل‌های زبان برای پیش‌بینی کلمات بعدی محتمل آموزش دیده‌اند. کلمات محتمل متن روان، برابر و پیش‌بینی‌پذیر می‌سازند: جمله‌های هم‌طول، واژگان امن، گذارهای آشنا مانند «علاوه بر این» و «در پایان» و شگفتی بسیار کم. در این سبک چیزی نادرست نیست — روشن و خواندنی است — اما از نظر آماری چنان منظم است که نوشتار انسانی به‌ندرت چنین است.</p>
+<p>انسان‌ها نابرابر می‌نویسند. جمله‌ای را آغاز می‌کنیم، جهت عوض می‌کنیم، تکه سه‌کلمه‌ای می‌اندازیم. سپس جمله بلندی که سه ایده و یک شوخی دارد. واژه محبوب را تکرار می‌کنیم، ویرگول را فراموش می‌کنیم، پرسش می‌پرسیم. همان بی‌قاعدگی است که نشانه‌های این ابزار می‌سنجند.</p>
+<h3>نشانه 1: یکنواختی طول جمله (جهش‌مندی)</h3>
+<p>جهش‌مندی تغییر طول جمله است. ابزار میانگین طول جمله و انحراف جمله‌های منفرد از آن را می‌سنجد. اگر تقریباً هر جمله 18 تا 22 کلمه باشد تغییر کم است و نشانه به نوشتار شبیه هوش مصنوعی اشاره می‌کند. اگر طول‌ها از 4 کلمه تا 40 نوسان کنند نشانه به انسان اشاره می‌کند.</p>
+<p>این معمولاً نیرومندترین نشانه تنهاست، از همین رو در نمره بیشترین وزن را دارد. تغییرش هم آسان‌ترین است: ویراستار انسانی که جمله‌ها را می‌شکند و می‌پیوندد متن هوش مصنوعی را زود جهش‌مندتر نشان می‌دهد و نویسنده انسانی محتاط می‌تواند ذاتاً یکنواخت باشد.</p>
+<h3>نشانه 2: تنوع واژگان</h3>
+<p>تنوع واژگان، گاه نسبت نوع به نمونه، شمار کلمات متفاوت را بر کل کلمات تقسیم می‌کند. متن غنی و متنوع نمره بالا می‌گیرد؛ متنی که مجموعه کوچکی از کلمات را بازیافت می‌کند پایین. مدل‌ها واژه‌های امن و رایج را دوباره به کار می‌برند، پس تنوعشان اغلب از انسانی که در همان موضوع می‌نویسد کمتر است.</p>
+<p>طول اینجا مهم است: متن هرچه بلندتر شود کلمات بیشتری تکرار می‌شوند، پس تنوع ذاتاً می‌افتد. این دلیلی دیگر است که نمونه‌های کوتاه گمراه می‌کنند — اگر می‌توانید متن‌های هم‌طول را مقایسه کنید و عدد را نشانه بدانید نه نمره درسی.</p>
+<h3>نشانه 3: میانگین طول جمله</h3>
+<p>پاسخ‌های هوش مصنوعی پیرامون میانه آسوده گرد می‌آیند: حدود 18 تا 22 کلمه در هر جمله. جمله‌های خیلی کوتاه برای مدل ناگهانی‌اند؛ خیلی بلندها خطر گم کردن رشته دارند. نوشتار انسانی گسترده‌تر پخش می‌شود — تیترها، تکه‌ها، جمله‌های معترضه و گاه ماراتن چهل‌کلمه‌ای میانگین را می‌کشند.</p>
+<p>تنها این نشانه ضعیف است، چون نثر انسانی خوب بسیاری نیز نزدیک بیست کلمه میانگین دارد. به‌عنوان رأی پشتیبان جایش را می‌گیرد: وقتی میانگین در بازه ویژه ماشین باشد و تغییر هم کم باشد دو نشانه یکدیگر را تقویت می‌کنند.</p>
+<h3>نشانه 4: عبارت‌های تکراری</h3>
+<p>ابزار عبارت‌های سه‌کلمه‌ای را می‌شمارد و بررسی می‌کند چندتای آن‌ها بیش از یک بار می‌آیند. متن تولیدشده گذارهای آماده و قاب‌بندی‌های تکراری را دوست دارد — «در دنیای پرسرعت امروز»، «مهم است توجه شود»، «وقتی صحبت از». متنی که همان سه‌تایی‌ها در آن بارها برمی‌گردند بر قالب‌ها تکیه دارد.</p>
+<p>انسان‌ها هم عادت‌های گفتاری دارند و نوشتار فنی باید اصطلاح‌هایش را تکرار کند. پس تکرار وزن میانه دارد: نمره مرزی را بالا می‌راند اما نتیجه را هرگز تنها تعیین نمی‌کند. پیش از نتیجه‌گیری ببینید کدام عبارت‌ها تکرار می‌شوند.</p>
+<h3>نشانه 5: تنوع نشانه‌گذاری</h3>
+<p>نقطه و ویرگول نشانه‌گذاری پیش‌فرض متن تولیدشده است. انسان‌ها به علامت پرسش، تعجب، خط تیره، پرانتز، دونقطه و سه‌نقطه بسیار بیشتر روی می‌آورند، به‌ویژه در نوشتار غیررسمی یا ترغیبی. ابزار می‌شمارد چند گونه نشانه‌گذاری می‌آید و پرسش یا تعجب اصلاً می‌آید یا نه.</p>
+<p>گونه مهم است: قرارداد حقوقی نوشته انسان نشانه‌گذاری‌فقیر است و ربات گفت‌وگویی که از او خواسته شده هیجان‌زده به نظر برسد همه‌جا علامت تعجب می‌پاشد. این نشانه را با بقیه و با عقل سلیم درباره گونه متن پیش رو بخوانید.</p>
+<h3>نشانه 6: آغاز جمله‌ها</h3>
+<p>چگونگی آغاز جمله‌ها نشانه‌ای خاموش است. مدل‌ها اغلب جمله‌های پیاپی را با همان واژه‌های امن آغاز می‌کنند — «این»، «آن»، «علاوه بر این» — انسان‌ها آغازها را بیشتر تغییر می‌دهند؛ با نام‌ها، مکان‌ها، عبارت‌های زمانی یا پرسش‌ها آغاز می‌کنند. ابزار سهم جمله‌هایی را می‌سنجد که با کلمه یکتا آغاز می‌شوند.</p>
+<p>تنوع پایین آغاز به‌تنهایی چیزی ثابت نمی‌کند؛ انشاهای مدرسه و راهنماهای دستور هم جمله‌ها را یکنواخت آغاز می‌کنند. اما همراه طول‌های یکنواخت، تصویر نوشتار ساخته‌شده از قالب را می‌کشد، نه شخصی که روی صفحه می‌اندیشد.</p>
+<h3>نشانه 7: پیونددهنده‌های رسمی</h3>
+<p>واژه‌هایی مانند «علاوه بر این»، «در نتیجه»، «با این حال» و «در پایان» بافت پیوندی انشاهای تولیدشده‌اند. ابزار فهرستی از چنین پیونددهنده‌های رسمی را در هر صد کلمه می‌شمارد. خوشه متراکم آن‌ها — چندتا در متن کوتاه — عادتی ماشینی و شناختنی است.</p>
+<p>این فهرست انگلیسی‌پایه است، پس برای متن عربی، اردو، هندی، ترکی یا فارسی این نشانه سهم اندکی دارد؛ شش نشانه دیگر همچنان برقرارند. حتی در انگلیسی نوشتار دانشگاهی انسانی این پیونددهنده‌ها را مشروع به کار می‌برد، از همین رو وزنش کوچک است.</p>
+<h3>نمره چگونه حساب می‌شود</h3>
+<p>هر نشانه به «قدرت شباهت به هوش مصنوعی» 0–100 بدل می‌شود، سپس با وزن‌ها ترکیب می‌شود: یکنواختی جمله بیشترین، سپس تنوع واژگان و تکرار، سپس آغازها، میانگین طول، نشانه‌گذاری و پیونددهنده‌ها. نتیجه نمره اصلی است. زیر 35 الگوها بیشتر انسانی؛ 35 تا 55 آمیخته؛ بالای 55 متمایل به هوش مصنوعی؛ بالای 75 الگوها پررنگ ویژه ماشین.</p>
+<p>وزن‌ها تصمیم داوری‌اند، در جدول نشانه‌ها آشکارا نشان داده شده تا بتوانید مخالفت کنید. نشانه‌ای در اوج و بقیه آرام بود بیش از عدد اصلی به جدول اعتماد کنید. جدول خروجی واقعی است؛ نمره فقط خلاصه‌اش است.</p>
+<h3>خطاهای رایج در استفاده از بررسی‌کننده‌های هوش مصنوعی</h3>
+<ul>
+<li><strong>نمره را سند دانستن:</strong> برآورد الگوست. متهم کردن دانش‌آموز یا کارمند تنها بر پایه نمره ناعادلانه و اغلب نادرست است.</li>
+<li><strong>بررسی نمونه‌های بسیار کوچک:</strong> دو جمله آمار قابل اعتماد نمی‌توانند نگه دارند. 150 کلمه یا بیشتر به کار ببرید.</li>
+<li><strong>نادیده گرفتن گونه:</strong> قالب‌ها، راهنماها و گزارش‌های رسمی ماشینی به نظر می‌رسند، نویسنده هر که باشد.</li>
+<li><strong>فراموش کردن ویرایش:</strong> متن هوش مصنوعی ویرایش‌شده به دست انسان یا متن انسانی صیقل‌خورده با هوش مصنوعی به طراحی در میانه است.</li>
+<li><strong>بررسی متن ترجمه‌شده:</strong> ترجمه بی‌قاعدگی انسانی را هموار می‌کند و می‌تواند نمره را بالا ببرد.</li>
+<li><strong>هرگز نخواندن متن:</strong> پرکننده عمومی و خطاهای واقعی بیش از هر درصدی می‌گویند.</li>
+</ul>
+<h3>حریم خصوصی</h3>
+<p>متن شما هرگز دستگاهتان را ترک نمی‌کند. سنجش‌ها در زبانه مرورگر شما با جاوااسکریپت اجرا می‌شوند؛ بارگذاری، حساب یا ذخیره‌ای نیست. بستن صفحه همه چیز را دور می‌اندازد. این وقتی مهم است که متن انشای دانش‌آموز، پیش‌نویس مشتری یا مقاله منتشرنشده باشد — می‌توانید بی‌آنکه به کسی بسپارید بررسی‌اش کنید.</p>
+<p>همین دلیل ابزار برآوردگر است نه آشکارساز عصبی غول‌پیکر: آن‌ها سرور و متن شما را می‌خواهند. مجموعه سنجش شفافی که بتوانید بررسی کنید جعبه سیاهی را که نمی‌توانید شکست می‌دهد، به‌ویژه وقتی پاسخ بر مردم اثر می‌گذارد.</p>
+<h3>روند عملی برای آموزگاران و ویراستاران</h3>
+<p>با متنی آغاز کنید که به آن اعتماد دارید — نوشتار خودتان یا مقاله منتشرشده پیش از ابزارهای هوش مصنوعی — تا بیاموزید نمره‌های انسانی آن گونه چگونه به نظر می‌رسند. سپس متن مشکوک را بررسی و نشانه به نشانه مقایسه کنید، نه فقط عدد اصلی. گزارش رسمی و انشای شخصی پایه‌های متفاوت دارند و مقایسه میان گونه‌ها گمراه می‌کند.</p>
+<p>نمره بالا بود برای گشودن گفت‌وگو به کارش ببرید نه بستن آن. از نویسنده بخواهید استدلالش را توضیح دهد، پیش‌نویس یا یادداشت نشان دهد یا بندی را پیش رویتان بازنویسی کند. نویسندگان واقعی همیشه می‌توانند درباره انتخاب‌هایشان سخن بگویند؛ آن گفت‌وگو از درصدی که این یا هر بررسی‌کننده می‌سازد ارزشمندتر است.</p>
+<p>هیچ نشانه‌ای تنها چیزی را تعیین نمی‌کند اما وقتی چند نشانه هم‌نظر شوند تصویر روشن می‌شود. متن با جمله‌های یکنواخت، واژگان تنگ، عبارت‌های تکراری و آغازهای همسان داستان منسجم نوشتار قالبی را می‌گوید؛ متنی که در هر سنجش تغییر می‌کند داستان نویسنده‌ای را که هنگام نوشتن می‌اندیشد. از همین رو جدول هر نشانه را جدا نشان می‌دهد، به‌جای پنهان کردن پشت یک عدد.</p>
+<p>هنگام خواندن نتیجه‌تان هم‌نظری بجویید نه اوج. نشانه‌ای در نود و بقیه در بیست معمولاً ویژگی گونه است، مانند گزارش رسمی یا راهنمای دستور. پنج نشانه در شصت الگویی واقعی است که پرسش‌های بیشتر و خواندن دقیق خود متن پیش از هر نتیجه را سزاوار است.</p>
+<p>متن را خودتان نوشته‌اید و نمره بالا گرفته جدول نقشه ویرایش آماده است. طول جمله‌ها را آگاهانه تغییر دهید: جمله بلند را دو تا کنید و دو کوتاه را بپیوندید. عبارت‌های تکراری را با مترادف عوض کنید، آغاز جمله‌ها را تغییر دهید، پرسش یا نمونه شخصی بیفزایید. این ویرایش‌ها خود نوشتار را بهتر می‌کنند، نه فقط نمره را.</p>
+<p>وارونه‌اش هم برای نویسندگانی که هوش مصنوعی را یاور به کار می‌برند سودمند است: پیش‌نویس تولیدشده سپس صادقانه ویرایش‌شده — با نمونه‌های تجربه‌تان، صدایتان و ترتیب‌تان — به‌راستی کار شما می‌شود. ابزار کمک می‌کند ببینید متن کجا هنوز قالب آماده‌ای به نظر می‌رسد که به لمس شما نیاز دارد.</p>
+<p>این ابزار واقعیت‌ها، سبک ادبی یا قصد نویسنده را نمی‌داند. متن بسیار کوتاه، شعر، فهرست‌ها، کد یا جدول‌ها عددهای بی‌معنا می‌دهند. متن ماشین‌ترجمه‌شده از زبان دیگر هم بی‌قاعدگی اصل را از دست می‌دهد و متن بسیار ویرایش‌شده از هر منبعی در میانه می‌ایستد.</p>
+<p>آن را عدسی نخست سریع به کار ببرید: غربال آغازین و جهت دادن توجه، سپس خواندن انسانی و داوری انسانی. هر تصمیم اثرگذار بر دانش‌آموز، کارمند یا نویسنده، نمره هرقدر مطمئن به نظر برسد، شواهدی گسترده‌تر از آمار شکل متن می‌خواهد.</p>
+</div>
+<div class="related"><h2>ابزارهای مرتبط</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>شمارنده کلمات</h3><p>کلمات، حروف، جملات و زمان خواندن را هنگام تایپ به صورت زنده بشمارید. رایگان.</p></a><a class="tool-card" href="./keyword-finder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>یابنده کلمات کلیدی</h3><p>هر متنی را بچسبانید و کلمات کلیدی پنهان در آن را پیدا کنید: کلمات برتر بر اساس بسامد، چگالی کلمات کلیدی، عبارت‌های دو و سه‌کلمه‌ای، به‌علاوه شمارش کلمات، جمله‌ها و…</p></a><a class="tool-card" href="./text-summarizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>خلاصه‌کننده متن</h3><p>متن طولانی را بچسبانید و خلاصه‌ای کوتاه‌تر از مهم‌ترین جملات اصلی آن دریافت کنید که در مرورگر شما امتیازدهی می‌شود. طول را انتخاب کنید، نتیجه را کپی کنید و دقیقاً…</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخرین به‌روزرسانی: 11 دسامبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> ابزارهای رایگان حریم خصوصی</h4><p>90 ابزار رایگان آنلاین. بدون ثبت نام — همه چیز در مرورگر شما اجرا می شود.</p></div>
+<div><h4>محبوب</h4><a href="./image-compressor.html.html">فشرده ساز تصویر</a><a href="./word-counter.html.html">شمارنده کلمات</a><a href="./password-generator.html.html">سازنده رمز عبور</a><a href="./pdf-merger.html.html">ادغام PDF</a><a href="./age-calculator.html.html">محاسبه گر سن</a></div>
+<div><h4>سایت</h4><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../request.html">درخواست ابزار</a><a href="../privacy.html">حریم خصوصی</a><a href="../terms.html">شرایط استفاده</a><a href="../disclaimer.html">سلب مسئولیت</a></div>
+</div>
+<div class="foot-note">© 2026 ابزارهای رایگان حریم خصوصی — همه ابزارها 100% در مرورگر شما اجرا می شوند.<br>آماده شده <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"tooShort": "لطفاً دست‌کم 20 کلمه در دست‌کم 2 جمله بچسبانید — متن کوتاه‌تر سنجیده نمی‌شود.", "warnShort": "انجام شد، اما متن کوتاه است (کمتر از 150 کلمه)، پس نمره را فقط نشانه‌ای تقریبی بدانید.", "done": "تحلیل کامل شد. یادتان باشد: این برآورد است، نه سند.", "cleared": "متن پاک شد.", "copied": "گزارش در کلیپ‌بورد کپی شد.", "copyFail": "کپی ناموفق — نتیجه را انتخاب و دستی کپی کنید.", "typing": "کلمات نوشته‌شده: {n}", "vHuman": "بیشتر الگوهای انسانی", "vMixed": "الگوهای آمیخته", "vAiLean": "متمایل به هوش مصنوعی", "vAiStrong": "الگوهای پررنگ شبیه هوش مصنوعی", "sigUniform": "یکنواختی طول جمله", "noteUniform": "متن هوش مصنوعی جمله‌ها را هم‌طول نگه می‌دارد؛ نوشتار انسانی بیشتر تغییر می‌کند.", "sigTtr": "تنوع واژگان", "noteTtr": "سهم کلمات متفاوت. واژگان کوچک و تکراری ماشینی‌تر به نظر می‌رسد.", "sigAvgLen": "میانگین طول جمله", "noteAvgLen": "پاسخ‌های هوش مصنوعی اغلب نزدیک 18–22 کلمه در هر جمله‌اند، خیلی کوتاه یا خیلی بلند به‌ندرت.", "sigRep": "عبارت‌های تکراری", "noteRep": "عبارت‌های سه‌کلمه‌ای که بارها برمی‌گردند، نوشتار قالبی را نشان می‌دهند.", "sigPunct": "تنوع نشانه‌گذاری", "notePunct": "نشانه‌گذاری ساده فقط با نقطه در متن تولیدشده رایج‌تر است.", "sigStarter": "آغاز جمله‌ها", "noteStarter": "آغاز بسیاری از جمله‌ها با یک کلمه عادتی ماشینی است.", "sigConn": "پیونددهنده‌های رسمی", "noteConn": "واژه‌هایی مانند علاوه بر این، در نتیجه، در پایان در هر 100 کلمه.", "stWords": "کلمات", "stSent": "جمله‌ها", "stAvgSent": "میانگین کلمه / جمله", "stSd": "پراکندگی طول جمله", "stUnique": "کلمات یکتا", "stHapax": "یک‌بار استفاده‌شده", "stAvgWord": "میانگین طول کلمه", "stCommas": "ویرگول / جمله", "reportHead": "بررسی‌کننده محتوای هوش مصنوعی — گزارش برآوردی", "scoreLabel": "نمره الگوهای شبیه هوش مصنوعی", "disclaimerShort": "یادداشت: فقط برآورد — سند نویسندگی هوش مصنوعی نیست.", "sample": "هوش مصنوعی شیوه کار، یادگیری و ارتباط مردم در دنیای مدرن را دگرگون کرده است. علاوه بر این، این ابزارها می‌توانند برای مقاصد گوناگون به‌سرعت و با کارایی متن تولید کنند. همچنین کسب‌وکارها هر روز برای نوشتن ایمیل، گزارش و محتوای بازاریابی از آن‌ها استفاده می‌کنند. در نتیجه، فهم چگونگی تولید چنین متنی برای همه روزبه‌روز مهم‌تر می‌شود. همزمان کیفیت نوشتار تولیدشده با هر مدل تازه بهتر می‌شود. با این حال خوانندگان باید پیش از اعتماد کامل به هر محتوای تولیدشده، واقعیت‌های مهم را همیشه بررسی کنند. در پایان، این سامانه‌ها یاورانی توانمندند، اما جایگزین داوری انسان نیستند."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('ai-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function clamp(v){return Math.max(0,Math.min(100,v));}
+var CONNECTORS="moreover furthermore additionally consequently nevertheless nonetheless however therefore thus hence in conclusion in summary overall notably importantly significantly furthermore firstly secondly finally delving delve tapestry landscape realm crucial vital essential comprehensive robust seamless leverage utilize moreover furthermore".split(' ');
+var lastReport='';
+function wordsOf(t){return t.toLowerCase().match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu)||[];}
+function sentencesOf(t){
+  var m=t.replace(/\s+/g,' ').match(/[^.!?؟۔…]+[.!?؟۔…]+["'”’)]?|[^.!?؟۔…]+$/g)||[];
+  return m.map(function(s){return s.trim();}).filter(function(s){return wordsOf(s).length>=2;});
+}
+function analyze(){
+  var text=$('ai-text').value;
+  var words=wordsOf(text), sents=sentencesOf(text);
+  if(words.length<20||sents.length<2){status(S.tooShort,true);$('ai-results').style.display='none';return;}
+  var lens=sents.map(function(s){return wordsOf(s).length;});
+  var avg=lens.reduce(function(a,b){return a+b;},0)/lens.length;
+  var variance=lens.reduce(function(a,b){return a+(b-avg)*(b-avg);},0)/lens.length;
+  var sd=Math.sqrt(variance), cv=avg?sd/avg:0;
+  var uniq={}, hapax=0;
+  words.forEach(function(w){uniq[w]=(uniq[w]||0)+1;});
+  var uniqCount=Object.keys(uniq).length;
+  Object.keys(uniq).forEach(function(w){if(uniq[w]===1)hapax++;});
+  var ttr=uniqCount/words.length, hapaxRatio=uniqCount?hapax/uniqCount:0;
+  var avgWordLen=words.reduce(function(a,w){return a+w.length;},0)/words.length;
+  // repeated trigrams
+  var tri={}, triTotal=0, triRep=0;
+  for(var i=0;i+2<words.length;i++){var g=words[i]+' '+words[i+1]+' '+words[i+2];tri[g]=(tri[g]||0)+1;triTotal++;}
+  Object.keys(tri).forEach(function(g){if(tri[g]>1)triRep+=tri[g]-1;});
+  var repRatio=triTotal?triRep/triTotal:0;
+  // punctuation variety
+  var punctTypes=0; ['.',',','; ',':','!','?','—','-','(',')','"','…'].forEach(function(p){if(text.indexOf(p.trim())>=0)punctTypes++;});
+  var commas=(text.match(/,/g)||[]).length, commaPerSent=commas/sents.length;
+  var questions=(text.match(/[?؟]/g)||[]).length, excl=(text.match(/!/g)||[]).length;
+  // sentence starters diversity
+  var starters={}; sents.forEach(function(s){var w=wordsOf(s);if(w.length)starters[w[0]]=(starters[w[0]]||0)+1;});
+  var starterDiv=Object.keys(starters).length/sents.length;
+  // formal connectors
+  var connSet={}; CONNECTORS.forEach(function(w){connSet[w]=1;});
+  var connCount=words.filter(function(w){return connSet[w];}).length;
+  var connPer100=connCount/words.length*100;
+  // sub-scores: higher = more AI-like pattern
+  var sUniform=clamp(100-(cv-0.10)/0.45*100);            // low variation -> high
+  var sTtr=clamp((0.80-ttr)/0.45*100);                    // low diversity -> high
+  var sAvgLen=clamp(100-Math.abs(avg-20)/14*100);         // ~20 words/sentence -> high
+  var sRep=clamp(repRatio/0.12*100);                      // repeated phrases -> high
+  var sPunct=clamp(100-(punctTypes-2)/7*100-(questions+excl>0?15:0)); // plain punctuation -> high
+  var sStarter=clamp((0.95-starterDiv)/0.55*100);         // same starters -> high
+  var sConn=clamp(connPer100/1.6*100);                    // formal connectors -> high
+  var score=Math.round(sUniform*0.24+sTtr*0.18+sAvgLen*0.12+sRep*0.14+sPunct*0.10+sStarter*0.12+sConn*0.10);
+  var verdict=score<35?S.vHuman:(score<55?S.vMixed:(score<75?S.vAiLean:S.vAiStrong));
+  $('ai-score').textContent=score+'%';
+  $('ai-verdict').textContent=verdict;
+  $('ai-score-bar').style.width=score+'%';
+  $('ai-score-bar').style.background=score<35?'#16a34a':(score<55?'#f59e0b':'#dc2626');
+  var rows=[
+    [S.sigUniform,cv.toFixed(2),sUniform,S.noteUniform],
+    [S.sigTtr,Math.round(ttr*100)+'%',sTtr,S.noteTtr],
+    [S.sigAvgLen,avg.toFixed(1),sAvgLen,S.noteAvgLen],
+    [S.sigRep,(repRatio*100).toFixed(1)+'%',sRep,S.noteRep],
+    [S.sigPunct,String(punctTypes),sPunct,S.notePunct],
+    [S.sigStarter,Math.round(starterDiv*100)+'%',sStarter,S.noteStarter],
+    [S.sigConn,connPer100.toFixed(2),sConn,S.noteConn]
+  ];
+  $('ai-signals').innerHTML=rows.map(function(r){
+    return '<tr><td><strong>'+r[0]+'</strong></td><td>'+r[1]+'</td><td><div class="t-bar"><i style="width:'+Math.round(r[2])+'%"></i></div></td><td>'+r[3]+'</td></tr>';
+  }).join('');
+  var stats=[[words.length,S.stWords],[sents.length,S.stSent],[avg.toFixed(1),S.stAvgSent],[sd.toFixed(1),S.stSd],[uniqCount,S.stUnique],[Math.round(hapaxRatio*100)+'%',S.stHapax],[avgWordLen.toFixed(1),S.stAvgWord],[commaPerSent.toFixed(1),S.stCommas]];
+  $('ai-stats').innerHTML=stats.map(function(r){return '<div class="t-stat"><b>'+r[0]+'</b><span>'+r[1]+'</span></div>';}).join('');
+  lastReport=S.reportHead+'\n'+S.scoreLabel+': '+score+'% — '+verdict+'\n'+
+    rows.map(function(r){return r[0]+': '+r[1]+' ('+Math.round(r[2])+'/100)';}).join('\n')+'\n'+S.disclaimerShort;
+  $('ai-results').style.display='block';
+  status(words.length<150?S.warnShort:S.done, words.length<150);
+}
+$('ai-analyze').addEventListener('click',analyze);
+$('ai-text').addEventListener('input',function(){$('ai-count').textContent=S.typing.replace('{n}',wordsOf(this.value).length);});
+$('ai-sample').addEventListener('click',function(){$('ai-text').value=S.sample;$('ai-count').textContent=S.typing.replace('{n}',wordsOf(S.sample).length);analyze();});
+$('ai-clear').addEventListener('click',function(){$('ai-text').value='';$('ai-count').textContent='';$('ai-results').style.display='none';status(S.cleared);});
+$('ai-copy').addEventListener('click',function(){
+  if(!lastReport)return;
+  navigator.clipboard.writeText(lastReport).then(function(){status(S.copied);},function(){status(S.copyFail,true);});
+});
+})();
+
+</script>
+</body></html>
