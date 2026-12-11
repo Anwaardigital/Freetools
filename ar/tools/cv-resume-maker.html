@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صانع السيرة الذاتية — أنشئ سيرة ذاتية احترافية مجاناً | FreeTools</title>
+<meta name="description" content="أنشئ سيرة ذاتية احترافية في دقائق. املأ بياناتك، واختر أحد القوالب الثلاثة ولون تمييز، وشاهد المعاينة المباشرة، ثم اطبعها أو احفظها كـ PDF. مجاني، دون تسجيل، وكل شيء يعمل في متصفحك.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="صانع السيرة الذاتية — أنشئ سيرة ذاتية احترافية مجاناً | FreeTools">
+<meta property="og:description" content="أنشئ سيرة ذاتية احترافية في دقائق. املأ بياناتك، واختر أحد القوالب الثلاثة ولون تمييز، وشاهد المعاينة المباشرة، ثم اطبعها أو احفظها كـ PDF. مجاني، دون تسجيل، وكل شيء يعمل في متصفحك.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.cv-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cv-form h3{margin:18px 0 8px;font-size:16px}
+.cv-field{margin-bottom:10px}
+.cv-field label{display:block;font-weight:600;font-size:13px;margin:0 0 4px}
+.cv-field input,.cv-field textarea,.cv-field select{width:100%;padding:9px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:14px;font-family:inherit;background:#fff}
+.cv-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cv-block{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:12px;margin-bottom:10px;background:#f8fafc}
+.cv-block .cv-field{margin-bottom:8px}
+.cv-tpl{display:flex;gap:8px;flex-wrap:wrap}
+.cv-tpl label{border:2px solid var(--border,#cbd5e1);border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px;font-weight:600}
+.cv-tpl input{position:absolute;opacity:0}
+.cv-tpl input:checked+span{font-weight:800}
+.cv-tpl label:has(input:checked){border-color:#2563eb;background:#eff6ff}
+.cv-swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.cv-sw{width:32px;height:32px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.cv-sw.sel{border-color:#0f172a}
+.cv-preview-outer{position:sticky;top:12px}
+.cv-page{background:#fff;border:1px solid #cbd5e1;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.12);padding:34px 38px;min-height:600px;font-size:14px;line-height:1.55;color:#1e293b}
+.cv-page h1{font-size:26px;margin:0 0 2px;color:var(--cv-accent,#2563eb)}
+.cv-page .cv-role{font-size:15px;color:#475569;margin:0 0 10px}
+.cv-page .cv-contact{font-size:12.5px;color:#64748b;border-bottom:2px solid var(--cv-accent,#2563eb);padding-bottom:10px;margin-bottom:14px}
+.cv-page h2{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--cv-accent,#2563eb);border-bottom:1px solid #e2e8f0;padding-bottom:4px;margin:18px 0 8px}
+.cv-page h3{font-size:14px;margin:10px 0 0}
+.cv-page .cv-meta{font-size:12.5px;color:#64748b;margin:0 0 4px}
+.cv-page ul{margin:4px 0 8px;padding-left:20px}
+.cv-page .cv-skills{display:flex;flex-wrap:wrap;gap:6px}
+.cv-page .cv-skill{border:1px solid #cbd5e1;border-radius:20px;padding:2px 10px;font-size:12.5px;background:#f8fafc}
+.cv-page.tpl-classic{font-family:Georgia,'Times New Roman',serif}
+.cv-page.tpl-classic h1{color:#1e293b}
+.cv-page.tpl-classic h2{color:#1e293b}
+.cv-page.tpl-minimal h1{color:#0f172a;font-weight:400;letter-spacing:2px}
+.cv-page.tpl-minimal h2{border:none;color:#0f172a;border-left:4px solid var(--cv-accent,#2563eb);padding-left:8px}
+.cv-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+@media(max-width:900px){.cv-wrap{grid-template-columns:1fr}.cv-preview-outer{position:static}}
+@media print{
+  body *{visibility:hidden !important}
+  #cv-preview,#cv-preview *{visibility:visible !important}
+  #cv-preview{position:absolute;top:0;left:0;right:0;box-shadow:none;border:none;padding:0;margin:0}
+  .cv-page{box-shadow:none;border:none;padding:0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "صانع السيرة الذاتية",
+      "url": "https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html",
+      "description": "أنشئ سيرة ذاتية احترافية في دقائق. املأ بياناتك، واختر أحد القوالب الثلاثة ولون تمييز، وشاهد المعاينة المباشرة، ثم اطبعها أو احفظها كـ PDF. مجاني، دون تسجيل، وكل شيء يعمل في متصفحك.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل صانع السيرة الذاتية هذا مجاني فعلاً؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. الإنشاء والمعاينة والطباعة والتنزيل كلها مجانية، دون تسجيل أو علامة مائية أو حدود على عدد السير الذاتية التي تصنعها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أحفظ سيرتي الذاتية كـ PDF؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اضغط «طباعة / حفظ كـ PDF». في نافذة الطباعة التي تفتح، اختر «حفظ كـ PDF» كوجهة (في كروم وإيدج) أو «Microsoft Print to PDF» (في ويندوز)، ثم احفظ. يحتفظ الـ PDF بنص حقيقي، فيكون قابلاً للتحديد والبحث — وليس صورة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "أي قالب يجب أن أختار؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "العصري يناسب معظم وظائف القطاع الخاص: نظيف وقابل للمسح ويعمل على الشاشة والورق. الكلاسيكي يناسب الوظائف الحكومية والأكاديمية والمالية، حيث يُتوقع مظهر تقليدي. البسيط يناسب الأدوار الإبداعية والتصميم، حيث يترك التخطيط الهادئ المحتوى يتحدث. القوالب الثلاثة تحمل المعلومات نفسها، لذا يمكنك التبديل والمقارنة في ثوانٍ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل ستعمل سيرتي الذاتية مع أنظمة تتبع المتقدمين (ATS)؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هذه القوالب تستخدم تخطيطاً بسيطاً بعمود واحد مع عناوين حقيقية ونص عادي، وهو ما تقرأه أنظمة التتبع جيداً. تجنب الجداول ومربعات النص والرسومات داخل السيرة الذاتية، وحافظ على عناوين أقسام قياسية (الخبرة العملية، التعليم، المهارات)، واحفظ كـ PDF من نافذة الطباعة ليبقى النص قابلاً للتحديد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم يجب أن يكون طول سيرتي الذاتية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "صفحة واحدة لمعظم الوظائف، وصفحتان على الأكثر للمرشحين ذوي الخبرة. يقضي موظفو التوظيف ثوانٍ في المسح الأول، لذا احذف بقسوة: احتفظ بأقوى الإنجازات، وأسقط الوظائف القديمة أو غير ذات الصلة، ودع الملخص يتحدث. إذا امتدت المعاينة إلى ثلاث صفحات، فاختصر النقاط أولاً."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا أكتب في الملخص المهني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جملتان أو ثلاث: كم سنة من الخبرة لديك، وفي أي مجال، ومهارتك الأقوى أو مهارتاك، ونوع الدور الذي تريده. تجنب العبارات الفارغة مثل «مجتهد ويعمل ضمن فريق» — قل ما فعلته فعلاً، مثل «نمّيت حساب إنستغرام لعميل من 2,000 إلى 15,000 متابع في 12 شهراً»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أكتب نقاط إنجاز جيدة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ابدأ كل سطر بفعل قوي (زدت، بنيت، قدت، خفّضت، أطلقت، درّبت)، وقل ما فعلته، وأضف رقماً عندما تستطيع: كم، وكم عدداً، وبأي سرعة. «درّبت 5 أعضاء جدد في الفريق» أقوى من «مسؤول عن التدريب». إنجاز واحد في كل سطر يجعل السيرة الذاتية سهلة المسح."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أضيف صورة إلى سيرتي الذاتية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد ذلك على البلد والوظيفة. في باكستان وكثير من الخليج، الصورة الاحترافية شائعة ومتوقعة في كثير من الأدوار. في الولايات المتحدة وبريطانيا والاتحاد الأوروبي، تُترك الصور عادة. هذا الصانع يبقي السيرة الذاتية بلا صورة، وهو الخيار الآمن للطلبات عبر الإنترنت وأنظمة ATS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل معلوماتي الشخصية خاصة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تُبنى سيرتك الذاتية وتُخزَّن فقط في متصفحك (التخزين المحلي). لا شيء مما تكتبه يُرفع إلى أي خادم، ولا يوجد حساب يمكن أن يسرّبها. أي شخص يستخدم الحاسوب والمتصفح نفسهما قد يرى المسودة المحفوظة، لذا امسحها على حاسوب مشترك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني صنع أكثر من سيرة ذاتية لوظائف مختلفة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم — لكن هذه الصفحة تحتفظ بمسودة واحدة في كل مرة. الطريقة العملية هي إنهاء سيرة ذاتية واحدة، وتنزيلها كـ PDF، ثم الضغط على «مسح الكل» وبناء النسخة التالية المصممة للوظيفة التالية. التخصيص مهم: السيرة الذاتية التي تسمّي المهارات الدقيقة في إعلان الوظيفة تُقرأ أكثر بكثير من العامة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا لو لم تكن لديّ خبرة عمل بعد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "فكّر في التعليم أولاً، رغم أن ترتيب القالب يبقى نفسه: استخدم الملخص لقول ما درست وما تريد تعلمه، وأدرج المشاريع والتدريبات والعمل التطوعي والمقررات تحت الخبرة، وأضف المهارات والشهادات. سيرة ذاتية قصيرة وصادقة تتفوق على سيرة منفوخة في كل مرة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني تحرير السيرة الذاتية بعد تنزيل الـ PDF؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "الـ PDF مستند نهائي، لذا حرّر النموذج هنا واطبع مرة أخرى بدلاً من ذلك. تنزيل .txt نص عادي يمكنك تحريره في أي مكان. مسودتك تبقى محفوظة في هذا المتصفح، لتعود وتغيّر سطراً وتطبع PDF جديداً في ثوانٍ."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> أدوات الخصوصية المجانية</a>
+<button class="nav-toggle" aria-label="القائمة" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">الرئيسية</a><a href="../index.html#tools">كل الأدوات</a><a href="../about.html">حول الموقع</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../blog.html">المدونة</a><a href="../contact.html">تواصل معنا</a><a href="../privacy.html">الخصوصية</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">الرئيسية</a> / أدوات الأعمال / صانع السيرة الذاتية</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg> صانع السيرة الذاتية</h1><p>أنشئ سيرة ذاتية احترافية في دقائق. املأ النموذج، واختر قالباً ولوناً، وشاهد معاينة A4 المباشرة وهي تتحدث أثناء الكتابة، ثم اطبعها أو احفظها كـ PDF.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="cv-resume-maker">
+<div class="cv-wrap">
+<div class="cv-form" id="cv-form">
+<div class="field"><label>القالب</label><div class="cv-tpl">
+<label><input type="radio" name="cv-tpl" value="modern" checked><span>عصري</span></label>
+<label><input type="radio" name="cv-tpl" value="classic"><span>كلاسيكي</span></label>
+<label><input type="radio" name="cv-tpl" value="minimal"><span>بسيط</span></label>
+</div></div>
+<div class="field"><label>لون التمييز</label><div class="cv-swatches">
+<button type="button" class="cv-sw sel" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+<button type="button" class="cv-sw" data-color="#0d9488" style="background:#0d9488" aria-label="Teal"></button>
+<button type="button" class="cv-sw" data-color="#334155" style="background:#334155" aria-label="Slate"></button>
+<button type="button" class="cv-sw" data-color="#9f1239" style="background:#9f1239" aria-label="Burgundy"></button>
+<button type="button" class="cv-sw" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
+<button type="button" class="cv-sw" data-color="#b45309" style="background:#b45309" aria-label="Amber"></button>
+</div></div>
+<h3>المعلومات الشخصية</h3>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-name">الاسم الكامل</label><input type="text" id="cv-name" placeholder="عائشة خان"></div>
+<div class="cv-field"><label for="cv-title">المسمى الوظيفي</label><input type="text" id="cv-title" placeholder="أخصائية تسويق رقمي"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-email">البريد الإلكتروني</label><input type="email" id="cv-email" placeholder="you@example.com"></div>
+<div class="cv-field"><label for="cv-phone">الهاتف</label><input type="tel" id="cv-phone" placeholder="+92 300 1234567"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-location">الموقع</label><input type="text" id="cv-location" placeholder="لاهور، باكستان"></div>
+<div class="cv-field"><label for="cv-link">الموقع / لينكدإن</label><input type="text" id="cv-link" placeholder="linkedin.com/in/yourname"></div>
+</div>
+<h3>الملخص المهني</h3>
+<div class="cv-field"><textarea id="cv-summary" rows="4" placeholder="جملتان أو ثلاث عن خبرتك وأقوى مهاراتك وما تبحث عنه."></textarea></div>
+<h3>الخبرة العملية</h3>
+<div id="cv-exp-list"></div>
+<button class="btn secondary" type="button" id="cv-add-exp">+ أضف خبرة</button>
+<h3>التعليم</h3>
+<div id="cv-edu-list"></div>
+<button class="btn secondary" type="button" id="cv-add-edu">+ أضف تعليماً</button>
+<h3>المهارات</h3>
+<div class="cv-field"><textarea id="cv-skills" rows="3" placeholder="افصل المهارات بفواصل: التسويق عبر وسائل التواصل، كتابة المحتوى، إعلانات جوجل"></textarea></div>
+<h3>اللغات</h3>
+<div class="cv-field"><input type="text" id="cv-languages" placeholder="الأردية (لغة أم)، الإنجليزية (بطلاقة)"></div>
+<h3>الشهادات</h3>
+<div class="cv-field"><textarea id="cv-certs" rows="3" placeholder="شهادة واحدة في كل سطر، مع السنة إن كنت تعرفها."></textarea></div>
+<div class="btn-row" style="margin-top:16px">
+<button class="btn" type="button" id="cv-print">طباعة / حفظ كـ PDF</button>
+<button class="btn secondary" type="button" id="cv-download">تنزيل .txt</button>
+<button class="btn secondary" type="button" id="cv-sample">تعبئة بيانات تجريبية</button>
+<button class="btn secondary" type="button" id="cv-clear">مسح الكل</button>
+</div>
+<p class="cv-status" id="cv-status" aria-live="polite"></p>
+<p class="mc-sub">تُحفظ سيرتك الذاتية تلقائياً في هذا المتصفح فقط (التخزين المحلي). لا يُرفع شيء إلى أي خادم. لحفظها كـ PDF، اضغط «طباعة / حفظ كـ PDF» واختر «حفظ كـ PDF» في نافذة الطباعة.</p>
+</div>
+<div class="cv-preview-outer">
+<h3 style="margin:0 0 10px">معاينة مباشرة</h3>
+<div class="cv-page tpl-modern" id="cv-preview"></div>
+</div>
+</div>
+</div>
+<div class="howto"><h2>كيفية استخدام صانع السيرة الذاتية</h2><ol><li><strong>اختر قالباً</strong> — عصري (ترويسة ملونة وأقسام نظيفة)، أو كلاسيكي (تخطيط تقليدي بخط سيريف للوظائف الحكومية والأكاديمية والمالية)، أو بسيط (تخطيط هادئ مع التمييز على يسار كل عنوان). بدّل في أي وقت دون إعادة الكتابة.</li><li><strong>اختر لون تمييز</strong> يناسب الوظيفة أو ذوقك. يُستخدم اللون لاسمك وعناوين الأقسام والفواصل.</li><li><strong>املأ معلوماتك الشخصية</strong> — الاسم، المسمى الوظيفي، البريد الإلكتروني، الهاتف، الموقع، ورابط لينكدإن أو موقع. اجعل البريد احترافياً ورقم الهاتف رقماً ترد عليه فعلاً.</li><li><strong>اكتب ملخصاً مهنياً</strong> من جملتين أو ثلاث: سنوات خبرتك، وأقوى مهاراتك، ونوع الدور الذي تريده. هذا أول ما يقرأه موظف التوظيف، فاجعله محدداً.</li><li><strong>أضف خبرتك العملية</strong> — كتلة واحدة لكل وظيفة، الأحدث أولاً. ضع إنجازاً واحداً في كل سطر، وابدأ كل سطر بفعل قوي، وحيث تستطيع برقم: «زدت المبيعات بنسبة 20%» أفضل من «مسؤول عن المبيعات».</li><li><strong>أضف تعليمك</strong> — الدرجة والمدرسة والسنة. وأضف الشهادات واللغات في قسميهما.</li><li><strong>شاهد المعاينة المباشرة</strong> على اليمين وهي تتحدث أثناء الكتابة. عندما تبدو صحيحة، اضغط <strong>«طباعة / حفظ كـ PDF»</strong> واختر «حفظ كـ PDF» في نافذة الطباعة. يحتفظ الـ PDF بنص حقيقي قابل للتحديد.</li><li><strong>جرّب البيانات التجريبية</strong> لرؤية سيرة ذاتية مكتملة دفعة واحدة، ثم استبدلها ببياناتك. يُحفظ عملك تلقائياً في هذا المتصفح، لتعود وتواصل التحرير.</li></ol></div>
+<div class="faq"><h2>الأسئلة الشائعة</h2><details><summary>هل صانع السيرة الذاتية هذا مجاني فعلاً؟</summary><p>نعم. الإنشاء والمعاينة والطباعة والتنزيل كلها مجانية، دون تسجيل أو علامة مائية أو حدود على عدد السير الذاتية التي تصنعها.</p></details><details><summary>كيف أحفظ سيرتي الذاتية كـ PDF؟</summary><p>اضغط «طباعة / حفظ كـ PDF». في نافذة الطباعة التي تفتح، اختر «حفظ كـ PDF» كوجهة (في كروم وإيدج) أو «Microsoft Print to PDF» (في ويندوز)، ثم احفظ. يحتفظ الـ PDF بنص حقيقي، فيكون قابلاً للتحديد والبحث — وليس صورة.</p></details><details><summary>أي قالب يجب أن أختار؟</summary><p>العصري يناسب معظم وظائف القطاع الخاص: نظيف وقابل للمسح ويعمل على الشاشة والورق. الكلاسيكي يناسب الوظائف الحكومية والأكاديمية والمالية، حيث يُتوقع مظهر تقليدي. البسيط يناسب الأدوار الإبداعية والتصميم، حيث يترك التخطيط الهادئ المحتوى يتحدث. القوالب الثلاثة تحمل المعلومات نفسها، لذا يمكنك التبديل والمقارنة في ثوانٍ.</p></details><details><summary>هل ستعمل سيرتي الذاتية مع أنظمة تتبع المتقدمين (ATS)؟</summary><p>هذه القوالب تستخدم تخطيطاً بسيطاً بعمود واحد مع عناوين حقيقية ونص عادي، وهو ما تقرأه أنظمة التتبع جيداً. تجنب الجداول ومربعات النص والرسومات داخل السيرة الذاتية، وحافظ على عناوين أقسام قياسية (الخبرة العملية، التعليم، المهارات)، واحفظ كـ PDF من نافذة الطباعة ليبقى النص قابلاً للتحديد.</p></details><details><summary>كم يجب أن يكون طول سيرتي الذاتية؟</summary><p>صفحة واحدة لمعظم الوظائف، وصفحتان على الأكثر للمرشحين ذوي الخبرة. يقضي موظفو التوظيف ثوانٍ في المسح الأول، لذا احذف بقسوة: احتفظ بأقوى الإنجازات، وأسقط الوظائف القديمة أو غير ذات الصلة، ودع الملخص يتحدث. إذا امتدت المعاينة إلى ثلاث صفحات، فاختصر النقاط أولاً.</p></details><details><summary>ماذا أكتب في الملخص المهني؟</summary><p>جملتان أو ثلاث: كم سنة من الخبرة لديك، وفي أي مجال، ومهارتك الأقوى أو مهارتاك، ونوع الدور الذي تريده. تجنب العبارات الفارغة مثل «مجتهد ويعمل ضمن فريق» — قل ما فعلته فعلاً، مثل «نمّيت حساب إنستغرام لعميل من 2,000 إلى 15,000 متابع في 12 شهراً».</p></details><details><summary>كيف أكتب نقاط إنجاز جيدة؟</summary><p>ابدأ كل سطر بفعل قوي (زدت، بنيت، قدت، خفّضت، أطلقت، درّبت)، وقل ما فعلته، وأضف رقماً عندما تستطيع: كم، وكم عدداً، وبأي سرعة. «درّبت 5 أعضاء جدد في الفريق» أقوى من «مسؤول عن التدريب». إنجاز واحد في كل سطر يجعل السيرة الذاتية سهلة المسح.</p></details><details><summary>هل أضيف صورة إلى سيرتي الذاتية؟</summary><p>يعتمد ذلك على البلد والوظيفة. في باكستان وكثير من الخليج، الصورة الاحترافية شائعة ومتوقعة في كثير من الأدوار. في الولايات المتحدة وبريطانيا والاتحاد الأوروبي، تُترك الصور عادة. هذا الصانع يبقي السيرة الذاتية بلا صورة، وهو الخيار الآمن للطلبات عبر الإنترنت وأنظمة ATS.</p></details><details><summary>هل معلوماتي الشخصية خاصة؟</summary><p>نعم. تُبنى سيرتك الذاتية وتُخزَّن فقط في متصفحك (التخزين المحلي). لا شيء مما تكتبه يُرفع إلى أي خادم، ولا يوجد حساب يمكن أن يسرّبها. أي شخص يستخدم الحاسوب والمتصفح نفسهما قد يرى المسودة المحفوظة، لذا امسحها على حاسوب مشترك.</p></details><details><summary>هل يمكنني صنع أكثر من سيرة ذاتية لوظائف مختلفة؟</summary><p>نعم — لكن هذه الصفحة تحتفظ بمسودة واحدة في كل مرة. الطريقة العملية هي إنهاء سيرة ذاتية واحدة، وتنزيلها كـ PDF، ثم الضغط على «مسح الكل» وبناء النسخة التالية المصممة للوظيفة التالية. التخصيص مهم: السيرة الذاتية التي تسمّي المهارات الدقيقة في إعلان الوظيفة تُقرأ أكثر بكثير من العامة.</p></details><details><summary>ماذا لو لم تكن لديّ خبرة عمل بعد؟</summary><p>فكّر في التعليم أولاً، رغم أن ترتيب القالب يبقى نفسه: استخدم الملخص لقول ما درست وما تريد تعلمه، وأدرج المشاريع والتدريبات والعمل التطوعي والمقررات تحت الخبرة، وأضف المهارات والشهادات. سيرة ذاتية قصيرة وصادقة تتفوق على سيرة منفوخة في كل مرة.</p></details><details><summary>هل يمكنني تحرير السيرة الذاتية بعد تنزيل الـ PDF؟</summary><p>الـ PDF مستند نهائي، لذا حرّر النموذج هنا واطبع مرة أخرى بدلاً من ذلك. تنزيل .txt نص عادي يمكنك تحريره في أي مكان. مسودتك تبقى محفوظة في هذا المتصفح، لتعود وتغيّر سطراً وتطبع PDF جديداً في ثوانٍ.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>صانع السيرة الذاتية — الدليل الكامل</h2>
+<h3>ما هي السيرة الذاتية، وما الغرض من هذه الأداة؟</h3>
+<p>السيرة الذاتية — curriculum vitae أو resume — مستند قصير يخبر صاحب العمل من أنت، وماذا تستطيع أن تفعل، ولماذا يجب أن يقابلك. إنها عادة أول ما يراه موظف التوظيف، وغالباً الشيء الوحيد الذي يراه قبل القرار. هذه الأداة تبني ذلك المستند لك: املأ نموذجاً، واختر قالباً، وشاهد المعاينة المباشرة، واطبع PDF نظيفاً. بلا مهارات تصميم، وبلا صراع مع Word، وبلا دفع، وبلا حساب.</p>
+<p>السيرة الذاتية الجيدة ليست قصة حياة. إنها مستند بيع من صفحة أو صفحتين يجيب عن ثلاثة أسئلة بسرعة: هل يستطيع هذا الشخص أداء الوظيفة، وهل أداها من قبل، وهل من السهل الاتصال به؟ كل شيء في الصفحة يجب أن يخدم أحد تلك الأسئلة الثلاثة. أي شيء لا يفعل ذلك — فقرات طويلة، ووظائف غير ذات صلة من قبل عشر سنوات، وهوايات لم يسأل عنها أحد — يجعل السيرة الذاتية أضعف، لا أقوى.</p>
+<h3>القوالب الثلاثة، ومتى تستخدم كلاً منها</h3>
+<p><strong>العصري</strong> هو الافتراضي ويناسب معظم وظائف القطاع الخاص. يستخدم اسماً ملوناً وعناوين أقسام، ومساحات سخية وعموداً واحداً نظيفاً، فيستطيع موظف التوظيف مسحه في ثوانٍ على الشاشة أو الورق. يعمل للتسويق والمبيعات وتقنية المعلومات وخدمة العملاء والتدريس ومعظم الوظائف المكتبية.</p>
+<p><strong>الكلاسيكي</strong> يستخدم خط سيريف وتخطيطاً تقليدياً. يناسب الوظائف الحكومية والمناصب الأكاديمية والبنوك والتمويل، وأي دور يتوقع فيه القارئ مستنداً رسمياً. إذا بدا إعلان الوظيفة رسمياً، فالكلاسيكي هو الخيار الآمن.</p>
+<p><strong>البسيط</strong> يجرّد التصميم إلى ما يقرب من لا شيء: اسم عادي، وقواعد رفيعة، وشريط تمييز على كل عنوان. يناسب الأدوار الإبداعية والتصميم والكتابة، حيث يجب أن يبتعد التخطيط ويدع المحتوى يتحدث. القوالب الثلاثة تحمل المعلومات نفسها تماماً، لذا لا يكلف التبديل شيئاً — جرّب الثلاثة واحتفظ بما يُقرأ أفضل للوظيفة التي تريدها.</p>
+<h3>كيف تكتب ملخصاً مهنياً يُقرأ</h3>
+<p>الملخص يقع في الأعلى وهو أول ما يقرأه موظف التوظيف، لذا يحمل وزناً أكبر من أي قسم آخر. جملتان أو ثلاث تكفيان. قل كم سنة من الخبرة لديك وفي أي مجال، وسمِّ مهارتك الأقوى أو مهارتيك، وقل نوع الدور الذي تريده. كن محدداً: «مسوّقة رقمية مع 4 سنوات من الخبرة في تنمية علامات الشركات الصغيرة على وسائل التواصل الاجتماعي، ماهرة في إعلانات ميتا والتحليلات» تخبر القارئ بشيء. أما «مجتهدة ومتحمسة ولاعبة فريق تبحث عن منصب مليء بالتحديات» فلا تخبره بشيء، لأن كل متقدم يكتبها.</p>
+<p>إذا كنت خريجاً جديداً، فالملخص هو المكان الذي تقول فيه ما درست، وما تستطيع فعله بالفعل، وما تريد تعلمه. «خريجة بكالوريوس إدارة أعمال حديثة بمهارات قوية في إكسل وكانفا، تبحث عن دور تسويق مبتدئ» صادقة ومفيدة. لا تعتذر أبداً عن كونك جديداً — قل ما تجلبه بدلاً من ذلك.</p>
+<h3>الخبرة العملية: الإنجازات، لا الواجبات</h3>
+<p>أكثر أخطاء السيرة الذاتية شيوعاً هو سرد الواجبات بدلاً من الإنجازات. «مسؤول عن وسائل التواصل الاجتماعي» يصف وظيفة؛ أما «نمّيت حساب إنستغرام لعميل من 2,000 إلى 15,000 متابع في 12 شهراً» فيصف نتيجة. موظفو التوظيف يوظفون النتائج. لكل وظيفة، اكتب ثلاث إلى خمس نقاط، الأحدث أولاً، كل منها يبدأ بفعل قوي — زدت، بنيت، قدت، خفّضت، أطلقت، درّبت — وأضف رقماً كلما استطعت: كم، وكم عدداً، وبأي سرعة، وكم مرة.</p>
+<p>إنجاز واحد في كل سطر يجعل السيرة الذاتية قابلة للمسح. إذا امتدت نقطة إلى ثلاثة أسطر، اقسمها إلى نصفين. إذا لم تجد رقماً، استخدم تفصيلاً ملموساً بدلاً منه: اسم أداة، أو حجم فريق، أو اسم عميل. وحافظ على الترتيب صادقاً: أحدث وظيفة أولاً، لأنها الخبرة الأهم لصاحب العمل التالي.</p>
+<h3>التعليم والمهارات واللغات والشهادات</h3>
+<p>اذكر التعليم الأحدث أولاً: الدرجة والمدرسة والسنة. يجب على الخريجين الجدد إبقاء التعليم قريباً من أعلى تفكيرهم، رغم أن هذا القالب يحافظ على ترتيب ثابت — يمكن للملخص أن يشير القارئ إليه. أضف الشهادات المتعلقة بالوظيفة، مع السنة، واترك الدورات القصيرة التي لا تضيف شيئاً. يجب أن تكون المهارات أدوات وقدرات محددة، لا سمات غامضة: «إعلانات جوجل، إعلانات ميتا، كانفا، أساسيات تحسين محركات البحث» مفيدة؛ أما «التواصل والعمل الجماعي والقيادة» فليست كذلك، لأن الجميع يدعيها ولا أحد يستطيع التحقق منها من سيرة ذاتية.</p>
+<p>اللغات أهم مما يظن معظم الناس. في باكستان، الأردية والإنجليزية متوقعتان؛ وإضافة البنجابية أو البشتو أو السندية أو لغة أخرى يمكن أن تساعد حقاً في الأدوار التي تواجه العملاء. اذكر مستواك بصدق — لغة أم، بطلاقة، محادثة — لأن المقابِل قد يختبره.</p>
+<h3>صفحة واحدة أم صفحتان؟ كم يجب أن يكون طول السيرة الذاتية؟</h3>
+<p>صفحة واحدة لمعظم الوظائف، وصفحتان على الأكثر للمرشحين ذوي الخبرة. يقضي موظفو التوظيف ثوانٍ في المسح الأول، وسيرة ذاتية من ثلاث صفحات من متقدم مبتدئ تشير إلى أنه لم يُحذف شيء. الاختبار بسيط: إذا لم يساعدك سطر في الحصول على هذه الوظيفة المحددة، فاحذفه. الوظائف القديمة من قبل عشر سنوات، ونتائج المدرسة من قبل الجامعة، وقوائم الدورات القصيرة الطويلة هي أول ما يذهب. إذا امتدت المعاينة، فاختصر النقاط قبل تصغير الخط — نص صغير لا يقرأه أحد أسوأ من سيرة ذاتية أقصر.</p>
+<h3>تخصيص سيرتك الذاتية لكل وظيفة</h3>
+<p>سيرة ذاتية عامة تعطي نتائج عامة. قبل التقديم، اقرأ إعلان الوظيفة مرة وحدد المهارات التي يسمّيها. ثم غيّر ملخصك ونقاطك العليا لاستخدام تلك الكلمات الدقيقة، وانقل الخبرة المطابقة إلى أعلى كل قسم. هذا ليس غير صادق — إنه ترجمة: أنت تُظهر لصاحب العمل أجزاء خبرتك الحقيقية التي تطابق ما طلبه. سيرة ذاتية مخصصة في عشر دقائق تُقرأ أكثر بكثير من سيرة عامة أُرسلت إلى خمسين وظيفة.</p>
+<p>هذه الصفحة تحتفظ بمسودة واحدة في كل مرة، لذا سير العمل العملي هو: أنهِ سيرة ذاتية واحدة، واطبعها كـ PDF، ثم اضغط «مسح الكل» وابنِ النسخة التالية للوظيفة التالية. احتفظ بملفات PDF في مجلد باسم الوظيفة، لتعرف دائماً أي نسخة أرسلت وأين.</p>
+<h3>أنظمة ATS: تجاوز البرمجيات أولاً</h3>
+<p>كثير من الشركات تصفّي السير الذاتية ببرمجيات تسمى نظام تتبع المتقدمين (ATS) قبل أن يراها إنسان أبداً. هذه القوالب مبنية لذلك: تخطيط بسيط بعمود واحد، وعناوين أقسام قياسية (الخبرة العملية، التعليم، المهارات)، ونص حقيقي بدلاً من صور، وبلا جداول أو مربعات نص. احفظ كـ PDF من نافذة الطباعة ليبقى النص قابلاً للتحديد والبحث. تجنب الحيل الفاخرة — الأعمدة والرسومات والخطوط غير المعتادة والترويسات التي تحمل بيانات اتصالك كلها تربك البرمجيات ويمكن أن ترفض سيرة ذاتية جيدة قبل أن يقرأها شخص.</p>
+<h3>أخطاء شائعة في السيرة الذاتية يجب تجنبها</h3>
+<p><strong>أخطاء إملائية ونحوية.</strong> خطأ مطبعي واحد يمكن أن ينهي طلباً، لأنه يوحي بالإهمال. اقرأ المعاينة بصوت عالٍ مرة قبل الطباعة — أذنك تلتقط ما تفوته عينك.</p>
+<p><strong>بريد إلكتروني غير احترافي.</strong> استخدم عنواناً فيه اسمك. لقب مرح من المدرسة لا ينتمي إلى طلب وظيفة.</p>
+<p><strong>الكذب أو المبالغة.</strong> أصحاب العمل يتحققون. مهارة مدعاة لا تستطيع إثباتها في مقابلة أسوأ من مهارة مفقودة.</p>
+<p><strong>تفاصيل شخصية زائدة.</strong> تاريخ الميلاد ورقم الهوية والحالة الاجتماعية والدين ليست ضرورية في سيرة ذاتية حديثة ويمكن أن تدعو إلى التحيز. احتفظ بالسيرة الذاتية بما تحتاجه الوظيفة: الاسم والاتصال والخبرة والتعليم والمهارات.</p>
+<p><strong>سيرة ذاتية واحدة لكل وظيفة.</strong> خصّصها. عشر دقائق من التخصيص تتفوق على خمسين طلباً عاماً.</p>
+<p><strong>أفعال ضعيفة وعبارات فارغة.</strong> استبدل «مسؤول عن» بما فعلته فعلاً، واحذف عبارات مثل «لاعب فريق مجتهد» ما لم تستطع إثباتها بنتيجة.</p>
+<h3>الصور في السيرة الذاتية: نعم أم لا؟</h3>
+<p>يعتمد ذلك على البلد والوظيفة. في باكستان وكثير من الخليج، الصورة الاحترافية شائعة ومتوقعة غالباً، خاصة للأدوار التي تواجه العملاء والتدريس. في الولايات المتحدة وبريطانيا والاتحاد الأوروبي، تُترك الصور عادة، وبعض أصحاب العمل يزيلونها لتجنب التحيز. هذا الصانع يبقي السيرة الذاتية بلا صورة، وهو الخيار الآمن للطلبات عبر الإنترنت وأنظمة ATS. إذا طلب إعلان الوظيفة صورة تحديداً، فأرفقها منفصلة بدلاً من تضمينها في السيرة الذاتية.</p>
+<h3>بعد السيرة الذاتية: المقابلة والمتابعة</h3>
+<p>السيرة الذاتية تحصل لك على المقابلة؛ ولا تحصل لك على الوظيفة. جهّز قصة قصيرة لكل إنجاز في السيرة الذاتية — ما المشكلة، وماذا فعلت، وماذا حدث — لأن المقابِلين يسألون عن ذلك بالضبط. أحضر نسخة مطبوعة من السيرة الذاتية نفسها التي أرسلتها، لتتطابق إجاباتك مع الورقة أمامهم. وبعد المقابلة، أرسل بريد شكر قصير في اليوم نفسه: إنه نادر، ويُتذكر، ولا يكلف شيئاً.</p>
+<h3>الخصوصية: سيرتك الذاتية تبقى على جهازك</h3>
+<p>كل شيء في هذه الصفحة يعمل في متصفحك. تُخزَّن بياناتك فقط في التخزين المحلي لهذا المتصفح لتعود وتواصل التحرير، ولا شيء يُرفع إلى أي خادم. هذا مهم، لأن السيرة الذاتية تحمل رقم هاتفك وبريدك وتاريخ عملك. النسخ الوحيدة التي تغادر الصفحة هي الـ PDF الذي تطبعه وملف .txt الذي تنزّله. على حاسوب مشترك، اضغط «مسح الكل» عندما تنتهي.</p>
+<h3>الطباعة والحفظ كـ PDF، خطوة بخطوة</h3>
+<p>اضغط «طباعة / حفظ كـ PDF». في نافذة الطباعة، اختر «حفظ كـ PDF» كوجهة (كروم وإيدج) أو «Microsoft Print to PDF» (ويندوز). تحقق من المعاينة: صفحة واحدة مثالية، وصفحتان مقبولتان، ويجب أن تُظهر الهوامش السيرة الذاتية كاملة دون قص أي شيء. احفظ الملف باسم واضح، مثل «Ayesha-Khan-CV-Marketing.pdf»، ليتمكن موظف التوظيف من العثور عليه لاحقاً. يحتفظ الـ PDF بنص حقيقي قابل للتحديد — وليس صورة — فيعمل مع أنظمة ATS ويمكن لموظف التوظيف نسخ بريدك الإلكتروني منه مباشرة.</p>
+</div>
+<div class="related"><h2>أدوات ذات صلة</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>عداد الكلمات</h3><p>احسب الكلمات والأحرف والجمل ووقت القراءة في أي نص.</p></a><a class="tool-card" href="./bio-generator.html"><h3>مولد السيرة الذاتية</h3><p>اكتب سيراً ذاتية قصيرة ومهنية للملفات الشخصية والصفحات.</p></a><a class="tool-card" href="./text-to-speech.html"><h3>تحويل النص إلى كلام</h3><p>استمع إلى أي نص يُقرأ بصوت عالٍ في متصفحك.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخر تحديث: 11 ديسمبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> أدوات الخصوصية المجانية</h4><p>90 أداة مجانية على الإنترنت. دون تسجيل — كل شيء يعمل في متصفحك.</p></div>
+<div><h4>الشائعة</h4><a href="./image-compressor.html">ضغط الصور</a><a href="./word-counter.html">عداد الكلمات</a><a href="./password-generator.html">مولد كلمات المرور</a><a href="./pdf-merger.html">دمج PDF</a><a href="./age-calculator.html">حاسبة العمر</a></div>
+<div><h4>الموقع</h4><a href="../index.html">الرئيسية</a><a href="../index.html#tools">كل الأدوات</a><a href="../about.html">حول الموقع</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../blog.html">المدونة</a><a href="../contact.html">تواصل معنا</a><a href="../request.html">طلب أداة</a><a href="../privacy.html">الخصوصية</a><a href="../terms.html">شروط الاستخدام</a><a href="../disclaimer.html">إخلاء المسؤولية</a></div>
+</div>
+<div class="foot-note">© 2026 أدوات الخصوصية المجانية — جميع الأدوات تعمل 100% في متصفحك.<br>طُوّر بواسطة <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"yourName": "اسمك", "yourTitle": "مسماك الوظيفي", "secSummary": "الملخص المهني", "secExp": "الخبرة العملية", "secEdu": "التعليم", "secSkills": "المهارات", "secLang": "اللغات", "secCerts": "الشهادات", "emptyPreview": "املأ النموذج على اليسار وستظهر سيرتك الذاتية هنا.", "jobTitle": "المسمى الوظيفي", "company": "الشركة", "dates": "التواريخ", "achievements": "الإنجازات — واحد في كل سطر", "achPlaceholder": "زدت المبيعات بنسبة 20% في عام واحد\nدرّبت 5 أعضاء جدد في الفريق", "remove": "إزالة", "degree": "الدرجة / المؤهل", "school": "المدرسة / الجامعة", "year": "السنة", "downloaded": "تم تنزيل السيرة الذاتية كملف cv.txt. استخدم «طباعة / حفظ كـ PDF» للحصول على PDF منسق.", "sample": {"name": "عائشة خان", "title": "أخصائية تسويق رقمي", "email": "ayesha.khan@example.com", "phone": "+92 300 1234567", "location": "لاهور، باكستان", "link": "linkedin.com/in/ayeshakhan", "summary": "مسوّقة رقمية موجهة نحو النتائج مع 4 سنوات من الخبرة في تنمية علامات الشركات الصغيرة على وسائل التواصل الاجتماعي. ماهرة في تخطيط المحتوى والإعلانات المدفوعة والتحليلات، مع سجل في مضاعفة التفاعل لثلاثة عملاء محليين.", "skills": "التسويق عبر وسائل التواصل، كتابة المحتوى، إعلانات جوجل، إعلانات ميتا، أساسيات تحسين محركات البحث، كانفا، التسويق عبر البريد", "languages": "الأردية (لغة أم)، الإنجليزية (بطلاقة)، البنجابية (محادثة)", "certs": "شهادة جوجل في التسويق الرقمي (2023)\nشهادة ميتا المعتمدة في التسويق الرقمي (2024)", "exp": [{"job": "أخصائية تسويق رقمي", "company": "برايت ميديا، لاهور", "dates": "2022 - الآن", "desc": "أدير حسابات وسائل التواصل الاجتماعي لـ 8 عملاء\nنمّيت متابعي إنستغرام لأحد العملاء من 2,000 إلى 15,000 في 12 شهراً\nأدير حملات إعلانات ميتا بمتوسط عائد 4 أضعاف الإنفاق الإعلاني"}, {"job": "تنفيذية وسائل التواصل الاجتماعي", "company": "تك هب، لاهور", "dates": "2020 - 2022", "desc": "أنشأت تقاويم محتوى أسبوعية لـ 5 علامات\nزدت متوسط التفاعل مع المنشورات بنسبة 60%\nكتبت أوصاف المنتجات لموقع الشركة"}], "edu": [{"degree": "بكالوريوس إدارة أعمال (تسويق)", "school": "جامعة البنجاب، لاهور", "year": "2020"}, {"degree": "الثانوية (تجارة)", "school": "الكلية الحكومية، لاهور", "year": "2016"}]}};
+var KEY='cv_maker_data_v1';
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function lines(t){return String(t||'').split(/\n/).map(function(x){return x.trim();}).filter(Boolean);}
+function collect(){
+  var d={name:$('cv-name').value,email:$('cv-email').value,phone:$('cv-phone').value,
+    location:$('cv-location').value,link:$('cv-link').value,title:$('cv-title').value,
+    summary:$('cv-summary').value,skills:$('cv-skills').value,languages:$('cv-languages').value,
+    certs:$('cv-certs').value,
+    template:document.querySelector('input[name="cv-tpl"]:checked').value,
+    accent:document.querySelector('.cv-sw.sel')?document.querySelector('.cv-sw.sel').dataset.color:'#2563eb',
+    exp:[],edu:[]};
+  document.querySelectorAll('.cv-exp').forEach(function(b){
+    d.exp.push({job:b.querySelector('.e-job').value,company:b.querySelector('.e-company').value,
+      dates:b.querySelector('.e-dates').value,desc:b.querySelector('.e-desc').value});
+  });
+  document.querySelectorAll('.cv-edu').forEach(function(b){
+    d.edu.push({degree:b.querySelector('.d-degree').value,school:b.querySelector('.d-school').value,
+      year:b.querySelector('.d-year').value});
+  });
+  return d;
+}
+function render(){
+  var d=collect();
+  var h='';
+  h+='<h1>'+esc(d.name||S.yourName)+'</h1>';
+  h+='<p class="cv-role">'+esc(d.title||S.yourTitle)+'</p>';
+  var contact=[d.email,d.phone,d.location,d.link].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ');
+  h+='<p class="cv-contact">'+contact+'</p>';
+  if(d.summary.trim()){h+='<h2>'+S.secSummary+'</h2><p>'+esc(d.summary)+'</p>';}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){
+    h+='<h2>'+S.secExp+'</h2>';
+    exps.forEach(function(e){
+      h+='<h3>'+esc(e.job)+(e.company?' — '+esc(e.company):'')+'</h3>';
+      if(e.dates)h+='<p class="cv-meta">'+esc(e.dates)+'</p>';
+      var bl=lines(e.desc);
+      if(bl.length){h+='<ul>'+bl.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+    });
+  }
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){
+    h+='<h2>'+S.secEdu+'</h2>';
+    edus.forEach(function(e){
+      h+='<h3>'+esc(e.degree)+'</h3>';
+      h+='<p class="cv-meta">'+esc(e.school)+(e.year?' — '+esc(e.year):'')+'</p>';
+    });
+  }
+  var sk=lines(d.skills.replace(/,/g,'\n'));
+  if(sk.length){h+='<h2>'+S.secSkills+'</h2><div class="cv-skills">'+sk.map(function(x){return '<span class="cv-skill">'+esc(x)+'</span>';}).join('')+'</div>';}
+  var lg=lines(d.languages.replace(/,/g,'\n'));
+  if(lg.length){h+='<h2>'+S.secLang+'</h2><p>'+lg.map(esc).join(', ')+'</p>';}
+  var ct=lines(d.certs);
+  if(ct.length){h+='<h2>'+S.secCerts+'</h2><ul>'+ct.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+  var pv=$('cv-preview');
+  pv.innerHTML=h||'<p>'+S.emptyPreview+'</p>';
+  pv.className='cv-page tpl-'+d.template;
+  pv.style.setProperty('--cv-accent',d.accent);
+  try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}
+}
+function expBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-exp';
+  div.innerHTML='<div class="cv-field"><label>'+S.jobTitle+'</label><input type="text" class="e-job" value="'+esc(v.job||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.company+'</label><input type="text" class="e-company" value="'+esc(v.company||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.dates+'</label><input type="text" class="e-dates" placeholder="2021 - 2024" value="'+esc(v.dates||'')+'"></div></div>'+
+  '<div class="cv-field"><label>'+S.achievements+'</label><textarea class="e-desc" rows="3" placeholder="'+S.achPlaceholder+'">'+esc(v.desc||'')+'</textarea></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+function eduBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-edu';
+  div.innerHTML='<div class="cv-field"><label>'+S.degree+'</label><input type="text" class="d-degree" value="'+esc(v.degree||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.school+'</label><input type="text" class="d-school" value="'+esc(v.school||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.year+'</label><input type="text" class="d-year" placeholder="2020" value="'+esc(v.year||'')+'"></div></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+$('cv-add-exp').addEventListener('click',function(){$('cv-exp-list').appendChild(expBlock());render();});
+$('cv-add-edu').addEventListener('click',function(){$('cv-edu-list').appendChild(eduBlock());render();});
+document.querySelectorAll('.cv-sw').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.remove('sel');});
+    b.classList.add('sel');render();
+  });
+});
+document.getElementById('cv-form').addEventListener('input',render);
+document.querySelectorAll('input[name="cv-tpl"]').forEach(function(r){r.addEventListener('change',render);});
+$('cv-print').addEventListener('click',function(){render();window.print();});
+$('cv-sample').addEventListener('click',function(){
+  var s=S.sample;
+  $('cv-name').value=s.name;$('cv-title').value=s.title;$('cv-email').value=s.email;$('cv-phone').value=s.phone;
+  $('cv-location').value=s.location;$('cv-link').value=s.link;$('cv-summary').value=s.summary;
+  $('cv-skills').value=s.skills;$('cv-languages').value=s.languages;$('cv-certs').value=s.certs;
+  $('cv-exp-list').innerHTML='';s.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});
+  $('cv-edu-list').innerHTML='';s.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});
+  $('cv-status').textContent='';render();
+});
+$('cv-clear').addEventListener('click',function(){
+  document.querySelectorAll('#cv-form input[type="text"],#cv-form input[type="email"],#cv-form input[type="tel"],#cv-form textarea').forEach(function(e){e.value='';});
+  $('cv-exp-list').innerHTML='';$('cv-exp-list').appendChild(expBlock());
+  $('cv-edu-list').innerHTML='';$('cv-edu-list').appendChild(eduBlock());
+  try{localStorage.removeItem(KEY);}catch(e){}
+  $('cv-status').textContent='';render();
+});
+$('cv-download').addEventListener('click',function(){
+  var d=collect();var t=[];
+  t.push(d.name||'');t.push(d.title||'');t.push([d.email,d.phone,d.location,d.link].filter(Boolean).join(' | '));t.push('');
+  if(d.summary.trim()){t.push(S.secSummary);t.push(d.summary);t.push('');}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){t.push(S.secExp);exps.forEach(function(e){t.push(e.job+(e.company?' — '+e.company:''));if(e.dates)t.push(e.dates);lines(e.desc).forEach(function(x){t.push('- '+x);});t.push('');});}
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){t.push(S.secEdu);edus.forEach(function(e){t.push(e.degree+' — '+e.school+(e.year?' ('+e.year+')':''));});t.push('');}
+  if(d.skills.trim()){t.push(S.secSkills);t.push(d.skills);t.push('');}
+  if(d.languages.trim()){t.push(S.secLang);t.push(d.languages);t.push('');}
+  if(d.certs.trim()){t.push(S.secCerts);t.push(d.certs);t.push('');}
+  var blob=new Blob([t.join('\n')],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cv.txt';a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},500);
+  $('cv-status').textContent=S.downloaded;
+});
+(function restore(){
+  var saved=null;
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
+  if(saved){
+    ['name','email','phone','location','link','title','summary','skills','languages','certs'].forEach(function(k){
+      var el=$('cv-'+k); if(el&&saved[k])el.value=saved[k];
+    });
+    if(saved.exp&&saved.exp.length){$('cv-exp-list').innerHTML='';saved.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});}
+    if(saved.edu&&saved.edu.length){$('cv-edu-list').innerHTML='';saved.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});}
+    if(saved.template){var r=document.querySelector('input[name="cv-tpl"][value="'+saved.template+'"]');if(r)r.checked=true;}
+    if(saved.accent){document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.toggle('sel',x.dataset.color===saved.accent);});}
+  }
+  render();
+})();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>

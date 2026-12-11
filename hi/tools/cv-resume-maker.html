@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV और रिज़्यूमे मेकर — पेशेवर CV मुफ़्त में बनाएँ | FreeTools</title>
+<meta name="description" content="मिनटों में पेशेवर CV बनाएँ। अपने विवरण भरें, तीन टेम्पलेट में से एक और एक्सेंट रंग चुनें, लाइव पूर्वावलोकन देखें, फिर प्रिंट करें या PDF के रूप में सहेजें। मुफ़्त, बिना साइन-अप, सब कुछ आपके ब्राउज़र में चलता है।">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CV और रिज़्यूमे मेकर — पेशेवर CV मुफ़्त में बनाएँ | FreeTools">
+<meta property="og:description" content="मिनटों में पेशेवर CV बनाएँ। अपने विवरण भरें, तीन टेम्पलेट में से एक और एक्सेंट रंग चुनें, लाइव पूर्वावलोकन देखें, फिर प्रिंट करें या PDF के रूप में सहेजें। मुफ़्त, बिना साइन-अप, सब कुछ आपके ब्राउज़र में चलता है।">
+<meta property="og:url" content="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.cv-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cv-form h3{margin:18px 0 8px;font-size:16px}
+.cv-field{margin-bottom:10px}
+.cv-field label{display:block;font-weight:600;font-size:13px;margin:0 0 4px}
+.cv-field input,.cv-field textarea,.cv-field select{width:100%;padding:9px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:14px;font-family:inherit;background:#fff}
+.cv-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cv-block{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:12px;margin-bottom:10px;background:#f8fafc}
+.cv-block .cv-field{margin-bottom:8px}
+.cv-tpl{display:flex;gap:8px;flex-wrap:wrap}
+.cv-tpl label{border:2px solid var(--border,#cbd5e1);border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px;font-weight:600}
+.cv-tpl input{position:absolute;opacity:0}
+.cv-tpl input:checked+span{font-weight:800}
+.cv-tpl label:has(input:checked){border-color:#2563eb;background:#eff6ff}
+.cv-swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.cv-sw{width:32px;height:32px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.cv-sw.sel{border-color:#0f172a}
+.cv-preview-outer{position:sticky;top:12px}
+.cv-page{background:#fff;border:1px solid #cbd5e1;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.12);padding:34px 38px;min-height:600px;font-size:14px;line-height:1.55;color:#1e293b}
+.cv-page h1{font-size:26px;margin:0 0 2px;color:var(--cv-accent,#2563eb)}
+.cv-page .cv-role{font-size:15px;color:#475569;margin:0 0 10px}
+.cv-page .cv-contact{font-size:12.5px;color:#64748b;border-bottom:2px solid var(--cv-accent,#2563eb);padding-bottom:10px;margin-bottom:14px}
+.cv-page h2{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--cv-accent,#2563eb);border-bottom:1px solid #e2e8f0;padding-bottom:4px;margin:18px 0 8px}
+.cv-page h3{font-size:14px;margin:10px 0 0}
+.cv-page .cv-meta{font-size:12.5px;color:#64748b;margin:0 0 4px}
+.cv-page ul{margin:4px 0 8px;padding-left:20px}
+.cv-page .cv-skills{display:flex;flex-wrap:wrap;gap:6px}
+.cv-page .cv-skill{border:1px solid #cbd5e1;border-radius:20px;padding:2px 10px;font-size:12.5px;background:#f8fafc}
+.cv-page.tpl-classic{font-family:Georgia,'Times New Roman',serif}
+.cv-page.tpl-classic h1{color:#1e293b}
+.cv-page.tpl-classic h2{color:#1e293b}
+.cv-page.tpl-minimal h1{color:#0f172a;font-weight:400;letter-spacing:2px}
+.cv-page.tpl-minimal h2{border:none;color:#0f172a;border-left:4px solid var(--cv-accent,#2563eb);padding-left:8px}
+.cv-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+@media(max-width:900px){.cv-wrap{grid-template-columns:1fr}.cv-preview-outer{position:static}}
+@media print{
+  body *{visibility:hidden !important}
+  #cv-preview,#cv-preview *{visibility:visible !important}
+  #cv-preview{position:absolute;top:0;left:0;right:0;box-shadow:none;border:none;padding:0;margin:0}
+  .cv-page{box-shadow:none;border:none;padding:0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "CV और रिज़्यूमे मेकर",
+      "url": "https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html",
+      "description": "मिनटों में पेशेवर CV बनाएँ। अपने विवरण भरें, तीन टेम्पलेट में से एक और एक्सेंट रंग चुनें, लाइव पूर्वावलोकन देखें, फिर प्रिंट करें या PDF के रूप में सहेजें। मुफ़्त, बिना साइन-अप, सब कुछ आपके ब्राउज़र में चलता है।",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या यह CV मेकर वाकई मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। बनाना, पूर्वावलोकन, प्रिंट और डाउनलोड सभी मुफ़्त हैं, बिना साइन-अप, बिना वॉटरमार्क और आप कितने भी CV बनाएँ, कोई सीमा नहीं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मैं अपना CV PDF के रूप में कैसे सहेजूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\"प्रिंट करें / PDF के रूप में सहेजें\" दबाएँ। खुलने वाले प्रिंट डायलॉग में, गंतव्य के रूप में \"Save as PDF\" चुनें (Chrome और Edge में) या \"Microsoft Print to PDF\" (Windows में), फिर सहेजें। PDF वास्तविक टेक्स्ट रखता है, इसलिए यह चयन योग्य और खोज योग्य है — छवि नहीं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मुझे कौन सा टेम्पलेट चुनना चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आधुनिक अधिकांश निजी क्षेत्र की नौकरियों के लिए उपयुक्त है: यह साफ़, स्कैन करने योग्य है और स्क्रीन व कागज़ पर काम करता है। क्लासिक सरकारी, शैक्षणिक और वित्त भूमिकाओं के लिए उपयुक्त है, जहाँ पारंपरिक रूप अपेक्षित है। न्यूनतम रचनात्मक और डिज़ाइन भूमिकाओं के लिए उपयुक्त है, जहाँ शांत लेआउट सामग्री को बोलने देता है। तीनों में वही जानकारी होती है, इसलिए आप सेकंडों में बदलकर तुलना कर सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मेरा CV ATS सिस्टम के साथ काम करेगा?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ये टेम्पलेट वास्तविक शीर्षकों और सादे टेक्स्ट के साथ सरल एकल-स्तंभ लेआउट का उपयोग करते हैं, जिसे आवेदक ट्रैकिंग सिस्टम अच्छी तरह पढ़ते हैं। CV के भीतर तालिकाओं, टेक्स्ट बॉक्स और ग्राफ़िक्स से बचें, खंड शीर्षक मानक रखें (कार्य अनुभव, शिक्षा, कुशलताएँ), और प्रिंट डायलॉग से PDF के रूप में सहेजें ताकि टेक्स्ट चयन योग्य रहे।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरा CV कितना लंबा होना चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "अधिकांश नौकरियों के लिए एक पृष्ठ, अनुभवी उम्मीदवारों के लिए अधिकतम दो। भर्तीकर्ता पहली स्कैन पर सेकंड बिताते हैं, इसलिए बेरहमी से काटें: सबसे मज़बूत उपलब्धियाँ रखें, पुरानी या अप्रासंगिक नौकरियाँ हटाएँ, और सारांश को बोलने दें। यदि आपका पूर्वावलोकन तीन पृष्ठों तक चलता है, तो पहले बुलेट पॉइंट छोटे करें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "पेशेवर सारांश में क्या लिखूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "दो या तीन वाक्य: आपके पास कितने वर्ष का अनुभव है, किस क्षेत्र में, आपकी एक या दो सबसे मज़बूत कुशलताएँ, और आप किस तरह की भूमिका चाहते हैं। \"मेहनती टीम खिलाड़ी\" जैसे खाली वाक्यांशों से बचें — बताएँ कि आपने वास्तव में क्या किया, जैसे \"12 महीनों में ग्राहक के Instagram खाते को 2,000 से 15,000 फ़ॉलोअर तक बढ़ाया\"।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "अच्छे उपलब्धि बुलेट कैसे लिखूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "प्रत्येक पंक्ति मज़बूत क्रिया से शुरू करें (बढ़ाई, बनाई, नेतृत्व किया, घटाई, लॉन्च किया, प्रशिक्षित किया), बताएँ कि आपने क्या किया, और जहाँ हो सके संख्या जोड़ें: कितना, कितने, कितनी तेज़ी से। \"5 नए टीम सदस्यों को प्रशिक्षित किया\" — \"प्रशिक्षण के लिए ज़िम्मेदार\" से मज़बूत है। प्रति पंक्ति एक उपलब्धि CV को स्कैन करना आसान बनाती है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मुझे अपने CV में फ़ोटो जोड़नी चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह देश और नौकरी पर निर्भर करता है। पाकिस्तान और खाड़ी के अधिकांश हिस्सों में, पेशेवर फ़ोटो आम है और कई भूमिकाओं के लिए अपेक्षित है। अमेरिका, ब्रिटेन और यूरोपीय संघ के लिए, फ़ोटो आमतौर पर छोड़ दी जाती हैं। यह मेकर CV को फ़ोटो-मुक्त रखता है, जो ऑनलाइन आवेदनों और ATS सिस्टम के लिए सुरक्षित विकल्प है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मेरी व्यक्तिगत जानकारी निजी है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। आपका CV केवल आपके अपने ब्राउज़र में बनाया और सहेजा जाता है (localStorage)। आप जो टाइप करते हैं वह किसी सर्वर पर अपलोड नहीं होता, और कोई खाता नहीं है जो इसे लीक कर सके। उसी कंप्यूटर और ब्राउज़र का उपयोग करने वाला कोई भी सहेजा गया मसौदा देख सकता है, इसलिए साझा कंप्यूटर पर इसे साफ़ करें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मैं अलग-अलग नौकरियों के लिए एक से अधिक CV बना सकता हूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ — लेकिन यह पृष्ठ एक बार में एक मसौदा रखता है। व्यावहारिक तरीका है एक CV पूरा करें, उसे PDF के रूप में डाउनलोड करें, फिर सब साफ़ करें दबाएँ और अगली नौकरी के लिए अगला संस्करण बनाएँ। अनुकूलन मायने रखता है: एक CV जो नौकरी के विज्ञापन में दी गई सटीक कुशलताओं का नाम लेता है, सामान्य CV की तुलना में कहीं ज़्यादा पढ़ा जाता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "यदि मेरे पास अभी तक कोई कार्य अनुभव नहीं है तो क्या करूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "अपने मन में शिक्षा को पहले रखें, भले ही टेम्पलेट क्रम वही रहे: सारांश का उपयोग यह बताने के लिए करें कि आपने क्या पढ़ा और क्या सीखना चाहते हैं, अनुभव के अंतर्गत परियोजनाएँ, इंटर्नशिप, स्वयंसेवी कार्य और पाठ्यक्रम सूचीबद्ध करें, और कुशलताएँ व प्रमाणपत्र जोड़ें। एक छोटा, ईमानदार CV हर बार भरे हुए CV से बेहतर होता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मैं PDF डाउनलोड करने के बाद CV संपादित कर सकता हूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF एक तैयार दस्तावेज़ है, इसलिए इसके बजाय यहाँ फ़ॉर्म संपादित करें और फिर से प्रिंट करें। .txt डाउनलोड सादा टेक्स्ट है जिसे आप कहीं भी संपादित कर सकते हैं। आपका मसौदा इस ब्राउज़र में सहेजा रहता है, इसलिए आप वापस आकर एक पंक्ति बदलकर सेकंडों में नया PDF प्रिंट कर सकते हैं।"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> मुफ़्त प्राइवेसी टूल्स</a>
+<button class="nav-toggle" aria-label="मेनू" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल्स</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../privacy.html">प्राइवेसी</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">होम</a> / व्यवसाय टूल्स / CV और रिज़्यूमे मेकर</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg> CV और रिज़्यूमे मेकर</h1><p>मिनटों में पेशेवर CV बनाएँ। फ़ॉर्म भरें, टेम्पलेट और रंग चुनें, टाइप करते ही लाइव A4 पूर्वावलोकन अपडेट होते देखें, फिर प्रिंट करें या PDF के रूप में सहेजें।</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="cv-resume-maker">
+<div class="cv-wrap">
+<div class="cv-form" id="cv-form">
+<div class="field"><label>टेम्पलेट</label><div class="cv-tpl">
+<label><input type="radio" name="cv-tpl" value="modern" checked><span>आधुनिक</span></label>
+<label><input type="radio" name="cv-tpl" value="classic"><span>क्लासिक</span></label>
+<label><input type="radio" name="cv-tpl" value="minimal"><span>न्यूनतम</span></label>
+</div></div>
+<div class="field"><label>एक्सेंट रंग</label><div class="cv-swatches">
+<button type="button" class="cv-sw sel" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+<button type="button" class="cv-sw" data-color="#0d9488" style="background:#0d9488" aria-label="Teal"></button>
+<button type="button" class="cv-sw" data-color="#334155" style="background:#334155" aria-label="Slate"></button>
+<button type="button" class="cv-sw" data-color="#9f1239" style="background:#9f1239" aria-label="Burgundy"></button>
+<button type="button" class="cv-sw" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
+<button type="button" class="cv-sw" data-color="#b45309" style="background:#b45309" aria-label="Amber"></button>
+</div></div>
+<h3>व्यक्तिगत जानकारी</h3>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-name">पूरा नाम</label><input type="text" id="cv-name" placeholder="आयशा खान"></div>
+<div class="cv-field"><label for="cv-title">नौकरी का शीर्षक</label><input type="text" id="cv-title" placeholder="डिजिटल मार्केटिंग विशेषज्ञ"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-email">ईमेल</label><input type="email" id="cv-email" placeholder="you@example.com"></div>
+<div class="cv-field"><label for="cv-phone">फ़ोन</label><input type="tel" id="cv-phone" placeholder="+92 300 1234567"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-location">स्थान</label><input type="text" id="cv-location" placeholder="लाहौर, पाकिस्तान"></div>
+<div class="cv-field"><label for="cv-link">वेबसाइट / LinkedIn</label><input type="text" id="cv-link" placeholder="linkedin.com/in/yourname"></div>
+</div>
+<h3>पेशेवर सारांश</h3>
+<div class="cv-field"><textarea id="cv-summary" rows="4" placeholder="अपने अनुभव, अपनी सबसे मज़बूत कुशलताओं और आप किस तरह की भूमिका चाहते हैं, इस बारे में दो या तीन वाक्य।"></textarea></div>
+<h3>कार्य अनुभव</h3>
+<div id="cv-exp-list"></div>
+<button class="btn secondary" type="button" id="cv-add-exp">+ अनुभव जोड़ें</button>
+<h3>शिक्षा</h3>
+<div id="cv-edu-list"></div>
+<button class="btn secondary" type="button" id="cv-add-edu">+ शिक्षा जोड़ें</button>
+<h3>कुशलताएँ</h3>
+<div class="cv-field"><textarea id="cv-skills" rows="3" placeholder="कुशलताओं को अल्पविराम से अलग करें: सोशल मीडिया मार्केटिंग, सामग्री लेखन, Google Ads"></textarea></div>
+<h3>भाषाएँ</h3>
+<div class="cv-field"><input type="text" id="cv-languages" placeholder="उर्दू (मातृभाषा), अंग्रेज़ी (धाराप्रवाह)"></div>
+<h3>प्रमाणपत्र</h3>
+<div class="cv-field"><textarea id="cv-certs" rows="3" placeholder="प्रति पंक्ति एक प्रमाणपत्र, यदि जानते हों तो वर्ष सहित।"></textarea></div>
+<div class="btn-row" style="margin-top:16px">
+<button class="btn" type="button" id="cv-print">प्रिंट करें / PDF के रूप में सहेजें</button>
+<button class="btn secondary" type="button" id="cv-download">.txt डाउनलोड करें</button>
+<button class="btn secondary" type="button" id="cv-sample">नमूना डेटा भरें</button>
+<button class="btn secondary" type="button" id="cv-clear">सब साफ़ करें</button>
+</div>
+<p class="cv-status" id="cv-status" aria-live="polite"></p>
+<p class="mc-sub">आपका CV केवल इसी ब्राउज़र में स्वतः सहेजा जाता है (localStorage)। कुछ भी किसी सर्वर पर अपलोड नहीं होता। PDF के रूप में सहेजने के लिए प्रिंट करें / PDF के रूप में सहेजें दबाएँ और प्रिंट डायलॉग में "Save as PDF" चुनें।</p>
+</div>
+<div class="cv-preview-outer">
+<h3 style="margin:0 0 10px">लाइव पूर्वावलोकन</h3>
+<div class="cv-page tpl-modern" id="cv-preview"></div>
+</div>
+</div>
+</div>
+<div class="howto"><h2>CV और रिज़्यूमे मेकर का उपयोग कैसे करें</h2><ol><li><strong>टेम्पलेट चुनें</strong> — आधुनिक (रंगीन शीर्षक और साफ़ खंड), क्लासिक (सरकारी, शैक्षणिक और वित्त भूमिकाओं के लिए पारंपरिक सेरिफ़ लेआउट), या न्यूनतम (प्रत्येक शीर्षक के बाईं ओर एक्सेंट वाला शांत लेआउट)। बिना कुछ फिर से टाइप किए कभी भी बदलें।</li><li><strong>एक्सेंट रंग चुनें</strong> जो नौकरी या आपकी शैली के अनुकूल हो। रंग आपके नाम, खंड शीर्षकों और विभाजकों के लिए उपयोग होता है।</li><li><strong>अपनी व्यक्तिगत जानकारी भरें</strong> — नाम, नौकरी का शीर्षक, ईमेल, फ़ोन, स्थान और LinkedIn या वेबसाइट लिंक। ईमेल पेशेवर रखें और फ़ोन नंबर वह रखें जिसका आप वास्तव में उत्तर देते हैं।</li><li><strong>दो या तीन वाक्यों का पेशेवर सारांश लिखें</strong>: आपके अनुभव के वर्ष, आपकी सबसे मज़बूत कुशलताएँ, और आप किस तरह की भूमिका चाहते हैं। यह पहली चीज़ है जो भर्तीकर्ता पढ़ता है, इसलिए इसे विशिष्ट बनाएँ।</li><li><strong>अपना कार्य अनुभव जोड़ें</strong> — प्रति नौकरी एक ब्लॉक, नवीनतम पहले। प्रति पंक्ति एक उपलब्धि रखें, और प्रत्येक पंक्ति मज़बूत क्रिया से शुरू करें और जहाँ हो सके संख्या के साथ: "बिक्री 20% बढ़ाई" — "बिक्री के लिए ज़िम्मेदार" से बेहतर है।</li><li><strong>अपनी शिक्षा जोड़ें</strong> — डिग्री, स्कूल और वर्ष। प्रमाणपत्र और भाषाएँ अपने खंडों में जोड़ें।</li><li><strong>दाईं ओर लाइव पूर्वावलोकन देखें</strong> जो टाइप करते ही अपडेट होता है। जब सही लगे, <strong>प्रिंट करें / PDF के रूप में सहेजें</strong> दबाएँ और प्रिंट डायलॉग में "Save as PDF" चुनें। PDF वास्तविक, चयन योग्य टेक्स्ट रखता है।</li><li><strong>नमूना डेटा आज़माएँ</strong> ताकि तैयार CV एक साथ देख सकें, फिर उसे अपने विवरण से बदलें। आपका काम इस ब्राउज़र में स्वतः सहेजा जाता है, इसलिए आप वापस आकर संपादन जारी रख सकते हैं।</li></ol></div>
+<div class="faq"><h2>अक्सर पूछे जाने वाले प्रश्न</h2><details><summary>क्या यह CV मेकर वाकई मुफ़्त है?</summary><p>हाँ। बनाना, पूर्वावलोकन, प्रिंट और डाउनलोड सभी मुफ़्त हैं, बिना साइन-अप, बिना वॉटरमार्क और आप कितने भी CV बनाएँ, कोई सीमा नहीं।</p></details><details><summary>मैं अपना CV PDF के रूप में कैसे सहेजूँ?</summary><p>"प्रिंट करें / PDF के रूप में सहेजें" दबाएँ। खुलने वाले प्रिंट डायलॉग में, गंतव्य के रूप में "Save as PDF" चुनें (Chrome और Edge में) या "Microsoft Print to PDF" (Windows में), फिर सहेजें। PDF वास्तविक टेक्स्ट रखता है, इसलिए यह चयन योग्य और खोज योग्य है — छवि नहीं।</p></details><details><summary>मुझे कौन सा टेम्पलेट चुनना चाहिए?</summary><p>आधुनिक अधिकांश निजी क्षेत्र की नौकरियों के लिए उपयुक्त है: यह साफ़, स्कैन करने योग्य है और स्क्रीन व कागज़ पर काम करता है। क्लासिक सरकारी, शैक्षणिक और वित्त भूमिकाओं के लिए उपयुक्त है, जहाँ पारंपरिक रूप अपेक्षित है। न्यूनतम रचनात्मक और डिज़ाइन भूमिकाओं के लिए उपयुक्त है, जहाँ शांत लेआउट सामग्री को बोलने देता है। तीनों में वही जानकारी होती है, इसलिए आप सेकंडों में बदलकर तुलना कर सकते हैं।</p></details><details><summary>क्या मेरा CV ATS सिस्टम के साथ काम करेगा?</summary><p>ये टेम्पलेट वास्तविक शीर्षकों और सादे टेक्स्ट के साथ सरल एकल-स्तंभ लेआउट का उपयोग करते हैं, जिसे आवेदक ट्रैकिंग सिस्टम अच्छी तरह पढ़ते हैं। CV के भीतर तालिकाओं, टेक्स्ट बॉक्स और ग्राफ़िक्स से बचें, खंड शीर्षक मानक रखें (कार्य अनुभव, शिक्षा, कुशलताएँ), और प्रिंट डायलॉग से PDF के रूप में सहेजें ताकि टेक्स्ट चयन योग्य रहे।</p></details><details><summary>मेरा CV कितना लंबा होना चाहिए?</summary><p>अधिकांश नौकरियों के लिए एक पृष्ठ, अनुभवी उम्मीदवारों के लिए अधिकतम दो। भर्तीकर्ता पहली स्कैन पर सेकंड बिताते हैं, इसलिए बेरहमी से काटें: सबसे मज़बूत उपलब्धियाँ रखें, पुरानी या अप्रासंगिक नौकरियाँ हटाएँ, और सारांश को बोलने दें। यदि आपका पूर्वावलोकन तीन पृष्ठों तक चलता है, तो पहले बुलेट पॉइंट छोटे करें।</p></details><details><summary>पेशेवर सारांश में क्या लिखूँ?</summary><p>दो या तीन वाक्य: आपके पास कितने वर्ष का अनुभव है, किस क्षेत्र में, आपकी एक या दो सबसे मज़बूत कुशलताएँ, और आप किस तरह की भूमिका चाहते हैं। "मेहनती टीम खिलाड़ी" जैसे खाली वाक्यांशों से बचें — बताएँ कि आपने वास्तव में क्या किया, जैसे "12 महीनों में ग्राहक के Instagram खाते को 2,000 से 15,000 फ़ॉलोअर तक बढ़ाया"।</p></details><details><summary>अच्छे उपलब्धि बुलेट कैसे लिखूँ?</summary><p>प्रत्येक पंक्ति मज़बूत क्रिया से शुरू करें (बढ़ाई, बनाई, नेतृत्व किया, घटाई, लॉन्च किया, प्रशिक्षित किया), बताएँ कि आपने क्या किया, और जहाँ हो सके संख्या जोड़ें: कितना, कितने, कितनी तेज़ी से। "5 नए टीम सदस्यों को प्रशिक्षित किया" — "प्रशिक्षण के लिए ज़िम्मेदार" से मज़बूत है। प्रति पंक्ति एक उपलब्धि CV को स्कैन करना आसान बनाती है।</p></details><details><summary>क्या मुझे अपने CV में फ़ोटो जोड़नी चाहिए?</summary><p>यह देश और नौकरी पर निर्भर करता है। पाकिस्तान और खाड़ी के अधिकांश हिस्सों में, पेशेवर फ़ोटो आम है और कई भूमिकाओं के लिए अपेक्षित है। अमेरिका, ब्रिटेन और यूरोपीय संघ के लिए, फ़ोटो आमतौर पर छोड़ दी जाती हैं। यह मेकर CV को फ़ोटो-मुक्त रखता है, जो ऑनलाइन आवेदनों और ATS सिस्टम के लिए सुरक्षित विकल्प है।</p></details><details><summary>क्या मेरी व्यक्तिगत जानकारी निजी है?</summary><p>हाँ। आपका CV केवल आपके अपने ब्राउज़र में बनाया और सहेजा जाता है (localStorage)। आप जो टाइप करते हैं वह किसी सर्वर पर अपलोड नहीं होता, और कोई खाता नहीं है जो इसे लीक कर सके। उसी कंप्यूटर और ब्राउज़र का उपयोग करने वाला कोई भी सहेजा गया मसौदा देख सकता है, इसलिए साझा कंप्यूटर पर इसे साफ़ करें।</p></details><details><summary>क्या मैं अलग-अलग नौकरियों के लिए एक से अधिक CV बना सकता हूँ?</summary><p>हाँ — लेकिन यह पृष्ठ एक बार में एक मसौदा रखता है। व्यावहारिक तरीका है एक CV पूरा करें, उसे PDF के रूप में डाउनलोड करें, फिर सब साफ़ करें दबाएँ और अगली नौकरी के लिए अगला संस्करण बनाएँ। अनुकूलन मायने रखता है: एक CV जो नौकरी के विज्ञापन में दी गई सटीक कुशलताओं का नाम लेता है, सामान्य CV की तुलना में कहीं ज़्यादा पढ़ा जाता है।</p></details><details><summary>यदि मेरे पास अभी तक कोई कार्य अनुभव नहीं है तो क्या करूँ?</summary><p>अपने मन में शिक्षा को पहले रखें, भले ही टेम्पलेट क्रम वही रहे: सारांश का उपयोग यह बताने के लिए करें कि आपने क्या पढ़ा और क्या सीखना चाहते हैं, अनुभव के अंतर्गत परियोजनाएँ, इंटर्नशिप, स्वयंसेवी कार्य और पाठ्यक्रम सूचीबद्ध करें, और कुशलताएँ व प्रमाणपत्र जोड़ें। एक छोटा, ईमानदार CV हर बार भरे हुए CV से बेहतर होता है।</p></details><details><summary>क्या मैं PDF डाउनलोड करने के बाद CV संपादित कर सकता हूँ?</summary><p>PDF एक तैयार दस्तावेज़ है, इसलिए इसके बजाय यहाँ फ़ॉर्म संपादित करें और फिर से प्रिंट करें। .txt डाउनलोड सादा टेक्स्ट है जिसे आप कहीं भी संपादित कर सकते हैं। आपका मसौदा इस ब्राउज़र में सहेजा रहता है, इसलिए आप वापस आकर एक पंक्ति बदलकर सेकंडों में नया PDF प्रिंट कर सकते हैं।</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>CV और रिज़्यूमे मेकर — संपूर्ण मार्गदर्शिका</h2>
+<h3>CV क्या है, और यह टूल किस लिए है?</h3>
+<p>CV — curriculum vitae, या रिज़्यूमे — एक छोटा दस्तावेज़ है जो नियोक्ता को बताता है कि आप कौन हैं, आप क्या कर सकते हैं, और उन्हें आपका इंटरव्यू क्यों करना चाहिए। यह आमतौर पर पहली चीज़ है जो भर्तीकर्ता देखता है, और अक्सर निर्णय लेने से पहले देखी जाने वाली एकमात्र चीज़। यह टूल वह दस्तावेज़ आपके लिए बनाता है: फ़ॉर्म भरें, टेम्पलेट चुनें, लाइव पूर्वावलोकन देखें, और साफ़ PDF प्रिंट करें। कोई डिज़ाइन कौशल नहीं, कोई Word से जद्दोजहद नहीं, कोई भुगतान नहीं, और कोई खाता नहीं।</p>
+<p>एक अच्छा CV जीवन कहानी नहीं है। यह एक या दो पृष्ठों का बिक्री दस्तावेज़ है जो तीन सवालों का तेज़ी से उत्तर देता है: क्या यह व्यक्ति नौकरी कर सकता है, क्या उसने पहले की है, और क्या उससे संपर्क करना आसान है? पृष्ठ पर सब कुछ उन तीन सवालों में से एक की सेवा करनी चाहिए। जो कुछ नहीं करता — लंबे अनुच्छेद, दस साल पहले की अप्रासंगिक नौकरियाँ, शौक जिनके बारे में किसी ने नहीं पूछा — CV को मज़बूत नहीं, कमज़ोर बनाता है।</p>
+<h3>तीन टेम्पलेट, और प्रत्येक का उपयोग कब करें</h3>
+<p><strong>आधुनिक</strong> डिफ़ॉल्ट है और अधिकांश निजी क्षेत्र की नौकरियों के लिए उपयुक्त है। यह रंगीन नाम और खंड शीर्षक, उदार रिक्ति और एकल साफ़ स्तंभ का उपयोग करता है, ताकि भर्तीकर्ता इसे स्क्रीन या कागज़ पर सेकंडों में स्कैन कर सके। यह मार्केटिंग, बिक्री, IT, ग्राहक सेवा, शिक्षण और अधिकांश कार्यालय भूमिकाओं के लिए काम करता है।</p>
+<p><strong>क्लासिक</strong> सेरिफ़ टाइपफ़ेस और पारंपरिक लेआउट का उपयोग करता है। यह सरकारी नौकरियों, शैक्षणिक पदों, बैंकिंग और वित्त के लिए उपयुक्त है, और किसी भी भूमिका के लिए जहाँ पाठक औपचारिक दस्तावेज़ की अपेक्षा करता है। यदि नौकरी का विज्ञापन औपचारिक लगता है, तो क्लासिक सुरक्षित विकल्प है।</p>
+<p><strong>न्यूनतम</strong> डिज़ाइन को लगभग कुछ भी नहीं तक कम कर देता है: एक सादा नाम, पतली रेखाएँ और प्रत्येक शीर्षक पर एक्सेंट बार। यह रचनात्मक, डिज़ाइन और लेखन भूमिकाओं के लिए उपयुक्त है, जहाँ लेआउट को रास्ते से हट जाना चाहिए और सामग्री को बोलने देना चाहिए। तीनों टेम्पलेट में बिल्कुल वही जानकारी होती है, इसलिए बदलने में कुछ नहीं लगता — तीनों आज़माएँ और वह रखें जो आप जिस नौकरी को चाहते हैं उसके लिए सबसे अच्छा पढ़ता है।</p>
+<h3>पेशेवर सारांश कैसे लिखें जो पढ़ा जाए</h3>
+<p>सारांश सबसे ऊपर बैठता है और पहली चीज़ है जो भर्तीकर्ता पढ़ता है, इसलिए यह किसी भी अन्य खंड से अधिक भार वहन करता है। दो या तीन वाक्य पर्याप्त हैं। बताएँ कि आपके पास कितने वर्ष का अनुभव है और किस क्षेत्र में, अपनी एक या दो सबसे मज़बूत कुशलताओं का नाम लें, और बताएँ कि आप किस तरह की भूमिका चाहते हैं। विशिष्ट रहें: "सोशल मीडिया पर छोटे व्यवसाय ब्रांड बढ़ाने में 4 वर्ष के अनुभव वाली डिजिटल मार्केटर, Meta विज्ञापन और विश्लेषण में कुशल" पाठक को कुछ बताता है। "चुनौतीपूर्ण पद की तलाश में मेहनती और प्रेरित टीम खिलाड़ी" उन्हें कुछ नहीं बताता, क्योंकि हर आवेदक यही लिखता है।</p>
+<p>यदि आप नए स्नातक हैं, तो सारांश वह जगह है जहाँ आप बताते हैं कि आपने क्या पढ़ा, आप पहले से क्या कर सकते हैं, और क्या सीखना चाहते हैं। "मज़बूत Excel और Canva कुशलताओं वाली हालिया BBA स्नातक, जूनियर मार्केटिंग भूमिका की तलाश में" ईमानदार और उपयोगी है। नए होने के लिए कभी माफ़ी न माँगें — बताएँ कि आप क्या लाते हैं।</p>
+<h3>कार्य अनुभव: उपलब्धियाँ, कर्तव्य नहीं</h3>
+<p>सबसे आम CV गलती कर्तव्यों को उपलब्धियों के बजाय सूचीबद्ध करना है। "सोशल मीडिया के लिए ज़िम्मेदार" एक नौकरी का वर्णन करता है; "12 महीनों में ग्राहक के Instagram खाते को 2,000 से 15,000 फ़ॉलोअर तक बढ़ाया" एक परिणाम का वर्णन करता है। भर्तीकर्ता परिणाम नियुक्त करते हैं। प्रत्येक नौकरी के लिए, तीन से पाँच बुलेट लिखें, नवीनतम नौकरी पहले, प्रत्येक मज़बूत क्रिया से शुरू करें — बढ़ाई, बनाई, नेतृत्व किया, घटाई, लॉन्च किया, प्रशिक्षित किया — और जहाँ हो सके संख्या जोड़ें: कितना, कितने, कितनी तेज़ी से, कितनी बार।</p>
+<p>प्रति पंक्ति एक उपलब्धि CV को स्कैन करने योग्य रखती है। यदि कोई बुलेट तीन पंक्तियों तक चलता है, तो उसे आधा काटें। यदि आपको संख्या नहीं मिलती, तो इसके बजाय ठोस विवरण उपयोग करें: किसी टूल का नाम, टीम का आकार, ग्राहक का नाम। और क्रम ईमानदार रखें: सबसे हालिया नौकरी पहले, क्योंकि वह अनुभव है जो अगले नियोक्ता के लिए सबसे ज़्यादा मायने रखता है।</p>
+<h3>शिक्षा, कुशलताएँ, भाषाएँ और प्रमाणपत्र</h3>
+<p>शिक्षा नवीनतम पहले सूचीबद्ध करें: डिग्री, स्कूल और वर्ष। हालिया स्नातकों को अपने मन में शिक्षा को शीर्ष के पास रखना चाहिए, भले ही यह टेम्पलेट निश्चित क्रम रखता हो — सारांश पाठक को उस ओर इशारा कर सकता है। नौकरी से संबंधित प्रमाणपत्र वर्ष सहित जोड़ें, और छोटी पाठ्यक्रम छोड़ दें जो कुछ नहीं जोड़ते। कुशलताएँ विशिष्ट टूल और क्षमताएँ होनी चाहिए, अस्पष्ट गुण नहीं: "Google Ads, Meta Ads, Canva, SEO मूल बातें" उपयोगी है; "संचार, टीमवर्क, नेतृत्व" नहीं है, क्योंकि हर कोई उनका दावा करता है और कोई भी उन्हें CV से सत्यापित नहीं कर सकता।</p>
+<p>भाषाएँ ज़्यादातर लोगों की सोच से ज़्यादा मायने रखती हैं। पाकिस्तान में, उर्दू और अंग्रेज़ी अपेक्षित हैं; पंजाबी, पश्तो, सिंधी या कोई अन्य भाषा जोड़ना ग्राहक-सामना वाली भूमिकाओं के लिए वास्तव में मदद कर सकता है। अपना स्तर ईमानदारी से बताएँ — मातृभाषा, धाराप्रवाह, बातचीत — क्योंकि साक्षात्कारकर्ता इसका परीक्षण कर सकता है।</p>
+<h3>एक पृष्ठ या दो? CV कितना लंबा होना चाहिए?</h3>
+<p>अधिकांश नौकरियों के लिए एक पृष्ठ, अनुभवी उम्मीदवारों के लिए अधिकतम दो। भर्तीकर्ता पहली स्कैन पर सेकंड बिताते हैं, और जूनियर आवेदक का तीन पृष्ठों का CV संकेत देता है कि कुछ भी काटा नहीं गया। परीक्षण सरल है: यदि कोई पंक्ति आपको यह विशिष्ट नौकरी पाने में मदद नहीं करती, तो उसे हटा दें। दस साल पहले की पुरानी नौकरियाँ, विश्वविद्यालय से पहले के स्कूल परिणाम, और छोटी पाठ्यक्रमों की लंबी सूचियाँ सबसे पहले जाती हैं। यदि पूर्वावलोकन लंबा चलता है, तो फ़ॉन्ट छोटा करने से पहले बुलेट पॉइंट छोटे करें — छोटा टेक्स्ट जिसे कोई नहीं पढ़ता, छोटे CV से बदतर है।</p>
+<h3>अपने CV को प्रत्येक नौकरी के अनुरूप बनाना</h3>
+<p>एक सामान्य CV सामान्य परिणाम देता है। आवेदन करने से पहले, नौकरी का विज्ञापन एक बार पढ़ें और उन कुशलताओं को रेखांकित करें जिनका वह नाम लेता है। फिर अपने सारांश और शीर्ष बुलेट को उन सटीक शब्दों का उपयोग करने के लिए बदलें, और मेल खाने वाले अनुभव को प्रत्येक खंड के शीर्ष पर ले जाएँ। यह बेईमानी नहीं है — यह अनुवाद है: आप नियोक्ता को अपने वास्तविक अनुभव के वे हिस्से दिखा रहे हैं जो उन्होंने माँगा था उससे मेल खाते हैं। दस मिनट में अनुकूलित CV पचास नौकरियों को भेजे गए सामान्य CV की तुलना में कहीं ज़्यादा पढ़ा जाता है।</p>
+<p>यह पृष्ठ एक बार में एक मसौदा रखता है, इसलिए व्यावहारिक कार्यप्रवाह है: एक CV पूरा करें, उसे PDF के रूप में प्रिंट करें, फिर सब साफ़ करें दबाएँ और अगली नौकरी के लिए अगला संस्करण बनाएँ। PDF को नौकरी के नाम वाले फ़ोल्डर में रखें, ताकि आप हमेशा जान सकें कि आपने कौन सा संस्करण कहाँ भेजा।</p>
+<h3>ATS: पहले सॉफ़्टवेयर से गुज़रना</h3>
+<p>कई कंपनियाँ CV को सॉफ़्टवेयर से फ़िल्टर करती हैं जिसे आवेदक ट्रैकिंग सिस्टम (ATS) कहा जाता है, इससे पहले कि कोई इंसान उन्हें देखे। ये टेम्पलेट इसके लिए बने हैं: सरल एकल-स्तंभ लेआउट, मानक खंड शीर्षक (कार्य अनुभव, शिक्षा, कुशलताएँ), छवियों के बजाय वास्तविक टेक्स्ट, और कोई तालिका या टेक्स्ट बॉक्स नहीं। प्रिंट डायलॉग से PDF के रूप में सहेजें ताकि टेक्स्ट चयन योग्य और खोज योग्य रहे। फैंसी तरकीबों से बचें — स्तंभ, ग्राफ़िक्स, असामान्य फ़ॉन्ट और आपके संपर्क विवरण वाले शीर्षलेख सभी सॉफ़्टवेयर को भ्रमित करते हैं और किसी व्यक्ति के पढ़ने से पहले अच्छे CV को अस्वीकार करवा सकते हैं।</p>
+<h3>बचने योग्य सामान्य CV गलतियाँ</h3>
+<p><strong>वर्तनी और व्याकरण त्रुटियाँ।</strong> एक टाइपो आवेदन समाप्त कर सकता है, क्योंकि यह लापरवाही का सुझाव देता है। प्रिंट करने से पहले पूर्वावलोकन को एक बार ज़ोर से पढ़ें — आपका कान वह पकड़ता है जो आपकी आँख छोड़ देती है।</p>
+<p><strong>गैर-पेशेवर ईमेल।</strong> अपने नाम वाला पता उपयोग करें। स्कूल का मज़ेदार उपनाम नौकरी के आवेदन पर नहीं है।</p>
+<p><strong>झूठ बोलना या बढ़ा-चढ़ाकर कहना।</strong> नियोक्ता जाँचते हैं। एक दावा की गई कुशलता जिसे आप साक्षात्कार में प्रदर्शित नहीं कर सकते, गायब कुशलता से बदतर है।</p>
+<p><strong>बहुत अधिक व्यक्तिगत विवरण।</strong> जन्म तिथि, CNIC नंबर, वैवाहिक स्थिति और धर्म आधुनिक CV पर आवश्यक नहीं हैं और पूर्वाग्रह को आमंत्रित कर सकते हैं। CV को नौकरी की ज़रूरत तक रखें: नाम, संपर्क, अनुभव, शिक्षा, कुशलताएँ।</p>
+<p><strong>हर नौकरी के लिए एक CV।</strong> इसे अनुकूलित करें। दस मिनट का अनुकूलन पचास सामान्य आवेदनों से बेहतर है।</p>
+<p><strong>कमज़ोर क्रियाएँ और खाली वाक्यांश।</strong> "के लिए ज़िम्मेदार" को उससे बदलें जो आपने वास्तव में किया, और "मेहनती टीम खिलाड़ी" जैसे वाक्यांश हटा दें जब तक कि आप उन्हें परिणाम से सिद्ध न कर सकें।</p>
+<h3>CV पर फ़ोटो: हाँ या नहीं?</h3>
+<p>यह देश और नौकरी पर निर्भर करता है। पाकिस्तान और खाड़ी के अधिकांश हिस्सों में, पेशेवर फ़ोटो आम है और अक्सर अपेक्षित है, खासकर ग्राहक-सामना और शिक्षण भूमिकाओं के लिए। अमेरिका, ब्रिटेन और यूरोपीय संघ के लिए, फ़ोटो आमतौर पर छोड़ दी जाती हैं, और कुछ नियोक्ता पूर्वाग्रह से बचने के लिए उन्हें हटा देते हैं। यह मेकर CV को फ़ोटो-मुक्त रखता है, जो ऑनलाइन आवेदनों और ATS सिस्टम के लिए सुरक्षित विकल्प है। यदि नौकरी का विज्ञापन विशेष रूप से फ़ोटो माँगता है, तो इसे CV में एम्बेड करने के बजाय अलग से संलग्न करें।</p>
+<h3>CV के बाद: साक्षात्कार और फ़ॉलो-अप</h3>
+<p>CV आपको साक्षात्कार दिलाता है; यह आपको नौकरी नहीं दिलाता। CV पर प्रत्येक उपलब्धि के लिए एक छोटी कहानी तैयार करें — समस्या क्या थी, आपने क्या किया, और क्या हुआ — क्योंकि साक्षात्कारकर्ता ठीक यही पूछते हैं। उसी CV की मुद्रित प्रति लाएँ जो आपने भेजा था, ताकि आपके उत्तर उनके सामने कागज़ से मेल खाएँ। और साक्षात्कार के बाद, उसी दिन एक छोटा धन्यवाद ईमेल भेजें: यह दुर्लभ है, यह याद रखा जाता है, और इसकी कोई लागत नहीं है।</p>
+<h3>गोपनीयता: आपका CV आपके डिवाइस पर रहता है</h3>
+<p>इस पृष्ठ पर सब कुछ आपके ब्राउज़र में चलता है। आपके विवरण केवल इसी ब्राउज़र के स्थानीय भंडारण में सहेजे जाते हैं ताकि आप वापस आकर संपादन जारी रख सकें, और कुछ भी किसी सर्वर पर अपलोड नहीं होता। यह मायने रखता है, क्योंकि CV में आपका फ़ोन नंबर, ईमेल और कार्य इतिहास होता है। पृष्ठ से बाहर जाने वाली एकमात्र प्रतियाँ वह PDF हैं जिसे आप प्रिंट करते हैं और वह .txt फ़ाइल जिसे आप डाउनलोड करते हैं। साझा कंप्यूटर पर, जब आप कर लें तो सब साफ़ करें दबाएँ।</p>
+<h3>प्रिंट करना और PDF के रूप में सहेजना, चरण-दर-चरण</h3>
+<p>"प्रिंट करें / PDF के रूप में सहेजें" दबाएँ। प्रिंट डायलॉग में, गंतव्य के रूप में "Save as PDF" चुनें (Chrome और Edge) या "Microsoft Print to PDF" (Windows)। पूर्वावलोकन जाँचें: एक पृष्ठ आदर्श है, दो ठीक हैं, और मार्जिन को पूरा CV दिखाना चाहिए जिसमें कुछ भी कटा न हो। फ़ाइल को स्पष्ट नाम से सहेजें, जैसे "Ayesha-Khan-CV-Marketing.pdf", ताकि भर्तीकर्ता इसे बाद में पा सके। PDF वास्तविक, चयन योग्य टेक्स्ट रखता है — छवि नहीं — इसलिए यह ATS सिस्टम के साथ काम करता है और भर्तीकर्ता आपका ईमेल पता सीधे उससे कॉपी कर सकता है।</p>
+</div>
+<div class="related"><h2>संबंधित टूल्स</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>शब्द काउंटर</h3><p>किसी भी पाठ में शब्द, अक्षर, वाक्य और पढ़ने का समय गिनें।</p></a><a class="tool-card" href="./bio-generator.html"><h3>बायो जनरेटर</h3><p>प्रोफ़ाइल और पृष्ठों के लिए छोटे पेशेवर बायो लिखें।</p></a><a class="tool-card" href="./text-to-speech.html"><h3>टेक्स्ट टू स्पीच</h3><p>किसी भी पाठ को अपने ब्राउज़र में ज़ोर से पढ़ा हुआ सुनें।</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">अंतिम अपडेट: 11 दिसंबर 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> मुफ़्त प्राइवेसी टूल्स</h4><p>90 मुफ़्त ऑनलाइन टूल्स। बिना साइनअप — सब कुछ आपके ब्राउज़र में चलता है।</p></div>
+<div><h4>लोकप्रिय</h4><a href="./image-compressor.html">इमेज कंप्रेसर</a><a href="./word-counter.html">शब्द काउंटर</a><a href="./password-generator.html">पासवर्ड जनरेटर</a><a href="./pdf-merger.html">PDF मर्जर</a><a href="./age-calculator.html">आयु कैलकुलेटर</a></div>
+<div><h4>साइट</h4><a href="../index.html">होम</a><a href="../index.html#tools">सभी टूल्स</a><a href="../about.html">हमारे बारे में</a><a href="../faq.html">अक्सर पूछे जाने वाले प्रश्न</a><a href="../blog.html">ब्लॉग</a><a href="../contact.html">संपर्क करें</a><a href="../request.html">टूल का अनुरोध करें</a><a href="../privacy.html">प्राइवेसी</a><a href="../terms.html">उपयोग की शर्तें</a><a href="../disclaimer.html">अस्वीकरण</a></div>
+</div>
+<div class="foot-note">© 2026 मुफ़्त प्राइवेसी टूल्स — सभी टूल्स आपके ब्राउज़र में 100% चलते हैं।<br>द्वारा विकसित <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"yourName": "आपका नाम", "yourTitle": "आपकी नौकरी का शीर्षक", "secSummary": "पेशेवर सारांश", "secExp": "कार्य अनुभव", "secEdu": "शिक्षा", "secSkills": "कुशलताएँ", "secLang": "भाषाएँ", "secCerts": "प्रमाणपत्र", "emptyPreview": "बाईं ओर फ़ॉर्म भरें और आपका CV यहाँ दिखाई देगा।", "jobTitle": "नौकरी का शीर्षक", "company": "कंपनी", "dates": "तारीखें", "achievements": "उपलब्धियाँ — प्रति पंक्ति एक", "achPlaceholder": "एक वर्ष में बिक्री 20% बढ़ाई\n5 नए टीम सदस्यों को प्रशिक्षित किया", "remove": "हटाएँ", "degree": "डिग्री / योग्यता", "school": "स्कूल / विश्वविद्यालय", "year": "वर्ष", "downloaded": "CV cv.txt के रूप में डाउनलोड हो गया। स्वरूपित PDF के लिए प्रिंट करें / PDF के रूप में सहेजें का उपयोग करें।", "sample": {"name": "आयशा खान", "title": "डिजिटल मार्केटिंग विशेषज्ञ", "email": "ayesha.khan@example.com", "phone": "+92 300 1234567", "location": "लाहौर, पाकिस्तान", "link": "linkedin.com/in/ayeshakhan", "summary": "सोशल मीडिया पर छोटे व्यवसाय ब्रांड बढ़ाने में 4 वर्ष के अनुभव वाली परिणाम-उन्मुख डिजिटल मार्केटर। सामग्री योजना, पेड विज्ञापन और विश्लेषण में कुशल, तीन स्थानीय ग्राहकों के लिए जुड़ाव दोगुना करने का रिकॉर्ड।", "skills": "सोशल मीडिया मार्केटिंग, सामग्री लेखन, Google Ads, Meta Ads, SEO मूल बातें, Canva, ईमेल मार्केटिंग", "languages": "उर्दू (मातृभाषा), अंग्रेज़ी (धाराप्रवाह), पंजाबी (बातचीत)", "certs": "Google डिजिटल मार्केटिंग प्रमाणपत्र (2023)\nMeta प्रमाणित डिजिटल मार्केटिंग एसोसिएट (2024)", "exp": [{"job": "डिजिटल मार्केटिंग विशेषज्ञ", "company": "Bright Media, लाहौर", "dates": "2022 - वर्तमान", "desc": "8 ग्राहकों के सोशल मीडिया खाते प्रबंधित करें\n12 महीनों में एक ग्राहक के Instagram फ़ॉलोअर 2,000 से 15,000 तक बढ़ाए\nविज्ञापन खर्च का औसत 4 गुना रिटर्न देने वाले Meta विज्ञापन अभियान चलाएँ"}, {"job": "सोशल मीडिया कार्यकारी", "company": "TechHub, लाहौर", "dates": "2020 - 2022", "desc": "5 ब्रांडों के लिए साप्ताहिक सामग्री कैलेंडर बनाए\nऔसत पोस्ट जुड़ाव 60% बढ़ाया\nकंपनी वेबसाइट के लिए उत्पाद विवरण लिखे"}], "edu": [{"degree": "BBA (मार्केटिंग)", "school": "पंजाब विश्वविद्यालय, लाहौर", "year": "2020"}, {"degree": "इंटरमीडिएट (वाणिज्य)", "school": "सरकारी कॉलेज, लाहौर", "year": "2016"}]}};
+var KEY='cv_maker_data_v1';
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function lines(t){return String(t||'').split(/\n/).map(function(x){return x.trim();}).filter(Boolean);}
+function collect(){
+  var d={name:$('cv-name').value,email:$('cv-email').value,phone:$('cv-phone').value,
+    location:$('cv-location').value,link:$('cv-link').value,title:$('cv-title').value,
+    summary:$('cv-summary').value,skills:$('cv-skills').value,languages:$('cv-languages').value,
+    certs:$('cv-certs').value,
+    template:document.querySelector('input[name="cv-tpl"]:checked').value,
+    accent:document.querySelector('.cv-sw.sel')?document.querySelector('.cv-sw.sel').dataset.color:'#2563eb',
+    exp:[],edu:[]};
+  document.querySelectorAll('.cv-exp').forEach(function(b){
+    d.exp.push({job:b.querySelector('.e-job').value,company:b.querySelector('.e-company').value,
+      dates:b.querySelector('.e-dates').value,desc:b.querySelector('.e-desc').value});
+  });
+  document.querySelectorAll('.cv-edu').forEach(function(b){
+    d.edu.push({degree:b.querySelector('.d-degree').value,school:b.querySelector('.d-school').value,
+      year:b.querySelector('.d-year').value});
+  });
+  return d;
+}
+function render(){
+  var d=collect();
+  var h='';
+  h+='<h1>'+esc(d.name||S.yourName)+'</h1>';
+  h+='<p class="cv-role">'+esc(d.title||S.yourTitle)+'</p>';
+  var contact=[d.email,d.phone,d.location,d.link].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ');
+  h+='<p class="cv-contact">'+contact+'</p>';
+  if(d.summary.trim()){h+='<h2>'+S.secSummary+'</h2><p>'+esc(d.summary)+'</p>';}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){
+    h+='<h2>'+S.secExp+'</h2>';
+    exps.forEach(function(e){
+      h+='<h3>'+esc(e.job)+(e.company?' — '+esc(e.company):'')+'</h3>';
+      if(e.dates)h+='<p class="cv-meta">'+esc(e.dates)+'</p>';
+      var bl=lines(e.desc);
+      if(bl.length){h+='<ul>'+bl.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+    });
+  }
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){
+    h+='<h2>'+S.secEdu+'</h2>';
+    edus.forEach(function(e){
+      h+='<h3>'+esc(e.degree)+'</h3>';
+      h+='<p class="cv-meta">'+esc(e.school)+(e.year?' — '+esc(e.year):'')+'</p>';
+    });
+  }
+  var sk=lines(d.skills.replace(/,/g,'\n'));
+  if(sk.length){h+='<h2>'+S.secSkills+'</h2><div class="cv-skills">'+sk.map(function(x){return '<span class="cv-skill">'+esc(x)+'</span>';}).join('')+'</div>';}
+  var lg=lines(d.languages.replace(/,/g,'\n'));
+  if(lg.length){h+='<h2>'+S.secLang+'</h2><p>'+lg.map(esc).join(', ')+'</p>';}
+  var ct=lines(d.certs);
+  if(ct.length){h+='<h2>'+S.secCerts+'</h2><ul>'+ct.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+  var pv=$('cv-preview');
+  pv.innerHTML=h||'<p>'+S.emptyPreview+'</p>';
+  pv.className='cv-page tpl-'+d.template;
+  pv.style.setProperty('--cv-accent',d.accent);
+  try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}
+}
+function expBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-exp';
+  div.innerHTML='<div class="cv-field"><label>'+S.jobTitle+'</label><input type="text" class="e-job" value="'+esc(v.job||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.company+'</label><input type="text" class="e-company" value="'+esc(v.company||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.dates+'</label><input type="text" class="e-dates" placeholder="2021 - 2024" value="'+esc(v.dates||'')+'"></div></div>'+
+  '<div class="cv-field"><label>'+S.achievements+'</label><textarea class="e-desc" rows="3" placeholder="'+S.achPlaceholder+'">'+esc(v.desc||'')+'</textarea></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+function eduBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-edu';
+  div.innerHTML='<div class="cv-field"><label>'+S.degree+'</label><input type="text" class="d-degree" value="'+esc(v.degree||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.school+'</label><input type="text" class="d-school" value="'+esc(v.school||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.year+'</label><input type="text" class="d-year" placeholder="2020" value="'+esc(v.year||'')+'"></div></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+$('cv-add-exp').addEventListener('click',function(){$('cv-exp-list').appendChild(expBlock());render();});
+$('cv-add-edu').addEventListener('click',function(){$('cv-edu-list').appendChild(eduBlock());render();});
+document.querySelectorAll('.cv-sw').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.remove('sel');});
+    b.classList.add('sel');render();
+  });
+});
+document.getElementById('cv-form').addEventListener('input',render);
+document.querySelectorAll('input[name="cv-tpl"]').forEach(function(r){r.addEventListener('change',render);});
+$('cv-print').addEventListener('click',function(){render();window.print();});
+$('cv-sample').addEventListener('click',function(){
+  var s=S.sample;
+  $('cv-name').value=s.name;$('cv-title').value=s.title;$('cv-email').value=s.email;$('cv-phone').value=s.phone;
+  $('cv-location').value=s.location;$('cv-link').value=s.link;$('cv-summary').value=s.summary;
+  $('cv-skills').value=s.skills;$('cv-languages').value=s.languages;$('cv-certs').value=s.certs;
+  $('cv-exp-list').innerHTML='';s.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});
+  $('cv-edu-list').innerHTML='';s.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});
+  $('cv-status').textContent='';render();
+});
+$('cv-clear').addEventListener('click',function(){
+  document.querySelectorAll('#cv-form input[type="text"],#cv-form input[type="email"],#cv-form input[type="tel"],#cv-form textarea').forEach(function(e){e.value='';});
+  $('cv-exp-list').innerHTML='';$('cv-exp-list').appendChild(expBlock());
+  $('cv-edu-list').innerHTML='';$('cv-edu-list').appendChild(eduBlock());
+  try{localStorage.removeItem(KEY);}catch(e){}
+  $('cv-status').textContent='';render();
+});
+$('cv-download').addEventListener('click',function(){
+  var d=collect();var t=[];
+  t.push(d.name||'');t.push(d.title||'');t.push([d.email,d.phone,d.location,d.link].filter(Boolean).join(' | '));t.push('');
+  if(d.summary.trim()){t.push(S.secSummary);t.push(d.summary);t.push('');}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){t.push(S.secExp);exps.forEach(function(e){t.push(e.job+(e.company?' — '+e.company:''));if(e.dates)t.push(e.dates);lines(e.desc).forEach(function(x){t.push('- '+x);});t.push('');});}
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){t.push(S.secEdu);edus.forEach(function(e){t.push(e.degree+' — '+e.school+(e.year?' ('+e.year+')':''));});t.push('');}
+  if(d.skills.trim()){t.push(S.secSkills);t.push(d.skills);t.push('');}
+  if(d.languages.trim()){t.push(S.secLang);t.push(d.languages);t.push('');}
+  if(d.certs.trim()){t.push(S.secCerts);t.push(d.certs);t.push('');}
+  var blob=new Blob([t.join('\n')],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cv.txt';a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},500);
+  $('cv-status').textContent=S.downloaded;
+});
+(function restore(){
+  var saved=null;
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
+  if(saved){
+    ['name','email','phone','location','link','title','summary','skills','languages','certs'].forEach(function(k){
+      var el=$('cv-'+k); if(el&&saved[k])el.value=saved[k];
+    });
+    if(saved.exp&&saved.exp.length){$('cv-exp-list').innerHTML='';saved.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});}
+    if(saved.edu&&saved.edu.length){$('cv-edu-list').innerHTML='';saved.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});}
+    if(saved.template){var r=document.querySelector('input[name="cv-tpl"][value="'+saved.template+'"]');if(r)r.checked=true;}
+    if(saved.accent){document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.toggle('sel',x.dataset.color===saved.accent);});}
+  }
+  render();
+})();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="ऊपर जाएं" title="ऊपर जाएं"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV ve Özgeçmiş Oluşturucu — Profesyonel CV'yi Ücretsiz Oluşturun | FreeTools</title>
+<meta name="description" content="Dakikalar içinde profesyonel bir CV oluşturun. Bilgilerinizi doldurun, üç şablondan birini ve bir vurgu rengi seçin, canlı önizlemeyi izleyin, sonra yazdırın veya PDF olarak kaydedin. Ücretsiz, kayıtsız, her şey tarayıcınızda çalışır.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CV ve Özgeçmiş Oluşturucu — Profesyonel CV'yi Ücretsiz Oluşturun | FreeTools">
+<meta property="og:description" content="Dakikalar içinde profesyonel bir CV oluşturun. Bilgilerinizi doldurun, üç şablondan birini ve bir vurgu rengi seçin, canlı önizlemeyi izleyin, sonra yazdırın veya PDF olarak kaydedin. Ücretsiz, kayıtsız, her şey tarayıcınızda çalışır.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.cv-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cv-form h3{margin:18px 0 8px;font-size:16px}
+.cv-field{margin-bottom:10px}
+.cv-field label{display:block;font-weight:600;font-size:13px;margin:0 0 4px}
+.cv-field input,.cv-field textarea,.cv-field select{width:100%;padding:9px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:14px;font-family:inherit;background:#fff}
+.cv-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cv-block{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:12px;margin-bottom:10px;background:#f8fafc}
+.cv-block .cv-field{margin-bottom:8px}
+.cv-tpl{display:flex;gap:8px;flex-wrap:wrap}
+.cv-tpl label{border:2px solid var(--border,#cbd5e1);border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px;font-weight:600}
+.cv-tpl input{position:absolute;opacity:0}
+.cv-tpl input:checked+span{font-weight:800}
+.cv-tpl label:has(input:checked){border-color:#2563eb;background:#eff6ff}
+.cv-swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.cv-sw{width:32px;height:32px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.cv-sw.sel{border-color:#0f172a}
+.cv-preview-outer{position:sticky;top:12px}
+.cv-page{background:#fff;border:1px solid #cbd5e1;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.12);padding:34px 38px;min-height:600px;font-size:14px;line-height:1.55;color:#1e293b}
+.cv-page h1{font-size:26px;margin:0 0 2px;color:var(--cv-accent,#2563eb)}
+.cv-page .cv-role{font-size:15px;color:#475569;margin:0 0 10px}
+.cv-page .cv-contact{font-size:12.5px;color:#64748b;border-bottom:2px solid var(--cv-accent,#2563eb);padding-bottom:10px;margin-bottom:14px}
+.cv-page h2{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--cv-accent,#2563eb);border-bottom:1px solid #e2e8f0;padding-bottom:4px;margin:18px 0 8px}
+.cv-page h3{font-size:14px;margin:10px 0 0}
+.cv-page .cv-meta{font-size:12.5px;color:#64748b;margin:0 0 4px}
+.cv-page ul{margin:4px 0 8px;padding-left:20px}
+.cv-page .cv-skills{display:flex;flex-wrap:wrap;gap:6px}
+.cv-page .cv-skill{border:1px solid #cbd5e1;border-radius:20px;padding:2px 10px;font-size:12.5px;background:#f8fafc}
+.cv-page.tpl-classic{font-family:Georgia,'Times New Roman',serif}
+.cv-page.tpl-classic h1{color:#1e293b}
+.cv-page.tpl-classic h2{color:#1e293b}
+.cv-page.tpl-minimal h1{color:#0f172a;font-weight:400;letter-spacing:2px}
+.cv-page.tpl-minimal h2{border:none;color:#0f172a;border-left:4px solid var(--cv-accent,#2563eb);padding-left:8px}
+.cv-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+@media(max-width:900px){.cv-wrap{grid-template-columns:1fr}.cv-preview-outer{position:static}}
+@media print{
+  body *{visibility:hidden !important}
+  #cv-preview,#cv-preview *{visibility:visible !important}
+  #cv-preview{position:absolute;top:0;left:0;right:0;box-shadow:none;border:none;padding:0;margin:0}
+  .cv-page{box-shadow:none;border:none;padding:0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "CV ve Özgeçmiş Oluşturucu",
+      "url": "https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html",
+      "description": "Dakikalar içinde profesyonel bir CV oluşturun. Bilgilerinizi doldurun, üç şablondan birini ve bir vurgu rengi seçin, canlı önizlemeyi izleyin, sonra yazdırın veya PDF olarak kaydedin. Ücretsiz, kayıtsız, her şey tarayıcınızda çalışır.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bu CV oluşturucu gerçekten ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Oluşturma, önizleme, yazdırma ve indirme tamamen ücretsizdir; kayıt yok, filigran yok ve oluşturduğunuz CV sayısında sınır yok."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CV'mi PDF olarak nasıl kaydederim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\"Yazdır / PDF olarak kaydet\" düğmesine basın. Açılan yazdırma iletişim kutusunda hedef olarak \"PDF olarak kaydet\" seçeneğini seçin (Chrome ve Edge'de) veya \"Microsoft Print to PDF\" (Windows'ta), sonra kaydedin. PDF gerçek metin tutar; bu yüzden seçilebilir ve aranabilir — görüntü değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi şablonu seçmeliyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modern, çoğu özel sektör işine uygundur: temizdir, taranabilir ve ekranda ve kâğıtta çalışır. Klasik, geleneksel görünümün beklendiği devlet, akademik ve finans rollerine uygundur. Minimal, sessiz düzenin içeriğin konuşmasına izin verdiği yaratıcı ve tasarım rollerine uygundur. Üçü de aynı bilgiyi tutar; bu yüzden saniyeler içinde değiştirip karşılaştırabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CV'm ATS sistemleriyle çalışacak mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu şablonlar gerçek başlıklar ve düz metin içeren basit tek sütunlu bir düzen kullanır; başvuru takip sistemleri bunu iyi okur. CV içinde tablolardan, metin kutularından ve grafiklerden kaçının, bölüm başlıklarını standart tutun (İş Deneyimi, Eğitim, Beceriler) ve metnin seçilebilir kalması için yazdırma iletişim kutusundan PDF olarak kaydedin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CV'm ne kadar uzun olmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çoğu iş için bir sayfa, deneyimli adaylar için en fazla iki. İşe alım görevlileri ilk taramada saniyeler harcar; bu yüzden acımasızca kısaltın: en güçlü başarıları koruyun, eski veya alakasız işleri atın ve özetin konuşmasına izin verin. Önizlemeniz üç sayfaya uzanırsa önce madde noktalarını kısaltın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Profesyonel özete ne yazmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İki veya üç cümle: kaç yıllık deneyiminiz var, hangi alanda, en güçlü bir veya iki beceriniz ve istediğiniz rol türü. \"Çalışkan takım oyuncusu\" gibi boş ifadelerden kaçının — gerçekte ne yaptığınızı söyleyin; örneğin \"12 ayda bir müşterinin Instagram hesabını 2.000'den 15.000 takipçiye çıkardım\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İyi başarı maddeleri nasıl yazarım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her satıra güçlü bir fiille başlayın (artırdım, kurdum, yönettim, azalttım, başlattım, eğittim), ne yaptığınızı söyleyin ve mümkün olduğunda bir sayı ekleyin: ne kadar, kaç tane, ne kadar hızlı. \"5 yeni ekip üyesini eğittim\", \"Eğitimden sorumluydum\"dan daha güçlüdür. Satır başına bir başarı CV'yi taramayı kolaylaştırır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CV'me fotoğraf eklemeli miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ülkeye ve işe bağlıdır. Pakistan'da ve Körfez'in çoğunda profesyonel fotoğraf yaygındır ve birçok rol için beklenir. ABD, İngiltere ve AB için fotoğraflar genellikle atlanır. Bu oluşturucu CV'yi fotoğrafsız tutar; bu, çevrimiçi başvurular ve ATS sistemleri için güvenli seçimdir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kişisel bilgilerim gizli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. CV'niz yalnızca kendi tarayıcınızda oluşturulur ve saklanır (localStorage). Yazdığınız hiçbir şey herhangi bir sunucuya yüklenmez ve sızdırabilecek bir hesap yoktur. Aynı bilgisayarı ve tarayıcıyı kullanan herkes kaydedilen taslağı görebilir; bu yüzden paylaşılan bir bilgisayarda temizleyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Farklı işler için birden fazla CV yapabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet — ancak bu sayfa bir seferde bir taslak tutar. Pratik yol, bir CV'yi bitirip PDF olarak indirmek, sonra Tümünü temizle düğmesine basıp sonraki iş için sonraki sürümü oluşturmaktır. Uyarlama önemlidir: iş ilanındaki tam becerileri adlandıran bir CV, genel bir CV'den çok daha sık okunur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Henüz iş deneyimim yoksa ne yapmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Şablon sırası aynı kalsa da zihninizde eğitimi önce koyun: özeti ne okuduğunuzu ve ne öğrenmek istediğinizi söylemek için kullanın, deneyim altında projeleri, stajları, gönüllü çalışmaları ve dersleri listeleyin, beceriler ve sertifikalar ekleyin. Kısa ve dürüst bir CV, şişirilmiş bir CV'den her zaman daha iyidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PDF'yi indirdikten sonra CV'yi düzenleyebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF bitmiş bir belgedir; bu yüzden bunun yerine buradaki formu düzenleyin ve yeniden yazdırın. .txt indirme, her yerde düzenleyebileceğiniz düz metindir. Taslağınız bu tarayıcıda kayıtlı kalır; bu yüzden geri dönüp bir satırı değiştirip saniyeler içinde yeni bir PDF yazdırabilirsiniz."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menü" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / İş Araçları / CV ve Özgeçmiş Oluşturucu</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg> CV ve Özgeçmiş Oluşturucu</h1><p>Dakikalar içinde profesyonel bir CV oluşturun. Formu doldurun, bir şablon ve renk seçin, yazdıkça güncellenen canlı A4 önizlemeyi izleyin, sonra yazdırın veya PDF olarak kaydedin.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="cv-resume-maker">
+<div class="cv-wrap">
+<div class="cv-form" id="cv-form">
+<div class="field"><label>Şablon</label><div class="cv-tpl">
+<label><input type="radio" name="cv-tpl" value="modern" checked><span>Modern</span></label>
+<label><input type="radio" name="cv-tpl" value="classic"><span>Klasik</span></label>
+<label><input type="radio" name="cv-tpl" value="minimal"><span>Minimal</span></label>
+</div></div>
+<div class="field"><label>Vurgu rengi</label><div class="cv-swatches">
+<button type="button" class="cv-sw sel" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+<button type="button" class="cv-sw" data-color="#0d9488" style="background:#0d9488" aria-label="Teal"></button>
+<button type="button" class="cv-sw" data-color="#334155" style="background:#334155" aria-label="Slate"></button>
+<button type="button" class="cv-sw" data-color="#9f1239" style="background:#9f1239" aria-label="Burgundy"></button>
+<button type="button" class="cv-sw" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
+<button type="button" class="cv-sw" data-color="#b45309" style="background:#b45309" aria-label="Amber"></button>
+</div></div>
+<h3>Kişisel bilgiler</h3>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-name">Ad Soyad</label><input type="text" id="cv-name" placeholder="Ayşe Khan"></div>
+<div class="cv-field"><label for="cv-title">İş unvanı</label><input type="text" id="cv-title" placeholder="Dijital Pazarlama Uzmanı"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-email">E-posta</label><input type="email" id="cv-email" placeholder="you@example.com"></div>
+<div class="cv-field"><label for="cv-phone">Telefon</label><input type="tel" id="cv-phone" placeholder="+92 300 1234567"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-location">Konum</label><input type="text" id="cv-location" placeholder="Lahor, Pakistan"></div>
+<div class="cv-field"><label for="cv-link">Web sitesi / LinkedIn</label><input type="text" id="cv-link" placeholder="linkedin.com/in/yourname"></div>
+</div>
+<h3>Profesyonel özet</h3>
+<div class="cv-field"><textarea id="cv-summary" rows="4" placeholder="Deneyiminiz, en güçlü becerileriniz ve aradığınız rol türü hakkında iki veya üç cümle."></textarea></div>
+<h3>İş deneyimi</h3>
+<div id="cv-exp-list"></div>
+<button class="btn secondary" type="button" id="cv-add-exp">+ Deneyim ekle</button>
+<h3>Eğitim</h3>
+<div id="cv-edu-list"></div>
+<button class="btn secondary" type="button" id="cv-add-edu">+ Eğitim ekle</button>
+<h3>Beceriler</h3>
+<div class="cv-field"><textarea id="cv-skills" rows="3" placeholder="Becerileri virgülle ayırın: Sosyal medya pazarlaması, İçerik yazarlığı, Google Ads"></textarea></div>
+<h3>Diller</h3>
+<div class="cv-field"><input type="text" id="cv-languages" placeholder="Urduca (ana dil), İngilizce (akıcı)"></div>
+<h3>Sertifikalar</h3>
+<div class="cv-field"><textarea id="cv-certs" rows="3" placeholder="Satır başına bir sertifika, biliyorsanız yılıyla birlikte."></textarea></div>
+<div class="btn-row" style="margin-top:16px">
+<button class="btn" type="button" id="cv-print">Yazdır / PDF olarak kaydet</button>
+<button class="btn secondary" type="button" id="cv-download">.txt indir</button>
+<button class="btn secondary" type="button" id="cv-sample">Örnek veri doldur</button>
+<button class="btn secondary" type="button" id="cv-clear">Tümünü temizle</button>
+</div>
+<p class="cv-status" id="cv-status" aria-live="polite"></p>
+<p class="mc-sub">CV'niz yalnızca bu tarayıcıda otomatik olarak kaydedilir (localStorage). Hiçbir şey herhangi bir sunucuya yüklenmez. PDF olarak kaydetmek için Yazdır / PDF olarak kaydet düğmesine basın ve yazdırma iletişim kutusunda "PDF olarak kaydet" seçeneğini seçin.</p>
+</div>
+<div class="cv-preview-outer">
+<h3 style="margin:0 0 10px">Canlı önizleme</h3>
+<div class="cv-page tpl-modern" id="cv-preview"></div>
+</div>
+</div>
+</div>
+<div class="howto"><h2>CV ve Özgeçmiş Oluşturucu nasıl kullanılır?</h2><ol><li><strong>Bir şablon seçin</strong> — Modern (renkli başlık ve temiz bölümler), Klasik (devlet, akademik ve finans rolleri için geleneksel serif düzeni) veya Minimal (her başlığın solunda vurgu olan sessiz düzen). Hiçbir şeyi yeniden yazmadan istediğiniz zaman değiştirin.</li><li><strong>İşe veya tarzınıza uygun bir vurgu rengi seçin.</strong> Renk adınız, bölüm başlıklarınız ve ayırıcılarınız için kullanılır.</li><li><strong>Kişisel bilgilerinizi doldurun</strong> — ad, iş unvanı, e-posta, telefon, konum ve LinkedIn veya web sitesi bağlantısı. E-postayı profesyonel tutun ve gerçekten cevap verdiğiniz telefon numarasını kullanın.</li><li><strong>İki veya üç cümlelik profesyonel bir özet yazın</strong>: deneyim yıllarınız, en güçlü becerileriniz ve istediğiniz rol türü. Bu, işe alım görevlisinin okuduğu ilk şeydir; bu yüzden belirli yapın.</li><li><strong>İş deneyiminizi ekleyin</strong> — iş başına bir blok, en yenisi önce. Satır başına bir başarı koyun ve her satıra güçlü bir fiille başlayın ve mümkünse bir sayıyla: "Satışları %20 artırdım", "Satışlardan sorumluydum"dan daha iyidir.</li><li><strong>Eğitiminizi ekleyin</strong> — diploma, okul ve yıl. Sertifikaları ve dilleri kendi bölümlerine ekleyin.</li><li><strong>Sağdaki canlı önizlemeyi izleyin</strong>; yazdıkça güncellenir. Doğru göründüğünde <strong>Yazdır / PDF olarak kaydet</strong> düğmesine basın ve yazdırma iletişim kutusunda "PDF olarak kaydet" seçeneğini seçin. PDF gerçek, seçilebilir metin tutar.</li><li><strong>Örnek veriyi deneyin</strong>; bitmiş bir CV'yi bir anda görün, sonra kendi bilgilerinizle değiştirin. Çalışmanız bu tarayıcıda otomatik olarak kaydedilir; böylece geri dönüp düzenlemeye devam edebilirsiniz.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bu CV oluşturucu gerçekten ücretsiz mi?</summary><p>Evet. Oluşturma, önizleme, yazdırma ve indirme tamamen ücretsizdir; kayıt yok, filigran yok ve oluşturduğunuz CV sayısında sınır yok.</p></details><details><summary>CV'mi PDF olarak nasıl kaydederim?</summary><p>"Yazdır / PDF olarak kaydet" düğmesine basın. Açılan yazdırma iletişim kutusunda hedef olarak "PDF olarak kaydet" seçeneğini seçin (Chrome ve Edge'de) veya "Microsoft Print to PDF" (Windows'ta), sonra kaydedin. PDF gerçek metin tutar; bu yüzden seçilebilir ve aranabilir — görüntü değildir.</p></details><details><summary>Hangi şablonu seçmeliyim?</summary><p>Modern, çoğu özel sektör işine uygundur: temizdir, taranabilir ve ekranda ve kâğıtta çalışır. Klasik, geleneksel görünümün beklendiği devlet, akademik ve finans rollerine uygundur. Minimal, sessiz düzenin içeriğin konuşmasına izin verdiği yaratıcı ve tasarım rollerine uygundur. Üçü de aynı bilgiyi tutar; bu yüzden saniyeler içinde değiştirip karşılaştırabilirsiniz.</p></details><details><summary>CV'm ATS sistemleriyle çalışacak mı?</summary><p>Bu şablonlar gerçek başlıklar ve düz metin içeren basit tek sütunlu bir düzen kullanır; başvuru takip sistemleri bunu iyi okur. CV içinde tablolardan, metin kutularından ve grafiklerden kaçının, bölüm başlıklarını standart tutun (İş Deneyimi, Eğitim, Beceriler) ve metnin seçilebilir kalması için yazdırma iletişim kutusundan PDF olarak kaydedin.</p></details><details><summary>CV'm ne kadar uzun olmalı?</summary><p>Çoğu iş için bir sayfa, deneyimli adaylar için en fazla iki. İşe alım görevlileri ilk taramada saniyeler harcar; bu yüzden acımasızca kısaltın: en güçlü başarıları koruyun, eski veya alakasız işleri atın ve özetin konuşmasına izin verin. Önizlemeniz üç sayfaya uzanırsa önce madde noktalarını kısaltın.</p></details><details><summary>Profesyonel özete ne yazmalıyım?</summary><p>İki veya üç cümle: kaç yıllık deneyiminiz var, hangi alanda, en güçlü bir veya iki beceriniz ve istediğiniz rol türü. "Çalışkan takım oyuncusu" gibi boş ifadelerden kaçının — gerçekte ne yaptığınızı söyleyin; örneğin "12 ayda bir müşterinin Instagram hesabını 2.000'den 15.000 takipçiye çıkardım".</p></details><details><summary>İyi başarı maddeleri nasıl yazarım?</summary><p>Her satıra güçlü bir fiille başlayın (artırdım, kurdum, yönettim, azalttım, başlattım, eğittim), ne yaptığınızı söyleyin ve mümkün olduğunda bir sayı ekleyin: ne kadar, kaç tane, ne kadar hızlı. "5 yeni ekip üyesini eğittim", "Eğitimden sorumluydum"dan daha güçlüdür. Satır başına bir başarı CV'yi taramayı kolaylaştırır.</p></details><details><summary>CV'me fotoğraf eklemeli miyim?</summary><p>Ülkeye ve işe bağlıdır. Pakistan'da ve Körfez'in çoğunda profesyonel fotoğraf yaygındır ve birçok rol için beklenir. ABD, İngiltere ve AB için fotoğraflar genellikle atlanır. Bu oluşturucu CV'yi fotoğrafsız tutar; bu, çevrimiçi başvurular ve ATS sistemleri için güvenli seçimdir.</p></details><details><summary>Kişisel bilgilerim gizli mi?</summary><p>Evet. CV'niz yalnızca kendi tarayıcınızda oluşturulur ve saklanır (localStorage). Yazdığınız hiçbir şey herhangi bir sunucuya yüklenmez ve sızdırabilecek bir hesap yoktur. Aynı bilgisayarı ve tarayıcıyı kullanan herkes kaydedilen taslağı görebilir; bu yüzden paylaşılan bir bilgisayarda temizleyin.</p></details><details><summary>Farklı işler için birden fazla CV yapabilir miyim?</summary><p>Evet — ancak bu sayfa bir seferde bir taslak tutar. Pratik yol, bir CV'yi bitirip PDF olarak indirmek, sonra Tümünü temizle düğmesine basıp sonraki iş için sonraki sürümü oluşturmaktır. Uyarlama önemlidir: iş ilanındaki tam becerileri adlandıran bir CV, genel bir CV'den çok daha sık okunur.</p></details><details><summary>Henüz iş deneyimim yoksa ne yapmalıyım?</summary><p>Şablon sırası aynı kalsa da zihninizde eğitimi önce koyun: özeti ne okuduğunuzu ve ne öğrenmek istediğinizi söylemek için kullanın, deneyim altında projeleri, stajları, gönüllü çalışmaları ve dersleri listeleyin, beceriler ve sertifikalar ekleyin. Kısa ve dürüst bir CV, şişirilmiş bir CV'den her zaman daha iyidir.</p></details><details><summary>PDF'yi indirdikten sonra CV'yi düzenleyebilir miyim?</summary><p>PDF bitmiş bir belgedir; bu yüzden bunun yerine buradaki formu düzenleyin ve yeniden yazdırın. .txt indirme, her yerde düzenleyebileceğiniz düz metindir. Taslağınız bu tarayıcıda kayıtlı kalır; bu yüzden geri dönüp bir satırı değiştirip saniyeler içinde yeni bir PDF yazdırabilirsiniz.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>CV ve Özgeçmiş Oluşturucu — Tam Kılavuz</h2>
+<h3>CV nedir ve bu araç ne işe yarar?</h3>
+<p>CV — curriculum vitae veya özgeçmiş — işverene kim olduğunuzu, ne yapabildiğinizi ve neden sizinle görüşmesi gerektiğini söyleyen kısa bir belgedir. Genellikle işe alım görevlisinin gördüğü ilk şeydir ve karar vermeden önce gördüğü tek şeydir. Bu araç o belgeyi sizin için oluşturur: bir form doldurun, bir şablon seçin, canlı önizlemeyi izleyin ve temiz bir PDF yazdırın. Tasarım becerisi yok, Word ile uğraşmak yok, ödeme yok ve hesap yok.</p>
+<p>İyi bir CV bir hayat hikâyesi değildir. Üç soruyu hızlıca yanıtlayan bir veya iki sayfalık bir satış belgesidir: bu kişi işi yapabilir mi, daha önce yaptı mı ve ona ulaşmak kolay mı? Sayfadaki her şey bu üç sorudan birine hizmet etmelidir. Hizmet etmeyen her şey — uzun paragraflar, on yıl öncesinin alakasız işleri, kimsenin sormadığı hobiler — CV'yi güçlendirmez, zayıflatır.</p>
+<h3>Üç şablon ve her birini ne zaman kullanmalı?</h3>
+<p><strong>Modern</strong> varsayılan şablondur ve çoğu özel sektör işine uygundur. Renkli bir ad ve bölüm başlıkları, cömert boşluklar ve tek temiz bir sütun kullanır; böylece işe alım görevlisi onu ekranda veya kâğıtta saniyeler içinde tarayabilir. Pazarlama, satış, BT, müşteri hizmetleri, öğretim ve çoğu ofis rolü için çalışır.</p>
+<p><strong>Klasik</strong> serif yazı tipi ve geleneksel bir düzen kullanır. Devlet işlerine, akademik görevlere, bankacılık ve finansa ve okuyucunun resmî bir belge beklediği her role uygundur. İş ilanı resmî görünüyorsa Klasik güvenli seçimdir.</p>
+<p><strong>Minimal</strong> tasarımı neredeyse hiçliğe indirger: sade bir ad, ince kurallar ve her başlıkta bir vurgu çubuğu. Düzenin kenara çekilip içeriğin konuşmasına izin vermesi gereken yaratıcı, tasarım ve yazı rollerine uygundur. Üç şablon da tam olarak aynı bilgiyi tutar; bu yüzden değiştirmek hiçbir şeye mal olmaz — üçünü de deneyin ve istediğiniz iş için en iyi okunanı koruyun.</p>
+<h3>Okunan bir profesyonel özet nasıl yazılır?</h3>
+<p>Özet en üstte yer alır ve işe alım görevlisinin okuduğu ilk şeydir; bu yüzden diğer bölümlerden daha fazla ağırlık taşır. İki veya üç cümle yeterlidir. Kaç yıllık deneyiminiz olduğunu ve hangi alanda olduğunu söyleyin, en güçlü bir veya iki becerinizi adlandırın ve istediğiniz rol türünü söyleyin. Belirli olun: "Sosyal medyada küçük işletme markalarını büyütmede 4 yıllık deneyime sahip dijital pazarlamacı, Meta reklamları ve analiz konularında yetenekli" okuyucuya bir şey söyler. "Zorlu bir pozisyon arayan çalışkan ve motive bir takım oyuncusu" onlara hiçbir şey söylemez; çünkü her başvuru sahibi bunu yazar.</p>
+<p>Yeni mezunsanız, özet ne okuduğunuzu, şimdiden ne yapabildiğinizi ve ne öğrenmek istediğinizi söyleyeceğiniz yerdir. "Güçlü Excel ve Canva becerilerine sahip yeni BBA mezunu, genç pazarlama rolü arıyor" dürüst ve faydalıdır. Yeni olduğunuz için asla özür dilemeyin — bunun yerine ne getirdiğinizi söyleyin.</p>
+<h3>İş deneyimi: başarılar, görevler değil</h3>
+<p>En yaygın CV hatası, başarılar yerine görevleri listelemektir. "Sosyal medyadan sorumluydum" bir işi tanımlar; "12 ayda bir müşterinin Instagram hesabını 2.000'den 15.000 takipçiye çıkardım" bir sonucu tanımlar. İşe alım görevlileri sonuç işe alır. Her iş için üç ila beş madde yazın, en yenisi önce, her biri güçlü bir fiille başlasın — artırdım, kurdum, yönettim, azalttım, başlattım, eğittim — ve mümkün olduğunda bir sayı ekleyin: ne kadar, kaç tane, ne kadar hızlı, ne sıklıkla.</p>
+<p>Satır başına bir başarı CV'yi taranabilir tutar. Bir madde üç satıra uzanırsa yarıya indirin. Bir sayı bulamazsanız bunun yerine somut bir ayrıntı kullanın: bir aracın adı, bir ekibin boyutu, bir müşterinin adı. Ve sırayı dürüst tutun: en son iş önce; çünkü bu, sonraki işveren için en önemli deneyimdir.</p>
+<h3>Eğitim, beceriler, diller ve sertifikalar</h3>
+<p>Eğitimi en yenisi önce listeleyin: diploma, okul ve yıl. Yeni mezunlar, bu şablon sabit bir sıra korusa da, eğitimi düşüncelerinde üste yakın tutmalıdır — özet okuyucuyu ona yönlendirebilir. İşle ilgili sertifikaları yılıyla birlikte ekleyin ve hiçbir şey katmayan kısa kursları atın. Beceriler belirli araçlar ve yetenekler olmalıdır; belirsiz özellikler değil: "Google Ads, Meta Ads, Canva, SEO temelleri" faydalıdır; "iletişim, takım çalışması, liderlik" değildir; çünkü herkes bunları iddia eder ve kimse bunları bir CV'den doğrulayamaz.</p>
+<p>Diller çoğu insanın düşündüğünden daha önemlidir. Pakistan'da Urduca ve İngilizce beklenir; Pencapça, Peştuca, Sindice veya başka bir dil eklemek müşteriye dönük roller için gerçekten yardımcı olabilir. Düzeyinizi dürüstçe belirtin — ana dil, akıcı, konuşma — çünkü görüşmeci bunu test edebilir.</p>
+<h3>Bir sayfa mı iki sayfa mı? CV ne kadar uzun olmalı?</h3>
+<p>Çoğu iş için bir sayfa, deneyimli adaylar için en fazla iki. İşe alım görevlileri ilk taramada saniyeler harcar ve genç bir başvuru sahibinden üç sayfalık bir CV, hiçbir şeyin kesilmediğini gösterir. Test basittir: bir satır bu belirli işi almanıza yardımcı olmuyorsa silin. On yıl öncesinin eski işleri, üniversite öncesinin okul sonuçları ve kısa kursların uzun listeleri ilk gidenlerdir. Önizleme uzarsa, yazı tipini küçültmeden önce madde noktalarını kısaltın — kimsenin okumadığı küçük metin, daha kısa bir CV'den daha kötüdür.</p>
+<h3>CV'nizi her işe uyarlamak</h3>
+<p>Genel bir CV genel sonuçlar verir. Başvurmadan önce iş ilanını bir kez okuyun ve adlandırdığı becerilerin altını çizin. Sonra özetinizi ve üst maddelerinizi o tam kelimeleri kullanacak şekilde değiştirin ve eşleşen deneyimi her bölümün başına taşıyın. Bu dürüst olmamak değildir — çeviridir: işverene gerçek deneyiminizin istedikleriyle eşleşen parçalarını gösteriyorsunuz. On dakikada uyarlanmış bir CV, elli işe gönderilen genel bir CV'den çok daha sık okunur.</p>
+<p>Bu sayfa bir seferde bir taslak tutar; bu yüzden pratik iş akışı şudur: bir CV'yi bitirin, PDF olarak yazdırın, sonra Tümünü temizle düğmesine basın ve sonraki iş için sonraki sürümü oluşturun. PDF'leri iş adıyla bir klasörde tutun; böylece hangi sürümü nereye gönderdiğinizi her zaman bilirsiniz.</p>
+<h3>ATS: önce yazılımı geçmek</h3>
+<p>Birçok şirket, bir insan görmeden önce CV'leri başvuru takip sistemi (ATS) adı verilen yazılımla filtreler. Bu şablonlar bunun için yapılmıştır: basit tek sütunlu düzen, standart bölüm başlıkları (İş Deneyimi, Eğitim, Beceriler), görüntüler yerine gerçek metin ve tablo veya metin kutusu yok. Metnin seçilebilir ve aranabilir kalması için yazdırma iletişim kutusundan PDF olarak kaydedin. Gösterişli hilelerden kaçının — sütunlar, grafikler, alışılmadık yazı tipleri ve iletişim bilgilerinizi içeren başlıklar yazılımı şaşırtır ve iyi bir CV'nin bir kişi okumadan reddedilmesine yol açabilir.</p>
+<h3>Kaçınılması gereken yaygın CV hataları</h3>
+<p><strong>Yazım ve dilbilgisi hataları.</strong> Tek bir yazım hatası bir başvuruyu bitirebilir; çünkü dikkatsizlik önerir. Yazdırma öncesinde önizlemeyi bir kez yüksek sesle okuyun — kulağınız gözünüzün atladığını yakalar.</p>
+<p><strong>Profesyonel olmayan e-posta.</strong> Adınızı içeren bir adres kullanın. Okuldan kalma eğlenceli bir takma ad iş başvurusuna ait değildir.</p>
+<p><strong>Yalan söylemek veya abartmak.</strong> İşverenler denetler. Görüşmede gösteremediğiniz iddia edilen bir beceri, eksik bir beceriden daha kötüdür.</p>
+<p><strong>Çok fazla kişisel ayrıntı.</strong> Doğum tarihi, kimlik numarası, medeni durum ve din modern bir CV'de gerekli değildir ve önyargıya yol açabilir. CV'yi işin ihtiyaç duyduğu şeyle sınırlı tutun: ad, iletişim, deneyim, eğitim, beceriler.</p>
+<p><strong>Her iş için bir CV.</strong> Uyarlayın. On dakikalık uyarlama elli genel başvurudan daha iyidir.</p>
+<p><strong>Zayıf fiiller ve boş ifadeler.</strong> "Sorumluydum" ifadesini gerçekte ne yaptığınızla değiştirin ve "çalışkan takım oyuncusu" gibi ifadeleri bir sonuçla kanıtlayamıyorsanız silin.</p>
+<h3>CV'de fotoğraf: evet mi hayır mı?</h3>
+<p>Ülkeye ve işe bağlıdır. Pakistan'da ve Körfez'in çoğunda profesyonel fotoğraf yaygındır ve genellikle beklenir; özellikle müşteriye dönük ve öğretim rolleri için. ABD, İngiltere ve AB için fotoğraflar genellikle atlanır ve bazı işverenler önyargıdan kaçınmak için onları kaldırır. Bu oluşturucu CV'yi fotoğrafsız tutar; bu, çevrimiçi başvurular ve ATS sistemleri için güvenli seçimdir. İş ilanı özellikle fotoğraf isterse, CV'ye gömmek yerine ayrı ekleyin.</p>
+<h3>CV'den sonra: görüşme ve takip</h3>
+<p>Bir CV size görüşmeyi kazandırır; işi kazandırmaz. CV'deki her başarı için kısa bir hikâye hazırlayın — sorun neydi, ne yaptınız ve ne oldu — çünkü görüşmeciler tam olarak bunu sorar. Gönderdiğiniz CV'nin aynısının basılı bir kopyasını getirin; böylece cevaplarınız önlerindeki kâğıtla eşleşir. Ve görüşmeden sonra aynı gün kısa bir teşekkür e-postası gönderin: nadirdir, hatırlanır ve hiçbir şeye mal olmaz.</p>
+<h3>Gizlilik: CV'niz cihazınızda kalır</h3>
+<p>Bu sayfadaki her şey tarayıcınızda çalışır. Bilgileriniz yalnızca bu tarayıcının yerel depolamasında saklanır; böylece geri dönüp düzenlemeye devam edebilirsiniz ve hiçbir şey herhangi bir sunucuya yüklenmez. Bu önemlidir; çünkü bir CV telefon numaranızı, e-postanızı ve iş geçmişinizi taşır. Sayfadan çıkan tek kopyalar yazdırdığınız PDF ve indirdiğiniz .txt dosyasıdır. Paylaşılan bir bilgisayarda işiniz bittiğinde Tümünü temizle düğmesine basın.</p>
+<h3>Yazdırma ve PDF olarak kaydetme, adım adım</h3>
+<p>"Yazdır / PDF olarak kaydet" düğmesine basın. Yazdırma iletişim kutusunda hedef olarak "PDF olarak kaydet" seçeneğini seçin (Chrome ve Edge) veya "Microsoft Print to PDF" (Windows). Önizlemeyi denetleyin: bir sayfa idealdir, iki sayfa iyidir ve kenar boşlukları hiçbir şey kesilmeden tüm CV'yi göstermelidir. Dosyayı açık bir adla kaydedin; örneğin "Ayesha-Khan-CV-Marketing.pdf"; böylece işe alım görevlisi onu daha sonra bulabilir. PDF gerçek, seçilebilir metin tutar — görüntü değil — bu yüzden ATS sistemleriyle çalışır ve işe alım görevlisi e-posta adresinizi doğrudan ondan kopyalayabilir.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>Kelime Sayacı</h3><p>Herhangi bir metindeki kelimeleri, karakterleri, cümleleri ve okuma süresini sayın.</p></a><a class="tool-card" href="./bio-generator.html"><h3>Biyografi Oluşturucu</h3><p>Profiller ve sayfalar için kısa profesyonel biyografiler yazın.</p></a><a class="tool-card" href="./text-to-speech.html"><h3>Metinden Sese</h3><p>Herhangi bir metni tarayıcınızda sesli okunurken dinleyin.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html">Resim Sıkıştırıcı</a><a href="./word-counter.html">Kelime Sayacı</a><a href="./password-generator.html">Şifre Oluşturucu</a><a href="./pdf-merger.html">PDF Birleştir</a><a href="./age-calculator.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"yourName": "Adınız", "yourTitle": "İş Unvanınız", "secSummary": "Profesyonel Özet", "secExp": "İş Deneyimi", "secEdu": "Eğitim", "secSkills": "Beceriler", "secLang": "Diller", "secCerts": "Sertifikalar", "emptyPreview": "Soldaki formu doldurun; CV'niz burada görünecek.", "jobTitle": "İş unvanı", "company": "Şirket", "dates": "Tarihler", "achievements": "Başarılar — satır başına bir", "achPlaceholder": "Bir yılda satışları %20 artırdım\n5 yeni ekip üyesini eğittim", "remove": "Kaldır", "degree": "Diploma / nitelik", "school": "Okul / üniversite", "year": "Yıl", "downloaded": "CV cv.txt olarak indirildi. Biçimlendirilmiş PDF için Yazdır / PDF olarak kaydet seçeneğini kullanın.", "sample": {"name": "Ayşe Khan", "title": "Dijital Pazarlama Uzmanı", "email": "ayesha.khan@example.com", "phone": "+92 300 1234567", "location": "Lahor, Pakistan", "link": "linkedin.com/in/ayeshakhan", "summary": "Sosyal medyada küçük işletme markalarını büyütmede 4 yıllık deneyime sahip sonuç odaklı dijital pazarlamacı. İçerik planlama, ücretli reklamlar ve analiz konularında yetenekli; üç yerel müşterinin etkileşimini ikiye katlama kaydı var.", "skills": "Sosyal medya pazarlaması, İçerik yazarlığı, Google Ads, Meta Ads, SEO temelleri, Canva, E-posta pazarlaması", "languages": "Urduca (ana dil), İngilizce (akıcı), Pencapça (konuşma)", "certs": "Google Dijital Pazarlama Sertifikası (2023)\nMeta Sertifikalı Dijital Pazarlama Uzmanı (2024)", "exp": [{"job": "Dijital Pazarlama Uzmanı", "company": "Bright Media, Lahor", "dates": "2022 - Şu an", "desc": "8 müşterinin sosyal medya hesaplarını yönetiyorum\n12 ayda bir müşterinin Instagram takipçisini 2.000'den 15.000'e çıkardım\nReklam harcamasının ortalama 4 katı getiri sağlayan Meta reklam kampanyaları yürütüyorum"}, {"job": "Sosyal Medya Yöneticisi", "company": "TechHub, Lahor", "dates": "2020 - 2022", "desc": "5 marka için haftalık içerik takvimi oluşturdum\nOrtalama gönderi etkileşimini %60 artırdım\nŞirket web sitesi için ürün açıklamaları yazdım"}], "edu": [{"degree": "BBA (Pazarlama)", "school": "Pencap Üniversitesi, Lahor", "year": "2020"}, {"degree": "Lise (Ticaret)", "school": "Devlet Koleji, Lahor", "year": "2016"}]}};
+var KEY='cv_maker_data_v1';
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function lines(t){return String(t||'').split(/\n/).map(function(x){return x.trim();}).filter(Boolean);}
+function collect(){
+  var d={name:$('cv-name').value,email:$('cv-email').value,phone:$('cv-phone').value,
+    location:$('cv-location').value,link:$('cv-link').value,title:$('cv-title').value,
+    summary:$('cv-summary').value,skills:$('cv-skills').value,languages:$('cv-languages').value,
+    certs:$('cv-certs').value,
+    template:document.querySelector('input[name="cv-tpl"]:checked').value,
+    accent:document.querySelector('.cv-sw.sel')?document.querySelector('.cv-sw.sel').dataset.color:'#2563eb',
+    exp:[],edu:[]};
+  document.querySelectorAll('.cv-exp').forEach(function(b){
+    d.exp.push({job:b.querySelector('.e-job').value,company:b.querySelector('.e-company').value,
+      dates:b.querySelector('.e-dates').value,desc:b.querySelector('.e-desc').value});
+  });
+  document.querySelectorAll('.cv-edu').forEach(function(b){
+    d.edu.push({degree:b.querySelector('.d-degree').value,school:b.querySelector('.d-school').value,
+      year:b.querySelector('.d-year').value});
+  });
+  return d;
+}
+function render(){
+  var d=collect();
+  var h='';
+  h+='<h1>'+esc(d.name||S.yourName)+'</h1>';
+  h+='<p class="cv-role">'+esc(d.title||S.yourTitle)+'</p>';
+  var contact=[d.email,d.phone,d.location,d.link].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ');
+  h+='<p class="cv-contact">'+contact+'</p>';
+  if(d.summary.trim()){h+='<h2>'+S.secSummary+'</h2><p>'+esc(d.summary)+'</p>';}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){
+    h+='<h2>'+S.secExp+'</h2>';
+    exps.forEach(function(e){
+      h+='<h3>'+esc(e.job)+(e.company?' — '+esc(e.company):'')+'</h3>';
+      if(e.dates)h+='<p class="cv-meta">'+esc(e.dates)+'</p>';
+      var bl=lines(e.desc);
+      if(bl.length){h+='<ul>'+bl.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+    });
+  }
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){
+    h+='<h2>'+S.secEdu+'</h2>';
+    edus.forEach(function(e){
+      h+='<h3>'+esc(e.degree)+'</h3>';
+      h+='<p class="cv-meta">'+esc(e.school)+(e.year?' — '+esc(e.year):'')+'</p>';
+    });
+  }
+  var sk=lines(d.skills.replace(/,/g,'\n'));
+  if(sk.length){h+='<h2>'+S.secSkills+'</h2><div class="cv-skills">'+sk.map(function(x){return '<span class="cv-skill">'+esc(x)+'</span>';}).join('')+'</div>';}
+  var lg=lines(d.languages.replace(/,/g,'\n'));
+  if(lg.length){h+='<h2>'+S.secLang+'</h2><p>'+lg.map(esc).join(', ')+'</p>';}
+  var ct=lines(d.certs);
+  if(ct.length){h+='<h2>'+S.secCerts+'</h2><ul>'+ct.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+  var pv=$('cv-preview');
+  pv.innerHTML=h||'<p>'+S.emptyPreview+'</p>';
+  pv.className='cv-page tpl-'+d.template;
+  pv.style.setProperty('--cv-accent',d.accent);
+  try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}
+}
+function expBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-exp';
+  div.innerHTML='<div class="cv-field"><label>'+S.jobTitle+'</label><input type="text" class="e-job" value="'+esc(v.job||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.company+'</label><input type="text" class="e-company" value="'+esc(v.company||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.dates+'</label><input type="text" class="e-dates" placeholder="2021 - 2024" value="'+esc(v.dates||'')+'"></div></div>'+
+  '<div class="cv-field"><label>'+S.achievements+'</label><textarea class="e-desc" rows="3" placeholder="'+S.achPlaceholder+'">'+esc(v.desc||'')+'</textarea></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+function eduBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-edu';
+  div.innerHTML='<div class="cv-field"><label>'+S.degree+'</label><input type="text" class="d-degree" value="'+esc(v.degree||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.school+'</label><input type="text" class="d-school" value="'+esc(v.school||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.year+'</label><input type="text" class="d-year" placeholder="2020" value="'+esc(v.year||'')+'"></div></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+$('cv-add-exp').addEventListener('click',function(){$('cv-exp-list').appendChild(expBlock());render();});
+$('cv-add-edu').addEventListener('click',function(){$('cv-edu-list').appendChild(eduBlock());render();});
+document.querySelectorAll('.cv-sw').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.remove('sel');});
+    b.classList.add('sel');render();
+  });
+});
+document.getElementById('cv-form').addEventListener('input',render);
+document.querySelectorAll('input[name="cv-tpl"]').forEach(function(r){r.addEventListener('change',render);});
+$('cv-print').addEventListener('click',function(){render();window.print();});
+$('cv-sample').addEventListener('click',function(){
+  var s=S.sample;
+  $('cv-name').value=s.name;$('cv-title').value=s.title;$('cv-email').value=s.email;$('cv-phone').value=s.phone;
+  $('cv-location').value=s.location;$('cv-link').value=s.link;$('cv-summary').value=s.summary;
+  $('cv-skills').value=s.skills;$('cv-languages').value=s.languages;$('cv-certs').value=s.certs;
+  $('cv-exp-list').innerHTML='';s.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});
+  $('cv-edu-list').innerHTML='';s.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});
+  $('cv-status').textContent='';render();
+});
+$('cv-clear').addEventListener('click',function(){
+  document.querySelectorAll('#cv-form input[type="text"],#cv-form input[type="email"],#cv-form input[type="tel"],#cv-form textarea').forEach(function(e){e.value='';});
+  $('cv-exp-list').innerHTML='';$('cv-exp-list').appendChild(expBlock());
+  $('cv-edu-list').innerHTML='';$('cv-edu-list').appendChild(eduBlock());
+  try{localStorage.removeItem(KEY);}catch(e){}
+  $('cv-status').textContent='';render();
+});
+$('cv-download').addEventListener('click',function(){
+  var d=collect();var t=[];
+  t.push(d.name||'');t.push(d.title||'');t.push([d.email,d.phone,d.location,d.link].filter(Boolean).join(' | '));t.push('');
+  if(d.summary.trim()){t.push(S.secSummary);t.push(d.summary);t.push('');}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){t.push(S.secExp);exps.forEach(function(e){t.push(e.job+(e.company?' — '+e.company:''));if(e.dates)t.push(e.dates);lines(e.desc).forEach(function(x){t.push('- '+x);});t.push('');});}
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){t.push(S.secEdu);edus.forEach(function(e){t.push(e.degree+' — '+e.school+(e.year?' ('+e.year+')':''));});t.push('');}
+  if(d.skills.trim()){t.push(S.secSkills);t.push(d.skills);t.push('');}
+  if(d.languages.trim()){t.push(S.secLang);t.push(d.languages);t.push('');}
+  if(d.certs.trim()){t.push(S.secCerts);t.push(d.certs);t.push('');}
+  var blob=new Blob([t.join('\n')],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cv.txt';a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},500);
+  $('cv-status').textContent=S.downloaded;
+});
+(function restore(){
+  var saved=null;
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
+  if(saved){
+    ['name','email','phone','location','link','title','summary','skills','languages','certs'].forEach(function(k){
+      var el=$('cv-'+k); if(el&&saved[k])el.value=saved[k];
+    });
+    if(saved.exp&&saved.exp.length){$('cv-exp-list').innerHTML='';saved.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});}
+    if(saved.edu&&saved.edu.length){$('cv-edu-list').innerHTML='';saved.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});}
+    if(saved.template){var r=document.querySelector('input[name="cv-tpl"][value="'+saved.template+'"]');if(r)r.checked=true;}
+    if(saved.accent){document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.toggle('sel',x.dataset.color===saved.accent);});}
+  }
+  render();
+})();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Yukarı dön" title="Yukarı dön"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>

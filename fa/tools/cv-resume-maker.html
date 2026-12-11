@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سازنده رزومه — رزومه حرفه‌ای رایگان بسازید | FreeTools</title>
+<meta name="description" content="در چند دقیقه یک رزومه حرفه‌ای بسازید. جزئیات خود را پر کنید، یکی از سه قالب و یک رنگ تأکید را انتخاب کنید، پیش‌نمایش زنده را تماشا کنید، سپس چاپ کنید یا به‌صورت PDF ذخیره کنید. رایگان، بدون ثبت‌نام، همه‌چیز در مرورگر شما اجرا می‌شود.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="سازنده رزومه — رزومه حرفه‌ای رایگان بسازید | FreeTools">
+<meta property="og:description" content="در چند دقیقه یک رزومه حرفه‌ای بسازید. جزئیات خود را پر کنید، یکی از سه قالب و یک رنگ تأکید را انتخاب کنید، پیش‌نمایش زنده را تماشا کنید، سپس چاپ کنید یا به‌صورت PDF ذخیره کنید. رایگان، بدون ثبت‌نام، همه‌چیز در مرورگر شما اجرا می‌شود.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.cv-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cv-form h3{margin:18px 0 8px;font-size:16px}
+.cv-field{margin-bottom:10px}
+.cv-field label{display:block;font-weight:600;font-size:13px;margin:0 0 4px}
+.cv-field input,.cv-field textarea,.cv-field select{width:100%;padding:9px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:14px;font-family:inherit;background:#fff}
+.cv-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cv-block{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:12px;margin-bottom:10px;background:#f8fafc}
+.cv-block .cv-field{margin-bottom:8px}
+.cv-tpl{display:flex;gap:8px;flex-wrap:wrap}
+.cv-tpl label{border:2px solid var(--border,#cbd5e1);border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px;font-weight:600}
+.cv-tpl input{position:absolute;opacity:0}
+.cv-tpl input:checked+span{font-weight:800}
+.cv-tpl label:has(input:checked){border-color:#2563eb;background:#eff6ff}
+.cv-swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.cv-sw{width:32px;height:32px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.cv-sw.sel{border-color:#0f172a}
+.cv-preview-outer{position:sticky;top:12px}
+.cv-page{background:#fff;border:1px solid #cbd5e1;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.12);padding:34px 38px;min-height:600px;font-size:14px;line-height:1.55;color:#1e293b}
+.cv-page h1{font-size:26px;margin:0 0 2px;color:var(--cv-accent,#2563eb)}
+.cv-page .cv-role{font-size:15px;color:#475569;margin:0 0 10px}
+.cv-page .cv-contact{font-size:12.5px;color:#64748b;border-bottom:2px solid var(--cv-accent,#2563eb);padding-bottom:10px;margin-bottom:14px}
+.cv-page h2{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--cv-accent,#2563eb);border-bottom:1px solid #e2e8f0;padding-bottom:4px;margin:18px 0 8px}
+.cv-page h3{font-size:14px;margin:10px 0 0}
+.cv-page .cv-meta{font-size:12.5px;color:#64748b;margin:0 0 4px}
+.cv-page ul{margin:4px 0 8px;padding-left:20px}
+.cv-page .cv-skills{display:flex;flex-wrap:wrap;gap:6px}
+.cv-page .cv-skill{border:1px solid #cbd5e1;border-radius:20px;padding:2px 10px;font-size:12.5px;background:#f8fafc}
+.cv-page.tpl-classic{font-family:Georgia,'Times New Roman',serif}
+.cv-page.tpl-classic h1{color:#1e293b}
+.cv-page.tpl-classic h2{color:#1e293b}
+.cv-page.tpl-minimal h1{color:#0f172a;font-weight:400;letter-spacing:2px}
+.cv-page.tpl-minimal h2{border:none;color:#0f172a;border-left:4px solid var(--cv-accent,#2563eb);padding-left:8px}
+.cv-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+@media(max-width:900px){.cv-wrap{grid-template-columns:1fr}.cv-preview-outer{position:static}}
+@media print{
+  body *{visibility:hidden !important}
+  #cv-preview,#cv-preview *{visibility:visible !important}
+  #cv-preview{position:absolute;top:0;left:0;right:0;box-shadow:none;border:none;padding:0;margin:0}
+  .cv-page{box-shadow:none;border:none;padding:0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "سازنده رزومه",
+      "url": "https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html",
+      "description": "در چند دقیقه یک رزومه حرفه‌ای بسازید. جزئیات خود را پر کنید، یکی از سه قالب و یک رنگ تأکید را انتخاب کنید، پیش‌نمایش زنده را تماشا کنید، سپس چاپ کنید یا به‌صورت PDF ذخیره کنید. رایگان، بدون ثبت‌نام، همه‌چیز در مرورگر شما اجرا می‌شود.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا این سازنده رزومه واقعاً رایگان است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. ساخت، پیش‌نمایش، چاپ و دانلود همه رایگان‌اند، بدون ثبت‌نام، بدون واترمارک و بدون محدودیت در تعداد رزومه‌هایی که می‌سازید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چگونه رزومه‌ام را به‌صورت PDF ذخیره کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "«چاپ / ذخیره به‌صورت PDF» را فشار دهید. در پنجره چاپی که باز می‌شود، «Save as PDF» را به‌عنوان مقصد انتخاب کنید (در Chrome و Edge) یا «Microsoft Print to PDF» (در Windows)، سپس ذخیره کنید. PDF متن واقعی را حفظ می‌کند، پس قابل انتخاب و جستجو است — تصویر نیست."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کدام قالب را انتخاب کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "مدرن برای بیشتر مشاغل بخش خصوصی مناسب است: تمیز، قابل اسکن و روی صفحه و کاغذ کار می‌کند. کلاسیک برای نقش‌های دولتی، دانشگاهی و مالی مناسب است، جایی که ظاهر سنتی انتظار می‌رود. مینیمال برای نقش‌های خلاقانه و طراحی مناسب است، جایی که چیدمان آرام اجازه می‌دهد محتوا سخن بگوید. هر سه همان اطلاعات را دارند، پس می‌توانید در چند ثانیه عوض کنید و مقایسه کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا رزومه من با سیستم‌های ATS کار می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "این قالب‌ها از چیدمان ساده تک‌ستونی با عناوین واقعی و متن ساده استفاده می‌کنند که سیستم‌های ردیابی متقاضی خوب می‌خوانند. از جدول‌ها، جعبه‌های متن و گرافیک در رزومه خودداری کنید، عناوین بخش‌ها را استاندارد نگه دارید (تجربه کاری، تحصیلات، مهارت‌ها) و از پنجره چاپ به‌صورت PDF ذخیره کنید تا متن قابل انتخاب بماند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "رزومه من چقدر طولانی باید باشد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "یک صفحه برای بیشتر مشاغل، حداکثر دو صفحه برای نامزدهای باتجربه. استخدام‌کنندگان در اسکن نخست ثانیه‌ها صرف می‌کنند، پس بی‌رحمانه کوتاه کنید: قوی‌ترین دستاوردها را نگه دارید، مشاغل قدیمی یا نامربوط را حذف کنید و بگذارید خلاصه سخن بگوید. اگر پیش‌نمایش شما به سه صفحه رسید، ابتدا نکته‌ها را کوتاه کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "در خلاصه حرفه‌ای چه بنویسم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "دو یا سه جمله: چند سال تجربه دارید، در چه زمینه‌ای، یک یا دو مهارت قوی شما و نوع نقشی که می‌خواهید. از عبارات خالی مانند «بازیکن تیم سخت‌کوش» پرهیز کنید — بگویید واقعاً چه کردید، مانند «حساب اینستاگرام یک مشتری را در ۱۲ ماه از ۲٬۰۰۰ به ۱۵٬۰۰۰ دنبال‌کننده رساندم»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چگونه نکته‌های دستاورد خوب بنویسم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هر خط را با یک فعل قوی آغاز کنید (افزایش دادم، ساختم، رهبری کردم، کاهش دادم، راه‌اندازی کردم، آموزش دادم)، بگویید چه کردید و در صورت امکان عددی اضافه کنید: چقدر، چند تا، چقدر سریع. «۵ عضو جدید تیم را آموزش دادم» قوی‌تر از «مسئول آموزش» است. یک دستاورد در هر خط رزومه را برای اسکن آسان می‌کند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا باید به رزومه‌ام عکس اضافه کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "به کشور و شغل بستگی دارد. در پاکستان و بیشتر خلیج، عکس حرفه‌ای رایج است و برای بسیاری از نقش‌ها انتظار می‌رود. برای ایالات متحده، بریتانیا و اتحادیه اروپا، عکس‌ها معمولاً حذف می‌شوند. این سازنده رزومه را بدون عکس نگه می‌دارد که انتخاب امن برای درخواست‌های آنلاین و سیستم‌های ATS است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا اطلاعات شخصی من خصوصی است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. رزومه شما فقط در مرورگر خودتان ساخته و ذخیره می‌شود (localStorage). هیچ‌چیز از آنچه تایپ می‌کنید به هیچ سروری بارگذاری نمی‌شود و حسابی وجود ندارد که بتواند آن را نشت دهد. هر کسی که از همان رایانه و مرورگر استفاده کند می‌تواند پیش‌نویس ذخیره‌شده را ببیند، پس در رایانه مشترک آن را پاک کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا می‌توانم برای مشاغل مختلف بیش از یک رزومه بسازم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله — اما این صفحه در هر زمان یک پیش‌نویس نگه می‌دارد. روش عملی این است: یک رزومه را تمام کنید، آن را به‌صورت PDF دانلود کنید، سپس «پاک کردن همه» را فشار دهید و نسخه بعدی را متناسب با شغل بعدی بسازید. تطبیق مهم است: رزومه‌ای که مهارت‌های دقیق آگهی شغل را نام می‌برد بسیار بیشتر از رزومه عمومی خوانده می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اگر هنوز تجربه کاری ندارم چه کار کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "در ذهن خود تحصیلات را اول بگذارید، هرچند ترتیب قالب همان می‌ماند: از خلاصه برای گفتن آنچه خوانده‌اید و آنچه می‌خواهید بیاموزید استفاده کنید، پروژه‌ها، کارآموزی‌ها، کار داوطلبانه و درس‌ها را زیر تجربه فهرست کنید و مهارت‌ها و گواهینامه‌ها را اضافه کنید. یک رزومه کوتاه و صادقانه هر بار بهتر از رزومه پرشده است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا می‌توانم پس از دانلود PDF رزومه را ویرایش کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF یک سند نهایی است، پس به‌جای آن فرم را اینجا ویرایش کنید و دوباره چاپ کنید. دانلود .txt متن ساده‌ای است که می‌توانید هر جا ویرایش کنید. پیش‌نویس شما در همین مرورگر ذخیره می‌ماند، پس می‌توانید بازگردید، یک خط را تغییر دهید و در چند ثانیه یک PDF تازه چاپ کنید."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> ابزارهای رایگان حریم خصوصی</a>
+<button class="nav-toggle" aria-label="منو" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../privacy.html">حریم خصوصی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">خانه</a> / ابزارهای کسب‌وکار / سازنده رزومه</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg> سازنده رزومه</h1><p>در چند دقیقه یک رزومه حرفه‌ای بسازید. فرم را پر کنید، قالب و رنگ را انتخاب کنید، پیش‌نمایش زنده A4 را هنگام تایپ تماشا کنید، سپس چاپ کنید یا به‌صورت PDF ذخیره کنید.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="cv-resume-maker">
+<div class="cv-wrap">
+<div class="cv-form" id="cv-form">
+<div class="field"><label>قالب</label><div class="cv-tpl">
+<label><input type="radio" name="cv-tpl" value="modern" checked><span>مدرن</span></label>
+<label><input type="radio" name="cv-tpl" value="classic"><span>کلاسیک</span></label>
+<label><input type="radio" name="cv-tpl" value="minimal"><span>مینیمال</span></label>
+</div></div>
+<div class="field"><label>رنگ تأکید</label><div class="cv-swatches">
+<button type="button" class="cv-sw sel" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+<button type="button" class="cv-sw" data-color="#0d9488" style="background:#0d9488" aria-label="Teal"></button>
+<button type="button" class="cv-sw" data-color="#334155" style="background:#334155" aria-label="Slate"></button>
+<button type="button" class="cv-sw" data-color="#9f1239" style="background:#9f1239" aria-label="Burgundy"></button>
+<button type="button" class="cv-sw" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
+<button type="button" class="cv-sw" data-color="#b45309" style="background:#b45309" aria-label="Amber"></button>
+</div></div>
+<h3>اطلاعات شخصی</h3>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-name">نام کامل</label><input type="text" id="cv-name" placeholder="عایشه خان"></div>
+<div class="cv-field"><label for="cv-title">عنوان شغلی</label><input type="text" id="cv-title" placeholder="متخصص بازاریابی دیجیتال"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-email">ایمیل</label><input type="email" id="cv-email" placeholder="you@example.com"></div>
+<div class="cv-field"><label for="cv-phone">تلفن</label><input type="tel" id="cv-phone" placeholder="+92 300 1234567"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-location">مکان</label><input type="text" id="cv-location" placeholder="لاهور، پاکستان"></div>
+<div class="cv-field"><label for="cv-link">وب‌سایت / لینکدین</label><input type="text" id="cv-link" placeholder="linkedin.com/in/yourname"></div>
+</div>
+<h3>خلاصه حرفه‌ای</h3>
+<div class="cv-field"><textarea id="cv-summary" rows="4" placeholder="دو یا سه جمله درباره تجربه، قوی‌ترین مهارت‌ها و نوع نقشی که می‌خواهید."></textarea></div>
+<h3>تجربه کاری</h3>
+<div id="cv-exp-list"></div>
+<button class="btn secondary" type="button" id="cv-add-exp">+ افزودن تجربه</button>
+<h3>تحصیلات</h3>
+<div id="cv-edu-list"></div>
+<button class="btn secondary" type="button" id="cv-add-edu">+ افزودن تحصیلات</button>
+<h3>مهارت‌ها</h3>
+<div class="cv-field"><textarea id="cv-skills" rows="3" placeholder="مهارت‌ها را با ویرگول جدا کنید: بازاریابی شبکه‌های اجتماعی، نویسندگی محتوا، Google Ads"></textarea></div>
+<h3>زبان‌ها</h3>
+<div class="cv-field"><input type="text" id="cv-languages" placeholder="اردو (زبان مادری)، انگلیسی (روان)"></div>
+<h3>گواهینامه‌ها</h3>
+<div class="cv-field"><textarea id="cv-certs" rows="3" placeholder="هر خط یک گواهینامه، با سال اگر می‌دانید."></textarea></div>
+<div class="btn-row" style="margin-top:16px">
+<button class="btn" type="button" id="cv-print">چاپ / ذخیره به‌صورت PDF</button>
+<button class="btn secondary" type="button" id="cv-download">دانلود .txt</button>
+<button class="btn secondary" type="button" id="cv-sample">پر کردن داده نمونه</button>
+<button class="btn secondary" type="button" id="cv-clear">پاک کردن همه</button>
+</div>
+<p class="cv-status" id="cv-status" aria-live="polite"></p>
+<p class="mc-sub">رزومه شما فقط در همین مرورگر به‌طور خودکار ذخیره می‌شود (localStorage). هیچ‌چیز به هیچ سروری بارگذاری نمی‌شود. برای ذخیره به‌صورت PDF، «چاپ / ذخیره به‌صورت PDF» را فشار دهید و در پنجره چاپ «Save as PDF» را انتخاب کنید.</p>
+</div>
+<div class="cv-preview-outer">
+<h3 style="margin:0 0 10px">پیش‌نمایش زنده</h3>
+<div class="cv-page tpl-modern" id="cv-preview"></div>
+</div>
+</div>
+</div>
+<div class="howto"><h2>نحوه استفاده از سازنده رزومه</h2><ol><li><strong>یک قالب انتخاب کنید</strong> — مدرن (سربرگ رنگی و بخش‌های تمیز)، کلاسیک (چیدمان سنتی با فونت سریف برای نقش‌های دولتی، دانشگاهی و مالی)، یا مینیمال (چیدمان آرام با تأکید در سمت چپ هر عنوان). بدون تایپ مجدد، هر زمان که خواستید عوض کنید.</li><li><strong>یک رنگ تأکید انتخاب کنید</strong> که با شغل یا سبک شما مطابقت دارد. رنگ برای نام، عناوین بخش‌ها و جداکننده‌ها استفاده می‌شود.</li><li><strong>اطلاعات شخصی خود را پر کنید</strong> — نام، عنوان شغلی، ایمیل، تلفن، مکان و پیوند لینکدین یا وب‌سایت. ایمیل را حرفه‌ای نگه دارید و شماره تلفنی را بگذارید که واقعاً پاسخ می‌دهید.</li><li><strong>یک خلاصه حرفه‌ای دو یا سه جمله‌ای بنویسید</strong>: سال‌های تجربه، قوی‌ترین مهارت‌ها و نوع نقشی که می‌خواهید. این نخستین چیزی است که استخدام‌کننده می‌خواند، پس آن را مشخص کنید.</li><li><strong>تجربه کاری خود را اضافه کنید</strong> — برای هر شغل یک بلوک، جدیدترین اول. هر خط یک دستاورد بگذارید و هر خط را با یک فعل قوی آغاز کنید و در صورت امکان با یک عدد: «فروش را ۲۰٪ افزایش دادم» بهتر از «مسئول فروش» است.</li><li><strong>تحصیلات خود را اضافه کنید</strong> — مدرک، مدرسه و سال. گواهینامه‌ها و زبان‌ها را در بخش‌های خودشان اضافه کنید.</li><li><strong>پیش‌نمایش زنده سمت راست را تماشا کنید</strong> که هنگام تایپ به‌روز می‌شود. وقتی درست به نظر رسید، <strong>«چاپ / ذخیره به‌صورت PDF»</strong> را فشار دهید و در پنجره چاپ «Save as PDF» را انتخاب کنید. PDF متن واقعی و قابل انتخاب را حفظ می‌کند.</li><li><strong>داده نمونه را امتحان کنید</strong> تا یک رزومه کامل را یکجا ببینید، سپس آن را با جزئیات خودتان جایگزین کنید. کار شما به‌طور خودکار در همین مرورگر ذخیره می‌شود، پس می‌توانید بازگردید و ویرایش را ادامه دهید.</li></ol></div>
+<div class="faq"><h2>سوالات پرتکرار</h2><details><summary>آیا این سازنده رزومه واقعاً رایگان است؟</summary><p>بله. ساخت، پیش‌نمایش، چاپ و دانلود همه رایگان‌اند، بدون ثبت‌نام، بدون واترمارک و بدون محدودیت در تعداد رزومه‌هایی که می‌سازید.</p></details><details><summary>چگونه رزومه‌ام را به‌صورت PDF ذخیره کنم؟</summary><p>«چاپ / ذخیره به‌صورت PDF» را فشار دهید. در پنجره چاپی که باز می‌شود، «Save as PDF» را به‌عنوان مقصد انتخاب کنید (در Chrome و Edge) یا «Microsoft Print to PDF» (در Windows)، سپس ذخیره کنید. PDF متن واقعی را حفظ می‌کند، پس قابل انتخاب و جستجو است — تصویر نیست.</p></details><details><summary>کدام قالب را انتخاب کنم؟</summary><p>مدرن برای بیشتر مشاغل بخش خصوصی مناسب است: تمیز، قابل اسکن و روی صفحه و کاغذ کار می‌کند. کلاسیک برای نقش‌های دولتی، دانشگاهی و مالی مناسب است، جایی که ظاهر سنتی انتظار می‌رود. مینیمال برای نقش‌های خلاقانه و طراحی مناسب است، جایی که چیدمان آرام اجازه می‌دهد محتوا سخن بگوید. هر سه همان اطلاعات را دارند، پس می‌توانید در چند ثانیه عوض کنید و مقایسه کنید.</p></details><details><summary>آیا رزومه من با سیستم‌های ATS کار می‌کند؟</summary><p>این قالب‌ها از چیدمان ساده تک‌ستونی با عناوین واقعی و متن ساده استفاده می‌کنند که سیستم‌های ردیابی متقاضی خوب می‌خوانند. از جدول‌ها، جعبه‌های متن و گرافیک در رزومه خودداری کنید، عناوین بخش‌ها را استاندارد نگه دارید (تجربه کاری، تحصیلات، مهارت‌ها) و از پنجره چاپ به‌صورت PDF ذخیره کنید تا متن قابل انتخاب بماند.</p></details><details><summary>رزومه من چقدر طولانی باید باشد؟</summary><p>یک صفحه برای بیشتر مشاغل، حداکثر دو صفحه برای نامزدهای باتجربه. استخدام‌کنندگان در اسکن نخست ثانیه‌ها صرف می‌کنند، پس بی‌رحمانه کوتاه کنید: قوی‌ترین دستاوردها را نگه دارید، مشاغل قدیمی یا نامربوط را حذف کنید و بگذارید خلاصه سخن بگوید. اگر پیش‌نمایش شما به سه صفحه رسید، ابتدا نکته‌ها را کوتاه کنید.</p></details><details><summary>در خلاصه حرفه‌ای چه بنویسم؟</summary><p>دو یا سه جمله: چند سال تجربه دارید، در چه زمینه‌ای، یک یا دو مهارت قوی شما و نوع نقشی که می‌خواهید. از عبارات خالی مانند «بازیکن تیم سخت‌کوش» پرهیز کنید — بگویید واقعاً چه کردید، مانند «حساب اینستاگرام یک مشتری را در ۱۲ ماه از ۲٬۰۰۰ به ۱۵٬۰۰۰ دنبال‌کننده رساندم».</p></details><details><summary>چگونه نکته‌های دستاورد خوب بنویسم؟</summary><p>هر خط را با یک فعل قوی آغاز کنید (افزایش دادم، ساختم، رهبری کردم، کاهش دادم، راه‌اندازی کردم، آموزش دادم)، بگویید چه کردید و در صورت امکان عددی اضافه کنید: چقدر، چند تا، چقدر سریع. «۵ عضو جدید تیم را آموزش دادم» قوی‌تر از «مسئول آموزش» است. یک دستاورد در هر خط رزومه را برای اسکن آسان می‌کند.</p></details><details><summary>آیا باید به رزومه‌ام عکس اضافه کنم؟</summary><p>به کشور و شغل بستگی دارد. در پاکستان و بیشتر خلیج، عکس حرفه‌ای رایج است و برای بسیاری از نقش‌ها انتظار می‌رود. برای ایالات متحده، بریتانیا و اتحادیه اروپا، عکس‌ها معمولاً حذف می‌شوند. این سازنده رزومه را بدون عکس نگه می‌دارد که انتخاب امن برای درخواست‌های آنلاین و سیستم‌های ATS است.</p></details><details><summary>آیا اطلاعات شخصی من خصوصی است؟</summary><p>بله. رزومه شما فقط در مرورگر خودتان ساخته و ذخیره می‌شود (localStorage). هیچ‌چیز از آنچه تایپ می‌کنید به هیچ سروری بارگذاری نمی‌شود و حسابی وجود ندارد که بتواند آن را نشت دهد. هر کسی که از همان رایانه و مرورگر استفاده کند می‌تواند پیش‌نویس ذخیره‌شده را ببیند، پس در رایانه مشترک آن را پاک کنید.</p></details><details><summary>آیا می‌توانم برای مشاغل مختلف بیش از یک رزومه بسازم؟</summary><p>بله — اما این صفحه در هر زمان یک پیش‌نویس نگه می‌دارد. روش عملی این است: یک رزومه را تمام کنید، آن را به‌صورت PDF دانلود کنید، سپس «پاک کردن همه» را فشار دهید و نسخه بعدی را متناسب با شغل بعدی بسازید. تطبیق مهم است: رزومه‌ای که مهارت‌های دقیق آگهی شغل را نام می‌برد بسیار بیشتر از رزومه عمومی خوانده می‌شود.</p></details><details><summary>اگر هنوز تجربه کاری ندارم چه کار کنم؟</summary><p>در ذهن خود تحصیلات را اول بگذارید، هرچند ترتیب قالب همان می‌ماند: از خلاصه برای گفتن آنچه خوانده‌اید و آنچه می‌خواهید بیاموزید استفاده کنید، پروژه‌ها، کارآموزی‌ها، کار داوطلبانه و درس‌ها را زیر تجربه فهرست کنید و مهارت‌ها و گواهینامه‌ها را اضافه کنید. یک رزومه کوتاه و صادقانه هر بار بهتر از رزومه پرشده است.</p></details><details><summary>آیا می‌توانم پس از دانلود PDF رزومه را ویرایش کنم؟</summary><p>PDF یک سند نهایی است، پس به‌جای آن فرم را اینجا ویرایش کنید و دوباره چاپ کنید. دانلود .txt متن ساده‌ای است که می‌توانید هر جا ویرایش کنید. پیش‌نویس شما در همین مرورگر ذخیره می‌ماند، پس می‌توانید بازگردید، یک خط را تغییر دهید و در چند ثانیه یک PDF تازه چاپ کنید.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>سازنده رزومه — راهنمای کامل</h2>
+<h3>رزومه چیست و این ابزار برای چیست؟</h3>
+<p>رزومه — curriculum vitae یا resume — سندی کوتاه است که به کارفرما می‌گوید شما کیستید، چه کاری می‌توانید انجام دهید و چرا باید با شما مصاحبه کند. معمولاً نخستین چیزی است که استخدام‌کننده می‌بیند و اغلب تنها چیزی است که پیش از تصمیم‌گیری می‌بیند. این ابزار آن سند را برای شما می‌سازد: فرمی را پر کنید، قالبی را انتخاب کنید، پیش‌نمایش زنده را تماشا کنید و یک PDF تمیز چاپ کنید. بدون مهارت طراحی، بدون دست‌وپنجه نرم کردن با Word، بدون پرداخت و بدون حساب.</p>
+<p>یک رزومه خوب داستان زندگی نیست. سندی فروش یک یا دو صفحه‌ای است که به سه سؤال سریع پاسخ می‌دهد: آیا این شخص می‌تواند کار را انجام دهد، آیا پیش از این انجام داده است و آیا تماس با او آسان است؟ همه‌چیز در صفحه باید به یکی از آن سه سؤال خدمت کند. هر چیزی که چنین نمی‌کند — پاراگراف‌های طولانی، مشاغل نامربوط از ده سال پیش، سرگرمی‌هایی که کسی درباره آن‌ها نپرسیده — رزومه را ضعیف‌تر می‌کند، نه قوی‌تر.</p>
+<h3>سه قالب و زمان استفاده از هر یک</h3>
+<p><strong>مدرن</strong> پیش‌فرض است و برای بیشتر مشاغل بخش خصوصی مناسب است. از نام رنگی و عناوین بخش‌ها، فاصله سخاوتمندانه و یک ستون تمیز استفاده می‌کند، پس استخدام‌کننده می‌تواند آن را در چند ثانیه روی صفحه یا کاغذ اسکن کند. برای بازاریابی، فروش، فناوری اطلاعات، خدمات مشتری، تدریس و بیشتر نقش‌های اداری کار می‌کند.</p>
+<p><strong>کلاسیک</strong> از فونت سریف و چیدمان سنتی استفاده می‌کند. برای مشاغل دولتی، پست‌های دانشگاهی، بانکداری و مالی مناسب است و هر نقشی که خواننده در آن سند رسمی انتظار دارد. اگر آگهی شغل رسمی به نظر رسید، کلاسیک انتخاب امن است.</p>
+<p><strong>مینیمال</strong> طراحی را تقریباً به هیچ می‌رساند: نامی ساده، خطوط نازک و نوار تأکید روی هر عنوان. برای نقش‌های خلاقانه، طراحی و نویسندگی مناسب است، جایی که چیدمان باید کنار برود و محتوا سخن بگوید. هر سه قالب دقیقاً همان اطلاعات را دارند، پس تغییر دادن هیچ هزینه‌ای ندارد — هر سه را امتحان کنید و آن را نگه دارید که برای شغلی که می‌خواهید بهترین خوانده می‌شود.</p>
+<h3>چگونه خلاصه حرفه‌ای بنویسیم که خوانده شود؟</h3>
+<p>خلاصه در بالا قرار دارد و نخستین چیزی است که استخدام‌کننده می‌خواند، پس وزن بیشتری نسبت به هر بخش دیگر دارد. دو یا سه جمله کافی است. بگویید چند سال تجربه دارید و در چه زمینه‌ای، یک یا دو مهارت قوی خود را نام ببرید و بگویید چه نوع نقشی می‌خواهید. مشخص باشید: «بازاریاب دیجیتال با ۴ سال تجربه در رشد برندهای کسب‌وکار کوچک در شبکه‌های اجتماعی، ماهر در تبلیغات Meta و تحلیل» به خواننده چیزی می‌گوید. «بازیکن تیم سخت‌کوش و باانگیزه که به دنبال موقعیتی چالش‌برانگیز است» به آن‌ها چیزی نمی‌گوید، زیرا هر متقاضی آن را می‌نویسد.</p>
+<p>اگر فارغ‌التحصیل تازه هستید، خلاصه جایی است که می‌گویید چه خوانده‌اید، هم‌اکنون چه کاری می‌توانید انجام دهید و چه چیزی می‌خواهید بیاموزید. «فارغ‌التحصیل تازه BBA با مهارت‌های قوی Excel و Canva، به دنبال نقش بازاریابی جوان» صادقانه و مفید است. هرگز برای تازه بودن عذرخواهی نکنید — به‌جای آن بگویید چه چیزی می‌آورید.</p>
+<h3>تجربه کاری: دستاوردها، نه وظایف</h3>
+<p>رایج‌ترین اشتباه رزومه فهرست کردن وظایف به‌جای دستاوردها است. «مسئول شبکه‌های اجتماعی» یک شغل را توصیف می‌کند؛ «حساب اینستاگرام یک مشتری را در ۱۲ ماه از ۲٬۰۰۰ به ۱۵٬۰۰۰ دنبال‌کننده رساندم» یک نتیجه را توصیف می‌کند. استخدام‌کنندگان نتیجه استخدام می‌کنند. برای هر شغل، سه تا پنج نکته بنویسید، جدیدترین شغل اول، هر یک با یک فعل قوی آغاز شود — افزایش دادم، ساختم، رهبری کردم، کاهش دادم، راه‌اندازی کردم، آموزش دادم — و هر زمان که می‌توانید عددی اضافه کنید: چقدر، چند تا، چقدر سریع، چند بار.</p>
+<p>یک دستاورد در هر خط رزومه را قابل اسکن نگه می‌دارد. اگر نکته‌ای به سه خط رسید، آن را نصف کنید. اگر عددی پیدا نکردید، به‌جای آن از جزئیات ملموس استفاده کنید: نام یک ابزار، اندازه یک تیم، نام یک مشتری. و ترتیب را صادقانه نگه دارید: جدیدترین شغل اول، زیرا آن تجربه‌ای است که برای کارفرمای بعدی بیشترین اهمیت را دارد.</p>
+<h3>تحصیلات، مهارت‌ها، زبان‌ها و گواهینامه‌ها</h3>
+<p>تحصیلات را جدیدترین اول فهرست کنید: مدرک، مدرسه و سال. فارغ‌التحصیلان تازه باید تحصیلات را در ذهن خود نزدیک بالا نگه دارند، هرچند این قالب ترتیب ثابتی را حفظ می‌کند — خلاصه می‌تواند خواننده را به آن اشاره دهد. گواهینامه‌های مرتبط با شغل را با سال اضافه کنید و دوره‌های کوتاهی را که چیزی اضافه نمی‌کنند حذف کنید. مهارت‌ها باید ابزارها و توانایی‌های مشخص باشند، نه ویژگی‌های مبهم: «Google Ads، Meta Ads، Canva، مبانی SEO» مفید است؛ «ارتباطات، کار تیمی، رهبری» نیست، زیرا همه آن‌ها را ادعا می‌کنند و هیچ‌کس نمی‌تواند آن‌ها را از رزومه تأیید کند.</p>
+<p>زبان‌ها مهم‌تر از آن چیزی هستند که بیشتر مردم فکر می‌کنند. در پاکستان، اردو و انگلیسی انتظار می‌روند؛ افزودن پنجابی، پشتو، سندی یا زبان دیگری می‌تواند واقعاً برای نقش‌های روبه‌روی مشتری کمک کند. سطح خود را صادقانه بیان کنید — زبان مادری، روان، مکالمه — زیرا مصاحبه‌کننده ممکن است آن را بیازماید.</p>
+<h3>یک صفحه یا دو صفحه؟ رزومه چقدر طولانی باید باشد؟</h3>
+<p>یک صفحه برای بیشتر مشاغل، حداکثر دو صفحه برای نامزدهای باتجربه. استخدام‌کنندگان در اسکن نخست ثانیه‌ها صرف می‌کنند و رزومه سه صفحه‌ای از متقاضی جوان نشان می‌دهد هیچ‌چیز حذف نشده است. آزمون ساده است: اگر خطی به شما در گرفتن این شغل مشخص کمک نمی‌کند، آن را حذف کنید. مشاغل قدیمی از ده سال پیش، نتایج مدرسه پیش از دانشگاه و فهرست‌های طولانی دوره‌های کوتاه نخستین چیزهایی هستند که می‌روند. اگر پیش‌نمایش طولانی شد، پیش از کوچک کردن فونت نکته‌ها را کوتاه کنید — متن کوچکی که هیچ‌کس نمی‌خواند بدتر از رزومه کوتاه‌تر است.</p>
+<h3>تطبیق رزومه با هر شغل</h3>
+<p>یک رزومه عمومی نتایج عمومی می‌دهد. پیش از درخواست، آگهی شغل را یک بار بخوانید و مهارت‌هایی را که نام می‌برد زیرخط‌دار کنید. سپس خلاصه و نکته‌های بالای خود را تغییر دهید تا از آن کلمات دقیق استفاده کنند و تجربه مطابق را به بالای هر بخش منتقل کنید. این ناصادقانه نیست — ترجمه است: شما به کارفرما بخش‌هایی از تجربه واقعی خود را نشان می‌دهید که با آنچه خواسته‌اند مطابقت دارد. رزومه‌ای که در ده دقیقه تطبیق داده شده بسیار بیشتر از رزومه عمومی فرستاده‌شده به پنجاه شغل خوانده می‌شود.</p>
+<p>این صفحه در هر زمان یک پیش‌نویس نگه می‌دارد، پس گردش کار عملی این است: یک رزومه را تمام کنید، آن را به‌صورت PDF چاپ کنید، سپس «پاک کردن همه» را فشار دهید و نسخه بعدی را برای شغل بعدی بسازید. PDFها را در پوشه‌ای با نام شغل نگه دارید تا همیشه بدانید کدام نسخه را کجا فرستاده‌اید.</p>
+<h3>ATS: نخست عبور از نرم‌افزار</h3>
+<p>بسیاری از شرکت‌ها رزومه‌ها را با نرم‌افزاری به نام سیستم ردیابی متقاضی (ATS) پیش از آنکه انسانی آن‌ها را ببیند فیلتر می‌کنند. این قالب‌ها برای آن ساخته شده‌اند: چیدمان ساده تک‌ستونی، عناوین بخش استاندارد (تجربه کاری، تحصیلات، مهارت‌ها)، متن واقعی به‌جای تصاویر و بدون جدول یا جعبه متن. از پنجره چاپ به‌صورت PDF ذخیره کنید تا متن قابل انتخاب و جستجو بماند. از ترفندهای فاخر پرهیز کنید — ستون‌ها، گرافیک‌ها، فونت‌های غیرمعمول و سربرگ‌هایی با جزئیات تماس شما همه نرم‌افزار را گیج می‌کنند و می‌توانند رزومه خوب را پیش از خواندن شخص رد کنند.</p>
+<h3>اشتباهات رایج رزومه که باید از آن‌ها پرهیز کنید</h3>
+<p><strong>خطاهای املایی و دستوری.</strong> یک اشتباه تایپی می‌تواند درخواست را پایان دهد، زیرا بی‌دقتی را نشان می‌دهد. پیش‌نمایش را پیش از چاپ یک بار با صدای بلند بخوانید — گوش شما آنچه را چشم شما از دست می‌دهد می‌گیرد.</p>
+<p><strong>ایمیل غیرحرفه‌ای.</strong> از نشانی با نام خودتان استفاده کنید. لقب سرگرم‌کننده دوران مدرسه به درخواست شغلی تعلق ندارد.</p>
+<p><strong>دروغ گفتن یا اغراق کردن.</strong> کارفرمایان بررسی می‌کنند. مهارت ادعاشده‌ای که نمی‌توانید در مصاحبه نشان دهید بدتر از مهارت گمشده است.</p>
+<p><strong>جزئیات شخصی بیش از حد.</strong> تاریخ تولد، شماره شناسه، وضعیت تأهل و دین در رزومه مدرن ضروری نیستند و می‌توانند تعصب را دعوت کنند. رزومه را به آنچه شغل نیاز دارد محدود کنید: نام، تماس، تجربه، تحصیلات، مهارت‌ها.</p>
+<p><strong>یک رزومه برای هر شغل.</strong> آن را تطبیق دهید. ده دقیقه تطبیق بهتر از پنجاه درخواست عمومی است.</p>
+<p><strong>افعال ضعیف و عبارات خالی.</strong> «مسئول» را با آنچه واقعاً انجام دادید جایگزین کنید و عباراتی مانند «بازیکن تیم سخت‌کوش» را حذف کنید مگر اینکه بتوانید آن‌ها را با نتیجه ثابت کنید.</p>
+<h3>عکس در رزومه: بله یا خیر؟</h3>
+<p>به کشور و شغل بستگی دارد. در پاکستان و بیشتر خلیج، عکس حرفه‌ای رایج است و اغلب انتظار می‌رود، به‌ویژه برای نقش‌های روبه‌روی مشتری و تدریس. برای ایالات متحده، بریتانیا و اتحادیه اروپا، عکس‌ها معمولاً حذف می‌شوند و برخی کارفرمایان برای جلوگیری از تعصب آن‌ها را حذف می‌کنند. این سازنده رزومه را بدون عکس نگه می‌دارد که انتخاب امن برای درخواست‌های آنلاین و سیستم‌های ATS است. اگر آگهی شغل به‌طور خاص عکس خواست، آن را جداگانه پیوست کنید تا اینکه در رزومه جاسازی کنید.</p>
+<h3>پس از رزومه: مصاحبه و پیگیری</h3>
+<p>یک رزومه مصاحبه را برای شما می‌گیرد؛ شغل را نمی‌گیرد. برای هر دستاورد در رزومه یک داستان کوتاه آماده کنید — مشکل چه بود، چه کردید و چه اتفاقی افتاد — زیرا مصاحبه‌کنندگان دقیقاً همین را می‌پرسند. یک نسخه چاپی از همان رزومه‌ای را که فرستاده‌اید بیاورید تا پاسخ‌های شما با کاغذ جلوی آن‌ها مطابقت داشته باشد. و پس از مصاحبه، همان روز یک ایمیل تشکر کوتاه بفرستید: نادر است، به یاد می‌ماند و هیچ هزینه‌ای ندارد.</p>
+<h3>حریم خصوصی: رزومه شما روی دستگاه شما می‌ماند</h3>
+<p>همه‌چیز در این صفحه در مرورگر شما اجرا می‌شود. جزئیات شما فقط در حافظه محلی همین مرورگر ذخیره می‌شود تا بتوانید بازگردید و ویرایش را ادامه دهید و هیچ‌چیز به هیچ سروری بارگذاری نمی‌شود. این مهم است، زیرا رزومه شماره تلفن، ایمیل و سابقه کاری شما را دارد. تنها نسخه‌هایی که از صفحه خارج می‌شوند PDFای است که چاپ می‌کنید و فایل .txtای است که دانلود می‌کنید. در رایانه مشترک، وقتی تمام شد «پاک کردن همه» را فشار دهید.</p>
+<h3>چاپ و ذخیره به‌صورت PDF، گام‌به‌گام</h3>
+<p>«چاپ / ذخیره به‌صورت PDF» را فشار دهید. در پنجره چاپ، «Save as PDF» را به‌عنوان مقصد انتخاب کنید (Chrome و Edge) یا «Microsoft Print to PDF» (Windows). پیش‌نمایش را بررسی کنید: یک صفحه ایده‌آل است، دو صفحه خوب است و حاشیه‌ها باید کل رزومه را بدون بریدن چیزی نشان دهند. فایل را با نامی واضح ذخیره کنید، مانند «Ayesha-Khan-CV-Marketing.pdf»، تا استخدام‌کننده بتواند بعداً آن را پیدا کند. PDF متن واقعی و قابل انتخاب را حفظ می‌کند — تصویر نیست — پس با سیستم‌های ATS کار می‌کند و استخدام‌کننده می‌تواند نشانی ایمیل شما را مستقیماً از آن کپی کند.</p>
+</div>
+<div class="related"><h2>ابزارهای مرتبط</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>شمارنده کلمات</h3><p>کلمات، نویسه‌ها، جملات و زمان خواندن را در هر متنی بشمارید.</p></a><a class="tool-card" href="./bio-generator.html"><h3>سازنده بیو</h3><p>بیوهای کوتاه حرفه‌ای برای پروفایل‌ها و صفحات بنویسید.</p></a><a class="tool-card" href="./text-to-speech.html"><h3>متن به گفتار</h3><p>به هر متنی که در مرورگر شما با صدای بلند خوانده می‌شود گوش دهید.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخرین به‌روزرسانی: 11 دسامبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> ابزارهای رایگان حریم خصوصی</h4><p>90 ابزار رایگان آنلاین. بدون ثبت نام — همه چیز در مرورگر شما اجرا می شود.</p></div>
+<div><h4>محبوب</h4><a href="./image-compressor.html">فشرده ساز تصویر</a><a href="./word-counter.html">شمارنده کلمات</a><a href="./password-generator.html">سازنده رمز عبور</a><a href="./pdf-merger.html">ادغام PDF</a><a href="./age-calculator.html">محاسبه گر سن</a></div>
+<div><h4>سایت</h4><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../request.html">درخواست ابزار</a><a href="../privacy.html">حریم خصوصی</a><a href="../terms.html">شرایط استفاده</a><a href="../disclaimer.html">سلب مسئولیت</a></div>
+</div>
+<div class="foot-note">© 2026 ابزارهای رایگان حریم خصوصی — همه ابزارها 100% در مرورگر شما اجرا می شوند.<br>آماده شده <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"yourName": "نام شما", "yourTitle": "عنوان شغلی شما", "secSummary": "خلاصه حرفه‌ای", "secExp": "تجربه کاری", "secEdu": "تحصیلات", "secSkills": "مهارت‌ها", "secLang": "زبان‌ها", "secCerts": "گواهینامه‌ها", "emptyPreview": "فرم سمت چپ را پر کنید و رزومه شما اینجا نمایش داده می‌شود.", "jobTitle": "عنوان شغلی", "company": "شرکت", "dates": "تاریخ‌ها", "achievements": "دستاوردها — هر خط یکی", "achPlaceholder": "فروش را در یک سال ۲۰٪ افزایش دادم\n۵ عضو جدید تیم را آموزش دادم", "remove": "حذف", "degree": "مدرک / صلاحیت", "school": "مدرسه / دانشگاه", "year": "سال", "downloaded": "رزومه به‌صورت cv.txt دانلود شد. برای PDF قالب‌بندی‌شده از «چاپ / ذخیره به‌صورت PDF» استفاده کنید.", "sample": {"name": "عایشه خان", "title": "متخصص بازاریابی دیجیتال", "email": "ayesha.khan@example.com", "phone": "+92 300 1234567", "location": "لاهور، پاکستان", "link": "linkedin.com/in/ayeshakhan", "summary": "بازاریاب دیجیتال نتیجه‌محور با ۴ سال تجربه در رشد برندهای کسب‌وکار کوچک در شبکه‌های اجتماعی. ماهر در برنامه‌ریزی محتوا، تبلیغات پولی و تحلیل، با سابقه دو برابر کردن تعامل برای سه مشتری محلی.", "skills": "بازاریابی شبکه‌های اجتماعی، نویسندگی محتوا، Google Ads، Meta Ads، مبانی SEO، Canva، بازاریابی ایمیلی", "languages": "اردو (زبان مادری)، انگلیسی (روان)، پنجابی (مکالمه)", "certs": "گواهینامه بازاریابی دیجیتال Google (۲۰۲۳)\nهمکار بازاریابی دیجیتال دارای گواهینامه Meta (۲۰۲۴)", "exp": [{"job": "متخصص بازاریابی دیجیتال", "company": "Bright Media، لاهور", "dates": "۲۰۲۲ - اکنون", "desc": "حساب‌های شبکه‌های اجتماعی ۸ مشتری را مدیریت می‌کنم\nدنبال‌کنندگان اینستاگرام یک مشتری را در ۱۲ ماه از ۲٬۰۰۰ به ۱۵٬۰۰۰ رساندم\nکمپین‌های تبلیغاتی Meta را با بازگشت متوسط ۴ برابر هزینه تبلیغات اجرا می‌کنم"}, {"job": "مسئول شبکه‌های اجتماعی", "company": "TechHub، لاهور", "dates": "۲۰۲۰ - ۲۰۲۲", "desc": "تقویم‌های محتوای هفتگی برای ۵ برند ساختم\nتعامل متوسط پست را ۶۰٪ افزایش دادم\nتوضیحات محصول را برای وب‌سایت شرکت نوشتم"}], "edu": [{"degree": "BBA (بازاریابی)", "school": "دانشگاه پنجاب، لاهور", "year": "۲۰۲۰"}, {"degree": "متوسطه (بازرگانی)", "school": "کالج دولتی، لاهور", "year": "۲۰۱۶"}]}};
+var KEY='cv_maker_data_v1';
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function lines(t){return String(t||'').split(/\n/).map(function(x){return x.trim();}).filter(Boolean);}
+function collect(){
+  var d={name:$('cv-name').value,email:$('cv-email').value,phone:$('cv-phone').value,
+    location:$('cv-location').value,link:$('cv-link').value,title:$('cv-title').value,
+    summary:$('cv-summary').value,skills:$('cv-skills').value,languages:$('cv-languages').value,
+    certs:$('cv-certs').value,
+    template:document.querySelector('input[name="cv-tpl"]:checked').value,
+    accent:document.querySelector('.cv-sw.sel')?document.querySelector('.cv-sw.sel').dataset.color:'#2563eb',
+    exp:[],edu:[]};
+  document.querySelectorAll('.cv-exp').forEach(function(b){
+    d.exp.push({job:b.querySelector('.e-job').value,company:b.querySelector('.e-company').value,
+      dates:b.querySelector('.e-dates').value,desc:b.querySelector('.e-desc').value});
+  });
+  document.querySelectorAll('.cv-edu').forEach(function(b){
+    d.edu.push({degree:b.querySelector('.d-degree').value,school:b.querySelector('.d-school').value,
+      year:b.querySelector('.d-year').value});
+  });
+  return d;
+}
+function render(){
+  var d=collect();
+  var h='';
+  h+='<h1>'+esc(d.name||S.yourName)+'</h1>';
+  h+='<p class="cv-role">'+esc(d.title||S.yourTitle)+'</p>';
+  var contact=[d.email,d.phone,d.location,d.link].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ');
+  h+='<p class="cv-contact">'+contact+'</p>';
+  if(d.summary.trim()){h+='<h2>'+S.secSummary+'</h2><p>'+esc(d.summary)+'</p>';}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){
+    h+='<h2>'+S.secExp+'</h2>';
+    exps.forEach(function(e){
+      h+='<h3>'+esc(e.job)+(e.company?' — '+esc(e.company):'')+'</h3>';
+      if(e.dates)h+='<p class="cv-meta">'+esc(e.dates)+'</p>';
+      var bl=lines(e.desc);
+      if(bl.length){h+='<ul>'+bl.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+    });
+  }
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){
+    h+='<h2>'+S.secEdu+'</h2>';
+    edus.forEach(function(e){
+      h+='<h3>'+esc(e.degree)+'</h3>';
+      h+='<p class="cv-meta">'+esc(e.school)+(e.year?' — '+esc(e.year):'')+'</p>';
+    });
+  }
+  var sk=lines(d.skills.replace(/,/g,'\n'));
+  if(sk.length){h+='<h2>'+S.secSkills+'</h2><div class="cv-skills">'+sk.map(function(x){return '<span class="cv-skill">'+esc(x)+'</span>';}).join('')+'</div>';}
+  var lg=lines(d.languages.replace(/,/g,'\n'));
+  if(lg.length){h+='<h2>'+S.secLang+'</h2><p>'+lg.map(esc).join(', ')+'</p>';}
+  var ct=lines(d.certs);
+  if(ct.length){h+='<h2>'+S.secCerts+'</h2><ul>'+ct.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+  var pv=$('cv-preview');
+  pv.innerHTML=h||'<p>'+S.emptyPreview+'</p>';
+  pv.className='cv-page tpl-'+d.template;
+  pv.style.setProperty('--cv-accent',d.accent);
+  try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}
+}
+function expBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-exp';
+  div.innerHTML='<div class="cv-field"><label>'+S.jobTitle+'</label><input type="text" class="e-job" value="'+esc(v.job||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.company+'</label><input type="text" class="e-company" value="'+esc(v.company||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.dates+'</label><input type="text" class="e-dates" placeholder="2021 - 2024" value="'+esc(v.dates||'')+'"></div></div>'+
+  '<div class="cv-field"><label>'+S.achievements+'</label><textarea class="e-desc" rows="3" placeholder="'+S.achPlaceholder+'">'+esc(v.desc||'')+'</textarea></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+function eduBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-edu';
+  div.innerHTML='<div class="cv-field"><label>'+S.degree+'</label><input type="text" class="d-degree" value="'+esc(v.degree||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.school+'</label><input type="text" class="d-school" value="'+esc(v.school||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.year+'</label><input type="text" class="d-year" placeholder="2020" value="'+esc(v.year||'')+'"></div></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+$('cv-add-exp').addEventListener('click',function(){$('cv-exp-list').appendChild(expBlock());render();});
+$('cv-add-edu').addEventListener('click',function(){$('cv-edu-list').appendChild(eduBlock());render();});
+document.querySelectorAll('.cv-sw').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.remove('sel');});
+    b.classList.add('sel');render();
+  });
+});
+document.getElementById('cv-form').addEventListener('input',render);
+document.querySelectorAll('input[name="cv-tpl"]').forEach(function(r){r.addEventListener('change',render);});
+$('cv-print').addEventListener('click',function(){render();window.print();});
+$('cv-sample').addEventListener('click',function(){
+  var s=S.sample;
+  $('cv-name').value=s.name;$('cv-title').value=s.title;$('cv-email').value=s.email;$('cv-phone').value=s.phone;
+  $('cv-location').value=s.location;$('cv-link').value=s.link;$('cv-summary').value=s.summary;
+  $('cv-skills').value=s.skills;$('cv-languages').value=s.languages;$('cv-certs').value=s.certs;
+  $('cv-exp-list').innerHTML='';s.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});
+  $('cv-edu-list').innerHTML='';s.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});
+  $('cv-status').textContent='';render();
+});
+$('cv-clear').addEventListener('click',function(){
+  document.querySelectorAll('#cv-form input[type="text"],#cv-form input[type="email"],#cv-form input[type="tel"],#cv-form textarea').forEach(function(e){e.value='';});
+  $('cv-exp-list').innerHTML='';$('cv-exp-list').appendChild(expBlock());
+  $('cv-edu-list').innerHTML='';$('cv-edu-list').appendChild(eduBlock());
+  try{localStorage.removeItem(KEY);}catch(e){}
+  $('cv-status').textContent='';render();
+});
+$('cv-download').addEventListener('click',function(){
+  var d=collect();var t=[];
+  t.push(d.name||'');t.push(d.title||'');t.push([d.email,d.phone,d.location,d.link].filter(Boolean).join(' | '));t.push('');
+  if(d.summary.trim()){t.push(S.secSummary);t.push(d.summary);t.push('');}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){t.push(S.secExp);exps.forEach(function(e){t.push(e.job+(e.company?' — '+e.company:''));if(e.dates)t.push(e.dates);lines(e.desc).forEach(function(x){t.push('- '+x);});t.push('');});}
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){t.push(S.secEdu);edus.forEach(function(e){t.push(e.degree+' — '+e.school+(e.year?' ('+e.year+')':''));});t.push('');}
+  if(d.skills.trim()){t.push(S.secSkills);t.push(d.skills);t.push('');}
+  if(d.languages.trim()){t.push(S.secLang);t.push(d.languages);t.push('');}
+  if(d.certs.trim()){t.push(S.secCerts);t.push(d.certs);t.push('');}
+  var blob=new Blob([t.join('\n')],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cv.txt';a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},500);
+  $('cv-status').textContent=S.downloaded;
+});
+(function restore(){
+  var saved=null;
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
+  if(saved){
+    ['name','email','phone','location','link','title','summary','skills','languages','certs'].forEach(function(k){
+      var el=$('cv-'+k); if(el&&saved[k])el.value=saved[k];
+    });
+    if(saved.exp&&saved.exp.length){$('cv-exp-list').innerHTML='';saved.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});}
+    if(saved.edu&&saved.edu.length){$('cv-edu-list').innerHTML='';saved.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});}
+    if(saved.template){var r=document.querySelector('input[name="cv-tpl"][value="'+saved.template+'"]');if(r)r.checked=true;}
+    if(saved.accent){document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.toggle('sel',x.dataset.color===saved.accent);});}
+  }
+  render();
+})();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="بازگشت به بالا" title="بازگشت به بالا"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>

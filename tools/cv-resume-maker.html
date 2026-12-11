@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV & Resume Maker — Build a Professional CV Free | FreeTools</title>
+<meta name="description" content="Build a professional CV in minutes. Fill in your details, pick one of three templates and an accent colour, watch the live preview, then print or save as PDF. Free, no signup, everything runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CV & Resume Maker — Build a Professional CV Free | FreeTools">
+<meta property="og:description" content="Build a professional CV in minutes. Fill in your details, pick one of three templates and an accent colour, watch the live preview, then print or save as PDF. Free, no signup, everything runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/cv-resume-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/cv-resume-maker.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.cv-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cv-form h3{margin:18px 0 8px;font-size:16px}
+.cv-field{margin-bottom:10px}
+.cv-field label{display:block;font-weight:600;font-size:13px;margin:0 0 4px}
+.cv-field input,.cv-field textarea,.cv-field select{width:100%;padding:9px;border:1px solid var(--border,#cbd5e1);border-radius:8px;font-size:14px;font-family:inherit;background:#fff}
+.cv-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cv-block{border:1px solid var(--border,#cbd5e1);border-radius:10px;padding:12px;margin-bottom:10px;background:#f8fafc}
+.cv-block .cv-field{margin-bottom:8px}
+.cv-tpl{display:flex;gap:8px;flex-wrap:wrap}
+.cv-tpl label{border:2px solid var(--border,#cbd5e1);border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px;font-weight:600}
+.cv-tpl input{position:absolute;opacity:0}
+.cv-tpl input:checked+span{font-weight:800}
+.cv-tpl label:has(input:checked){border-color:#2563eb;background:#eff6ff}
+.cv-swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.cv-sw{width:32px;height:32px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.cv-sw.sel{border-color:#0f172a}
+.cv-preview-outer{position:sticky;top:12px}
+.cv-page{background:#fff;border:1px solid #cbd5e1;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.12);padding:34px 38px;min-height:600px;font-size:14px;line-height:1.55;color:#1e293b}
+.cv-page h1{font-size:26px;margin:0 0 2px;color:var(--cv-accent,#2563eb)}
+.cv-page .cv-role{font-size:15px;color:#475569;margin:0 0 10px}
+.cv-page .cv-contact{font-size:12.5px;color:#64748b;border-bottom:2px solid var(--cv-accent,#2563eb);padding-bottom:10px;margin-bottom:14px}
+.cv-page h2{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--cv-accent,#2563eb);border-bottom:1px solid #e2e8f0;padding-bottom:4px;margin:18px 0 8px}
+.cv-page h3{font-size:14px;margin:10px 0 0}
+.cv-page .cv-meta{font-size:12.5px;color:#64748b;margin:0 0 4px}
+.cv-page ul{margin:4px 0 8px;padding-left:20px}
+.cv-page .cv-skills{display:flex;flex-wrap:wrap;gap:6px}
+.cv-page .cv-skill{border:1px solid #cbd5e1;border-radius:20px;padding:2px 10px;font-size:12.5px;background:#f8fafc}
+.cv-page.tpl-classic{font-family:Georgia,'Times New Roman',serif}
+.cv-page.tpl-classic h1{color:#1e293b}
+.cv-page.tpl-classic h2{color:#1e293b}
+.cv-page.tpl-minimal h1{color:#0f172a;font-weight:400;letter-spacing:2px}
+.cv-page.tpl-minimal h2{border:none;color:#0f172a;border-left:4px solid var(--cv-accent,#2563eb);padding-left:8px}
+.cv-status{min-height:22px;font-size:14px;color:#166534;margin-top:8px}
+@media(max-width:900px){.cv-wrap{grid-template-columns:1fr}.cv-preview-outer{position:static}}
+@media print{
+  body *{visibility:hidden !important}
+  #cv-preview,#cv-preview *{visibility:visible !important}
+  #cv-preview{position:absolute;top:0;left:0;right:0;box-shadow:none;border:none;padding:0;margin:0}
+  .cv-page{box-shadow:none;border:none;padding:0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "CV & Resume Maker",
+      "url": "https://freetools.anwaardigital.com/tools/cv-resume-maker.html",
+      "description": "Build a professional CV in minutes. Fill in your details, pick one of three templates and an accent colour, watch the live preview, then print or save as PDF. Free, no signup, everything runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this CV maker really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Building, previewing, printing and downloading are all free, with no sign-up, no watermark and no limits on how many CVs you make."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I save my CV as a PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press \"Print / Save as PDF\". In the print dialog that opens, choose \"Save as PDF\" as the destination (in Chrome and Edge) or \"Microsoft Print to PDF\" (in Windows), then save. The PDF keeps real text, so it is selectable and searchable — not an image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which template should I choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modern suits most private-sector jobs: it is clean, scannable and works on screen and paper. Classic suits government, academic and finance roles, where a traditional look is expected. Minimal suits creative and design roles, where quiet layout lets the content speak. All three hold the same information, so you can switch and compare in seconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my CV work with ATS systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These templates use a simple single-column layout with real headings and plain text, which applicant tracking systems read well. Avoid tables, text boxes and graphics inside a CV, keep section titles standard (Work Experience, Education, Skills), and save as PDF from the print dialog so the text stays selectable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should my CV be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One page for most jobs, two at most for experienced candidates. Recruiters spend seconds on a first scan, so cut ruthlessly: keep the strongest achievements, drop old or irrelevant jobs, and let the summary do the talking. If your preview runs to three pages, shorten the bullet points first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I write in the professional summary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two or three sentences: how many years of experience you have, in what field, your one or two strongest skills, and the kind of role you want. Avoid empty phrases like \"hard-working team player\" — say what you actually did, such as \"grew a client Instagram account from 2,000 to 15,000 followers in 12 months\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I write good achievement bullets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start each line with a strong verb (increased, built, led, reduced, launched), say what you did, and add a number when you can: how much, how many, how fast. \"Trained 5 new team members\" is stronger than \"Responsible for training\". One achievement per line keeps the CV easy to scan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I add a photo to my CV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the country and the job. In Pakistan and much of the Gulf, a professional photo is common and expected for many roles. For the US, UK and EU, photos are usually left out. This maker keeps the CV photo-free, which is the safe choice for online applications and ATS systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my personal information private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Your CV is built and stored only in your own browser (localStorage). Nothing you type is uploaded to any server, and there is no account that could leak it. Anyone using the same computer and browser could see the saved draft, so clear it on a shared computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make more than one CV for different jobs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — but this page keeps one draft at a time. The practical way is to finish one CV, download it as a PDF, then press Clear all and build the next version tailored to the next job. Tailoring matters: a CV that names the exact skills in the job ad gets read far more often than a generic one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I have no work experience yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put education first in your mind, even though the template order stays the same: use the summary to say what you studied and what you want to learn, list projects, internships, volunteer work and coursework under experience, and add skills and certifications. A short, honest CV beats a padded one every time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit the CV after downloading the PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The PDF is a finished document, so edit the form here and print again instead. The .txt download is plain text you can edit anywhere. Your draft stays saved in this browser, so you can return, change a line, and print a fresh PDF in seconds."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / Business Tools / CV & Resume Maker</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-invoice-generator"/></svg> CV & Resume Maker</h1><p>Build a professional CV in minutes. Fill in the form, pick a template and a colour, watch the live A4 preview update as you type, then print it or save it as a PDF.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="cv-resume-maker">
+<div class="cv-wrap">
+<div class="cv-form" id="cv-form">
+<div class="field"><label>Template</label><div class="cv-tpl">
+<label><input type="radio" name="cv-tpl" value="modern" checked><span>Modern</span></label>
+<label><input type="radio" name="cv-tpl" value="classic"><span>Classic</span></label>
+<label><input type="radio" name="cv-tpl" value="minimal"><span>Minimal</span></label>
+</div></div>
+<div class="field"><label>Accent colour</label><div class="cv-swatches">
+<button type="button" class="cv-sw sel" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+<button type="button" class="cv-sw" data-color="#0d9488" style="background:#0d9488" aria-label="Teal"></button>
+<button type="button" class="cv-sw" data-color="#334155" style="background:#334155" aria-label="Slate"></button>
+<button type="button" class="cv-sw" data-color="#9f1239" style="background:#9f1239" aria-label="Burgundy"></button>
+<button type="button" class="cv-sw" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
+<button type="button" class="cv-sw" data-color="#b45309" style="background:#b45309" aria-label="Amber"></button>
+</div></div>
+<h3>Personal information</h3>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-name">Full name</label><input type="text" id="cv-name" placeholder="Ayesha Khan"></div>
+<div class="cv-field"><label for="cv-title">Job title</label><input type="text" id="cv-title" placeholder="Digital Marketing Specialist"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-email">Email</label><input type="email" id="cv-email" placeholder="you@example.com"></div>
+<div class="cv-field"><label for="cv-phone">Phone</label><input type="tel" id="cv-phone" placeholder="+92 300 1234567"></div>
+</div>
+<div class="cv-row">
+<div class="cv-field"><label for="cv-location">Location</label><input type="text" id="cv-location" placeholder="Lahore, Pakistan"></div>
+<div class="cv-field"><label for="cv-link">Website / LinkedIn</label><input type="text" id="cv-link" placeholder="linkedin.com/in/yourname"></div>
+</div>
+<h3>Professional summary</h3>
+<div class="cv-field"><textarea id="cv-summary" rows="4" placeholder="Two or three sentences about your experience, your strongest skills, and what you are looking for."></textarea></div>
+<h3>Work experience</h3>
+<div id="cv-exp-list"></div>
+<button class="btn secondary" type="button" id="cv-add-exp">+ Add experience</button>
+<h3>Education</h3>
+<div id="cv-edu-list"></div>
+<button class="btn secondary" type="button" id="cv-add-edu">+ Add education</button>
+<h3>Skills</h3>
+<div class="cv-field"><textarea id="cv-skills" rows="3" placeholder="Separate skills with commas: Social media marketing, Content writing, Google Ads"></textarea></div>
+<h3>Languages</h3>
+<div class="cv-field"><input type="text" id="cv-languages" placeholder="Urdu (native), English (fluent)"></div>
+<h3>Certifications</h3>
+<div class="cv-field"><textarea id="cv-certs" rows="3" placeholder="One certification per line, with the year if you know it."></textarea></div>
+<div class="btn-row" style="margin-top:16px">
+<button class="btn" type="button" id="cv-print">Print / Save as PDF</button>
+<button class="btn secondary" type="button" id="cv-download">Download .txt</button>
+<button class="btn secondary" type="button" id="cv-sample">Fill sample data</button>
+<button class="btn secondary" type="button" id="cv-clear">Clear all</button>
+</div>
+<p class="cv-status" id="cv-status" aria-live="polite"></p>
+<p class="mc-sub">Your CV is saved automatically in this browser only (localStorage). Nothing is uploaded to any server. To save as PDF, press Print / Save as PDF and choose "Save as PDF" in the print dialog.</p>
+</div>
+<div class="cv-preview-outer">
+<h3 style="margin:0 0 10px">Live preview</h3>
+<div class="cv-page tpl-modern" id="cv-preview"></div>
+</div>
+</div>
+</div>
+<div class="howto"><h2>How to use the CV & Resume Maker</h2><ol><li><strong>Pick a template</strong> — Modern (coloured header and clean sections), Classic (traditional serif layout for government, academic and finance roles), or Minimal (quiet layout with the accent on the left of each heading). Switch any time without retyping anything.</li><li><strong>Choose an accent colour</strong> that suits the job or your style. The colour is used for your name, section headings and dividers.</li><li><strong>Fill in your personal information</strong> — name, job title, email, phone, location and a LinkedIn or website link. Keep the email professional and the phone number one you actually answer.</li><li><strong>Write a professional summary</strong> of two or three sentences: your years of experience, your strongest skills, and the kind of role you want. This is the first thing a recruiter reads, so make it specific.</li><li><strong>Add your work experience</strong> — one block per job, newest first. Put one achievement per line, and start each line with a strong verb and, where you can, a number: "Increased sales by 20%" beats "Responsible for sales".</li><li><strong>Add your education</strong> — degree, school and year. Add certifications and languages in their own sections.</li><li><strong>Watch the live preview</strong> on the right update as you type. When it looks right, press <strong>Print / Save as PDF</strong> and choose "Save as PDF" in the print dialog. The PDF keeps real, selectable text.</li><li><strong>Try the sample data</strong> to see a finished CV at once, then replace it with your own details. Your work is saved automatically in this browser, so you can come back and keep editing.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this CV maker really free?</summary><p>Yes. Building, previewing, printing and downloading are all free, with no sign-up, no watermark and no limits on how many CVs you make.</p></details><details><summary>How do I save my CV as a PDF?</summary><p>Press "Print / Save as PDF". In the print dialog that opens, choose "Save as PDF" as the destination (in Chrome and Edge) or "Microsoft Print to PDF" (in Windows), then save. The PDF keeps real text, so it is selectable and searchable — not an image.</p></details><details><summary>Which template should I choose?</summary><p>Modern suits most private-sector jobs: it is clean, scannable and works on screen and paper. Classic suits government, academic and finance roles, where a traditional look is expected. Minimal suits creative and design roles, where quiet layout lets the content speak. All three hold the same information, so you can switch and compare in seconds.</p></details><details><summary>Will my CV work with ATS systems?</summary><p>These templates use a simple single-column layout with real headings and plain text, which applicant tracking systems read well. Avoid tables, text boxes and graphics inside a CV, keep section titles standard (Work Experience, Education, Skills), and save as PDF from the print dialog so the text stays selectable.</p></details><details><summary>How long should my CV be?</summary><p>One page for most jobs, two at most for experienced candidates. Recruiters spend seconds on a first scan, so cut ruthlessly: keep the strongest achievements, drop old or irrelevant jobs, and let the summary do the talking. If your preview runs to three pages, shorten the bullet points first.</p></details><details><summary>What should I write in the professional summary?</summary><p>Two or three sentences: how many years of experience you have, in what field, your one or two strongest skills, and the kind of role you want. Avoid empty phrases like "hard-working team player" — say what you actually did, such as "grew a client Instagram account from 2,000 to 15,000 followers in 12 months".</p></details><details><summary>How do I write good achievement bullets?</summary><p>Start each line with a strong verb (increased, built, led, reduced, launched), say what you did, and add a number when you can: how much, how many, how fast. "Trained 5 new team members" is stronger than "Responsible for training". One achievement per line keeps the CV easy to scan.</p></details><details><summary>Should I add a photo to my CV?</summary><p>It depends on the country and the job. In Pakistan and much of the Gulf, a professional photo is common and expected for many roles. For the US, UK and EU, photos are usually left out. This maker keeps the CV photo-free, which is the safe choice for online applications and ATS systems.</p></details><details><summary>Is my personal information private?</summary><p>Yes. Your CV is built and stored only in your own browser (localStorage). Nothing you type is uploaded to any server, and there is no account that could leak it. Anyone using the same computer and browser could see the saved draft, so clear it on a shared computer.</p></details><details><summary>Can I make more than one CV for different jobs?</summary><p>Yes — but this page keeps one draft at a time. The practical way is to finish one CV, download it as a PDF, then press Clear all and build the next version tailored to the next job. Tailoring matters: a CV that names the exact skills in the job ad gets read far more often than a generic one.</p></details><details><summary>What if I have no work experience yet?</summary><p>Put education first in your mind, even though the template order stays the same: use the summary to say what you studied and what you want to learn, list projects, internships, volunteer work and coursework under experience, and add skills and certifications. A short, honest CV beats a padded one every time.</p></details><details><summary>Can I edit the CV after downloading the PDF?</summary><p>The PDF is a finished document, so edit the form here and print again instead. The .txt download is plain text you can edit anywhere. Your draft stays saved in this browser, so you can return, change a line, and print a fresh PDF in seconds.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>CV & Resume Maker — Complete Guide</h2>
+<h3>What is a CV, and what is this tool for?</h3>
+<p>A CV — curriculum vitae, or resume — is a short document that tells an employer who you are, what you can do, and why they should interview you. It is usually the first thing a recruiter sees, and often the only thing they see before deciding. This tool builds that document for you: fill in a form, pick a template, watch the live preview, and print a clean PDF. No design skills, no Word wrestling, no payment, and no account.</p>
+<p>A good CV is not a life story. It is a sales document of one or two pages that answers three questions fast: can this person do the job, have they done it before, and are they easy to contact? Everything on the page should serve one of those three questions. Anything that does not — long paragraphs, irrelevant jobs from ten years ago, hobbies nobody asked about — makes the CV weaker, not stronger.</p>
+<h3>The three templates, and when to use each</h3>
+<p><strong>Modern</strong> is the default and suits most private-sector jobs. It uses a coloured name and section headings, generous spacing and a single clean column, so a recruiter can scan it in seconds on screen or on paper. It works for marketing, sales, IT, customer service, teaching and most office roles.</p>
+<p><strong>Classic</strong> uses a serif typeface and a traditional layout. It suits government jobs, academic posts, banking and finance, and any role where the reader expects a formal document. If the job ad sounds formal, Classic is the safe choice.</p>
+<p><strong>Minimal</strong> strips the design back to almost nothing: a plain name, thin rules and an accent bar on each heading. It suits creative, design and writing roles, where the layout should get out of the way and let the content speak. All three templates hold exactly the same information, so switching costs nothing — try all three and keep the one that reads best for the job you want.</p>
+<h3>How to write a professional summary that gets read</h3>
+<p>The summary sits at the top and is the first thing a recruiter reads, so it carries more weight than any other section. Two or three sentences are enough. Say how many years of experience you have and in what field, name your one or two strongest skills, and say what kind of role you want. Be specific: "Digital marketer with 4 years of experience growing small business brands on social media, skilled in Meta ads and analytics" tells the reader something. "Hard-working and motivated team player looking for a challenging position" tells them nothing, because every applicant writes it.</p>
+<p>If you are a fresh graduate, the summary is where you say what you studied, what you can already do, and what you want to learn. "Recent BBA graduate with strong Excel and Canva skills, looking for a junior marketing role" is honest and useful. Never apologise for being new — say what you bring instead.</p>
+<h3>Work experience: achievements, not duties</h3>
+<p>The most common CV mistake is listing duties instead of achievements. "Responsible for social media" describes a job; "Grew a client Instagram account from 2,000 to 15,000 followers in 12 months" describes a result. Recruiters hire results. For each job, write three to five bullets, newest job first, each starting with a strong verb — increased, built, led, reduced, launched, trained — and add a number whenever you can: how much, how many, how fast, how often.</p>
+<p>One achievement per line keeps the CV scannable. If a bullet runs to three lines, cut it in half. If you cannot find a number, use a concrete detail instead: the name of a tool, the size of a team, the name of a client. And keep the order honest: most recent job first, because that is the experience that matters most to the next employer.</p>
+<h3>Education, skills, languages and certifications</h3>
+<p>List education newest first: degree, school and year. Recent graduates should keep education near the top of their thinking, even though this template keeps a fixed order — the summary can point the reader to it. Add certifications that relate to the job, with the year, and leave out short courses that add nothing. Skills should be specific tools and abilities, not vague traits: "Google Ads, Meta Ads, Canva, SEO basics" is useful; "communication, teamwork, leadership" is not, because everyone claims those and nobody can verify them from a CV.</p>
+<p>Languages matter more than most people think. In Pakistan, Urdu and English are expected; adding Punjabi, Pashto, Sindhi or another language can genuinely help for customer-facing roles. State your level honestly — native, fluent, conversational — because an interviewer may test it.</p>
+<h3>One page or two? How long should a CV be?</h3>
+<p>One page for most jobs, two at most for experienced candidates. Recruiters spend seconds on a first scan, and a three-page CV from a junior applicant signals that nothing was cut. The test is simple: if a line does not help you get this specific job, delete it. Old jobs from ten years ago, school results from before university, and long lists of short courses are the first things to go. If the preview runs long, shorten the bullet points before you shrink the font — small text that nobody reads is worse than a shorter CV.</p>
+<h3>Tailoring your CV to each job</h3>
+<p>A generic CV gets generic results. Before applying, read the job ad once and underline the skills it names. Then change your summary and your top bullets to use those exact words, and move the matching experience to the top of each section. This is not dishonest — it is translation: you are showing the employer the parts of your real experience that match what they asked for. A CV tailored in ten minutes gets read far more often than a generic one sent to fifty jobs.</p>
+<p>This page keeps one draft at a time, so the practical workflow is: finish one CV, print it as a PDF, then press Clear all and build the next version for the next job. Keep the PDFs in a folder with the job name, so you always know which version you sent where.</p>
+<h3>ATS: getting past the software first</h3>
+<p>Many companies filter CVs with software called an applicant tracking system (ATS) before a human ever sees them. These templates are built for that: a simple single-column layout, standard section titles (Work Experience, Education, Skills), real text rather than images, and no tables or text boxes. Save as PDF from the print dialog so the text stays selectable and searchable. Avoid fancy tricks — columns, graphics, unusual fonts and headers with your contact details in them all confuse the software and can get a good CV rejected before a person reads it.</p>
+<h3>Common CV mistakes to avoid</h3>
+<p><strong>Spelling and grammar errors.</strong> One typo can end an application, because it suggests carelessness. Read the preview out loud once before printing — your ear catches what your eye skips.</p>
+<p><strong>An unprofessional email.</strong> Use an address with your name in it. A fun nickname from school does not belong on a job application.</p>
+<p><strong>Lying or exaggerating.</strong> Employers check. A claimed skill you cannot demonstrate in an interview is worse than a missing skill.</p>
+<p><strong>Too much personal detail.</strong> Date of birth, CNIC number, marital status and religion are not needed on a modern CV and can invite bias. Keep the CV to what the job needs: name, contact, experience, education, skills.</p>
+<p><strong>One CV for every job.</strong> Tailor it. Ten minutes of tailoring beats fifty generic applications.</p>
+<p><strong>Weak verbs and empty phrases.</strong> Replace "responsible for" with what you actually did, and delete phrases like "hard-working team player" unless you can prove them with a result.</p>
+<h3>Photos on a CV: yes or no?</h3>
+<p>It depends on the country and the job. In Pakistan and much of the Gulf, a professional photo is common and often expected, especially for customer-facing and teaching roles. For the US, UK and EU, photos are usually left out, and some employers remove them to avoid bias. This maker keeps the CV photo-free, which is the safe choice for online applications and ATS systems. If a job ad specifically asks for a photo, attach it separately rather than embedding it in the CV.</p>
+<h3>After the CV: the interview and the follow-up</h3>
+<p>A CV gets you the interview; it does not get you the job. Prepare one short story for each achievement on the CV — what the problem was, what you did, and what happened — because interviewers ask for exactly that. Bring a printed copy of the same CV you sent, so your answers match the paper in front of them. And after the interview, send a short thank-you email the same day: it is rare, it is remembered, and it costs nothing.</p>
+<h3>Privacy: your CV stays on your device</h3>
+<p>Everything on this page runs in your browser. Your details are stored only in this browser's local storage so you can come back and keep editing, and nothing is uploaded to any server. That matters, because a CV holds your phone number, email and work history. The only copies that leave the page are the PDF you print and the .txt file you download. On a shared computer, press Clear all when you are done.</p>
+<h3>Printing and saving as PDF, step by step</h3>
+<p>Press "Print / Save as PDF". In the print dialog, choose "Save as PDF" as the destination (Chrome and Edge) or "Microsoft Print to PDF" (Windows). Check the preview: one page is ideal, two is fine, and the margins should show the whole CV with nothing cut off. Save the file with a clear name, such as "Ayesha-Khan-CV-Marketing.pdf", so the recruiter can find it later. The PDF keeps real, selectable text — not an image — so it works with ATS systems and the recruiter can copy your email address straight from it.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in any text.</p></a><a class="tool-card" href="./bio-generator.html"><h3>Bio Generator</h3><p>Write short professional bios for profiles and pages.</p></a><a class="tool-card" href="./text-to-speech.html"><h3>Text to Speech</h3><p>Listen to any text read aloud in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S={"yourName": "Your Name", "yourTitle": "Your Job Title", "secSummary": "Professional Summary", "secExp": "Work Experience", "secEdu": "Education", "secSkills": "Skills", "secLang": "Languages", "secCerts": "Certifications", "emptyPreview": "Fill in the form on the left and your CV will appear here.", "jobTitle": "Job title", "company": "Company", "dates": "Dates", "achievements": "Achievements — one per line", "achPlaceholder": "Increased sales by 20% in one year\nTrained 5 new team members", "remove": "Remove", "degree": "Degree / qualification", "school": "School / university", "year": "Year", "downloaded": "CV downloaded as cv.txt. Use Print / Save as PDF for a formatted PDF.", "sample": {"name": "Ayesha Khan", "title": "Digital Marketing Specialist", "email": "ayesha.khan@example.com", "phone": "+92 300 1234567", "location": "Lahore, Pakistan", "link": "linkedin.com/in/ayeshakhan", "summary": "Results-driven digital marketer with 4 years of experience growing small business brands on social media. Skilled in content planning, paid ads and analytics, with a record of doubling engagement for three local clients.", "skills": "Social media marketing, Content writing, Google Ads, Meta Ads, SEO basics, Canva, Email marketing", "languages": "Urdu (native), English (fluent), Punjabi (conversational)", "certs": "Google Digital Marketing Certificate (2023)\nMeta Certified Digital Marketing Associate (2024)", "exp": [{"job": "Digital Marketing Specialist", "company": "Bright Media, Lahore", "dates": "2022 - Present", "desc": "Manage social media accounts for 8 clients\nGrew one client's Instagram following from 2,000 to 15,000 in 12 months\nRun Meta ad campaigns with an average return of 4x ad spend"}, {"job": "Social Media Executive", "company": "TechHub, Lahore", "dates": "2020 - 2022", "desc": "Created weekly content calendars for 5 brands\nIncreased average post engagement by 60%\nWrote product descriptions for the company website"}], "edu": [{"degree": "BBA (Marketing)", "school": "University of the Punjab, Lahore", "year": "2020"}, {"degree": "Intermediate (Commerce)", "school": "Govt. College, Lahore", "year": "2016"}]}};
+var KEY='cv_maker_data_v1';
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function lines(t){return String(t||'').split(/\n/).map(function(x){return x.trim();}).filter(Boolean);}
+function collect(){
+  var d={name:$('cv-name').value,email:$('cv-email').value,phone:$('cv-phone').value,
+    location:$('cv-location').value,link:$('cv-link').value,title:$('cv-title').value,
+    summary:$('cv-summary').value,skills:$('cv-skills').value,languages:$('cv-languages').value,
+    certs:$('cv-certs').value,
+    template:document.querySelector('input[name="cv-tpl"]:checked').value,
+    accent:document.querySelector('.cv-sw.sel')?document.querySelector('.cv-sw.sel').dataset.color:'#2563eb',
+    exp:[],edu:[]};
+  document.querySelectorAll('.cv-exp').forEach(function(b){
+    d.exp.push({job:b.querySelector('.e-job').value,company:b.querySelector('.e-company').value,
+      dates:b.querySelector('.e-dates').value,desc:b.querySelector('.e-desc').value});
+  });
+  document.querySelectorAll('.cv-edu').forEach(function(b){
+    d.edu.push({degree:b.querySelector('.d-degree').value,school:b.querySelector('.d-school').value,
+      year:b.querySelector('.d-year').value});
+  });
+  return d;
+}
+function render(){
+  var d=collect();
+  var h='';
+  h+='<h1>'+esc(d.name||S.yourName)+'</h1>';
+  h+='<p class="cv-role">'+esc(d.title||S.yourTitle)+'</p>';
+  var contact=[d.email,d.phone,d.location,d.link].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ');
+  h+='<p class="cv-contact">'+contact+'</p>';
+  if(d.summary.trim()){h+='<h2>'+S.secSummary+'</h2><p>'+esc(d.summary)+'</p>';}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){
+    h+='<h2>'+S.secExp+'</h2>';
+    exps.forEach(function(e){
+      h+='<h3>'+esc(e.job)+(e.company?' — '+esc(e.company):'')+'</h3>';
+      if(e.dates)h+='<p class="cv-meta">'+esc(e.dates)+'</p>';
+      var bl=lines(e.desc);
+      if(bl.length){h+='<ul>'+bl.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+    });
+  }
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){
+    h+='<h2>'+S.secEdu+'</h2>';
+    edus.forEach(function(e){
+      h+='<h3>'+esc(e.degree)+'</h3>';
+      h+='<p class="cv-meta">'+esc(e.school)+(e.year?' — '+esc(e.year):'')+'</p>';
+    });
+  }
+  var sk=lines(d.skills.replace(/,/g,'\n'));
+  if(sk.length){h+='<h2>'+S.secSkills+'</h2><div class="cv-skills">'+sk.map(function(x){return '<span class="cv-skill">'+esc(x)+'</span>';}).join('')+'</div>';}
+  var lg=lines(d.languages.replace(/,/g,'\n'));
+  if(lg.length){h+='<h2>'+S.secLang+'</h2><p>'+lg.map(esc).join(', ')+'</p>';}
+  var ct=lines(d.certs);
+  if(ct.length){h+='<h2>'+S.secCerts+'</h2><ul>'+ct.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';}
+  var pv=$('cv-preview');
+  pv.innerHTML=h||'<p>'+S.emptyPreview+'</p>';
+  pv.className='cv-page tpl-'+d.template;
+  pv.style.setProperty('--cv-accent',d.accent);
+  try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}
+}
+function expBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-exp';
+  div.innerHTML='<div class="cv-field"><label>'+S.jobTitle+'</label><input type="text" class="e-job" value="'+esc(v.job||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.company+'</label><input type="text" class="e-company" value="'+esc(v.company||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.dates+'</label><input type="text" class="e-dates" placeholder="2021 - 2024" value="'+esc(v.dates||'')+'"></div></div>'+
+  '<div class="cv-field"><label>'+S.achievements+'</label><textarea class="e-desc" rows="3" placeholder="'+S.achPlaceholder+'">'+esc(v.desc||'')+'</textarea></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+function eduBlock(v){
+  v=v||{};
+  var div=document.createElement('div');div.className='cv-block cv-edu';
+  div.innerHTML='<div class="cv-field"><label>'+S.degree+'</label><input type="text" class="d-degree" value="'+esc(v.degree||'')+'"></div>'+
+  '<div class="cv-row"><div class="cv-field"><label>'+S.school+'</label><input type="text" class="d-school" value="'+esc(v.school||'')+'"></div>'+
+  '<div class="cv-field"><label>'+S.year+'</label><input type="text" class="d-year" placeholder="2020" value="'+esc(v.year||'')+'"></div></div>'+
+  '<button class="btn secondary" type="button" data-remove>'+S.remove+'</button>';
+  div.querySelector('[data-remove]').addEventListener('click',function(){div.remove();render();});
+  return div;
+}
+$('cv-add-exp').addEventListener('click',function(){$('cv-exp-list').appendChild(expBlock());render();});
+$('cv-add-edu').addEventListener('click',function(){$('cv-edu-list').appendChild(eduBlock());render();});
+document.querySelectorAll('.cv-sw').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.remove('sel');});
+    b.classList.add('sel');render();
+  });
+});
+document.getElementById('cv-form').addEventListener('input',render);
+document.querySelectorAll('input[name="cv-tpl"]').forEach(function(r){r.addEventListener('change',render);});
+$('cv-print').addEventListener('click',function(){render();window.print();});
+$('cv-sample').addEventListener('click',function(){
+  var s=S.sample;
+  $('cv-name').value=s.name;$('cv-title').value=s.title;$('cv-email').value=s.email;$('cv-phone').value=s.phone;
+  $('cv-location').value=s.location;$('cv-link').value=s.link;$('cv-summary').value=s.summary;
+  $('cv-skills').value=s.skills;$('cv-languages').value=s.languages;$('cv-certs').value=s.certs;
+  $('cv-exp-list').innerHTML='';s.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});
+  $('cv-edu-list').innerHTML='';s.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});
+  $('cv-status').textContent='';render();
+});
+$('cv-clear').addEventListener('click',function(){
+  document.querySelectorAll('#cv-form input[type="text"],#cv-form input[type="email"],#cv-form input[type="tel"],#cv-form textarea').forEach(function(e){e.value='';});
+  $('cv-exp-list').innerHTML='';$('cv-exp-list').appendChild(expBlock());
+  $('cv-edu-list').innerHTML='';$('cv-edu-list').appendChild(eduBlock());
+  try{localStorage.removeItem(KEY);}catch(e){}
+  $('cv-status').textContent='';render();
+});
+$('cv-download').addEventListener('click',function(){
+  var d=collect();var t=[];
+  t.push(d.name||'');t.push(d.title||'');t.push([d.email,d.phone,d.location,d.link].filter(Boolean).join(' | '));t.push('');
+  if(d.summary.trim()){t.push(S.secSummary);t.push(d.summary);t.push('');}
+  var exps=d.exp.filter(function(e){return e.job||e.company||e.desc;});
+  if(exps.length){t.push(S.secExp);exps.forEach(function(e){t.push(e.job+(e.company?' — '+e.company:''));if(e.dates)t.push(e.dates);lines(e.desc).forEach(function(x){t.push('- '+x);});t.push('');});}
+  var edus=d.edu.filter(function(e){return e.degree||e.school;});
+  if(edus.length){t.push(S.secEdu);edus.forEach(function(e){t.push(e.degree+' — '+e.school+(e.year?' ('+e.year+')':''));});t.push('');}
+  if(d.skills.trim()){t.push(S.secSkills);t.push(d.skills);t.push('');}
+  if(d.languages.trim()){t.push(S.secLang);t.push(d.languages);t.push('');}
+  if(d.certs.trim()){t.push(S.secCerts);t.push(d.certs);t.push('');}
+  var blob=new Blob([t.join('\n')],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cv.txt';a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},500);
+  $('cv-status').textContent=S.downloaded;
+});
+(function restore(){
+  var saved=null;
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
+  if(saved){
+    ['name','email','phone','location','link','title','summary','skills','languages','certs'].forEach(function(k){
+      var el=$('cv-'+k); if(el&&saved[k])el.value=saved[k];
+    });
+    if(saved.exp&&saved.exp.length){$('cv-exp-list').innerHTML='';saved.exp.forEach(function(e){$('cv-exp-list').appendChild(expBlock(e));});}
+    if(saved.edu&&saved.edu.length){$('cv-edu-list').innerHTML='';saved.edu.forEach(function(e){$('cv-edu-list').appendChild(eduBlock(e));});}
+    if(saved.template){var r=document.querySelector('input[name="cv-tpl"][value="'+saved.template+'"]');if(r)r.checked=true;}
+    if(saved.accent){document.querySelectorAll('.cv-sw').forEach(function(x){x.classList.toggle('sel',x.dataset.color===saved.accent);});}
+  }
+  render();
+})();
+})();
+</script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+
+</body></html>
