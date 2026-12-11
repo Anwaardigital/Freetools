@@ -55,38 +55,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — dönüştürme, genel bir kütüphaneden (jsDelivr) yüklenen ffmpeg.wasm kütüphanesiyle tarayıcınızda yapılır. Video dosyanız hiçbir sunucuya gönderilmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dönüştürme ne kadar sürer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bir dakikalık video genellikle yaklaşık 30 saniye sürer. Cihazınızın hızına ve dosya boyutuna bağlıdır — kütüphane ilk seferde bir kez yüklenir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "YouTube videosu dönüştürebilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — bu araç cihazınızdaki video dosyalarıyla çalışır. İnternetten bir video kullanmak için önce hakkınız varsa indirin, sonra burada dönüştürün."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Video MP3 dönüştürücü ücretsiz mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet. Dönüştürmek tamamen ücretsizdir; kayıt yok, filigran yok ve kaç video dönüştüreceğinizde sınır yok. Tek maliyet, dönüştürme yerel çalışırken cihazınızın biraz zamanıdır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Videom bir sunucuya yükleniyor mu?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Dosyanız cihazınızı asla terk etmez. Dönüştürme motoru aracı ilk kullandığınızda bir CDN'den bir kez indirilir ve sonrasında video tamamen tarayıcınızın içinde dönüştürülür."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "İlk dönüştürme neden bu kadar uzun sürüyor?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "İlk kullanım FFmpeg dönüştürme motorunu, yaklaşık 30 MB, indirir; bu yavaş bağlantıda zaman alır. Sonraki dönüştürmeler çok daha hızlıdır çünkü motor tarayıcı önbelleğinizde zaten saklıdır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Hangi video biçimlerini dönüştürebilirim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "MP4, WebM, MOV, MKV, AVI ve ses parçası içeren biçimlerin çoğu. Bir dosya başarısız olursa genellikle alışılmadık bir kodeği vardır veya hiç sesi yoktur; aynı videonun MP4 sürümünü denemek genellikle düzeltir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "MP3 kalitesi nedir?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Araç LAME MP3 kodlayıcısıyla yüksek değişken bit hızında kodlar (kalite ayarı q:a 2, ortalama yaklaşık 190 kbps). Bu konuşma için neredeyse şeffaf, müzik için çok iyidir; dosya videodan çok daha küçük kalır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "MP3 dosyası ne kadar büyük olacak?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yaklaşık 190 kbps'de dakika başına yaklaşık 1,4 MB bekleyin — 10 dakikalık ders yaklaşık 14 MB, bir saat yaklaşık 85 MB olur. Bu genellikle özgün video dosyasından on ila elli kat küçüktür."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Sesi olmayan bir videoyu dönüştürebilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Çıkarılacak bir şey yoktur, bu yüzden dönüştürme başarısız olur veya sessizlik üretir. Mikrofonsuz yapılan ekran kayıtları olağan sebeptir. Dönüştürmeden önce videonun gerçekten sesli oynadığını denetleyin."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Telefonda çalışıyor mu?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet, modern bir mobil tarayıcıda; ancak büyük videolar bilgisayarda daha hızlı dönüştürülür. Dönüştürme sırasında sekmeyi önde ve ekranı açık tutun ve yaklaşık 30 MB'lık ilk motor indirmesi için Wi-Fi'yi yeğleyin."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Çevrimiçi bulduğum herhangi bir videoyu dönüştürebilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yalnızca sahip olduğunuz veya kullanma hakkınız olan videoları dönüştürün — kendi kayıtlarınız, saklayabileceğiniz dersler ve serbest kullanımlı malzeme. Başkalarının telifli sesini çıkarıp dağıtmak izinli değildir ve bu araç web sitelerinden video indirmez."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Dönüştürmem neden başarısız oldu veya durdu?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yaygın sebepler çok büyük dosyanın tarayıcı belleğini tüketmesi, desteklenmeyen kodek, ses parçası olmayan video veya dönüştürme ortasında sekmenin kapanması ya da telefonun kilitlenmesidir. Chrome veya Firefox'ta daha küçük veya kısa dosya deneyin ve sekmeyi açık tutun."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "MP3'ü sonra kırpabilir veya düzenleyebilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet. Gereken tam saniyeleri kesmek için Ses Kırpıcımızı veya geçişler ve ses düzeyi için herhangi bir ses düzenleyiciyi kullanın. Dönüştürmeden sonra kırpmak videoyu önce düzenlemekten kolaydır, çünkü MP3 çok daha küçük ve kullanımı hızlıdır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "MP3 başlık ve sanatçı bilgisini koruyacak mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Dosya videonuzun adını alır, ancak gömülü başlık, sanatçı ve kapak etiketleri taşınmaz. Bunları sonra müzik uygulamanızda veya etiket düzenleyicide ekleyebilirsiniz; sesin kendisi tam ve uzunluğu değişmemiştir."
+                      }
+              }
       ]
     }
   ]
@@ -104,8 +168,54 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-to-mp3"/></svg> Videodan MP3’e</h1><p>Herhangi bir videodan sesi tarayıcınızda çıkarın — 128, 192 veya 320 kbps MP3.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="video-to-mp3"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan bir video dosyası seçin.</li><li>MP3 kalitesini seçin — 128, 192 veya 320 kbps.</li><li>“Convert to MP3” düğmesine tıklayın ve bekleyin.</li><li>MP3 dosyasını indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet — dönüştürme, genel bir kütüphaneden (jsDelivr) yüklenen ffmpeg.wasm kütüphanesiyle tarayıcınızda yapılır. Video dosyanız hiçbir sunucuya gönderilmez.</p></details><details><summary>Dönüştürme ne kadar sürer?</summary><p>Bir dakikalık video genellikle yaklaşık 30 saniye sürer. Cihazınızın hızına ve dosya boyutuna bağlıdır — kütüphane ilk seferde bir kez yüklenir.</p></details><details><summary>YouTube videosu dönüştürebilir miyim?</summary><p>Hayır — bu araç cihazınızdaki video dosyalarıyla çalışır. İnternetten bir video kullanmak için önce hakkınız varsa indirin, sonra burada dönüştürün.</p></details></div><div class="tool-guide"><h2>Videodan MP3’e Tam Kılavuzu</h2><p>Bazen görüntüye değil sese ihtiyacınız vardır: araba kullanırken dinlemek için bir ders, bir klipten zil sesi veya bir aile videosunun sesi. Bu araç ses parçasını ayırır ve MP3’e yeniden kodlar ve dosyalarınız cihazınızdan asla ayrılmaz — dönüştürme motoru (ffmpeg) tarayıcınızda çalışır. Konuşma için 128 kbps yeterlidir, müzik için 192 iyidir ve en iyi müzik kalitesi için 320’dir. Büyük dosyalar daha uzun sürer; bir saatlik videoyu dönüştürmek birkaç dakika sürebilir, bu yüzden en hızlı sonuç için kısa videolar kullanın.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./video-compressor.html" data-search="Video Sıkıştırıcı Videolarınızı tarayıcınızda küçültün. WebM’e yeniden kodlayın — yükleme yok, kayıt yok. video compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-compressor"/></svg></div><h3>Video Sıkıştırıcı</h3><p>Videolarınızı tarayıcınızda küçültün. WebM’e yeniden kodlayın — yükleme yok, kayıt yok.</p></a><a class="tool-card" href="./audio-trimmer.html" data-search="Ses Kırpıcı Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin. audio trimmer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-audio-trimmer"/></svg></div><h3>Ses Kırpıcı</h3><p>Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin.</p></a><a class="tool-card" href="./speech-to-text.html" data-search="Konuşmadan Metne Sesinizle yazın — mikrofonunuza konuşun ve kelimelerin belirdiğini görün. İngilizce ve Urduca çalışır. speech to text"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-speech-to-text"/></svg></div><h3>Konuşmadan Metne</h3><p>Sesinizle yazın — mikrofonunuza konuşun ve kelimelerin belirdiğini görün. İngilizce ve Urduca çalışır.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Yukarıdaki kutuya tıklayın ve cihazınızdan video dosyasını seçin — MP4, WebM, MOV ve yaygın video biçimlerinin çoğu çalışır.</li><li>Dönüştürmeden önce doğru kaydı seçtiğinizi bilmek için kutunun altında gösterilen dosya adını ve boyutunu denetleyin.</li><li>“MP3'e Dönüştür” düğmesine basın. İlk kullanımda dönüştürme motoru (yaklaşık 30 MB) bir kez indirilir; sonraki ziyaretler çok daha hızlı başlar.</li><li>Yüzde yükselirken bekleyin. Sekmeyi açık tutun ve telefonunuzu kilitlemekten kaçının, çünkü dönüştürme kendi cihazınızda çalışır.</li><li>Bittiğinde “MP3 İndir” düğmesine basın. Dosya videonuzun adını korur, uzantısı .mp3 olur.</li><li>Sesin ilk saniyeden sonuncuya tam olduğunu doğrulamak için MP3'ü herhangi bir müzik çalarda açın.</li><li>Ses ihtiyacınızdan uzunsa videonun tamamını yeniden dönüştürmek yerine Ses Kırpıcı aracımızla kırpın.</li><li>Dosyaya açık bir başlıkla yeni ad verin ve sonra kolay bulunması için müzik veya podcast uygulamanıza ekleyin.</li><li>Başka bir video dönüştürmek için yeni dosya seçip yineleyin — motor zaten yüklüdür, bu yüzden hemen başlar.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Video MP3 dönüştürücü ücretsiz mi?</summary><p>Evet. Dönüştürmek tamamen ücretsizdir; kayıt yok, filigran yok ve kaç video dönüştüreceğinizde sınır yok. Tek maliyet, dönüştürme yerel çalışırken cihazınızın biraz zamanıdır.</p></details><details><summary>Videom bir sunucuya yükleniyor mu?</summary><p>Hayır. Dosyanız cihazınızı asla terk etmez. Dönüştürme motoru aracı ilk kullandığınızda bir CDN'den bir kez indirilir ve sonrasında video tamamen tarayıcınızın içinde dönüştürülür.</p></details><details><summary>İlk dönüştürme neden bu kadar uzun sürüyor?</summary><p>İlk kullanım FFmpeg dönüştürme motorunu, yaklaşık 30 MB, indirir; bu yavaş bağlantıda zaman alır. Sonraki dönüştürmeler çok daha hızlıdır çünkü motor tarayıcı önbelleğinizde zaten saklıdır.</p></details><details><summary>Hangi video biçimlerini dönüştürebilirim?</summary><p>MP4, WebM, MOV, MKV, AVI ve ses parçası içeren biçimlerin çoğu. Bir dosya başarısız olursa genellikle alışılmadık bir kodeği vardır veya hiç sesi yoktur; aynı videonun MP4 sürümünü denemek genellikle düzeltir.</p></details><details><summary>MP3 kalitesi nedir?</summary><p>Araç LAME MP3 kodlayıcısıyla yüksek değişken bit hızında kodlar (kalite ayarı q:a 2, ortalama yaklaşık 190 kbps). Bu konuşma için neredeyse şeffaf, müzik için çok iyidir; dosya videodan çok daha küçük kalır.</p></details><details><summary>MP3 dosyası ne kadar büyük olacak?</summary><p>Yaklaşık 190 kbps'de dakika başına yaklaşık 1,4 MB bekleyin — 10 dakikalık ders yaklaşık 14 MB, bir saat yaklaşık 85 MB olur. Bu genellikle özgün video dosyasından on ila elli kat küçüktür.</p></details><details><summary>Sesi olmayan bir videoyu dönüştürebilir miyim?</summary><p>Çıkarılacak bir şey yoktur, bu yüzden dönüştürme başarısız olur veya sessizlik üretir. Mikrofonsuz yapılan ekran kayıtları olağan sebeptir. Dönüştürmeden önce videonun gerçekten sesli oynadığını denetleyin.</p></details><details><summary>Telefonda çalışıyor mu?</summary><p>Evet, modern bir mobil tarayıcıda; ancak büyük videolar bilgisayarda daha hızlı dönüştürülür. Dönüştürme sırasında sekmeyi önde ve ekranı açık tutun ve yaklaşık 30 MB'lık ilk motor indirmesi için Wi-Fi'yi yeğleyin.</p></details><details><summary>Çevrimiçi bulduğum herhangi bir videoyu dönüştürebilir miyim?</summary><p>Yalnızca sahip olduğunuz veya kullanma hakkınız olan videoları dönüştürün — kendi kayıtlarınız, saklayabileceğiniz dersler ve serbest kullanımlı malzeme. Başkalarının telifli sesini çıkarıp dağıtmak izinli değildir ve bu araç web sitelerinden video indirmez.</p></details><details><summary>Dönüştürmem neden başarısız oldu veya durdu?</summary><p>Yaygın sebepler çok büyük dosyanın tarayıcı belleğini tüketmesi, desteklenmeyen kodek, ses parçası olmayan video veya dönüştürme ortasında sekmenin kapanması ya da telefonun kilitlenmesidir. Chrome veya Firefox'ta daha küçük veya kısa dosya deneyin ve sekmeyi açık tutun.</p></details><details><summary>MP3'ü sonra kırpabilir veya düzenleyebilir miyim?</summary><p>Evet. Gereken tam saniyeleri kesmek için Ses Kırpıcımızı veya geçişler ve ses düzeyi için herhangi bir ses düzenleyiciyi kullanın. Dönüştürmeden sonra kırpmak videoyu önce düzenlemekten kolaydır, çünkü MP3 çok daha küçük ve kullanımı hızlıdır.</p></details><details><summary>MP3 başlık ve sanatçı bilgisini koruyacak mı?</summary><p>Dosya videonuzun adını alır, ancak gömülü başlık, sanatçı ve kapak etiketleri taşınmaz. Bunları sonra müzik uygulamanızda veya etiket düzenleyicide ekleyebilirsiniz; sesin kendisi tam ve uzunluğu değişmemiştir.</p></details></div><div class="tool-guide"><h2>Videodan MP3’e Tam Kılavuzu</h2>
+<h3>Videoyu MP3'e dönüştürmek ne demektir</h3>
+<p>Video dosyası, görüntü parçası ile ses parçasını yan yana tutan bir kapsayıcıdır. Videoyu MP3'e dönüştürmek yalnızca ses parçasını alıp standart bir ses dosyası olarak kaydetmek, görüntüyü tamamen atmak demektir. Sonuç her müzik çalarda, araba teybinde ve telefonda oynar, depolamanın küçük bir bölümünü alır ve paylaşması veya arşivlemesi kolaydır.</p>
+<p>Bu araç çıkarımı, profesyonellerin kullandığı açık kaynak motorun aynısı olan FFmpeg ile, tarayıcınızın içinde çalışacak biçimde derlenmiş olarak yapar. Hiçbir şey yüklenmez: videonuz baştan sona cihazınızda kalır. Dosyayı seçer, tek düğmeye basar ve aynı ad ile özgün sesin aynı uzunluğunda bir MP3 indirirsiniz.</p>
+<p>Kısacası dönüştürme, videonun sesini özgür bırakmaktır. Görüntüye bağlı kalmak zorunda olmayan her kayıt — ders, vaaz, anlatım, toplantı, dil pratiği — ses dosyası olduğunda daha taşınabilir, daha paylaşılabilir ve daha uzun ömürlü olur. Bu aracın yaptığı tam olarak budur: dosyanızı sunucuya göndermeden, tek düğmeyle, her yerde oynayan standart bir MP3 üretmek.</p>
+<h3>Yalnızca ses ne zaman doğru seçimdir</h3>
+<p>Çoğu zaman görüntü hiçbir şey katmaz. Ders, vaaz, kamerayla kaydedilmiş podcast, dil dersi, toplantı kaydı veya kendi videonuzun anlatımı; ekran izlemenin olanaksız olduğu yürüyüş, sürüş veya çalışma sırasında dinlenebilir. Yalnızca ses yavaş bağlantılara da uygundur: MP3, videonun sonsuz arabelleğe alacağı yerde kolayca akar ve iner.</p>
+<p>Depolama öteki sebeptir. Kamera videolarıyla dolu telefon, önemli olanlar MP3 dosyası olduğunda muazzam yer açar. Öğrenciler yineleme derslerini yıllarca böyle saklar ve aileler eski ev videolarının seslerini, hacimli özgünler başka yerde arşivlendikten sonra bile korur. Yalnızca dinliyorsanız yalnızca sese ihtiyacınız vardır.</p>
+<p>Kimin, nasıl dinleyeceğini de düşünün. Ses dosyası eski hoparlörlerde, araba teyplerinde ve modern video biçimlerini bilmeyen ucuz çalarlarda çalışır; büyük videoları reddeden mesajlaşma uygulamalarıyla gönderilir ve küçük yedeklere sığar. Görüntü yalnızca konuşan bir yüz veya sabit bir ekran olduğunda yalnızca ses bir ödün değil, amaca tam uyan biçimdir; paylaşmadan uzun arşive kadar her sonraki adımda daha hafif, daha hızlı ve daha kolaydır.</p>
+<h3>Dönüştürebileceğiniz biçimler ve içeride olanlar</h3>
+<p>MP4, WebM ve MOV telefonların ve kameraların çoğunu kapsar; motor MKV, AVI, WMV, FLV, M4V ve daha birçoklarını da okur. İçeride araç FFmpeg'e video akışını tamamen yok saymasını ve sesi LAME MP3 kodlayıcısıyla kodlamasını söyler. Görüntü asla çözülmez; dönüştürmenin videoyu baştan sona oynatmaktan çok daha hızlı olmasının sebebi budur.</p>
+<p>Tek gereklilik, dosyanın FFmpeg'in anladığı bir kodekte gerçekten ses parçası içermesidir — AAC, MP3, Opus, Vorbis ve PCM hepsi uygundur. Sessiz ekran kaydında veya sessiz animasyonda çıkarılacak bir şey yoktur. Nadir bir biçim başarısız olursa önce MP4'e dönüştürmek veya kısa bir deneme klibi kaydetmek sorunun dosyada mı biçimde mi olduğunu hızla gösterir.</p>
+<h3>MP3 kalitesi, dürüstçe açıklandı</h3>
+<p>Bu araç LAME kalitesi q:a 2 ile, ortalama yaklaşık 190 kbps değişken bit hızında kodlar. Değişken demek, sessiz basit bölümlerin daha az bit, karmaşık müziğin daha çok bit kullanmasıdır; böylece dosya küçük kalırken kalite dengeli kalır. Konuşma için bu etkili biçimde şeffaftır; müzik için çok iyidir, akış hizmetlerinin sunduğuna yakındır.</p>
+<p>Dürüst bir sınır: MP3 kayıplı bir biçimdir ve dönüştürme videoda hiç olmayan kaliteyi ekleyemez. Özgün ses kötü kaydedilmiş, ağır sıkıştırılmış veya uzak mikrofondan alınmışsa MP3 bu kusurları sadakatle korur. Çıkarmak onarmak değildir. Kazandığınız kolaylık ve boyuttur; tek kodlama adımının ötesinde ek işitilebilir kayıp yoktur.</p>
+<h3>MP3 ne kadar büyük olacak</h3>
+<p>Yararlı bir kural: yaklaşık 190 kbps'de bir dakika ses yaklaşık 1,4 MB'dir. Beş dakikalık klip yaklaşık 7 MB, 30 dakikalık ders yaklaşık 43 MB ve iki saatlik kayıt yaklaşık 170 MB olur. Bunu, mütevazı telefon görüntüsünün bile dakika başına 50 ila 150 MB olduğu videoyla karşılaştırın — MP3 genellikle yirmi ila yüz kat küçüktür.</p>
+<p>Bu fark pratik soruları belirler: dosyanın mesajlaşma uygulamasının sınırına sığıp sığmadığı, bellek kartına kaç ders sığdığı ve zayıf bağlantıda yüklemenin ne kadar sürdüğü. Daha da küçük gerekirse ses kırpıcıyla sessizliği ve kullanılmayan bölümleri kesmek genellikle kaliteyi düşürmekten daha çok kazandırır ve sesi açık tutar.</p>
+<p>Boyutu önceden bilmek paylaşımı da kolaylaştırır. Mesajlaşma uygulamalarının çoğu dosyayı belli sınırın üstünde ya reddeder ya da kaliteyi sessizce düşürerek sıkıştırır; MP3'ünüzün kaç megabayt olacağını hesaplamak, göndermeden önce kırpmanız gerekip gerekmediğini söyler. Aynı hesap, ders arşivinizi bellek kartına veya buluta yedeklerken kaç saatlik sesin sığacağını da gösterir. Bir dakikanın yaklaşık 1,4 MB olduğunu hatırlamak bütün bu kararları saniyeler içinde verdirir.</p>
+<h3>İlk kullanımda motor indirmesi</h3>
+<p>İlk dönüştürme FFmpeg motorunu, yaklaşık 30 MB, bir içerik dağıtım ağından indirir. Yavaş bağlantıda bu bir dakika veya daha uzun sürebilir ve ilk çalışın yavaş, sonrakilerin neredeyse hemen başlamasının sebebidir: tarayıcı motoru önbelleğe alır, böylece sonraki dönüştürmeler indirmeyi tamamen atlar.</p>
+<p>Bunun için bir kez plan yapın: ilk kullanımda Wi-Fi'yi yeğleyin ve motor yüklenirken sekmeyi kapatmayın. Ondan sonra dönüştürmenin dosyanın kendisi için bağlantıya ihtiyacı yoktur — videonuz yerel işlenir. Bu tasarım, her dosyanın yabancının sunucusuna gidip döndüğü yükleme tabanlı dönüştürücülerin tersidir.</p>
+<h3>Gizlilik: dosyanız cihazınızı asla terk etmez</h3>
+<p>Birçok çevrimiçi dönüştürücü videonuzu sunucusuna yüklemenizi ister; orada saklanabilir, taranabilir veya söz verilenden uzun tutulabilir. Aile kayıtları, sınıf dersleri, iş toplantıları ve kişisel ses notları için bu gerçek bir maruziyettir. Burada dosyayı tarayıcınız okur, cihazınızda çalışan kod dönüştürür ve cihazınıza geri kaydeder.</p>
+<p>Tek ağ trafiği ilk kez motorun kendisini indirmektir. Bu, aracı hassas malzeme ve yüklemenin yavaş veya pahalı olduğu yerler için uygun kılar. Dönüştürme hızının cihazınıza bağlı olduğu anlamına da gelir: yeni bir telefon veya herhangi bir bilgisayar olağan klipleri rahatça işlerken çok uzun videolar orantılı olarak daha uzun sürer.</p>
+<h3>Telif: kullanma hakkınız olanı dönüştürün</h3>
+<p>Sesi çıkarmak sahibini değiştirmez. Kendi kayıtlarınızı, saklama izniniz olan malzemeyi, kişisel çalışma için verilen dersleri ve serbest kullanımlı veya kamu malı içeriği dönüştürün. Başkasının filminden, şarkısından veya videosundan müziği alıp dağıtmak, para değişsin değişmesin haklarını ihlal eder.</p>
+<p>Bu araç YouTube veya başka web sitelerinden video da indirmez; cihazınızda zaten olan dosyalar üzerinde çalışır. Bu sınır aracı basit ve yasal tutar. Bir üretici ses sürümü veya indirme düğmesi sunarsa onu kullanın — kaynağı desteklemek iyi malzemenin gelmesini sürdürür.</p>
+<h3>Kaydınızdan en iyi sonucu almak</h3>
+<p>Sahip olduğunuz en iyi kaynakla başlayın. Mesajlaşma uygulamasının zaten sıkıştırdığı kopya yerine özgün kamera dosyasını dönüştürün, çünkü her sıkıştırma adımı biraz daha ses atar. Video devasa ise ve yalnızca bir bölümü gerekiyorsa önce videoyu kırpmak dönüştürmeyi hızlandırır ve MP3'ü küçültür.</p>
+<p>Dönüştürme sırasında sekmeyi açık ve cihazı uyanık tutun; mobil tarayıcılar pil tasarrufu için arka plan işini duraklatır, bu uzun dönüştürmeyi durdurabilir. Sonra bir şey silmeden önce MP3'ün başını, ortasını ve sonunu dinleyin. On saniyelik denetim bütün parçanın temiz çıktığını ve ses düzeyinin beklendiği gibi olduğunu doğrular.</p>
+<p>Kayıt çok sessizse yeniden dönüştürmek yerine dönüştürmeden sonra ses düzenleyiciyle düzeyi yükseltin ve her düzenlemeden önce özgün dosyanın bir kopyasını her zaman tutun. Rüzgâr veya oda gürültüsü varsa sessiz baş ve sonların dikkatli kırpılması dinleme deneyimini karmaşık süzgeçlerden daha çok iyileştirir. Uzun kaydı işlemeden önce bir dakikalık bölümde kısa deneme, sonra bütün işi yinelemekten kurtarır.</p>
+<h3>Sonra kırpma, bölme ve düzenleme</h3>
+<p>MP3'e biçim vermek kolaydır. Ses Kırpıcımız tam başlangıç ve bitiş saniyelerini keser — uzun girişleri, alkışı veya sessizliği kaldırır — ve herhangi bir ses düzenleyici uzun dersi bölümlere ayırabilir, sessiz sesi yükseltebilir veya açılış ve kapanış geçişi ekleyebilir. Küçük ses dosyasını düzenlemek özgün videodan çok daha hızlıdır.</p>
+<p>Düzenleme sonra karşılığını verir: dosyaları konu ve tarihle yeniden adlandırın, her ders veya dizi için klasör tutun ve çalarlar düzgün göstersin diye müzik uygulamanızda başlık ve sanatçı etiketleri ekleyin. Biraz adlandırma disiplini indirme yığınını yıllar sonra gerçekten arayabileceğiniz bir kitaplığa dönüştürür.</p>
+<p>Bölümleme özellikle uzun derslerde değerlidir. İki saatlik tek dosya yerine konulara ayrılmış yirmi dakikalık bölümler, kaldığınız yeri bulmayı ve yalnızca gereken bölümü yinelemeyi kolaylaştırır. Bölüm adlarına sıra numarası koymak çalarların doğru sırada oynatmasını sağlar. Aynı özen vaaz, dil dersi ve toplantı kayıtları için de geçerlidir: küçük, iyi adlandırılmış dosyalar her zaman tek dev dosyadan daha kullanışlıdır ve yedeklemesi de daha güvenlidir.</p>
+<h3>WAV, M4A ve Opus ile karşılaştırıldığında MP3</h3>
+<p>MP3'ün büyük gücü uyumluluktur: son yirmi beş yılda yapılmış her telefon, araba, televizyon ve ucuz çalar onu oynatır. WAV sıkıştırılmamıştır ve düzenleme için idealdir, ancak yaklaşık on kat büyüktür. M4A (AAC) ve Opus aynı kalitede daha verimlidir, yine de eski cihazlar ve bazı araba teypleri onları hâlâ reddeder.</p>
+<p>Dinleme, paylaşma ve konuşulan sesi arşivleme için MP3 en güvenli varsayılan olmaya devam eder; bu aracın onu üretmesinin sebebi budur. WAV'ı yalnızca ciddi ses düzenlemesi planladığınızda ve depolama kaygı olmadığında seçin. Biçim ne olursa olsun, çıkarılan sesin tam olduğunu doğrulayana kadar özgün videoyu tutun.</p>
+<h3>Başarısız dönüştürmeleri giderme</h3>
+<p>Dönüştürme başarısız olursa olağan sebepleri sırayla gözden geçirin. Ses parçası yok: videoyu oynatıp sesi olduğunu doğrulayın. Desteklenmeyen kodek: aynı dosyanın MP4 kopyasını deneyin. Dosya çok büyük: çok uzun veya yüksek çözünürlüklü videolar tarayıcı belleğini tüketebilir, bu yüzden videoyu kırpın veya bilgisayar kullanın. Kesintiye uğrayan dönüştürme: indirme görünene kadar sekmeyi önde ve ekranı açık tutun.</p>
+<p>Tarayıcı seçimi de önemlidir — yeni Chrome, Edge ve Firefox motoru en iyi işler. Tarayıcı önbelleğini temizlemek indirilen motoru kaldırır, böylece sonraki dönüştürme onu yeniden indirir; bu normaldir, arıza değildir. Bu denetimler yapıldığında günlük videoların ezici çoğunluğu hiçbir güçlük olmadan dönüştürülür.</p>
+<p>Son bir ipucu: dönüştürme bittikten sonra indirme düğmesine basmadan önce dosya boyutuna bakın. Beklenenden çok küçükse kayıt sessiz olabilir; çok büyükse yanlış dosyayı seçmiş olabilirsiniz. Bu küçük denetim, yanlış veya boş dosyayı paylaşıp sonra düzeltmekten çok daha kolaydır ve yalnızca birkaç saniye sürer.</p>
+<h3>Çalışılmış örnek: telefondan kulağa bir ders</h3>
+<p>Kırk dakikalık bir dersi telefon kameranızla kaydettiğinizi ve dosyanın bir iş arkadaşına gönderilemeyecek kadar büyük olduğunu hayal edin. Burada seçin ve dönüştürme düğmesine basın. İlk kez ise motorun bir kez inmesini bekleyin, sonra motor sesi çıkarırken yüzdenin yükselişini izleyin. Dakikalar içinde yüzlerce megabaytlık video yerine yaklaşık 56 MB'lık bir MP3 elde edersiniz; göndermeye veya bellek kartında saklamaya hazırdır.</p>
+<p>Paylaşmadan önce ilk dakikalarındaki gürültüyü ve girişi ses kırpıcıyla kesin ve dersin başlığı ile tarihiyle yeniden adlandırın. Artık iş arkadaşınız yolda dinleyebilir, siz de bakmadığınız bir ekranda pil tüketmeden yürürken gözden geçirebilirsiniz. Sesin tam olduğunu doğrulayana kadar özgün videoyu tutun, sonra görüntüye hiç ihtiyacınız olup olmadığına karar verin. Tam döngü budur: kaydet, çıkar, kırp, adlandır, her yerde dinle.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./video-compressor.html" data-search="Video Sıkıştırıcı Videolarınızı tarayıcınızda küçültün. WebM’e yeniden kodlayın — yükleme yok, kayıt yok. video compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-compressor"/></svg></div><h3>Video Sıkıştırıcı</h3><p>Videolarınızı tarayıcınızda küçültün. WebM’e yeniden kodlayın — yükleme yok, kayıt yok.</p></a><a class="tool-card" href="./audio-trimmer.html" data-search="Ses Kırpıcı Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin. audio trimmer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-audio-trimmer"/></svg></div><h3>Ses Kırpıcı</h3><p>Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin.</p></a><a class="tool-card" href="./speech-to-text.html" data-search="Konuşmadan Metne Sesinizle yazın — mikrofonunuza konuşun ve kelimelerin belirdiğini görün. İngilizce ve Urduca çalışır. speech to text"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-speech-to-text"/></svg></div><h3>Konuşmadan Metne</h3><p>Sesinizle yazın — mikrofonunuza konuşun ve kelimelerin belirdiğini görün. İngilizce ve Urduca çalışır.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>
