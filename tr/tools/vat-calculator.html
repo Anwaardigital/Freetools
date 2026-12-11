@@ -60,7 +60,7 @@
           "name": "Gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
+            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır. İstediğiniz kadar, herhangi bir ülke veya özel oran için, hesap açmadan KDV ekleyebilir veya çıkarabilirsiniz."
           }
         },
         {
@@ -68,7 +68,7 @@
           "name": "Verilerim gizli mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Rakamlarınız hiçbir sunucuya yüklenmez."
+            "text": "Kesinlikle. Tüm işlem tarayıcınızda yerel olarak gerçekleşir. Sayılarınız hiçbir sunucuya yüklenmez, bu site hiçbir şey saklamaz ve sekmeyi kapatmak tutarları sayfadan tamamen kaldırır."
           }
         },
         {
@@ -76,7 +76,79 @@
           "name": "Bu oranlar resmî mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bunlar standart KDV oranlarıdır. Bazı ürünlerde (gıda, kitap ve ilaçlar) daha düşük oranlar uygulanabilir ve oranlar değişebilir — resmî faturalardan önce doğrulayın."
+            "text": "Bunlar listelenen ülkelerin standart KDV oranlarıdır. Gıda, kitap ve ilaç gibi bazı mallara indirimli oranlar uygulanabilir ve oranlar zamanla değişebilir — resmî fatura düzenlemeden önce durumunuza uygulanan oranı her zaman doğrulayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Net ile brüt arasındaki fark nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Net tutar KDV hariçtir; vergiden önceki fiyattır ve işletmelerin gelir olarak kaydettiği rakamdır. Brüt tutar KDV dahildir; müşterinin gerçekten ödediğidir. KDV eklemek neti brüte çevirir, çıkarmak brütü nete döndürür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir tutara KDV nasıl eklerim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Net tutarı girin, ülkeyi seçin veya özel oran yazın ve “KDV ekle” düğmesine tıklayın. Araç KDV’yi bulmak için tutarı oranla çarpar, sonra ekler. %20’de net 100, KDV 20 ve brüt 120 verir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir tutardan KDV nasıl çıkarırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brüt tutarı girin, ülkeyi seçin veya özel oran yazın ve “KDV çıkar” düğmesine tıklayın. Araç bir artı orana böler; böylece %20’de brüt 120, net 100 ve içerilen KDV 20 verir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KDV çıkarmak neden yalnızca yüzdeyi çıkarmak değil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çünkü yüzde daha küçük net tutara eklenmiştir, brüte değil. 120’den %20 çıkarmak 96 verir, yanlıştır. 120’yi 1,20’ye bölmek doğru net 100’ü verir. Bu en yaygın KDV hatasıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi ülkeler dahil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yirmi ülke: Almanya, Fransa, İtalya, İspanya, Hollanda, Belçika, Polonya, İrlanda, Avusturya, İsveç, Danimarka, Finlandiya, Portekiz, Yunanistan, Çekya, Macaristan, Hırvatistan, Romanya, Bulgaristan ve Birleşik Krallık; her birinin standart oranı adın yanında gösterilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ülkem veya oranım listede yoksa ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oranı kendiniz özel oran kutusuna yazın. Ondalıkları kabul eder; 5,5 veya 9 gibi indirimli oran tam girilebilir. Kutuda herhangi bir değer varken ülke listesini geçersiz kılar; ülke oranını yeniden kullanmak için temizleyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sonuç neden her zaman avro gösteriyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hesaplayıcı her sonucu, Birleşik Krallık dahil hangi ülkeyi seçerseniz seçin, avro işareti ve iki ondalık basamakla biçimlendirir. Rakamları kendi para biriminizdeki tutarlar sayın; yalnızca işaret sabittir, aritmetik aynıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Amerika Birleşik Devletleri’nde KDV var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Amerika Birleşik Devletleri’nde KDV yoktur; bunun yerine satış vergisi eyalete ve çoğu zaman şehir ile ilçeye göre değişir. Bu hesaplayıcı AB ülkelerini ve Birleşik Krallık’ı kapsar. ABD oranı için o satış vergisi yüzdesini özel oran olarak yazabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sonuçlar nasıl yuvarlanıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her rakam, faturada para nasıl yazılıyorsa iki ondalık basamağa yuvarlanmış gösterilir. KDV tutarı ve toplam ayrı ayrı gösterim için yuvarlanır; çok küçük tutarlarda gösterilen satırlar, yuvarlanmış rakamları elle toplamaktan bir kuruş farklı olabilir."
           }
         }
       ]
@@ -150,8 +222,54 @@ document.getElementById('vat-remove').addEventListener('click',function(){calc('
 calc('add');
 })();
 </script>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Tutar</strong>ı girin.</li><li> <strong>Ülke</strong> yi standart KDV oranı için seçin veya  <strong>özel oran</strong> yazın.</li><li> <strong>KDV ekle</strong>  düğmesine tıklayın; netten brüte gitmek için veya  <strong>KDV çıkar</strong>  düğmesine tıklayın; brütten nete gitmek için.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Rakamlarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Bu oranlar resmî mi?</summary><p>Bunlar standart KDV oranlarıdır. Bazı ürünlerde (gıda, kitap ve ilaçlar) daha düşük oranlar uygulanabilir ve oranlar değişebilir — resmî faturalardan önce doğrulayın.</p></details></div><div class="tool-guide"><h2>KDV'ye İlişkin Tam Kılavuz</h2><p>Katma Değer Vergisi (KDV), AB ve Birleşik Krallık'ta çoğu ürün ve hizmete eklenen bir tüketim vergisidir. Fiyat “KDV hariç” (net) gösterildiğinde müşterinin ödediği fiyatı (brüt) elde etmek için oranı eklersiniz. Ve fiyata zaten KDV dahilse net tutarı geri kazanmak için (1 + oran) ile bölün — işletmelerin hesapları için kullandığı sayı.</p><p>Standart oranlar ülkeye göre değişir: Macaristan (%27) AB'de en yüksek, Almanya (%19) ve Romanya (%19) ise en düşükler arasındadır. Ve birçok ülkede şu da vardır:  <strong>düşük oranlar</strong> ; gıda, kitap ve ilaçlar gibi zorunluluklar için; bu nedenle standart oran her zaman doğru değildir. Bu hesaplayıcı hızlı tahminler için standart oranları kullanır; resmî faturalar için belirli ürünlerinize uygulanan oranı doğrulayın.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./invoice-generator.html" data-search="Fatura Oluşturucu Saniyeler içinde profesyonel faturalar oluşturun: öğeler, vergi ve indirim ekleyin, ardından yazdırın veya indirin. Ücretsiz. invoice generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg></div><h3>Fatura Oluşturucu</h3><p>Saniyeler içinde profesyonel faturalar oluşturun: öğeler, vergi ve indirim ekleyin, ardından yazdırın veya indirin. Ücretsiz.</p></a><a class="tool-card" href="./percentage-calculator.html" data-search="Yüzde Hesaplayıcı Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında. percentage calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Yüzde Hesaplayıcı</h3><p>Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında.</p></a><a class="tool-card" href="./currency-converter.html" data-search="Para Birimi Dönüştürücü Gösterge niteliğindeki oranlarla 12 küresel para birimi arasında anında tahminler için dönüştürün. Ücretsiz. currency converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-currency-converter"/></svg></div><h3>Para Birimi Dönüştürücü</h3><p>Gösterge niteliğindeki oranlarla 12 küresel para birimi arasında anında tahminler için dönüştürün. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Hangi yöne ihtiyacınız olduğuna karar verin. Tutarınız KDV hariçse ve KDV dahil fiyatı istiyorsanız “KDV ekle” kullanırsınız. Tutarınız zaten KDV dahilse “KDV çıkar” kullanırsınız.</li><li>Tutarı Tutar kutusuna yazın. Sayfa örnek olarak 100 ile başlar ve kuruşlu fiyatlar için 49,99 gibi ondalıklar kullanabilirsiniz.</li><li>Standart KDV oranını kullanmak için listeden ülkeyi seçin. Almanya %19’dan Macaristan %27’ye yirmi ülke listelidir; Fransa %20 varsayılan seçilidir.</li><li>Ya da “veya özel oranınız (%)” kutusuna kendi oranınızı yazın — indirimli oran, listede olmayan ülke oranı veya sınamak istediğiniz herhangi bir oran için. Özel oran ülke seçimini her zaman geçersiz kılar.</li><li>Ülkenin standart oranını istiyorsanız özel oran kutusunu boş bırakın. 0 özel oranı bile seçtiğiniz oran sayılır; ülke oranına dönmek için kutuyu tamamen temizleyin.</li><li>Netten brüte gitmek için “KDV ekle” düğmesine tıklayın. Sonuç net tutarı, oranınızdaki KDV tutarını ve KDV dahil brüt toplamı gösterir.</li><li>Ya da brütten nete gitmek için “KDV çıkar” düğmesine tıklayın. Sonuç brüt tutarı, içinde bulunan KDV’yi ve KDV’siz net tutarı gösterir.</li><li>Üç satırı birlikte okuyun, yalnızca toplamı değil. Faturada genellikle net, KDV tutarı ve brüt ayrı gerekir; bu sonuç tam o üç rakamı verir.</li><li>Rakamları resmî faturada kullanmadan önce standart oranın mal veya hizmetlerinize gerçekten uygulandığını doğrulayın; indirimli oranlar ve kural değişiklikleri doğru oranı farklı yapabilir.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır. İstediğiniz kadar, herhangi bir ülke veya özel oran için, hesap açmadan KDV ekleyebilir veya çıkarabilirsiniz.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlem tarayıcınızda yerel olarak gerçekleşir. Sayılarınız hiçbir sunucuya yüklenmez, bu site hiçbir şey saklamaz ve sekmeyi kapatmak tutarları sayfadan tamamen kaldırır.</p></details><details><summary>Bu oranlar resmî mi?</summary><p>Bunlar listelenen ülkelerin standart KDV oranlarıdır. Gıda, kitap ve ilaç gibi bazı mallara indirimli oranlar uygulanabilir ve oranlar zamanla değişebilir — resmî fatura düzenlemeden önce durumunuza uygulanan oranı her zaman doğrulayın.</p></details><details><summary>Net ile brüt arasındaki fark nedir?</summary><p>Net tutar KDV hariçtir; vergiden önceki fiyattır ve işletmelerin gelir olarak kaydettiği rakamdır. Brüt tutar KDV dahildir; müşterinin gerçekten ödediğidir. KDV eklemek neti brüte çevirir, çıkarmak brütü nete döndürür.</p></details><details><summary>Bir tutara KDV nasıl eklerim?</summary><p>Net tutarı girin, ülkeyi seçin veya özel oran yazın ve “KDV ekle” düğmesine tıklayın. Araç KDV’yi bulmak için tutarı oranla çarpar, sonra ekler. %20’de net 100, KDV 20 ve brüt 120 verir.</p></details><details><summary>Bir tutardan KDV nasıl çıkarırım?</summary><p>Brüt tutarı girin, ülkeyi seçin veya özel oran yazın ve “KDV çıkar” düğmesine tıklayın. Araç bir artı orana böler; böylece %20’de brüt 120, net 100 ve içerilen KDV 20 verir.</p></details><details><summary>KDV çıkarmak neden yalnızca yüzdeyi çıkarmak değil?</summary><p>Çünkü yüzde daha küçük net tutara eklenmiştir, brüte değil. 120’den %20 çıkarmak 96 verir, yanlıştır. 120’yi 1,20’ye bölmek doğru net 100’ü verir. Bu en yaygın KDV hatasıdır.</p></details><details><summary>Hangi ülkeler dahil?</summary><p>Yirmi ülke: Almanya, Fransa, İtalya, İspanya, Hollanda, Belçika, Polonya, İrlanda, Avusturya, İsveç, Danimarka, Finlandiya, Portekiz, Yunanistan, Çekya, Macaristan, Hırvatistan, Romanya, Bulgaristan ve Birleşik Krallık; her birinin standart oranı adın yanında gösterilir.</p></details><details><summary>Ülkem veya oranım listede yoksa ne olur?</summary><p>Oranı kendiniz özel oran kutusuna yazın. Ondalıkları kabul eder; 5,5 veya 9 gibi indirimli oran tam girilebilir. Kutuda herhangi bir değer varken ülke listesini geçersiz kılar; ülke oranını yeniden kullanmak için temizleyin.</p></details><details><summary>Sonuç neden her zaman avro gösteriyor?</summary><p>Hesaplayıcı her sonucu, Birleşik Krallık dahil hangi ülkeyi seçerseniz seçin, avro işareti ve iki ondalık basamakla biçimlendirir. Rakamları kendi para biriminizdeki tutarlar sayın; yalnızca işaret sabittir, aritmetik aynıdır.</p></details><details><summary>Amerika Birleşik Devletleri’nde KDV var mı?</summary><p>Hayır. Amerika Birleşik Devletleri’nde KDV yoktur; bunun yerine satış vergisi eyalete ve çoğu zaman şehir ile ilçeye göre değişir. Bu hesaplayıcı AB ülkelerini ve Birleşik Krallık’ı kapsar. ABD oranı için o satış vergisi yüzdesini özel oran olarak yazabilirsiniz.</p></details><details><summary>Sonuçlar nasıl yuvarlanıyor?</summary><p>Her rakam, faturada para nasıl yazılıyorsa iki ondalık basamağa yuvarlanmış gösterilir. KDV tutarı ve toplam ayrı ayrı gösterim için yuvarlanır; çok küçük tutarlarda gösterilen satırlar, yuvarlanmış rakamları elle toplamaktan bir kuruş farklı olabilir.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>KDV Hesaplayıcı — Tam Kılavuz</h2>
+<h3>KDV sade sözlerle nedir</h3>
+<p>KDV — Katma Değer Vergisi — Avrupa Birliği ve Birleşik Krallık’ta çoğu mal ve hizmete uygulanan bir tüketim vergisidir. Müşteri onu fiyatın parçası olarak öder, satıcı toplar ve satıcı kendi iş alımlarında ödediği KDV’yi düştükten sonra vergi idaresine aktarır. Toplama ve düşme zinciri, katma değer vergisi denmesinin nedenidir.</p>
+<p>Günlük fiyat işi için yalnızca iki fikir gerekir. KDV hariç fiyata net, KDV dahil fiyata brüt denir. Mağazalar genellikle brüt fiyatları gösterir çünkü ödediğiniz odur; işletmeler birbirine net fiyat verir çünkü KDV gelirleri değildir. Bu hesaplayıcı ikisi arasında iki yönde de çevirir.</p>
+<p>Günlük bir örnek: Avrupa’daki bir mağazada gösterilen brüt fiyatla telefon aldığınızda o fiyat KDV’yi zaten içerir ve içindeki KDV payı mağazanın kârı değil, devlet için topladığı tutardır. Bir işletme başka işletmeye sattığında önce net fiyatı görürsünüz, KDV faturada eklenir.</p>
+<h3>KDV eklemek: netten brüte</h3>
+<p>KDV eklemek bir çarpma ve bir toplamadır. Vergiyi bulmak için net tutarı oranla çarpın, sonra brütü elde etmek için vergiyi nete ekleyin. Net fiyat 100 ve Fransa’nın standart oranı %20 iken KDV 20’dir ve müşteri 120 öder. Araç üç satırı da gösterir — net, KDV ve brüt — çünkü faturalar bunları ayrı ister.</p>
+<p>Görmek için sayfanın varsayılan değerlerini deneyin: tutar 100 başlar, Fransa %20 seçilidir ve sayfa yüklendiğinde sonuç zaten hesaplanmıştır. Tutarı 250 yapıp “KDV ekle” düğmesine tıklayın; KDV 50 ve brüt 300 alırsınız. Her rakam iki ondalık basamakla, teklife veya faturaya kopyalamaya hazır gösterilir.</p>
+<p>İşletmelere fiyat verirken fiyatın net mi dahil mi olduğunu her zaman belirtin; ikisini karıştırmak son tutarı KDV’nin tamamı kadar değiştirir. Teklifinizde kullanılan oranı fiyatın yanına yazın; müşteri bu araçla hesabı kendisi tekrarlayıp rakamınızı doğrulayabilsin.</p>
+<h3>KDV çıkarmak: brütten nete dönüş</h3>
+<p>KDV çıkarmak çoğu hatanın olduğu yerdir; çünkü beklenen ayna görüntüsü değildir. Brüt fiyat 120, %20 KDV içeriyorsa içindeki KDV, 120’nin %20’si değildir. %20 net 100 üzerinden hesaplanmıştır; vergi payı 120 içinde 20’dir — brütün altıda biri, beşte biri değil.</p>
+<p>Doğru yöntem bölmedir: brütü bir artı orana bölün. %20’de bu 1,20’ye bölmek demektir; 120’yi tam 100 nete döndürür, fiyatta içerilen 20 KDV ile. “KDV çıkar” düğmesi bu bölmeyi herhangi bir tutar ve oran için yapar; brütü, içerilen KDV’yi ve neti gösterir.</p>
+<h3>Ülke listesindeki standart oranlar</h3>
+<p>Liste, standart oranlarıyla yirmi ülke taşır. Alt uçta Almanya ve Romanya %19’dur. Fransa, Avusturya, Bulgaristan ve Birleşik Krallık %20’dedir. İspanya, Hollanda, Belçika ve Çekya %21, İtalya %22, Polonya, İrlanda ve Portekiz %23 uygular. Yunanistan %24, İsveç, Danimarka ve Hırvatistan %25, Finlandiya %25,5 ve Macaristan listedeki en yüksek standart oran %27’dir.</p>
+<p>Bu farklar önemsiz ayrıntı değildir. Aynı net fiyat 100, Almanya’da 119, Fransa’da 120 ve Macaristan’da 127 olur. Sınır ötesi satıyorsanız tıklamadan önce doğru ülkeyi seçmek hesabın tamamıdır — aritmetik aynıdır, yalnızca oran değişir. Oran her ülke adının yanında basılıdır; seçiminizi denetleyebilirsiniz.</p>
+<p>Birkaç ülkede satan çevrimiçi mağaza yönetiyorsanız ana müşteri ülkelerinizin oranlarının küçük bir tablosunu tutun ve her fiyat kampanyasından önce aracın listesiyle karşılaştırın. Yüzlerce siparişte iki puanlık fark, marjınızda veya müşterinizin son fiyatında gerçek tutara dönüşür.</p>
+<h3>Özel oran ne zaman kullanılır</h3>
+<p>Özel oran kutusu, standart listenin kapsamadığı her durum içindir: gıda, kitap veya ilaç için indirimli oran, yirminin arasında olmayan ülke, geçici oran veya planladığınız fiyat için varsayım hesabı. Yüzdeyi yazın — 5,5 veya 9 gibi ondalıklar kabul edilir — ülke seçimini tamamen geçersiz kılar.</p>
+<p>İki ayrıntı önemlidir. Birincisi, geçersiz kılma kutuda bir şey olduğu sürece sürer; 0 bile, sıfır oranlı mallar için meşru orandır. İkincisi, ülkenin standart oranına dönmek için kutuyu tamamen temizlemelisiniz; boş kutu listeyi kullanma işaretidir. Kalan özel oranı unutmak yanlış toplamların klasik kaynağıdır; sonuca güvenmeden önce o kutuya göz atın.</p>
+<h3>İndirimli oranlar ve “standart” neden uyarıdır</h3>
+<p>Çoğu KDV ülkesi her şeye standart oranı uygulamaz. Gıda, kitap, ilaç, toplu taşıma, otel konaklamaları ve çocuk eşyaları çoğu zaman indirimli oran taşır; bazı teslimler sıfır oranlı veya muaftır. Bu hesaplayıcıdaki standart oran bu yüzden başlangıç noktasıdır, ürününüzün oranı olduğu sözü değil.</p>
+<p>Sayfanın kendisinin resmî faturalardan önce doğrulama hatırlatması taşımasının ve özel oran kutusunun var olmasının nedeni budur: uygulanan indirimli oranı bildiğinizde yazın, aynı ekleme ve çıkarma hesapları tam çalışır. Hızlı tahmin için standart oran yeterlidir; vergi belgesi için doğru oran, vergi idarenizin o teslim için belirttiğidir.</p>
+<p>Bazı ülkelerde birden çok indirimli oran vardır: örneğin gıda için bir, kitap için başka, taşıma için üçüncü. Ürününüze hangisinin uygulandığını tahmin etmeyin; vergi idaresinin resmî listesine bakın veya muhasebecinize sorun, sonra doğrulanmış oranı özel oran kutusuna yazıp güvenle hesaplayın.</p>
+<h3>İki yönde çözülmüş bir örnek</h3>
+<p>İspanya’da serbest çalışan olduğunuzu ve tasarım işi için 800 net teklif verdiğinizi varsayın. İspanya’nın standart oranı %21’dir; KDV 168’dir ve müşteri brüt 968 öder. 800 girin, İspanya’yı seçin, “KDV ekle” düğmesine tıklayın; üç satır faturanız için hazırdır: net 800, KDV 168, brüt 968.</p>
+<p>Şimdi tersine çevirin. Müşteri size KDV dahil 968’lik makbuz verir ve hesaplarınız için net gerekir. 968 girin, İspanya seçili kalsın, “KDV çıkar” düğmesine tıklayın; araç 1,21’e bölerek içerilen 168 KDV ile net 800 verir. 968’in %21’ini çıkarmanın yanlış, daha küçük net vereceğine dikkat edin — bölme dönüşün tek doğru yoludur.</p>
+<p>Aynı yöntemi hizmet paketleri için de kullanabilirsiniz: aylık net ücreti yazın, ülkeyi seçin ve brütü müşteriye toplam ödeme olarak bildirin. Paketi değiştirirseniz neti güncelleyin ve yeniden hesaplayın; KDV satırı her zaman netle uyumlu kalır.</p>
+<h3>Faturalarda KDV: üç rakam</h3>
+<p>Düzgün bir KDV faturası parayı bu hesaplayıcının gösterdiği aynı üç rakama ayırır: net tutar, KDV oranı ve tutarı ve brüt toplam. Müşteriniz ödediği KDV’yi geri almak için o ayırmaya, vergi idareniz topladığınızı denetlemek için ona ihtiyaç duyar. Dökümsüz tek toplam ikisi için de yetmez.</p>
+<p>Hesaplayıcıyı faturanın kendisi olarak değil, arkasındaki aritmetik denetimi olarak kullanın. İş ayrıntılarınızı, fatura numarasını, tarihi veya müşterinin KDV numarasını eklemez; resmî belgeler hepsini ister. Garanti ettiği, üç para rakamının seçtiğiniz oranda birbiriyle uyuşmasıdır.</p>
+<p>Her önemli faturayla hesabınızın bir kopyasını saklayın: net tutar, kullanılan oran ve brüt. Bir müşteri veya denetçi aylar sonra rakama nasıl ulaştığınızı sorarsa yanıtı saniyeler içinde bulursunuz; hesabı bellekten veya eski iletilerden yeniden kurmazsınız.</p>
+<h3>AB içinde ve dışında sınır ötesi satışlar</h3>
+<p>KDV’nin nerede uygulandığı kimin aldığına ve nerede olduğuna bağlıdır. Başka bir AB ülkesindeki tüketicilere satışlar genellikle tüketicinin ülkesinin KDV oranını taşır; ülke listesinin çevrimiçi mağazalar için önemli olmasının nedeni budur. Farklı AB ülkelerindeki KDV kayıtlı işletmeler arasındaki satışlar çoğu zaman ters yükü kullanır; satıcının uygulaması yerine alıcı KDV’yi hesaplar.</p>
+<p>AB ve Birleşik Krallık dışına ihracat genellikle sıfır oranlıdır ve ithalat sınırda KDV çeker. Kuralların birçok istisnası vardır; bu hesaplayıcıyı olduğu aritmetik aracı sayın: satışınıza hangi ülkenin oranının — veya sıfırın — uygulandığını bildiğinizde tutarları doğru çevirir. Hangi oranın uygulandığına karar vermek vergi sorusudur, hesap değil.</p>
+<h3>Yuvarlama, kuruşlar ve küçük tutarlar</h3>
+<p>Para iki ondalık basamağa yazılır; buradaki her sonuç kuruşa yuvarlanır. %20’de net 9,99 üzerinde tam KDV 1,998’dir, 2,00 gösterilir ve brüt 11,988, 11,99 gösterilir. Gösterilen satırlar tam değerlerden ayrı ayrı yuvarlanır; normal fatura geleneği budur.</p>
+<p>Çok küçük tutarlarda bu, gösterilen KDV artı gösterilen netin gösterilen brütten bir kuruş farklı olmasına yol açabilir. Hesapta hata değildir; yuvarlama işini yapmaktadır. Muhasebe sisteminiz farklı yuvarlıyorsa — örneğin fatura başına yerine satır kalemi başına — ara sıra bir kuruş fark bekleyin ve resmî belgelerde sisteminizin kuralını izleyin.</p>
+<p>KDV dahil 9,99 gibi psikolojik fiyatla ürün fiyatlandırırken gerçek gelirinizi bilmek için önce bu araçla neti hesaplayın. Birçok satıcı marjının sandığından ince olduğunu keşfeder; çünkü çekici fiyatın içindeki KDV payı beklediklerinden büyüktür.</p>
+<h3>Kaçınılacak yaygın KDV hataları</h3>
+<p>İlk hata KDV çıkarmak için yüzdeyi çıkarmaktır; neti her zaman eksik gösterir. İkincisi, alıcının ülkesinin oranını taşıması gereken tüketici satışına satıcının ülkesinin oranını uygulamaktır. Üçüncüsü, indirimli orana uygun mallar için standart oranı kullanmaktır; müşteriden fazla alır ve vergi beyannamesini karmaşıklaştırır.</p>
+<p>Dördüncüsü, önceki hesaptan özel oran kutusunda ne olduğunu unutmaktır. Beşincisi, sonuçtaki avro işaretini para birimi çevrimi saymaktır — değildir; araç tutarları avro biçimlendirir ama hiçbir şey çevirmez; Birleşik Krallık hesabı rakamları sterlin okumanızı yine ister. Tutar, ülke ve özel kutunun on saniyelik denetimi bunların neredeyse hepsini önler.</p>
+<p>Son olarak tutarı yazarken binlik ayırıcı kullanmayın; 1.250 yerine 1250 yazın, ondalık için nokta veya virgülün tarayıcınızda nasıl çalıştığını tek küçük hesapla sınayın. Yanlış okunan tutar, doğru oranla bile yanlış toplam üretir.</p>
+<h3>Gizlilik, sınırlar ve dürüst beklentiler</h3>
+<p>Her şey tarayıcınızda olur. Yazdığınız tutarlar ve oranlar asla yüklenmez veya saklanmaz, hesap yoktur ve hesap tıkladığınız anda çalışır. Sayfa ilk yüklendiğinde bir örnek bile çalıştırır — Fransa’nın %20’si eklenmiş 100 — böylece bir şey yazmadan önce sonuç biçimini görürsünüz.</p>
+<p>Sınırları açıktır. Yirmi ülkenin standart oranlarını bilir; her indirimli oranı, muafiyeti veya kural değişikliğini değil ve satışınızın yasal olarak hangi orana ihtiyacı olduğuna karar veremez. Doğru oranla kullanıldığında — listeden veya sizin yazdığınız — aritmetiği iki yönde de tamdır; insanların elle en çok yanıldığı kısım budur.</p>
+<p>Aynı hesabı bir ülke için tekrar tekrar gerekiyorsa sayfayı sekmede açık bırakın ve yalnızca tutarı değiştirin; sayfayı yenilemedikçe seçili oran aynı kalır. Standart oranlara dönerken özel oran kutusunu temizlemeyi unutmayın.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./invoice-generator.html" data-search="Fatura Oluşturucu Saniyeler içinde profesyonel faturalar oluşturun: öğeler, vergi ve indirim ekleyin, ardından yazdırın veya indirin. Ücretsiz. invoice generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg></div><h3>Fatura Oluşturucu</h3><p>Saniyeler içinde profesyonel faturalar oluşturun: öğeler, vergi ve indirim ekleyin, ardından yazdırın veya indirin. Ücretsiz.</p></a><a class="tool-card" href="./percentage-calculator.html" data-search="Yüzde Hesaplayıcı Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında. percentage calculator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Yüzde Hesaplayıcı</h3><p>Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında.</p></a><a class="tool-card" href="./currency-converter.html" data-search="Para Birimi Dönüştürücü Gösterge niteliğindeki oranlarla 12 küresel para birimi arasında anında tahminler için dönüştürün. Ücretsiz. currency converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-currency-converter"/></svg></div><h3>Para Birimi Dönüştürücü</h3><p>Gösterge niteliğindeki oranlarla 12 küresel para birimi arasında anında tahminler için dönüştürün. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

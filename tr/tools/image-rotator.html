@@ -58,34 +58,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
+          "name": "Görsel döndürücü gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+            "text": "Evet. Tamamen ücretsizdir; kayıt yoktur, filigran yoktur ve döndürdüğünüz veya çevirdiğiniz görsel sayısında sınır yoktur. Her düğme — Rotate 90°, Rotate 180°, Flip Horizontal, Flip Vertical ve Download — herkes için açıktır, ihtiyacınız olduğu kadar çok kez."
           }
         },
         {
           "@type": "Question",
-          "name": "Verilerim güvende mi?",
+          "name": "Burada döndürürken fotoğrafım gizli kalıyor mu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
+            "text": "Evet. Görseliniz tamamen kendi tarayıcınızın içinde okunur, döndürülür ve kaydedilir; hiçbir zaman bir sunucuya yüklenmez. Bu, aracı kişisel fotoğraflar, taranmış belgeler ve kimlik resimleri için güvenli yapar. Sayfa yüklendikten sonra internet bağlantısını kesebilirsiniz bile."
           }
         },
         {
           "@type": "Question",
-          "name": "Bazı görüntülerim neden yan duruyor?",
+          "name": "Rotate 90° hangi yöne döndürür ve sola nasıl döndürürüm?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Telefon ve kamera görüntüleri yönü, gerçek pikselleri döndürmek yerine EXIF meta verisi olarak kaydeder. Bazı uygulamalar ve siteler bu meta veriyi yok sayar; görüntüyü yan veya ters gösterir. Burada döndürme doğru yönü piksellerin kendisine işler; bu yüzden her yerde doğru görünür."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Döndürmek görüntünün kalitesini düşürür mü?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "90 derece döndürme piksel verisi için kayıpsızdır — pikseller yalnızca yeniden sıralanır, yeniden hesaplanmaz. Ancak araç indirmede dosyayı yeniden kodlar; bu yüzden en yüksek sadakat için PNG olarak indirin veya JPG seçerseniz hafif yeniden sıkıştırmayı kabul edin."
+            "text": "Rotate 90°, saatin kolları gibi saat yönünde döndürür. Ayrı saat yönünün tersi düğmesi yoktur, bu yüzden sola döndürmek için Rotate 90° düğmesine üç kez ya da Rotate 180° düğmesine bir kez ve sonra Rotate 90° düğmesine bir kez tıklayın. İki yol da tam aynı dik sonuca ulaşır."
           }
         },
         {
@@ -93,15 +85,71 @@
           "name": "Döndürme ile çevirme arasındaki fark nedir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Döndürme görüntüyü direksiyon gibi çevirir (90, 180 ve 270 derece). Çevirme onu ayna gibi tersine çevirir — yatay çevirme sağ ile solu değiştirir (aynalı görünen selfie'ler için yararlı) ve dikey çevirme üst ile altı değiştirir. Bunlar birleştirebileceğiniz iki ayrı işlemdir."
+            "text": "Döndürme tüm görseli bir direksiyon gibi çevirir — 90, 180 veya 270 derece — ve metin okunabilir kalır. Çevirme onu bir yansıma gibi aynalar: yatay çevirme sol ve sağı değiştirir, dikey çevirme üst ve altı değiştirir ve resimdeki her metin ayna yazısına dönüşür."
           }
         },
         {
           "@type": "Question",
-          "name": "15 derece gibi herhangi bir açıyla döndürebilir miyim?",
+          "name": "Telefon fotoğraflarım bazı uygulamalarda neden yana görünüyor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bu araç 90 derecelik adımlarla döndürür; bu kayıpsızdır. Herhangi bir açıyla döndürmek, görüntüyü yumuşatan ve arka planla doldurulması gereken boş köşe bölümleri ekleyen yeniden örnekleme gerektirir — bu yüzden bunun yerine tam bir görüntü düzenleyici kullanın."
+            "text": "Telefonlar yönü gerçek pikselleri döndürmek yerine çoğu zaman EXIF üst verisi olarak saklar ve bazı uygulamalar ile siteler o bayrağı yok sayar. Burada döndürmek doğru yönü piksellerin kendisine işler ve indirilen PNG yön bayrağı taşımaz, bu yüzden her yerde doğru görüntülenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Döndürme veya çevirme görsel kalitesini azaltır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çeyrek turlar ve çevirmeler yalnızca pikselleri yeniden sıralar, bu yüzden yeniden örnekleme bulanıklığı yoktur. İndirme her zaman kayıpsız olan PNG biçimindedir, dosya asıl JPG dosyasından büyük olabilse de. Yinelenen tıklamalar resmi, yinelenen JPG kaydetmelerinin yaptığı gibi bozmaya devam etmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir fotoğrafı düzeltmek için 15 derece gibi küçük bir açıyla döndürebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Bu araç tam 90 derecelik adımlarla döndürür ve aynalar, bu da her pikseli sağlam tutar. Eğik bir ufku düzeltmek, yeniden örnekleme ve doldurulmuş köşelerle serbest açılı döndürme ister; bu, bu hızlı yön düzelticisinin değil tam bir fotoğraf düzenleyicisinin işidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İndirme hangi biçimi ve dosya adını kullanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Asıl biçim ne olursa olsun her zaman PNG, dosyanızın adıyla uzantıdan önce -rotated eklenmiş — holiday.jpg, holiday-rotated.png olur. PNG saydamlığı ve tam pikselleri korur, fotoğraflar için JPG biçiminden büyük dosya bedeliyle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Çok kez tıklarsam geri alma veya sıfırlama düğmesi var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Geri alma düğmesi yoktur ve her tıklama bir önceki sonucun üzerine uygulanır. Çözümler yine de basittir: başlangıca tam çember dönmek için döndürmeyi sürdürün, bir çevirmeyi iptal etmek için aynı yöne yeniden çevirin ya da temiz bir yeniden başlangıç için asıl dosyayı yeniden seçin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Saydamlığa ve hareketli görsellere ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saydamlık korunur çünkü tuval ve PNG biçimi ikisi de onu destekler, bu yüzden kesilmiş bir logo döndürdükten sonra kesik kalır. Hareketli bir GIF veya WebP yalnızca ilk karesini verir, çünkü araç tek durağan tuval görseli üzerinde çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İndirilen görsel EXIF verisini ve konumunu koruyacak mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Sonuç bir tuvale çizilir ve taze bir PNG olarak dışa aktarılır, bu yüzden kamera ayrıntıları ve GPS konumu dahil EXIF üst verisi çıkarılır. Birçok kişi bunu fotoğraf paylaşırken gizlilik kazancı sayar ama üst veriye ihtiyacınız varsa asıl dosyayı tutun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Birkaç görseli birden döndürebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Araç bir seferde tek görseli işler: seçin, döndürün veya çevirin, indirin, sonra sonrakini seçin. Bu önizlemeyi açık ve sonucu öngörülebilir tutar. Yana taramalarla dolu bir klasör için tek tek ilerleyin; her biri yalnızca birkaç saniye alır."
           }
         }
       ]
@@ -121,8 +169,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-rotator"/></svg> Görsel Döndürücü</h1><p>Görselleri 90 veya 180 derece döndürün ya da yatay ve dikey çevirin. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="image-rotator"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Yükleme alanına tıklayarak veya dosyayı araca sürükleyerek görüntünüzü yükleyin.</li><li>Görüntüyü 90 derecelik adımlarla döndürmek için Sola Döndür (saat yönünün tersi) veya Sağa Döndür (saat yönü) düğmesine tıklayın.</li><li>Döndürmek yerine ayna görüntüsü istiyorsanız Yatay Çevir veya Dikey Çevir düğmesini kullanın.</li><li>Sonucu görün, ardından görüntünüzü doğru yönde kaydetmek için İndir'e tıklayın.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim güvende mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Bazı görüntülerim neden yan duruyor?</summary><p>Telefon ve kamera görüntüleri yönü, gerçek pikselleri döndürmek yerine EXIF meta verisi olarak kaydeder. Bazı uygulamalar ve siteler bu meta veriyi yok sayar; görüntüyü yan veya ters gösterir. Burada döndürme doğru yönü piksellerin kendisine işler; bu yüzden her yerde doğru görünür.</p></details><details><summary>Döndürmek görüntünün kalitesini düşürür mü?</summary><p>90 derece döndürme piksel verisi için kayıpsızdır — pikseller yalnızca yeniden sıralanır, yeniden hesaplanmaz. Ancak araç indirmede dosyayı yeniden kodlar; bu yüzden en yüksek sadakat için PNG olarak indirin veya JPG seçerseniz hafif yeniden sıkıştırmayı kabul edin.</p></details><details><summary>Döndürme ile çevirme arasındaki fark nedir?</summary><p>Döndürme görüntüyü direksiyon gibi çevirir (90, 180 ve 270 derece). Çevirme onu ayna gibi tersine çevirir — yatay çevirme sağ ile solu değiştirir (aynalı görünen selfie'ler için yararlı) ve dikey çevirme üst ile altı değiştirir. Bunlar birleştirebileceğiniz iki ayrı işlemdir.</p></details><details><summary>15 derece gibi herhangi bir açıyla döndürebilir miyim?</summary><p>Bu araç 90 derecelik adımlarla döndürür; bu kayıpsızdır. Herhangi bir açıyla döndürmek, görüntüyü yumuşatan ve arka planla doldurulması gereken boş köşe bölümleri ekleyen yeniden örnekleme gerektirir — bu yüzden bunun yerine tam bir görüntü düzenleyici kullanın.</p></details></div><div class="tutorial-promo" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc"><p style="margin:0"><strong>Adım adım rehber:</strong> <a href="../blog/how-to-image-rotator-online.html">Çevrimiçi ücretsiz görselleri döndürme ve çevirme yöntemi (2026 rehberi)</a></p></div> <div class="tool-guide"><h2>Görsel Döndürücü — eksiksiz rehber</h2><p>Yan duran görüntüler en yaygın görüntü sorunlarındandır — en iyi portreyi çektiniz ama bazı uygulamalarda yana yatmış görünüyor. Görsel Döndürücü yönü saniyeler içinde düzeltir; kayıpsız 90 derece döndürme ve ayna çevirme ile, ve tümü tarayıcınızda gizlilikle işlenir.</p><h3>Nasıl çalışır</h3><p>90, 180 veya 270 derece döndürme yalnızca piksellerin yerlerini yeniden belirler — enterpolasyonsuz ve piksel verisinde kalite kaybı olmadan. Çevirme piksel ızgarasını yatay veya dikey olarak tersine çevirir. Ve doğru yön, görüntünün gerçek verisine yazılır (yalnızca meta veriye değil); bu yüzden sonuç her uygulamada, tarayıcıda ve cihazda doğru görünür — EXIF yön etiketlerini yok sayanlarda bile.</p><h3>EXIF yön sorunu</h3><p>Telefonunuzu dikey tutup fotoğraf çektiğinizde birçok kamera pikselleri döndürmez — yalnızca «bunu döndürerek göster» diyen bir EXIF etiketi ayarlar. İyi yazılım etikete saygı duyar; birçoğu duymaz, ve sitelerde, e-postada, müşterilerde ve bazı eski uygulamalarda yan duran görüntülerle karşılaşırsınız. Güvenilir çözüm tam da bu aracın yaptığıdır: pikselleri gerçekten döndürmek ve yön etiketini sıfırlamak; belirsizliği sonsuza dek ortadan kaldırmak.</p><h3>Yaygın kullanımlar</h3><ul><li><strong>Yan duran telefon görüntülerini düzeltin</strong> EXIF verisini yok sayan sitelere yüklemeden önce.</li><li><strong>Taranmış belgeleri düzeltin</strong> Tarayıcıya ters veya yan yerleştirilmiş olanlar.</li><li><strong>Selfie aynalanmasını giderin:</strong> Ön kameralar sık sık aynalı görüntüler kaydeder; yatay çevirme gerçek yönü geri getirir (giysilerdeki metin doğru okunur).</li><li><strong>Farklı sürümler oluşturun:</strong> Tasarımcılar kompozisyonları denemek veya paralel düzenler oluşturmak için görüntüleri çevirir.</li></ul><h3>İpuçları</h3><p>Yönü, düzenleme iş akışınızın ilk adımı olarak düzeltin — kırpma, boyut değiştirme veya sıkıştırmadan önce — ki sonraki tüm işlemler doğru yönlü pikseller üzerinde çalışsın. Bir görüntünün hem döndürülmesi hem çevrilmesi gerekiyorsa son sonuç için sıra fark etmez. Ve orijinali saklayın: çevirmenin yanlış olduğunu sonradan fark ederseniz (ters metin klasik kanıttır), kaynaktan yeniden yapabilirsiniz.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Görsel Yeniden Boyutlandırıcı</h3><p>Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Görsel Dönüştürücü</h3><p>Görselleri PNG, JPG, WebP ve BMP biçimleri arasında saniyeler içinde dönüştürün. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li><strong>Select an image</strong> alanına tıklayıp fotoğrafınızı seçin ya da dosyayı sürükleyip üzerine bırakın. JPG, PNG, WebP ve tarayıcınızın açabildiği diğer biçimler kabul edilir, bir seferde tek görsel.</li><li>Altındaki düğmelerle beliren önizlemeyi denetleyin. Denetimler bir görsel yüklenene kadar gizli kalır, bu yüzden düğme olmaması dosyanın yüklenmediği anlamına gelir — farklı bir biçim ya da daha küçük bir dosya deneyin.</li><li>Asıl yanlışın ne olduğuna karar verin: fotoğraf yana veya baş aşağı dönmüş ve döndürme mi istiyor, yoksa özçekim gibi sol-sağ aynalanmış ve bunun yerine çevirme mi istiyor?</li><li>Görseli saat yönünde çeyrek tur döndürmek için <strong>Rotate 90°</strong> düğmesine tıklayın. Yanı üzerine yatan dikey bir fotoğraf genellikle tam bir tıklama ister; ucu üzerinde duran yatay bir fotoğraf da öyle.</li><li>Bir tıklama yanlış yöne döndürdüyse karşı çeyrek tura ulaşmak için <strong>Rotate 90°</strong> düğmesine iki kez daha ya da <strong>Rotate 180°</strong> düğmesine bir kez tıklayın. Ayrı sola döndürme düğmesi yoktur, bu yüzden saat yönünde üç tur bir sol tura eşittir.</li><li>Baş aşağı bir görsel için, tarayıcıya ters beslenmiş bir sayfa gibi, <strong>Rotate 180°</strong> düğmesine tıklayın. Bir tıklama genişlik ve yüksekliği değiştirmeden onu tam dik yapar.</li><li>Sol ve sağı aynalamak için <strong>Flip Horizontal</strong> düğmesine tıklayın; bu aynalanmış özçekimleri düzeltir ve giysilerdeki metni yeniden okunabilir yapar. Üst ve altı aynalamak için <strong>Flip Vertical</strong> düğmesine tıklayın; yansıma etkileri için yararlıdır.</li><li>Her tıklamanın bir öncekinin üzerine kurulduğunu ve geri alma düğmesi olmadığını unutmayın. Çok ileri giderseniz tam çemberi tamamlayana kadar döndürmeyi sürdürün ya da taze başlamak için asıl dosyayı yeniden seçin.</li><li>Sonucu, dosyanızın adıyla -rotated eklenmiş bir PNG olarak kaydetmek için yeşil <strong>Download</strong> düğmesine tıklayın, sonra paylaşmadan önce yönün doğru olduğunu doğrulamak için indirilen kopyayı açın.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Görsel döndürücü gerçekten ücretsiz mi?</summary><p>Evet. Tamamen ücretsizdir; kayıt yoktur, filigran yoktur ve döndürdüğünüz veya çevirdiğiniz görsel sayısında sınır yoktur. Her düğme — Rotate 90°, Rotate 180°, Flip Horizontal, Flip Vertical ve Download — herkes için açıktır, ihtiyacınız olduğu kadar çok kez.</p></details><details><summary>Burada döndürürken fotoğrafım gizli kalıyor mu?</summary><p>Evet. Görseliniz tamamen kendi tarayıcınızın içinde okunur, döndürülür ve kaydedilir; hiçbir zaman bir sunucuya yüklenmez. Bu, aracı kişisel fotoğraflar, taranmış belgeler ve kimlik resimleri için güvenli yapar. Sayfa yüklendikten sonra internet bağlantısını kesebilirsiniz bile.</p></details><details><summary>Rotate 90° hangi yöne döndürür ve sola nasıl döndürürüm?</summary><p>Rotate 90°, saatin kolları gibi saat yönünde döndürür. Ayrı saat yönünün tersi düğmesi yoktur, bu yüzden sola döndürmek için Rotate 90° düğmesine üç kez ya da Rotate 180° düğmesine bir kez ve sonra Rotate 90° düğmesine bir kez tıklayın. İki yol da tam aynı dik sonuca ulaşır.</p></details><details><summary>Döndürme ile çevirme arasındaki fark nedir?</summary><p>Döndürme tüm görseli bir direksiyon gibi çevirir — 90, 180 veya 270 derece — ve metin okunabilir kalır. Çevirme onu bir yansıma gibi aynalar: yatay çevirme sol ve sağı değiştirir, dikey çevirme üst ve altı değiştirir ve resimdeki her metin ayna yazısına dönüşür.</p></details><details><summary>Telefon fotoğraflarım bazı uygulamalarda neden yana görünüyor?</summary><p>Telefonlar yönü gerçek pikselleri döndürmek yerine çoğu zaman EXIF üst verisi olarak saklar ve bazı uygulamalar ile siteler o bayrağı yok sayar. Burada döndürmek doğru yönü piksellerin kendisine işler ve indirilen PNG yön bayrağı taşımaz, bu yüzden her yerde doğru görüntülenir.</p></details><details><summary>Döndürme veya çevirme görsel kalitesini azaltır mı?</summary><p>Çeyrek turlar ve çevirmeler yalnızca pikselleri yeniden sıralar, bu yüzden yeniden örnekleme bulanıklığı yoktur. İndirme her zaman kayıpsız olan PNG biçimindedir, dosya asıl JPG dosyasından büyük olabilse de. Yinelenen tıklamalar resmi, yinelenen JPG kaydetmelerinin yaptığı gibi bozmaya devam etmez.</p></details><details><summary>Bir fotoğrafı düzeltmek için 15 derece gibi küçük bir açıyla döndürebilir miyim?</summary><p>Hayır. Bu araç tam 90 derecelik adımlarla döndürür ve aynalar, bu da her pikseli sağlam tutar. Eğik bir ufku düzeltmek, yeniden örnekleme ve doldurulmuş köşelerle serbest açılı döndürme ister; bu, bu hızlı yön düzelticisinin değil tam bir fotoğraf düzenleyicisinin işidir.</p></details><details><summary>İndirme hangi biçimi ve dosya adını kullanır?</summary><p>Asıl biçim ne olursa olsun her zaman PNG, dosyanızın adıyla uzantıdan önce -rotated eklenmiş — holiday.jpg, holiday-rotated.png olur. PNG saydamlığı ve tam pikselleri korur, fotoğraflar için JPG biçiminden büyük dosya bedeliyle.</p></details><details><summary>Çok kez tıklarsam geri alma veya sıfırlama düğmesi var mı?</summary><p>Geri alma düğmesi yoktur ve her tıklama bir önceki sonucun üzerine uygulanır. Çözümler yine de basittir: başlangıca tam çember dönmek için döndürmeyi sürdürün, bir çevirmeyi iptal etmek için aynı yöne yeniden çevirin ya da temiz bir yeniden başlangıç için asıl dosyayı yeniden seçin.</p></details><details><summary>Saydamlığa ve hareketli görsellere ne olur?</summary><p>Saydamlık korunur çünkü tuval ve PNG biçimi ikisi de onu destekler, bu yüzden kesilmiş bir logo döndürdükten sonra kesik kalır. Hareketli bir GIF veya WebP yalnızca ilk karesini verir, çünkü araç tek durağan tuval görseli üzerinde çalışır.</p></details><details><summary>İndirilen görsel EXIF verisini ve konumunu koruyacak mı?</summary><p>Hayır. Sonuç bir tuvale çizilir ve taze bir PNG olarak dışa aktarılır, bu yüzden kamera ayrıntıları ve GPS konumu dahil EXIF üst verisi çıkarılır. Birçok kişi bunu fotoğraf paylaşırken gizlilik kazancı sayar ama üst veriye ihtiyacınız varsa asıl dosyayı tutun.</p></details><details><summary>Birkaç görseli birden döndürebilir miyim?</summary><p>Araç bir seferde tek görseli işler: seçin, döndürün veya çevirin, indirin, sonra sonrakini seçin. Bu önizlemeyi açık ve sonucu öngörülebilir tutar. Yana taramalarla dolu bir klasör için tek tek ilerleyin; her biri yalnızca birkaç saniye alır.</p></details></div>
+<div class="tool-guide"><h2>Görsel Döndürücü — Eksiksiz Rehber</h2><p>Yana bir fotoğraf en yaygın görsel sıkıntılarından biridir: kusursuz bir dikey çekim yaptınız, sonra bir e-postada, belgede veya site yüklemesinde yanı üzerine yatmış görüntüleniyor. Bu döndürücü, hiçbir şey yüklenmeden tarayıcınızda özel olarak işlenen tam 90 derecelik turlar ve ayna çevirmeleriyle yönü saniyeler içinde düzeltir. Bu rehber döndürme ile çevirme arasındaki farkı, yalnızca saat yönü düğmesi varken sola nasıl döndürüleceğini, telefon fotoğraflarının ilk başta neden yana döndüğünü ve indirdiğinizde kaliteye, saydamlığa ve üst veriye ne olduğunu açıklar.</p>
+<h3>Bu görsel döndürücü ne yapar</h3>
+<p>Tek görsel seçin veya sürükleyin, önizlemenin altında beş düğme belirir: Rotate 90°, Rotate 180°, Flip Horizontal, Flip Vertical ve yeşil bir Download düğmesi. Her tıklama önizlemeyi anında değiştirir, böylece kaydedeceğiniz tam yönü görürsünüz. İndirme her zaman asıl dosyanızın adıyla -rotated eklenmiş bir PNG olur.</p>
+<p>Araç kasıtlı olarak dardır: yönü ve aynalamayı düzeltir, başka hiçbir şeyi değil. Kırpma, yeniden boyutlandırma, süzgeç veya serbest açılı düzeltme yoktur. Bu odak onun gücüdür — yana bir fotoğraf seçmekten dik bir kopya indirmeye kadar tüm iş birkaç saniye alır, hesap ve yükleme olmadan.</p>
+<h3>Döndürme karşısında çevirme: temel fark</h3>
+<p>Döndürme tüm resmi bir direksiyon gibi çevirir. 90 derecelik bir tur üst kenarı sağ kenar yapar; 180 derece resmi baş aşağı koyar; 270 derece çemberi tamamlar. Metin, yüzler ve ufuklar doğal kalır, yalnızca farklı bir yöne işaret eder; döndürmenin yana ve baş aşağı fotoğrafların düzeltmesi olmasının nedeni budur.</p>
+<p>Çevirme resmi aynada görüldüğü gibi aynalar. Flip Horizontal sol ve sağı değiştirir, böylece sola bakan bir kişi şimdi sağa bakar ve her yazı tersine döner. Flip Vertical üst ve altı değiştirir, sudaki yansıma gibi. Çevirmeler aynalanmış özçekimler için yaratıcı ve düzeltici araçlardır ama döndürmenin yerini tutmaz.</p>
+<h3>Saat yönünde döndürme ve sola nasıl döndürülür</h3>
+<p>Rotate 90° düğmesi görseli saat yönünde çeyrek tur döndürür — fotoğrafın üstü sağ yana taşınır. Dikey fotoğrafınız üstü sola işaret ederek yatıyorsa saat yönünde bir tıklama onu dik durdurur. Sahnenin üstünün şu anda nereye işaret ettiğine göre yargılayın ve o üst üstte bitecek şekilde döndürün.</p>
+<p>Sola döndürme veya saat yönünün tersi düğmesi yoktur ama hesap dostanedir: saat yönünde üç çeyrek tur bir sol tura eşittir ve Rotate 180° ardından Rotate 90° iki tıklamayla aynı yere ulaşır. Aşmak zararsızdır çünkü dört çeyrek tur sizi tam asıl yöne geri getirir.</p>
+<h3>Rotate 180°: baş aşağı düzeltmesi</h3>
+<p>Rotate 180° görseli bir tıklamayla yarım çember döndürür; tarayıcıya ters beslenmiş taramalar, telefon baş aşağı tutularak çekilmiş fotoğraflar ve bir masanın yanlış yanından fotoğraflanmış belgeler için doğru ilaçtır. Genişlik ve yükseklik aynı kalır, bu yüzden düzen ve çerçeveleme dokunulmaz.</p>
+<p>Yararlı bir eşdeğerlik: önce yatay sonra dikey çevirmek, 180 derece döndürmekle tam aynı sonucu üretir. Uygulamada bu ender önemlidir ama bazı düzenleyicilerin neden yalnızca çevirmeler sunduğunu açıklar. Burada özel düğme daha açıktır: bir tıklama, resim dik, indirme. Ondan sonra hâlâ yanlış görünüyorsa sorun aynalama idi, döndürme değil.</p>
+<h3>Flip Horizontal: özçekimlerin aynasını kaldırma</h3>
+<p>Ön kameralar çoğu zaman poz verirken gördüğünüz aynalanmış önizlemeyi kaydeder, bu yüzden giysilerdeki metin ters okunur, saç ayrımı yan değiştirir ve sahne hafifçe yanlış duyulur. Flip Horizontal görseli sol-sağ aynalar, başkalarının sizi gerçekten gördüğü biçimi geri getirir ve tabelaları, gömlekleri ve kitap kapaklarını yeniden okunabilir yapar.</p>
+<p>Aynı çevirme bir tasarım aracıdır: ürün fotoğrafını sayfadan dışarı yerine sayfanın içine baktırmak, bir çift görseli birbirine baktırmak veya ters çıkmış taranmış bir imzayı düzeltmek. Yalnızca yan etkiyi unutmayın — çerçevedeki her metin de aynalanır, bu yüzden çevirdikten sonra kelimeleri denetleyin.</p>
+<h3>Flip Vertical: yansımalar ve üst-alt aynaları</h3>
+<p>Flip Vertical görseli üstten alta aynalar, sahnenin altındaki durgun suda yansıması gibi. En az yaygın düzeltmedir ama sevilen yaratıcı bir harekettir: şehir siluetini göl yansımasına ikiye katlamak, bakışımlı desenler yapmak veya kumaşa ütülenmeden önce aynalanması gereken bir aktarım baskısı hazırlamak.</p>
+<p>Düzeltme olarak tarayıcılardan, yansıtıcılardan veya eski fotoğraf yazılımlarından dikey çevrilmiş gelen ender görseli düzeltir; resim ne yana ne baş aşağıdır ama yatay eksende aynalanmıştır. Döndürmek metni hiç okunabilir yapmıyorsa bir çevirme — yatay, dikey veya ikisi — genellikle eksik işlemdir.</p>
+<h3>İşlemleri birleştirme ve eksik geri alma</h3>
+<p>İşlemler üst üste biner: her tıklama asıl dosyayı değil geçerli önizlemeyi dönüştürür. Döndürüp çevirmek, çevirip döndürmekten farklı sonuç verir ve çeyrek turlar ile aynaların dört birleşimi bir dikdörtgenin alabileceği her yönü kapsar. Önizlemede özgürce deneyin, çünkü Download düğmesine basana kadar hiçbir şey kaydedilmez.</p>
+<p>Geri alma veya sıfırlama düğmesi yoktur, bu yüzden kurtarma el ile ama basittir. Fazla çeyrek turlar dörtlü çemberi tamamlayarak iptal olur. Bir çevirme aynı yöne yeniden çevirerek iptal olur. Ve en temiz yeniden başlangıç her zaman açıktır: asıl dosyayı yeniden seçin, önizleme dokunulmamış görsele döner.</p>
+<h3>Telefon fotoğrafları neden yana döner: EXIF yönü</h3>
+<p>Bir telefonu dikey tuttuğunuzda birçok kamera saklanan pikselleri döndürmez; algılayıcı görselini olduğu gibi kaydeder ve bunu döndürülmüş göster diyen bir EXIF yön bayrağı yazar. İyi davranan galeriler bayrağa uyar ama birçok site, e-posta istemcisi ve eski program onu yok sayar, dikey fotoğrafınızı yanı üzerine yatmış bırakır.</p>
+<p>Pikselleri fiziksel olarak döndürmek belirsizliği sonsuza dek kaldırır. İndirilen PNG resmi zaten dik içerir ve tartışacak yön bayrağı taşımaz, bu yüzden her uygulamada ve tarayıcıda doğru görünür. Döndürücüden yeniden kaydetmenin telefonda iyi görünen ama başka her yerde yana olan yüklemeleri düzeltmesinin nedeni budur.</p>
+<h3>Kalite, PNG çıktısı ve dosya boyutu</h3>
+<p>Çeyrek turlar ve çevirmeler tam piksel yeniden sıralamalarıdır: her piksel rengi değişmeden yeni bir konuma taşınır ve hiçbir ara değer buluşu veya karışımı olmaz. Bu, tüm görseli yeniden örneklemesi gereken ve ayrıntıyı yumuşatan 15 derece döndürmekten kökten farklıdır. Burada yüzüncü tıklama ilk kadar keskindir.</p>
+<p>İndirme her zaman tam pikselleri ve saydamlığı koruyan kayıpsız bir biçim olan PNG olur. Ödün boyuttur: fotoğrafik bir PNG asıl JPG dosyasından birkaç kat büyük olabilir. Dosya boyutu e-posta veya site için önemliyse döndürülmüş PNG dosyasını sonradan sıkıştırın veya dönüştürün; aslına uygunluk önemliyse olduğu gibi tutun.</p>
+<h3>Boyutların değişmesi, düzenler ve sosyal boyutlar</h3>
+<p>90 veya 270 derecelik bir tur genişlik ve yüksekliği değiştirir: 4000×3000 yatay bir fotoğraf 3000×4000 dikey olur. Bu doğru davranıştır ama görselin slaytlara, belgelere ve sosyal medya çerçevelerine nasıl uyduğunu değiştirir, bu yüzden hedef düzeni döndürmeden önce değil sonra denetleyin. 180 derecelik bir tur ve iki çevirme boyutları değiştirmez.</p>
+<p>Bu, profil resimleri, video küçük resimleri ve baskı boyutları gibi katı biçim beklentileri olan yüklemeler için önemlidir. Yönü doğru yapmak için önce döndürün, sonra dik sonucu istenen biçime kırpın veya yeniden boyutlandırın. Bu sırayla yapmak yana bir görselin yanlış kenarlarını kırpmaktan kaçınır.</p>
+<h3>Sınırlar: düzeltme, kırpma veya toplu kip yok</h3>
+<p>Dürüst sınırlar beklentileri doğru tutar. Eğik bir ufku düzlemek için serbest açılı döndürme yoktur, kırpma veya yeniden boyutlandırma denetimleri yoktur, süzgeç yoktur ve görsel klasörü için toplu kip yoktur — bir seferde tek resim, beş düğme, PNG dışarı. Hareketli GIF ve WebP dosyaları yalnızca ilk karelerini verir.</p>
+<p>O sınırlar aracın hızlı ve öngörülebilir olmasının da nedenidir. Düzeltme, kırpma veya toplu iş için tam bir fotoğraf düzenleyicisi ya da ilgili kırpıcı ve boyutlandırıcı araçlarını kullanın, sonra son yön denetimi için buraya dönün. Günlük yana fotoğraf sorunlarının çoğu bu araçta bir veya iki tıklamadan fazlasını istemez.</p>
+<h3>Gizlilik, üst veri ve son denetim listesi</h3>
+<p>Her şey yerel olarak tarayıcınızda gerçekleşir: görsel aygıtınızdan okunur, bir tuvalde dönüştürülür ve aygıtınıza geri kaydedilir, hiç yüklenmez. Dışa aktarılan PNG, EXIF üst verisi olmayan taze bir dosyadır, bu yüzden asıldan kamera ayrıntıları ve GPS konumu döndürülmüş kopyayla yolculuk etmez — paylaşırken sessiz bir gizlilik kazancı.</p>
+<p>Son denetim listesi: görseli seçin, döndürme veya çevirmeye karar verin, başlar ve ufuklar düz olana ve metin doğal okunana kadar döndürün, saat yönünde üç tıklamanın sol tur yaptığını unutmayın, sonra indirin ve göndermeden önce doğrulamak için PNG dosyasını açın. Asıl dosyanızı ana dosya olarak dokunulmadan tutun, her yön sorunu on saniyelik bir düzeltme olarak kalır.</p></div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Görsel Yeniden Boyutlandırıcı</h3><p>Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Görsel Dönüştürücü</h3><p>Görselleri PNG, JPG, WebP ve BMP biçimleri arasında saniyeler içinde dönüştürün. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-image-rotator-online.html"><h3>Çevrimiçi ücretsiz görselleri döndürme ve çevirme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Görselleri 90 veya 180 derece döndürün ve doğrudan tarayıcınızda yatay veya dikey çevirin. Yan duran görüntüleri düzeltmek, selfie'lerin aynalanmasını gidermek ve doğru görüntüyü indirmek için adım adım rehber — ücretsiz, kayıtsız.</p></a><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Görsel sıkıştırma rehberi: kalite kaybetmeden görselleri küçültün (2026) | Ücretsiz Gizlilik Araçları</h3><p>Görünür kalite kaybetmeden görselleri sıkıştırın. Eksiksiz 2026 rehberi: JPG, WebP ve PNG karşılaştırması, kalite ayarları, sıkıştırmadan önce boyut değiştirme ve ücretsiz tarayıcı araçları — kayıtsız.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>Çevrimiçi ücretsiz görselleri yeniden boyutlandırma yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz görselleri yeniden boyutlandırmayı öğrenin. En boy oranı kilidiyle veya kilitsiz tam piksel boyutları ayarlayın — tarayıcınızda, kayıtsız ve yüklemesiz.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

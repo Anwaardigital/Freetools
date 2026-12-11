@@ -56,30 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
+                "@type": "Question",
+                "name": "Düzenli ifade test aracı gerçekten ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Test etme, vurgulama ve yakalama gruplarını inceleme tamamen ücretsizdir; kayıt gerekmez, kaç desen deneyeceğinize sınır yoktur ve kopyaladığınız hiçbir şeyde filigran bulunmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Kalıbınız ve test metniniz hiçbir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Desenim ya da test metnim bir yere yükleniyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Desen, kendi tarayıcınızın içinde JavaScript tarafından derlenip çalıştırılır. Yazdığınız hiçbir şey bir sunucuya gönderilmez, saklanmaz ve paylaşılmaz; bu yüzden özel günlük satırları ya da örnek veriler üzerinde güvenle test yapabilirsiniz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Bu, regex'in hangi çeşididir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "JavaScript düzenli ifadeleri; tarayıcıların ve Node.js'in kullandığı motorun aynısıdır. En yaygın sözdiziminin çoğu Python, PHP ve diğer dillerde de aynı şekilde çalışır."
-          }
+                "@type": "Question",
+                "name": "Bu araç hangi regex lehçesini kullanıyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tarayıcılarda ve Node.js içinde yerleşik motor olan JavaScript düzenli ifadelerini kullanır. Günlük sözdiziminin çoğu — sınıflar, niceleyiciler, gruplar, çapalar ve alternatif — Python, PHP ve diğer dillerde de aynı davranır, ancak gelişmiş özellikler lehçeler arasında farklıdır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Desenin çevresine eğik çizgileri koyayım mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Yalnızca deseni yazın, örneğin \\b\\w+@\\w+\\.com\\b, ve bayrakları g, i, m onay kutularıyla seçin. Kutuya yazılan eğik çizgiler, eşleşmesi gereken gerçek eğik çizgi karakterleri sayılır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "g, i ve m bayrakları ne yapar?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "g (global) ilk eşleşmede durmak yerine her eşleşmeyi bulur. i, eşleşmeyi büyük-küçük harfe duyarsız yapar; böylece [a-z] büyük harflerle de eşleşir. m (çok satırlı), ^ ve $ işaretlerini tüm metnin yanı sıra her satırın başında ve sonunda eşleştirir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Desenim neden hiçbir şeyle eşleşmiyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Genellikle bir karakter yanlış kaçırılmıştır, bir niceleyici yanlış öğeye uygulanmıştır ya da test metni beklediğinizi içermiyordur. Deseni ilk parçasına kadar sadeleştirin, eşleştiğini doğrulayın, sonra parçaları tek tek geri ekleyin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Yakalama grupları nedir, nerede görürüm?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Desendeki parantezler, eşleştikleri metni yakalar. Vurgulanan sonucun altında her eşleşme Grup 1, Grup 2 biçiminde listelenir; o eşleşmede yer almayan grup için “(not matched)” gösterilir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "İleri ve geri bakışı test edebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. JavaScript ileri bakışı (?=...) ve (?!...) destekler; modern tarayıcılar geri bakışı (?<=...) ve (?<!...) da destekler. Bazı diğer dillerin ve eski Safari sürümlerinin geri bakışı farklı işlediğini ya da hiç desteklemediğini unutmayın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Eşleşme neden yaklaşık 500 eşleşmeden sonra durdu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sayfanın duyarlı kalması için global arama yaklaşık 500 eşleşmeden sonra durur. Kocaman bir metnin kesin sayısı gerekiyorsa burada daha küçük bir örnek test edin ve son sayımı kendi kodunuzda çalıştırın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Nokta yeni satır karakterleriyle eşleşir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. JavaScript'te nokta, satır sonlandırıcılar dışında her karakterle eşleşir ve bu test aracı yalnızca g, i, m bayraklarını sunar; s (dotAll) anahtarı yoktur. Satırlar arasında eşleşmek gerçekten gerekiyorsa [\\s\\S] kullanın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Desenim neden yavaş ya da sayfayı donduruyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "(a+)+ gibi iç içe niceleyiciler, neredeyse eşleşen metinde yıkıcı geri izlemeye yol açabilir. Tarayıcı deseni sayfanın kendisinde çalıştırır; kötü bir desen sekmeyi kilitleyebilir. Önce kısa metinle test edin ve yinelenen grupları sadeleştirin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Deseni sonra Python ya da PHP'de kullanabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaygın desenlerde genellikle evet, ama lehçe farklarına bakın: JavaScript'te \\d yalnızca ASCII rakamlarıdır, Python 3 varsayılan olarak Unicode rakamlarını eşleştirir ve adlandırılmış grup sözdizimi farklıdır. Yayınlamadan önce deseni hedef dilde yeniden test edin."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -152,8 +224,50 @@ document.getElementById('rx-sample').addEventListener('click',function(){
 run();
 })();
 </script>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Düzenli ifadenizi</strong>  yazın (eğik çizgiler olmadan).</li><li>Bayrakları seçin:  <strong>g</strong>  tüm eşleşmeleri bulur ve <strong>i</strong>  büyük/küçük harfi yok sayar ve <strong>m</strong>  her satırı ayrı kabul eder.</li><li> <strong>Test metninizi</strong>  yapıştırın ve  <strong>Regex'i test et</strong> düğmesine tıklayın.</li><li> <strong>Eşleşmeler</strong>  vurgulanır ve yakalama grupları aşağıda listelenir.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Kalıbınız ve test metniniz hiçbir sunucuya yüklenmez.</p></details><details><summary>Bu, regex'in hangi çeşididir?</summary><p>JavaScript düzenli ifadeleri; tarayıcıların ve Node.js'in kullandığı motorun aynısıdır. En yaygın sözdiziminin çoğu Python, PHP ve diğer dillerde de aynı şekilde çalışır.</p></details></div><div class="tool-guide"><h2>Düzenli İfadelere İlişkin Tam Kılavuz</h2><p>Düzenli ifadeler (regex), metin bulma ve doğrulama kalıplarıdır: e-posta adresleri, telefon numaraları, bağlantılar, tarihler veya şekli olan herhangi bir şey. Birkaç temel blok çoğu işi kapsar: <strong>\d</strong>  bir rakamla eşleşir ve <strong>\w</strong>  bir kelime karakteridir ve <strong>.</strong>  herhangi bir karakterdir ve <strong>+</strong>  “bir veya daha fazla” anlamına gelir ve <strong>*</strong>  “sıfır veya daha fazla” anlamına gelir ve <strong>\b</strong>  kelime sınırlarını belirler. Ve parantezler  <strong>(...)</strong>  yeniden kullanabileceğiniz veya çıkarabileceğiniz grupları yakalar.</p><p>İki alışkanlık saatler kazandırır: eşleşmemesi gerekenler dahil gerçek örneklerle test edin ve kalıpları işin izin verdiği kadar basit tutun. Gereğinden fazla eşleşen bir kalıp genellikle az eşleşenden daha kötüdür. Bu test aracı tamamen tarayıcınızda çalışır — kalıplarınız ve test verileriniz asla cihazınızdan ayrılmaz.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./json-formatter.html" data-search="JSON Biçimlendirici Açık hata mesajlarıyla JSON verilerini güzelleştirin, küçültün ve doğrulayın. Ücretsiz ve gizli. json formatter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-json-formatter"/></svg></div><h3>JSON Biçimlendirici</h3><p>Açık hata mesajlarıyla JSON verilerini güzelleştirin, küçültün ve doğrulayın. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./html-encoder.html" data-search="HTML Kodlayıcı Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz. html encoder"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Kodlayıcı</h3><p>Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz.</p></a><a class="tool-card" href="./meta-tag-generator.html" data-search="Meta Etiket Oluşturucu Tek tıkla SEO, Open Graph ve Twitter kartları için meta etiketler oluşturun. Ücretsiz. meta tag generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-meta-tag-generator"/></svg></div><h3>Meta Etiket Oluşturucu</h3><p>Tek tıkla SEO, Open Graph ve Twitter kartları için meta etiketler oluşturun. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li><strong>Düzenli ifadenizi</strong> ilk kutuya çevreleyen eğik çizgiler olmadan yazın: <code>/\d+/</code> değil, <code>\d+</code> yazın.</li><li>Gereken bayrakları işaretleyin: <strong>g</strong> her eşleşmeyi bulur, <strong>i</strong> harf büyüklüğünü yok sayar, <strong>m</strong> ^ ve $ işaretlerini satır sonlarında da çalıştırır.</li><li>Gerçekçi bir <strong>test metni</strong> yapıştırın — eşleşmesi gereken örnekleri de eşleşmemesi gerekenleri de ekleyin ki aşırı eşleşmeyi görebilesiniz.</li><li><strong>Regex Test Et</strong> düğmesine tıklayın. Araç, sayfa yüklenirken hazır e-posta örneğiyle bir kez kendiliğinden de çalışır.</li><li>Sonucun üstündeki eşleşme sayısını okuyun, sonra tam hangi karakterlerin eşleştiğini görmek için <strong>vurgulanan</strong> metni inceleyin.</li><li><strong>Eşleşmeler</strong> listesine bakın: her kayıt eşleşen metni, başlangıç dizinini ve her yakalama grubunu gösterir.</li><li>Desenin bir parçasını tek seferde değiştirip yeniden test edin; böylece hangi değişikliğin sonucu düzelttiğini ya da bozduğunu bilirsiniz.</li><li>Bilinen bir başlangıç noktası istediğinizde <strong>E-posta Örneğini Yükle</strong> ile örnek deseni ve metni geri getirin.</li><li>Vurgular ve gruplar iyi ve kötü örneklerin ikisinde de doğru görününce deseni aynı bayraklarla kodunuza kopyalayın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Düzenli ifade test aracı gerçekten ücretsiz mi?</summary><p>Evet. Test etme, vurgulama ve yakalama gruplarını inceleme tamamen ücretsizdir; kayıt gerekmez, kaç desen deneyeceğinize sınır yoktur ve kopyaladığınız hiçbir şeyde filigran bulunmaz.</p></details><details><summary>Desenim ya da test metnim bir yere yükleniyor mu?</summary><p>Hayır. Desen, kendi tarayıcınızın içinde JavaScript tarafından derlenip çalıştırılır. Yazdığınız hiçbir şey bir sunucuya gönderilmez, saklanmaz ve paylaşılmaz; bu yüzden özel günlük satırları ya da örnek veriler üzerinde güvenle test yapabilirsiniz.</p></details><details><summary>Bu araç hangi regex lehçesini kullanıyor?</summary><p>Tarayıcılarda ve Node.js içinde yerleşik motor olan JavaScript düzenli ifadelerini kullanır. Günlük sözdiziminin çoğu — sınıflar, niceleyiciler, gruplar, çapalar ve alternatif — Python, PHP ve diğer dillerde de aynı davranır, ancak gelişmiş özellikler lehçeler arasında farklıdır.</p></details><details><summary>Desenin çevresine eğik çizgileri koyayım mı?</summary><p>Hayır. Yalnızca deseni yazın, örneğin \b\w+@\w+\.com\b, ve bayrakları g, i, m onay kutularıyla seçin. Kutuya yazılan eğik çizgiler, eşleşmesi gereken gerçek eğik çizgi karakterleri sayılır.</p></details><details><summary>g, i ve m bayrakları ne yapar?</summary><p>g (global) ilk eşleşmede durmak yerine her eşleşmeyi bulur. i, eşleşmeyi büyük-küçük harfe duyarsız yapar; böylece [a-z] büyük harflerle de eşleşir. m (çok satırlı), ^ ve $ işaretlerini tüm metnin yanı sıra her satırın başında ve sonunda eşleştirir.</p></details><details><summary>Desenim neden hiçbir şeyle eşleşmiyor?</summary><p>Genellikle bir karakter yanlış kaçırılmıştır, bir niceleyici yanlış öğeye uygulanmıştır ya da test metni beklediğinizi içermiyordur. Deseni ilk parçasına kadar sadeleştirin, eşleştiğini doğrulayın, sonra parçaları tek tek geri ekleyin.</p></details><details><summary>Yakalama grupları nedir, nerede görürüm?</summary><p>Desendeki parantezler, eşleştikleri metni yakalar. Vurgulanan sonucun altında her eşleşme Grup 1, Grup 2 biçiminde listelenir; o eşleşmede yer almayan grup için “(not matched)” gösterilir.</p></details><details><summary>İleri ve geri bakışı test edebilir miyim?</summary><p>Evet. JavaScript ileri bakışı (?=...) ve (?!...) destekler; modern tarayıcılar geri bakışı (?&lt;=...) ve (?&lt;!...) da destekler. Bazı diğer dillerin ve eski Safari sürümlerinin geri bakışı farklı işlediğini ya da hiç desteklemediğini unutmayın.</p></details><details><summary>Eşleşme neden yaklaşık 500 eşleşmeden sonra durdu?</summary><p>Sayfanın duyarlı kalması için global arama yaklaşık 500 eşleşmeden sonra durur. Kocaman bir metnin kesin sayısı gerekiyorsa burada daha küçük bir örnek test edin ve son sayımı kendi kodunuzda çalıştırın.</p></details><details><summary>Nokta yeni satır karakterleriyle eşleşir mi?</summary><p>Hayır. JavaScript'te nokta, satır sonlandırıcılar dışında her karakterle eşleşir ve bu test aracı yalnızca g, i, m bayraklarını sunar; s (dotAll) anahtarı yoktur. Satırlar arasında eşleşmek gerçekten gerekiyorsa [\s\S] kullanın.</p></details><details><summary>Desenim neden yavaş ya da sayfayı donduruyor?</summary><p>(a+)+ gibi iç içe niceleyiciler, neredeyse eşleşen metinde yıkıcı geri izlemeye yol açabilir. Tarayıcı deseni sayfanın kendisinde çalıştırır; kötü bir desen sekmeyi kilitleyebilir. Önce kısa metinle test edin ve yinelenen grupları sadeleştirin.</p></details><details><summary>Deseni sonra Python ya da PHP'de kullanabilir miyim?</summary><p>Yaygın desenlerde genellikle evet, ama lehçe farklarına bakın: JavaScript'te \d yalnızca ASCII rakamlarıdır, Python 3 varsayılan olarak Unicode rakamlarını eşleştirir ve adlandırılmış grup sözdizimi farklıdır. Yayınlamadan önce deseni hedef dilde yeniden test edin.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Düzenli İfade Test Aracı — Tam Kılavuz</h2>
+<h3>Düzenli ifade nedir</h3>
+<p>Düzenli ifade, ya da regex, metnin <em>biçimini</em> tanımlayan küçük bir dildir. Tek bir kesin dizeyi aramak yerine bir desen tanımlarsınız — “üç rakam, bir tire, sonra dört rakam” — ve motor metinde o biçime sahip her yeri bulur. Bu yüzden regex; form girdisini doğrulamak, günlüklerden e-posta ya da tarih çıkarmak ve sabit sözcükler yerine yapıyla bul-değiştir yapmak için idealdir.</p>
+<p>Bu test aracı, desen koda girmeden önce onu gerçek metin üzerinde geliştirmenizi sağlar. Deseni eğik çizgisiz yazarsınız, bayrakları onay kutularıyla seçersiniz, test metnini yapıştırır ve <strong>Regex Test Et</strong> düğmesine tıklarsınız. Eşleşmeler yerinde vurgulanır, sayılır ve konumları ile yakalama gruplarıyla listelenir; böylece yalnızca desenin eşleşip eşleşmediğini değil, tam olarak <em>neyle</em> eşleştiğini görürsünüz.</p>
+<p>Herhangi bir desen yazmadan önce son bir pratik kural: neyi kabul etmek, neyi reddetmek istediğinizi düz bir cümleyle yazın ve her türden en az beş örnek toplayın. Asıl belirtim bu cümle ve örneklerdir; desen yalnızca onların çevirisidir. Başarısız desenlerin çoğu sözdizimi bakımından yanlış değildi; sahipleri kabulün nerede bitip reddin nerede başladığına hiç karar vermeden yazılmışlardı, sonuç da kimsenin amaçlamadığı şeylerle eşleşti.</p>
+<h3>Temel yapı taşları</h3>
+<p>Çoğu desen birkaç parçadan kurulur. <code>\d</code> bir rakamla, <code>\w</code> bir sözcük karakteriyle (harfler, rakamlar ve alt çizgi), <code>\s</code> boşlukla eşleşir; büyük biçimleri <code>\D</code>, <code>\W</code> ve <code>\S</code> tersiyle eşleşir. Nokta <code>.</code> neredeyse her tek karakterle eşleşirken sade bir harf ya da rakam kendisiyle eşleşir. Özel bir karakterden önce ters eğik çizgi, örneğin <code>\.</code>, onu gerçek noktaya geri çevirir.</p>
+<p>Bu parçaları birleştirmek bile çok şeyi kapsar: <code>\d{4}-\d{2}-\d{2}</code> bir ISO tarihini tanımlar, <code>\w+@\w+\.\w+</code> kaba bir e-posta biçimidir. Bir desen garip davranırsa soldan sağa okuyup her parçayı sesli adlandırın. Bir parçanın ne işe yaradığını söyleyemiyorsanız muhtemelen orada olmamalıdır — basit desenler test etmesi kolay, yanlış şeyi eşleştirme olasılığı çok daha düşük desenlerdir.</p>
+<h3>Karakter sınıfları ve aralıklar</h3>
+<p>Köşeli parantezler bir karakter sınıfı tanımlar: herhangi biri eşleşebilen bir karakter kümesi. <code>[aeiou]</code> bir sesliyle, <code>[0-9]</code> <code>\d</code> ile aynı şeyle eşleşir ve <code>[a-zA-Z]</code> gibi aralıklar iki büyüklükteki harfleri de kapsar. Açılış parantezinin hemen ardından gelen ^ sınıfı olumsuzlar; böylece <code>[^0-9]</code> rakam olmayan her şeyle eşleşir. Sınıf içinde çoğu özel karakter anlamını yitirir, bu yüzden <code>[.]</code> gerçek bir noktadır.</p>
+<p>Kesinlik sınıflardan gelir. Örnek e-posta deseni, @ işaretinden önceki bölümde sözcük karakterlerine, noktalara ve tirelere izin vermek için <code>[\w.-]</code> kullanır. Tirenin sınıfın sonunda olduğuna dikkat edin; orada gerçektir, iki karakter arasında olsaydı aralık tanımlardı. Noktaya uzanmak yerine izin verilen karakterleri açıkça belirtmek, aşırı eşleşmemesi gereken desenler için en iyi alışkanlıktır.</p>
+<h3>Niceleyiciler: kaç kez</h3>
+<p>Bir niceleyici, önceki öğenin kaç kez yinelenebileceğini söyler. <code>+</code> bir ya da daha çok, <code>*</code> sıfır ya da daha çok, <code>?</code> sıfır ya da bir demektir; süslü parantezler kesin sayılar verir: <code>\d{3}</code> tam üç rakam, <code>\d{2,4}</code> iki ile dört arası, <code>\d{2,}</code> iki ya da daha çok. Niceleyici kendinden önceki tek öğeye uygulanır; bu yüzden <code>ab+</code>, “bir ya da daha çok ab” değil, “a, sonra bir ya da daha çok b” demektir.</p>
+<p>Niceleyiciler varsayılan olarak açgözlüdür: <code>.+</code>, desenin geri kalanı hâlâ eşleşebildiği sürece alabildiği kadarını alır. Soru işareti eklemek onları tembel yapar — <code>.+?</code> olabildiğince az alır. Açgözlü eşleşme, küçük bir parça beklerken desenin yarım satırı yutmasının olağan nedenidir. Bu test aracında bir vurgu amaçlanandan uzağa uzanırsa çözüm çoğu zaman tembel niceleyici ya da <code>[^&quot;]*</code> gibi olumsuzlanmış bir sınıftır.</p>
+<h3>Çapalar ve sözcük sınırları</h3>
+<p>Çapalar karakterlerle değil konumlarla eşleşir. <code>^</code> metnin başlangıcıyla, <code>$</code> sonuyla eşleşir; doğrulama desenleri girdinin <em>tamamının</em> biçime uymasında böyle ısrar eder: <code>^\d{5}$</code> tam beş rakam kabul eder, başka hiçbir şey. <strong>m</strong> bayrağı işaretliyse ^ ve $ satır sonlarında da eşleşir; çok satırlı günlükleri satır satır tararken istediğiniz budur.</p>
+<p>Sözcük sınırı <code>\b</code>, sözcük karakteriyle sözcük olmayan karakter arasındaki kenarla eşleşir. <code>\bcat\b</code> yazıldığında <code>cat</code> ifadesinin “category” içinde eşleşmesini engeller ve örnek e-posta desenini çerçeveler; böylece uzun dizelerden kısmi adresler koparılmaz. Tersi <code>\B</code>, sınırın olmadığı yerde eşleşir. “Desen çok fazla eşleşti” hatalarının çoğu aslında eksik çapa ya da sınırlardır.</p>
+<h3>Gruplar, alternatif ve yakalama</h3>
+<p>Parantezler parçaları gruplar; böylece bir niceleyici ya da alternatif tüm gruba uygulanır: <code>(ab)+</code> “ab” ifadesini yineler, <code>(cat|dog)</code> iki sözcükten biriyle eşleşir çünkü <code>|</code> “ya da” demektir. Gruplar ayrıca <em>yakalar</em>: her grubun eşleştiği metin hatırlanır ve ayrıca bildirilir. Bir tarihin parçalarını, yalnızca bir tarihin var olduğunu bilmek yerine <code>(\d{4})-(\d{2})-(\d{2})</code> ile böyle çıkarırsınız.</p>
+<p>Bu test aracı, her eşleşmenin altında yakalama gruplarını açılış parantezine göre numaralandırarak listeler ve isteğe bağlı bir grup yer almadığında “(not matched)” gösterir. Yakalamadan gruplama gerekiyorsa <code>(?:...)</code> kullanın; grup numaraları temiz kalır. JavaScript, <code>(?&lt;year&gt;\d{4})</code> gibi adlandırılmış grupları da destekler; burada numaralı listede görünürler. Grupları izlemek, desenin metni amaçladığınız gibi kestiğini doğrulamanın en hızlı yoludur.</p>
+<h3>Bayraklar: g, i ve m</h3>
+<p>Bayraklar tüm desenin davranışını değiştirir; bu test aracı en çok kullanılan üçünü onay kutusu olarak sunar. <strong>g</strong> (global) ilk eşleşmeden sonra aramayı sürdürüp hepsini vurgular; onsuz yalnızca ilki gösterilir. <strong>i</strong> harfleri her büyüklükte eşleştirir; başlıklar ya da kullanıcı girdisi için yararlıdır. <strong>m</strong> (çok satırlı), ^ ve $ işaretlerini tüm metnin uçları yerine satır başına çalışacak biçimde yeniden tanımlar.</p>
+<p>Başka JavaScript bayrakları da vardır — dotAll için s, Unicode kipi için u, yapışkan eşleşme için y — ama burada sunulmazlar; onlara dayanan bir desen testten önce uyarlanmalıdır. Özellikle s bayrağı olmadan nokta yeni satırı hiç geçmez; yerine <code>[\s\S]</code> kullanın. Bitmiş bir deseni koda kopyalarken bayrak seçimlerini de kopyalayın: g ya da i ile ve onlarsız aynı desen, uygulamada iki farklı desendir.</p>
+<h3>Sonuçları okumak</h3>
+<p>Bir testten sonra sonuç alanı kaç eşleşme bulunduğunu söyler ve metninizi her eşleşme vurgulanmış gösterir. Altında <strong>Eşleşmeler</strong> listesi her eşleşmeyi sırayla verir: tırnak içinde eşleşen metin, test metnindeki başlangıç dizini ve her yakalama grubunun içeriği. Dizin sıfırdan başlayarak karakterlerle sayılır, tıpkı JavaScript dize dizinleri gibi; bu, aynı metni sonra kodda keserken yardımcı olur.</p>
+<p>İki ayrıntı bilinmeye değer. Birincisi, boş bir desen ya da <code>a*</code> gibi boş metinle eşleşebilen bir desen birçok konumda eşleşme üretir; test aracı boş eşleşmeden sonra bir karakter ilerler, böylece sonsuza dek dönemez. İkincisi, global arama sayfayı duyarlı tutmak için yaklaşık 500 eşleşmeden sonra durur. Kocaman bir metinde sayı kuşkulu biçimde yuvarlak görünürse daha küçük bir örnek test edin ve sonucu sayım değil örnek sayın.</p>
+<p>Gösterilen dizinlerin JavaScript birimlerini izlediğine de dikkat edin; birçok emoji gibi temel aralığın dışındaki karakterler dizide iki birim kaplar. Bir emojiden sonraki eşleşme konumu beklediğinizden bir büyük görünürse nedeni çoğunlukla budur, desendeki bir hata değil. Bunu bilmek, konumları metni kesen ya da bir kullanıcı arayüzünde vurgulayan kodla eşleştirirken uzun zaman kazandırır.</p>
+<h3>Çalışılmış örnek: e-posta deseni</h3>
+<p>Sayfa, <code>\b[\w.-]+@[\w.-]+\.\w{2,}\b</code> deseni ve iki e-posta adresi içeren bir cümleyle yüklenir. Parçalar hâlinde okuyun: sözcük sınırı, bir ya da daha çok sözcük karakteri, nokta ya da tire (posta kutusu adı), gerçek bir @, alan adı için aynı sınıf yine, kaçırılmış bir nokta, üst düzey alan adı için en az iki sözcük karakteri ve kapanış sınırı. <strong>E-posta Örneğini Yükle</strong> düğmesine tıklamak bu düzeni her zaman geri getirir.</p>
+<p>Desenin yapmadığına dikkat edin: <code>a@b..com</code> adresini kabul eder, <code>name+tag@example.com</code> gibi artı işaretli adresleri reddeder; çünkü + sınıfta değildir. Bu normaldir — regex bir e-postanın <em>biçimini</em> denetleyebilir, ama adresin var olduğunu yalnızca posta göndermek kanıtlar. İlk sınıfa + ekleyip vurgunun değişmesini izleyin. Zor durumları içeren metinde bu düzenle-test et-gözle döngüsü, güvenilir desenlerin tam olarak nasıl kurulduğudur.</p>
+<h3>Uyarlanacak yararlı desenler</h3>
+<p>Birkaç biçim sürekli geri döner. Ayırıcılarla telefon benzeri rakam dizisi: <code>\+?\d[\d\s-]{6,}\d</code>. Gün/ay/yıl biçiminde tarih: <code>\b\d{1,2}/\d{1,2}/\d{4}\b</code>. Onaltılık renk: <code>#[0-9a-fA-F]{3,6}\b</code>. Basit bir URL: <code>https?://[^\s]+</code>; burada olumsuzlanmış sınıf boşlukta durur. Her biri kendi örneklerinize göre sıkılaştırılacak bir başlangıç noktasıdır, geçerlilik güvencesi değil.</p>
+<p>Uyarlamak, neredeyse kaçıran durumlara karşı test etmek demektir. Tarih desenine “31/02/2026” verin, eşleşir; çünkü regex biçimleri bilir, takvimleri değil. Renk desenine “#xyz” verin, doğru biçimde reddeder. Hangi neredeyse-kaçırmaların önemli olduğuna karar vermek ürün kararıdır, regex kararı değil. Yayınladığınız her desenin yanında eşleşmesi gereken ve eşleşmemesi gereken dizelerden küçük bir küme tutun ve desen değiştiğinde burada yeniden çalıştırın.</p>
+<h3>Hatalar, geri izleme ve hata ayıklama</h3>
+<p>Desen geçersizse — kapanmamış köşeli ya da sade parantez, önünde hiçbir şey olmayan niceleyici — test aracı vurgular yerine tarayıcının kendi hata iletisini gösterir. Onu harfi harfine okuyun: “Unterminated character class” eksik bir ] işaretine, “Nothing to repeat” ise +, * ya da ? önünde öğe olmadığına işaret eder. İlk hatayı düzeltmek çoğu zaman desenin başka bakımdan sağlam olduğunu ortaya çıkarır.</p>
+<p>Daha ince başarısızlık yıkıcı geri izlemedir: <code>(a+)+$</code> gibi iç içe niceleyiciler, b ile biten uzun bir a dizisine karşı uygulamada sonsuza dek sürebilir ve eşleşme sekmenizde çalıştığı için sayfa donabilir. Kuşkulu desenleri önce kısa metinde test edin, kendisi niceleyiciyle biten bir grubu nicelemeyin ve olanaklıysa <code>.*</code> yerine olumsuzlanmış sınıfları yeğleyin. Düşmanca girdide hızlı bir desen, isteğe bağlı bir ek değil, doğruluğun parçasıdır.</p>
+<h3>Lehçe farkları, gizlilik ve sınırlar</h3>
+<p>Regex tek bir dil değil, benzer diller ailesidir. Burada kullanılan JavaScript modern tarayıcılarda geri bakışı destekler; Python adlandırılmış grupları <code>(?P&lt;name&gt;...)</code> yazar; PCRE ve .NET, JavaScript'te olmayan özellikler ekler; <code>\d</code> gibi sınıflar lehçeye ve bayraklara göre ASCII dışı rakamlarla eşleşebilir de eşleşmeyebilir de. Burada kanıtlanmış bir desen güçlü bir taslaktır, ama onu her zaman üretimde çalıştıracak motorda yeniden test edin.</p>
+<p>Bu sayfadaki her şey yerel çalışır: deseniniz ve test metniniz tarayıcıdan hiç ayrılmaz; bu da onu günlük alıntıları ve örnek müşteri verileri için güvenli yapar. Sınırlar aynı sadeliğin öbür yüzüdür — yalnızca g, i, m bayrakları, yaklaşık 500 ile sınırlı eşleşme listesi ve değiştirme ya da bölme önizlemesi yok. Bu sınırlar içinde en önemli işi yapar: deseninizin gerçekte ne yaptığını karakter karakter göstermek.</p>
+<p>Son olarak önemli desenlere geçici hileler gibi değil kod gibi davranın: onları, üzerlerinde test ettiğiniz kabul ve ret örnekleriyle birlikte saklayın ve simgelerinin çevirisiyle değil amacını açıklayan bir cümleyle yorumlayın. Bir yıl sonra meslektaşınızın anladığı ve bozmadan değiştirebildiği bir desen, kimsenin dokunmaya cesaret edemediği üç karakter daha kısa bir desenden iyidir. Açıklık burada lüks değil, bakımın kendisini olanaklı kılan şeydir.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./json-formatter.html" data-search="JSON Biçimlendirici Açık hata mesajlarıyla JSON verilerini güzelleştirin, küçültün ve doğrulayın. Ücretsiz ve gizli. json formatter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-json-formatter"/></svg></div><h3>JSON Biçimlendirici</h3><p>Açık hata mesajlarıyla JSON verilerini güzelleştirin, küçültün ve doğrulayın. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./html-encoder.html" data-search="HTML Kodlayıcı Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz. html encoder"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Kodlayıcı</h3><p>Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz.</p></a><a class="tool-card" href="./meta-tag-generator.html" data-search="Meta Etiket Oluşturucu Tek tıkla SEO, Open Graph ve Twitter kartları için meta etiketler oluşturun. Ücretsiz. meta tag generator"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-meta-tag-generator"/></svg></div><h3>Meta Etiket Oluşturucu</h3><p>Tek tıkla SEO, Open Graph ve Twitter kartları için meta etiketler oluşturun. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

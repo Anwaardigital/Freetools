@@ -57,54 +57,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
+                "@type": "Question",
+                "name": "Zaman damgası dönüştürücü ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. İki yönde dönüştürme ve geçerli zaman damgasını alma tamamen ücretsizdir; kayıt ve kullanım sınırı yok."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Verilerim gizli mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Her dönüştürme cihazınızın saatini ve saat dilimini kullanarak tarayıcınızda çalışır. Yazdığınız hiçbir şey yüklenmez, saklanmaz veya paylaşılmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Unix zaman damgası tam olarak nedir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "1 Ocak 1970 00:00:00 UTC'den beri geçen saniye (veya milisaniye) sayısıdır — Unix çağı (epoch) olarak adlandırılır. Bilgisayarların tarih ve saat değerlerini saklamasının standart yoludur, çünkü tek bir sayı belirsiz değildir ve karşılaştırması veya sıralaması kolaydır."
-          }
+                "@type": "Question",
+                "name": "Unix zaman damgası tam nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "UTC'de 1 Ocak 1970 başlangıcında gece yarısından beri saniye sayısıdır; Unix çağı denen an. O tek sayı, saat dilimi eklenmeden Dünya'nın her yerinde anı temsil eder; bilgisayarlar bu yüzden yeğler."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Zaman damgamın saniye mi milisaniye mi olduğunu nasıl anlarım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Basamakları sayın: 10 basamak saniye demektir (örneğin 1761091200) ve 13 basamak milisaniye demektir (örneğin 1761091200000). Bu araç biçimi otomatik olarak tanır, ancak gerekirse elle de değiştirebilirsiniz."
-          }
+                "@type": "Question",
+                "name": "Saniye mi milisaniye mi — araç nasıl bilir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Büyüklükle. Bir trilyonun altındaki değerler saniye sayılır ve binle çarpılır; büyük değerler milisaniye sayılır. Geçerli zaman damgası saniyede yaklaşık 1,7 milyar, milisaniyede 1,7 trilyondur; ikisini ayırt etmek kolaydır."
+                }
         },
         {
-          "@type": "Question",
-          "name": "2038 sorunu nedir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Eski 32 bit sistemlerde işaretli Unix zaman damgaları 19 Ocak 2038'de taşar. Ve modern 64 bit sistemler, veritabanları ve JavaScript 64 bit zaman kullanır; bu nedenle buradaki herhangi bir gerçek tarih doğru dönüştürülür."
-          }
+                "@type": "Question",
+                "name": "Neden hem UTC hem yerel saat alıyorum?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Çoğu zaman damgası karışıklığı saat dilimi karışıklığı olduğu için. UTC sunucuların ve günlüklerin genellikle kullandığı evrensel başvurudur; yerel saat saatinizin gösterdiğidir. İki satırı birlikte görmek kaymayı gizemli yerine açık yapar."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Zaman damgaları artık saniyeleri ve saat dilimlerini dikkate alır mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Unix zamanı artık saniyeleri bilerek yok sayar — her gün tam olarak 86.400 saniyedir. Ve saat dilimleri yalnızca zaman damgasının nasıl gösterildiğini etkiler: zaman damgasının kendisi, doğru bölge seçildiğinde dünyanın her yerinde doğru yerel saati gösterir."
-          }
+                "@type": "Question",
+                "name": "Tarih seçici hangi saat dilimini kullanır?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Cihazınızın yerel saat dilimini. Seçicide 9:00 seçtiğinizde araç bulunduğunuz yerde 9:00'ı dönüştürür, 9:00 UTC'yi değil. UTC temelli değer gerekirse kaymanıza göre ayarlayın veya dönüştürüp geri dönüştürerek UTC satırını kontrol edin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Geçerli zaman damgası ne için yararlıdır?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Şimdiki anı saniye ve milisaniye verir; belirtecin sona erip ermediğini kontrol etmek, günlük girdisiyle karşılaştırmak, sınama değeri belirlemek veya sunucu saatinin sizinkinden ne kadar saptığını görmek için yararlıdır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "1970 öncesi tarihleri işleyebilir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Negatif zaman damgaları çağdan önceki anları temsil eder ve dönüştürücü onları saniyede doğru gösterir. Çok eski veya çok uzak gelecek tarihleri tarayıcınızın tarih işlemesine bağlıdır ama sıradan tarihsel ve gelecek tarihleri iyi çalışır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Dönüştürdüğüm saat neden iş arkadaşımınkinden farklı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hemen kesinlikle yerel satır: her cihaz kendi saat dilimini gösterir; aynı zaman damgası Karaçi, Londra ve New York'ta farklı okunur. UTC satırı her yerde uyuşur. İki kişi aynı değeri hata ayıklarken her zaman UTC karşılaştırın."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "“Invalid timestamp” ne anlama gelir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Alan kullanılabilir sayı içermiyordu. Virgülleri, sayının içindeki boşlukları, tırnak işaretlerini ve “s” veya “ms” gibi birimleri kaldırın, sonra yeniden dönüştürün. 2026-12-11 gibi tarih metni zaman damgası alanına değil tarih seçiciye aittir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Zaman damgası artık saniyeleri içerir mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Unix zamanı her günü tam 86.400 saniye sayar ve artık saniyeleri yok sayar; katı gökbilimsel zamandan biraz sapar. Günlük bilgi işlem, günlükler ve API'ler için beklenen davranış budur ve her sistem anlaşır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "2038 yılı sorunu nedir?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Eski sistemler zaman damgalarını imzalı 32 bit tam sayıda saklardı; Ocak 2038'de taşar ve 1901'e sarılır. Modern sistemler 64 bit değerler kullanır ve milyarlarca yıl güvenlidir. Eski cihaz veya veritabanı 1901 tarihleri gösterirse bu taşma olası nedendir."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -121,8 +169,52 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-timestamp-converter"/></svg> Zaman Damgası Dönüştürücü</h1><p>Unix zaman damgalarını okunabilir tarihlere ve tersine dönüştürün; günlükler ve API'ler için hata ayıklamada kullanılır. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="timestamp-converter"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Yönünüzü seçin: <strong>Zaman damgası → tarih</strong> veya <strong>tarih → zaman damgası</strong>.</li><li>Unix zaman damgasını girin (10 basamak = saniye, 13 basamak = milisaniye) veya tarih ve saat seçin.</li><li>Okunabilir sonuç için saat dilimini seçin — varsayılan olarak yerel saat diliminizdir.</li><li> <strong>Dönüştür</strong>  düğmesine tıklayın ve sonucu kodunuz, günlükleriniz veya veritabanınız için kopyalayın.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Unix zaman damgası tam olarak nedir?</summary><p>1 Ocak 1970 00:00:00 UTC'den beri geçen saniye (veya milisaniye) sayısıdır — Unix çağı (epoch) olarak adlandırılır. Bilgisayarların tarih ve saat değerlerini saklamasının standart yoludur, çünkü tek bir sayı belirsiz değildir ve karşılaştırması veya sıralaması kolaydır.</p></details><details><summary>Zaman damgamın saniye mi milisaniye mi olduğunu nasıl anlarım?</summary><p>Basamakları sayın: 10 basamak saniye demektir (örneğin 1761091200) ve 13 basamak milisaniye demektir (örneğin 1761091200000). Bu araç biçimi otomatik olarak tanır, ancak gerekirse elle de değiştirebilirsiniz.</p></details><details><summary>2038 sorunu nedir?</summary><p>Eski 32 bit sistemlerde işaretli Unix zaman damgaları 19 Ocak 2038'de taşar. Ve modern 64 bit sistemler, veritabanları ve JavaScript 64 bit zaman kullanır; bu nedenle buradaki herhangi bir gerçek tarih doğru dönüştürülür.</p></details><details><summary>Zaman damgaları artık saniyeleri ve saat dilimlerini dikkate alır mı?</summary><p>Unix zamanı artık saniyeleri bilerek yok sayar — her gün tam olarak 86.400 saniyedir. Ve saat dilimleri yalnızca zaman damgasının nasıl gösterildiğini etkiler: zaman damgasının kendisi, doğru bölge seçildiğinde dünyanın her yerinde doğru yerel saati gösterir.</p></details></div><div class="tool-guide"><h2>Unix Zaman Damgasına İlişkin Tam Kılavuz</h2><p>Geliştirici olarak karşılaştığınız hemen her zaman damgası — API'ler, veritabanları, günlük dosyaları ve JWT belirteçlerinde — bir Unix zaman damgasıdır: Unix çağından (gece yarısı, 1 Ocak 1970, UTC) saniyeleri sayan sıradan bir sayı. Bu nedenle seçilmiştir: iki anı karşılaştırmak, saat dilimleri veya biçimler hakkında tartışmadan sıradan tam sayı aritmetiği haline gelir.</p><p><strong>Saniye ile milisaniye tuzağı</strong> Bu, gerçekte zaman damgasının ilk hatasıdır.  <code>Date.now()</code>  JavaScript'te şunu döndürür:  <em>milisaniye</em>  (13 basamak); oysa çoğu sunucu API'si ve veritabanı şunu kullanır:  <em>saniye</em>  (10 basamak). Milisaniye değerini saniye bekleyen koda yapıştırırsanız 56.000 yılına ulaşırsınız. Ve bu dönüştürücü, her zaman hangisine sahip olduğunuzu bilmeniz için basamak sayısını otomatik olarak tanır.</p><h3>Günlük kullanım</h3><ul><li><strong>Günlüklerde hata ayıklama:</strong> Sunucu günlükleri genellikle ham epoch değerleri yazdırır — saat diliminizde bir şeyin tam olarak ne zaman olduğunu görmek için dönüştürün.</li><li><strong>API çalışması:</strong> REST API'leri şunu döndürür:  <code>created_at</code> ; epoch saniyeleri olarak; belirteç süresini veya önbellek süresini denetlemek için dönüştürün.</li><li><strong>Veritabanları:</strong> Geçişleri çalıştırmadan önce kaydedilmiş tam sayı tarih değerinin gerçekten neyi gösterdiğini doğrulayın.</li><li><strong>Zamanlama:</strong> cron görevleri, hatırlatıcılar veya geri sayım zamanlayıcıları için gelecekteki tarihi zaman damgasına dönüştürün.</li></ul><h3>Kodda dönüştürme</h3><p>JavaScript'te:  <code>new Date(1761091200 * 1000)</code>  (saniyeleri 1000 ile çarpın). Ve Python'da:  <code>datetime.fromtimestamp(1761091200, tz=timezone.utc)</code>. Ve PostgreSQL'de:  <code>to_timestamp(1761091200)</code>. Ve diğer yönde:  <code>Math.floor(Date.now() / 1000)</code>  JS'de veya  <code>int(datetime.now(timezone.utc).timestamp())</code>  Python'da.</p><p><strong>En iyi uygulama:</strong> Zaman damgalarını her zaman UTC'de saklayın ve yalnızca göstermek için yerel saate dönüştürün — ve bu, saat dilimini seçtiğinizde bu aracın tam olarak yaptığı şeydir. Ve bu tek alışkanlık, gün ışığından yararlanma sürprizleri dahil, saat dilimi hatalarının bütün bir türünü ortadan kaldırır.</p><h3>Negatif zaman damgaları ve uzak tarihler</h3><p>Zaman damgaları yalnızca 1970 sonrası tarihlerle sınırlı değildir. Negatif değerler çağdan  <em>önceki</em>  anları gösterir — örneğin -86400, 31 Aralık 1969 demektir. Tarihçiler ve arşivciler, 1970 öncesi kayıtlar için negatif zaman damgaları kullanır ve dönüştürücü bunlarla doğru başa çıkar. Ve uzak tarihler de çalışır: 64 bit zaman damgaları yüz milyonlarca yıl boyunca doğru kalır; herhangi bir pratik ihtiyacın çok ötesinde.</p><h3>Gerçekte yaygın zaman damgası biçimleri</h3><ul><li><strong>ISO 8601 dizeleri</strong> (“2026-10-22T07:00:00Z”) — okunabilir, sıralanabilir ve belirsiz değildir. API'ler için tercih edilir.</li><li><strong>Epoch saniyeleri </strong> (1761091200) — kompakttır; Unix sistemlerinde ve PHP'de standarttır (<code>time()</code>) ve çoğu veritabanında.</li><li><strong>Epoch milisaniyeleri </strong> (1761091200000) — JavaScript'in özgün biçimi:  <code>Date.now()</code>.</li><li><strong>RFC 2822</strong> (“Thu, 22 Oct 2026 07:00:00 GMT”) — e-posta ve HTTP başlıklarında kullanılır.</li></ul><p>Bir zaman damgası aldığınızda ve biçiminden emin olmadığınızda önce buraya yapıştırın — otomatik tanıma, tek satır kod yazmadan önce saniye mi milisaniye mi gördüğünüzü size söyler.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./html-encoder.html" data-search="HTML Kodlayıcı Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz. html encoder"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Kodlayıcı</h3><p>Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz.</p></a><a class="tool-card" href="./css-minifier.html" data-search="CSS Küçültücü Dosya boyutunu küçültmek için CSS kodunu küçültün veya okunabilirlik için güzelleştirin. Ücretsiz. css minifier"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Küçültücü</h3><p>Dosya boyutunu küçültmek için CSS kodunu küçültün veya okunabilirlik için güzelleştirin. Ücretsiz.</p></a><a class="tool-card" href="./js-minifier.html" data-search="JavaScript Küçültücü Temel küçültücüyle JavaScript dosyalarını küçültün; böylece dosyalar küçük ve yükleme hızlı olur. Ücretsiz. js minifier"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JavaScript Küçültücü</h3><p>Temel küçültücüyle JavaScript dosyalarını küçültün; böylece dosyalar küçük ve yükleme hızlı olur. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Dönüştürmek istediğiniz sayıyı bulun. Unix zaman damgaları API yanıtlarında, veritabanı satırlarında, günlük dosyalarında ve belirteç iddialarında görünür; genellikle saniye için 10, milisaniye için 13 basamak.</li><li>Onu <strong>Unix timestamp → date</strong> alanına yapıştırın. Yalnızca düz sayıyı yapıştırın; virgül, tırnak veya birim olmadan, araç tam amaçladığınız değeri okusun.</li><li><strong>To Date</strong> düğmesine basın. Sonuç aynı anı iki kez gösterir: bir kez evrensel başvuru UTC ile, bir kez cihazınızın yerel saat dilimi ve biçimiyle.</li><li>Birini kullanmadan önce iki satırı karşılaştırın. Günlük girdisi beş saat geride görünüyorsa muhtemelen UTC satırını yerel saat okuyorsunuz veya tersi.</li><li>Diğer yöne gitmek için <strong>Date → timestamp</strong> seçiciyi kullanın ve tarih ile saat seçin. Seçici yerel saat diliminizde çalışır; yerel olarak amaçladığınız duvar saati zamanını seçin.</li><li>Sonucu saniye ve milisaniye olarak görmek için <strong>To Timestamp</strong> düğmesine basın. Çoğu API ve veritabanı için saniye, JavaScript ve Java tarzı sistemler için milisaniye kullanın.</li><li>Şimdiki anı sayı olarak her istediğinizde <strong>Current Timestamp</strong> düğmesine basın; belirteç sona ermesiyle karşılaştırmak veya sınama kaydını damgalamak için örneğin.</li><li>“Invalid timestamp” görürseniz alanın sayı içerdiğini ve başka bir şey içermediğini kontrol edin. Harfler, tarih metni ve boş alanlar dönüştürülemez.</li><li>Gerektiğiniz değeri kopyalayın ve birimini ve saat dilimini yanına not edin. Yanında “saniye, UTC” yazmayan zaman damgası, gerçekleşmeyi bekleyen gelecek hata ayıklama oturumudur.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Zaman damgası dönüştürücü ücretsiz mi?</summary><p>Evet. İki yönde dönüştürme ve geçerli zaman damgasını alma tamamen ücretsizdir; kayıt ve kullanım sınırı yok.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet. Her dönüştürme cihazınızın saatini ve saat dilimini kullanarak tarayıcınızda çalışır. Yazdığınız hiçbir şey yüklenmez, saklanmaz veya paylaşılmaz.</p></details><details><summary>Unix zaman damgası tam nedir?</summary><p>UTC'de 1 Ocak 1970 başlangıcında gece yarısından beri saniye sayısıdır; Unix çağı denen an. O tek sayı, saat dilimi eklenmeden Dünya'nın her yerinde anı temsil eder; bilgisayarlar bu yüzden yeğler.</p></details><details><summary>Saniye mi milisaniye mi — araç nasıl bilir?</summary><p>Büyüklükle. Bir trilyonun altındaki değerler saniye sayılır ve binle çarpılır; büyük değerler milisaniye sayılır. Geçerli zaman damgası saniyede yaklaşık 1,7 milyar, milisaniyede 1,7 trilyondur; ikisini ayırt etmek kolaydır.</p></details><details><summary>Neden hem UTC hem yerel saat alıyorum?</summary><p>Çoğu zaman damgası karışıklığı saat dilimi karışıklığı olduğu için. UTC sunucuların ve günlüklerin genellikle kullandığı evrensel başvurudur; yerel saat saatinizin gösterdiğidir. İki satırı birlikte görmek kaymayı gizemli yerine açık yapar.</p></details><details><summary>Tarih seçici hangi saat dilimini kullanır?</summary><p>Cihazınızın yerel saat dilimini. Seçicide 9:00 seçtiğinizde araç bulunduğunuz yerde 9:00'ı dönüştürür, 9:00 UTC'yi değil. UTC temelli değer gerekirse kaymanıza göre ayarlayın veya dönüştürüp geri dönüştürerek UTC satırını kontrol edin.</p></details><details><summary>Geçerli zaman damgası ne için yararlıdır?</summary><p>Şimdiki anı saniye ve milisaniye verir; belirtecin sona erip ermediğini kontrol etmek, günlük girdisiyle karşılaştırmak, sınama değeri belirlemek veya sunucu saatinin sizinkinden ne kadar saptığını görmek için yararlıdır.</p></details><details><summary>1970 öncesi tarihleri işleyebilir mi?</summary><p>Evet. Negatif zaman damgaları çağdan önceki anları temsil eder ve dönüştürücü onları saniyede doğru gösterir. Çok eski veya çok uzak gelecek tarihleri tarayıcınızın tarih işlemesine bağlıdır ama sıradan tarihsel ve gelecek tarihleri iyi çalışır.</p></details><details><summary>Dönüştürdüğüm saat neden iş arkadaşımınkinden farklı?</summary><p>Hemen kesinlikle yerel satır: her cihaz kendi saat dilimini gösterir; aynı zaman damgası Karaçi, Londra ve New York'ta farklı okunur. UTC satırı her yerde uyuşur. İki kişi aynı değeri hata ayıklarken her zaman UTC karşılaştırın.</p></details><details><summary>“Invalid timestamp” ne anlama gelir?</summary><p>Alan kullanılabilir sayı içermiyordu. Virgülleri, sayının içindeki boşlukları, tırnak işaretlerini ve “s” veya “ms” gibi birimleri kaldırın, sonra yeniden dönüştürün. 2026-12-11 gibi tarih metni zaman damgası alanına değil tarih seçiciye aittir.</p></details><details><summary>Zaman damgası artık saniyeleri içerir mi?</summary><p>Hayır. Unix zamanı her günü tam 86.400 saniye sayar ve artık saniyeleri yok sayar; katı gökbilimsel zamandan biraz sapar. Günlük bilgi işlem, günlükler ve API'ler için beklenen davranış budur ve her sistem anlaşır.</p></details><details><summary>2038 yılı sorunu nedir?</summary><p>Eski sistemler zaman damgalarını imzalı 32 bit tam sayıda saklardı; Ocak 2038'de taşar ve 1901'e sarılır. Modern sistemler 64 bit değerler kullanır ve milyarlarca yıl güvenlidir. Eski cihaz veya veritabanı 1901 tarihleri gösterirse bu taşma olası nedendir.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Zaman Damgası Dönüştürücü — Tam Kılavuz</h2>
+<h3>Zaman damgası dönüştürücü ne yapar</h3>
+<p>Zaman damgası dönüştürücü bilgisayarların ve insanların zaman hakkında konuşma iki yolu arasında çeviri yapar. İnsanlar “Perşembe, 11 Aralık 2026, öğleden sonra iki buçuk” der. Bilgisayarlar tek sayıyı yeğler: Unix çağından beri geçen saniyeler. Bu araç iki yönde dönüştürür — sayı yapıştırın ve UTC ile yerel saatinizde tarihi okuyun veya tarih ve saat seçip saniye ve milisaniye sayısını alın.</p>
+<p>Bu sayılarla baktığınızda sürekli karşılaşırsınız: API yanıtlarında, veritabanı sütunlarında, sunucu günlüklerinde, JWT belirteç iddialarında, dosya üst verilerinde ve çözümleme dışa aktarımlarında. Kesin ve açıktırlar ama bir bakışta okunamazlar. Kimse 1728566400 sayısına bakıp ne zaman olduğunu hissedemez. Dönüştürmek — 10 Ekim 2024, 13:20 UTC — hata ayıklama bilmecesini akıl yürütebileceğiniz gerçeğe çevirir.</p>
+<h3>Unix çağı açıklandı</h3>
+<p>Unix zamanı UTC'de 1 Ocak 1970 başlangıcında gece yarısından saniyeleri sayar. Başlangıç noktası, çağ, Bell Labs'daki erken Unix geliştiricilerince yalnızca sistem gençken yakın, yuvarlak tarih olduğu için seçildi. Ondan sonraki her an pozitif sayı, önceki her an negatif; sayı her saniye bir artar, Dünya'nın her yerinde, saat dilimlerinden veya takvimlerden bağımsız.</p>
+<p>Düzenin güzelliği anları karşılaştırmanın aritmetik olmasıdır. İki zaman damgasını çıkarın, aralarındaki saniyeleri alırsınız; 86.400 ekleyin, yarın aynı saati alırsınız. Sayının içinde ay uzunlukları, artık yıllar veya yaz saati kuralları yoktur. O karmaşıklıklar yalnızca insan tarafından okunabilir tarih üretildiğinde geri döner; bu dönüştürücünün sizin için yaptığı adım tam budur.</p>
+<h3>Saniyeler, milisaniyeler ve ayırt etme</h3>
+<p>İki birim baskındır. Unix, çoğu veritabanı ve çoğu API saniye sayar; geçerli çağ için 10 basamaklı sayılar verir. JavaScript, Java ve birçok günlük sistemi milisaniye sayar; 13 basamaklı sayılar verir. Karıştırmak 1970 veya 55.000 yılında tarihler üretir; garip tarih için ilk tanı sorusu bu yüzden her zaman şudur: saniye mi milisaniye mi?</p>
+<p>Bu araç büyüklükle karar verir: bir trilyonun altındaki değer saniye, daha büyük her şey milisaniye sayılır. Bu bütün modern tarihler için çalışır; geçerli saniyeler yaklaşık 1,7 milyar, geçerli milisaniyeler yaklaşık 1,7 trilyondur. Tek kenar durum Eylül 2001 öncesi milisaniye değeridir; eşiğin altında kalır ve saniye okunur. Böyle eski değerler için önce kendiniz bine bölün.</p>
+<h3>UTC ile yerel saat</h3>
+<p>Zaman damgasının kendisinin saat dilimi yoktur; bütün gezegen için tek anı adlandırır. Saat dilimleri yalnızca o an saat okuması olarak yazıldığında görünür. Bu araç bu yüzden ikisini gösterir: herkes için aynı olan ve sunucuların, günlüklerin ve standartların dili UTC okuması ile duvar saatinize ve kullanıcılarınızın gördüğü saatlere uyan yerel okumanız.</p>
+<p>Çoğu “saat yanlış” hatası gerçekten “dilimi yanlış” hatasıdır. Veritabanı doğru anı saklar, rapor UTC biçimler, okuyucu yerel beklentilerle karşılaştırır ve olaylar birden beş saat erken görünür. İki okumayı yan yana tutmak, buradaki sonucun yaptığı gibi, gizemi görünür kaymaya çevirir. Dönüştürülmüş saati başka yerdeki biriyle paylaşırken UTC satırını veya ham zaman damgasını paylaşın.</p>
+<h3>Zaman damgaları gerçek işte nerede görünür</h3>
+<p>API'ler created_at ve expires_at alanlarını zaman damgası olarak döndürür; belirsizlik olmadan sıralanır, karşılaştırılır ve dilimler arasında yolculuk ederler. JWT belirteçleri iat ve exp iddialarını saniyede taşır; geçerli zaman damgasıyla kontrol etmek belirtecin sona erip ermediğini veya henüz geçerli olmadığını görmenin en hızlı yoludur. Veritabanları aynı nedenlerle saklar; günlük dosyaları girdilerin önüne koyar ki birçok makinenin olayları gerçek sırayla birleşebilsin.</p>
+<p>Günlük yerlerde de gizlenirler: fotoğraf üst verileri, mesaj dışa aktarımları, çözümleme olayları, önbellek sona erme başlıkları ve zamanlanmış iş tanımları. Sistem tarih olması gereken yerde uzun sayı her gösterdiğinde hemen kesinlikle Unix zaman damgasıdır. Buraya yapıştırın, UTC ve yerel satırları okuyun; sistemin hangi anı amaçladığını tam bilirsiniz — basamak sayısından veya zihinsel aritmetikten tahmin yok.</p>
+<h3>Tarihi zaman damgasına geri dönüştürme</h3>
+<p>Ters yön sisteme sayı vermeniz gerektiğinde önemlidir: sona erme belirlemek, andan sonraki kayıtları sorgulamak, iş zamanlamak veya sınama düzeneği kurmak. Seçicide tarih ve saati seçin ve To Timestamp düğmesine basın; araç saniye ve milisaniyeyi birlikte döndürür ki alıcı sistemin beklediğiyle eşleşebilesiniz. Burada yanlış birimi kullanmak bir şeyi 1970 veya uzak gelecek için zamanlamanın klasik yoludur.</p>
+<p>Seçicinin yerel duvar saati zamanınızı okuduğunu unutmayın. Başka ülkedeki iş arkadaşı “gece yarısı UTC” dediyse seçicinizde gece yarısını seçmek farklı an verir. Güvenli alışkanlık dönüştürmek, sonra ortaya çıkan saniyeleri üst alana geri yapıştırıp UTC satırının amaçladığınızı söylediğini kontrol etmektir. On saniyelik gidiş dönüş, dilimi ve birim hatalarını sunucuya ulaşmadan yakalar.</p>
+<h3>Yaz saati ve diğer takvim tuzakları</h3>
+<p>Zaman damgaları yaz saati değişikliklerinden fark etmeden kayar; geçen saniyeleri sayarlar, saat okumalarını değil. Tuzaklar dönüştürmede görünür. Saatlerin geri gittiği gün bir yerel saat iki kez olur; seçici hangi 1:30'u amaçladığınızı söyleyemez. Saatlerin ileri atladığı gün yerel saatlerin bir saati hiç var olmaz. Dilimsiz yerel saatleri saklayan sistemler iki sorunu da miras alır.</p>
+<p>Yalnızca tarih değerleri başka tuzaktır. Zaman damgası olarak “11 Aralık 2026” genellikle o günün başlangıcında gece yarısı UTC demektir; Amerika'da hâlâ 10 Aralık'tır. Böyle değerlerle gruplanan raporlar okuyucunun dilimine göre olayları günler arasında kaydırır. Savunma her yerde aynıdır: zaman damgalarını veya UTC'yi saklayın ve değiş tokuş edin, yalnızca gösterim anında yerel okumalara dönüştürün.</p>
+<h3>Kesinlik: kesirler, artık saniyeler ve sınırlar</h3>
+<p>Saniye alanı kesirleri kabul eder; 1728566400.5 dakikanın yarım saniye sonrasına dönüşür ve tarihten zaman damgasına yön milisaniyeleri bildirir ki saniye altı ayrıntı kaybolmaz. O kesinlik günlükler, belirteçler ve iş verileri için yeterlidir. Yüksek sıklıklı işlem veya izleme gibi nanosaniye isteyen sistemler bu aracın işlediğini iddia etmediği daha uzun sayımlar kullanır.</p>
+<p>Unix zamanı artık saniyeleri de yok sayar: her gün tam 86.400 saniye sayılır, UTC'nin ek saniye eklediği ender günlerde bile. Biriken fark bir dakikadan çok azdır ve her ana akım sistem uzlaşımı paylaşır; zaman damgaları karşılaştırılabilir kalır. Uygulamada önemli olan Unix zamanı kullanan iki sistemin her zaman anlaşmasıdır; biçimin bütün amacı budur.</p>
+<h3>Kaçınılacak yaygın hatalar</h3>
+<p>Birim karışıklığı listede öndedir: saniye beklenen yere milisaniye vermek veya tersi ve 1970 ya da 55.000 yılına inmek. İkincisi dilimi karışıklığıdır: UTC günlük satırını yerel saat okuyup hiç olmamış beş saatlik “gecikmeyi” kovalamak. Üçüncüsü zaman damgası alanına biçimlendirilmiş tarih veya virgüllü ve tırnaklı sayı yapıştırıp yalnızca biçimlendirme bozukken değerin bozuk olduğu sonucuna varmaktır.</p>
+<p>Daha ince hata cihaz saatine güvenmektir. Buradaki geçerli zaman damgası cihazınızdan gelir; saati yanlışsa belirteç sona ermesiyle karşılaştırmalar yanıltır. Sunucular da sapabilir; ciddi sistemler bu yüzden NTP ile eşzamanlanır. Dönüştürülmüş saat olanaksız görünürse birimi önce, dilimi ikinci ve saati üçüncü kontrol edin — o sırayla yanıt hemen her zaman bulunur.</p>
+<h3>Çalışılmış örnek: günlük satırı okuma</h3>
+<p>Günlük girdisi 1728566400 damgalıdır ve kullanıcı Pakistan'da “öğle yemeği dolaylarında” sorun bildirir. Sayıyı üst alana yapıştırın ve To Date düğmesine basın. UTC satırı Perşembe, 10 Ekim 2024, 13:20:00 GMT okur. Pakistan UTC'den beş saat ileridedir; Pakistan cihazında yerel satır 18:20 okur — erken akşam, öğle yemeği değil. Ya kullanıcı yanlış hatırlıyor ya da bu günlük satırı onun olayı değil.</p>
+<p>Şimdi aynı değerin JavaScript ön ucundan 1728566400000 geldiğini varsayın. Araç büyük büyüklüğü milisaniye tanır ve tam aynı iki satırı üretir. O otomatik birim algılama bu sayfanın sessiz işgücüdür: en yaygın dönüştürme hatasını başlamadan kaldırır, aritmetik yerine olay hakkında akıl yürütmenize bırakır.</p>
+<h3>2038 sorunu ve 64 bit zaman</h3>
+<p>Erken sistemler zaman damgalarını imzalı 32 bit tam sayıda saklardı; en büyük değeri 2.147.483.647, 19 Ocak 2038'e düşer. Bir saniye sonra sayım negatif sayıya sarılır ve tarihler 1901'e geri atlar — 2000 yılı sorunuyla aynı tür hata, daha uzun fitille. Gömülü cihazlar, eski veritabanları ve unutulmuş dosya biçimleri hâlâ gizlendiği yerlerdir.</p>
+<p>Modern platformlar yaklaşık 292 milyar yıl taşmayacak 64 bit zaman damgaları kullanır; yeni sistemler güvenlidir. Uygulama dersi miras aldığınız veriler hakkındadır: eski dışa aktarım birden 1901 veya 1970 tarihleri gösterirse olaylardan önce 32 bit taşmasından veya birim karışıklığından kuşkulanın. Ham sayıları burada dönüştürmek ve UTC satırını eski sistemin gösterdiğiyle karşılaştırmak genellikle hangi başarısızlığın olduğunu ortaya çıkarır.</p>
+<h3>Gizlilik ve bu aracın çalışma biçimi</h3>
+<p>Bütün dönüştürme tarayıcınızda olur; yerleşik tarih işlemesini, cihazınızın saat dilimini ve saatini kullanır. Yapıştırdığınız zaman damgaları — hesapların ne zaman oluşturulduğunu, belirteçlerin verildiğini veya olayların günlüğe kaydedildiğini gösterebilir — asla yüklenmez veya saklanmaz. Sayfayı kapatmak her şeyi atar; aracı bilinmeyen web sitesine yapıştırmayacağınız üretim değerleri için güvenli yapar.</p>
+<p>O yerel tasarım sınırları da tanımlar. Yerel satır yalnızca cihazınızın dilimi ayarı kadar doğru, geçerli zaman damgası yalnızca saati kadar doğrudur. Hata ayıklama, planlama ve kontrol işinin ezici çoğunluğu için bu tam doğrudur: aynı an, evrensel başvuruda ve kendi saatinizde gösterilir, birim sizin için işlenir.</p>
+<p>Belirteç sorunlarında bu sayfayı şöyle kullanın: belirtecin exp değerini üst alana yapıştırın, UTC satırını okuyun ve Current Timestamp sonucuyla karşılaştırın. exp değeri şimdiki saniyeden küçükse belirteç sona ermiştir; büyükse sorun başka yerdedir, örneğin imzada veya izinde. iat değeri gelecekte görünüyorsa belirteci veren sunucunun saati ileridedir ve doğrulama bu yüzden reddediyor olabilir.</p>
+<p>Farklı sistemlerin günlüklerini birleştirirken bütün damgaları önce UTC'ye çevirin. Bir sunucu yerel saatle, diğeri UTC ile yazıyorsa olaylar yanlış sırada görünür ve neden-sonuç ilişkisi ters anlaşılır. Ham zaman damgası bu karışıklığı baştan önler; her makinede aynı sayıdır. Bu yüzden yeni sistem tasarlarken günlük satırına biçimlendirilmiş yerel saat yerine zaman damgası veya UTC yazmak en güvenli alışkanlıktır.</p>
+<p>Veritabanı sorgularında tarih aralığı verirken başlangıç ve bitiş anlarını bu araçla saniyeye çevirin ve bitişin kapsayıcı mı dışlayıcı mı olduğunu açıkça belirleyin. Gece yarısı sınırı, saat dilimi yüzünden bir gün kayabilir; UTC satırını kontrol etmek bu kaymayı sorguyu çalıştırmadan önce gösterir. Milisaniye kullanan sütunlarda saniye değeri vermek, aralığı 1970'e taşıyan sessiz bir hatadır; birimi her zaman sütunun tanımıyla doğrulayın.</p>
+<p>Sonuçları paylaşırken ham sayıyı da ekleyin. İnsanlar biçimlendirilmiş tarihi okur, sistemler sayıyı kullanır; ikisini birlikte vermek hem saat dilimi hem birim tartışmasını baştan bitirir ve karşı tarafın aynı anı kendi cihazında doğrulamasını sağlar.</p>
+<p>Bu alışkanlık, özellikle farklı ülkelerdeki ekipler aynı olayı incelerken saat farkı tartışmalarını tamamen ortadan kaldırır.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./html-encoder.html" data-search="HTML Kodlayıcı Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz. html encoder"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Kodlayıcı</h3><p>Kod parçacıkları veya kullanıcı girdileri için HTML öğelerini güvenli bir şekilde kodlayın veya kodunu çözün. Ücretsiz.</p></a><a class="tool-card" href="./css-minifier.html" data-search="CSS Küçültücü Dosya boyutunu küçültmek için CSS kodunu küçültün veya okunabilirlik için güzelleştirin. Ücretsiz. css minifier"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Küçültücü</h3><p>Dosya boyutunu küçültmek için CSS kodunu küçültün veya okunabilirlik için güzelleştirin. Ücretsiz.</p></a><a class="tool-card" href="./js-minifier.html" data-search="JavaScript Küçültücü Temel küçültücüyle JavaScript dosyalarını küçültün; böylece dosyalar küçük ve yükleme hızlı olur. Ücretsiz. js minifier"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JavaScript Küçültücü</h3><p>Temel küçültücüyle JavaScript dosyalarını küçültün; böylece dosyalar küçük ve yükleme hızlı olur. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

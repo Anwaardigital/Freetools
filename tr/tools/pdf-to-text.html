@@ -56,54 +56,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "PDF taranmış görüntülerse ne olur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Taranmış PDF'ler sayfaların görüntüleridir, gerçek metin değildir. Bu araç PDF'nin metin katmanını okur; bu nedenle yalnızca görüntülerden oluşan taramalar çok az şey veya hiçbir şey döndürür. Taranmış belgeler için önce OCR (optik karakter tanıma) yazılımı gerekir; ardından OCR çıktısını buraya yapıştırıp temizleyin."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Orijinal biçimlendirme korunur mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — bu araç yalnızca düz metin çıkarır. Yazı tipleri, sütunlar, resimler ve düzen kaybolur. PDF çok sütunlu bir düzen kullanıyorsa satırlar birbirine karışabilir. Sonuç okumak, aramak ve alıntıları kopyalamak için idealdir; tasarımı yeniden oluşturmak için değil."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dosya boyutu sınırı var mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tarayıcınızın belleği pratik sınırdır. 50 MB'ın altındaki çoğu PDF sorunsuz çalışır. Binlerce sayfalık çok büyük dosyalar, belleği az telefonlarda yavaşlayabilir veya durabilir — önce PDF Bölücü'müzle bölmeyi deneyin, ardından her bölümü ayrı çıkarın."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Parola korumalı PDF'lerle çalışır mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Şifreli veya parolayla kilitlenmiş PDF'leri bu araç açamaz. Önce, sahibinin izniyle masaüstü PDF uygulamasından parolayı kaldırın, ardından kilidi açılmış dosyayı buraya yükleyin."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Gerçekten ücretsiz mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet; bu sitedeki her araç yüzde yüz ücretsizdir, sınır, kayıt ve filigran yoktur. Dilediğiniz kadar PDFnin metnini, dilediğiniz sıklıkta çıkarın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Verilerim gizli mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet. PDFniz tarayıcınızda yerel olarak okunur ve hiçbir sunucuya asla yüklenmez. Tek indirme, bir kez genel bir kitaplıktan getirilen PDF motorunun kendisidir; belge içeriğiniz cihazınızdan hiç ayrılmaz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "PDFm taranmış görüntülerse ne olur?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Taranmış PDFler sayfa resimleridir, gerçek metin değildir; bu yüzden çıkarılacak metin katmanı yoktur ve sonuç boş veya neredeyse boş olur. Önce görüntülerdeki kelimeleri tanıyacak OCR, yani optik karakter tanıma yazılımına ihtiyacınız vardır; sonrasında OCR çıktısını herhangi bir metin düzenleyicide temizleyebilirsiniz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Özgün biçim korunacak mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır; bu araç yalnızca düz metin çıkarır. Yazı tipleri, sütunlar, görüntüler, renkler ve düzen atılır, her sayfanın kelimeleri akan metne birleştirilir. Sonuç okumak, aramak ve alıntı kopyalamak için idealdir; özgün tasarımı yeniden üretmek için değildir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Sütunlar ve tablolar neden karışık çıkıyor?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Çıkarıcı metin öğelerini PDFnin sakladığı sırayla okur ve boşluklarla birleştirir. Çok sütunlu sayfalarda ve tablolarda bu saklama sırası sütunların karşısına veya tablonun aşağısına gidebilir; böylece satırlar birleşebilir veya yer değiştirebilir. O bölümleri aslıyla karşılaştırıp okuyun ve gerekirse tabloları elle yeniden kurun."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Dosya boyutu sınırı var mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Aracın koyduğu sabit bir sınır yoktur; pratik tavan tarayıcınızın belleğidir. Yaklaşık 50 MB altındaki çoğu PDF sorunsuz çıkarılır. Binlerce sayfalı çok büyük dosyalar az bellekli telefonlarda yavaşlayabilir veya takılabilir; önce onları küçük parçalara bölün, sonra her parçayı çıkarın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Şifre korumalı PDFlerle çalışır mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Şifrelenmiş veya şifreyle kilitli PDFler bu araçla açılamaz; araç şifre sormak yerine hata gösterir. Belge sizinse önce masaüstü bir PDF uygulamasıyla şifreyi kaldırın, sonra kilidi açılmış kopyayı burada çıkarın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Yalnızca bazı sayfaları çıkarabilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Araç her zaman belgenin tamamını çıkarır ama --- Page N --- işaretleri, ihtiyacınız olan sayfaları sonuçta bulup kopyalamayı kolaylaştırır. Ya da önce PDF Bölücümüzü kullanıp sayfa aralığını kesin, sonra o küçük dosyayı çıkarın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "İlk çıkarma neden internet istiyor?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "PDF okuma motoru, yani Firefoxun kullandığı kitaplığın aynısı olan pdf.js, aracı ilk kullandığınızda genel bir içerik dağıtım ağından yüklenir; böylece sayfanın kendisi hafif kalır. Dosyanız yine yerel işlenir; motor yüklenemezse araç bağlantınızı denetlemenizi isteyen bir hata gösterir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Download .txt düğmesi ne kaydediyor?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Çıktı kutusundaki her şeyi, sayfa işaretleri dahil, extracted.txt adlı düz metin dosyası olarak kaydeder. Düz metin her cihazda her düzenleyicide açılır, PDFye kıyasla küçücüktür ve aramak, alıntılamak ve uzun süreli arşiv için mükemmeldir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Türkçe, Arapça veya öteki sağdan sola metin doğru çıkar mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Karakterler genellikle çıkarılır ama sağdan sola yazılar ters görsel sırayla çıkabilir; çünkü PDFler glifleri okuma sırasına göre değil konuma göre saklar. Bu bölümleri her zaman dikkatle okuyun ve önemli belgelerde aslıyla sayfa sayfa karşılaştırın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Sonuç hata gösteriyor; ne yanlış gitti?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yaygın nedenler şifre korumalı veya bozuk bir PDF, adına karşın gerçekte PDF olmayan bir dosya ya da internetsiz PDF motorunun yüklenememesidir. Önce dosyayı olağan bir PDF görüntüleyicide açmayı deneyin; orada açılırsa küçük parçalara bölüp yeniden çıkarın."
+                      }
+              }
       ]
     }
   ]
@@ -121,8 +169,54 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-to-text"/></svg> PDF'den Metin</h1><p>Herhangi bir PDF'den tüm metni anında çıkarın; böylece kopyalayabilir, düzenleyebilir veya arayabilirsiniz. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="pdf-to-text"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>PDF seç</strong>  düğmesine tıklayın (veya sürükleyip bırakın); PDF dosyanızı yüklemek için — cihazınızda kalır.</li><li>Araç her sayfayı okuyup metin katmanını çıkarırken birkaç saniye bekleyin.</li><li>Önizleme bölümünde çıkarılan metni görün; istediğinizi panonuza kopyalayın.</li><li> <strong>İndir</strong>  düğmesine tıklayarak tam sonucu, düzenlenebilir veya aranabilir olması için .txt dosyası olarak kaydedin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>PDF taranmış görüntülerse ne olur?</summary><p>Taranmış PDF'ler sayfaların görüntüleridir, gerçek metin değildir. Bu araç PDF'nin metin katmanını okur; bu nedenle yalnızca görüntülerden oluşan taramalar çok az şey veya hiçbir şey döndürür. Taranmış belgeler için önce OCR (optik karakter tanıma) yazılımı gerekir; ardından OCR çıktısını buraya yapıştırıp temizleyin.</p></details><details><summary>Orijinal biçimlendirme korunur mu?</summary><p>Hayır — bu araç yalnızca düz metin çıkarır. Yazı tipleri, sütunlar, resimler ve düzen kaybolur. PDF çok sütunlu bir düzen kullanıyorsa satırlar birbirine karışabilir. Sonuç okumak, aramak ve alıntıları kopyalamak için idealdir; tasarımı yeniden oluşturmak için değil.</p></details><details><summary>Dosya boyutu sınırı var mı?</summary><p>Tarayıcınızın belleği pratik sınırdır. 50 MB'ın altındaki çoğu PDF sorunsuz çalışır. Binlerce sayfalık çok büyük dosyalar, belleği az telefonlarda yavaşlayabilir veya durabilir — önce PDF Bölücü'müzle bölmeyi deneyin, ardından her bölümü ayrı çıkarın.</p></details><details><summary>Parola korumalı PDF'lerle çalışır mı?</summary><p>Hayır. Şifreli veya parolayla kilitlenmiş PDF'leri bu araç açamaz. Önce, sahibinin izniyle masaüstü PDF uygulamasından parolayı kaldırın, ardından kilidi açılmış dosyayı buraya yükleyin.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>PDF'den Metin — Tam Kılavuz</h2><p>PDF dosyaları, her yerde aynı görünen belgeleri paylaşmak için idealdir; ancak içindeki kelimelere gerçekten ihtiyacınız olduğunda kötüdür. Çıkarıcımız <strong>PDF'den Metin</strong> bu sorunu çözer: PDF'de gizli metin katmanını okur ve kopyalayabileceğiniz, arayabileceğiniz ve yeniden biçimlendirebileceğiniz düzenlenebilir düz metin verir.</p><h3>Nasıl çalışır</h3><p>Word, Google Docs veya InDesign ile oluşturulan çoğu PDF'de gizli bir metin katmanı vardır — orijinal karakterler ve konumları. Bu araç, tarayıcınızdaki PDF motoruyla her sayfayı geçerek o metni toplar ve tek bir sürekli belgede birleştirir. Ve her şey yerel olarak çalıştığı için dosyanız asla sunucuya gitmez.</p><h3>Ne zaman kullanılır</h3><ul><li><strong>Öğrenciler ve araştırmacılar:</strong> Makalelerden alıntıları ve referansları yeniden yazmadan çıkarın.</li><li><strong>Ofis çalışanları:</strong> Raporların, sözleşmelerin ve kılavuzların içeriğini e-postalarda veya slaytlarda yeniden kullanın.</li><li><strong>İş arayanlar:</strong> Başvuru formlarına yapıştırmak için CV'nizin metnini çıkarın.</li><li><strong>Yazarlar:</strong> Orijinal belge kaybolduğunda eski PDF'lerden metni kurtarın.</li></ul><h3>En iyi sonuçlar için öneriler</h3><ul><li><strong>Önce metin katmanının varlığını doğrulayın:</strong> PDF görüntüleyicide fareyle metin seçebiliyorsanız çıkarma tam olarak çalışır. Hiçbir şey seçemiyorsanız bu, taranmış bir görüntüdür.</li><li><strong>Satır sonlarını düzeltin:</strong> Çıkarılan metin genellikle her görünür satırın sonunda sert satır sonları içerir. Bir metin düzenleyiciye yapıştırın ve paragrafları birleştirmek için bul ve değiştir kullanın.</li><li><strong>Birleşik karakterlere dikkat edin:</strong> Bazı PDF'ler “fi” ve “fl”yi tek semboller olarak kaydeder; çıkarıcı genellikle bunlarla başa çıkar, ancak adları gözden geçirin.</li><li><strong>Büyük dosyaları bölün:</strong> Birkaç yüz sayfadan fazla kitap veya raporlar için, daha hızlı ve daha güvenilir çıkarma için önce bölümlere ayırın.</li></ul><h3>Bilmeniz gereken sınırlar</h3><p>Tablolar sütun sıralarını kaybedebilir, dipnotlar cümlenin ortasında görünebilir ve bazen sağdan sola metin yanlış sırada çıkabilir. Yayımlamadan veya göndermeden önce çıkarılan metni her zaman gözden geçirin. Yasal veya akademik referanslar için sayfa numaralarını orijinal PDF ile karşılaştırarak doğrulayın.</p></div> <div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Adım adım kılavuz:</strong> <a href="../blog/how-to-extract-text-from-pdfs-online.html">PDF Dosyalarından Metni Çevrimiçi Ücretsiz Nasıl Çıkarırsınız (2026 Rehberi)</a></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-merger.html" data-search="PDF Birleştir Seçtiğiniz sırada birden çok PDF dosyasını tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli. pdf merger"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştir</h3><p>Seçtiğiniz sırada birden çok PDF dosyasını tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-splitter.html" data-search="PDF Böl Herhangi bir PDF dosyasından sayfaları veya sayfa aralığını çıkararak yeni bir dosya oluşturun. Ücretsiz ve gizli. pdf splitter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-splitter"/></svg></div><h3>PDF Böl</h3><p>Herhangi bir PDF dosyasından sayfaları veya sayfa aralığını çıkararak yeni bir dosya oluşturun. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-compressor.html" data-search="PDF Sıkıştır Göndermeden veya yüklemeden önce tarayıcınızda PDF dosya boyutunu küçültün. Ücretsiz ve gizli. pdf compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-compressor"/></svg></div><h3>PDF Sıkıştır</h3><p>Göndermeden veya yüklemeden önce tarayıcınızda PDF dosya boyutunu küçültün. Ücretsiz ve gizli.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>PDFnizi hazırlayın ve gerçek metin içerdiğini denetleyin: bir görüntüleyicide açıp fare veya parmağınızla bir cümleyi seçmeye çalışın. Seçebiliyorsanız çıkarma iyi çalışacaktır.</li><li><strong>Select a PDF file</strong> kutusuna tıklayın ya da PDFyi dosya yöneticinizden sürükleyip kutunun üzerine bırakın. Her seferinde bir dosya işlenir.</li><li>Araç PDF motorunu yükleyip her sayfayı sırayla okurken bekleyin. Çıktı kutusu çalışırken önce “Extracting text...” gösterir.</li><li>Çıkarma bitince tam metin büyük kutuda belirir; <strong>--- Page 1 ---</strong> gibi işaretlerle bölünmüştür, böylece hangi metnin hangi sayfadan geldiğini her zaman bilirsiniz.</li><li>Sonucu kaydırarak birkaç sayfayı aslıyla karşılaştırın; özellikle tablolara, dipnotlara ve İngilizce olmayan bölümlere bakın.</li><li><strong>Copy Text</strong> düğmesine tıklayarak her şeyi panonuza kopyalayın; Word, Google Dokümanlar, e-posta veya not uygulamasına yapıştırmaya hazır olur.</li><li>Ya da <strong>Download .txt</strong> düğmesine tıklayarak sonucu extracted.txt adlı düz metin dosyası olarak kaydedin; düzenlemek, aramak veya arşivlemek için.</li><li>Kutu boş veya neredeyse boş dönerse PDFniz büyük olasılıkla taranmış bir görüntüdür; yeniden denemeden önce aşağıdaki OCR kılavuzunu okuyun.</li><li>Çok büyük bir kitap veya rapor için önce <a href="./pdf-splitter.html">PDF Bölücü</a> ile bölümlere ayırın, sonra her parçayı çıkarın; sonuç daha hızlı ve daha güvenilir olur.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet; bu sitedeki her araç yüzde yüz ücretsizdir, sınır, kayıt ve filigran yoktur. Dilediğiniz kadar PDFnin metnini, dilediğiniz sıklıkta çıkarın.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet. PDFniz tarayıcınızda yerel olarak okunur ve hiçbir sunucuya asla yüklenmez. Tek indirme, bir kez genel bir kitaplıktan getirilen PDF motorunun kendisidir; belge içeriğiniz cihazınızdan hiç ayrılmaz.</p></details><details><summary>PDFm taranmış görüntülerse ne olur?</summary><p>Taranmış PDFler sayfa resimleridir, gerçek metin değildir; bu yüzden çıkarılacak metin katmanı yoktur ve sonuç boş veya neredeyse boş olur. Önce görüntülerdeki kelimeleri tanıyacak OCR, yani optik karakter tanıma yazılımına ihtiyacınız vardır; sonrasında OCR çıktısını herhangi bir metin düzenleyicide temizleyebilirsiniz.</p></details><details><summary>Özgün biçim korunacak mı?</summary><p>Hayır; bu araç yalnızca düz metin çıkarır. Yazı tipleri, sütunlar, görüntüler, renkler ve düzen atılır, her sayfanın kelimeleri akan metne birleştirilir. Sonuç okumak, aramak ve alıntı kopyalamak için idealdir; özgün tasarımı yeniden üretmek için değildir.</p></details><details><summary>Sütunlar ve tablolar neden karışık çıkıyor?</summary><p>Çıkarıcı metin öğelerini PDFnin sakladığı sırayla okur ve boşluklarla birleştirir. Çok sütunlu sayfalarda ve tablolarda bu saklama sırası sütunların karşısına veya tablonun aşağısına gidebilir; böylece satırlar birleşebilir veya yer değiştirebilir. O bölümleri aslıyla karşılaştırıp okuyun ve gerekirse tabloları elle yeniden kurun.</p></details><details><summary>Dosya boyutu sınırı var mı?</summary><p>Aracın koyduğu sabit bir sınır yoktur; pratik tavan tarayıcınızın belleğidir. Yaklaşık 50 MB altındaki çoğu PDF sorunsuz çıkarılır. Binlerce sayfalı çok büyük dosyalar az bellekli telefonlarda yavaşlayabilir veya takılabilir; önce onları küçük parçalara bölün, sonra her parçayı çıkarın.</p></details><details><summary>Şifre korumalı PDFlerle çalışır mı?</summary><p>Hayır. Şifrelenmiş veya şifreyle kilitli PDFler bu araçla açılamaz; araç şifre sormak yerine hata gösterir. Belge sizinse önce masaüstü bir PDF uygulamasıyla şifreyi kaldırın, sonra kilidi açılmış kopyayı burada çıkarın.</p></details><details><summary>Yalnızca bazı sayfaları çıkarabilir miyim?</summary><p>Araç her zaman belgenin tamamını çıkarır ama --- Page N --- işaretleri, ihtiyacınız olan sayfaları sonuçta bulup kopyalamayı kolaylaştırır. Ya da önce PDF Bölücümüzü kullanıp sayfa aralığını kesin, sonra o küçük dosyayı çıkarın.</p></details><details><summary>İlk çıkarma neden internet istiyor?</summary><p>PDF okuma motoru, yani Firefoxun kullandığı kitaplığın aynısı olan pdf.js, aracı ilk kullandığınızda genel bir içerik dağıtım ağından yüklenir; böylece sayfanın kendisi hafif kalır. Dosyanız yine yerel işlenir; motor yüklenemezse araç bağlantınızı denetlemenizi isteyen bir hata gösterir.</p></details><details><summary>Download .txt düğmesi ne kaydediyor?</summary><p>Çıktı kutusundaki her şeyi, sayfa işaretleri dahil, extracted.txt adlı düz metin dosyası olarak kaydeder. Düz metin her cihazda her düzenleyicide açılır, PDFye kıyasla küçücüktür ve aramak, alıntılamak ve uzun süreli arşiv için mükemmeldir.</p></details><details><summary>Türkçe, Arapça veya öteki sağdan sola metin doğru çıkar mı?</summary><p>Karakterler genellikle çıkarılır ama sağdan sola yazılar ters görsel sırayla çıkabilir; çünkü PDFler glifleri okuma sırasına göre değil konuma göre saklar. Bu bölümleri her zaman dikkatle okuyun ve önemli belgelerde aslıyla sayfa sayfa karşılaştırın.</p></details><details><summary>Sonuç hata gösteriyor; ne yanlış gitti?</summary><p>Yaygın nedenler şifre korumalı veya bozuk bir PDF, adına karşın gerçekte PDF olmayan bir dosya ya da internetsiz PDF motorunun yüklenememesidir. Önce dosyayı olağan bir PDF görüntüleyicide açmayı deneyin; orada açılırsa küçük parçalara bölüp yeniden çıkarın.</p></details></div>
+<div class="tool-guide"><h2>PDF'den Metin — Tam Kılavuz</h2>
+<p>PDF, her yerde aynı görünmesi gereken belgeler için harika, gerçek kelimelere ihtiyacınız olduğunda ise sinir bozucu bir biçimdir: bir paragrafı alıntılamak, bir sözleşmede arama yapmak, bir raporu yeniden kullanmak veya özgeçmişinizi bir forma yapıştırmak istediğinizde. Bu araç, bir PDFnin içinde gizli metin katmanını okur ve onu düz, düzenlenebilir metin olarak geri verir; sayfa sayfa, açık sayfa işaretleriyle ve tamamen tarayıcınızın içinde. Dosyanız asla yüklenmez; böylece sözleşmeler, sınav kâğıtları ve kişisel belgeler cihazınızda kalır.</p>
+<h3>PDFden metne çıkarıcı ne yapar</h3>
+<p>Bir PDF sayfası özünde çizim yönergeleri kümesidir: bu glifi şu konuma koy, bu çizgiyi çiz, bu görüntüyü göster. PDF Word, Google Dokümanlar veya benzer yazılımlardan oluşturulduğunda o glifler dosyanın içinde saklanan gerçek karakterlere karşılık gelir; görünmez metin katmanı budur. PDFden metne aracı o katmanı okur ve belgeyi olağan, düzenlenebilir kelimeler olarak yeniden kurar.</p>
+<p>Bu tek yetenek birçok günlük işi açar: bir araştırma makalesini yeniden yazmadan alıntılamak, üç yüz sayfalık bir kılavuzda tek bir maddeyi aramak, özgeçmişinizi başvuru formuna kopyalamak ya da özgün belgesi kaybolmuş eski bir raporun metnini kurtarmak. Bir PDF görüntüleyicide metni seçebiliyorsanız bu araç onu çıkarabilir.</p>
+<p>Çıkarma ile tam dönüştürme arasındaki farkı da bilin. Word biçimine dönüştürmek düzeni, tabloları ve görüntüleri yeniden kurmaya çalışır; bu daha ağır ve hataya daha açık bir iştir. Metin çıkarma ise yalnızca kelimelere odaklanır; bu yüzden daha hızlı ve daha hafiftir, sonucu aramak, kopyalamak ve arşivlemek daha kolaydır. Amacınız içeriği okumak, alıntılamak veya dizinlemekse düz metin doğru biçimdir; amacınız belgeyi özgün tasarımıyla düzenlemekse bambaşka bir dönüştürme aracına ihtiyacınız vardır.</p>
+<h3>Çıkarma bu araçta nasıl çalışıyor</h3>
+<p>Bir dosya seçtiğinizde araç pdf.jsyi, Firefoxa yerleşik açık kaynak PDF motorunu yükler ve belgenizi yüklemeden bellekten açar. Sonra sayfaları birer birer sırayla dolaşır, her sayfadan metin öğelerini ister ve boşluklarla tek bir metin bloğuna birleştirir.</p>
+<p>Her sayfanın metninden önce <strong>--- Page 3 ---</strong> biçiminde bir işaret ekler; böylece çıktı özgün sayfa numaralandırmasına açık bir harita korur. Bu ayrıntı alıntılar, sözleşmeler ve sınav kâğıtları için önemlidir; orada “bunu hangi sayfa söyledi?” sorusu çoğu kez kelimelerin kendisi kadar önemlidir.</p>
+<h3>Dosyanızı seçmek: tıklama veya sürükleyip bırakma</h3>
+<p>Aracın üstündeki kesikli kutu her seferinde bir PDF kabul eder. Cihazınızın dosya seçicisini açmak için tıklayın ya da bir PDFyi dosya yöneticinizden sürükleyip kutunun üzerine bırakın; sürüklerken kenarlık aydınlanarak bırakma alanını doğrular. Seçici .pdf dosyalarını süzer; bu da yanlışlıkla yanlış dosya seçme hatalarının çoğunu önler.</p>
+<p>İşleme hemen başlar; ayrı bir dönüştür düğmesi yoktur. Motor yüklenirken ve sayfalar okunurken çıktı kutusu “Extracting text...” gösterir. Olağan bir rapor için bu bir iki saniye sürer; uzun bir kitap için biraz daha süre verin ve sekmeyi önde tutun.</p>
+<h3>Sonucu okumak, kopyalamak ve indirmek</h3>
+<p>Çıkarılan metin büyük, salt okunur bir kutuda belirir. Salt okunur olması bilinçlidir: kaydırırken veya seçerken sonucun bir kısmını yanlışlıkla silemezsiniz ve Kopyala ile İndir düğmeleri her zaman tam çıkarma üzerinde çalışır. Yalnızca bir iki paragrafa ihtiyacınız varsa herhangi bir bölümü elle de seçebilirsiniz.</p>
+<p><strong>Copy Text</strong> sonucun tamamını panonuza koyar; düğme kısaca “Copied!” diye doğrular; çalıştığınız yere yapıştırmaya hazırdır. <strong>Download .txt</strong> aynı içeriği extracted.txt olarak kaydeder; Not Defteri, TextEdit, Word veya herhangi bir telefon düzenleyicisinde açılan evrensel bir düz metin dosyasıdır ve genellikle PDF boyutunun küçücük bir kesridir.</p>
+<h3>Taranmış PDFler ve OCR sorusu</h3>
+<p>Herhangi bir çıkarıcıyla en yaygın düş kırıklığı taranmış PDFdir: sayfalar görüntü olarak taranmış veya fotoğraflanmış, metin katmanı hiç yoktur. O zaman çıkarma hiçbir şey ya da bir damga veya imzadan saçılmış karakterler döndürür. Hızlı bir sınama önceden söyler: PDF görüntüleyicide bir cümleyi seçemiyorsanız çıkarılacak metin yoktur.</p>
+<p>Bu belgelerin OCRye, yani optik karakter tanımaya ihtiyacı vardır; OCR sayfa görüntüsüne bakar ve harf biçimlerini tanır. Taramayı önce OCR yazılımından geçirin, sonra çıktısını çıkarılmış metin gibi ele alın: dikkatle okuyun, tanıma hatalarını, özellikle sayıları ve adları düzeltin ve ancak ondan sonra alıntılayın veya gönderin.</p>
+<p>Taramayı ele veren bir başka işaret dosya boyutudur: olağan bir metin sayfası küçücüktür, taranmış görüntü sayfası ise çoğu kez çok daha büyüktür. Dosyanız karışıksa, örneğin basılı bir rapora imzalı taranmış sayfalar eklenmişse, gerçek sayfalardan metin çıkarılır ve taranmış sayfalar neredeyse boş kalır; sayfa işaretleri bunun tam nerede olduğunu gösterir, böylece hangi sayfaların OCRye ihtiyacı olduğunu ve hangilerinin sağlam olduğunu bilirsiniz.</p>
+<h3>Biçim: ne kalır, ne kalmaz</h3>
+<p>Düz metin düz demektir. Başlıklar boyutunu yitirir, kalın ve italik kaybolur, görüntüler ve grafikler tamamen atlanır ve satır sonu tirelemeleri kelimeleri bölünmüş bırakabilir. Sayfanın kelimeleri boşluklarla birleştirildiği için özgün düzendeki paragraf araları da güvenilir biçimde korunmaz.</p>
+<p>Çok sütunlu düzenler özel özen ister. Gazeteler, akademik makaleler ve broşürler metni bloklar hâlinde saklar ve dosyadaki okuma sırası bir sütunun altından sonrakinin üstüne atlayabilir ya da onları iç içe geçirebilir. Tablolar da benzer biçimde hücre değerleri akışına düzleşir. Kelimelerin hepsi oradadır; düzenlerini yeniden kurmak sizin işinizdir.</p>
+<h3>Şifre korumalı ve bozuk dosyalar</h3>
+<p>Bir PDF açılış şifresiyle şifrelenmişse bu araç onu okuyamaz ve size sormak yerine çıktı kutusunda bir hata iletisi gösterir. Bu, teknik sınır kadar bilinçli bir gizlilik duruşudur: bir belge şifresini rastgele bir web sayfasına asla yazmamalısınız.</p>
+<p>Belge sizinse masaüstü bir PDF uygulamasında açın, kilidi açılmış bir kopya kaydedin ve onu çıkarın. Aynı öğüt burada başarısız olup başka yerde açılan bozuk dosyalar için de geçerlidir: bir görüntüleyiciden yeniden kaydedin veya PDFye yazdırarak temiz bir dosya kurun, sonra yeniden kurulan kopyayı çıkarın.</p>
+<h3>Büyük dosyalar, bellek ve başarım</h3>
+<p>Her şey tarayıcı sekmenizde olur; bu yüzden pratik sınır bu sitedeki herhangi bir kural değil cihazınızın belleğidir. Olağan raporlar, e-kitaplar ve kılavuzlar, birkaç yüz sayfa bile, çabuk çıkarılır; çünkü sayfalar art arda işlenir ve yalnızca metin tutulur.</p>
+<p>Çok büyük taramalar, bin sayfalık arşivler veya az bellekli telefonlar yavaşlayabilir ya da takılabilir. Güvenilir çözüm, PDFyi <a href="./pdf-splitter.html">PDF Bölücü</a> ile bölümlere veya sayfa aralıklarına ayırmak ve her parçayı ayrı çıkarmaktır. Küçük işler daha hızlı biter ve bir parça başarısız olursa yalnızca o parçayı yitirirsiniz.</p>
+<h3>Gizlilik: belgeniz cihazdan hiç ayrılmaz</h3>
+<p>Birçok çevrimiçi dönüştürücü dosyanızı bir sunucuya yükler, metni orada çıkarır ve silme politikasına güvenmenizi ister. Bu araç ters yönde çalışır: dosya diskinizden tarayıcınızın belleğine okunur ve kendi makinenizdeki JavaScript ile işlenir. Hiçbir kopya iletilmez veya saklanmaz.</p>
+<p>Dürüst bir ayrıntı: pdf.js motorunun kendisi aracı ilk kullandığınızda genel bir kitaplıktan indirilir; ilk çıkarmanın internet istemesinin nedeni budur. O indirme kod içerir, belgenizi değil. Bir kez yüklendikten sonra başka dosyaların çıkarılması hiç bağlantı gerektirmez.</p>
+<p>Bunu dosyayı yükleyip sonucu sunucusundan indirmenizi isteyen dönüştürücülerle karşılaştırın. Orada belgenizin tam bir kopyası ağdan geçer ve geçici de olsa sahip olmadığınız makinelerde durur; açıklanan silme politikasının insafına kalırsınız. Burada ise hiçbir kopya cihazınızı terk etmez; bu yüzden sözleşmeleri, ekstreleri ve kimlik belgelerini çok daha büyük güvenle çıkarabilirsiniz, cihazınızın kendisinin güvenli ve kötü amaçlı yazılımdan arınmış olması koşuluyla.</p>
+<h3>Çıkarılan metni temizlemek</h3>
+<p>Temizliğe bir dakika ayırın, sonuç gerçekten kullanışlı olur. Metinde çift boşlukları, saçılmış sayfa numaralarını ve her sayfada yinelenen üstbilgi veya altbilgileri arayıp kaldırın. Sayfa işaretleri arasında bölünmüş cümleleri birleştirin ve satır sonlarındaki tireli kelimeleri yeniden denetleyin.</p>
+<p>Daha uzun belgeler için metni bir düzenleyiciye yapıştırın ve yinelenen düzeltmeler için bul-değiştir kullanın. <a href="./word-counter.html">Kelime Sayacı</a> uzunluğu ve okuma süresini doğrulayabilir; sayfa işaretlerini son taslağa kadar tutmak, herhangi bir alıntıyı tam sayfasına kadar her zaman izleyebilmeniz demektir.</p>
+<h3>Günlük kullanımlar: çalışma, ofis ve ötesi</h3>
+<p>Öğrenciler ders slaytlarını ve makaleleri çıkararak aranabilir notlar ve doğru alıntılar kurar. Ofis çalışanları rapor ve sözleşmelerden sayıları ve maddeleri yeniden yazma hataları olmadan e-postalara ve sunumlara kaldırır. İş arayanlar özgeçmiş metinlerini düz metin isteyen başvuru portalları için geri alır.</p>
+<p>Yazarlar ve araştırmacılar kaynak dosya gittiğinde eski PDFlerden içeriği kurtarır. Erişilebilirlik de sessiz bir kazançtır: çıkarılan metin büyütülebilir, telefonda yeniden akıtılabilir veya sabit düzenli bir PDF sayfasından çok daha kolay ekran okuyucuyla okunabilir.</p>
+<p>Hukuk ve yönetim işlerinde çıkarılan metin, uzun dosyalarda adları, tarihleri ve maddeleri hızla aramaya ve bir sözleşmenin iki sürümünü değişen kelimeleri arayarak karşılaştırmaya yarar. Eğitimde dersleri özetlenebilir ve çevrilebilir notlara dönüştürür. Ortak nokta şudur: düz metin birçok başka aracın kapısını açar; kelime sayma, çeviri, özetleme ve anında arama, hepsi metinle çizilmiş bir sayfadan çok daha kolay çalışır.</p>
+<h3>Sınırlar ve dürüst beklentiler</h3>
+<p>Hiçbir çıkarıcı sihirli değildir. Matematik formülleri, müzik gösterimi, el yazısı ve görüntülerin içine gömülü metin eksik veya bozuk olacaktır. “fi” ve “fl” gibi bitişik harfler kimi zaman tek tuhaf karakter olarak kalır ve Arapça ile Urduca gibi sağdan sola yazılar ters sırayla çıkabilir.</p>
+<p>Mesleki alışkanlık basittir: çıkarın, sonra herhangi bir şey yayımlanmadan, gönderilmeden veya imzalanmadan önce aslıyla karşılaştırıp dikkatle okuyun. Sayıları, adları, tarihleri ve olumsuzlukları özel özenle denetleyin; yanlış okunması en olası kelimeler çoğu kez en önemli olanlardır. Böylece kullanıldığında bu araç yeni hatalar yaratmadan saatler kazandırır.</p>
+<p>Bir de dilbilimsel ayrıntı vardır: bazı PDFler kelimeleri harf harf değil, konumlandırılmış parçalar hâlinde saklar; bu yüzden çıkarılan metinde kelimelerin ortasında beklenmedik boşluklar veya birleşmiş kelimeler görebilirsiniz. Bunlar çıkarıcının uydurması değil, dosyanın iç yapısının yansımasıdır. Önemli bir metni kullanmadan önce bu tür birleşme ve bölünmeleri gözden geçirmek, özellikle adlar ve sayılar çevresinde, sizi sessiz hatalardan korur ve birkaç dakikalık dikkat çoğu kez saatlerce düzeltmeden daha değerlidir.</p>
+</div>
+<div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Adım adım kılavuz:</strong> <a href="../blog/how-to-extract-text-from-pdfs-online.html">PDF Dosyalarından Metni Çevrimiçi Ücretsiz Nasıl Çıkarırsınız (2026 Rehberi)</a></div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-merger.html" data-search="PDF Birleştir Seçtiğiniz sırada birden çok PDF dosyasını tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli. pdf merger"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştir</h3><p>Seçtiğiniz sırada birden çok PDF dosyasını tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-splitter.html" data-search="PDF Böl Herhangi bir PDF dosyasından sayfaları veya sayfa aralığını çıkararak yeni bir dosya oluşturun. Ücretsiz ve gizli. pdf splitter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-splitter"/></svg></div><h3>PDF Böl</h3><p>Herhangi bir PDF dosyasından sayfaları veya sayfa aralığını çıkararak yeni bir dosya oluşturun. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-compressor.html" data-search="PDF Sıkıştır Göndermeden veya yüklemeden önce tarayıcınızda PDF dosya boyutunu küçültün. Ücretsiz ve gizli. pdf compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-compressor"/></svg></div><h3>PDF Sıkıştır</h3><p>Göndermeden veya yüklemeden önce tarayıcınızda PDF dosya boyutunu küçültün. Ücretsiz ve gizli.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili kılavuzlar</h2><div class="grid"><a class="tool-card" href="../blog/how-to-extract-text-from-pdfs-online.html" data-search="PDF Dosyalarından Metni Çevrimiçi Ücretsiz Nasıl Çıkarırsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları PDF dosyalarından metni çevrimiçi ücretsiz çıkarmayı öğrenin. Tarayıcınızda herhangi bir PDF&#x27;nin metnini kopyalayın veya indirin — kayıt yok ve yükleme yok, sayfa sayfa. ../blog/how to extract text from pdfs online"><h3>PDF Dosyalarından Metni Çevrimiçi Ücretsiz Nasıl Çıkarırsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>PDF dosyalarından metni çevrimiçi ücretsiz çıkarmayı öğrenin. Tarayıcınızda herhangi bir PDF'nin metnini kopyalayın veya indirin — kayıt yok ve yükleme yok, sayfa sayfa.</p></a><a class="tool-card" href="../blog/how-to-merge-pdfs-online.html" data-search="PDF Dosyaları Çevrimiçi Ücretsiz Nasıl Birleştirilir (2026 Rehberi) | Ücretsiz Gizlilik Araçları PDF dosyalarını çevrimiçi ücretsiz birleştirmeyi öğrenin. Tarayıcınızda 2 veya daha fazla PDF dosyasını tek bir belgede toplayın — kayıt yok, yükleme yok ve filigran yok. ../blog/how to merge pdfs online"><h3>PDF Dosyaları Çevrimiçi Ücretsiz Nasıl Birleştirilir (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>PDF dosyalarını çevrimiçi ücretsiz birleştirmeyi öğrenin. Tarayıcınızda 2 veya daha fazla PDF dosyasını tek bir belgede toplayın — kayıt yok, yükleme yok ve filigran yok.</p></a><a class="tool-card" href="../blog/how-to-split-pdfs-online.html" data-search="PDF Dosyaları Çevrimiçi Ücretsiz Nasıl Bölünür (2026 Rehberi) | Ücretsiz Gizlilik Araçları PDF dosyalarını çevrimiçi ücretsiz bölmeyi öğrenin. Tarayıcınızda belirli sayfaları veya sayfa aralığını çıkararak yeni bir PDF oluşturun — kayıt yok, yükleme yok ve filigran yok. ../blog/how to split pdfs online"><h3>PDF Dosyaları Çevrimiçi Ücretsiz Nasıl Bölünür (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>PDF dosyalarını çevrimiçi ücretsiz bölmeyi öğrenin. Tarayıcınızda belirli sayfaları veya sayfa aralığını çıkararak yeni bir PDF oluşturun — kayıt yok, yükleme yok ve filigran yok.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

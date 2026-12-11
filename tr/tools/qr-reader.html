@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "QR kodu taranmıyor — ne deneyeyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Eşit ışıklı net, düz bir resim kullanın. Kodun çevresinde yakından kırpın, beyaz sessiz bölge kenar boşluğunun görünür olduğundan emin olun ve parlama veya gölgelerden kaçının. Bulanık veya eğik resimler başarısızlığın en büyük nedenidir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Barkodları da okur mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — bu araç yalnızca QR kodları (kare iki boyutlu tür) çözer. UPC/EAN ürün kodları gibi geleneksel tek boyutlu barkodlar için özel bir barkod tarayıcı gerekir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Yüklediğim resim bir sunucuya gönderiliyor mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Kod çözme tamamen tarayıcınızda çalışan JavaScript kitaplığıyla gerçekleşir. Resminiz asla cihazınızdan ayrılmaz."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Çözülmüş bağlantı neden şüpheli görünüyor?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Gözlerinize güvenin: bağlantıda yazım hataları, garip alan adları veya beklenmeyen bağlantı kısaltıcılar varsa açmayın. QR kodları kimlik avı bağlantılarını gizleyebilir — ve şüpheniz varsa bunun yerine resmî adresi elle yazın."
-          }
-        }
-      ]
+                {
+                        "@type": "Question",
+                        "name": "QR Kod Okuyucu ücretsiz mi?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Evet, tamamen ücretsizdir; kayıt yok ve kaç görsel çözebileceğinize dair sınır yok. İstediğiniz kadar QR kodu okuyabilirsiniz."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Görsellerim bir sunucuya yükleniyor mu?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Hayır. Görsel bir tuvale çizilir ve tarayıcınızda yerel olarak çözülür. Resmin kendisi cihazınızdan asla ayrılmaz; ekran görüntüsü özel bilgi içerdiğinde bu önemlidir."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Kamerayla tarıyor mu?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Hayır. Bu okuyucu bir görsel dosyasından çalışır; ekran görüntüsü, fotoğraf ya da kaydedilmiş resim. Gücü de budur: zaten ekranınızda olan bir QR kodunu çözebilir, kameranın kendi telefonunuza doğrultulamayacağı bir şey."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Hangi tür QR kodlarını okuyabilir?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "İçeriği metin tabanlı her standart QR kodunu: web sitesi bağlantıları, düz metin, Wi-Fi ağ ayrıntıları, iletişim kartları, e-posta adresleri, telefon numaraları, SMS taslakları ve harita konumları. Çözülmüş içerik saklandığı gibi gösterilir."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Neden “No QR code found in this image.” diyor?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Genellikle görsel çok bulanık, çok küçük, kodun beyaz sınırından kırpılmış, parlamayla solmuş ya da kod hasarlıdır. Daha keskin bir görsel deneyin, kodun çevresindeki tam beyaz boşluğu ekleyin ve ağır sıkıştırmadan kaçının."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Tek görselden birkaç QR kodu okuyabilir mi?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Görsel başına bir kod döndürür. Bir poster ya da ekran görüntüsü birkaç kod içeriyorsa görseli istediğiniz kodun çevresinde kırpıp yükleyin, sonra diğerleri için yineleyin."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Hangi görsel biçimleri çalışır?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Tarayıcınızın gösterebildiği yaygın biçimler; PNG, JPG, WebP ve GIF ekran görüntüleri ile fotoğraflar gibi. HEIC gibi bir biçim tarayıcınızda başarısız olursa önce dönüştürün ya da ekran görüntüsünü alın, sonra ekran görüntüsünü yükleyin."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Araç bağlantıyı otomatik açıyor mu?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Hayır ve bu kasıtlıdır. Çözülmüş metin yalnızca Copy düğmesiyle gösterilir. İnceledikten sonra bağlantıyı ziyaret edip etmeyeceğinize siz karar verirsiniz; bu sizi kötü amaçlı kodlardan korur."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Yabancılardan gelen QR kodlarını taramak güvenli mi?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Bilinmeyen kodlara bilinmeyen bağlantılarla aynı özeni gösterin. Suçlular park sayaçlarında, menülerde ve posterlerde gerçek kodların üzerine sahte kodlar yapıştırır. Hedefi önizleyin, alan adını denetleyin ve doğrulayamadığınız bir kod üzerinden asla ödeme yapmayın ya da oturum açmayın."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "İlk tarama neden bir an sürdü?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "İlk kullanımda sayfa açık kaynak jsQR kod çözme kitaplığını bir içerik dağıtım ağından yükler, bu yüzden o ilk okuma internet bağlantısı ister. Ondan sonra kod çözmenin kendisi cihazınızda olur."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Hasarlı ya da kısmen örtülü bir kodu okuyabilir mi?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Çoğu kez evet. QR kodları hata düzeltme verisi içerir, bu yüzden ortasında logo ya da küçük hasar olan bir kod yine çözülebilir. Şiddetli bulanıklık, eksik köşeler ya da kırpılmış sınır ise onu yener."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Bunun QR oluşturucudan farkı nedir?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Oluşturucu, verdiğiniz metin ya da bağlantıdan QR kodu üretir. Bu okuyucu tersini yapar: bir görseldeki var olan kodu alır ve içinde saklanan metni ya da bağlantıyı ortaya çıkarır."
+                        }
+                }
+        ]
     }
   ]
 }
@@ -121,8 +169,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-qr-reader"/></svg> QR Kod Okuyucu</h1><p>Yüklenen resimlerden QR kodları tarayın ve içindeki bağlantıyı veya metni çözerek gösterin. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="qr-reader"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li> <strong>Resim seç</strong>  düğmesine tıklayın (veya sürükleyip bırakın); QR kodlu resim veya ekran görüntüsü yüklemek için.</li><li>Araç resmi otomatik olarak tarar — hiçbir şeyi elle düzeltmeye gerek yoktur.</li><li>Sonuç kutusunda gösterilen çözülmüş metni veya bağlantıyı okuyun.</li><li>Herhangi bir bağlantıyı açmadan önce bağlantının meşru göründüğünü doğrulayın — önce önizleyin, sonra ziyaret edin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>QR kodu taranmıyor — ne deneyeyim?</summary><p>Eşit ışıklı net, düz bir resim kullanın. Kodun çevresinde yakından kırpın, beyaz sessiz bölge kenar boşluğunun görünür olduğundan emin olun ve parlama veya gölgelerden kaçının. Bulanık veya eğik resimler başarısızlığın en büyük nedenidir.</p></details><details><summary>Barkodları da okur mu?</summary><p>Hayır — bu araç yalnızca QR kodları (kare iki boyutlu tür) çözer. UPC/EAN ürün kodları gibi geleneksel tek boyutlu barkodlar için özel bir barkod tarayıcı gerekir.</p></details><details><summary>Yüklediğim resim bir sunucuya gönderiliyor mu?</summary><p>Hayır. Kod çözme tamamen tarayıcınızda çalışan JavaScript kitaplığıyla gerçekleşir. Resminiz asla cihazınızdan ayrılmaz.</p></details><details><summary>Çözülmüş bağlantı neden şüpheli görünüyor?</summary><p>Gözlerinize güvenin: bağlantıda yazım hataları, garip alan adları veya beklenmeyen bağlantı kısaltıcılar varsa açmayın. QR kodları kimlik avı bağlantılarını gizleyebilir — ve şüpheniz varsa bunun yerine resmî adresi elle yazın.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>QR Kod Okuyucu — Tam Kılavuz</h2><p>Her cihazda yerleşik QR tarayıcı yoktur — ve bazen ekran görüntüsünden, kaydedilmiş bir resimden veya bilgisayarınızdaki belgeden kod çözmeniz gerekir. Bu  <strong>QR kod okuyucu</strong>  tarayıcınızda doğrudan herhangi bir QR kod resmini, yükleme olmadan çözer.</p><h3>Nasıl çalışır</h3><p>Resim yüklendiğinde JavaScript kod çözme kitaplığı resimde QR bulucu desenlerini (köşelerdeki üç büyük kare) arar, döndürmeyi ve açıyı düzeltir, veri birimlerini okur ve içeriği kurtarmak için hata düzeltme uygular — kodun bir bölümü bulanık veya hasarlı olsa bile.</p><h3>Ne zaman kullanılır</h3><ul><li><strong>Masaüstü kod çözme:</strong> Telefonunuzun kamerası bilgisayar ekranınızı rahatça tarayamaz — ekran görüntüsü alın ve burada çözün.</li><li><strong>Kaydedilmiş kodlar:</strong> Eski resimlerden, PDF dosyalarından veya sohbet ekran görüntülerinden QR kodları çözün.</li><li><strong>Doğrulama:</strong> Paylaşmadan veya yazdırmadan önce QR kodun gerçekten ne içerdiğini doğrulayın.</li><li><strong>Araştırma:</strong> Sunum slaytlarından veya çektiğiniz posterlerden bağlantıları çıkarın.</li></ul><h3>Güvenilir kod çözme için ipuçları</h3><ul><li><strong>Temiz bir resim verin:</strong> Kodun yakınında kırpın, düz tutun ve iyi kontrast sağlayın.</li><li><strong>Çözünürlüğe dikkat edin:</strong> Küçük küçük resimlerde her birim için yeterli piksel olmayabilir — mümkün olduğunda orijinal resmi kullanın.</li><li><strong>Bir seferde bir kod:</strong> Bir resimde birkaç QR kodu varsa en iyi sonuçlar için her birini ayrı kırpın.</li></ul><h3>Önce güvenlik</h3><p>Çözülmüş bağlantı, ziyaret edene kadar yalnızca metindir. Saldırganlar QR kodlarıyla kimlik avı bağlantılarını gizler (QR kimlik avı), çünkü normal bir bağlantıdaki gibi üzerine gelerek hedefi önizleyemezsiniz. Çözülmüş adresi her zaman dikkatle okuyun: alan adının yazımını denetleyin, kısaltıcılara dikkat edin ve beklenmeyen bir koddan ulaştığınız sayfaya asla parola girmeyin.</p><h3>30 saniyede QR kod yapısı</h3><p>Üç büyük kare bulucu desenleridir — tarayıcıların kodu herhangi bir açıdan bulmasına olanak tanır. Ve küçük kare, bozulmayı düzeltmek için hizalama desenidir. Geri kalan ızgarada veri ve hata düzeltme kod sözcükleri bulunur; bu nedenle ortasında logo gizli bir kod bile taranabilir: en yüksek düzeltme düzeyinde %30'a kadar kayıp bile kurtarılabilir.</p></div> <div class="tutorial-box" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;margin:18px 0"><strong>Adım adım kılavuz:</strong> <a href="../blog/how-to-scan-qr-codes-online.html">QR Kodlarını Çevrimiçi Ücretsiz Nasıl Tararsınız (2026 Rehberi)</a></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html" data-search="Resim Sıkıştırıcı Ayarlanabilir kalite kaydırıcısıyla resim boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Resim Sıkıştırıcı</h3><p>Ayarlanabilir kalite kaydırıcısıyla resim boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-resizer.html" data-search="Resmi Yeniden Boyutlandır En boy oranı kilidiyle resimleri tam piksel boyutuna dönüştürün. Ücretsiz ve gizli. image resizer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Resmi Yeniden Boyutlandır</h3><p>En boy oranı kilidiyle resimleri tam piksel boyutuna dönüştürün. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-converter.html" data-search="Resim Dönüştürücü Saniyeler içinde resimleri PNG, JPG, WebP ve BMP biçimleri arasında dönüştürün. Ücretsiz. image converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Resim Dönüştürücü</h3><p>Saniyeler içinde resimleri PNG, JPG, WebP ve BMP biçimleri arasında dönüştürün. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Önce QR kodunu kaydedin ya da ekran görüntüsünü alın. Bu araç QR kodunu bir görsel dosyasından okur; kameranızı kullanmaz, bu yüzden kodun cihazınızda bir resim olarak bulunması gerekir.</li><li><strong>Select an image containing a QR code</strong> yazan bırakma alanına tıklayın ya da görsel dosyasını üzerine sürükleyip bırakın. Bir seferde bir görsel okunur.</li><li>Sonuç kutusu “Reading...” gösterirken bir an bekleyin. İlk kullanımda kod çözücü kitaplık yüklenir, sonra görsel otomatik taranır; elle hizalanacak ya da kırpılacak bir şey yoktur.</li><li>“QR content:” altında gösterilen çözülmüş içeriği okuyun. Bir web bağlantısı, düz metin, Wi-Fi ayrıntıları, iletişim bilgileri ya da kodun oluşturulduğu başka bir veri türü olabilir.</li><li>Çözülmüş metni yazmak yerine bir tarayıcıya, nota ya da mesaja yapıştırmak isterseniz <strong>Copy</strong> düğmesine tıklayarak panoya kopyalayın.</li><li>Herhangi bir bağlantıyı açmadan önce dikkatle inceleyin: alan adının yazımını denetleyin, kısaltılmış URL'lerden kuşku duyun ve doğrulamadan bir QR kodunun sizi gönderdiği sayfaya asla parola ya da ödeme ayrıntısı girmeyin.</li><li>“No QR code found in this image.” görürseniz görselin daha keskin, daha büyük ya da daha iyi aydınlatılmış bir hâlini deneyin; kodun tamamı ve beyaz sınırı görünsün.</li><li>Bir resimde birkaç QR kodu görünüyorsa görseli yalnızca istediğiniz kod kalacak biçimde kırpın, sonra kırpılmış hâli yükleyin; okuyucu görsel başına bir kod döndürür.</li><li>Gerektiğinde başka bir görselle yineleyin; her yeni yükleme önceki sonucun yerini alır ve görselleriniz bir sunucuya yüklenmeden tarayıcıda işlenir.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>QR Kod Okuyucu ücretsiz mi?</summary><p>Evet, tamamen ücretsizdir; kayıt yok ve kaç görsel çözebileceğinize dair sınır yok. İstediğiniz kadar QR kodu okuyabilirsiniz.</p></details><details><summary>Görsellerim bir sunucuya yükleniyor mu?</summary><p>Hayır. Görsel bir tuvale çizilir ve tarayıcınızda yerel olarak çözülür. Resmin kendisi cihazınızdan asla ayrılmaz; ekran görüntüsü özel bilgi içerdiğinde bu önemlidir.</p></details><details><summary>Kamerayla tarıyor mu?</summary><p>Hayır. Bu okuyucu bir görsel dosyasından çalışır; ekran görüntüsü, fotoğraf ya da kaydedilmiş resim. Gücü de budur: zaten ekranınızda olan bir QR kodunu çözebilir, kameranın kendi telefonunuza doğrultulamayacağı bir şey.</p></details><details><summary>Hangi tür QR kodlarını okuyabilir?</summary><p>İçeriği metin tabanlı her standart QR kodunu: web sitesi bağlantıları, düz metin, Wi-Fi ağ ayrıntıları, iletişim kartları, e-posta adresleri, telefon numaraları, SMS taslakları ve harita konumları. Çözülmüş içerik saklandığı gibi gösterilir.</p></details><details><summary>Neden “No QR code found in this image.” diyor?</summary><p>Genellikle görsel çok bulanık, çok küçük, kodun beyaz sınırından kırpılmış, parlamayla solmuş ya da kod hasarlıdır. Daha keskin bir görsel deneyin, kodun çevresindeki tam beyaz boşluğu ekleyin ve ağır sıkıştırmadan kaçının.</p></details><details><summary>Tek görselden birkaç QR kodu okuyabilir mi?</summary><p>Görsel başına bir kod döndürür. Bir poster ya da ekran görüntüsü birkaç kod içeriyorsa görseli istediğiniz kodun çevresinde kırpıp yükleyin, sonra diğerleri için yineleyin.</p></details><details><summary>Hangi görsel biçimleri çalışır?</summary><p>Tarayıcınızın gösterebildiği yaygın biçimler; PNG, JPG, WebP ve GIF ekran görüntüleri ile fotoğraflar gibi. HEIC gibi bir biçim tarayıcınızda başarısız olursa önce dönüştürün ya da ekran görüntüsünü alın, sonra ekran görüntüsünü yükleyin.</p></details><details><summary>Araç bağlantıyı otomatik açıyor mu?</summary><p>Hayır ve bu kasıtlıdır. Çözülmüş metin yalnızca Copy düğmesiyle gösterilir. İnceledikten sonra bağlantıyı ziyaret edip etmeyeceğinize siz karar verirsiniz; bu sizi kötü amaçlı kodlardan korur.</p></details><details><summary>Yabancılardan gelen QR kodlarını taramak güvenli mi?</summary><p>Bilinmeyen kodlara bilinmeyen bağlantılarla aynı özeni gösterin. Suçlular park sayaçlarında, menülerde ve posterlerde gerçek kodların üzerine sahte kodlar yapıştırır. Hedefi önizleyin, alan adını denetleyin ve doğrulayamadığınız bir kod üzerinden asla ödeme yapmayın ya da oturum açmayın.</p></details><details><summary>İlk tarama neden bir an sürdü?</summary><p>İlk kullanımda sayfa açık kaynak jsQR kod çözme kitaplığını bir içerik dağıtım ağından yükler, bu yüzden o ilk okuma internet bağlantısı ister. Ondan sonra kod çözmenin kendisi cihazınızda olur.</p></details><details><summary>Hasarlı ya da kısmen örtülü bir kodu okuyabilir mi?</summary><p>Çoğu kez evet. QR kodları hata düzeltme verisi içerir, bu yüzden ortasında logo ya da küçük hasar olan bir kod yine çözülebilir. Şiddetli bulanıklık, eksik köşeler ya da kırpılmış sınır ise onu yener.</p></details><details><summary>Bunun QR oluşturucudan farkı nedir?</summary><p>Oluşturucu, verdiğiniz metin ya da bağlantıdan QR kodu üretir. Bu okuyucu tersini yapar: bir görseldeki var olan kodu alır ve içinde saklanan metni ya da bağlantıyı ortaya çıkarır.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>QR Kod Okuyucu — Tam Kılavuz</h2>
+<h3>QR kodu okuyucu ne yapar?</h3>
+<p>QR kodu iki boyutlu bir barkoddur: metin saklayan siyah beyaz modüllerden kare bir ızgara; çoğu kez web adresi, ama Wi-Fi kimlik bilgileri, iletişim ayrıntıları, ödeme bilgisi ya da düz mesaj da olabilir. Okuyucu kodlamayı tersine çevirir. Kodu bir görselde bulur, ızgarayı örnekler, koda yerleşik artıklıkla hataları düzeltir ve özgün metni size geri verir.</p>
+<p>Bu araç o işi kamera yerine görsel dosyasında yapar. Bu, yaygın bir modern sorunu çözer: QR kodu zaten ekranınızdadır; ekran görüntüsünde, PDF'de, e-postada ya da sohbet mesajında ve telefon kameranızı kendi telefonunuza doğrultamazsınız. Resmi yükleyin, gizli bağlantı ya da metin düz, kopyalanabilir biçimde ortaya çıkar.</p>
+<h3>Bu okuyucu adım adım nasıl çalışır?</h3>
+<p>Bir görsel seçtiğinizde ya da bıraktığınızda tarayıcı onu yükler ve tam boyutta görünmez bir tuvale çizer. O tuvalden piksel verisi, tanınmış açık kaynak kod çözme kitaplığı jsQR'a geçirilir; jsQR görselde her QR kodunun üç köşesindeki ayırt edici kare bulucu desenleri arar. Bulunca kodun yönünü ve boyutunu çıkarır, her modülü örnekler ve veriyi çözer.</p>
+<p>Kod çözme başarılırsa içerik “QR content:” altında Copy düğmesiyle görünür. Kod bulunamazsa sessiz başarısızlık yerine açık bir “No QR code found in this image.” iletisi alırsınız; görselin kendisi yüklenemezse nedeni açıklayan bir hata görürsünüz. Kod çözücü kitaplık ilk taramada bir CDN'den getirilir, bu yüzden o ilk kullanım internet ister; görseliniz ise hiçbir yere yüklenmez.</p>
+<h3>QR kodunun içinde ne saklanabilir?</h3>
+<p>Bağlantılardan çok daha fazlası. Bir kod Wi-Fi ağ adı ve parolası taşıyabilir, böylece konuklar yazmadan katılır; adı, telefon numarası ve e-postası olan bir vCard; önceden yazılmış SMS ya da e-posta; aranacak telefon numarası; coğrafi konum; takvim etkinliği; ya da bankacılık ve cüzdan uygulamalarının kullandığı ödeme ayrıntıları. Her durumda temel yük yapılandırılmış metindir ve bu okuyucu o metni saklandığı gibi gösterir.</p>
+<p>Ham yükü görmek gerçekten yararlıdır. Wi-Fi ağına katılmadan ya da kişiyi kaydetmeden önce ayrıntıları doğrulayabilirsiniz. Bağlantıyı açmadan önce kodun çevresindeki postere güvenmek yerine gerçek hedefi okuyabilirsiniz. Oluşturucuyla kendiniz kod ürettiyseniz burada çözmek, adreste yazım hatası olmadan amaçladığınızı içerdiğini doğrulamanın hızlı yoludur.</p>
+<h3>Otuz saniyede QR kodu anatomisi</h3>
+<p>Köşelerdeki üç büyük kare bulucu desenlerdir; kod çözücünün kodu fark etmesini ve hangi yönde olduğunu belirlemesini sağlar, döndürülmüş fotoğrafta bile. Daha küçük hizalama desenleri kod açıyla fotoğraflandığında perspektif bozulmasını düzeltmeye yardım eder. Zamanlama desenleri, bulucular arasındaki dönüşümlü siyah beyaz modüller, kod çözücüye ızgaranın ne kadar büyük olduğunu söyler. Kodun çevresindeki sessiz bölge denen beyaz boşluk onu çevresinden ayırır.</p>
+<p>Kalan modüller veriyi ve hata düzeltme kod sözcüklerini taşır. QR kodları 1. sürümden (21×21 modül) yukarı gelir; daha büyük sürümler daha yoğun ızgarada daha çok metin tutar. Yoğunluk bir ödünleşimdir: uzun URL saklayan kodun modülleri küçüktür ve çözülmek için keskin, büyük görsel ister; kısa bağlantı ise bulanıklığa, uzaklığa ve ucuz baskıya dayanan kaba ızgara üretir.</p>
+<h3>Hata düzeltme: hasarlı kodlar neden hâlâ taranır?</h3>
+<p>Her QR kodu, dört düzeyden birinde Reed–Solomon hata düzeltme verisi içerir: L, M, Q ve H; sırasıyla kodun kabaca yüzde 7, 15, 25 ve 30'unu geri getirebilir. Bu artıklık, ortasına logo basılmış, kahve lekesi almış ya da köşesi yırtılmış bir kodun çoğu kez kusursuz çözülmesinin nedenidir. Kod çözücü eksik modülleri tahmin etmek yerine matematiksel olarak yeniden kurar.</p>
+<p>Hata düzeltmenin sınırları vardır ve bunları bilmek sorun gidermeye yardım eder. Izgara içindeki hasarlı modülleri onarır ama eksik bulucu deseni ya da kırpılmış sessiz bölgeyi icat edemez, çünkü o zaman kod çözücü kodu bulamaz bile. Görseliniz başarısız olursa neden, veri alanının kendisindeki hasardan çok çerçevelemedir; kesik sınır, köşe boyunca parlama ya da aşırı bulanıklık.</p>
+<h3>Temiz çözüm elde etmek: görsel ipuçları</h3>
+<p>Keskinlik en önemlisidir. Ekran görüntüsü idealdir çünkü modüller piksel kusursuzdur; fotoğraf tam karşıdan, eşit ışıkta, beyaz sınırı kırpmadan karenin çoğunu doldurarak çekilmelidir. Ekranı açıyla fotoğraflamaktan kaçının; bu moiré desenleri ve yansımalar ekler. Kod büyük görselde küçükse yüklemeden önce çevresinde sıkıca kırpın, böylece kod çözücü çözünürlüğünü kodun kendisine harcar.</p>
+<p>Karşıtlık ikinci etkendir. Beyaz üstüne siyah en iyi çözülür; soluk renkler, ters çevrilmiş kodlar ya da yoğun arka planlara basılmış kodlar daha zordur ve ağır JPEG sıkıştırması modül kenarlarını birbirine bulaştırır. Bir deneme başarısız olursa aynı dosyayı yeniden denemeyin; bir şeyi değiştirin: kırpın, boyutu artırın, ışığı iyileştirin ya da fotoğraflamak yerine ekran görüntüsü alın. Her değişiklik farklı bir başarısızlık nedenine saldırır.</p>
+<h3>Yaygın başarısızlıkları gidermek</h3>
+<p>Gözle açık bir kodla “No QR code found” genellikle sessiz bölgenin kırpıldığını, kodun ters ya da çok düşük karşıtlıklı olduğunu ya da görselin bir mesajlaşma uygulamasınca modüller birleşene dek küçültüldüğünü gösterir. Gönderenden özgün dosyayı isteyin ya da kodu kullanılabilir en büyük boyutta ekran görüntüsü alın. PDF içindeki kodlar çoğu kez küçük gömülü görselden çok yakınlaştırılmış ekran görüntüsünden daha iyi çözülür.</p>
+<p>“Bulunamadı” yerine hata iletisi dosyanın kendisini işaret eder: desteklenmeyen biçim, bozuk indirme ya da ilk kitaplık yüklemesi için internet bağlantısı olmaması. Olağandışı biçimleri PNG ya da JPG'ye dönüştürün, dosyayı yeniden indirin ya da bağlantınızı denetleyip yeniden deneyin. Çok büyük görseller eski telefonlarda da yavaş olabilir, çünkü resmin tamamı işlenir; kırpmak orada da yardım eder.</p>
+<h3>Önce güvenlik: QR kodları ve dolandırıcılık</h3>
+<p>QR kodu gözle okuyamadığınız bir bağlantıdan ibarettir ve suçlular bundan yararlanır. Park sayaçlarında, restoran masalarında, elektrikli araç şarj cihazlarında ve posterlerde gerçek kodların üzerine sahte etiketler yerleştirilir; kurbanları benzer ödeme sayfalarına gönderir. Kodlar e-posta ve mesajla da gelir; bankaları, teslimat şirketlerini ve BT bölümlerini taklit eder, tam da e-posta süzgeçlerinin normal URL'lerde yaptığı bağlantı taramasını atladıkları için.</p>
+<p>Bu okuyucu bir güvenlik aracıdır çünkü hiçbir şeyi otomatik açmaz. Önce çözün, sonra hedefi kendi gözlerinizle okuyun. Alan adını harf harf denetleyin, bilinmeyen kaynaklardan kısaltılmış URL'lerden kuşku duyun ve bir kod ödeme, kart ayrıntısı ya da oturum kimlik bilgisi isterse telaşlanın. Para söz konusu olduğunda koda güvenmek yerine resmi uygulaması ya da yazılmış adresi üzerinden hizmete kendiniz gidin.</p>
+<h3>Görsel tabanlı okuyucunun günlük kullanımları</h3>
+<p>Klasik durum ekran görüntüsüdür: arkadaş sohbette QR kodu gönderir, e-postada kod içeren bilet gelir ya da web sitesi siz zaten telefonunuzdayken telefonunuz için tasarlanmış kod gösterir. Görseli kaydedip burada çözmek ikinci aygıt gerekmeden bağlantıyı ortaya çıkarır. Aynı şey, kameranın ekrana doğrultulmadığı bir bilgisayarda okuduğunuz belgelerdeki, slaytlardaki ve PDF'lerdeki kodlar için geçerlidir.</p>
+<p>Aynı zamanda doğrulama aracıdır. Poster, menü ya da kartvizit provası yapan tasarımcılar binlerce kopya basmadan önce son tasarımı çözebilir. Oluşturucu sınayan geliştiriciler yükü bayt bayt doğrulayabilir. Basılı kod verilen herkes bankacılık uygulamasıyla taramadan önce gerçekte nereye götürdüğünü denetleyebilir. Otuz saniyelik kod çözme pahalı hataları önler.</p>
+<h3>QR kodları, barkodlar ve NFC karşılaştırması</h3>
+<p>Geleneksel barkodlar tek yönde kısa numara saklar ve çizgilerle hizalanmış lazer ya da kamerayla açık görüş hattı ister. QR kodları çok daha fazlasını saklar; birkaç bin karaktere kadar, iki yönde, her dönüşten çözülür ve hasara dayanır. Bu kapasite, QR kodlarının URL ve Wi-Fi kimlik bilgisi taşımasının, mağaza barkodlarının ise veritabanında aranan yalnızca ürün numaralarını taşımasının nedenidir.</p>
+<p>Telefon ve kartlardaki dokun-öde teknolojisi NFC farklı bir sorunu çözer: çok kısa menzil, nişan alma yok, ama iki tarafta da özel donanım ve basılabilir hiçbir şey yok. QR kodunun yalnızca mürekkep ve kameraya ihtiyacı vardır; dünyanın büyük bölümünde menüler, biletler, posterler ve ödemeler için kazanmasının nedeni budur. Bu okuyucunun gösterdiği gibi yükü bilmek, NFC dokunuşlarının eylemden önce nadiren sunduğu şeffaflıktır.</p>
+<h3>QR kodunun kısa tarihi</h3>
+<p>QR kodu 1994'te Masahiro Hara ve ekibi tarafından Toyota yan kuruluşu Denso Wave'de, araba parçalarını fabrikalarda barkodların izin verdiğinden hızlı izlemek için icat edildi. “QR” Quick Response anlamına gelir, çünkü bulucu desenler tarayıcıların kodu neredeyse anında, her açıdan, hareketli taşıma bantlarında bile bulup okumasını sağlar. Denso Wave patentini uygulamamayı seçti, bu da biçimin özgürce yayılmasını sağladı.</p>
+<p>Japonya dışında benimseme, akıllı telefonlar her cebe kamera ve kod çözücü koyana dek yavaştı. Biniş kartları, restoran menüleri, temassız ödemeler ve salgın dönemi girişleri ile menüleri QR kodunu günlük altyapıya çevirdi. Onu evrensel yapan aynı açıklık, herkesin bir tane oluşturabileceği anlamına gelir; eylemden önce içeriği gösteren okuyucunun elde tutulmaya değer kalmasının nedeni budur.</p>
+<h3>Bu aracın gizliliği ve sınırları</h3>
+<p>Görseliniz cihazınızda kalır. Tarayıcıya okunur, tuvale çizilir ve yerel çalışan JavaScript ile çözülür; yükleme olmaz ve sekmeyi kapatmak her şeyi atar. Kodun çevresinde bilet ayrıntıları, Wi-Fi parolaları ya da özel mesajlar içerebilecek ekran görüntüleri için doğru davranış budur. Tek ağ isteği jsQR kitaplığının kendisinin ilk indirilmesidir; sizin ya da görseliniz hakkında veri içermez.</p>
+<p>Dürüst sınırlar: görsel başına bir kod, kamera taraması yok ve sonuç üzerinde otomatik eylem yok; bağlantı açmak, ağa katılmak ya da kişi kaydetmek yok. Bunlar kasıtlı güvenlik ve sadelik seçimleridir. Aldığınız, kopyalamaya hazır tam saklanan metindir; böylece sonra ne yapılacağı kararı her zaman sizin ve her zaman bilgilendirilmiş olur.</p>
+<p>Pratik bir denetim listesi de işe yarar. Kodu kimin gönderdiğini ya da nereye yapıştırıldığını sorun, çözülmüş adresi hizmetin bilinen alan adıyla harf harf karşılaştırın ve sayfa sizden beklenmedik bir indirme, uygulama kurulumu ya da olağandışı izin isterse durun. Meşru bir kodun içeriği genellikle sıkıcıdır: sade bir adres, ağ adı ya da iletişim kartı. Aciliyet, ödül vaadi ve gizlilik baskısı, kodun kendisinden çok çevresindeki hikâyenin uyarı işaretleridir; şüphede kaldığınızda kodu hiç kullanmadan hizmete kendi yolunuzdan ulaşın.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./image-compressor.html" data-search="Resim Sıkıştırıcı Ayarlanabilir kalite kaydırıcısıyla resim boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Resim Sıkıştırıcı</h3><p>Ayarlanabilir kalite kaydırıcısıyla resim boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./image-resizer.html" data-search="Resmi Yeniden Boyutlandır En boy oranı kilidiyle resimleri tam piksel boyutuna dönüştürün. Ücretsiz ve gizli. image resizer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Resmi Yeniden Boyutlandır</h3><p>En boy oranı kilidiyle resimleri tam piksel boyutuna dönüştürün. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-converter.html" data-search="Resim Dönüştürücü Saniyeler içinde resimleri PNG, JPG, WebP ve BMP biçimleri arasında dönüştürün. Ücretsiz. image converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Resim Dönüştürücü</h3><p>Saniyeler içinde resimleri PNG, JPG, WebP ve BMP biçimleri arasında dönüştürün. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili kılavuzlar</h2><div class="grid"><a class="tool-card" href="../blog/how-to-scan-qr-codes-online.html" data-search="QR Kodlarını Çevrimiçi Ücretsiz Nasıl Tararsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları QR kodlarını çevrimiçi ücretsiz taramayı öğrenin. Tarayıcınızda herhangi bir resim veya ekran görüntüsünden QR kodu çözün — uygulama yüklemeden, kayıt olmadan ve yükleme olmadan. ../blog/how to scan qr codes online"><h3>QR Kodlarını Çevrimiçi Ücretsiz Nasıl Tararsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>QR kodlarını çevrimiçi ücretsiz taramayı öğrenin. Tarayıcınızda herhangi bir resim veya ekran görüntüsünden QR kodu çözün — uygulama yüklemeden, kayıt olmadan ve yükleme olmadan.</p></a><a class="tool-card" href="../blog/image-compression-guide.html" data-search="Resim Sıkıştırma Kılavuzu: Kalite Kaybetmeden Resimleri Küçültün (2026) | Ücretsiz Gizlilik Araçları Görünen kaliteyi kaybetmeden resimleri sıkıştırın. Tam 2026 kılavuzu: JPG ile WebP ile PNG, kalite ayarları, sıkıştırmadan önce yeniden boyutlandırma ve ücretsiz tarayıcı araçları — kayıt yok. ../blog/image compression guide"><h3>Resim Sıkıştırma Kılavuzu: Kalite Kaybetmeden Resimleri Küçültün (2026) | Ücretsiz Gizlilik Araçları</h3><p>Görünen kaliteyi kaybetmeden resimleri sıkıştırın. Tam 2026 kılavuzu: JPG ile WebP ile PNG, kalite ayarları, sıkıştırmadan önce yeniden boyutlandırma ve ücretsiz tarayıcı araçları — kayıt yok.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html" data-search="Resim Boyutunu Çevrimiçi Ücretsiz Nasıl Değiştirirsiniz (2026 Rehberi) | Ücretsiz Gizlilik Araçları Resim boyutunu çevrimiçi ücretsiz değiştirmeyi öğrenin. En boy oranı kilidiyle veya kilitsiz tam piksel boyutları ayarlayın — tarayıcınızda, kayıt yok ve yükleme yok. ../blog/how to resize images online"><h3>Resim Boyutunu Çevrimiçi Ücretsiz Nasıl Değiştirirsiniz (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Resim boyutunu çevrimiçi ücretsiz değiştirmeyi öğrenin. En boy oranı kilidiyle veya kilitsiz tam piksel boyutları ayarlayın — tarayıcınızda, kayıt yok ve yükleme yok.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

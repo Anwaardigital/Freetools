@@ -56,54 +56,102 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim güvende mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Küçültme tam olarak neyi kaldırır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Küçültme, insanların ihtiyaç duyduğu ama tarayıcıların duymadığı yorumları, gereksiz boşlukları ve satır sonlarını kaldırır. Bu temel küçültücü değişken adlarını yeniden adlandırmaz ve kod yapısını değiştirmez — değişken karıştırma içeren güçlü iyileştirme için Terser veya esbuild gibi bir derleme aracı kullanın."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dosyam ne kadar küçülecek?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yaygın tasarruf %20–40'tır; aslında yorum ve biçimlendirme miktarına bağlıdır. İyi yorumlu 100 kilobaytlık dosya genellikle 60–70 kilobayta iner. En yüksek tasarruf için küçültmeyi sunucunuzdaki gzip/Brotli sıkıştırmayla birleştirin; bu, metin dosyalarını %60–70 daha küçültür."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Herhangi bir JavaScript'i küçültmek güvenli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bu küçültücü dikkatlidir — kodun anlamını değiştirmeden yalnızca boşluk ve yorumları kaldırır; bu yüzden standart komut dosyaları için güvenlidir. Ama küçültülmüş dosyayı her zaman test edin: belirli biçimlendirmeye bağlı kod (nadir ama bazı regex veya eval hileleriyle mümkün) farklı davranabilir. Orijinal kaynak dosyayı ana kopya olarak tutun."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Geliştirme sırasında küçültmeli miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır — okunabilir, yorumlu kaynak dosyalardan geliştirin ve yalnızca üretim yayını için küçültün. Küçültülmüş kodda hata ayıklamak acı vericidir. Doğru derleme hattıyla kaynak haritaları kullanmak daha iyidir; bu çevrimiçi araç, küçük komut dosyaları için hızlı tek seferlik küçültme için idealdir."
-          }
-        }
+              {
+                      "@type": "Question",
+                      "name": "Gerçekten ücretsiz mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Evet; bu sitedeki her araç yüzde yüz ücretsizdir, sınır, kayıt ve filigran yoktur. Dilediğiniz kadar betiği küçültün."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Verilerim gizli mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Kesinlikle. Bütün işleme tarayıcınızda yerel olarak olur. Kodunuz hiçbir sunucuya asla yüklenmez; bu da aracı yayımlanmamış veya ticari betikler için bile güvenli yapar."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bu küçültücü tam olarak neyi kaldırıyor?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Blok yorumlarını /* ... */, kendi satırında duran satır yorumlarını, boş satırları ve girintiyi ve { } ( ) ; , = + - gibi işleç ve noktalama çevresindeki gereksiz boşlukları kaldırır. Değişkenleri yeniden adlandırmaz, ölü kodu kaldırmaz ve programınızı yeniden yapılandırmaz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Dosyam ne kadar küçülecek?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Tipik tasarruf yüzde 20 ile 40 arasındadır; özgünün ne kadar yoğun yorumlandığına ve biçimlendirildiğine bağlıdır. İyi yorumlanmış 100 KB dosya çoğu kez 60 ile 70 KB arasına düşer. Küçültmeyi sunucunuzdaki gzip veya Brotli sıkıştırmasıyla birleştirin; o, metin dosyalarını bir yüzde 60 ile 70 daha küçültür ve olası en küçük indirmeyi verir."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bir .js dosyası yükleyebilir veya sonucu indirebilir miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Bu araç yapıştır-kopyala biçimindedir: kodu üst kutuya yapıştırın, Minify JS (basic) düğmesine tıklayın, sonra Copy Result kullanıp kendi .min.js dosyanıza yapıştırın. Yükleme veya indirme düğmesi yoktur; bu aracı basit ve kodunuzu tamamen cihazınızda tutar."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Yorumları veya satır sonlarını tutma seçenekleri var mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır. Araç tek bir tutucu tarif uygular; yorumları at, boşlukları katla, aralıkları sıkılaştır; yapılandırılacak onay kutusu yoktur. İnce denetim, lisans yorumunu koruma veya kaynak haritaları isterseniz proje hattınızda Terser veya esbuild gibi bir derleme aracı kullanın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Herhangi bir JavaScripti küçültmek güvenli mi?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Olağan betikler için güvenlidir ama tam bir çözümleyici değil metin tabanlı bir küçültücüdür; bu yüzden birkaç kalıp özen ister: dizgilerin içindeki yorum benzeri diziler, düzenli ifade değişmezleri ve otomatik noktalı virgül eklemeye dayanan kod. Küçültülmüş dosyayı dağıtmadan önce her zaman bir tarayıcıda sınayın ve özgün kaynağı ana kopya olarak tutun."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Bir // yorumu küçültmeden neden sağ çıktı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Tasarım gereği yalnızca kendi satırında duran satır yorumları kaldırılır. Kodun ardından aynı satırda gelen bir // yorumu yerinde kalır; çünkü // sonrasındaki her şeyi körlemesine silmek web adreslerini ve dizgilerin içindeki öteki metni de yok ederdi. Gitmelerini isterseniz sondaki yorumları kendiniz kaldırın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Geliştirme sırasında küçültmeli miyim?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Hayır; okunabilir, yorumlu kaynak dosyalarla geliştirin ve yalnızca üretim dağıtımı için küçültün. Küçültülmüş kodda hata ayıklamak acı verir; çünkü her şey birkaç dev satırda oturur. Üretimde hata ayıklamanız gerekirse uygun bir derleme hattından kaynak haritaları kullanın."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Küçültme ile karartma arasındaki fark nedir?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Küçültme yalnızca tarayıcının ihtiyaç duymadığını kaldırır; mantık, adlar ve yapı tanınabilir kalır. Karartma kodu okumayı zorlaştırmak için adları ve denetim akışını bilerek karıştırır. Bu araç yalnızca küçültür; birinin kodunuzu okumasına karşı koruma sunmaz, hiçbir istemci tarafı teknik de sunmaz."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Küçültme kodumu daha hızlı çalıştırır mı?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Başlıca daha hızlı varmasını sağlar: indirilecek daha az bayt, özellikle mobil ağlarda ve biraz daha az çözümleme işi. Yüklendikten sonra küçültülmüş ve özgün kod aynı hızda çalışır; çünkü yönergeler özdeştir. Çalışma hızı için önemli olan biçimlendirme değil algoritmadır."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Onun yerine Terser veya esbuild ne zaman kullanmalıyım?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Projenizin birçok dosyası veya modülü olduğunda, ek yüzde 10 ile 20 tasarruf için değişken adı kısaltma ve ölü kod kaldırma istediğinizde ya da kaynak haritalarına ihtiyaç duyduğunuzda bir derleme aracı kullanın. Bu çevrimiçi araç, hiçbir şey kurmadan tek küçük betiğin hızlı tek seferlik küçültülmesi için idealdir."
+                      }
+              }
       ]
     }
   ]
@@ -121,8 +169,53 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-js-minifier"/></svg> JavaScript Küçültücü</h1><p>Temel küçültücüyle JavaScript dosyalarını küçültün; daha küçük dosyalar ve daha hızlı yükleme için. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="js-minifier"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Giriş kutusuna JavaScript kodu yapıştırın veya bilgisayarınızdan .js dosyası yükleyin.</li><li>Seçeneklerinizi seçin: yorumları silme ve fazla boşlukları kaldırma, ve isteğe bağlı olarak satır sonlarını tutma veya kaldırma.</li><li>Kodunuzu tarayıcıda hemen sıkıştırmak için Küçült düğmesine tıklayın.</li><li>Küçültülmüş çıktıyı kopyalayın veya üretim için hazır .min.js dosyası olarak indirin.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim güvende mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Küçültme tam olarak neyi kaldırır?</summary><p>Küçültme, insanların ihtiyaç duyduğu ama tarayıcıların duymadığı yorumları, gereksiz boşlukları ve satır sonlarını kaldırır. Bu temel küçültücü değişken adlarını yeniden adlandırmaz ve kod yapısını değiştirmez — değişken karıştırma içeren güçlü iyileştirme için Terser veya esbuild gibi bir derleme aracı kullanın.</p></details><details><summary>Dosyam ne kadar küçülecek?</summary><p>Yaygın tasarruf %20–40'tır; aslında yorum ve biçimlendirme miktarına bağlıdır. İyi yorumlu 100 kilobaytlık dosya genellikle 60–70 kilobayta iner. En yüksek tasarruf için küçültmeyi sunucunuzdaki gzip/Brotli sıkıştırmayla birleştirin; bu, metin dosyalarını %60–70 daha küçültür.</p></details><details><summary>Herhangi bir JavaScript'i küçültmek güvenli mi?</summary><p>Bu küçültücü dikkatlidir — kodun anlamını değiştirmeden yalnızca boşluk ve yorumları kaldırır; bu yüzden standart komut dosyaları için güvenlidir. Ama küçültülmüş dosyayı her zaman test edin: belirli biçimlendirmeye bağlı kod (nadir ama bazı regex veya eval hileleriyle mümkün) farklı davranabilir. Orijinal kaynak dosyayı ana kopya olarak tutun.</p></details><details><summary>Geliştirme sırasında küçültmeli miyim?</summary><p>Hayır — okunabilir, yorumlu kaynak dosyalardan geliştirin ve yalnızca üretim yayını için küçültün. Küçültülmüş kodda hata ayıklamak acı vericidir. Doğru derleme hattıyla kaynak haritaları kullanmak daha iyidir; bu çevrimiçi araç, küçük komut dosyaları için hızlı tek seferlik küçültme için idealdir.</p></details></div><div class="tut-box" style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 18px;margin:18px 0"><p style="margin:0"><strong>Adım adım rehber:</strong> Bu araçta yeni misiniz? Okuyun <a href="../blog/how-to-js-minifier-online.html">JavaScript çevrimiçi küçültmenin eksiksiz rehberi</a> — pratik örneklerle.</p></div> <div class="tool-guide"><h2>JS Küçültücü — eksiksiz rehber</h2><p>JavaScript dosyaları bol boşluk, açıklayıcı yorumlar ve okunabilir biçimlendirmeyle gönderilir — bunların hepsi geliştiriciler için gerekli ve tarayıcılar için ölü ağırlıktır. Küçültme bu ağırlığı atar, dosyaları %20–40 küçültür ve her sayfa yüklemesini hızlandırır. Bu ücretsiz araç JS'yi tarayıcıda hemen küçültür; yüklemesiz ve kurulum gerektirmez.</p><h3>Nasıl çalışır</h3><p>Küçültücü kodunuzu analiz eder ve JavaScript motorunun ihtiyaç duymadığı her şeyi kaldırır: tek satırlık ve çok satırlı yorumlar, girintiler, satır sonları, operatörler ve noktalama çevresindeki boşluklar. Dize içerikleri ve regex değişmezleri dikkatle korunur — yalnızca yapısal olarak gereksiz karakterler kaldırılır. Ve bu yalnızca doğrudan boşluk/yorum kaldırma olduğundan (tam AST iyileştirmesi değil), çıktı anlamca girdiye eşdeğer kalır.</p><h3>Bu küçültücü derleme araçlarına kıyasla ne yapar</h3><ul><li><strong>Bu araç:</strong> Yorum + boşluk kaldırır. Hızlı, güvenli ve öngörülebilir. Küçük komut dosyaları, parçacıklar ve hızlı işler için idealdir.</li><li><strong>Terser / UglifyJS:</strong> Değişken adlarını da kısaltır, ölü kodu siler ve ifadeleri basitleştirir. %10–20 daha küçük çıktı ama derleme kurulumu gerekir.</li><li><strong>esbuild / swc:</strong> Tam paketleyiciler, derleme hattının parçası olarak küçültür. Modüllü ve bağımlılıklı gerçek projeler için idealdir.</li></ul><p>Kural: birkaç yüz kilobayttan küçük tek seferlik dosyalar için bu çevrimiçi aracı kullanın; ve projeniz büyüdüğünde derleme aracına geçin.</p><h3>En iyi uygulamalar</h3><p><strong>Küçültülmüş dosyaları asla düzenlemeyin</strong> — onları derleme ürünleri sayın. Orijinal <code>app.js</code> gerçeğin kaynağı olarak tutun ve yayın için <code>app.min.js</code> oluşturun. <strong>Her zaman test edin</strong> göndermeden önce tarayıcıda küçültülmüş sürümü; bu küçültücü dikkatli olsa da test sürprizleri yakalar. <strong>Sunucunuzda gzip veya Brotli'yi etkinleştirin</strong> — küçültme ve sıkıştırma büyük ölçüde birikir (100 kilobaytlık dosya kabloda ~20 kilobayt olabilir). <strong>.min.js kuralını kullanın</strong> ki hangi dosyaların üretim derlemeleri olduğu açık olsun.</p><h3>Küçültme yeterli olmadığında</h3><p>Komut dosyalarınız küçültmeden sonra bile ağır kalırsa sorun koddadır, biçimlendirmede değil. Kod bölmeyi (her sayfa için yalnızca gerekli olanı yükleme) veya kullanılmayan kütüphane kodu için ağaç sarsmayı veya ağır bağımlılıkları hafif alternatiflerle değiştirmeyi düşünün. Küçültme son dokunuştur — ve yapı asıl özelliktir.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./html-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Kodlayıcı</h3><p>Kod parçacıkları veya kullanıcı girdisi için HTML varlıklarını güvenli şekilde kodlayın veya çözün. Ücretsiz.</p></a><a class="tool-card" href="./css-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Küçültücü</h3><p>Dosya boyutunu azaltmak için CSS kodunu küçültün veya okunabilirlik için güzelleştirin. Ücretsiz.</p></a><a class="tool-card" href="./uuid-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-uuid-generator"/></svg></div><h3>UUID Oluşturucu</h3><p>Veritabanları ve API'ler için tek tıkla çok sayıda sürüm 4 UUID oluşturun. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>JavaScript dosyanızı herhangi bir düzenleyicide açın ve küçültmek istediğiniz kodu kopyalayın. Özgün dosyayı el değmemiş bırakın; ana kopyanız o kalır.</li><li>Kodu aracın üst kutusuna yapıştırın; kutu “Paste JavaScript...” yer tutucusunu gösterir. Dosya yükleme seçeneği yoktur; giriş yolu yapıştırmaktır.</li><li><strong>Minify JS (basic)</strong> düğmesine tıklayın. Küçültülmüş kod aşağıdaki salt okunur sonuç kutusunda anında belirir.</li><li>İki kutuyu karşılaştırın: yorumlar ve boş satırlar gitmiştir, kod işleçlerin çevresinde sıkı boşluklarla çok daha az satıra paketlenmiştir.</li><li><strong>Copy Result</strong> düğmesine tıklayarak küçültülmüş kodu panonuza kopyalayın. Düğme kısaca “Copied!” diye doğrular.</li><li>Sonucu .min.js adlandırma geleneğiyle yeni bir dosyaya yapıştırın, örneğin app.min.js; böylece kimse onu düzenlenebilir kaynak sanmaz.</li><li>Bir sınama sayfasını küçültülmüş dosyaya yönlendirin ve çalıştırdığı her şeyi tıklayarak gezin; tarayıcı konsolunda hatalara bakın.</li><li>Sınama geçtikten sonra küçültülmüş dosyayı canlı sitenize dağıtın; okunabilir özgünü projenizde veya sürüm denetiminde güvenle tutun.</li><li>Birçok dosya ve modülü olan bütün bir proje için Terser veya esbuild gibi bir derleme aracına geçin ve CSSyi <a href="./css-minifier.html">CSS Küçültücü</a> ile ayrı küçültün.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet; bu sitedeki her araç yüzde yüz ücretsizdir, sınır, kayıt ve filigran yoktur. Dilediğiniz kadar betiği küçültün.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Bütün işleme tarayıcınızda yerel olarak olur. Kodunuz hiçbir sunucuya asla yüklenmez; bu da aracı yayımlanmamış veya ticari betikler için bile güvenli yapar.</p></details><details><summary>Bu küçültücü tam olarak neyi kaldırıyor?</summary><p>Blok yorumlarını /* ... */, kendi satırında duran satır yorumlarını, boş satırları ve girintiyi ve { } ( ) ; , = + - gibi işleç ve noktalama çevresindeki gereksiz boşlukları kaldırır. Değişkenleri yeniden adlandırmaz, ölü kodu kaldırmaz ve programınızı yeniden yapılandırmaz.</p></details><details><summary>Dosyam ne kadar küçülecek?</summary><p>Tipik tasarruf yüzde 20 ile 40 arasındadır; özgünün ne kadar yoğun yorumlandığına ve biçimlendirildiğine bağlıdır. İyi yorumlanmış 100 KB dosya çoğu kez 60 ile 70 KB arasına düşer. Küçültmeyi sunucunuzdaki gzip veya Brotli sıkıştırmasıyla birleştirin; o, metin dosyalarını bir yüzde 60 ile 70 daha küçültür ve olası en küçük indirmeyi verir.</p></details><details><summary>Bir .js dosyası yükleyebilir veya sonucu indirebilir miyim?</summary><p>Bu araç yapıştır-kopyala biçimindedir: kodu üst kutuya yapıştırın, Minify JS (basic) düğmesine tıklayın, sonra Copy Result kullanıp kendi .min.js dosyanıza yapıştırın. Yükleme veya indirme düğmesi yoktur; bu aracı basit ve kodunuzu tamamen cihazınızda tutar.</p></details><details><summary>Yorumları veya satır sonlarını tutma seçenekleri var mı?</summary><p>Hayır. Araç tek bir tutucu tarif uygular; yorumları at, boşlukları katla, aralıkları sıkılaştır; yapılandırılacak onay kutusu yoktur. İnce denetim, lisans yorumunu koruma veya kaynak haritaları isterseniz proje hattınızda Terser veya esbuild gibi bir derleme aracı kullanın.</p></details><details><summary>Herhangi bir JavaScripti küçültmek güvenli mi?</summary><p>Olağan betikler için güvenlidir ama tam bir çözümleyici değil metin tabanlı bir küçültücüdür; bu yüzden birkaç kalıp özen ister: dizgilerin içindeki yorum benzeri diziler, düzenli ifade değişmezleri ve otomatik noktalı virgül eklemeye dayanan kod. Küçültülmüş dosyayı dağıtmadan önce her zaman bir tarayıcıda sınayın ve özgün kaynağı ana kopya olarak tutun.</p></details><details><summary>Bir // yorumu küçültmeden neden sağ çıktı?</summary><p>Tasarım gereği yalnızca kendi satırında duran satır yorumları kaldırılır. Kodun ardından aynı satırda gelen bir // yorumu yerinde kalır; çünkü // sonrasındaki her şeyi körlemesine silmek web adreslerini ve dizgilerin içindeki öteki metni de yok ederdi. Gitmelerini isterseniz sondaki yorumları kendiniz kaldırın.</p></details><details><summary>Geliştirme sırasında küçültmeli miyim?</summary><p>Hayır; okunabilir, yorumlu kaynak dosyalarla geliştirin ve yalnızca üretim dağıtımı için küçültün. Küçültülmüş kodda hata ayıklamak acı verir; çünkü her şey birkaç dev satırda oturur. Üretimde hata ayıklamanız gerekirse uygun bir derleme hattından kaynak haritaları kullanın.</p></details><details><summary>Küçültme ile karartma arasındaki fark nedir?</summary><p>Küçültme yalnızca tarayıcının ihtiyaç duymadığını kaldırır; mantık, adlar ve yapı tanınabilir kalır. Karartma kodu okumayı zorlaştırmak için adları ve denetim akışını bilerek karıştırır. Bu araç yalnızca küçültür; birinin kodunuzu okumasına karşı koruma sunmaz, hiçbir istemci tarafı teknik de sunmaz.</p></details><details><summary>Küçültme kodumu daha hızlı çalıştırır mı?</summary><p>Başlıca daha hızlı varmasını sağlar: indirilecek daha az bayt, özellikle mobil ağlarda ve biraz daha az çözümleme işi. Yüklendikten sonra küçültülmüş ve özgün kod aynı hızda çalışır; çünkü yönergeler özdeştir. Çalışma hızı için önemli olan biçimlendirme değil algoritmadır.</p></details><details><summary>Onun yerine Terser veya esbuild ne zaman kullanmalıyım?</summary><p>Projenizin birçok dosyası veya modülü olduğunda, ek yüzde 10 ile 20 tasarruf için değişken adı kısaltma ve ölü kod kaldırma istediğinizde ya da kaynak haritalarına ihtiyaç duyduğunuzda bir derleme aracı kullanın. Bu çevrimiçi araç, hiçbir şey kurmadan tek küçük betiğin hızlı tek seferlik küçültülmesi için idealdir.</p></details></div>
+<div class="tut-box" style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 16px;margin:18px 0"><p style="margin:0"><strong>Adım adım rehber:</strong> Bu araçta yeni misiniz? Okuyun <a href="../blog/how-to-js-minifier-online.html">JavaScript çevrimiçi küçültmenin eksiksiz rehberi</a> — pratik örneklerle.</p></div>
+<div class="tool-guide"><h2>JS Küçültücü — Tam Kılavuz</h2>
+<p>İnsanların yazdığı JavaScript, tarayıcıların ihtiyaç duymadığı şeylerle doludur: girinti, boş satırlar, cömert boşluklar ve açıklayıcı yorumlar. Yine de bu baytların her biri ağ üzerinden her ziyaretçiye yolculuk eder. Küçültme bu ölü ağırlığı atar; bir betiği sıkıştırmadan önce tipik olarak yüzde 20 ile 40 arasında küçültür, böylece sayfalar daha hızlı yüklenir; özellikle yavaş mobil bağlantılarda. Bu ücretsiz araç tarayıcınızda temel ve öngörülebilir bir küçültme yapar: kodunuzu yapıştırın, bir kez tıklayın, sonucu kopyalayın. Hiçbir şey yüklenmez.</p>
+<h3>Küçültme nedir ve neden önemlidir</h3>
+<p>Kaynak kod insanlar için yazılır: girinti yapıyı gösterir, boş satırlar düşünceleri ayırır, yorumlar amacı açıklar ve işleçlerin çevresindeki boşluklar ifadeleri okunabilir yapar. JavaScript motorunun bunların neredeyse hiçbirine ihtiyacı yoktur. Küçültme insan katmanını kaldırıp makine katmanını tutar ve özdeş davranan daha küçük bir dosya üretir.</p>
+<p>Daha küçük betikler daha hızlı indirilir ve indirme süresi mobil bağlantıda sayfa yüklemenin çoğu kez en yavaş parçasıdır. Arama motorları da hızlı sayfaları ödüllendirir. Gönderdiğiniz her betiği küçültmek, elde edilebilecek en ucuz başarım kazançlarından biridir: yeniden tasarım yok, yeni barındırma yok, yalnızca daha az bayt.</p>
+<p>Bunu yoğun bir mobil ağdaki ziyaretçinin açısından düşünün. Her ek kilobayt, sayfa kullanılabilir olmadan önce daha uzun bekleme demektir ve ziyaretçiler ayrılmadan önce uzun süre beklemez. Betikleri küçültmek sitenin işlevlerinden hiçbir şey eksiltmez; çünkü yalnızca insan gözü için yazılanı kaldırır. Bu yüzden her mesleki denetim listesinde hız iyileştirmenin ilk adımlarından sayılır; görüntülerden, yazı tiplerinden ve hemen her şeyden önce.</p>
+<h3>Bu küçültücünün tam olarak kaldırdıkları</h3>
+<p>Tarifin üç adımı vardır. Önce /* ile */ arasındaki blok yorumları silinir. İkinci olarak kendi satırında duran satır yorumları silinir. Üçüncü olarak satır sonları ve girinti katlanır; işleç ve noktalama çevresindeki boşluklar, ayraçlar, parantezler, noktalı virgüller, virgüller, eşittir, artı, eksi, karşılaştırma ve mantık simgeleri, gerekli olmadıkları yerde kaldırılır.</p>
+<p>Sonuç sıkıca paketlenmiş koddur; çoğu kez bir avuç çok uzun satırda. On beş okunabilir satır kaplayan bir işlev iki satır olabilir. Hiçbir şey yeniden adlandırılmaz ve hiçbir deyim yeniden sıralanmaz; bu da çıktıyı öngörülebilir ve özgüne karşı denetlemesi kolay yapar.</p>
+<h3>Bu küçültücünün bilerek yapmadıkları</h3>
+<p>Değişken veya işlev adlarını kısaltmaz; calculateTotalPrice olduğu gibi kalır. Kullanılmayan kodu kaldırmaz, sabit ifadeleri katlamaz ve dosyaları birleştirmez. Kaynak haritaları üretmez. Bunlar Terser, UglifyJS, esbuild veya swc gibi tam derleme araçlarının işidir; onlar kodu sözdizimi ağacına çözümler ve gerektiği gibi eniyiler.</p>
+<p>Karşılığında basitlik ve güvenlik gelir: bu araç mantığınızı asla yeniden yazmadığı için saldırgan eniyileyicilerin eval, with deyimleri veya dinamik özellik erişimiyle kimi zaman yol açtığı ince yeniden adlandırma hatalarını sokamaz. Tek küçük betik için derleme aracından ek yüzde 10 ile 20, kurulum zahmetine çoğu kez değmez.</p>
+<h3>Gerçekçi olarak ne kadar küçük?</h3>
+<p>Tipik elle yazılmış kodda yüzde 20 ile 40 arasında tasarruf bekleyin. Yoğun yorumlu öğretim tarzı kod en çok küçülür; zaten sıkışık kod en az. 100 KB betik yaygın olarak 60 ile 70 KB olur; bu yavaş bir bağlantıda sayfanız için fark edilir bir başlangıç üstünlüğüdür.</p>
+<p>Küçültme yalnızca ilk sıkıştırmadır. Web sunucuları metni aktarım sırasında gzip veya Brotli ile de sıkıştırabilir ve bir yüzde 60 ile 70 daha kesebilir. İkisi güzel birleşir: o 100 KB dosya ağdan yaklaşık 20 KB olarak geçebilir. Önce küçültün, sonra barındırmanızda sıkıştırmanın açık olduğundan emin olun.</p>
+<p>Başlamadan önce tasarrufunuzu kestirmek için dosyanızın doğasına bakın. Her işlev için açıklayıcı yorumlar ve bölümler arasında boş satırlarla özenle yazılmış kod çok küçülür. Zaten sıkışık üslupla yazılmış kod ise az kazanır. İki durumda da sunucudaki sıkıştırma daha büyük ortak olarak kalır; çünkü işlev adları ve anahtar kelimeler gibi yinelenen desenli metin son derece verimli sıkışır.</p>
+<h3>Yapıştır-kopyala iş akışı</h3>
+<p>Bu aracın tam iki kutusu ve iki düğmesi vardır. JavaScriptinizi üst kutuya yapıştırın, <strong>Minify JS (basic)</strong> düğmesine tıklayın ve sonuç aşağıdaki salt okunur kutuda belirsin. <strong>Copy Result</strong> onu panonuza koyar; böylece projenizdeki bir .min.js dosyasına yapıştırabilirsiniz.</p>
+<p>Bilerek yükleme, indirme ve seçenek paneli yoktur. Bu aracı anında ve gizli tutar; kodunuz sekmeyi hiç terk etmez ve hangi ayarların uygulandığı konusundaki kuşkuyu kaldırır. Aracın altındaki not bunu açıkça söyler: bu temel bir boşluk ve yorum küçültücüsüdür ve üretim derlemeleri Terser veya esbuildde yapılır.</p>
+<h3>Dizgiler ve şablon değişmezleri: dikkatle ele alın</h3>
+<p>Bu küçültücü çözümlenmiş bir sözdizimi ağacı yerine metin üzerinde çalıştığı için kodu bir dizginin içeriğinden ayırt edemez. Blok yorumu dizisi ya da iki nokta veya eşittir işareti çevresinde boşluklar içeren bir dizgi değişebilir: tırnak içindeki “total = 5” boşluklarını yitirebilir ve sayfanızın gösterdiğini değiştirebilir.</p>
+<p>Şablon değişmezleri de aynı özeni hak eder; çünkü satır sonları ve girintileri çoğu kez anlamlı çıktıdır. Küçültmeden önce kodunuzu yorum işaretleri veya özenle boşluklandırılmış metin içeren dizgiler için tarayın. Bulursanız ya dizgileri ayarlayın, çıktıyı özellikle özenle sınayın ya da o dosya için çözümleyici tabanlı bir derleme aracı kullanın.</p>
+<h3>Düzenli ifadeler ve bölme</h3>
+<p>Düzenli ifade değişmezleri metin tabanlı araçlar için klasik zor durumdur; çünkü eğik çizgi bölme, düzenli ifadenin başlangıcı veya yorumun başlangıcı anlamına gelebilir. /* veya // dizileri ya da işleçler çevresinde boşluklar içeren bir kalıp, küçültücü onu yorum veya olağan kod sanırsa bozulabilir.</p>
+<p>E-posta veya telefon doğrulayıcıları gibi olağan düzenli ifadeler genellikle zararsız geçer ama “genellikle” bir dağıtım stratejisi değildir. Betiğiniz karmaşık düzenli ifadelere çok dayanıyorsa küçültün, sonra doğrulama sınamalarınızı küçültülmüş dosyaya karşı çalıştırın; üretime yaklaşmadan önce.</p>
+<h3>Satır yorumları ve otomatik noktalı virgüller</h3>
+<p>Yalnızca kendi satırında duran satır yorumları atılır. Kodun ardından gelen bir yorum kalır; çünkü // sonrasındaki her şeyi silmek “https://example.com” dizgilerinin içindeki //yi de silerdi. Sondaki yorumlar dosya boyutunuz için önemliyse önce düzenleyicinizde kaldırın ya da güvenliğin bedeli olarak kabul edin.</p>
+<p>Ayna görüntüsü risk otomatik noktalı virgül eklemedir. JavaScript satır sonlarında eksik noktalı virgülleri bağışlar; satırlar birleştiğinde iki deyim tek bozuk ifadeye kaynaşabilir ve return sonrası satır sonu anlamlıdır. Küçültmeyi planladığınız kodda açık noktalı virgüller yazın; zaten iyi alışkanlıktır ve risk büyük ölçüde kaybolur.</p>
+<h3>Küçültülmüş çıktıyı sınamak</h3>
+<p>Araç ne kadar güvenli olduğunu söylerse söylesin küçültülmüş kodu sınamadan asla dağıtmayın. Sonucu app.min.js olarak kaydedin, bir sınama sayfasını ona yönlendirin, tarayıcı konsolunu açın ve betiğin çalıştırdığı her özelliği kullanın: düğmeler, formlar, menüler, hesaplamalar. Bir şey farklı gelirse davranışı özgünle yan yana karşılaştırın.</p>
+<p>Sınama iki dakika sürer ve yukarıda anlatılan dizgi, düzenli ifade ve noktalı virgül uç durumlarını yakalar. Bir şey bozulursa el değmemiş özgün hâlâ sizdedir ve ya aykırı kalıbı düzeltir ya da o belirli dosyayı onun yerine çözümleyici tabanlı bir araçla küçültürsünüz.</p>
+<p>Başarılı sınama sonucunun bir kopyasını, tarihini ve geldiği kaynak sürümünü de saklayın. Kaynak daha sonra değiştiğinde yayımlanan küçültülmüş dosyanın eskidiğini ve yeniden küçültülüp sınanması gerektiğini hemen bilirsiniz. Bu küçük alışkanlık yaygın ve utandırıcı bir hatayı önler: kaynakta bir hatayı düzeltip ziyaretçilerin gerçekte gördüğü dosyayı yeniden kurmayı unutmak; böylece hata projenizde düzeltilmiş olmasına karşın sitede canlı kalır.</p>
+<h3>Küçültme, sıkıştırma, karartma: üç farklı şey</h3>
+<p>Küçültme biçimlendirmeyi kaldırır. Sıkıştırma, yani gzip veya Brotli, dosyayı aktarım için kodlar ve tarayıcı otomatik çözer. Karartma okumayı caydırmak için adları ve yapıyı karıştırır. Farklı sorunları çözerler ve birleştirilebilirler ama yalnızca ilk ikisi başarım hakkındadır.</p>
+<p>Gizlilik konusunda açık fikirli olun: bir tarayıcıya gönderilen her JavaScripti kullanıcısı okuyabilir, küçültülmüş olsun ya da olmasın. Şifreleri, API gizlerini veya açığa çıkaramayacağınız iş kurallarını istemci tarafı kodda asla gizlemeyin. Onlar bir sunucuda, uygun kimlik doğrulamanın arkasında olmalıdır.</p>
+<h3>Akıllıca bir üretim iş akışı</h3>
+<p>Okunabilir kaynağı tek doğruluk kaynağı tutun, tercihen sürüm denetiminde. Dağıtımdan önce son adım olarak küçültün, çıktıyı .min.js geleneğiyle adlandırın ve HTMLinizden küçültülmüş dosyaya başvurun. Bir hatayı düzelttiğinizde kaynağı düzeltip yeniden küçültün; küçültülmüş dosyayı elle asla yamamayın.</p>
+<p>Bunu akıllıca önbelleklemeyle birleştirin: app.min.js nadiren değiştiği için tarayıcılar onu saldırgan biçimde önbelleğe alabilir ve dönen ziyaretçiler neredeyse hiçbir şey indirmez. Dosya değişirse yeniden adlandırın veya sürüm sorgu dizisi ekleyin; böylece ziyaretçiler eski önbelleğe alınmış kopyada takılı kalmaz.</p>
+<p>Betiklerin yüklenme sırasının ve sayısının da etkili olduğunu unutmayın. Birçok küçük betiği daha az dosyada birleştirmek ağ isteklerini azaltır; hemen gerekmeyeni ertelemek içeriğin görünmesini hızlandırır. Küçültme bir sistemin parçasıdır, tek başına sihirli çözüm değildir ama uygulanması en kolay ve en hızlı parçasıdır; bu yüzden başarım ekipleri daha derin ve pahalı yeniden yapılandırmalara dalmadan önce genellikle buradan başlar.</p>
+<h3>Temel küçültücü ne zaman yeter, ne zaman yetmez</h3>
+<p>Küçük bir site betiği, bir parçacık, gömdüğünüz bir kod parçası veya hızlı tek seferlik iş için bu araç tam yeterlidir: anında, gizli ve öngörülebilir. Derleme araçları kuramadığınızda da aynısı geçerlidir; örneğin ortak bir bilgisayarda veya kilitli bir iş makinesinde.</p>
+<p>Proje büyüyünce ilerleyin: birçok modül, bir çerçeve, TypeScript ya da kaynak haritaları ve ölü kod kaldırma gereksinimi. Ve küçültmenin son cila olduğunu, diyetin kendisi olmadığını unutmayın; betikler sonrasında hâlâ ağırsa kod bölmeye, kullanılmayan kitaplıkları kaldırmaya ve her sayfanın yalnızca ihtiyaç duyduğunu yüklemeye bakın.</p>
+</div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./html-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Kodlayıcı</h3><p>Kod parçacıkları veya kullanıcı girdisi için HTML varlıklarını güvenli şekilde kodlayın veya çözün. Ücretsiz.</p></a><a class="tool-card" href="./css-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Küçültücü</h3><p>Dosya boyutunu azaltmak için CSS kodunu küçültün veya okunabilirlik için güzelleştirin. Ücretsiz.</p></a><a class="tool-card" href="./uuid-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-uuid-generator"/></svg></div><h3>UUID Oluşturucu</h3><p>Veritabanları ve API'ler için tek tıkla çok sayıda sürüm 4 UUID oluşturun. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-js-minifier-online.html"><h3>Çevrimiçi ücretsiz JavaScript küçültme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz JavaScript küçültmeyi öğrenin. JS'den yorum ve boşluk kaldırmanın adım adım rehberi ve temel küçültücünün ne zaman yeterli olduğuna dair dürüst tavsiye.</p></a><a class="tool-card" href="../blog/how-to-html-encoder-online.html"><h3>Çevrimiçi ücretsiz HTML varlıkları kodlama yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p><, >, & ve tırnak işaretlerini web sayfalarında kod göstermek için güvenli HTML varlıklarına dönüştürün. Yararlı varlık referans tablosuyla ücretsiz adım adım 2026 rehberi.</p></a><a class="tool-card" href="../blog/how-to-css-minifier-online.html"><h3>Çevrimiçi ücretsiz CSS küçültme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz CSS küçültmeyi öğrenin; stil sayfaları küçülsün ve siteler hızlansın. Önce/sonra örnekleriyle adım adım rehber, ayrıca güzelleştirme seçeneğinin ne zaman kullanılacağı.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

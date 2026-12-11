@@ -57,18 +57,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
+          "name": "Bu Pomodoro zamanlayıcısı ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Zamanlayıcı tarayıcınızda yerel olarak çalışır. Hiçbir şey sunucuya yüklenmez."
+            "text": "Evet. Zamanlayıcı, özel süreler, oturum sayacı ve oturum sonu bipi tamamen ücretsizdir; kayıt yok, hesap yok ve kaç oturum çalıştırabileceğinize dair sınır yok."
           }
         },
         {
@@ -76,7 +68,87 @@
           "name": "Pomodoro tekniği nedir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "25 dakikalık odak oturumlarında çalışın, 5 dakika mola verin ve dört oturumdan sonra 15 dakika uzun mola verin. Bu, odağı yüksek ve yorgunluğu düşük tutar."
+            "text": "Kısa ve korunaklı çalışma patlamaları üzerine kurulu bir zaman yönetimi yöntemidir. 25 dakika tek göreve odaklanır, 5 dakika dinlenir ve dört odak oturumundan sonra 15 dakikalık daha uzun bir mola verirsiniz. Sabit ritim başlamayı kolaylaştırır ve işin sonsuz, yorucu sürelere yayılmasını engeller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Neden 25 dakika odak ve 5 dakika mola?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yirmi beş dakika, çoğu görevde gerçek ilerleme için yeterince uzun, ama bütün blok boyunca tam dikkat sözü verebileceğiniz kadar kısadır. 5 dakikalık mola gözlerinizi dinlendirmek ve hareket etmek için yeterince uzun, ama işin ipini kaybetmeyeceğiniz kadar kısadır. Bunlar klasik değerlerdir ve yukarıdaki üç kutunun varsayılanlarıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Odak ve mola sürelerini değiştirebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Odak, Kısa mola ve Uzun mola kutularına dakika cinsinden kendi tam sayılarınızı yazın; örneğin derin çalışma için 50 / 10 / 30 veya erteleyip durduğunuz zor bir görev için 15 / 3 / 10. Değişen değer sonraki aşama başladığında veya Sıfırla'dan sonra geçerli olur; ekrandaki geri sayımı değiştirmez. Boş veya geçersiz değerler 25, 5 ve 15'e döner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zamanlayıcı molayı otomatik başlatır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır ve bu kasıtlıdır. Odak oturumu bittiğinde zamanlayıcı bip çalar, tamamlanan oturum sayınıza bir ekler ve molayı yükler ama Başlat'a basmanızı bekler. Mola bittiğinde de aynısı olur. Bu size sonraki geri sayım başlamadan önce bir cümleyi bitirmek, işinizi kaydetmek veya ayağa kalkmak için bir an verir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uzun mola nasıl çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zamanlayıcı tamamlanan odak oturumlarını sayar. Birinci, ikinci ve üçüncü oturumdan sonra kısa molanızı yükler; dördüncüden sonra uzun molayı yükler ve aynı desen sekizinci, on ikinci ve sonrasında tekrarlanır. Düğmelerin altındaki sayaç, son sıfırlamadan beri kaç odak oturumu tamamladığınızı her zaman gösterir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Oturumun ortasında duraklatırsam ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Duraklat'a basmak geri sayımı dondurur ve Başlat düğmesini Devam et yapar; durum satırı odak, kısa mola veya uzun mola sırasında mı duraklattığınızı söyler. Devam et'e basmak tam durduğunuz saniyeden sürdürür. Sık duraklatmak, oturum süresinin veya görev boyutunun ayarlanması gerektiğinin işaretidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Oturum bittiğinde ses duyacak mıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Herhangi bir aşama sıfıra ulaştığında zamanlayıcı cihazınızın hoparlöründen kısa bir bip çalar; böylece saati izlemeniz gerekmez. Tarayıcılar sese yalnızca sayfayla etkileşime girdikten sonra izin verir; Başlat'a basmak bunu zaten yapar. Hiçbir şey duymazsanız sekmenin ve cihazın sessizde olmadığını kontrol edin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Başka bir sekmede çalışırken süreyi görebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Geri sayım her saniye tarayıcı sekmesi başlığına yazılır; böylece siz başka yerde okur, yazar veya kodlarken kalan süre sekmenin kendisinde görünür. Yine de zamanlayıcı sekmesini açık tutun: kapatmak zamanlayıcıyı durdurur ve uzun süre arka planda bırakılan bir sekme tarayıcı tarafından yavaşlatılabilir; bu da geri sayımın geride kalmasına yol açabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerim gizli mi? Zamanlayıcı beni izliyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zamanlayıcı tamamen tarayıcınızda çalışır. Süreleriniz, oturum sayınız ve duraklatmalarınız asla yüklenmez, sunucuda saklanmaz veya paylaşılmaz. Kendi cihazınızda bile hiçbir şey saklanmaz; bu yüzden sayfayı yenilemek her şeyi varsayılanlara döndürür: saatte 25:00 ve sıfır tamamlanmış oturum."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir görev bir oturumdan az veya çok sürerse ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Erken bitirirseniz kalan dakikaları küçük ve ilgili bir işe kullanın: gözden geçirme, notları düzenleme, sonraki adımı planlama; büyük bir şeye başlamak yerine. Bir görev birkaç oturum gerektiriyorsa bu normaldir: onu pomodorolarla tahmin edin (örneğin, “bu rapor dört pomodoro”) ve sayacın tahmin içindeki ilerlemenizi göstermesine izin verin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pomodoro tekniği ders çalışmak ve ev işleri için de işe yarar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Öğrenciler onu tekrar, okuma ve problem setleri için kullanır çünkü mola yapısı her birkaç dakikada telefona bakma isteğiyle savaşır. Temizlik, evrak işleri, e-posta ve egzersiz rutinleri için de işe yarar; net bir başlangıç, net bir bitiş ve düzenli dinlenmeden yararlanan her iş için. 15 dakika gibi daha kısa oturumlar kaçındığınız görevlere, daha uzunları zaten sevdiğiniz işlere uygundur."
           }
         }
       ]
@@ -169,8 +241,46 @@ document.getElementById('po-reset').addEventListener('click',function(){
 show();
 })();
 </script>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Klasik süreleri koruyun:  <strong>25 / 5 / 15</strong> , veya kendi sürelerinizi ayarlayın.</li><li> <strong>Başlat</strong>  düğmesine basın ve zamanlayıcı çalana kadar tek bir iş üzerinde çalışın.</li><li> <strong>Mola</strong>  başladığında alın — dört odak oturumundan sonra uzun mola alırsınız.</li><li> <strong>Sıfırla</strong>  düğmesine, istediğiniz zaman yeniden başlamak için basın.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Zamanlayıcı tarayıcınızda yerel olarak çalışır. Hiçbir şey sunucuya yüklenmez.</p></details><details><summary>Pomodoro tekniği nedir?</summary><p>25 dakikalık odak oturumlarında çalışın, 5 dakika mola verin ve dört oturumdan sonra 15 dakika uzun mola verin. Bu, odağı yüksek ve yorgunluğu düşük tutar.</p></details></div><div class="tool-guide"><h2>Pomodoro Tekniğine İlişkin Tam Kılavuz</h2><p>1980'lerde Francesco Cirillo tarafından oluşturulan Pomodoro tekniği, derin çalışmanın iki düşmanıyla savaşır: dikkat dağınıklığı ve yorgunluk. <strong>25 dakikalık odak oturumu</strong>  tam dikkati sürdürmek için yeterince küçüktür ve <strong>5 dakikalık mola</strong>  sonrasında beyninize yerleşme fırsatı verir. Ve dört oturumdan sonra,  <strong>15 dakikalık uzun mola</strong>  sizi gerektiği gibi yeniden şarj eder.</p><p>Üç kural bunu başarılı kılar: her oturumda tek iş (çoklu görev yok), “hızlı bir mesaj” için zamanlayıcıyı durdurmayın (not alın ve molada halledin) ve her zaman mola verin — molaları atlamak, verimli bir sabahı yorgun bir öğleden sonraya dönüştürür. Bu zamanlayıcı tamamen tarayıcınızda çalışır, sekme başlığında geri sayımı gösterir; böylece diğer sekmeden görebilirsiniz ve oturum bittiğinde hafif bir ses çıkarır.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./timestamp-converter.html" data-search="Zaman Damgası Dönüştürücü Unix zaman damgalarını okunabilir tarihlere ve tersine dönüştürün; günlükler ve API&#x27;ler için hata ayıklamada kullanılır. Ücretsiz. timestamp converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-timestamp-converter"/></svg></div><h3>Zaman Damgası Dönüştürücü</h3><p>Unix zaman damgalarını okunabilir tarihlere ve tersine dönüştürün; günlükler ve API'ler için hata ayıklamada kullanılır. Ücretsiz.</p></a><a class="tool-card" href="./date-duration.html" data-search="Tarih Süresi Hesaplayıcı Herhangi iki tarih arasındaki günleri, haftaları ve ayları öğrenin. Ücretsiz ve anında. date duration"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Tarih Süresi Hesaplayıcı</h3><p>Herhangi iki tarih arasındaki günleri, haftaları ve ayları öğrenin. Ücretsiz ve anında.</p></a><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Bu oturumun tek görevine karar verin ve yazın. Zamanlayıcı, tek ve net bir iş bütün odak bloğuna sahip olduğunda en iyi çalışır.</li><li>Üstteki üç sayıyı kontrol edin: <strong>Odak</strong>, <strong>Kısa mola</strong> ve <strong>Uzun mola</strong>, hepsi dakika cinsinden. Klasik ayarlar 25, 5 ve 15'tir.</li><li>Süreleri değiştirirseniz bunu Başlat'a basmadan önce yapın. Yeni değer ancak sonraki aşama başladığında veya Sıfırla'ya bastığınızda geçerli olur; çalışan bir geri sayımı uzatmaz.</li><li><strong>Başlat</strong>'a basın. Büyük saat saniye saniye geri sayar, durum satırı hangi aşamada olduğunuzu söyler ve tarayıcı sekmesi başlığı kalan süreyi gösterir; böylece başka bir sekmeden de göz atabilirsiniz.</li><li>Saat sıfıra ulaşana kadar o tek görev üzerinde çalışın. Bir dikkat dağıtıcı belirirse kâğıda not edin ve ona geçmek yerine göreve dönün.</li><li>Odak oturumu bittiğinde kısa bir bip duyarsınız, tamamlanan oturum sayacı bir artar ve zamanlayıcı molanızı yükler. Molaya başlamaya hazır olduğunuzda tekrar <strong>Başlat</strong>'a basın.</li><li>Kısa molayı doğru kullanın: ayağa kalkın, ekrandan uzağa bakın, su için. Tamamlanan her dördüncü odak oturumundan sonra zamanlayıcı kısa yerine uzun molayı yükler.</li><li>Hayat sizi bölerse <strong>Duraklat</strong>'a basın; Başlat düğmesi Devam et olur ve durum satırı hangi aşamanın duraklatıldığını hatırlatır. Bıraktığınız yerden tam olarak devam etmek için Devam et'e basın.</li><li>Döngüyü bırakıp yeni bir odak oturumu ve sıfır sayaçla yeniden başlamak için <strong>Sıfırla</strong>'ya basın. Hiçbir şey kaydedilmez; bu yüzden sayfayı kapatmak veya yenilemek de baştan başlatır.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bu Pomodoro zamanlayıcısı ücretsiz mi?</summary><p>Evet. Zamanlayıcı, özel süreler, oturum sayacı ve oturum sonu bipi tamamen ücretsizdir; kayıt yok, hesap yok ve kaç oturum çalıştırabileceğinize dair sınır yok.</p></details><details><summary>Pomodoro tekniği nedir?</summary><p>Kısa ve korunaklı çalışma patlamaları üzerine kurulu bir zaman yönetimi yöntemidir. 25 dakika tek göreve odaklanır, 5 dakika dinlenir ve dört odak oturumundan sonra 15 dakikalık daha uzun bir mola verirsiniz. Sabit ritim başlamayı kolaylaştırır ve işin sonsuz, yorucu sürelere yayılmasını engeller.</p></details><details><summary>Neden 25 dakika odak ve 5 dakika mola?</summary><p>Yirmi beş dakika, çoğu görevde gerçek ilerleme için yeterince uzun, ama bütün blok boyunca tam dikkat sözü verebileceğiniz kadar kısadır. 5 dakikalık mola gözlerinizi dinlendirmek ve hareket etmek için yeterince uzun, ama işin ipini kaybetmeyeceğiniz kadar kısadır. Bunlar klasik değerlerdir ve yukarıdaki üç kutunun varsayılanlarıdır.</p></details><details><summary>Odak ve mola sürelerini değiştirebilir miyim?</summary><p>Evet. Odak, Kısa mola ve Uzun mola kutularına dakika cinsinden kendi tam sayılarınızı yazın; örneğin derin çalışma için 50 / 10 / 30 veya erteleyip durduğunuz zor bir görev için 15 / 3 / 10. Değişen değer sonraki aşama başladığında veya Sıfırla'dan sonra geçerli olur; ekrandaki geri sayımı değiştirmez. Boş veya geçersiz değerler 25, 5 ve 15'e döner.</p></details><details><summary>Zamanlayıcı molayı otomatik başlatır mı?</summary><p>Hayır ve bu kasıtlıdır. Odak oturumu bittiğinde zamanlayıcı bip çalar, tamamlanan oturum sayınıza bir ekler ve molayı yükler ama Başlat'a basmanızı bekler. Mola bittiğinde de aynısı olur. Bu size sonraki geri sayım başlamadan önce bir cümleyi bitirmek, işinizi kaydetmek veya ayağa kalkmak için bir an verir.</p></details><details><summary>Uzun mola nasıl çalışır?</summary><p>Zamanlayıcı tamamlanan odak oturumlarını sayar. Birinci, ikinci ve üçüncü oturumdan sonra kısa molanızı yükler; dördüncüden sonra uzun molayı yükler ve aynı desen sekizinci, on ikinci ve sonrasında tekrarlanır. Düğmelerin altındaki sayaç, son sıfırlamadan beri kaç odak oturumu tamamladığınızı her zaman gösterir.</p></details><details><summary>Oturumun ortasında duraklatırsam ne olur?</summary><p>Duraklat'a basmak geri sayımı dondurur ve Başlat düğmesini Devam et yapar; durum satırı odak, kısa mola veya uzun mola sırasında mı duraklattığınızı söyler. Devam et'e basmak tam durduğunuz saniyeden sürdürür. Sık duraklatmak, oturum süresinin veya görev boyutunun ayarlanması gerektiğinin işaretidir.</p></details><details><summary>Oturum bittiğinde ses duyacak mıyım?</summary><p>Evet. Herhangi bir aşama sıfıra ulaştığında zamanlayıcı cihazınızın hoparlöründen kısa bir bip çalar; böylece saati izlemeniz gerekmez. Tarayıcılar sese yalnızca sayfayla etkileşime girdikten sonra izin verir; Başlat'a basmak bunu zaten yapar. Hiçbir şey duymazsanız sekmenin ve cihazın sessizde olmadığını kontrol edin.</p></details><details><summary>Başka bir sekmede çalışırken süreyi görebilir miyim?</summary><p>Evet. Geri sayım her saniye tarayıcı sekmesi başlığına yazılır; böylece siz başka yerde okur, yazar veya kodlarken kalan süre sekmenin kendisinde görünür. Yine de zamanlayıcı sekmesini açık tutun: kapatmak zamanlayıcıyı durdurur ve uzun süre arka planda bırakılan bir sekme tarayıcı tarafından yavaşlatılabilir; bu da geri sayımın geride kalmasına yol açabilir.</p></details><details><summary>Verilerim gizli mi? Zamanlayıcı beni izliyor mu?</summary><p>Zamanlayıcı tamamen tarayıcınızda çalışır. Süreleriniz, oturum sayınız ve duraklatmalarınız asla yüklenmez, sunucuda saklanmaz veya paylaşılmaz. Kendi cihazınızda bile hiçbir şey saklanmaz; bu yüzden sayfayı yenilemek her şeyi varsayılanlara döndürür: saatte 25:00 ve sıfır tamamlanmış oturum.</p></details><details><summary>Bir görev bir oturumdan az veya çok sürerse ne olur?</summary><p>Erken bitirirseniz kalan dakikaları küçük ve ilgili bir işe kullanın: gözden geçirme, notları düzenleme, sonraki adımı planlama; büyük bir şeye başlamak yerine. Bir görev birkaç oturum gerektiriyorsa bu normaldir: onu pomodorolarla tahmin edin (örneğin, “bu rapor dört pomodoro”) ve sayacın tahmin içindeki ilerlemenizi göstermesine izin verin.</p></details><details><summary>Pomodoro tekniği ders çalışmak ve ev işleri için de işe yarar mı?</summary><p>Evet. Öğrenciler onu tekrar, okuma ve problem setleri için kullanır çünkü mola yapısı her birkaç dakikada telefona bakma isteğiyle savaşır. Temizlik, evrak işleri, e-posta ve egzersiz rutinleri için de işe yarar; net bir başlangıç, net bir bitiş ve düzenli dinlenmeden yararlanan her iş için. 15 dakika gibi daha kısa oturumlar kaçındığınız görevlere, daha uzunları zaten sevdiğiniz işlere uygundur.</p></details></div><div class="tool-guide">
+<h2>Pomodoro Zamanlayıcı — Tam Kılavuz</h2>
+<h3>Pomodoro zamanlayıcısı nedir?</h3>
+<p>Pomodoro zamanlayıcısı, belirli bir işi olan basit bir geri sayım saatidir: işinizi odak oturumlarına ve zorunlu molalara böler. “Bitene kadar çalışacağım” diye oturmak yerine — erteleme, dikkat dağınıklığı ve yorgunluk davet eden bir söz — tek kısa bir bloğa bağlanır, bipe kadar tek görevde çalışır ve sonra kasıtlı olarak dinlenirsiniz. Bu sayfadaki zamanlayıcı klasik deseni izler: 25 dakika odak, 5 dakikalık kısa mola ve tamamlanan her dört odak oturumundan sonra 15 dakikalık uzun mola.</p>
+<p>Adı, domatesin İtalyanca kelimesi <em>pomodoro</em>'dan gelir; çünkü tekniğin yaratıcısı domates şeklinde bir mutfak zamanlayıcısı kullandı. Yöntemin cazibesi özel ekipman gerektirmemesidir: üç sayı, bir başlat düğmesi ve bir bip yeterlidir. Geri kalan her şeyi — disiplin, planlama, dürüst molalar — siz sağlarsınız ve bu kılavuz bunu iyi sağlamanın yolunu açıklar.</p>
+<h3>Bu zamanlayıcı adım adım nasıl çalışır</h3>
+<p>Üstteki üç kutu dakika cinsinden sürelerinizi tutar: Odak, Kısa mola ve Uzun mola; önceden 25, 5 ve 15 olarak ayarlıdır. Altlarında büyük geri sayım saati, geçerli aşamayı adlandıran bir durum satırı ve üç düğme bulunur: Başlat, Duraklat ve Sıfırla. Alttaki bir sayaç kaç odak oturumu tamamladığınızı kaydeder. Başlat'a bastığınızda saat saniyede bir geri sayar ve aynı kalan süre tarayıcı sekmesi başlığında görünür.</p>
+<p>Geri sayım sıfıra ulaştığında üç şey olur: kısa bir bip çalar, sonraki aşama saate yüklenir ve zamanlayıcı bekler. Molayı kendisi başlatmaz; hazır olduğunuzda Başlat'a basarsınız. Biten aşama bir odak oturumuysa önce tamamlanan oturum sayacı artar ve bu sayıyı dördün katı yaparsa kısa yerine uzun mola yüklenir. Bu elle yeniden başlatma bir kusur değil, özelliktir: her aşamaya bilinçli bir başlangıç verir.</p>
+<h3>Klasik 25 / 5 / 15 ritmi açıklandı</h3>
+<p>Sayılar sihirli değildir ama iyi seçilmiştir. Yirmi beş dakika, çoğu insanın zorlu bir görevde tam dikkati, zihin bir dikkat dağıtıcı için pazarlığa başlamadan önce koruyabildiği süredir. Zor bir görevin ilk beceriksiz dakikalarını geçip gerçek akışa girmek için de yeterince uzundur. 5 dakikalık mola gözlerinizin uzakta yeniden odaklanmasına, omuzlarınızın düşmesine ve çalışma belleğinizin oturmasına izin verir; zihinsel motoru yeniden başlamayı acı verecek kadar soğutmadan.</p>
+<p>Dört oturum bir set yapar: molalar dahil yaklaşık iki saate yayılmış 100 dakika odak. Ardından gelen 15 dakikalık uzun mola, gerçek toparlanmanın olduğu yerdir: yürüyüş, atıştırmalık, temiz hava. Birçok kişi gününü bu setlerle planlar: öğle yemeğinden önce bir set, sonra bir set ve benzeri. Herhangi bir şeyi değiştirmeden önce klasik ritmi bir hafta denerseniz, dikkat sürenizi tahmin yerine deneyimle öğrenirsiniz.</p>
+<h3>Kendi oturum sürelerinizi seçmek</h3>
+<p>Kutular dakika cinsinden kendi tam sayılarınızı kabul eder ve farklı işler gerçekten farklı sürelere uygundur. Derin akıştaki yazarlar, programcılar ve tasarımcılar genellikle 10 dakikalık molayla 50 dakika odağı tercih eder; çünkü görevlerinin yeniden başlatma maliyeti yüksektir. Yoğun malzemeyi tekrar eden öğrenciler veya erteleyip durduğu bir görevle yüzleşen herkes, genellikle 3 dakikalık molayla 15 dakika odakla daha iyi yapar: daha küçük söz tutması daha kolaydır ve başlamak genellikle en zor kısımdır.</p>
+<p>İki pratik uyarı. Birincisi, değişen değer yalnızca sonraki aşama başladığında veya Sıfırla'ya bastığınızda geçerli olur; bu yüzden sayılarınızı bir döngüye başlamadan önce ayarlayın. İkincisi, bir kutu boşsa veya geçersiz bir şey içeriyorsa zamanlayıcı bozulmak yerine sessizce 25, 5 ve 15 varsayılanlarına döner. Hangi süreleri seçerseniz seçin molayı orantılı tutun: 2 dakikalık molanın ardından 50 dakikalık oturum dinlenme değildir, yalnızca adı duraklamadır.</p>
+<h3>Oturum başına tek görev: işe yaratan kural</h3>
+<p>Zamanlayıcının gerçek gücü geri sayım değildir; Başlat'a bastığınızda yaptığınız sözleşmedir: <strong>tek görev, başka hiçbir şey, bipe kadar</strong>. Çoklu görev üretken hissettirir ama çoğunlukla geçiş maliyetleri üretir: bir mesaja her bakış beyninizi gerçek görevin bağlamını yeniden yüklemeye zorlar. Adlandırılmış tek görev, oturumu dikkat dağıtıcıların kolayca giremediği bir kaba dönüştürür; çünkü içine neyin ait olduğuna zaten karar verdiniz.</p>
+<p>Görevi somut ve oturum boyutunda yapın. “Biyoloji çalışmak” belirsizdir; “hücre bölünmesiyle ilgili on soruyu cevaplamak” bir pomodoroya sığar. “Rapor üzerinde çalışmak” belirsizdir; “girişi taslaklamak” sığar. Bir görev bir oturumdan büyükse başlamadan önce bölün, küçükse aynı türden birkaç küçük işi tek oturumda toplayın. Görevi kâğıda yazmak — görebildiğiniz yerde — gözleriniz her kaydığında sözleşmeyi görünür yapar.</p>
+<h3>Oturumu bozmadan dikkat dağıtıcılarla başa çıkmak</h3>
+<p>Dikkat dağıtıcılar iki türdür. İçsel olanlar — ani bir anı, bir fikir, bir şeyi kontrol etme dürtüsü — en iyi bir yakalama notuyla ele alınır: düşünceyi birkaç kelimeyle yazın ve göreve dönün. Not, beyninize düşüncenin kaybolmayacağını vaat eder; dürtünün genellikle istediği tek şey budur. Dışsal olanlar — bir iş arkadaşı, aile üyesi, bildirim — çevreyle ele alınır: telefonu sessize alın, gelen kutusu sekmesini kapatın ve insanların molada müsait olacağınızı bilmesini sağlayın.</p>
+<p>Durum satırı ve sekme başlığı geri sayımı burada yardımcı olur: bir bakış “yalnızca dokuz dakika kaldı” der; bu da beklemeyi ucuz hissettirir. Gerçek bir acil durum bölerse Duraklat'a basın ve onunla ilgilenin; zamanlayıcı bekleyecek ve durum satırı hangi aşamayı bıraktığınızı hatırlatacaktır. Ama duraklatmayı istisna sayın. Beş kez duraklatılmış bir oturum odak oturumu değildir ve dürüst cevap daha fazla irade değil, daha kısa oturum süresi veya daha iyi korunan bir çevredir.</p>
+<h3>Molalar işin parçasıdır, ödül değil</h3>
+<p>Yeni başlayanlar genellikle “üretken kalmak” için molaları atlar, sonra üçüncü oturumun neden çamurda yürümek gibi hissettirdiğini merak eder. Mola, önceki oturumun pekiştiği yerdir: beyniniz az önce yaptığınızı dosyalar, gözleriniz yakın odaktan toparlanır ve küçük fiziksel gerilim boşalır. Onu atlamak, sonraki oturumdan kötü bir faiz oranıyla enerji ödünç almaktır. Bip çaldığında durun — cümlenin ortasında bile, nerede bıraktığınızı not ettikten sonra — ve molada Başlat'a basın.</p>
+<p>Molada ne yaptığınız önemlidir. Ayağa kalkmak, yürümek, gerinmek, su ve uzak bir şeye bakmak sizi yeniler. Bir akışı kaydırmak yenilemez: zihninizi yeni girdilerle yükler ve sonraki oturumun başlangıcını bir bölünme gibi hissettirir. Mümkünse kısa molayı ekransız tutun ve uzun molayı gerçekten ferahlatıcı bir şeye kullanın: dış hava her seferinde başka bir sekmeyi yener. Farkı günün dördüncü oturumuna kadar hissedeceksiniz.</p>
+<h3>Bir günü pomodorolarla planlamak</h3>
+<p>Ritim tanıdık hale geldiğinde bir planlama birimi olur. Belirsiz maddelerden oluşan bir yapılacaklar listesi yerine her işi oturumlarla tahmin edersiniz: e-posta bir pomodoro, fatura turu iki, bölüm taslağı dört. Çoğu insan için gerçekçi bir gün sekiz ila on iki odak oturumu tutar; kullanılabilir saatlerin önerdiğinden çok daha az, çünkü toplantılar, yemekler ve hayat payını alır. Pomodorolarla planlama aşırı bağlılığı gece yarısı yerine, hâlâ yeniden müzakere edebildiğiniz sabah ortaya çıkarır.</p>
+<p>Pratik bir desen: günün görevlerini listeleyin, her birinin yanına bir tahmin yazın, sonra sırayla üzerlerinde çalışın ve zamanlayıcının altındaki sayacın tamamlanan oturumları izlemesine izin verin. Bir görev erken biterse ilerleyin; tahminini aşarsa ne kadar aştığını not edin. Birkaç hafta içinde tahminleriniz keskinleşir ve mütevazı oturum sayacı zamanınızın gerçekten nereye gittiğine dair dürüst veri olur. Sayacı her sabah sıfırlayın; böylece sayı her zaman “bugün” anlamına gelir.</p>
+<h3>Ders çalışmak ve sınav tekrarı için Pomodoro</h3>
+<p>Ders çalışmak, tekniğin karşılığını verdiği yerdir; çünkü tekrarın doğal bir durma noktası yoktur ve telefon her zaman yakındadır. Belirli hedefi olan 25 dakikalık bir oturum — bir konu, bir geçmiş sınav sorusu, yirmi bilgi kartı — “bütün akşam tekrar”ı kazanılabilir turlar dizisine dönüştürür. Molalar hafızayı olduğu kadar ruh halini de korur: aralıklı, dinlenmiş tekrar, gerçekleri akılda tutmak için tek bir tükenmiş maratonu yener.</p>
+<p>Oturumu malzemeyle eşleştirin. Yeni içerik okumak klasik 25 dakikaya uyabilir; problem çözmek veya kelime ezberlemek genellikle 3 dakikalık molalarla daha kısa, daha keskin 15 dakikalık oturumlara uyar. Uzun molayı hareket etmek ve bir şeyler yemek için kullanın, “biraz daha” sıkıştırmak için değil. Ve bir oturum konunun ortasında bittiğinde yakalama notunuza sonraki adımı yazın: geçmiş siz bir işaret bıraktığında yeniden başlamak çok daha kolaydır.</p>
+<h3>Yaygın hatalar ve nasıl düzeltileceği</h3>
+<ul><li><strong>Molaları atlamak:</strong> öğleden sonra ortasına kadar tükenmenin en hızlı yolu. Mola planlı toparlanmadır, bitirme ödülü değil.</li><li><strong>Belirsiz görevler:</strong> “proje üzerinde çalışmak” sürüklenmeye davet eder. Başlat'a basmadan önce bitirilebilir bir iş adlandırın.</li><li><strong>Her mesaj için duraklatmak:</strong> her duraklatma sözleşmeyi bozar. Düşünceyi yakalayın, molada cevaplayın.</li><li><strong>Çok uzun oturumlar:</strong> Başlat'a basmaktan korkuyorsanız odak süresini kısaltın. Tutulan 15 dakika, kaçınılan 50'yi yener.</li><li><strong>Saati izlemek:</strong> geri sayım bir nedenle sekme başlığındadır. Göz atın, dik dik bakmayın; bip sizi çağıracak.</li><li><strong>Oturumları yenilecek bir skor saymak:</strong> sayaç bilgidir, hüküm değil. Altı derin oturumlu bir gün on iki sığ oturumu yener.</li></ul>
+<p>Bu hataların çoğu tek bir kökü paylaşır: zamanlayıcıyı dinlenme yapısı yerine baskı kronometresi saymak. Yöntem, oturum korunduğunda ve mola gerçek olduğunda işe yarar. Önce çevreyi ve görev boyutunu düzeltin, sayılar genellikle kendine bakar.</p>
+<h3>Çalışılmış örnek: bir yazma sabahı</h3>
+<p>1.200 kelimelik bir makale taslaklamanız gerektiğini varsayın. Dört pomodoro tahmin edersiniz: biri taslak ve kaynaklar için, ikisi taslak için, biri düzenleme için. Klasik 25 / 5 / 15'i ayarlar, notunuza “taslak + kaynaklar” yazar ve Başlat'a basarsınız. Bipte bir taslağınız vardır; 5 dakikalık molada Başlat'a basar, ayağa kalkar ve çay yaparsınız. İkinci ve üçüncü oturumlar kaba bir tam taslak üretir; iki fikir oturum ortasında kovalanmak yerine notta yakalanmıştır.</p>
+<p>Üçüncü oturumdan sonra sayaç 3 okur, bu yüzden sonraki mola hâlâ kısadır; dördüncüden sonra — düzenleme turu — 4 okur ve zamanlayıcı 15 dakikalık uzun molayı yükler. Molalar dahil toplam geçen süre yaklaşık iki saat on dakikadır, makale taslaklanmıştır ve yanmış şekilde değil, tatmin olmuş şekilde yorgunsunuzdur. Taslak beşinci bir oturuma ihtiyaç duysaydı tahmin basitçe güncellenirdi: beş pomodoro, bir dahaki sefere not edildi.</p>
+<h3>Gizlilik, sınırlar ve kısa bir tarih</h3>
+<p>Bu zamanlayıcı tamamen tarayıcınızda çalışır. Süreleriniz ve oturum sayınız asla yüklenmez veya saklanmaz; sayfayı yenilemek her şeyi 25:00 ve sıfır oturuma sıfırlar. Hesap yok, geçmiş grafiği yok ve cihazlar arası senkronizasyon yok; sayaç yalnızca sekme yaşadığı sürece yaşar. Bundan iki dürüst sınır çıkar: sekmeyi kapatmak zamanlayıcıyı durdurur ve tarayıcılar arka plan sekmelerini yavaşlatabilir; bu yüzden uzun süre gözetimsiz bırakılan bir geri sayım gerçek zamanın gerisinde kalabilir. Bip, cihazınızın sessizde olmamasına da bağlıdır.</p>
+<p>Teknik, Francesco Cirillo tarafından 1980'lerin sonunda, odaklanmakta zorlanan bir üniversite öğrencisiyken, domates şeklinde bir mutfak zamanlayıcısı kullanılarak yaratıldı; adı buradan gelir. <em>Pomodoro Tekniği</em> kitabı aracılığıyla yayıldı ve tam da çok az şey istediği için dünyanın en yaygın kullanılan odak yöntemlerinden biri oldu: tek görev, tek zamanlayıcı, her seferinde tek dürüst mola.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./timestamp-converter.html" data-search="Zaman Damgası Dönüştürücü Unix zaman damgalarını okunabilir tarihlere ve tersine dönüştürün; günlükler ve API&#x27;ler için hata ayıklamada kullanılır. Ücretsiz. timestamp converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-timestamp-converter"/></svg></div><h3>Zaman Damgası Dönüştürücü</h3><p>Unix zaman damgalarını okunabilir tarihlere ve tersine dönüştürün; günlükler ve API'ler için hata ayıklamada kullanılır. Ücretsiz.</p></a><a class="tool-card" href="./date-duration.html" data-search="Tarih Süresi Hesaplayıcı Herhangi iki tarih arasındaki günleri, haftaları ve ayları öğrenin. Ücretsiz ve anında. date duration"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Tarih Süresi Hesaplayıcı</h3><p>Herhangi iki tarih arasındaki günleri, haftaları ve ayları öğrenin. Ücretsiz ve anında.</p></a><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

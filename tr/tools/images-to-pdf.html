@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+          {
+            "@type": "Question",
+            "name": "Görsellerden PDF ücretsiz mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. PDF oluşturmak tamamen ücretsizdir; kayıt yoktur, sayfalarda filigran yoktur ve aracın oluşturduğunuz belge sayısına koyduğu sınır yoktur. Bu sitedeki her araç aynı biçimde çalışır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hangi görsel biçimleri destekleniyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JPG (JPEG dahil) ve PNG. PDF oluşturucu bu iki biçimi doğrudan gömer. WebP, GIF, BMP, TIFF ve HEIC fotoğraflar önce JPG ya da PNG biçimine çevrilmelidir; yoksa oluşturma hata iletisiyle durur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Görsellerim sunucuya yükleniyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. PDF tarayıcınızın içinde JavaScript ile birleştirilir ve görseller cihazınızı asla terk etmez. Tek ağ adımı, PDF oluştur düğmesine ilk basışınızda PDF kitaplığını yüklemektir; ilk kullanımın internet bağlantısına ihtiyaç duymasının nedeni budur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kaç görseli birleştirebilirim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Araçta sabit sınır yoktur; bu yüzden onlarca sayfa uygundur. Tam çözünürlüklü telefon fotoğraflarından oluşan çok büyük kümeler daha uzun sürer ve ağır PDF üretir; çünkü görseller özgün boyutlarıyla gömülür. Dosyanın e-postayla gönderilmesi gerekiyorsa önce sıkıştırın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sayfalar hangi sırada olacak?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dosyaları seçtikten sonra gösterilen numaralı listedeki sıranın aynısı; bu, sisteminizin onları teslim ettiği sırayı izler. PDF oluşturmadan önce o listeyi kontrol edin; yanlışsa dosyaları doğru dizilimle yeniden seçin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Seçtikten sonra sayfaları yeniden sıralayabilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bu araçta sürükleyerek yeniden sıralama denetimi yoktur. Sırayı değiştirmek için dosyaları doğru sıralanacak biçimde yeniden adlandırın ya da istediğiniz dizilimle yeniden seçin. Yeni seçim önceki listeyi değiştirir; bu yüzden bütün sayfaları dahil edin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "PDF hangi sayfa boyutunu kullanacak?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Her sayfa kendi görselinin boyutlarıyla eşleşir; bu yüzden uzun telefon fotoğrafı uzun sayfa, geniş ekran görüntüsü geniş sayfa olur. A4, Letter, kenar boşluğu ya da yön ayarı yoktur; görsel, beyaz kenar olmadan sayfasını kenardan kenara doldurur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Görsellerim kalite kaybedecek mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yeniden sıkıştırma uygulanmaz: JPG ve PNG verileri PDF içine oldukları gibi gömülür; bu yüzden sayfalar özgünler kadar keskin kalır. Karşılığı dosya boyutudur; büyük fotoğraflardan yapılan PDF, görselleri önceden sıkıştırmadıkça kendisi de büyük olur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Neden PDF yerine hata aldım?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Olağan nedenler seçimde WebP ya da HEIC gibi desteklenmeyen biçim, bozuk görsel dosyası ya da PDF motoru ilk kez yüklenirken internet bağlantısı olmamasıdır. Sorunlu dosyayı kaldırın, JPG ya da PNG biçimine çevirin ve yeniden deneyin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Metin, sayfa numarası ya da parola ekleyebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Bu araç tek iş yapar: temiz PDF içinde sayfa başına bir görsel. Aranabilir metin katmanı, sayfa numarası, açıklama ya da parola koruması eklemez. O özelliklere ihtiyacınız varsa sonrasında PDF düzenleyici kullanın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "İndirilen dosyanın adı ne olacak?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Her seferinde images.pdf olarak iner. Göndermeden önce adını değiştirin; örneğin adınızı ve belge türünü yazın. Böylece alıcı sonra bulabilir ve birkaç dönüştürme indirmeler klasöründe birbirinin üzerine yazmaz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kimlik belgeleri ve sözleşmeler için güvenli mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet; çünkü hiçbir şey yüklenmez: görseller yerel olarak okunur ve PDF doğrudan indirmelerinize yazılır. Yine de bitmiş PDF belgesini duyarlı sayın, yalnızca amaçlanan alıcıya gönderin ve paylaşılan cihazlardaki fazladan kopyaları silin."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim güvende mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tek PDF'de kaç görüntü toplayabilirim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sert bir sınır yok — ihtiyacınız kadar toplayın. Çok büyük partiler (100+ yüksek çözünürlüklü görüntü) işlenmesi biraz zaman alabilir ve büyük dosya oluşturabilir; bu yüzden PDF e-postayla gönderilecekse önce görüntüleri sıkıştırmayı düşünün."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Görüntülerim PDF'de kalite kaybeder mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Görüntüler neredeyse orijinal kaliteyle eklenir. Kaynak görüntüleriniz yüksek çözünürlüklüyse PDF sayfaları keskin olur. Sayfa boyutu ayarı görüntüleri sığdırmak için ölçer — ve «fit-to-image» seçmek her görüntünün orijinal boyutlarını tam korur."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "PDF'ye metin veya şifre ekleyebilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bu araç, görüntülerden PDF'ye temiz dönüştürmeye odaklanır — metin katmanları, yorumlar veya şifre koruması eklemez. Bu özellikler için belgenizi burada oluşturduktan sonra özel bir PDF düzenleyici kullanın."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Görüntülerim bir sunucuya yüklenir mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. PDF tamamen tarayıcınızda JavaScript ile oluşturulur — görüntüleriniz asla cihazınızdan çıkmaz. Bu, aracı kimlik kartları, sözleşmeler veya tıbbi taramalar gibi hassas belgeler için güvenli kılar."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -121,8 +169,38 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-images-to-pdf"/></svg> Görsellerden PDF</h1><p>JPG ve PNG görüntülerini tek bir PDF belgesine dönüştürün, her sayfada bir görüntü. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="images-to-pdf"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Yükleme alanına tıklayarak veya dosyaları sürükleyerek bir veya daha fazla görüntü yükleyin — JPG, PNG ve WebP desteklenir.</li><li>Sayfaları PDF'de görmek istediğiniz gibi tam yeniden sıralamak için küçük resimleri sürükleyin.</li><li>Sayfa boyutunuzu (A4, Letter veya fit-to-image) ve yönü seçin; gerekirse kenar boşluklarıyla.</li><li>PDF Oluştur'a tıklayın, önizlemesini görün, ardından son belgenizi indirin.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim güvende mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Tek PDF'de kaç görüntü toplayabilirim?</summary><p>Sert bir sınır yok — ihtiyacınız kadar toplayın. Çok büyük partiler (100+ yüksek çözünürlüklü görüntü) işlenmesi biraz zaman alabilir ve büyük dosya oluşturabilir; bu yüzden PDF e-postayla gönderilecekse önce görüntüleri sıkıştırmayı düşünün.</p></details><details><summary>Görüntülerim PDF'de kalite kaybeder mi?</summary><p>Görüntüler neredeyse orijinal kaliteyle eklenir. Kaynak görüntüleriniz yüksek çözünürlüklüyse PDF sayfaları keskin olur. Sayfa boyutu ayarı görüntüleri sığdırmak için ölçer — ve «fit-to-image» seçmek her görüntünün orijinal boyutlarını tam korur.</p></details><details><summary>PDF'ye metin veya şifre ekleyebilir miyim?</summary><p>Bu araç, görüntülerden PDF'ye temiz dönüştürmeye odaklanır — metin katmanları, yorumlar veya şifre koruması eklemez. Bu özellikler için belgenizi burada oluşturduktan sonra özel bir PDF düzenleyici kullanın.</p></details><details><summary>Görüntülerim bir sunucuya yüklenir mi?</summary><p>Hayır. PDF tamamen tarayıcınızda JavaScript ile oluşturulur — görüntüleriniz asla cihazınızdan çıkmaz. Bu, aracı kimlik kartları, sözleşmeler veya tıbbi taramalar gibi hassas belgeler için güvenli kılar.</p></details></div><div class="tool-guide"><h2>Görsellerden PDF — eksiksiz rehber</h2><p>Makbuzları dijitalleştiriyor, portföy topluyor, taranmış ödevler teslim ediyor veya görüntüler saklıyor olun, PDF her yerde aynı görünen evrensel formattır. Görsellerden PDF aracı, görüntülerinizi saniyeler içinde temiz çok sayfalı bir belgede birleştirir — sıra, sayfa boyutu ve düzen üzerinde tam kontrolle ve hiçbir şey yüklenmediği için tam gizlilikle.</p><h3>Nasıl çalışır</h3><p>Her görüntü bir PDF sayfası olur, yüksek kaliteyle eklenir. Ve sayfa boyutunu siz seçersiniz: <strong>A4</strong> ve <strong>Letter</strong> Yazdırılabilecek belgeler için en iyisidir, oysa <strong>fit-to-image</strong> Her görüntünün tam boyutlarına uyan sayfalar oluşturur — görüntü koleksiyonları veya sanat eserleri için en iyisi. Ve sürükle-bırak ile yeniden sıralama; bu yüzden 30 sayfalık tarama setini toplamak anlar alır.</p><h3>Yaygın kullanımlar</h3><ul><li><strong>Telefonunuzdan belge tarayın:</strong> Her sayfanın görüntüsünü alın, ardından e-postayla göndermesi veya saklaması kolay tek PDF'de birleştirin — 12 ayrı JPG göndermekten çok daha profesyonel.</li><li><strong>Gider raporları:</strong> Muhasebeciniz için her seyahat veya ay için makbuz görüntülerini tek PDF'de toplayın.</li><li><strong>Portföyler ve koleksiyonlar:</strong> Fotoğrafçılar ve tasarımcılar görüntü koleksiyonlarını paylaşılabilir belgede toplayabilir.</li><li><strong>Okul ödevleri:</strong> El yazısı çalışmaların görüntülerini tek teslim dosyasında birleştirin.</li><li><strong>Görüntüleri saklama:</strong> İlgili görüntüleri (seyahat veya etkinlik) uzun süreli depolama için tarihli PDF'de paketleyin.</li></ul><h3>En iyi sonuçlar için ipuçları</h3><p><strong>Sıra önemlidir:</strong> Oluşturmadan önce sayfaları sıralayın — sonradan yeniden sıralamak yeniden oluşturmak demektir. <strong>Dosya boyutuna dikkat edin:</strong> Tam çözünürlüklü telefon görüntüleri çok büyük PDF dosyaları oluşturur; PDF e-postayla gönderilecekse önce görüntüleri Görsel Sıkıştırıcı'dan geçirin (çoğu e-posta sınırı 20–25 megabayttır). <strong>Tutarlı yön:</strong> Birleştirmeden önce Görsel Döndürücü ile yan duran görüntüleri düzeltin; her sayfa doğru okunsun. <strong>Sayfa boyutu seçimi:</strong> Yazdırılabilecek her şey için A4/Letter kullanın (tutarlı kenar boşlukları ve profesyonel görünüm); ve sıfır boşa harcanmış beyaz alan istediğiniz salt dijital görüntüleme için fit-to-image kullanın.</p><h3>Gizlilik notu</h3><p>PDF yerel olarak oluşturulduğundan bu araç hassas içerik — kimlik belgeleri, imzalı sözleşmeler, tıbbi kayıtlar — için güvenlidir. Hiçbir şey aktarılmaz, saklanmaz veya bir sunucuda kaydedilmez. Daha fazla güvenlik için, kişisel veri içeriyorsa indirilen PDF'yi şifreli klasörde tutun.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştirici</h3><p>Birkaç PDF dosyasını seçtiğiniz sırada tek belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-splitter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-splitter"/></svg></div><h3>PDF Bölücü</h3><p>Herhangi bir PDF dosyasından sayfaları veya sayfa aralıklarını çıkararak yeni dosya oluşturun. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-compressor"/></svg></div><h3>PDF Sıkıştırıcı</h3><p>Göndermeden veya yüklemeden önce tarayıcınızda PDF dosyasının boyutunu küçültün. Ücretsiz ve gizli.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Önce JPG ya da PNG görsellerinizi hazırlayın. Dosya yöneticisinde adlarını değiştirin ya da sıralayın; böylece doğru sayfa sırasıyla seçmek kolay olur.</li><li>Sayfa sırasıyla görselleri seçin etiketli yükleme alanına tıklayın ya da görsel dosyalarını bilgisayarınızdan üzerine sürükleyin.</li><li>Belgenin bütün görsellerini tek seferde seçin. Çoğu sistemde birkaç dosya seçmek için Ctrl, Mac üzerinde Command tuşunu basılı tutabilir ya da aralık seçmek için Shift kullanabilirsiniz.</li><li>Yükleme alanının altında görünen numaralı listeyi kontrol edin. Sayılar bitmiş PDF içindeki sayfa numaralarıdır; sıranın belgenizle eşleştiğini doğrulayın.</li><li>Sıra yanlışsa dosyaları doğru dizilimle yeniden seçin. Yeni seçim eski listeyi tamamen değiştirir, ona eklemez; bu yüzden her seferinde her sayfayı dahil edin.</li><li>Her dosyanın gerçekten JPG ya da PNG olduğundan emin olun. WebP, GIF, BMP ya da HEIC gibi başka biçimler bu araçla dönüştürülmez ve hataya yol açar; önce JPG ya da PNG biçimine çevirin.</li><li>PDF oluştur düğmesine basın. Sayfa ilk seferde PDF motorunu yükler; bu yüzden o adım için internet bağlantısı gerekir; sonrasında belge cihazınızda oluşturulur.</li><li>Onay iletisini bekleyin. İndirmenin bittiğini ve PDF belgesinin kaç sayfa içerdiğini söyler; bu, seçtiğiniz görsel sayısıyla eşleşmelidir.</li><li>İndirmeler klasöründen images.pdf dosyasını açın ve göndermeden önce her sayfayı çevirin; sırayı, okunabilirliği ve hiçbir sayfanın yan ya da kesik olmadığını kontrol edin. Dosyayı alıcı için anlamlı bir adla yeniden adlandırın.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Görsellerden PDF ücretsiz mi?</summary><p>Evet. PDF oluşturmak tamamen ücretsizdir; kayıt yoktur, sayfalarda filigran yoktur ve aracın oluşturduğunuz belge sayısına koyduğu sınır yoktur. Bu sitedeki her araç aynı biçimde çalışır.</p></details><details><summary>Hangi görsel biçimleri destekleniyor?</summary><p>JPG (JPEG dahil) ve PNG. PDF oluşturucu bu iki biçimi doğrudan gömer. WebP, GIF, BMP, TIFF ve HEIC fotoğraflar önce JPG ya da PNG biçimine çevrilmelidir; yoksa oluşturma hata iletisiyle durur.</p></details><details><summary>Görsellerim sunucuya yükleniyor mu?</summary><p>Hayır. PDF tarayıcınızın içinde JavaScript ile birleştirilir ve görseller cihazınızı asla terk etmez. Tek ağ adımı, PDF oluştur düğmesine ilk basışınızda PDF kitaplığını yüklemektir; ilk kullanımın internet bağlantısına ihtiyaç duymasının nedeni budur.</p></details><details><summary>Kaç görseli birleştirebilirim?</summary><p>Araçta sabit sınır yoktur; bu yüzden onlarca sayfa uygundur. Tam çözünürlüklü telefon fotoğraflarından oluşan çok büyük kümeler daha uzun sürer ve ağır PDF üretir; çünkü görseller özgün boyutlarıyla gömülür. Dosyanın e-postayla gönderilmesi gerekiyorsa önce sıkıştırın.</p></details><details><summary>Sayfalar hangi sırada olacak?</summary><p>Dosyaları seçtikten sonra gösterilen numaralı listedeki sıranın aynısı; bu, sisteminizin onları teslim ettiği sırayı izler. PDF oluşturmadan önce o listeyi kontrol edin; yanlışsa dosyaları doğru dizilimle yeniden seçin.</p></details><details><summary>Seçtikten sonra sayfaları yeniden sıralayabilir miyim?</summary><p>Bu araçta sürükleyerek yeniden sıralama denetimi yoktur. Sırayı değiştirmek için dosyaları doğru sıralanacak biçimde yeniden adlandırın ya da istediğiniz dizilimle yeniden seçin. Yeni seçim önceki listeyi değiştirir; bu yüzden bütün sayfaları dahil edin.</p></details><details><summary>PDF hangi sayfa boyutunu kullanacak?</summary><p>Her sayfa kendi görselinin boyutlarıyla eşleşir; bu yüzden uzun telefon fotoğrafı uzun sayfa, geniş ekran görüntüsü geniş sayfa olur. A4, Letter, kenar boşluğu ya da yön ayarı yoktur; görsel, beyaz kenar olmadan sayfasını kenardan kenara doldurur.</p></details><details><summary>Görsellerim kalite kaybedecek mi?</summary><p>Yeniden sıkıştırma uygulanmaz: JPG ve PNG verileri PDF içine oldukları gibi gömülür; bu yüzden sayfalar özgünler kadar keskin kalır. Karşılığı dosya boyutudur; büyük fotoğraflardan yapılan PDF, görselleri önceden sıkıştırmadıkça kendisi de büyük olur.</p></details><details><summary>Neden PDF yerine hata aldım?</summary><p>Olağan nedenler seçimde WebP ya da HEIC gibi desteklenmeyen biçim, bozuk görsel dosyası ya da PDF motoru ilk kez yüklenirken internet bağlantısı olmamasıdır. Sorunlu dosyayı kaldırın, JPG ya da PNG biçimine çevirin ve yeniden deneyin.</p></details><details><summary>Metin, sayfa numarası ya da parola ekleyebilir miyim?</summary><p>Hayır. Bu araç tek iş yapar: temiz PDF içinde sayfa başına bir görsel. Aranabilir metin katmanı, sayfa numarası, açıklama ya da parola koruması eklemez. O özelliklere ihtiyacınız varsa sonrasında PDF düzenleyici kullanın.</p></details><details><summary>İndirilen dosyanın adı ne olacak?</summary><p>Her seferinde images.pdf olarak iner. Göndermeden önce adını değiştirin; örneğin adınızı ve belge türünü yazın. Böylece alıcı sonra bulabilir ve birkaç dönüştürme indirmeler klasöründe birbirinin üzerine yazmaz.</p></details><details><summary>Kimlik belgeleri ve sözleşmeler için güvenli mi?</summary><p>Evet; çünkü hiçbir şey yüklenmez: görseller yerel olarak okunur ve PDF doğrudan indirmelerinize yazılır. Yine de bitmiş PDF belgesini duyarlı sayın, yalnızca amaçlanan alıcıya gönderin ve paylaşılan cihazlardaki fazladan kopyaları silin.</p></details></div><div class="tool-guide"><h2>Görsellerden PDF — eksiksiz rehber</h2>
+<p>Bu araç, JPG ve PNG görsellerden oluşan bir kümeyi, her görsel kendi sayfasında ve seçtiğiniz sırayla olacak biçimde tek PDF dosyasına dönüştürür. Taranmış sayfaları, fotoğraflanmış belgeleri, fişleri ya da ödevleri dağınık ayrı resimler yerine tek düzenli ek olarak gönderme işi için yapılmıştır. Dosyaları seçer, numaralı listeyi kontrol eder, PDF oluştur düğmesine basarsınız ve bitmiş belge images.pdf olarak iner. Dönüştürme tarayıcınızda çalışır; bu yüzden resimleriniz sunucuya yüklenmez. Sayfalar kimlik belgeleri, sözleşmeler, tıbbi evrak ya da aile fotoğrafları içerdiğinde bu önemlidir. Araç düzenleme yapmaz; seçtiğiniz sırayı koruyarak sade ve güvenilir bir belge üretir.</p>
+<h3>Bu araç ne yapar</h3>
+<p>Görsellerden PDF, seçtiğiniz JPG ve PNG dosyalarını alıp seçim sırasıyla, sayfa başına bir görsel olacak biçimde tek PDF belgesine bağlar. E-postaya on iki ayrı fotoğraf ekleme alışkanlığının yerini alır; o durumda alıcının her birini indirip okuma sırasını tahmin etmesi gerekir. PDF telefonlarda, tabletlerde ve bilgisayarlarda aynı biçimde açılır, sayfaları dizilimde tutar ve tek dosya olarak yazdırılabilir, arşivlenebilir ya da iletilebilir. Araç bilinçli olarak dardır: resimlerinizi düzenlemez, kırpmaz ya da sıkıştırmaz ve metin ya da süs eklemez. Bu odak onu hızlı ve öngörülebilir yapar; gösterilen sırayla seçtiğiniz şey, PDF içeriğinin aynısıdır.</p>
+<p>Dosyanın son adını oluşturmadan önce de düşünün. Aile adı, belge türü ve yıl gibi açık bir ad, dosyayı aylar sonra hem alıcının postasında hem kendi arşivinizde bulmayı kolaylaştırır. Aynı gün birkaç belge gönderiyorsanız birbirine benzeyen iki sürümün karışmaması için numaralandırın ya da konuyla ayırın. Basit adlandırma alışkanlığı birçok izleme iletisini önler; özellikle her hafta yüzlerce ek alan ve açmadan önce ada göre ayıran ofislerle çalışırken. Göndermeden önce adı bir kez daha okumak, yanlış belgeyi yanlış kişiye gönderme riskini de azaltır.</p>
+<h3>Desteklenen biçimler: JPG ve PNG</h3>
+<p>Yalnızca JPG ve PNG görseller gömülür; çünkü PDF biçiminin kendisi bu iki tür görsel verisini doğal olarak saklar. JPG, sıkıştırmasının dosyaları küçük tuttuğu fotoğraflar ve taranmış sayfalar için uygundur; PNG, JPG kusurlarının kenarları bulanıklaştıracağı ekran görüntüleri, çizimler ve keskin metin ya da düz renk içeren görseller için uygundur. Telefonlarda ve webde yaygın biçimler, iPhone cihazlardan HEIC, web sitelerinden WebP, GIF ve BMP, oluşturucu tarafından kabul edilmez ve dönüştürmeyi hatayla durdurur. Resimleriniz o biçimlerden birindeyse önce görsel dönüştürücüyle JPG biçimine çevirin, sonra buraya dönün. Seçmeden önce uzantıları kontrol etmek başarısız denemeden kurtarır.</p>
+<h3>Sayfa sırası ve numaralı liste</h3>
+<p>Sayfa sırası seçim anında belirlenir. Dosyaları seçtiğinizde araç onları 1 sayısından başlayarak numaralı listeler ve o liste bitmiş PDF sayfa diziliminin aynısıdır. İşletim sisteminiz dosyaları genellikle seçicide sıralandıkları sırayla teslim eder; bu yüzden sayfaları 01, 02, 03 diye adlandırmak ve ada göre sıralamak uzun belgeyi denetlemenin güvenilir yoludur. Sonrasında sürükleyerek yeniden sıralama adımı yoktur; hatayı düzeltmek için bütün kümeyi doğru sırayla yeniden seçin. Yeni seçim önceki listeyi değiştirir, ona eklemez; bu kazara yinelenmeyi önler ancak her zaman her sayfayı seçmeniz gerektiği anlamına gelir. Listeyi oluşturmadan önce gerçek belgeyle karşılaştırın.</p>
+<h3>PDF nasıl oluşturulur</h3>
+<p>PDF oluştur düğmesine bastığınızda sayfa pdf-lib adlı JavaScript PDF kitaplığını yükler, seçilen her dosyayı sırayla okur, JPG ya da PNG verisini gömer ve resmi onu dolduracak biçimde çizmeden önce o görselin boyutunda sayfa oluşturur. Sayfalar dizilimle işlenir; bu yüzden büyük kümelerde bile sayfa sırası korunur ve bitmiş baytlar tarayıcınıza images.pdf adlı indirme olarak teslim edilir. Onay iletisi sayfa sayısını bildirir. Görsel verisi yeniden kodlanmak yerine gömüldüğü için kalite aynen korunur; her sayfa görselinin boyutlarını aldığı için karışık boyutlar, sayfaları biçim bakımından değişen belge üretir ve PDF okuyucular bunu şikayetsiz yönetir.</p>
+<h3>Sayfa boyutu, yön ve kenar boşlukları</h3>
+<p>Bu araçta sayfa boyutu ayarı yoktur: her PDF sayfası, piksel olarak ölçülen ve PDF puanı sayılan görsel genişliği ve yüksekliğiyle oluşturulur. 3000 çarpı 4000 telefon fotoğrafı uzun sayfa, geniş ekran görüntüsü geniş sayfa olur ve görsel kenar boşluğu ya da beyaz kenar olmadan her kenara dokunur. Ekranda bu temiz görünür ve yer harcamaz. Yazdırma için yazıcı sürücünüz ya da PDF okuyucunuz her sayfayı kağıda sığacak biçimde ölçekler; bu yüzden belgeler yine de mantıklı yazdırılır. Resmi teslim için kenar boşluklu tek biçim A4 sayfalar gerekiyorsa görselleri önce tutarlı boyutta hazırlayın ya da dönüştürmeden sonra masaüstü PDF düzenleyici kullanın.</p>
+<h3>Kalite ve dosya boyutu</h3>
+<p>Görseller yeniden sıkıştırılmadan gömüldüğü için PDF kabaca görsel dosyalarının toplamı artı küçük bir ek yük olur. Her biri 4 MB olan on telefon fotoğrafı 40 MB dolayında PDF yapar; bu, genellikle 20 ile 25 MB arasında olan çoğu e-posta sınırından büyüktür. Çare, dönüştürmeden önce görselleri küçültmektir: belgeler için 1600 piksel gibi mantıklı genişliğe yeniden boyutlandırın ya da yaklaşık yüzde 75 ile 85 kalitede görsel sıkıştırıcıdan geçirin; bu genellikle metin sayfalarında görünür kayıp olmadan boyutu büyük ölçüde azaltır. Özgünleri ayrı klasörde dokunulmadan tutun; böylece gerekirse tam kalitede yeniden oluşturabilirsiniz.</p>
+<h3>Belgeleri telefonunuzla taramak</h3>
+<p>En yaygın kullanım, kağıdın telefon fotoğraflarını belgeye dönüştürmektir. Her sayfayı düz, eşit ışıkta, çerçeveyi doldurarak ve bakış açısı bozulmasını önlemek için kamera sayfaya paralel olacak biçimde fotoğraflayın. İlerlemeden önce her çekimi parlama, gölge ve bulanık küçük yazı bakımından kontrol edin; çünkü PDF okunamayan sayfayı düzeltemez. Yan görselleri dönüştürmeden önce dik çevirin; bu araç sayfaları döndürmez. Sonra fotoğrafları sırayla seçip PDF oluşturun. Sonuç, tek dosya ve dizilimde sayfalar, okul, işveren ya da devlet dairesi için rastgele sırayla gelen dağınık görseller kümesinden çok daha kolaydır.</p>
+<p>Fotoğraf çekmeden önce telefon merceğini temizleyip silin; tek parmak izi bütün sayfayı bulanık yapabilir. Kağıdı kenarların açık görünmesi için karşıt renkli düz yüzeye sabitleyin ve telefonunuzun metne düşürdüğü gölgeden kaçının. Belge uzunsa bütün sayfaları aynı ışıkta tek oturumda çekin; tutarlılık son dosyayı profesyonel gösterir ve tek koyu sayfanın genel izlenimi bozmasını önler. Çekimden sonra her sayfayı büyütüp küçük yazının okunabildiğini doğrulamak da sonradan yeniden çekmekten daha kolaydır.</p>
+<h3>Günlük kullanım durumları</h3>
+<p>Fişler ve gider talepleri muhasebeci için seyahat ya da ay başına tek PDF olur. Ödev ve el yazısı çalışmalar fotoğraf yağmuru yerine tek teslim dosyası olur. Portföyler ve tasarım panoları her yerde aynı açılan tek belge olarak yolculuk eder. Kimlik belgeleri, sertifikalar ve imzalı formlar başvuru için birleştirilebilir; paketi yapmak için hiçbir şey yüklenmemiş olması gizlilik avantajıdır. Fotoğraf koleksiyonları, tatil, aile etkinliği, kiralamadan önce mülkün durumu, sabit sıra ve arşivleme için tek dosya adı kazanır. Her durumda değer aynıdır: dizilim, taşınabilirlik ve birçok yerine tek ek. Bu düzen alıcının işini de kolaylaştırır.</p>
+<h3>Temiz sonuç için görselleri hazırlamak</h3>
+<p>Birkaç dakikalık hazırlık çoğu hayal kırıklığını önler. Sayfanın görseli doldurması için masaları, parmakları ve arka planları kırpın. Yan olan her şeyi düzeltip döndürün. Sayfalar boyunca yönü tutarlı tutun; çünkü dikey sayfalar arasındaki tek yatay sayfa doğru olsa bile hata gibi görünür. Dosyaları başa sıfırlı sayılarla yeniden adlandırın; böylece sıralama doğru sırayı verir. Boyuta karar verin: arşiv ve baskı için tam çözünürlük, e-posta için küçültülmüş kopyalar. Son olarak seçmeden önce neredeyse yinelenen çekimleri kaldırın; çünkü sonrasında sayfa silmek PDF belgesini yeniden oluşturmak demektir. Numaralı liste son kontrol noktanızdır; oluşturmadan önce gerçek belgeyle okuyun.</p>
+<h3>Hataları gidermek</h3>
+<p>Oluşturma başarısız olursa düğmenin altında gösterilen hata iletisini okuyun; genellikle nedeni işaret eder. WebP, HEIC, GIF gibi desteklenmeyen biçim ya da seçime kazara dahil edilen PDF en sık suçludur; o dosyayı çevirin ya da kaldırın. Bozuk ya da sıfır baytlık görsel de işlemi durdurur; bu yüzden kuşkulu dosyaları açıp göründüklerini kontrol edin. İlk dönüştürme PDF motorunu yüklemek için internet ister; engelli ya da çevrimdışı bağlantıda o adım yeniden bağlanana kadar başarısız olur. Çok büyük kümeler yalnızca sabır isteyebilir; çünkü her görsel sırayla okunup gömülür. Devasa kümeyi iki PDF belgesine bölmek pratik yedektir.</p>
+<h3>Bu araç ne yapmaz</h3>
+<p>Sınırları bilmek zaman kazandırır. OCR yoktur; bu yüzden PDF içindeki taranmış metin aranabilir ya da kopyalanabilir metin değil, kelimelerin resmidir. Sayfa numarası, üstbilgi, filigran, açıklama ya da parola koruması yoktur ve var olan PDF belgesini sonuca birleştirmenin ya da sonrasında sayfa silmenin yolu yoktur. Görseller burada kırpılamaz, döndürülemez ya da sıkıştırılamaz. O işler özel araçlara aittir: dönüştürmeden önce görsel sıkıştırıcı ya da döndürücü, sonrasında PDF düzenleyici, birleştirici ya da bölücü. O zincirde kullanıldığında bu dönüştürücü tek adımını, görseller içeri ve sıralı PDF dışarı, hızlı ve özel biçimde yapar.</p>
+<h3>Gizlilik: hiçbir şey yüklenmez</h3>
+<p>Dönüştürme tamamen tarayıcınızda çalışır. Görselleriniz cihazınızdan okunur, bellekte PDF içine gömülür ve indirmelerinize geri kaydedilir; hiçbir anda sunucuya iletilmez ya da sunucuda saklanmaz. Bu, aracı pasaportlar, kimlik kartları, banka ekstreleri, tıbbi kayıtlar ve imzalı sözleşmeler için uygun yapar; bilinmeyen web sitesine yüklemek gerçek risk olurdu. Tek ağ isteği, belgeyi ilk oluşturduğunuzda PDF kitaplık kodunu getirmektir ve kullanıcı verisi içermez. İndirdikten sonra PDF belgesinin kendisini koruyun: açıkça yeniden adlandırın, yalnızca amaçlanan alıcıya gönderin ve paylaşılan klasörlerdeki fazladan kopyaları temizleyin.</p>
+<p>Alıcının sayfalardaki metni kopyalaması gerekiyorsa bu dosyanın metnin kendisi değil resmi olduğunu unutmayın. O durumda varsa özgün metin dosyasını da gönderin ya da oluşturduktan sonra PDF belgesini optik karakter tanıma aracından geçirin. Erişilebilirliği de düşünün: ekran okuyucular resim sayfalarını okuyamaz; bu yüzden iletinizde belgenin içeriğine dair kısa açıklama, sayfaları göremeyen kişiye yardım eder. Bu küçük adımlar basit belgeyi herkes için kullanması daha kolay hale getirir ve alıcının sizden yeniden göndermenizi isteme olasılığını azaltır.</p>
+</div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-merger.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştirici</h3><p>Birkaç PDF dosyasını seçtiğiniz sırada tek belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-splitter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-splitter"/></svg></div><h3>PDF Bölücü</h3><p>Herhangi bir PDF dosyasından sayfaları veya sayfa aralıklarını çıkararak yeni dosya oluşturun. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./pdf-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-compressor"/></svg></div><h3>PDF Sıkıştırıcı</h3><p>Göndermeden veya yüklemeden önce tarayıcınızda PDF dosyasının boyutunu küçültün. Ücretsiz ve gizli.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/text-to-pdf-complete-guide.html"><h3>Metinden PDF: eksiksiz rehber (2026) | Ücretsiz Gizlilik Araçları</h3><p>Tarayıcınızda ücretsiz metin ve görüntüleri PDF'ye dönüştürün. Eksiksiz 2026 rehberi: metinden PDF, görüntülerden PDF, PDF dosyalarını birleştirme, sıkıştırma ve bölme — kayıtsız.</p></a><a class="tool-card" href="../blog/how-to-merge-pdfs-online.html"><h3>Çevrimiçi ücretsiz PDF dosyalarını birleştirme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz PDF dosyalarını birleştirmeyi öğrenin. Tarayıcınızda 2 veya daha fazla PDF dosyasını tek belgede toplayın — kayıtsız, yüklemesiz ve filigransız.</p></a><a class="tool-card" href="../blog/how-to-split-pdfs-online.html"><h3>Çevrimiçi ücretsiz PDF dosyalarını bölme yöntemi (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz PDF dosyalarını bölmeyi öğrenin. Tarayıcınızda belirli sayfaları veya sayfa aralıklarını çıkararak yeni PDF oluşturun — kayıtsız, yüklemesiz ve filigransız.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

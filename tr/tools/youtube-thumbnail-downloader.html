@@ -60,7 +60,7 @@
           "name": "Gerçekten ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
+            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır. İstediğiniz sayıda herkese açık videonun küçük resmini, her kullanılabilir kalitede, hesap açmadan veya bir şey kurmadan indirebilirsiniz."
           }
         },
         {
@@ -68,7 +68,7 @@
           "name": "Verilerim gizli mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Girdiğiniz video kimliği küçük resimleri döndürmek için YouTube görüntü sunucusuna (i.ytimg.com) gönderilir. Başka hiçbir şey gönderilmez ve bu sitede hiçbir şey saklanmaz."
+            "text": "Girdiğiniz video kimliği, küçük resimleri döndürebilmesi için YouTube görüntü sunucusuna (i.ytimg.com) gönderilir. Başka hiçbir şey gönderilmez, bu sitede hiçbir şey saklanmaz ve indirmenin kendisi doğrudan tarayıcınız ile YouTube arasında gerçekleşir."
           }
         },
         {
@@ -76,7 +76,7 @@
           "name": "Herhangi bir videonun küçük resmini indirebilir miyim?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Herhangi bir herkese açık videonun küçük resmini indirebilirsiniz. Yalnızca kullanma hakkınız olan görseli kullanın — başkasının küçük resmini kendinizmiş gibi kullanmayın."
+            "text": "Bağlantısına sahip olduğunuz her herkese açık videonun küçük resmini indirebilirsiniz. Yalnızca kullanma hakkınız olan küçük resimleri kullanın — kendinizinkileri veya izin aldıklarınızı. Başkasının küçük resmini asla kendi kapağınız gibi yeniden kullanmayın."
           }
         },
         {
@@ -84,7 +84,71 @@
           "name": "Hangi kaliteyi seçmeliyim?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kapaklar ve tasarımlar için HD 1280×720 kullanın. Videonun HD küçük resmi yoksa o boyut otomatik olarak gizlenir ve sonraki kalite görünür."
+            "text": "Kapaklar, sunumlar ve tasarımlar için HD 1280×720 kullanın. Videonun HD küçük resmi yoksa o boyut otomatik olarak gizlenir ve sonraki en iyi kalite görünür; o video için görünen en büyük kartı seçmeniz yeterlidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi bağlantı biçimleri çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "v= içeren izleme bağlantıları, Shorts bağlantıları, youtu.be kısa bağlantıları, yerleştirme bağlantıları ve canlı bağlantılar hepsi çalışır; çünkü araç bağlantıda 11 karakterlik video kimliğini arar. Çevresinde bağlantı olmayan tek başına kimlik tanınmaz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Neden video kimliği bulamadığını söylüyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu mesaj, yapıştırdığınız şeyde v=, youtu.be/, shorts/, embed/ veya live/ sonrasında 11 karakterlik kimlik bulunamadığı anlamına gelir. Kanal bağlantısı, oynatma listesi bağlantısı veya arama sayfası değil, tam video bağlantısını kopyaladığınızı kontrol edin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HD boyutu bazı videolarda neden yok?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her yüklemenin saklanmış 1280×720 küçük resmi yoktur. Eski videolar ve düşük çözünürlükte yüklenen videolar yalnızca daha küçük boyutlara sahip olabilir. Bir görsel yüklenemezse kartı, bozuk bir resim göstermek yerine kendini otomatik olarak gizler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi boyutları indirebilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beşe kadar: HD 1280×720, SD 640×480, HQ 480×360, MQ 320×180 ve Default 120×90. HD ve MQ boyutları 16:9 geniş ekran, SD, HQ ve Default ise 4:3’tür; bu yüzden geniş ekran videolarda siyah çubuklar gösterebilirler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi dosya biçimini ve adını alırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her boyut, YouTube’un sakladığı hâliyle JPG görseli olarak iner. Dosya adı youtube-thumbnail-VIDEOID-quality.jpg kalıbını izler; böylece daha sonra her indirilen dosyanın hangi videodan ve hangi boyuttan geldiğini anlayabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İndirme başlamazsa ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Görsel dosyasını getirmek başarısız olursa araç bunun yerine görseli yeni bir tarayıcı sekmesinde açar. Oradan sağ tıklama veya uzun basmayla kaydedebilir ya da adresini kopyalayabilirsiniz. Bu yedek, çıkmaz sokağa girmenizi engeller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İndirilen bir küçük resmi kendi videomda kullanabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yalnızca kendinizinse veya üreticinin izni varsa. Küçük resim üreticinin eseridir ve başka her görsel gibi korunur. Fikirler için küçük resimleri incelemek uygundur; başkasınınkini kapağınız olarak yeniden yüklemek değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bu, Shorts ve canlı yayınlar için çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Shorts bağlantıları ve canlı bağlantılar aynı 11 karakterlik video kimliğini taşır; araç onu aynı biçimde bulur. Aynı boyut kümesini alırsınız; bir Short için saklanan küçük resmin dikey videonun geniş ekran kırpması olabileceğini unutmayın."
           }
         }
       ]
@@ -104,8 +168,57 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-youtube-thumbnail-downloader"/></svg> YouTube Küçük Resim İndirici</h1><p>Herhangi bir YouTube videosunun küçük resmini HD, SD ve küçük kalitede indirin. Bağlantıyı yapıştırın, kaliteyi seçin, JPG kaydedin.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="youtube-thumbnail-downloader"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>YouTube video bağlantısını yapıştırın — izleme, Shorts veya youtu.be bağlantılarının hepsi çalışır.</li><li>Tüm mevcut kaliteleri görmek için “Get Thumbnails” düğmesine tıklayın.</li><li>Küçük resimleri önizleyin ve ihtiyacınız olan boyutu seçin.</li><li>Kaydetmek için “Download JPG” düğmesine tıklayın veya bağlantıyı kullanmak için “Copy Image URL” seçeneğini kullanın.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Girdiğiniz video kimliği küçük resimleri döndürmek için YouTube görüntü sunucusuna (i.ytimg.com) gönderilir. Başka hiçbir şey gönderilmez ve bu sitede hiçbir şey saklanmaz.</p></details><details><summary>Herhangi bir videonun küçük resmini indirebilir miyim?</summary><p>Herhangi bir herkese açık videonun küçük resmini indirebilirsiniz. Yalnızca kullanma hakkınız olan görseli kullanın — başkasının küçük resmini kendinizmiş gibi kullanmayın.</p></details><details><summary>Hangi kaliteyi seçmeliyim?</summary><p>Kapaklar ve tasarımlar için HD 1280×720 kullanın. Videonun HD küçük resmi yoksa o boyut otomatik olarak gizlenir ve sonraki kalite görünür.</p></details></div><div class="tool-guide"><h2>YouTube Küçük Resimleri Tam Kılavuzu</h2><p>Küçük resim, izleyicinin gördüğü ilk şeydir ve videoya tıklanıp tıklanmayacağına karar verir. YouTube, küçük resimleri masaüstünde 1280×720 olarak gösterir, bu yüzden HD görsel keskin, küçük görsel ise bulanık görünür. Bu araç, YouTube’un o video için sakladığı görselin kendisini getirir — izleyicilerin arama sonuçlarında gördüğü dosyanın aynısı. Alanınızdaki başarılı küçük resimleri incelemek, kaybettiğiniz bir küçük resmi kurtarmak veya aynı tarzda daha iyi bir tane tasarlamak için kullanın. Ve yaratıcıya her zaman saygı gösterin: küçük resim onun işidir, referans olarak veya izinle kullanın, kendinizmiş gibi değil.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./image-resizer.html" data-search="Görsel Yeniden Boyutlandırıcı Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli. image resizer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Görsel Yeniden Boyutlandırıcı</h3><p>Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-compressor.html" data-search="Görsel Sıkıştırıcı Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./video-seo-checker.html" data-search="Video SEO Denetleyici Yayınlamadan önce video başlığınızı ve açıklamanızı temel SEO kurallarına göre denetleyin. video seo checker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-seo-checker"/></svg></div><h3>Video SEO Denetleyici</h3><p>Yayınlamadan önce video başlığınızı ve açıklamanızı temel SEO kurallarına göre denetleyin.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Küçük resmine ihtiyacınız olan YouTube videosunun bağlantısını kopyalayın. Normal izleme bağlantısı, Shorts bağlantısı, youtu.be kısa bağlantısı, yerleştirme bağlantısı veya canlı bağlantı — hepsi çalışır.</li><li>Bağlantının tamamını “YouTube video URL” kutusuna yapıştırın. Tek başına video kimliği yetmez — araç kimliği bir bağlantının içinde arar.</li><li>“Get Thumbnails” düğmesine tıklayın. Araç, bağlantınızdan 11 karakterlik video kimliğini okur ve YouTube görüntü sunucusundan her küçük resim boyutunu ister.</li><li>Önizleme kartları yüklenirken bir an bekleyin. Her kart kalitesi ve boyutuyla etiketlidir; HD 1280×720’den küçük Default 120×90’a kadar.</li><li>O video için bir boyut yoksa kartı kendini otomatik olarak gizler. Eski veya düşük çözünürlüklü yüklemelerde çoğu zaman HD görsel yoktur; daha az kart normaldir.</li><li>Önizlemelere bakın ve amacınıza uygun boyutu seçin: kapaklar ve tasarımlar için HD, yazılar ve sosyal gönderiler için HQ veya MQ, Default yalnızca minik simgeler için.</li><li>İstediğiniz boyutun altındaki “Download JPG” düğmesine tıklayın. Görsel, video kimliğini ve kaliteyi içeren net bir dosya adıyla kaydedilir; örneğin youtube-thumbnail-VIDEOID-maxresdefault.jpg.</li><li>Ya da yalnızca görselin doğrudan bağlantısına ihtiyacınız varsa — örneğin bir belgeye, sohbete veya kendi sitenize yapıştırmak için — “Copy Image URL” düğmesine tıklayın.</li><li>Başka bir videonun küçük resmini getirmek için yeni bağlantıyı eskisinin üzerine yapıştırın ve “Get Thumbnails” düğmesine yeniden tıklayın. Önceki kartlar temizlenip değiştirilir.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır. İstediğiniz sayıda herkese açık videonun küçük resmini, her kullanılabilir kalitede, hesap açmadan veya bir şey kurmadan indirebilirsiniz.</p></details><details><summary>Verilerim gizli mi?</summary><p>Girdiğiniz video kimliği, küçük resimleri döndürebilmesi için YouTube görüntü sunucusuna (i.ytimg.com) gönderilir. Başka hiçbir şey gönderilmez, bu sitede hiçbir şey saklanmaz ve indirmenin kendisi doğrudan tarayıcınız ile YouTube arasında gerçekleşir.</p></details><details><summary>Herhangi bir videonun küçük resmini indirebilir miyim?</summary><p>Bağlantısına sahip olduğunuz her herkese açık videonun küçük resmini indirebilirsiniz. Yalnızca kullanma hakkınız olan küçük resimleri kullanın — kendinizinkileri veya izin aldıklarınızı. Başkasının küçük resmini asla kendi kapağınız gibi yeniden kullanmayın.</p></details><details><summary>Hangi kaliteyi seçmeliyim?</summary><p>Kapaklar, sunumlar ve tasarımlar için HD 1280×720 kullanın. Videonun HD küçük resmi yoksa o boyut otomatik olarak gizlenir ve sonraki en iyi kalite görünür; o video için görünen en büyük kartı seçmeniz yeterlidir.</p></details><details><summary>Hangi bağlantı biçimleri çalışır?</summary><p>v= içeren izleme bağlantıları, Shorts bağlantıları, youtu.be kısa bağlantıları, yerleştirme bağlantıları ve canlı bağlantılar hepsi çalışır; çünkü araç bağlantıda 11 karakterlik video kimliğini arar. Çevresinde bağlantı olmayan tek başına kimlik tanınmaz.</p></details><details><summary>Neden video kimliği bulamadığını söylüyor?</summary><p>Bu mesaj, yapıştırdığınız şeyde v=, youtu.be/, shorts/, embed/ veya live/ sonrasında 11 karakterlik kimlik bulunamadığı anlamına gelir. Kanal bağlantısı, oynatma listesi bağlantısı veya arama sayfası değil, tam video bağlantısını kopyaladığınızı kontrol edin.</p></details><details><summary>HD boyutu bazı videolarda neden yok?</summary><p>Her yüklemenin saklanmış 1280×720 küçük resmi yoktur. Eski videolar ve düşük çözünürlükte yüklenen videolar yalnızca daha küçük boyutlara sahip olabilir. Bir görsel yüklenemezse kartı, bozuk bir resim göstermek yerine kendini otomatik olarak gizler.</p></details><details><summary>Hangi boyutları indirebilirim?</summary><p>Beşe kadar: HD 1280×720, SD 640×480, HQ 480×360, MQ 320×180 ve Default 120×90. HD ve MQ boyutları 16:9 geniş ekran, SD, HQ ve Default ise 4:3’tür; bu yüzden geniş ekran videolarda siyah çubuklar gösterebilirler.</p></details><details><summary>Hangi dosya biçimini ve adını alırım?</summary><p>Her boyut, YouTube’un sakladığı hâliyle JPG görseli olarak iner. Dosya adı youtube-thumbnail-VIDEOID-quality.jpg kalıbını izler; böylece daha sonra her indirilen dosyanın hangi videodan ve hangi boyuttan geldiğini anlayabilirsiniz.</p></details><details><summary>İndirme başlamazsa ne olur?</summary><p>Görsel dosyasını getirmek başarısız olursa araç bunun yerine görseli yeni bir tarayıcı sekmesinde açar. Oradan sağ tıklama veya uzun basmayla kaydedebilir ya da adresini kopyalayabilirsiniz. Bu yedek, çıkmaz sokağa girmenizi engeller.</p></details><details><summary>İndirilen bir küçük resmi kendi videomda kullanabilir miyim?</summary><p>Yalnızca kendinizinse veya üreticinin izni varsa. Küçük resim üreticinin eseridir ve başka her görsel gibi korunur. Fikirler için küçük resimleri incelemek uygundur; başkasınınkini kapağınız olarak yeniden yüklemek değildir.</p></details><details><summary>Bu, Shorts ve canlı yayınlar için çalışır mı?</summary><p>Evet. Shorts bağlantıları ve canlı bağlantılar aynı 11 karakterlik video kimliğini taşır; araç onu aynı biçimde bulur. Aynı boyut kümesini alırsınız; bir Short için saklanan küçük resmin dikey videonun geniş ekran kırpması olabileceğini unutmayın.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>YouTube Küçük Resim İndirici — Tam Kılavuz</h2>
+<h3>YouTube küçük resim indirici ne yapar</h3>
+<p>Her YouTube videosunun bir kapak görseli vardır — küçük resim — izleyicilerin arama sonuçlarında, ana sayfada ve önerilenler sütununda gördüğü. YouTube o görseli görüntü sunucusunda birkaç boyutta saklar ve bu araç, bağlantısını yapıştırdığınız her herkese açık video için tam o saklanmış dosyaları getirir. Ekran görüntüsü yok, kırpma yok ve YouTube’un sakladığının ötesinde kalite kaybı yok.</p>
+<p>Bu önemlidir; çünkü küçük resmin ekran görüntüsü dosyanın kendisinden her zaman kötüdür: ölçeklenir, yeniden sıkıştırılır ve çoğu zaman oynatıcı kenarlarını içerir. Saklanmış JPG’yi indirmek size temiz özgünü verir; incelemeye, arşivlemeye, sunmaya veya — kendi videolarınız için — kapak görseli gereken her yerde yeniden kullanmaya hazır.</p>
+<p>Farkı kendiniz deneyin: iyi bildiğiniz bir videoyu açın, küçük resmini HD indirin ve aynı sayfadan bir ekran görüntüsüyle karşılaştırın. İndirilen dosyanın büyütüldüğünde daha temiz olduğunu, oynatıcı kenarları ve ek sıkıştırma taşımadığını ve renklerinin izleyicilerin arama sonuçlarında gördüğüyle tam uyuştuğunu fark edeceksiniz.</p>
+<h3>Araç video kimliğini nasıl bulur</h3>
+<p>Aracın hesabınıza veya API anahtarına ihtiyacı yoktur. Yapıştırdığınız bağlantıyı okur ve içinde video kimliğini arar: her YouTube videosunu tanımlayan, harfler, rakamlar, tireler ve alt çizgilerden oluşan 11 karakter. Kimliği izleme bağlantısında v= sonrasında, kısa bağlantıda youtu.be/ sonrasında ve o bağlantı biçimlerinde shorts/, embed/ veya live/ sonrasında tanır.</p>
+<p>O kalıbı aradığı için bağlantının ek parçaları — zaman damgaları, oynatma listesi parametreleri, paylaşım kodları — zarar vermez; kimlik yine bulunur. Çalışmayan tek şey, çevresinde bağlantı olmadan tek başına kimliği yapıştırmaktır; çünkü o zaman araca kimliğin nerede başladığını söyleyen işaret yoktur.</p>
+<p>Telefondaki Paylaş düğmesinden gelen kısa bağlantının tarayıcı bağlantısı kadar iyi çalıştığına dikkat edin; çünkü aynı kimlik içindedir. Bir arkadaşınız başlangıç zamanı veya oynatma listesi içeren bağlantı gönderirse olduğu gibi yapıştırın; araç kimliğin çevresindeki her şeyi atlar ve yalnızca kimliği alır.</p>
+<h3>Beş küçük resim boyutu açıklandı</h3>
+<p>Her video için araç YouTube görüntü sunucusundan beşe kadar boyut ister. HD 1280×720’dir, tam geniş ekran kapak. SD 640×480 ve HQ 480×360’dır, ikisi de eski 4:3 biçimler. MQ 320×180’dir, küçük geniş ekran boyut. Default 120×90’dır, yoğun listelerde kullanılan minik görsel. Her boyut kendi indirme ve kopyalama düğmeleriyle kendi önizleme kartı olarak görünür.</p>
+<p>4:3 boyutlar bir uyarıyı hak eder: geniş ekran bir videoda genellikle üstte ve altta siyah çubuklarla doldurulmuş 16:9 resimdirler; çünkü kare biçimi farklıdır. Temiz geniş ekran görsel gerekiyorsa varsa HD’yi, yoksa MQ’yu seçin ve yalnızca düzeniniz gerçekten isterse kırpın.</p>
+<p>Seçim için pratik bir kural: kullanım telefon ekranının yarısından büyükse HD alın. Bir yazının veya gönderinin içindeki görselse HQ veya MQ yeterlidir; daha küçük dosya boyutu ve okurlarınız için daha hızlı yükleme sağlar. Default boyutunu yalnızca görsel gerçekten minik bir simgeyse kullanın; büyütmek belirgin bulanıklık gösterir.</p>
+<h3>Bazı boyutlar neden yok</h3>
+<p>Her videonun her boyutu yoktur. 1280×720 HD görsel yalnızca yükleme ve küçük resmi yeterince büyük olduğunda vardır; eski videolar, düşük çözünürlükte yüklenen videolar ve bazı otomatik üretilmiş küçük resimlerin saklanmış HD sürümü hiç olmamıştır. Görüntü sunucusunda o boyutta bir şey yoksa resim yüklenemez.</p>
+<p>Araç bunu sessizce yönetir: görseli yüklenemeyen kart kendini gizler; böylece yalnızca gerçekten var olan boyutları görürsünüz. Bir bağlantı yapıştırıp beş yerine üç kart görürseniz hiçbir şey bozuk değildir — o videonun gerçekten üç saklanmış boyutu vardır ve görünen en büyük kart kullanılabilir en iyi kalitedir.</p>
+<p>Bir videonun yalnızca küçük boyutları varsa ve kapak size aitse, çözümü daha büyük bir küçük resmi yeniden yüklemektir; yeni yüklemeden sonra bu araç HD boyutunu da gösterecektir. Başkasının videosunda ise var olan en büyük boyutla yetinmek gerekir.</p>
+<h3>JPG’yi indirmek ve bağlantı kopyalama seçeneği</h3>
+<p>“Download JPG” düğmesine tıklamak görsel dosyasını getirir ve açıklayıcı bir adla cihazınıza kaydeder: youtube-thumbnail, sonra video kimliği, sonra kalite adı, .jpg ile biter. Haftalar sonra bile her dosyanın hangi videoya ait olduğunu ve HD mi küçük sürüm mü olduğunu açmadan söyleyebilirsiniz.</p>
+<p>“Copy Image URL” ters işi yapar: dosyayı kaydetmek yerine doğrudan i.ytimg.com adresini kopyalar. Bir yazı yazarken, çevrimiçi sunum hazırlarken veya tasarımcıya referans gönderirken doğru seçim budur — bağlantının ekten yararlı olduğu her yerde.</p>
+<p>İndirilen dosyaları her kanal veya proje için tek klasörde tutun; zamanla eksiksiz bir kapak arşivi kurarsınız. Video kimliğini taşıyan dosya adları aramayı kolaylaştırır: video bağlantısındaki kimliği arayın, kapağını onlarca görsel açmadan anında bulursunuz.</p>
+<h3>İndirme yeni sekmeye döndüğünde</h3>
+<p>Ara sıra bir tarayıcı veya ağ doğrudan dosya getirmeyi engeller. Sessizce başarısız olmak yerine araç o hatayı yakalar ve görselin kendisini yeni sekmede açar. Oradan kaydetmek, bilgisayarda tanıdık sağ tıklama “Resmi farklı kaydet” veya telefonda uzun basmadır; kaydettiğiniz görsel aynı saklanmış JPG’dir.</p>
+<p>Bu yedek, indirmelerin süzüldüğü ama görsellerin normal görüntülendiği kilitli okul veya ofis ağlarında da yardım eder. İndirme beklerken yeni sekme açılırsa hata değildir — araç resminizi yine almanızı sağlamaktadır.</p>
+<p>Telefonda görsel yeni sekmede açıldıktan sonra üzerine uzun basın ve resmi kaydetmeyi seçin; tam boyutuyla galerinizde bulursunuz. Bilgisayarda sağ tıklayıp resmi farklı kaydetmeyi seçin, sonra dosyaya videoyu anlatan bir ad verin; daha sonra hızlı bulursunuz.</p>
+<h3>Küçük resim indirmenin meşru nedenleri</h3>
+<p>Üreticiler küçük resimleri en çok kendi katalogları için indirir: bir blog gönderisinde, podcast akışında, topluluk duyurusunda veya portföyde kapağı yeniden kullanmak için; özellikle özgün tasarım dosyası kaybolduğunda. Saklanmış HD görsel çoğu zaman yıllar önce yaptığınız küçük resmin hayatta kalan tek kopyasıdır.</p>
+<p>İkinci dürüst kullanım incelemedir. Alanınızdaki başarılı videoların kapaklarını indirip yan yana koymak kalıpları gösterir — yüz büyüklüğü, kelime sayısı, renk karşıtlığı — bellekten çok daha iyi. Öğretmenler, pazarlamacılar ve öğrenciler de sunumlarda ve araştırmada, üreticiye atıfla küçük resim kullanır.</p>
+<p>Bir müşteri için çalışan tasarımcıysanız, herhangi bir kapağı ücretli işte yeniden kullanmadan önce izin isteyin ve izni e-posta veya mesajda yazılı tutun. Bu sizi de müşteriyi de korur ve yararlı bir görsel referansı, sonradan tartışması olmayan temiz bir işe çevirir.</p>
+<h3>Telif hakkı: ne yapabilir, ne yapamazsınız</h3>
+<p>Küçük resim bir eserdir ve tıpkı video gibi üreticisine aittir. Dosya indirmek hiçbir hak devretmez. Başkasının küçük resmini izinsiz kendi video kapağınız, kanal görseliniz veya ürün görseliniz olarak kullanmak kopyalamadır; telif hakkı şikâyetleri getirebilir ve özgünü tanıyan izleyicilere aldatıcı görünebilir.</p>
+<p>Güvenli kullanımlar kendi küçük resimleriniz, yazılı izniniz olanlar ve görselin atıfla tartışılmak üzere gösterildiği inceleme, yorum, öğretim veya haber gibi adil referans kullanımlarıdır. Kuşkuda üreticiye sorun — çoğu küçük üretici atıflı referans kullanımına evet der ve sormanın kendisi iyi niyet kurar.</p>
+<p>Küçük resimleri incelemek için indirirken her birinin yanına videonun başlığını da not edin. Başlık ile kapak birlikte çalışır: kapak merakı, başlık açıklamayı taşır. İkisini birlikte görmek, yalnızca görsele bakmaktan çok daha öğreticidir ve kendi başlıklarınızı yazarken tekrarı önler.</p>
+<h3>Küçük resmi incelemeye değer kılan nedir</h3>
+<p>İyi küçük resimler, görseller tam boyutta yan yana olduğunda açıkça görebileceğiniz alışkanlıkları paylaşır. Tek net konu, genellikle yüz veya tek nesne, karenin çoğunu doldurur. Metin varsa başlığın tekrarlamadığı bilgi ekleyen üç dört kocaman kelimedir. Karşıtlık, görsel telefon boyutuna küçültülmekten sağ çıkacak kadar güçlüdür.</p>
+<p>HD indirmek, tıklamaları belirleyen ayrıntıları denetlemenizi sağlar: gözler izleyiciye bakıyor mu, kenarlar arka plana karşı temiz mi, küçük metin MQ boyutunda çamura dönüyor mu. Kendi kapaklarınızı da aynı biçimde yargılayın — burada indirin, küçültün ve fikrin bir saniyede hâlâ okunup okunmadığına bakın.</p>
+<p>Yararlı bir alıştırma: alanınızdaki en iyi beş ve en kötü performanslı beş videonun kapaklarını indirin, iki sıraya dizin. Çoğu zaman daha iyi sıranın daha büyük yüzler, daha az kelime ve daha yüksek karşıtlık kullandığını görürsünüz. Sonraki kapağınızda tek dersi uygulayın ve sonucu iki hafta sonra karşılaştırın.</p>
+<h3>Çözülmüş bir örnek</h3>
+<p>Geçen yıl bir yemek videosu yaptığınızı ve şimdi tarif blog gönderisi için kapağını istediğinizi, ama tasarım dosyasının gittiğini varsayın. Videonun izleme bağlantısını kopyalayın, buraya yapıştırın ve “Get Thumbnails” düğmesine tıklayın. Beş kart yüklenir; HD 1280×720 önizlemesi yüklediğiniz kapağın tam kendisidir, keskin ve eksiksiz.</p>
+<p>HD altındaki “Download JPG” düğmesine tıklayın; dosya adında video kimliğiyle kaydedilir. Blog gönderisine tam genişlikte koyun ve listelerdeki gönderi önizleme kartı için MQ 320×180 sürümünü de alın. İki tıklama yeniden tasarımın yerini aldı ve iki görsel de okurlarınızın varacağı videoyla uyuşur.</p>
+<p>İyi bir kapağın neredeyse siyah beyazda da anlaşılır kaldığına dikkat edin; çünkü güçlü karşıtlık yalnızca renge dayanmaz. İndirdiğiniz kopyadan renkleri kaldırınca fikir kayboluyorsa kapak, başka her düzenlemeden önce daha büyük bir konu veya daha sade bir arka plan ister.</p>
+<h3>Yaygın sorunlar ve hızlı çözümler</h3>
+<p>Araç video kimliği bulamadığını söylerse muhtemelen video bağlantısı yerine kanal bağlantısı, oynatma listesi bağlantısı veya arama sonuçları sayfası yapıştırmışsınızdır. Gerçek videoyu açın, adresi tarayıcı çubuğundan veya Paylaş düğmesinden kopyalayın ve o tam bağlantıyı yapıştırın.</p>
+<p>Yalnızca küçük boyutlar görünürse videonun daha büyük saklanmış küçük resmi yoktur; hiçbir araç YouTube’un hiç kaydetmediği pikselleri uyduramaz; gerçi görsel boyutlandırıcı düzen amacıyla kullanılabilir en iyi boyutu büyütebilir. Önizlemeler hiç yüklenmezse bağlantınızı denetleyin — görseller YouTube görüntü sunucusundan canlı gelir, ağa ihtiyaç duyar.</p>
+<p>Önizlemeler görünür ama indirme düğmesi yanıt vermezse görsel bağlantısını kopyalama seçeneğini deneyin, yeni sekmeye yapıştırın ve görseli oradan kaydedin. Telefondaysanız önizlemenin kendisine uzun basmak çoğu tarayıcıda kaydetmeyi sağlar.</p>
+<h3>Gizlilik ve dürüst sınırlar</h3>
+<p>Bu araç tam bir şeyi bir yere gönderir: bağlantınızdaki video kimliğini, resimleri döndürebilmesi için YouTube görüntü sunucusuna. Kim olduğunuzu sormaz, bağlantılarınızı saklamaz ve bağlantısına zaten sahip olmadığınız özel veya liste dışı videoları göremez. Geri kalan her şey tarayıcınızda olur.</p>
+<p>Sınırları da aynı açıklıktadır. Yalnızca küçük resimleri getirir — videoyu değil, sesi değil, altyazıları değil. Yalnızca YouTube’un sakladığı boyutları döndürebilir. O sınırlar içinde tek işi eksiksiz yapar: bağlantı yapıştırın, her gerçek boyutu görün ve tam kapak görselini tek tıklamayla ücretsiz kaydedin.</p>
+<p>Son bir ipucu: indirdiğiniz kapakları kendi videolarınız için saklarken tarih de ekleyin. Aylar sonra hangi kapağın hangi dönemde işe yaradığını görmek, kanalınızın görsel dilinin nasıl geliştiğini gösterir ve eski başarılı bir tarzı bilinçli olarak geri getirmenizi sağlar.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./image-resizer.html" data-search="Görsel Yeniden Boyutlandırıcı Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli. image resizer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Görsel Yeniden Boyutlandırıcı</h3><p>Görselleri en boy oranı kilidiyle tam piksel boyutlarına getirin. Ücretsiz ve gizli.</p></a><a class="tool-card" href="./image-compressor.html" data-search="Görsel Sıkıştırıcı Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./video-seo-checker.html" data-search="Video SEO Denetleyici Yayınlamadan önce video başlığınızı ve açıklamanızı temel SEO kurallarına göre denetleyin. video seo checker"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-seo-checker"/></svg></div><h3>Video SEO Denetleyici</h3><p>Yayınlamadan önce video başlığınızı ve açıklamanızı temel SEO kurallarına göre denetleyin.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

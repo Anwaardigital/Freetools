@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
+          {
+            "@type": "Question",
+            "name": "Bu yinelenen kaldırma aracı gerçekten ücretsiz mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Yinelenmeleri kaldırmak, sıralamak ve ters çevirmek sınırsız, kayıt gerektirmeyen ve filigransız biçimde tamamen ücretsizdir. Dilediğiniz sıklıkta liste yapıştırın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Listem bir sunucuya yükleniyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Her şey tarayıcınızda, kendi cihazınızda çalışır. Adlarınız, e-postalarınız ya da anahtar kelimeleriniz hiçbir yere gönderilmez; özel listeler özel kalır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yinelenen bir satırın hangi kopyası korunur?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İlk görünüm korunur ve sonraki her yinelenme kaldırılır. Sağ kalan satırlar, ilk belirdikleri sırada kalır; böylece listenizin yapısı korunur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Case sensitive seçeneği gerçekte neyi değiştirir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İşaretliyken Apple, apple ve APPLE üç ayrı satırdır. İşaretsizken tek satır sayılırlar ve sonuçta yalnızca ilk yazım sağ kalır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Trim whitespace ne yapar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Karşılaştırmadan önce her satırın iki ucundaki boşlukları ve sekme karakterlerini kaldırır; temizlenmiş satırlar o kenar boşlukları olmadan çıkar. Satır içindeki boşluklara asla dokunulmaz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tek satırın içindeki yinelenen kelimeleri kaldırabilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Araç bütün satırları karşılaştırır; her satıra bir kayıt düşer. Öğeleriniz virgülle ayrılmışsa önce her öğeyi kendi satırına koyun, sonra yinelenmeleri kaldırın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sort A-Z yinelenmeleri de kaldırır mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Sort A-Z yalnızca üst kutudaki satırları alfabetik sıraya dizer ve yinelenmeleri korur. Önce Remove Duplicates çalıştırın, sonucu geri yapıştırın, sonra sıralayın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sayıları sıralarken 10 neden 2 sayısından önce gelir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sıralama sayısal değil, karakter karakter alfabetiktir. 10 satırı 1 karakteriyle başlar, bu yüzden 2 satırından önce sıralanır. Sayısal sıra gerekiyorsa sayıların başına sıfır ekleyin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Boş satırlara ne olur?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Boş satırlar da satır sayılır. İlk boş satır korunur, geri kalanı yinelenme olarak kaldırılır; boşluklarla dolu bir liste en çok bir boş satırla geri döner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yapıştırabileceğim satır sayısında bir sınır var mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Araçta sabit bir sınır yoktur. On binlerce satır hızla işlenir; çünkü denetim basit bir aramadır. Aşırı büyük yapıştırmalar tarayıcınızın belleğine bağlıdır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sonucu dosya olarak indirebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İndirme düğmesi yoktur. Copy Result kullanın ve metin dosyasına, hesap tablosuna ya da listenin ait olduğu yere yapıştırın. Kopyalamak, kaydetmeden önce sonucu denetlemenizi de sağlar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Birleşmesini beklediğim iki satır neden ikisi de kaldı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bir yerde ayrılıyor olmalılar: fazladan bir iç boşluk, sondaki bir virgül, farklı noktalama ya da benzer görünümlü bir karakter. Araç tam eşleşir; yakın yinelenmeler, siz onları özdeş yapana kadar sağ kalır."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Orijinal sıra korunur mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Varsayılan olarak evet — her öğenin ilk görünümü korunur ve sonraki tekrarlar, listenizin sırası korunarak silinir. Bunun yerine sonucu alfabetik sıralamayı da seçebilirsiniz."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Büyük/küçük harf duyarlı mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Siz karar verin. Büyük/küçük harf duyarlı modda “Apple” ve “apple” iki farklı öğe sayılır. Kapatın; böylece yinelenen sayılırlar — büyük/küçük harfin önemli olmaması gereken e-posta listelerini temizlemek için yararlıdır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Yinelenen satır olarak ne sayılır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fazla boşluklar kaldırıldıktan sonra satırların tam olarak eşleşmesi. Sondaki fazla boşluklarla farklılık gösteren satırlar, kaldırıldıktan sonra yinelenen sayılır. Boş satırlar da isteğe bağlı olarak kaldırılabilir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Virgülle ayrılmış değerler için kullanabilir miyim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Verileriniz satırlar yerine virgüllerle ayrılmışsa önce virgülleri satır sonlarına dönüştürün (Kelime Sayacımız veya hızlı bul ve değiştir bunu yapar), sonra burada yinelenenleri kaldırın, ardından gerekirse geri dönüştürün."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -121,8 +169,50 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-remove-duplicates"/></svg> Yinelenen Satırları Kaldır</h1><p>Bir listeden yinelenen satırları silin ve girişleri anında sıralayın veya temizleyin. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="remove-duplicates"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Listenizi metin kutusuna yapıştırın — satır başına bir öğe (e-postalar, adlar, bağlantılar veya herhangi bir şey).</li><li>Eşleştirmenin  <strong>büyük/küçük harf duyarlı</strong>  olup olmayacağını ve  <strong>orijinal sıranın korunup korunmayacağını</strong> seçin.</li><li> <strong>Yinelenenleri kaldır</strong>  düğmesine tıklayın — temizlenmiş liste, kaldırılan öğe sayısıyla birlikte anında görünür.</li><li>Sonucu kopyalayın veya .txt dosyası olarak indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Orijinal sıra korunur mu?</summary><p>Varsayılan olarak evet — her öğenin ilk görünümü korunur ve sonraki tekrarlar, listenizin sırası korunarak silinir. Bunun yerine sonucu alfabetik sıralamayı da seçebilirsiniz.</p></details><details><summary>Büyük/küçük harf duyarlı mı?</summary><p>Siz karar verin. Büyük/küçük harf duyarlı modda “Apple” ve “apple” iki farklı öğe sayılır. Kapatın; böylece yinelenen sayılırlar — büyük/küçük harfin önemli olmaması gereken e-posta listelerini temizlemek için yararlıdır.</p></details><details><summary>Yinelenen satır olarak ne sayılır?</summary><p>Fazla boşluklar kaldırıldıktan sonra satırların tam olarak eşleşmesi. Sondaki fazla boşluklarla farklılık gösteren satırlar, kaldırıldıktan sonra yinelenen sayılır. Boş satırlar da isteğe bağlı olarak kaldırılabilir.</p></details><details><summary>Virgülle ayrılmış değerler için kullanabilir miyim?</summary><p>Verileriniz satırlar yerine virgüllerle ayrılmışsa önce virgülleri satır sonlarına dönüştürün (Kelime Sayacımız veya hızlı bul ve değiştir bunu yapar), sonra burada yinelenenleri kaldırın, ardından gerekirse geri dönüştürün.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Yinelenenleri Kaldırmak — Tam Kılavuz</h2><p>Yinelenen öğeler her listeye sızar: iki kez kayıt olan e-posta aboneleri, birikmiş bağlantılar, anket yanıtları ve anahtar kelime listeleri. Araç  <strong>Yinelenenleri kaldır</strong>  bunları tek tıkla temizler — yapıştırın, yinelenenleri kaldırın, bitti — zor durumlarla başa çıkan seçeneklerle.</p><h3>Nasıl çalışır</h3><p>Araç girdinizi satırlara böler, fazla boşlukları kaldırır ve her benzersiz satırın ilk görünümünü korurken sonraki tekrarları siler. Her şey tarayıcınızda çalışır; bu nedenle müşterilerinizin e-postalarını içeren liste bile asla sunucuya dokunmaz. Ve on binlerce satırla rahatça başa çıkar.</p><h3>Yaygın kullanım durumları</h3><ul><li><strong>E-posta pazarlaması:</strong> Çift gönderimi ve teslim edilebilirliğe zarar vermekten kaçınmak için içe aktarmadan önce abone listelerinin yinelenenlerini kaldırın.</li><li><strong>SEO:</strong> Anahtar kelime listelerini, geri bağlantı dışa aktarımlarını ve içerik listelerini temizleyin.</li><li><strong>Veri girişi:</strong> Birkaç e-tablonun listelerini birleştirin ve çakışmayı kaldırın.</li><li><strong>Geliştirme:</strong> Betik yazmadan günlük satırlarının, bağlantıların veya test verilerinin yinelenenlerini hızla kaldırın.</li><li><strong>Araştırma:</strong> Anket yanıtlarının ve referans listelerinin yinelenenlerini kaldırın.</li></ul><h3>Seçenekleri doğru ayarlamak</h3><ul><li><strong>Büyük/küçük harf duyarlılığı:</strong> E-postalar ve bağlantılar pratikte büyük/küçük harf duyarsızdır — kapatın. Oysa ürün kodları (SKU) veya kodlar büyük/küçük harf duyarlı olabilir — açık tutun.</li><li><strong>Sırayı korumak ve sıralamak:</strong> Sıra önemli olduğunda sırayı koruyun (sıralı listeler ve zaman çizelgeleri); ve alfabetik sıralanmış bir referans istediğinizde sıralayın.</li><li><strong>Boşluklar:</strong> Görünmez fazla boşluklar, yinelenen gibi görünmeyen “hayalet” yinelenenlerin klasik nedenidir; kaldırma seçeneği bunları etkisizleştirir.</li><li><strong>Boş satırlar:</strong> Odaklanmış bir liste için kaldırın veya boş satırlar anlamlı grupları ayırıyorsa koruyun.</li></ul><h3>İş akışı önerileri</h3><p>E-tablo çalışmaları için bir sütun kopyalayın, burada yinelenenleri kaldırın ve geri yapıştırın. Ve güvenilir e-posta listeleri için her şeyi küçük harfe çevirdikten sonra yinelenenleri yeniden kaldırın. Ve temizlemeden önce orijinal listenin yedeğini her zaman saklayın — çünkü yinelenenleri kaldırmak tek yönlü bir işlemdir.</p><h3>Neredeyse yinelenenler ekstra dikkat ister</h3><p>Bu araç tam olarak eşleşen yinelenenleri tespit eder. Oysa neredeyse yinelenenler — “Jon Smith” ile “John Smith” veya sonunda eğik çizgili ve eğik çizgisiz bağlantılar — önce normalleştirin: her şeyi küçük harfe çevirin, noktalama işaretlerini kaldırın veya biçimleri eşitleyin. İki aşamalı yöntem (normalleştirme, sonra yinelenenleri kaldırma), tek aşamanın kaçırdığını yakalar.</p><h3>Kapsam notları</h3><p>Tarayıcıda yinelenenleri kaldırmak on binlerce satırla kolayca başa çıkar. Milyonlarca satırlı veri setleri için veritabanlarında DISTINCT sorgularını veya komut satırı araçlarını, örneğin  <code>sort -u</code> kullanın. Mantık aynıdır; yalnızca yer farklıdır.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./character-counter.html" data-search="Karakter Sayacı Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz. character counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Karakter Sayacı</h3><p>Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html" data-search="Metin Büyük/Küçük Harf Dönüştürücü Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Metin Büyük/Küçük Harf Dönüştürücü</h3><p>Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Listenizi büyük kutuya yapıştırın; her satıra bir kayıt — adlar, e-posta adresleri, anahtar kelimeler, URL adresleri ya da temizlemek istediğiniz başka satırlar.</li><li><strong>Case sensitive</strong> seçeneğine karar verin. Apple ile apple ayrı satırlar sayılacaksa işaretli bırakın; aynı sayılacaklarsa işareti kaldırın.</li><li><strong>Trim whitespace</strong> seçeneğine karar verin. Satırların başındaki ve sonundaki boşlukları yok saymak için işaretli bırakın; o boşluklar anlamlıysa işareti kaldırın.</li><li><strong>Remove Duplicates</strong> düğmesine basın. Temizlenmiş liste, her satırın ilk görünümünü özgün sırasında koruyarak alttaki sonuç kutusunda belirir.</li><li>Sonucu okuyun ve listenin başını ile sonunu denetleyin; yapıştırılan veride başıboş yinelenmeler ya da boş satırlar en çok oralarda saklanır.</li><li>Temizlenmiş listeyi panonuza koymak için <strong>Copy Result</strong> düğmesine basın; liste bir hesap tablosuna, belgeye ya da e-posta aracına yapıştırılmaya hazır olur.</li><li>Listenin alfabetik olmasını da mı istiyorsunuz? Kopyalanan sonucu üst kutuya geri yapıştırın ve <strong>Sort A-Z</strong> düğmesine basın; çünkü düğmeler her zaman üst kutuda çalışır.</li><li>Bunun yerine sırayı ters çevirmek mi gerekiyor? Sonucu geri yapıştırın ve hiçbir şeyi yeniden yazmadan listeyi altüst etmek için <strong>Reverse Lines</strong> düğmesine basın.</li><li>Temizlenmiş sürümün doğru olduğundan emin olana kadar özgün listenizi güvenli bir yerde saklayın; yinelenmeleri kaldırmak satır siler ve geri alma düğmesi yoktur.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bu yinelenen kaldırma aracı gerçekten ücretsiz mi?</summary><p>Evet. Yinelenmeleri kaldırmak, sıralamak ve ters çevirmek sınırsız, kayıt gerektirmeyen ve filigransız biçimde tamamen ücretsizdir. Dilediğiniz sıklıkta liste yapıştırın.</p></details><details><summary>Listem bir sunucuya yükleniyor mu?</summary><p>Hayır. Her şey tarayıcınızda, kendi cihazınızda çalışır. Adlarınız, e-postalarınız ya da anahtar kelimeleriniz hiçbir yere gönderilmez; özel listeler özel kalır.</p></details><details><summary>Yinelenen bir satırın hangi kopyası korunur?</summary><p>İlk görünüm korunur ve sonraki her yinelenme kaldırılır. Sağ kalan satırlar, ilk belirdikleri sırada kalır; böylece listenizin yapısı korunur.</p></details><details><summary>Case sensitive seçeneği gerçekte neyi değiştirir?</summary><p>İşaretliyken Apple, apple ve APPLE üç ayrı satırdır. İşaretsizken tek satır sayılırlar ve sonuçta yalnızca ilk yazım sağ kalır.</p></details><details><summary>Trim whitespace ne yapar?</summary><p>Karşılaştırmadan önce her satırın iki ucundaki boşlukları ve sekme karakterlerini kaldırır; temizlenmiş satırlar o kenar boşlukları olmadan çıkar. Satır içindeki boşluklara asla dokunulmaz.</p></details><details><summary>Tek satırın içindeki yinelenen kelimeleri kaldırabilir mi?</summary><p>Hayır. Araç bütün satırları karşılaştırır; her satıra bir kayıt düşer. Öğeleriniz virgülle ayrılmışsa önce her öğeyi kendi satırına koyun, sonra yinelenmeleri kaldırın.</p></details><details><summary>Sort A-Z yinelenmeleri de kaldırır mı?</summary><p>Hayır. Sort A-Z yalnızca üst kutudaki satırları alfabetik sıraya dizer ve yinelenmeleri korur. Önce Remove Duplicates çalıştırın, sonucu geri yapıştırın, sonra sıralayın.</p></details><details><summary>Sayıları sıralarken 10 neden 2 sayısından önce gelir?</summary><p>Sıralama sayısal değil, karakter karakter alfabetiktir. 10 satırı 1 karakteriyle başlar, bu yüzden 2 satırından önce sıralanır. Sayısal sıra gerekiyorsa sayıların başına sıfır ekleyin.</p></details><details><summary>Boş satırlara ne olur?</summary><p>Boş satırlar da satır sayılır. İlk boş satır korunur, geri kalanı yinelenme olarak kaldırılır; boşluklarla dolu bir liste en çok bir boş satırla geri döner.</p></details><details><summary>Yapıştırabileceğim satır sayısında bir sınır var mı?</summary><p>Araçta sabit bir sınır yoktur. On binlerce satır hızla işlenir; çünkü denetim basit bir aramadır. Aşırı büyük yapıştırmalar tarayıcınızın belleğine bağlıdır.</p></details><details><summary>Sonucu dosya olarak indirebilir miyim?</summary><p>İndirme düğmesi yoktur. Copy Result kullanın ve metin dosyasına, hesap tablosuna ya da listenin ait olduğu yere yapıştırın. Kopyalamak, kaydetmeden önce sonucu denetlemenizi de sağlar.</p></details><details><summary>Birleşmesini beklediğim iki satır neden ikisi de kaldı?</summary><p>Bir yerde ayrılıyor olmalılar: fazladan bir iç boşluk, sondaki bir virgül, farklı noktalama ya da benzer görünümlü bir karakter. Araç tam eşleşir; yakın yinelenmeler, siz onları özdeş yapana kadar sağ kalır.</p></details></div><div class="tool-guide" style="margin:24px 0"><h2>Yinelenenleri Kaldırmak — Tam Kılavuz</h2>
+<p>Listeler büyüdükçe dağılır. İki hesap tablosunu birleştirin, üç formdan kayıtları toplayın, bir aylık notlardan anahtar kelimeleri kopyalayın; aynı kayıt sessizce iki, üç, on kez belirir. Bu araç bunu tek tıklamayla temizler: satırlarınızı yapıştırın, Remove Duplicates düğmesine basın ve her kaydı tam bir kez, ilk belirdiği sırada geri alın. İki basit seçenek eşleşmenin katılığını denetler; eşlik eden düğmeler listeyi sıralar ya da ters çevirir. Her şey tarayıcınızda olur; özel bir posta listesi bile cihazınızdan asla ayrılmaz.</p>
+<h3>Yinelenen satırlar nedir ve nasıl sızarlar</h3>
+<p>Yinelenen satır, aynı kaydın bir listede birden çok kez belirmesidir. Listeler her birleştirildiğinde yinelenmeler sızar: iki kez kayıt olan müşteri, ocakta ve sonra martta aklınıza gelen anahtar kelime, iki ayrı belgeden kopyalanan dosya yolu. Elle denetim yirmi satırda işler, iki binde tümüyle başarısız olur; çünkü insan gözü şöyle bir bakar ve yinelenmeler saklanır.</p>
+<p>Yinelenmeler zararsız değildir. Aynı e-postayı iki kez gönderir, sayıları ve istatistikleri şişirir, çift mektuplarda posta ücretini boşa harcar ve bir anahtar kelime listesini olduğundan geniş gösterir. Onları kaldırmak temel liste temizliğidir ve tam olarak bilgisayarın kusursuz yaptığı türden, yinelemeli ve tam eşleşmeli bir iştir.</p>
+<h3>Kaldırma nasıl çalışır: ilk görünüm kazanır</h3>
+<p>Remove Duplicates düğmesine bastığınızda araç, gördüğü her satırı anımsayarak listenizde yukarıdan aşağıya yürür. Bir satır ilk kez belirdiğinde sonuca kopyalanır. Aynı satırın sonraki her görünümü atlanır. Hiçbir şey yeniden düzenlenmez: sonuç, ayrı kayıtların ilk belirdikleri sırayı korur.</p>
+<p>İlk kazanan kuralı, sıra anlam taşıdığında önemlidir: sıralanmış bir anahtar kelime listesi, bir çalma listesi, bir sürecin adımları. Alfabetik araçlar o sırayı yok eder; bu araç korur. Daha sonra alfabetik sıra istediğinize karar verirseniz Sort A-Z düğmesi bekliyor olur ama seçim sizin kalır.</p>
+<h3>Case sensitive açıklaması</h3>
+<p>Varsayılan olarak işaretli olan Case sensitive onay kutusu, büyük harflerin satırları farklı yapıp yapmadığına karar verir. İşaretliyken Apple, apple ve APPLE üç ayrı kayıttır ve hepsi sağ kalır. İşaretsizken araç, karşılaştırmadan önce her satırı küçük harfe çevirir; böylece üçü tek kayda çöker ve sağ kalan, listenizde ilk beliren yazım olur.</p>
+<p>E-posta adresleri, adlar ve anahtar kelimeler için işareti kaldırmak genellikle doğrudur; çünkü Ali@Example.com ile ali@example.com aynı gelen kutusuna ulaşır. Parolalar, ürün kodları, büyük-küçük harfe duyarlı sistemlerdeki dosya adları ve programlama tanımlayıcıları için işaretli bırakın: orada büyük harf gerçekten farklı bir şey demektir.</p>
+<h3>Trim whitespace açıklaması</h3>
+<p>Yapıştırılan veri çoğu zaman görünmez bir yük taşır: bir addan önce boşluk, bir e-posta adresinden sonra sekme, hesap tablosunun eklediği dolgu. O zaman ekranda özdeş görünen iki satır eşleşemez ve ikisi de yinelenme kaldırmadan sağ çıkar. Yine varsayılan olarak işaretli olan Trim whitespace seçeneği, karşılaştırmadan önce her satırın iki ucundaki boşlukları ve sekme karakterlerini söker ve temizlenmiş satırları o kenar dolgusu olmadan çıkarır.</p>
+<p>Yalnızca uçlar kırpılır. Satır içindeki boşluklar, örneğin ad ile soyad arasındaki, tam korunur; böylece Mary Ann ile MaryAnn ayrı kayıtlar olarak kalır. Kırpmayı yalnızca baştaki boşluklar kasıtlıysa kapatın; girintili kod ya da düzenin kendisinin içerik olduğu şiir gibi.</p>
+<h3>Uygulamalı örnek</h3>
+<p>Listenizin şöyle olduğunu varsayın: apple, Banana, apple, sonunda boşlukla banana, Cherry, Banana. İki seçenek de işaretliyken sonuç apple, Banana, banana, Cherry olur; ikinci apple ile ikinci Banana yinelenmedir, boşluğu kırpılmış banana ise harf durumu Banana satırından farklı olduğu için yeni bir satırdır.</p>
+<p>Şimdi Case sensitive işaretini kaldırın ve yeniden çalıştırın. Banana ile banana tek kayda çöker, ilk yazımı korur ve sonuç apple, Banana, Cherry olur. Altı dağınık satırdan üç temiz satır; örnek, düğmeye basmadan önce iki onay kutusunun neden on saniyelik düşünmeyi hak ettiğini gösterir: veriniz için aynılığın ne demek olduğunu onlar tanımlar.</p>
+<h3>Sort A-Z ve sıralamasının işleyişi</h3>
+<p>Sort A-Z, tarayıcının standart metin sıralamasını kullanarak üst kutudaki satırları alfabetik sıraya dizer. Karakter karakter karşılaştırır; bunun bilinmeye değer sonuçları vardır: büyük harfler küçük harflerden önce sıralanır, bu yüzden Zebra, apple satırından önce gelir; sayılar metin olarak sıralanır, bu yüzden 10 ve 100, 2 sayısından önce gelir; boşluk ya da simgeyle başlayan satırlar tepede toplanır.</p>
+<p>Sıralama yinelenmeleri kaldırmaz ve boşlukları kırpmaz; tam yapıştırıldıkları gibi ham satırlarda çalışır. Gerçek gücü tanısaldır: sıralamadan sonra yinelenmeler yan yana oturur ve gözünüz onları yakalayabilir; bu, yinelenme kaldırmanın neyi kaldırdığına ilişkin iyi bir elle çapraz denetimdir.</p>
+<h3>Reverse Lines</h3>
+<p>Reverse Lines listeyi altüst eder: son satır ilk, ilk satır son olur ve aradaki her şey aynalanır. Gereksinim duyana kadar önemsiz görünür: en yeni önce yapıştırılmış ve en eski önce istediğiniz bir günlük dosyası, bir geri sayım listesi, geriye doğru kaydedilmiş adımlar ya da en kötüden en iyiye sıralanmış ve en iyiden en kötüye okunması gereken sonuçlar.</p>
+<p>Sıralama gibi ters çevirme de üst kutuda çalışır ve satırların içinde hiçbir şeyi değiştirmez. Yinelenme kaldırmayla birleştiğinde yaygın bir işi halleder: bir sohbet dışa aktarımı ya da etkinlik günlüğü yapıştırın, yinelenen kayıtları kaldırın, sonucu geri yapıştırın ve zaman sırasına ters çevirin.</p>
+<h3>Düğmeleri birleştirmek: geri yapıştırma iş akışı</h3>
+<p>Üç düğmenin hepsi üst kutudan okur ve sonuç kutusuna yazar. Bu tasarım kasıtlıdır; özgün girdinizin üzerine asla yazılmaz. Ama çok adımlı temizliğin fazladan bir hareket gerektirdiği anlamına gelir: sonucu kopyalayın, üst kutuya geri yapıştırın, sonra sonraki düğmeye basın.</p>
+<p>Tipik bir tam temizlik şöyle ilerler. Ham listeyi yapıştırın ve kırpma açıkken yinelenmeleri kaldırın. Sonucu kopyalayın, geri yapıştırın ve düzgün alfabetik bir liste için A-Z sıralayın. Ya da yinelenmeleri kaldırın, geri yapıştırın ve zaman sırası için ters çevirin. Her adım görünür ve geri alınabilir durumdadır; çünkü önceki sonuç hâlâ panonuzda ya da kaynak dosyanızdadır.</p>
+<h3>Gerçek kullanımlar: e-postalar, anahtar kelimeler, kod ve ötesi</h3>
+<p>Posta listeleri klasik durumdur: bir web sitesi formundan, kâğıt bir listeden ve bir ortağın hesap tablosundan kayıtları birleştirin, harf duyarlılığı kapalıyken yinelenmeleri kaldırın ve kimse bülteninizi iki kez almaz. Anahtar kelime araştırması bir başkasır: birkaç aracın önerilerini birleştirin, yinelenmeleri kaldırın ve gerçek konu listeniz ortaya çıksın. Yazarlar kaynak listelerini ve sözlükçeleri, öğretmenler birkaç şubeden birleşmiş sınıf listelerini temizler.</p>
+<p>Programcılar dosya yolları, ortam değişkenleri, CSS sınıf adları ve sınama verisi listelerini temizler. Dükkân sahipleri tedarikçi fiyat listelerini birleştirir. Etkinlik düzenleyiciler, her biri aynı kuzenleri çağırmış aile üyelerinden gelen konuk listelerini birleştirir. Kayıtlar birden çok kaynaktan her geldiğinde yinelenmeler de onlarla gelir.</p>
+<p>Araştırmacılar ve öğrenciler için gündelik bir kullanım daha vardır: birkaç kütüphaneden ve siteden toplanan kaynak listeleri çoğu zaman aynı kaynağı yakın biçimlerde taşır; önce tam yinelenmeleri kaldırmak, sonra alfabetik sıralamak, tek kaynağın farklı biçimlerini yan yana getirir ve birleştirmeyi kolaylaştırır. Yeni bir dil öğrenirken kelime listeleri de böyledir: birkaç dersin kelimelerini birleştirip yinelenmeleri kaldırın, aynı kelimeyi farkında olmadan üç kez çalıştırmayan temiz bir yineleme listesi elde edin.</p>
+<h3>Yakın yinelenmeler ve tam eşleşme</h3>
+<p>Bu araç, seçtiğiniz harf durumu ve kırpma kurallarından sonra satırları tam eşleştirir. Bu kesinlik bir güçtür; yalnızca benzer diye hiçbir şeyi asla silmez. Ama yakın yinelenmelerin sağ kaldığı anlamına gelir: John Smith ile J. Smith, example.com ile www.example.com, sonunda virgül olan satır ile virgülsüz aynı satır. Araca göre bunlar ayrı kayıtlardır ve dürüst olmak gerekirse, birleşip birleşmeyeceklerine yalnızca siz karar verebilirsiniz.</p>
+<p>Pratik yaklaşım iki geçiştir. Önce tam yapıştırıldığı gibi yinelenmeleri kaldırın. Sonra benzerler yan yana otursun diye A-Z sıralayın, değişkeleri gözden geçirin, kaynağınızdaki yazımları standartlaştırın ve yeniden yinelenmeleri kaldırın. Bunun birkaç dakikası, gerçek kayıtları sessizce silen her bulanık eşleşmeden iyidir.</p>
+<p>Özellikle gözün göremediği ayrımlara dikkat edin: bir web sayfasından kopyaladığınız bölünemez boşluk, düz tırnak yerine akıllı tırnak ya da görünüşte benzeyip kodlamada ayrılan bir harf. Satırlar tümüyle özdeş görünür ama bilgisayara göre farklıdır. Çözüm, kuşkulu satırı elle yeniden yazmak ya da eşleşmesini istediğiniz satırdan kopyalamak, sonra yinelenme kaldırmayı yeniden çalıştırmaktır; iki kopya anında birleşir.</p>
+<h3>Büyük listeler, boş satırlar ve uç durumlar</h3>
+<p>Performans ender olarak sorundur: görülen satırları bir arama tablosunda anımsamak, yüz bin satırın bile göz açıp kapayıncaya kadar işlenmesi demektir; çünkü her satır, öteki her satırla karşılaştırılmak yerine hızlı bir dizine karşı bir kez denetlenir. Pratik sınır, yapıştırılan metnin kendisi için tarayıcınızın belleğidir.</p>
+<p>Listeniz tek seferde rahatça yapıştırılamayacak kadar büyükse onu hafifçe örtüşen parçalara bölün: her parçayı ayrı temizleyin, sonra temizlenmiş sonuçları birleştirip bütün üzerinde son bir kez yinelenmeleri kaldırın. Parçalar arasındaki küçük örtüşme, iki parçanın sınırına düşen bir yinelenmenin kaçmamasını sağlar ve daha küçük sonuçlar üzerindeki son geçiş, başladığınız özgün liste ne kadar büyük olursa olsun hızlıdır.</p>
+<p>Boş satırlar sıradan satırlar gibi ele alınır; böylece bir boş satır sağ kalır, geri kalanı yok olur; genellikle tam istediğiniz budur. Yapıştırmanın sonundaki son satır sonu, son bir boş satır yaratır; sonuçların sonunda kimi zaman başıboş bir boşluğun belirmesinin nedeni budur. Bilinmeye değer bir tuhaflık: toString ya da constructor gibi kelimelerden oluşan satırlar arama düzeneğiyle düşürülebilir; böyle bir satır önemliyse sonuçta onu denetleyin.</p>
+<h3>Gizlilik ve sınırlar</h3>
+<p>Listeniz tümüyle tarayıcınızda işlenir. Hiçbir şey yüklenmez, saklanmaz ya da günlüğe yazılmaz; liste müşteri e-postaları, öğrenci adları ya da şirket içi veri olduğunda bu önemlidir. Sayfa yüklendikten sonra internet bağlantısını bile kesebilirsiniz ve araç çalışmayı sürdürür.</p>
+<p>Yine de sınırları bilin. Araç satırları görür, anlamı görmez: Bob ile Robert kişilerin aynı kişi olduğunu söyleyemez, virgülle ayrılmış öğeleri bölemez ya da tek satırın içindeki yinelenmeleri kaldıramaz. İndirme düğmesi ve kaç satırın kaldırıldığına ilişkin bir sayı yoktur; o istatistik önemliyse öncesi ve sonrası satır sayısını not edin. Bu sınırlar içinde tek işi tam ve anında yapar.</p>
+<p>Benimsemeye değer son bir alışkanlık: yinelenmeleri kaldırmadan önce ham listenin tarihli bir kopyasını saklayın; temizlikten sonra kaç satırın girdiğini, kaçının çıktığını ve hangi iki seçeneği kullandığınızı tek satırla not edin. Bu küçük not, aylar sonra bu ad neden kayboldu sorusunu yanıtlar ve temizliği rastgele bir işten, sonraki listede tıpatıp yineleyebileceğiniz belgelenmiş bir adıma dönüştürür.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./character-counter.html" data-search="Karakter Sayacı Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz. character counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Karakter Sayacı</h3><p>Yazdığınız veya yapıştırdığınız her metin için karakter, satır ve boşluksuz canlı sayımlar alın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html" data-search="Metin Büyük/Küçük Harf Dönüştürücü Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Metin Büyük/Küçük Harf Dönüştürücü</h3><p>Tek tıkla metni büyük harf, küçük harf, başlık biçimi ve daha fazlasına dönüştürün. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili kılavuzlar</h2><div class="grid"><a class="tool-card" href="../blog/how-to-remove-duplicates-online.html" data-search="Yinelenen Satırları Çevrimiçi Ücretsiz Nasıl Kaldırırsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Ücretsiz yinelenen kaldırıcı ile herhangi bir listeden yinelenen satırları anında kaldırın. Sıra, büyük/küçük harf duyarlılığı seçenekleri ve gerçek örneklerle adım adım kılavuz. ../blog/how to remove duplicates online"><h3>Yinelenen Satırları Çevrimiçi Ücretsiz Nasıl Kaldırırsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz yinelenen kaldırıcı ile herhangi bir listeden yinelenen satırları anında kaldırın. Sıra, büyük/küçük harf duyarlılığı seçenekleri ve gerçek örneklerle adım adım kılavuz.</p></a><a class="tool-card" href="../blog/how-to-count-words-online.html" data-search="Kelimeleri Çevrimiçi Ücretsiz Nasıl Sayarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Kelimeleri, karakterleri, cümleleri ve okuma süresini çevrimiçi ücretsiz sayın. Denemeler, SEO, sosyal medya ve yayıncılık için kelime sayımına ilişkin tam 2026 kılavuzu — kayıt gerekmez. ../blog/how to count words online"><h3>Kelimeleri Çevrimiçi Ücretsiz Nasıl Sayarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Kelimeleri, karakterleri, cümleleri ve okuma süresini çevrimiçi ücretsiz sayın. Denemeler, SEO, sosyal medya ve yayıncılık için kelime sayımına ilişkin tam 2026 kılavuzu — kayıt gerekmez.</p></a><a class="tool-card" href="../blog/how-to-character-counter-online.html" data-search="Karakterleri Çevrimiçi Ücretsiz Nasıl Sayarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları Ücretsiz karakter sayacıyla karakterleri, boşlukları ve satırları gerçek zamanlı sayın. Adım adım kılavuz — tweetler, biyografiler, denemeler, meta başlıklar ve SMS sınırları için idealdir. ../blog/how to character counter online"><h3>Karakterleri Çevrimiçi Ücretsiz Nasıl Sayarsınız (2026 Rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz karakter sayacıyla karakterleri, boşlukları ve satırları gerçek zamanlı sayın. Adım adım kılavuz — tweetler, biyografiler, denemeler, meta başlıklar ve SMS sınırları için idealdir.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

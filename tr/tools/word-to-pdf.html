@@ -56,38 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
-          }
+                "@type": "Question",
+                "name": "Word'den PDF'e dönüştürücü gerçekten ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Belge dönüştürmek tamamen ücretsizdir; kayıt gerekmez, bu sitenin koyduğu sayfa sınırı yoktur ve PDF'nize filigran eklenmez. Gerektiği kadar belge dönüştürebilirsiniz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — önizleme, genel bir kütüphaneden (jsDelivr) yüklenen docx-preview kütüphanesiyle tarayıcınızda yapılır. Belgeniz hiçbir sunucuya gönderilmez."
-          }
+                "@type": "Question",
+                "name": "Belgem bir sunucuya yükleniyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. .docx dosyanız kendi tarayıcınızın içinde okunup gösterilir ve PDF tarayıcınızın yazdırma işleviyle oluşturulur. İlk seferde yalnızca belge okuyucu kitaplığı genel bir CDN'den indirilir; belgenizin kendisi cihazınızdan hiç ayrılmaz."
+                }
         },
         {
-          "@type": "Question",
-          "name": "PDF kaydetmek için neden yazdırma kullanılır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Çünkü tarayıcınızın kendisi önizleme sayfasından PDF oluşturur. Yazdırma penceresini açın, hedef olarak “Save as PDF” seçin ve temiz bir PDF alırsınız."
-          }
+                "@type": "Question",
+                "name": "Doğrudan indirme yerine neden yazdırma penceresi açılıyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Çünkü PDF, tarayıcınızın yerleşik “PDF Olarak Kaydet” yazıcısıyla üretilir; bu güvenilirdir ve metni seçilebilir tutar. PDF Olarak Kaydet (Yazdır) düğmesine tıklamak o pencereyi yalnızca belgenizle açar; dosyayı almak için orada PDF Olarak Kaydet'i seçin."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Düzeni korur mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Çoğunlukla evet — metin, başlıklar ve temel tablolar belgedeki gibi görünür. Çok karmaşık biçimlendirme Word’den biraz farklı görünebilir."
-          }
+                "@type": "Question",
+                "name": "Eski .doc dosyalarını dönüştürebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Doğrudan hayır. Bu araç yalnızca modern .docx biçimini okur. Eski bir .doc dosyasını bir kez Microsoft Word, LibreOffice ya da Google Dokümanlar'da açın, .docx olarak kaydedin ya da dışa aktarın, sonra o dosyayı burada dönüştürün."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Biçimlendirmem dönüşümde korunacak mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Çoğunlukla. Başlıklar, kalın ve italik metin, listeler, tablolar ve resimler genellikle Word'deki gibi görünür. Çok karmaşık düzenler, yüzen metin kutuları, alışılmadık yazı tipleri ve izlenen değişiklikler kayabilir; bu yüzden kaydetmeden önce önizlemeyi denetlemek önemlidir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "PDF neden Word'den farklı görünüyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Önizleme Microsoft Word'ün kendisiyle değil bir tarayıcı kitaplığıyla oluşturulur; bu yüzden satır aralığı, yazı tipi değişimi ve tablo düzeni biraz farklı olabilir. Önizlemede gördüğünüz PDF'nin içereceğidir, sonucu orada değerlendirin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Birkaç belgeyi aynı anda dönüştürebilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Araç bir seferde bir belge işler. Her .docx dosyasını ayrı dönüştürün; sonra birleştirmeniz gerekirse biten PDF'leri bu sitedeki PDF Birleştirici aracıyla birleştirin."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Telefonda çalışır mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet, modern bir mobil tarayıcıda; yazdırma penceresi farklı görünse de yazdırma ya da paylaşma seçeneklerinden “PDF Olarak Kaydet”i seçmeniz gerekebilir. Uzun belgelerde masaüstü tarayıcı kâğıt boyutu ve kenar boşlukları üzerinde daha çok denetim verir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Önizleme neden boş ya da hata gösteriyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dosya bozuk, parolayla korunmuş ya da adına karşın gerçekten .docx olmayabilir. Word ya da Google Dokümanlar'da açıp yeni bir .docx kopyası kaydetmeyi deneyin. Yavaş bağlantı ilk kullanımda okuyucu kitaplığını da geciktirebilir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "PDF'mdeki metin seçilebilir olacak mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Genellikle evet. PDF taranmış resimler yerine gösterilen metinden yazdırıldığı için metni genellikle seçebilir, kopyalayabilir ve arayabilirsiniz. Asıl belgede resimlerin içinde olan metin o resimlerin parçası olarak kalır."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "PDF hangi kâğıt boyutunu kullanacak?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tarayıcınızın yazdırma penceresinde seçilen boyutu, çoğunlukla A4 ya da Letter. Belge farklı bir boyut için tasarlandıysa kaydetmeden önce pencerede uyan kâğıt boyutunu ve yönü ayarlayın; yoksa sayfalar garip ölçeklenebilir ya da kırılabilir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Asıl Word dosyasını saklayayım mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. PDF paylaşma ve arşiv içindir, ama PDF'yi sonra düzenlemek Word'ü düzenlemekten çok daha zordur. .docx dosyasını düzenlenebilir ana kopya olarak saklayın ve düzenin yaptığınız gibi kalmasını istediğinizde PDF'yi gönderin."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -104,8 +168,51 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-to-pdf"/></svg> Word’den PDF’e</h1><p>Word belgelerini tarayıcınızda ücretsiz PDF’e dönüştürün — önizleyin, sonra indirin veya yazdırın.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="word-to-pdf"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan bir DOCX dosyası seçin.</li><li>Belgeyi önizleyin — tarayıcınız onu sayfa olarak gösterir.</li><li>“Download PDF” veya “Print” düğmesine tıklayın.</li><li>Yazdırma penceresinde “Save as PDF” seçin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet — önizleme, genel bir kütüphaneden (jsDelivr) yüklenen docx-preview kütüphanesiyle tarayıcınızda yapılır. Belgeniz hiçbir sunucuya gönderilmez.</p></details><details><summary>PDF kaydetmek için neden yazdırma kullanılır?</summary><p>Çünkü tarayıcınızın kendisi önizleme sayfasından PDF oluşturur. Yazdırma penceresini açın, hedef olarak “Save as PDF” seçin ve temiz bir PDF alırsınız.</p></details><details><summary>Düzeni korur mu?</summary><p>Çoğunlukla evet — metin, başlıklar ve temel tablolar belgedeki gibi görünür. Çok karmaşık biçimlendirme Word’den biraz farklı görünebilir.</p></details></div><div class="tool-guide"><h2>Word’den PDF’e Tam Kılavuzu</h2><p>PDF, belge paylaşmanın doğru yoludur: her cihazda aynı görünür ve kolayca düzenlenemez. Bu dönüştürücü, Word belgenizi tarayıcınızda açar — metin, başlıklar ve tabloların hepsi belgedeki gibi görünür — sonra tarayıcınızın yerleşik PDF yazıcısını kullanarak kaydeder. Belgeniz cihazınızdan asla ayrılmaz. Bir not: önizleme, alacağınız şeydir — bir tablo önizlemede yanlış görünüyorsa PDF’de de aynı görünür, bu yüzden önce belgeyi düzeltin.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html" data-search="PDF’den Word’e Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır. pdf to word"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF’den Word’e</h3><p>Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./pdf-unlock.html" data-search="PDF Kilidini Kaldır PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır. pdf unlock"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Kilidini Kaldır</h3><p>PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./pdf-merger.html" data-search="PDF Birleştir Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli. pdf merger"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştir</h3><p>Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Belgenizi önce Word'de bitirip kaydedin, sonra <strong>.docx</strong> dosyası cihazınızda hazır olarak buraya gelin.</li><li>Seçim kutusuna tıklayın ya da dosyayı üzerine sürükleyin ve bir <strong>.docx</strong> belge seçin. Eski .doc dosyaları okunmaz.</li><li>Belge okuyucu yüklenirken bir an bekleyin — ilk kullanım küçük bir kitaplık indirir, bu yüzden birkaç saniye sürebilir.</li><li>Durum belgenin hazır olduğunu söyleyince <strong>önizlemede</strong> kaydırıp başlıkları, tabloları, resimleri ve sayfa sonlarını denetleyin.</li><li>Önizlemede bir şey yanlış görünürse Word'de düzeltip düzeltilmiş dosyayı yeniden seçin; PDF önizleme gibi görünecektir.</li><li><strong>PDF Olarak Kaydet (Yazdır)</strong> düğmesine tıklayın. Tarayıcınızın yazdırma penceresi tüm web sayfası yerine yalnızca belgeyle açılır.</li><li>Pencerede fiziksel bir yazıcı yerine hedef ya da yazıcı olarak <strong>PDF Olarak Kaydet</strong> seçeneğini seçin.</li><li>Pencerede kâğıt boyutunu, yönü ve kenar boşluklarını denetleyin; tarayıcının kendi üst ve alt bilgileri görünürse kapatın.</li><li>Kaydet'e tıklayıp klasör ve dosya adı seçin, sonra göndermeden önce biten PDF'yi bir kez açıp her sayfanın doğru göründüğünü doğrulayın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Word'den PDF'e dönüştürücü gerçekten ücretsiz mi?</summary><p>Evet. Belge dönüştürmek tamamen ücretsizdir; kayıt gerekmez, bu sitenin koyduğu sayfa sınırı yoktur ve PDF'nize filigran eklenmez. Gerektiği kadar belge dönüştürebilirsiniz.</p></details><details><summary>Belgem bir sunucuya yükleniyor mu?</summary><p>Hayır. .docx dosyanız kendi tarayıcınızın içinde okunup gösterilir ve PDF tarayıcınızın yazdırma işleviyle oluşturulur. İlk seferde yalnızca belge okuyucu kitaplığı genel bir CDN'den indirilir; belgenizin kendisi cihazınızdan hiç ayrılmaz.</p></details><details><summary>Doğrudan indirme yerine neden yazdırma penceresi açılıyor?</summary><p>Çünkü PDF, tarayıcınızın yerleşik “PDF Olarak Kaydet” yazıcısıyla üretilir; bu güvenilirdir ve metni seçilebilir tutar. PDF Olarak Kaydet (Yazdır) düğmesine tıklamak o pencereyi yalnızca belgenizle açar; dosyayı almak için orada PDF Olarak Kaydet'i seçin.</p></details><details><summary>Eski .doc dosyalarını dönüştürebilir miyim?</summary><p>Doğrudan hayır. Bu araç yalnızca modern .docx biçimini okur. Eski bir .doc dosyasını bir kez Microsoft Word, LibreOffice ya da Google Dokümanlar'da açın, .docx olarak kaydedin ya da dışa aktarın, sonra o dosyayı burada dönüştürün.</p></details><details><summary>Biçimlendirmem dönüşümde korunacak mı?</summary><p>Çoğunlukla. Başlıklar, kalın ve italik metin, listeler, tablolar ve resimler genellikle Word'deki gibi görünür. Çok karmaşık düzenler, yüzen metin kutuları, alışılmadık yazı tipleri ve izlenen değişiklikler kayabilir; bu yüzden kaydetmeden önce önizlemeyi denetlemek önemlidir.</p></details><details><summary>PDF neden Word'den farklı görünüyor?</summary><p>Önizleme Microsoft Word'ün kendisiyle değil bir tarayıcı kitaplığıyla oluşturulur; bu yüzden satır aralığı, yazı tipi değişimi ve tablo düzeni biraz farklı olabilir. Önizlemede gördüğünüz PDF'nin içereceğidir, sonucu orada değerlendirin.</p></details><details><summary>Birkaç belgeyi aynı anda dönüştürebilir miyim?</summary><p>Araç bir seferde bir belge işler. Her .docx dosyasını ayrı dönüştürün; sonra birleştirmeniz gerekirse biten PDF'leri bu sitedeki PDF Birleştirici aracıyla birleştirin.</p></details><details><summary>Telefonda çalışır mı?</summary><p>Evet, modern bir mobil tarayıcıda; yazdırma penceresi farklı görünse de yazdırma ya da paylaşma seçeneklerinden “PDF Olarak Kaydet”i seçmeniz gerekebilir. Uzun belgelerde masaüstü tarayıcı kâğıt boyutu ve kenar boşlukları üzerinde daha çok denetim verir.</p></details><details><summary>Önizleme neden boş ya da hata gösteriyor?</summary><p>Dosya bozuk, parolayla korunmuş ya da adına karşın gerçekten .docx olmayabilir. Word ya da Google Dokümanlar'da açıp yeni bir .docx kopyası kaydetmeyi deneyin. Yavaş bağlantı ilk kullanımda okuyucu kitaplığını da geciktirebilir.</p></details><details><summary>PDF'mdeki metin seçilebilir olacak mı?</summary><p>Genellikle evet. PDF taranmış resimler yerine gösterilen metinden yazdırıldığı için metni genellikle seçebilir, kopyalayabilir ve arayabilirsiniz. Asıl belgede resimlerin içinde olan metin o resimlerin parçası olarak kalır.</p></details><details><summary>PDF hangi kâğıt boyutunu kullanacak?</summary><p>Tarayıcınızın yazdırma penceresinde seçilen boyutu, çoğunlukla A4 ya da Letter. Belge farklı bir boyut için tasarlandıysa kaydetmeden önce pencerede uyan kâğıt boyutunu ve yönü ayarlayın; yoksa sayfalar garip ölçeklenebilir ya da kırılabilir.</p></details><details><summary>Asıl Word dosyasını saklayayım mı?</summary><p>Evet. PDF paylaşma ve arşiv içindir, ama PDF'yi sonra düzenlemek Word'ü düzenlemekten çok daha zordur. .docx dosyasını düzenlenebilir ana kopya olarak saklayın ve düzenin yaptığınız gibi kalmasını istediğinizde PDF'yi gönderin.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Word’den PDF’e — Tam Kılavuz</h2>
+<h3>Bu dönüştürücü gerçekte ne yapar</h3>
+<p>Bu araç bir Word belgesini hiçbir yere göndermeden PDF'ye çevirir. Bir .docx dosyası seçtiğinizde belge okuyucu kitaplığı onu sayfanın içinde biçimlendirilmiş bir önizleme olarak gösterir — başlıklar, paragraflar, listeler, tablolar ve resimler sayfalar hâlinde dizili. <strong>PDF Olarak Kaydet (Yazdır)</strong> düğmesine tıkladığınızda sayfa o önizlemeyi ayırır ve tarayıcınızın yazdırma penceresini açar; orada “PDF Olarak Kaydet” son dosyayı yazar.</p>
+<p>Bu iki adımlı tasarım kasıtlıdır. Önizleme kanıtınızdır: gördüğünüz, PDF'nin içereceğidir; kaymış bir tablo ya da eksik bir resim dosyayı e-postayla gönderdikten sonra değil, kaydetmeden <em>önce</em> görünür. PDF tarayıcının kendi yazdırma motoruyla yapıldığı için metin bir sayfanın resmi yerine gerçek, seçilebilir metin olarak kalır. Böylece sonucu onaylamadan önce görme güvencesini de kazanırsınız.</p>
+<h3>Word belgelerinin neden dönüştürülmesi gerekir</h3>
+<p>.docx dosyası tasarım gereği düzenlenebilir ve paylaşırken sorun tam da budur. Alıcının Word sürümü, yazı tipleri ve ayarları özenli düzeninizi yeniden akıtabilir; metni de yanlışlıkla ya da başka türlü değiştirebilirler. PDF sayfayı dondurur: telefonda, Windows dizüstünde ve bir baskı merkezinin bilgisayarında aynı görünür ve Word kurulu olmadan her yerde açılır.</p>
+<p>Bu yüzden iş başvuruları, faturalar, sözleşmeler, ödevler ve son raporlar PDF olarak gönderilir. Word dosyası düzenlemenin kolay olduğu çalışma ana kopyanız olarak kalır; PDF, kararlılığın önemli olduğu yayınlanmış kopyadır. Son bir düzeltme okumasından sonra, en sonda dönüştürmek bu aracın kurulduğu iş akışıdır. Belge ne kadar resmîyse, alıcının onu sizin gördüğünüz gibi görmesi o kadar değerlidir.</p>
+<p>Daha az görünen bir yarar daha var: PDF sürüm çoğalmasını durdurur. Bir Word dosyası gönderdiğinizde her alıcı hafifçe değiştirilmiş bir kopya kaydedip geri gönderebilir; belge, hangisinin en yeni olduğunu kimsenin bilmediği yarışan kopyalara ayrılır. PDF ise herkesin okuduğu ve kimsenin yanlışlıkla düzenlemediği tek, sabit bir kopya olarak ulaşır; düzenleme yalnızca sizde, .docx dosyasında kalır. Üniversitelerin ve işverenlerin PDF'de ısrar etmesinin nedeni tam budur: başvuranlar arasında adil karşılaştırma, değerlendiricinin sayfaları sahibinin tasarladığı gibi görmesini gerektirir, programının yeniden dizdiği gibi değil.</p>
+<h3>DOCX ile DOC karşılaştırması: biçim önemlidir</h3>
+<p>Modern Word dosyaları .docx ile biter ve altında belgenin metnini, stillerini ve medyasını tanımlayan XML'in zip arşividir. Bir tarayıcı kitaplığının dosyayı Microsoft Word olmadan okuyup göstermesini sağlayan bu açık yapıdır. Word 2007 öncesinde kullanılan eski .doc biçimi, tarayıcı araçlarının güvenilir biçimde çözümleyemediği ikili bir biçimdir; bu yüzden dönüştürücü onu kabul etmez.</p>
+<p>Dosyanız .doc ile bitiyorsa Word, LibreOffice Writer ya da Google Dokümanlar'da açıp önce .docx olarak bir kopya kaydedin — belgenin kendisi değişmez, yalnızca kabı değişir. Aynı öğüt diğer paketlerin dosyaları için de geçerlidir: .docx olarak dışa aktarın ya da kaydedin, sonra dönüştürün. Bir .doc dosyasını elle .docx diye yeniden adlandırmak işe yaramaz, çünkü içerik hâlâ eski ikili biçimdir.</p>
+<h3>Korunan biçimlendirme — ve kayabilecekler</h3>
+<p>Günlük biçimlendirme iyi yolculuk eder: başlık stilleri, kalın, italik ve altı çizili, madde işaretli ve numaralı listeler, basit tablolar, satır içi resimler ve temel hizalama önizlemede Word'deki gibi görünür. Çoğu kişinin dönüştürdüğü mektuplar, denemeler, özgeçmişler ve raporlar için sonuç temiz ve sadıktır; önizleme kaydetmeden önce bunu doğrulamanızı sağlar.</p>
+<p>Farkların göründüğü yer karmaşık belgelerdir. Yüzen metin kutuları, çok sütunlu gazete düzenleri, SmartArt, gömülü grafikler, izlenen değişiklikler ve yorumlar ile boş paragraflarla kurulmuş kesin aralık farklı görünebilir; çünkü tarayıcı oluşturucusu Word'ü yaklaştırır, kopyalamaz. Bir belge o özelliklere dayanıyorsa düzeni Word'de sadeleştirin — el aralığı yerine stiller kullanın — ve önizlemeyi yeniden denetleyin.</p>
+<h3>Yazı tipleri: düzen değişiminin sessiz nedeni</h3>
+<p>Belge istediği yazı tiplerini adlandırır, ama PDF yalnızca oluşturulduğu yerde bulunan yazı tiplerini kullanabilir. Belgeniz cihazınızda olmayan bir yazı tipi kullanırsa tarayıcı benzerini koyar ve her yazı tipinin harf genişlikleri biraz farklı olduğundan satırlar yeni yerlerde kırılır, tablolar büyüyebilir ya da küçülebilir. Dönüştürülmüş bir belgenin “neredeyse doğru” görünmesinin en yaygın nedeni budur.</p>
+<p>İki alışkanlık yazı tipi sorunlarının çoğunu önler. Dönüştüreceğiniz belgelerde yaygın bulunan yazı tipleri kullanın ya da önizlemeyi dönüştürdüğünüz cihazın kendisinde denetleyin, çünkü önemli olan o oluşturmadır. Bir başlık önizlemede iki satıra kırılırsa PDF'de de kırılacaktır — Word'de kısaltın ya da boyutunu küçültün, sonra dosyayı yeniden seçin. Yazı tipi belgenin kimliğinin parçasıysa dönüşümü o yazı tipine sahip bir cihazda deneyin.</p>
+<p>Belge iki dildeyse ya da Arap ve Latin yazı tiplerini birlikte içeriyorsa paragrafta yönü önizlemede özellikle dikkatle denetleyin. Karışık yönlü metinler — içinde İngilizce bir ad, sayı ya da bağlantı olan Arapça bir cümle — oluşturucu farklı olduğunda ilk kırılan şeydir; noktalama yanlış uca geçer ya da sayıların çevresindeki sözcük sırası tersine döner. Bunu önizlemede görürseniz PDF'de de görünecektir ve düzeltme, PDF üretildikten sonra onu onarmaya çalışmak değil, Word'de paragraf yönünü ve yön işaretlerini ayarlamaktır.</p>
+<h3>Tablolar, resimler ve listeler</h3>
+<p>Tablolar kenarlıkları, gölgelendirmeleri ve hücre metinleriyle görünür, ama çok geniş tablolar önizlemede ilk denetlenecek şeydir: yatay sayfa ya da dar kenar boşlukları için tasarlanmış bir tablo dikey sayfadan taşabilir. Resimler metne göre konumlarını korur; büyük resimler sayfa genişliğine ölçeklenir, böylece kocaman bir fotoğraf kenar boşluklarını patlatmaz, gerçi sonraki metni öbür sayfaya itebilir.</p>
+<p>Listeler — madde işaretleri ve numaralandırma — belgenin numaralandırma tanımlarından yeniden kurulur; bunlar bazen Word'den farklı yeniden başlar ya da girintilenir. Yalnızca ilk sayfayı değil önizlemenin tamamını kaydırın ve sayfa sonlarına dikkat edin: metni sonraki sayfada olan, sayfa altında sıkışmış bir başlık, dönüştürmeden önce Word'de sayfa sonuyla düzeltmeye değer. Bir dakikalık bu yavaş gözden geçirme, kusurlu bir kopya gönderme utancını önler.</p>
+<h3>Kâğıt boyutu, kenar boşlukları ve yazdırma penceresi</h3>
+<p>Son PDF'nin kâğıt boyutu ve kenar boşlukları yalnızca belgeden değil tarayıcınızın yazdırma penceresinden gelir. Pencere açıldığında hedefin <strong>PDF Olarak Kaydet</strong> olduğunu doğrulayın, sonra kâğıt boyutunu (çoğu belge için A4 ya da Letter), yönü ve kenar boşluklarını denetleyin. Önizleme sayfaları pencerede sıkışık ya da çok küçük görünürse kâğıt boyutu muhtemelen belgenin tasarımına uymuyordur.</p>
+<p>Tarayıcının kendi üst ve alt bilgilerini de arayın — tarayıcıların kenarlara yazdırmayı sevdiği tarih, sayfa başlığı ve URL. Yalnızca belgeniz görünsün diye o seçeneği kapatın. Arka plan grafikleri ters durumdur: belgeniz gölgeli kutular ya da renkli tablo başlıkları kullanır ve bunlar pencere önizlemesinde kaybolursa arka plan grafiklerini açın. Pencere önizlemesi son gerçektir; sayfa önizlemesine uyana kadar ayarlayın.</p>
+<h3>Gizlilik: belgeniz nereye gider</h3>
+<p>Belgeniz cihazınızdan hiç ayrılmaz. Seçtiğiniz dosyayı sekmedeki JavaScript okur, yerel gösterir ve tarayıcı PDF'ye yazdırır. Yükleme yok, dönüştürme sunucusu yok, bir yerde saklanan kopya yok — sekmeyi kapatmak her şeyi atar. Bu, aracı sözleşmeler, belgelere gömülü kimlik taramaları ve bir yabancının sunucusuna göndermeyeceğiniz diğer dosyalar için uygun yapar.</p>
+<p>Dürüst bir ayrıntı: aracı ilk kullandığınızda tarayıcınız açık kaynaklı docx-preview kitaplığını genel bir içerik dağıtım ağından (jsDelivr) indirir; tıpkı herhangi bir web sitesi için yazı tipleri ya da betikler yüklediği gibi. Kitaplık kodu <em>size</em> gelir; belgeniz hiçbir yere gitmez. O ilk yüklemeden sonra dönüştürmenin kendisi tamamen makinenizde çalışır.</p>
+<h3>Büyük belgeler ve başarım</h3>
+<p>Oluşturma cihazınızda gerçekleştiği için çok büyük belgeler — yüzlerce sayfa ya da yüksek çözünürlüklü resimlerle ağır dosyalar — özellikle telefonlarda daha uzun sürer ve daha çok bellek kullanır. Durum satırı okumanın ne zaman bittiğini ve belgenin hazır olduğunu söyler; dosyayı art arda seçmek yerine zaman verin, o yalnızca işi yeniden başlatır.</p>
+<p>Kocaman bir belge zorlanırsa Word'de parçalara bölün, her parçayı dönüştürün ve PDF'leri sonra PDF Birleştirici ile birleştirin. Kaydetmeden önce Word içinde aşırı büyük resimleri sıkıştırmak hem oluşturma hızına hem son PDF boyutuna yardım eder. Birkaç sayfadan birkaç düzineye olağan belgelerde, okuyucu kitaplığı yüklendikten sonra dönüştürme uygulamada anlıktır.</p>
+<p>Adlandırma üzerine son bir öğüt: PDF dosyasına “son” ya da “yeni2” gibi adlar yerine içeriğini ve tarihini tanımlayan bir ad verin, örneğin adınızın ardından belge türü. Onlarca dosya alan alıcı, dosyanızı bir ay sonra açık adıyla bulur; siz de indirilenler klasöründe bulursunuz. İyi bir ad, PDF'nin zaten var olma nedeni olan profesyonelliğin parçasıdır ve kaydetme sırasında yalnızca saniyeler tutar.</p>
+<h3>Biten PDF'yi denetlemek</h3>
+<p>Göndermeden önce kaydedilen PDF'yi her zaman bir kez açın. Her sayfayı çevirin: sondaki boş sayfaları, metninden ayrılmış başlıkları, garip bölünmüş tabloları ve düşük kalitede görünmüş resimleri arayın. Fare ya da parmakla bir cümle seçmeyi deneyin — seçilebilir metin PDF'nin gerçek metinden yazdırıldığını doğrular; bu, alıcıların onu arayabileceği anlamına da gelir.</p>
+<p>Dosya boyutunu da denetleyin. Metin belgesi alçakgönüllü bir PDF üretmelidir; beklenmedik kocaman dosya genellikle sıkıştırılmamış resimler, beklenmedik küçücük dosya sayfaların oluşturulamadığı anlamına gelebilir. Bir şey yanlışsa düzeltme PDF'de değil Word aslındadır ya da yazdırma ayarlarındadır: ayarlayın, dosyayı yeniden seçin ve yeni bir kopya kaydedin.</p>
+<h3>Yaygın sorunları gidermek</h3>
+<p>Boş önizleme ya da hata iletisi genellikle dosyanın okunabilir bir .docx olmadığı anlamına gelir: parolayla korunmuş, bozuk, yeniden adlandırılmış uzantılı gerçek bir .doc ya da kendi biçiminde kaydeden bir paketin belgesi olabilir. Word, LibreOffice ya da Google Dokümanlar'da açın, yeni bir .docx kopyası kaydedin ve onu deneyin. İlk kullanımda durum hiç değişmezse bağlantınızı denetleyin — okuyucu kitaplığının bir kez indirilmesi gerekir.</p>
+<p>Yazdırma penceresi yalnızca belge yerine tüm web sayfasını gösterirse iptal edip tarayıcının kendi yazdırma kısayolu yerine <strong>PDF Olarak Kaydet (Yazdır)</strong> düğmesine yeniden tıklayın; çünkü düğme sayfayı yalnızca belge yazdırılacak biçimde hazırlar. Hiçbir dosya seçilmemişse araç boş bir pencere açmak yerine önce bir .docx seçmenizi hatırlatır.</p>
+<h3>Baştan sona akıllıca bir iş akışı</h3>
+<p>Yapı öngörülebilir görünsün diye el kalın-ve-büyük metni yerine başlık stilleri kullanarak Word'de yazın ve düzenleyin. Düzeltme okuması yapın, sonra son .docx dosyasını burada seçip önizlemeyi bir yabancı gibi okuyun — ilk sayfa, tablolar, son sayfa. Doğru kâğıt boyutuyla ve tarayıcı üst bilgileri olmadan PDF olarak kaydedin, doğrulamak için PDF'yi açın ve ancak o zaman gönderin.</p>
+<p>İki dosyayı da saklayın: gelecek düzenlemeler için .docx, paylaştığınız sürüm olarak PDF. Bu sitedeki ilgili araçlar belge döngüsünün geri kalanını kapsar — bir PDF'nin metnini düzenlemeniz gerektiğinde PDF'den Word'e, biten PDF'leri birleştirmek için PDF Birleştirici ve sahip olduğunuz korunmuş dosyalar için PDF Kilidi Açma. Birlikte günlük belge işlerini yükleme ya da hesap olmadan hallederler. Dosyalarınızı açıkça adlandırın ki düzenlenebilir kopyalar yayınlanmış olanlarla karışmasın.</p>
+<p>Her dönüşümde sabit alışkanlıklar edinin: tam önizleme, kâğıt boyutu, üst bilgileri kapatma, çıktıyı açma, sonra gönderme. Bu adımlar düşünmeden yaptığınız bir düzene dönüşünce utandırıcı hatalar — son bir boş sayfa, resmî bir sözleşmenin üstünde tarayıcı üst bilgisi, kesilmiş bir tablo — ortadan kalkar; bunlar ancak dosya, görüşünü önemsediğiniz kişiye ulaştıktan sonra görünür. Denetime harcadığınız bir dakika, bir özür iletisi ve düzeltilmiş kopyadan çok daha ucuzdur.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./pdf-to-word.html" data-search="PDF’den Word’e Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır. pdf to word"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-to-word"/></svg></div><h3>PDF’den Word’e</h3><p>Herhangi bir PDF’den metni çıkarın ve düzenlenebilir bir Word belgesi alın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./pdf-unlock.html" data-search="PDF Kilidini Kaldır PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır. pdf unlock"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-unlock"/></svg></div><h3>PDF Kilidini Kaldır</h3><p>PDF dosyalarından sahip şifresini tarayıcınızda kaldırın — yüklemesiz, yerel çalışır.</p></a><a class="tool-card" href="./pdf-merger.html" data-search="PDF Birleştir Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli. pdf merger"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pdf-merger"/></svg></div><h3>PDF Birleştir</h3><p>Birden çok PDF dosyasını seçtiğiniz sırada tek bir belgede birleştirin. Tarayıcınızda ücretsiz ve gizli.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>

@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
+          {
+            "@type": "Question",
+            "name": "Karakter sayacı ücretsiz mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Sayım tamamen ücretsizdir; kayıt yoktur ve kontrol ettiğiniz metin miktarına ya da sıklığına sınır yoktur. Bu sitedeki her araç aynı biçimde ücretsizdir; filigran ya da premium katman yoktur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bu araç tam olarak ne sayar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yazarken canlı güncellenen üç şeyi: boşluklar ve satır sonları dahil toplam karakterler, bütün boşluk kaldırılmış karakterler ve satır sayısı. Kelime, cümle ya da paragraf saymaz; o sayılar için kelime sayacını kullanın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Boşluklar karakter sayılır mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İlk sayıda evet; her boşluk, sosyal platformlarda, SMS içinde ve çoğu form alanında olduğu gibi sayılır. İkinci sayı, bazı akademik ya da çeviri gereksinimleri gibi boşluğu dışarıda bırakan sınırlar için boşlukları, sekmeleri ve satır sonlarını kaldırır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Satırlar nasıl sayılır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Satır sonlarıyla. Boş metin bir satır gösterir, her Enter bir tane daha ekler ve en sondaki Enter fazladan boş satır oluşturur. Kutuda görsel olarak sarılan uzun cümleler Enter basana kadar tek satır kalır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Emojiler nasıl sayılır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Birçok emoji burada iki karakter sayılır; çünkü sayaç metni JavaScript dilinin sakladığı gibi UTF-16 birimleriyle ölçer. Bayraklar dört, aile grupları gibi birleşik emojiler birkaç tane daha sayılır. Emoji ekledikten sonra toplamı her zaman kontrol edin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Urduca, Arapça ve başka yazıları doğru sayar mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Urduca, Arapça, Hintçe, Çince ve benzer yazılardaki harfler genellikle birer karakter sayılır. Sesli harf işaretleri ya da harfe eklenen vurgular gibi birleştirici işaretler ayrı sayılır; bu, birçok platformun ve veritabanının uzunluğu ölçme biçimiyle eşleşir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yaygın karakter sınırları nelerdir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bilinen örnekler arasında X gönderisi için 280 karakter, Threads için 500, Instagram açıklaması için 2.200, LinkedIn gönderisi için 3.000, YouTube başlığı için 100 ve meta açıklaması için yaklaşık 155 ile 160 bulunur. Sınırlar değişir; platformun kendisinde doğrulayın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sayımım başka araç ya da platformdan neden farklı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Araçlar farklı ölçer. Bazıları görünür simgeleri, başkaları saklanan birimleri sayar; bazıları satır sonunu bir, başkaları iki karakter sayar. Platformlar bağlantıları kısaltabilir ya da emojileri kendi yoluyla sayabilir. Sert sınırın altında küçük pay bırakın."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yapıştırabileceğim metin miktarına sınır var mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Araç sabit sınır koymaz ve yerel gerçekleştiği için uzun belgelerde bile sayım anındadır. Birkaç megabaytlık aşırı büyük yapıştırmalar tarayıcıyı yavaşlatabilir; ancak denemeler, makaleler ve raporlar kolayca yönetilir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Metnim özel mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Sayım tamamen tarayıcınızda JavaScript ile çalışır. Metniniz yüklenmez, saklanmaz ya da paylaşılmaz; bu, aracı taslaklar, özel iletiler, başvuru yanıtları ve gizli belgeler için güvenli yapar. Sekmeyi kapatmak her şeyi atar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "SMS uzunluğu için kullanabilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet, rehber olarak. Tek SMS bölümü temel GSM alfabesinde 160 karakter tutar; Urdu yazısı ya da emoji gibi Unicode karakterleri kullanıldığında yalnızca 70 tutar ve uzun iletiler bölümlere ayrılır. Özellikle simge ekledikten sonra toplam sayıyı izleyin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kelime sayısına ya da okuma süresine ihtiyacım olursa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kelime, cümle ve okuma süresini bildiren ilgili kelime sayacını kullanın. Karakter sayısı ile kelime sayısı farklı soruları yanıtlar: karakterler metnin alana ya da gönderiye sığıp sığmadığını, kelimeler deneme ya da makalenin uzunluk gereksinimini karşılayıp karşılamadığını belirler."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim güvende mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Boşluklar harf olarak sayılıyor mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Her iki sayı da gösterilir: boşluklu harfler ve boşluksuz harfler. Sosyal platformlar ve SMS boşlukları sayar; oysa bazı makale gereksinimleri onları dışlar — bu nedenle sınırınıza uyan sayıyı seçin."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ünlü platformların karakter sınırları nelerdir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "2026 itibarıyla: X/Twitter gönderileri 280 karakter, Instagram yorumları 2.200, Facebook gönderileri 63.206, LinkedIn gönderileri 3.000, YouTube başlıkları 100, meta açıklamaları yaklaşık 155–160 ve SMS bölümleri 160 (GSM) veya 70 (Unicode). Bu sayaç, tüm bu sınırlar içinde kalmanıza yardımcı olur."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Okuma süresi nasıl hesaplanır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Okuma süresi, sessiz okuma için yetişkin ortalaması olarak dakikada yaklaşık 200–250 kelime varsayar; konuşma süresi dakikada yaklaşık 130–150 kelime kullanır; bu, sunumların ve seslendirmelerin yaygın hızıdır. Kitleniz farklı olabilir; ancak bu, planlama için doğru bir tahmindir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Emojileri ve özel karakterleri doğru sayıyor mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet. Bu sayaç Unicode'u anlar; bu nedenle emojiler, işaretli harfler ve Latin olmayan alfabeler (Urdu, Arapça, Çince) her biri bir harf olarak sayılır — çok baytlı harfleri yanlış sayan basit sayaçların aksine."
-          }
-        }
-      ]
+        ]
     }
   ]
 }
@@ -121,8 +169,38 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg> Karakter Sayacı</h1><p>Yazılan veya yapıştırılan herhangi bir metin için harflerin, satırların ve boşluksuz sayımın canlı sayısını alın. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="character-counter"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Metninizi giriş alanına yapıştırın veya yazın — yazdıkça sayım otomatik başlar.</li><li>Canlı sayıları görün: harfler (boşluklu ve boşluksuz), kelimeler, cümleler, paragraflar ve satırlar.</li><li>Metninizin sesli okunmasının ne kadar süreceğini görmek için okuma süresi ve konuşma süresi tahminlerini kontrol edin.</li><li>Yayımlamadan önce fazla kullanılan kelimeleri yakalamak için anahtar kelime yoğunluğu panelini kullanın.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim güvende mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Boşluklar harf olarak sayılıyor mu?</summary><p>Her iki sayı da gösterilir: boşluklu harfler ve boşluksuz harfler. Sosyal platformlar ve SMS boşlukları sayar; oysa bazı makale gereksinimleri onları dışlar — bu nedenle sınırınıza uyan sayıyı seçin.</p></details><details><summary>Ünlü platformların karakter sınırları nelerdir?</summary><p>2026 itibarıyla: X/Twitter gönderileri 280 karakter, Instagram yorumları 2.200, Facebook gönderileri 63.206, LinkedIn gönderileri 3.000, YouTube başlıkları 100, meta açıklamaları yaklaşık 155–160 ve SMS bölümleri 160 (GSM) veya 70 (Unicode). Bu sayaç, tüm bu sınırlar içinde kalmanıza yardımcı olur.</p></details><details><summary>Okuma süresi nasıl hesaplanır?</summary><p>Okuma süresi, sessiz okuma için yetişkin ortalaması olarak dakikada yaklaşık 200–250 kelime varsayar; konuşma süresi dakikada yaklaşık 130–150 kelime kullanır; bu, sunumların ve seslendirmelerin yaygın hızıdır. Kitleniz farklı olabilir; ancak bu, planlama için doğru bir tahmindir.</p></details><details><summary>Emojileri ve özel karakterleri doğru sayıyor mu?</summary><p>Evet. Bu sayaç Unicode'u anlar; bu nedenle emojiler, işaretli harfler ve Latin olmayan alfabeler (Urdu, Arapça, Çince) her biri bir harf olarak sayılır — çok baytlı harfleri yanlış sayan basit sayaçların aksine.</p></details></div><div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2>Karakter ve kelime saymanın eksiksiz rehberi</h2><p>Karakter ve kelime sayımı, modern yazının büyük bölümlerini sessizce denetler: sınırdan üç harf uzun tweet, asgari kelimeden eksik kalan üniversite makalesi ve Google'ın cümlenin ortasında kestiği meta açıklama. Bu rehber, önemli sayıları, büyük platformların sınırlarını ve bunlar içinde sıkı yazmanın yolunu anlatır.</p><h3>Harfler ve kelimeler ve geri kalan her şey</h3><p><strong>Harfler</strong> Bunlar en ince sınırlardır — her harf, boşluk ve noktalama. Ve<strong>Kelimeler</strong> makaleler, akademik yazılar ve ödevler için önemlidir. Ve<strong>Cümleler ve paragraflar</strong> Yapıyı ortaya koyar: iki paragraflık 500 kelimelik duvar, on küçük paragraftan tamamen farklı okunur. Ve<strong>Okuma süresi</strong> Özet, sayıları kitlenin deneyimine dönüştürür — “5 dakikalık okuma” beklentileri hemen belirler. Profesyoneller tüm bu sayıları kontrol eder, yalnızca birini değil.</p><h3>Hatırlanmaya değer sınırlar</h3><p>Sosyal medya: X/Twitter 280 karakter, Threads 500, Instagram yorumları 2.200 (ancak “daha fazla”dan önce yalnızca yaklaşık 125 görünür), LinkedIn 3.000. Mesajlaşma: bir SMS bölümüne 160 GSM karakteri sığar; ancak Unicode kullanırsanız yalnızca 70 (emojiler veya Urdu/Arap alfabesi) — bir emoji, çok parçalı mesajlarda SMS fiyatını üç katına çıkarabilir. Web: başlık etiketleri yaklaşık 60 karakter gösterir, meta açıklamaları yaklaşık 155–160, YouTube başlıkları 100. Akademik: özetler genellikle 150–300 kelime; alıntıların sayılıp sayılmadığını kurumunuzun kurallarından kontrol edin.</p><h3>Sınırlar içinde yazma: pratik stratejiler</h3><p>Dolgu ifadelerini kesin (“in order to” ← “to” ve “due to the fact that” ← “because”). Zarf+fiil çiftleri yerine güçlü fiilleri tercih edin (“ran quickly” ← “sprinted”). Başlıklar için önemli kelimeleri başa koyun — kesilme sağdan olur. Mesajlar ve tweetler için “and” yerine “&amp;” yalnızca stilin izin verdiği yerde kullanın. Metni sesli okuyun: takılırsanız cümle sayıdan bağımsız olarak çok uzundur.</p><h3>Anahtar kelime yoğunluğu ve SEO</h3><p>Yoğunluk paneli, her kelimenin toplam kelimelere oranla kaç kez geçtiğini gösterir. Sihirli bir yüzde yoktur; ancak hedef kelimeniz her ikinci cümlede geçiyorsa metin hem insanlara hem de arama motorlarına tıkanmış görünecektir. Eşanlamlılarla doğal çeşitlilik getirin — ve modern SEO'nun, bir ifadenin tekrarı yerine konunun derinlemesine işlenmesini ödüllendirdiğini unutmayın.</p><h3>Gizlilik notu</h3><p>Metniniz — taslaklar, makaleler, özel mesajlar — tamamen tarayıcınızda sayılır ve asla bir yere aktarılmaz. Gizli belgeler için güvenlidir.</p></div><div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı yazarken kelimeleri, harfleri, cümleleri ve okuma süresini gerçek zamanlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, harfleri, cümleleri ve okuma süresini gerçek zamanlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html" data-search="Harf Biçimi Dönüştürücü Metni tek tıklamayla büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Ücretsiz. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Harf Biçimi Dönüştürücü</h3><p>Metni tek tıklamayla büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Ücretsiz.</p></a><a class="tool-card" href="./remove-duplicates.html" data-search="Yinelenen Satırları Kaldırın Listeden yinelenen satırları silin ve girdiyi anında sıralayın veya temizleyin. Ücretsiz. remove duplicates"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-remove-duplicates"/></svg></div><h3>Yinelenen Satırları Kaldırın</h3><p>Listeden yinelenen satırları silin ve girdiyi anında sıralayın veya temizleyin. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Araçtaki büyük metin kutusuna tıklayın. Boş başlar ve altındaki sayaç boş metnin sayılarını zaten gösterir.</li><li>Metninizi doğrudan yazın ya da Ctrl+V ile, Mac üzerinde Command+V ile başka uygulamadan yapıştırın. Sayım hemen başlar; basılacak düğme yoktur.</li><li>Toplam karakterler için ilk sayıyı okuyun. Girdiğiniz her harf, rakam, noktalama işareti, boşluk ve satır sonu bu sayıya dahildir.</li><li>Sınırınız boşluğu dışarıda bırakıyorsa boşluksuz etiketli ikinci sayıyı okuyun. Bu sayım için boşluklar, sekmeler ve satır sonları kaldırılır.</li><li>Satırlar için üçüncü sayıyı okuyun. Enter tuşunun her basışı yeni satır başlatır; bu yüzden sondaki satır sonu fazladan boş satır ekler.</li><li>İlgili sayıyı sınırınızla karşılaştırın; örneğin X gönderisi için 280 karakter, YouTube başlığı için 100 ya da form alanında gösterilen en yüksek değer.</li><li>Sığdırmak için yerinde düzenleyin. Kelimeleri silin ya da kısaltın ve güvenlik için küçük pay bırakarak sınırın güvenli altına inene kadar sayıların gerçek zamanlı düşüşünü izleyin.</li><li>Birçok emojinin bu sayaçta iki karakter sayıldığını, bayrakların ya da birleşik aile emojilerinin daha çok sayıldığını unutmayın; ekledikten sonra toplamı yeniden kontrol edin.</li><li>Uzunluk doğru olduğunda metni seçip gönderinize, formunuza ya da belgenize geri kopyalayın. Başka bir şey saymak için kutuyu temizleyin; yazdığınız hiçbir şey saklanmaz ya da bir yere gönderilmez.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Karakter sayacı ücretsiz mi?</summary><p>Evet. Sayım tamamen ücretsizdir; kayıt yoktur ve kontrol ettiğiniz metin miktarına ya da sıklığına sınır yoktur. Bu sitedeki her araç aynı biçimde ücretsizdir; filigran ya da premium katman yoktur.</p></details><details><summary>Bu araç tam olarak ne sayar?</summary><p>Yazarken canlı güncellenen üç şeyi: boşluklar ve satır sonları dahil toplam karakterler, bütün boşluk kaldırılmış karakterler ve satır sayısı. Kelime, cümle ya da paragraf saymaz; o sayılar için kelime sayacını kullanın.</p></details><details><summary>Boşluklar karakter sayılır mı?</summary><p>İlk sayıda evet; her boşluk, sosyal platformlarda, SMS içinde ve çoğu form alanında olduğu gibi sayılır. İkinci sayı, bazı akademik ya da çeviri gereksinimleri gibi boşluğu dışarıda bırakan sınırlar için boşlukları, sekmeleri ve satır sonlarını kaldırır.</p></details><details><summary>Satırlar nasıl sayılır?</summary><p>Satır sonlarıyla. Boş metin bir satır gösterir, her Enter bir tane daha ekler ve en sondaki Enter fazladan boş satır oluşturur. Kutuda görsel olarak sarılan uzun cümleler Enter basana kadar tek satır kalır.</p></details><details><summary>Emojiler nasıl sayılır?</summary><p>Birçok emoji burada iki karakter sayılır; çünkü sayaç metni JavaScript dilinin sakladığı gibi UTF-16 birimleriyle ölçer. Bayraklar dört, aile grupları gibi birleşik emojiler birkaç tane daha sayılır. Emoji ekledikten sonra toplamı her zaman kontrol edin.</p></details><details><summary>Urduca, Arapça ve başka yazıları doğru sayar mı?</summary><p>Urduca, Arapça, Hintçe, Çince ve benzer yazılardaki harfler genellikle birer karakter sayılır. Sesli harf işaretleri ya da harfe eklenen vurgular gibi birleştirici işaretler ayrı sayılır; bu, birçok platformun ve veritabanının uzunluğu ölçme biçimiyle eşleşir.</p></details><details><summary>Yaygın karakter sınırları nelerdir?</summary><p>Bilinen örnekler arasında X gönderisi için 280 karakter, Threads için 500, Instagram açıklaması için 2.200, LinkedIn gönderisi için 3.000, YouTube başlığı için 100 ve meta açıklaması için yaklaşık 155 ile 160 bulunur. Sınırlar değişir; platformun kendisinde doğrulayın.</p></details><details><summary>Sayımım başka araç ya da platformdan neden farklı?</summary><p>Araçlar farklı ölçer. Bazıları görünür simgeleri, başkaları saklanan birimleri sayar; bazıları satır sonunu bir, başkaları iki karakter sayar. Platformlar bağlantıları kısaltabilir ya da emojileri kendi yoluyla sayabilir. Sert sınırın altında küçük pay bırakın.</p></details><details><summary>Yapıştırabileceğim metin miktarına sınır var mı?</summary><p>Araç sabit sınır koymaz ve yerel gerçekleştiği için uzun belgelerde bile sayım anındadır. Birkaç megabaytlık aşırı büyük yapıştırmalar tarayıcıyı yavaşlatabilir; ancak denemeler, makaleler ve raporlar kolayca yönetilir.</p></details><details><summary>Metnim özel mi?</summary><p>Evet. Sayım tamamen tarayıcınızda JavaScript ile çalışır. Metniniz yüklenmez, saklanmaz ya da paylaşılmaz; bu, aracı taslaklar, özel iletiler, başvuru yanıtları ve gizli belgeler için güvenli yapar. Sekmeyi kapatmak her şeyi atar.</p></details><details><summary>SMS uzunluğu için kullanabilir miyim?</summary><p>Evet, rehber olarak. Tek SMS bölümü temel GSM alfabesinde 160 karakter tutar; Urdu yazısı ya da emoji gibi Unicode karakterleri kullanıldığında yalnızca 70 tutar ve uzun iletiler bölümlere ayrılır. Özellikle simge ekledikten sonra toplam sayıyı izleyin.</p></details><details><summary>Kelime sayısına ya da okuma süresine ihtiyacım olursa?</summary><p>Kelime, cümle ve okuma süresini bildiren ilgili kelime sayacını kullanın. Karakter sayısı ile kelime sayısı farklı soruları yanıtlar: karakterler metnin alana ya da gönderiye sığıp sığmadığını, kelimeler deneme ya da makalenin uzunluk gereksinimini karşılayıp karşılamadığını belirler.</p></details></div><div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2>Karakter Sayacı — eksiksiz rehber</h2>
+<p>Bu karakter sayacı, yazdığınız ya da yapıştırdığınız herhangi bir metin için üç canlı sayı verir: toplam karakterler, boşluksuz karakterler ve satır sayısı. Sayılar her tuş vuruşuyla güncellenir; bu yüzden düğmeye basmadan gönderiyi kısaltabilir, form alanını doldurabilir ya da yazarken başlığı kontrol edebilirsiniz. Karakter sınırları sosyal gönderileri, kısa iletileri, arama listelerini, başvuru formlarını ve başlıkları sessizce yönetir; tahmin etmek genellikle reddedilen form ya da kesilmiş cümle demektir. Burada tarayıcının ölçtüğü tam uzunluğu özel olarak görürsünüz; çünkü metniniz cihazınızı asla terk etmez. Sınırı aşmadan önce sayıyı görmek, son anda düzeltme yapmaktan çok daha kolaydır.</p>
+<h3>Bu karakter sayacı ne gösterir</h3>
+<p>Araç üç sayı bildirir ve her tuş vuruşunda günceller: toplam karakterler, boşluksuz karakterler ve satırlar. Toplam karakterler kutudaki kesinlikle her şeyi içerir: harfler, rakamlar, noktalama, boşluklar, sekmeler ve satır sonları. Boşluksuz sayı bütün boşluğu kaldırır; bazı deneme, çeviri ve veri girişi sınırlarının kullandığı ölçü budur. Satırlar Enter ile ayrılan satırları sayar; adresler, listeler, şiirler, kod parçaları ve satır sınırlayan form alanları için önemlidir. Bilinçli olarak düğme yoktur: yapıştırın, bakın, düzenleyin ve sayılar izlesin. Kelime ya da cümle sayıyormuş gibi de yapmaz; onlar kelime sayacının yönettiği farklı ölçülerdir.</p>
+<p>Pratik bir gözden geçirme akışı, önce metnin tamamını yapıştırmak ve herhangi bir düzeltmeden önce üç sayıyı birlikte okumaktır. Toplam sınırın biraz üzerindeyse çift boşlukları ve boş satırları arayın; çünkü kaldırmak anlamı değiştirmez. Sınırın çok üzerindeyse sorun yapısaldır ve dağınık kelimeler değil bütün cümlelerin silinmesini ister. Satır sayısını beklediğinizle de karşılaştırın; sondaki gizli fazladan satır, sayı doğru görünmesine rağmen metni reddeden formla küçük farkı açıklayabilir. Bu sıra, gereksiz yeniden yazmaları önler ve düzeltmeyi hızlandırır.</p>
+<h3>Karakterler, kelimeler ve satırlar karşılaştırması</h3>
+<p>Karakterler uzunluğun en ince ölçüsüdür ve bilgisayarların uyguladığı ölçüdür; çünkü depolama ve görüntü alanı karakter karakter tüketilir. Kelimeler içerik hacmini ölçer ve 500 kelime gereksiniminin öz hakkında bir şey söylediği deneme ve makalelere uygundur. Satırlar dikey yapıyı ölçer: aynı paragraf, ekranda ne kadar sarılırsa sarılsın Enter basılana kadar tek satırdır. Bu ölçüleri karıştırmak gerçek sorunlar doğurur; metin kelime sınırını karşılarken özellikle uzun kelimeler, bağlantılar ya da etiketlerle karakter sınırını patlatabilir. Teslim etmeden önce sınırınızın gerçekten kullandığı ölçüyü kontrol etmek, böyle sayacın bütün amacıdır.</p>
+<h3>Sayım nasıl çalışır</h3>
+<p>Yüzeyin altında sayaç, metin uzunluğunu JavaScript dilinin sakladığı gibi UTF-16 kod birimleriyle okur. Olağan harfler, rakamlar, noktalama ve boşluklar birer birim kaplar; bu yüzden sade İngilizcede toplam elden sayacağınızla eşleşir. Boşluksuz sayı, boşluklar, sekmeler ve satır sonları dahil her boşluk karakterini silip yeniden ölçerek üretilir. Satırlar metni satır sonu karakterlerinden bölerek sayılır; boş metnin bir satır olmasının ve son Enter basışının boş satır eklemesinin nedeni budur. Hesaplama her giriş olayında yerel çalışır; bu yüzden anındadır ve metniniz hiçbir yere iletilmez.</p>
+<h3>Boşluklar, sekmeler ve satır sonları</h3>
+<p>Boşluk görünmezdir ancak seyrek olarak ücretsizdir. Sosyal platformlar, SMS ve neredeyse bütün form alanları her boşluğu sınıra sayar; satır sonu genellikle bir karakter, onu satır başı artı satır besleme olarak saklayan sistemlerde bazen iki karakter sayılır. Noktalardan sonraki çift boşluklar, satır sonlarındaki son boşluklar ve paragraflar arasındaki boş satırlar anlam eklemeden bütçe tüketir. Boşluksuz sayı uzunluğunuzun ne kadarının boşluk olduğunu gösterir; iki sayı arasındaki büyük fark temizlik önerir. Sınır dar olduğunda çift boşlukları ve gereksiz boş satırları kaldırmak en güvenli ilk kesimdir; çünkü okunabilirlik zar zor değişir.</p>
+<h3>Emojiler, vurgular ve birleştirici işaretler</h3>
+<p>Modern metin sade harflerden fazlasıdır. Birçok emoji iki UTF-16 birimi olarak saklanır ve bu yüzden burada iki karakter sayılır; bayrak dört sayılan iki bölgesel simgedir ve aile emojisi, çok daha fazla sayılan birkaç kişi simgesinin birleşimidir. Vurgulu harfler yazılışlarına bağlı olarak tek karakter ya da iki sayılan harf artı birleştirici vurgu olabilir. Urduca ve Arapça harfler genellikle birer kez sayılır; eklenen sesli işaretler ayrı sayılır. Bunların hiçbiri hata değildir; metnin nasıl saklandığını yansıtır. Pratik kural basittir: emojileri ve süslü metni önce ekleyin, sonra toplamı okuyun, önce değil.</p>
+<h3>Bilinmesi gereken sosyal medya sınırları</h3>
+<p>Her platform kendi tavanını belirler ve görünür kısım genellikle izin verilen toplamdan küçüktür. X gönderileri 280 karaktere, Threads 500 karaktere, Instagram açıklamaları katlamadan önce yalnızca ilk birkaç satır gösterilerek 2.200 karaktere, LinkedIn gönderileri 3.000 karaktere ve YouTube başlıkları arama sonuçlarında çok daha önce kesilerek 100 karaktere izin verir. Biyografiler ve kullanıcı adları daha da dardır. Sınırlar ve görüntü kuralları zamanla değiştiği için bu sayıları planlama rehberi sayın ve platformda doğrulayın. İş akışı yine aynı kalır: burada taslak hazırlayın, toplamı izleyin, önemli kelimeleri öne alın ve yalnızca sayı biraz yer kalarak sığdığında yapıştırın.</p>
+<h3>Başlıklar, meta açıklamaları ve arama sonuçları</h3>
+<p>Arama motorları kesin karakter sayısından çok görüntü genişliğiyle keser; ancak karakter sayıları pratik rehber olmaya devam eder. Başlık etiketleri kesilmeden önce genellikle yaklaşık 50 ile 60 karakter, meta açıklamaları yaklaşık 155 ile 160 karakter gösterir, mobilde daha az. Kelime ortasından kesilen başlık anlamını ve tıklama çekiciliğini yitirir; bu yüzden yazarlar başlıkları burada hazırlar, anahtar ifadeyi erken tutar ve yayımlamadan önce toplamı kontrol eder. Aynı disiplin, telefonların yalnızca 30 ile 40 karakter gösterebildiği e-posta konu satırlarına ve sert sınırlı reklam başlıklarına uygulanır. Önce saymak, yayımladıktan sonra kesilmeyi keşfetmekten ucuzdur.</p>
+<p>Başlığı saydıktan sonra yüksek sesle okumayı deneyin. Doğru sayı iyi başlığı garanti etmez; söylemekte zorlanıyorsanız ya da yeniden okumanız gerekiyorsa sınıra uymasına rağmen muhtemelen kalabalıktır. Başarılı başlık uygun uzunluğu anında açıklıkla birleştirir; böylece okuyucu arama sonuçlarında ya da posta listesinde konuyu tek bakışta anlar ve sondaki kesilmiş kelimeleri tahmin etmek zorunda kalmaz. Bu küçük sınama, yayımlamadan önce zayıf başlıkları yakalamanın en hızlı yoludur.</p>
+<h3>SMS ve mesajlaşma uzunluğu</h3>
+<p>Kısa iletiler bölümler halinde faturalanır ve teslim edilir. Temel GSM alfabesiyle tek bölüm 160 karakter tutar; o alfabenin dışında tek karakter ekleyin, Urduca ya da Arapça yazı, birçok simge ya da emoji, ileti Unicode kodlamasına geçer ve bölüm yalnızca 70 karakter tutar. Uzun metinler bölünüp yeniden birleştirilir, bazen bölüm başına küçük ek yükle; bu yüzden ileti tek süs simgesi yüzünden sessizce üç bölüm olabilir. Burada toplam sayıyı izlemek ve hangi karakterlerin Unicode başlattığını bilmek, özellikle toplu ya da iş mesajlaşmasında iletileri kısa, öngörülebilir ve ucuz tutmaya yardım eder.</p>
+<h3>Formlar, başvurular ve akademik sınırlar</h3>
+<p>Başvuru formları, sınav portalları ve teslim sistemleri karakter üst sınırlarını genellikle katı uygular: bir karakter fazla ve form bazen çalışmanızı kaybederek kaydetmeyi reddeder. Kişisel açıklamalar, özetler ve belirlenmiş soruların yanıtları sık kurbanlardır; çünkü yazarlar karakter değil kelime bildiren kelime işlemcide taslak hazırlar. Teslim etmeden önce taslağı buraya yapıştırmak boşluklar dahil gerçek uzunluğu ortaya çıkarır. Akademik kurallar boşlukların ve kaynakların sayılıp sayılmadığı konusunda değişir; iki sayının gösterilmesinin nedeni tam budur. Üst sınırın tam üzerine inmek yerine biraz altında bitirmeyi hedefleyin; çünkü alıcı sistem satır sonlarını ya da özel karakterleri biraz farklı sayabilir.</p>
+<h3>Sınır içinde sıkı yazmak</h3>
+<p>Metni sığdırmak için kesmek güvenilir hamleleri olan beceridir. Dolgu ifadelerini kaldırın: amacıyla yerine için, gerçeğinden dolayı yerine çünkü. Zarf çiftlerine güçlü fiilleri yeğleyin; hızlı koştu yerine fırladı. Giriş oyalanmalarını ve yinelenen noktaları silin, örnek listelerini en iyisine kısaltın ve kısa kelimenin aynı anlamı verdiği yerde uzun kelimeleri değiştirin. Başlıklar için anahtar kelimeleri öne taşıyın; böylece kesilme olursa en az önemli kısmı keser. Sayaç görünürken düzenleyin ve aşamalarla kesin, önce büyük yapısal kesimler, sonra kelime düzeyinde sıkılaştırma; sayı anlam zarar görmeden sığana kadar.</p>
+<h3>Sayılar araçlar arasında neden farklı</h3>
+<p>İki sayaç anlaşamazsa hiçbiri zorunlu olarak bozuk değildir; biraz farklı soruları yanıtlıyorlardır. Biri görünür simgeleri, öteki saklanan UTF-16 birimlerini sayabilir; bu yüzden emojiler ve bazı yazılar ayrılır. Biri satır sonunu tek, öteki iki karakter sayabilir. Platformlar bağlantıları sabit uzunluğa kısaltarak ya da belirli simgeleri özel sayarak kendi kurallarını ekler. Veritabanları ve programlama dilleri de farklıdır. Güvenli yaklaşım bu sayacı taslak için kullanmak, gösterdiğinde varış yerinin kendi sayacına saygı göstermek ve sert sınırın altında tam üst sınıra inmek yerine her zaman küçük pay bırakmaktır.</p>
+<h3>Gizlilik ve güvenli kullanım</h3>
+<p>Her şey tarayıcınızda sayılır. Yazdığınız ya da yapıştırdığınız metin asla yüklenmez, saklanmaz, kaydedilmez ya da paylaşılmaz ve sekmeyi kapatmak onu tamamen atar. Bu gizlilik önemlidir; çünkü insanların ölçtüğü metinler genellikle duyarlıdır: iş başvuruları, kişisel açıklamalar, özel iletiler, yayımlanmamış taslaklar, hukuki ifadeler ve gizli belgeler. Metni sunucuya gönderen sayaç risk olurdu; bu, hiç almadığı şeyi sızdıramaz. Yüklendikten sonra yavaş bağlantıda da çalışır ve hesap gerektirmez. Kelime sayısı, cümleler ve okuma süresi için ilgili kelime sayacını kullanın; metni sınırlara sığdırmak için önemli olan bu üç canlı sayıdır.</p>
+<p>Aynı metinde iki dilde yazarken her dilin bütçeyi kendi yoluyla tükettiğine dikkat edin. Kısa bir Türkçe cümle, ekler nedeniyle beklediğinizden uzun olabilir; uzun bağlantı gönderi sınırının yarısını yutabilir. Bu yüzden etiketler, bağlantılar ve emojiler dahil yayımlanacak son metnin tamamını yapıştırın ve ilk taslağın sayımına güvenmeyin. Sınır katıysa en az iki ya da üç karakter pay bırakın; çünkü alıcı platform satır sonunu ya da simgeyi bu sayaçtan biraz farklı sayabilir ve son anda reddedilmek can sıkıcıdır.</p>
+</div>
+<div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html" data-search="Kelime Sayacı yazarken kelimeleri, harfleri, cümleleri ve okuma süresini gerçek zamanlı sayın. Ücretsiz. word counter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, harfleri, cümleleri ve okuma süresini gerçek zamanlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html" data-search="Harf Biçimi Dönüştürücü Metni tek tıklamayla büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Ücretsiz. case converter"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Harf Biçimi Dönüştürücü</h3><p>Metni tek tıklamayla büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Ücretsiz.</p></a><a class="tool-card" href="./remove-duplicates.html" data-search="Yinelenen Satırları Kaldırın Listeden yinelenen satırları silin ve girdiyi anında sıralayın veya temizleyin. Ücretsiz. remove duplicates"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-remove-duplicates"/></svg></div><h3>Yinelenen Satırları Kaldırın</h3><p>Listeden yinelenen satırları silin ve girdiyi anında sıralayın veya temizleyin. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-character-counter-online.html" data-search="Çevrimiçi ücretsiz karakterler nasıl sayılır (2026 rehberi) | Ücretsiz Gizlilik Araçları Ücretsiz karakter sayacıyla karakterleri, boşlukları ve satırları gerçek zamanlı sayın. Adım adım rehber — tweetler, biyografiler, makaleler, meta başlıklar ve SMS sınırları için idealdir. ../blog/how to character counter online"><h3>Çevrimiçi ücretsiz karakterler nasıl sayılır (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz karakter sayacıyla karakterleri, boşlukları ve satırları gerçek zamanlı sayın. Adım adım rehber — tweetler, biyografiler, makaleler, meta başlıklar ve SMS sınırları için idealdir.</p></a><a class="tool-card" href="../blog/how-to-count-words-online.html" data-search="Çevrimiçi ücretsiz kelimeler nasıl sayılır (2026 rehberi) | Ücretsiz Gizlilik Araçları Çevrimiçi ücretsiz kelimeleri, harfleri, cümleleri ve okuma süresini sayın. Makaleler, SEO, sosyal medya ve yayıncılık için eksiksiz 2026 kelime sayımı rehberi — kayıtsız. ../blog/how to count words online"><h3>Çevrimiçi ücretsiz kelimeler nasıl sayılır (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz kelimeleri, harfleri, cümleleri ve okuma süresini sayın. Makaleler, SEO, sosyal medya ve yayıncılık için eksiksiz 2026 kelime sayımı rehberi — kayıtsız.</p></a><a class="tool-card" href="../blog/how-to-case-converter-online.html" data-search="Çevrimiçi ücretsiz metnin harf biçimini nasıl değiştirirsiniz (2026 rehberi) | Ücretsiz Gizlilik Araçları Ücretsiz harf biçimi dönüştürücüyle metni büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Yazarlar, öğrenciler, blogcular ve programcılar için örnekli adım adım rehber. ../blog/how to case converter online"><h3>Çevrimiçi ücretsiz metnin harf biçimini nasıl değiştirirsiniz (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Ücretsiz harf biçimi dönüştürücüyle metni büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Yazarlar, öğrenciler, blogcular ve programcılar için örnekli adım adım rehber.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>

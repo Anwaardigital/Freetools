@@ -56,55 +56,103 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bu gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "HTML kodlama gerçekte ne yapar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HTML kodlama, &lt; ve &gt; ve &amp; ve tırnaklar gibi özel karakterleri &amp;lt; ve &amp;gt; ve &amp;amp; ve &amp;quot; ve &amp;#39; gibi HTML varlıklarına dönüştürür. Bu, tarayıcının metninizi etiket saymasını engeller; bu, web sayfasında kullanıcı girdisi veya kod örnekleri gösterirken gereklidir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kod çözmek yerine ne zaman kodlamalıyım?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HTML içinde kod veya ham metni güvenli göstermek istediğinizde kodlayın — ör. bir derste &lt;div&gt;'i görünür metin olarak göstermek. Ve varlık kodlanmış metniniz (ör. &amp;amp;) olduğunda ve düzenleme veya işleme için asıl karakterleri geri istediğinizde kodunu çözün."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bu, XSS saldırılarından korur mu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HTML'e eklemeden önce kullanıcı girdisini kodlamak, siteler arası betik çalıştırma (XSS) karşıtı standart savunmalardan biridir. Ancak doğru XSS koruması bağlama da bağlıdır (HTML metni, öznitelikler ve JavaScript) — yalnızca kodlama, güvenilmez veri için tam güvenlik çözümü değildir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Hangi karakterler kodlanır?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HTML'de anlamı olan beş karakter kodlanır: ve işareti (&amp;), küçüktür (&lt;), büyüktür (&gt;), çift tırnak ve tek tırnak. Standart oldukları yerlerde adlandırılmış varlıklar kullanılır (&amp;amp; ve &amp;lt; ve &amp;gt; ve &amp;quot;) ve geri kalanında sayısal varlıklar."
-          }
-        }
-      ]
+                {
+                        "@type": "Question",
+                        "name": "HTML Kodlayıcı ücretsiz mi?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Evet, tamamen ücretsizdir; kayıt yok ve ne kadar metin kodlayıp çözebileceğinize dair sınır yok. Projeniz ne kadar gerektiriyorsa kullanın."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Kodum gizli mi?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Evet. Kodlama ve çözme tarayıcınızda JavaScript ile yerel olarak olur. Metniniz ve kodunuz asla bir sunucuya yüklenmez, bu yüzden yayınlanmamış ya da müşteri işi için güvenlidir."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Kodlayıcı hangi karakterleri çevirir?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Tam beş: & olur &amp;, < olur &lt;, > olur &gt;, çift tırnak olur &quot; ve tek tırnak olur &#39;. Vurgulu ve İngilizce olmayan harfler dahil diğer bütün karakterler değişmeden geçer."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Ve işareti neden önce çevrilir?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Çünkü her varlık kendisi ve işaretiyle başlar. < önce çevrilip sonra ve işaretleri kaçırılsaydı yeni &lt;, &amp;lt; olur ve yanlış görünürdü. & işaretini önce kaçırmak her çeviriyi temiz ve tek tutar."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Çözme gerçek HTML etiketlerine ne yapar?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Çözme girişi HTML olarak ayrıştırır ve metnini döndürür, bu yüzden gerçek etiketler kaldırılır ve yalnızca metinleri kalır. Örneğin bir kelimenin çevresindeki kalın etiketi çözmek yalnızca kelimeyi döndürür, kodlanmış varlıklar ise görünür karakter olur."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Çift kodlama nedir ve nasıl kaçınırım?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Çift kodlama, zaten kodlanmış metni yeniden kodlamaktır; böylece &lt;, &amp;lt; olur ve ziyaretçiler “<” yerine “&lt;” görür. Metni çıktıladığınız anda bir kez kodlayarak ve kaynağın zaten kodlanmış olduğundan kuşku duyarsanız bir kez çözerek kaçının."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Kodlama sitemi XSS saldırılarından korur mu?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Kullanıcı girişini göstermeden önce kodlamak, siteler arası betiklemeye karşı temel savunmadır, çünkü kodlanmış köşeli ayraçlar etiket başlatamaz. Ama bağlam önemlidir: JavaScript, CSS ya da URL içindeki değerler kendi kodlamalarını ister ve bir miktar HTML'ye izin vermeniz gerektiğinde kodlama uygun bir temizleyicinin yerine geçmez."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "İngilizce olmayan metni varlıklara kodlamalı mıyım?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Modern UTF-8 sayfada hayır. Sayfa UTF-8 bildiriyorsa Urduca, Arapça, Hintçe ve vurgulu Latince karakterler doğrudan yazılabilir. Varlıklar beş özel karakter için gerekir, olağan harfler için değil."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Adlandırılmış ve sayısal varlıklar arasındaki fark nedir?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Adlandırılmış varlıklar kelime kullanır; küçüktür işareti için &lt; gibi. Sayısal varlıklar kod noktası kullanır; ondalıkta &#60; ya da onaltılıkta &#x3C; gibi. Tarayıcılar üç biçimi de anlar; bu kodlayıcı adlandırılmış biçimleri üretir, tek tırnak için &#39; dahil."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Bütün bir HTML dosyasını tek seferde kodlayabilir miyim?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Evet, istediğiniz kadar yapıştırın. Dönüşüm basit metin değiştirmedir, bu yüzden işaretlemenin tam sayfası anında kodlanır. Sonucun kodu çalıştırmak için değil göstermek için olduğunu unutmayın."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Çözülmüş metnim biçimlendirmesini neden yitiriyor?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Çünkü çözme yalnızca metin içeriğini döndürür. Gerçek satır sonu karakterleri olan satır kırılmaları kalır ama etiketler, öznitelikler ve biçimlendirme atılır. İşaretlemeyi geri istiyorsanız gerçek HTML yerine varlık metnini çözün."
+                        }
+                },
+                {
+                        "@type": "Question",
+                        "name": "Bu, URL ya da Base64 kodlamasından nasıl farklıdır?",
+                        "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "HTML kodlaması metni web sayfası içinde göstermeyi güvenli yapar. URL kodlaması metni web adresi içinde güvenli yapar ve Base64 ikili veriyi düz metin olarak gösterir. Farklı sorunları çözerler ve birbirlerinin yerine geçmezler."
+                        }
+                }
+        ]
     }
   ]
 }
@@ -121,8 +169,47 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-html-encoder"/></svg> HTML Kodlayıcı</h1><p>Kod parçacıkları veya kullanıcı girdisi için HTML varlıklarını güvenli şekilde kodlayın veya kodunu çözün. Ücretsiz.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="html-encoder"></div>
-<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Giriş kutusuna ham HTML kodu yapıştırın veya yazın — içinde &lt; veya &gt; veya &amp; veya tırnak bulunan her şey.</li><li>Özel karakterleri güvenli HTML varlıklarına dönüştürmek için Kodla'yı seçin (ör. &lt;, &amp;lt; olur) veya varlıkları yeniden sıradan karakterlere dönüştürmek için Kodunu Çöz'ü seçin.</li><li>Metninizi tarayıcınızda anında işlemek için Kodla veya Kodunu Çöz düğmesine tıklayın.</li><li>Sonucu tek tıklamayla kopyalayın veya projenizde kullanım için .txt dosyası olarak indirin.</li></ol></div>
-<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>Bu gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir; limitsiz, kayıtsız ve filigransızdır.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>HTML kodlama gerçekte ne yapar?</summary><p>HTML kodlama, &lt; ve &gt; ve &amp; ve tırnaklar gibi özel karakterleri &amp;lt; ve &amp;gt; ve &amp;amp; ve &amp;quot; ve &amp;#39; gibi HTML varlıklarına dönüştürür. Bu, tarayıcının metninizi etiket saymasını engeller; bu, web sayfasında kullanıcı girdisi veya kod örnekleri gösterirken gereklidir.</p></details><details><summary>Kod çözmek yerine ne zaman kodlamalıyım?</summary><p>HTML içinde kod veya ham metni güvenli göstermek istediğinizde kodlayın — ör. bir derste &lt;div&gt;'i görünür metin olarak göstermek. Ve varlık kodlanmış metniniz (ör. &amp;amp;) olduğunda ve düzenleme veya işleme için asıl karakterleri geri istediğinizde kodunu çözün.</p></details><details><summary>Bu, XSS saldırılarından korur mu?</summary><p>HTML'e eklemeden önce kullanıcı girdisini kodlamak, siteler arası betik çalıştırma (XSS) karşıtı standart savunmalardan biridir. Ancak doğru XSS koruması bağlama da bağlıdır (HTML metni, öznitelikler ve JavaScript) — yalnızca kodlama, güvenilmez veri için tam güvenlik çözümü değildir.</p></details><details><summary>Hangi karakterler kodlanır?</summary><p>HTML'de anlamı olan beş karakter kodlanır: ve işareti (&amp;), küçüktür (&lt;), büyüktür (&gt;), çift tırnak ve tek tırnak. Standart oldukları yerlerde adlandırılmış varlıklar kullanılır (&amp;amp; ve &amp;lt; ve &amp;gt; ve &amp;quot;) ve geri kalanında sayısal varlıklar.</p></details></div><div class="tool-guide"><h2>HTML Kodlayıcı — eksiksiz rehber</h2><p>Web sayfasında ham kod veya kullanıcı üretimi metin göstermek kolay görünür, ama yanlış yerde bir <em>&lt;</em> düzeninizi tamamen bozabilir — veya daha kötüsü, güvenlik açığı açabilir. Bu HTML Kodlayıcı, özel karakterleri <strong>HTML varlıkları</strong> na dönüştürür; tarayıcının etiket saymak yerine tam anlamıyla gösterdiği güvenli metin temsilleri.</p><h3>Nasıl çalışır</h3><p>Kodla'ya tıklamak her anlamlı karakteri değiştirir: <em>&amp;</em> olur <em>&amp;amp;</em>, ve <em>&lt;</em> olur <em>&amp;lt;</em>, ve <em>&gt;</em> olur <em>&amp;gt;</em>, ve tırnaklar olur <em>&amp;quot;</em> veya <em>&amp;#39;</em>. Ve ve işareti her zaman önce kodlanır; çünkü onu sonda kodlamak, az önce oluşturulan varlıkları çift kodlar. Ve kod çözme bu işlemi tersine çevirir; varlıkları asıl karakterlerine geri dönüştürür.</p><h3>Yaygın kullanımlar</h3><p><strong>Blog yazma ve dersler:</strong> HTML, CSS veya JavaScript parçacıklarını <em>&lt;pre&gt;</em> veya <em>&lt;code&gt;</em> bloklar içinde okunabilir metin olarak gösterin; tarayıcı onları çalıştırmadan. <strong>Yorum sistemleri ve forumlar:</strong> Göstermeden önce kullanıcının gönderdiği içeriği kodlayın; böylece <em>&lt;script&gt;</em> yorum zararsız metin olarak görünür. <strong>E-posta şablonları:</strong> Birçok e-posta istemcisi ham açı ayraçlarını bozar; varlıklar yolculukta güvenli kalır. <strong>CMS içerik aktarımı:</strong> İçerik, metni farklı şekilde saklayan sistemler arasında aktarılırken varlıkların kodunu çözün.</p><h3>En iyi sonuçlar için ipuçları</h3><p>Çıktı noktasında bir kez kodlayın — önceden kodlanmış metni kodlamak, görünen çöp oluşturur; örneğin <em>&amp;amp;lt;</em>. Bir çerçeve ile site yapıyorsanız çıktıyı kendisinin kaçışa uğrattığını kontrol edin (React ve Vue ve çoğu şablon motoru bunu yapar); elle kodlama esas olarak basit HTML/JS veya eski sistemler için gereklidir. Büyük belgeler için bölümler hâlinde kodlayın; böylece çıktıyı denetleyebilirsiniz ve gösterilen sayfayı her zaman gerçek tarayıcıda test edin; ham kaynak görünümüne güvenmek yerine.</p><h3>HTML kodlama ve JavaScript kaçış karşılaştırması</h3><p>Not edin ki HTML varlık kodlaması, JavaScript dize kaçışı veya bağlantı kodlamasından farklıdır — her biri farklı bir ayrıştırıcıyı hedefler. HTML bağlamı için bu aracı kullanın; bağlantılar için bağlantı kodlayıcı kullanın ve JavaScript dizeleri için <em>JSON.stringify</em> veya çerçevenizin yerleşik kaçışına güvenin. Onları birbirine karıştırmak, çift kodlama hatalarının klasik kaynağıdır.</p></div> <div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./css-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Küçültücü</h3><p>Dosya boyutunu azaltmak için CSS kodunu küçültün veya okumayı kolaylaştırmak için güzelleştirin. Ücretsiz.</p></a><a class="tool-card" href="./js-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JS Küçültücü</h3><p>Temel küçültücüyle JavaScript dosyalarını küçültün; böylece dosyalar küçülür ve hızlı yüklenir. Ücretsiz.</p></a><a class="tool-card" href="./uuid-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-uuid-generator"/></svg></div><h3>UUID Oluşturucu</h3><p>Veritabanı ve API için tek tıklamayla çok sayıda sürüm-4 UUID oluşturun. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl Kullanılır</h2><ol><li>Metninizi ya da HTML kodunuzu aracın üstündeki giriş kutusuna yapıştırın ya da yazın. &lt;, &gt;, &amp; ya da tırnak işaretleri içeren her şey iyi bir adaydır.</li><li>Hangi yöne ihtiyacınız olduğuna karar verin. <strong>Encode HTML</strong> özel karakterleri güvenli varlıklara çevirir; <strong>Decode HTML</strong> varlıkları yeniden olağan karakterlere çevirir.</li><li>Kodun tarayıcı tarafından işaretleme olarak yorumlanmak yerine sayfada görünür metin olarak gösterilmesini istiyorsanız <strong>Encode HTML</strong> düğmesine tıklayın.</li><li>&amp;lt;div&amp;gt; gibi varlık metniniz varsa ve özgün karakterleri yeniden okumak istiyorsanız <strong>Decode HTML</strong> düğmesine tıklayın. Girişteki gerçek etiketlerin kaldırılıp metinlerinin kaldığını unutmayın.</li><li>Sonucu çıktı kutusunda okuyun ve akıl denetimi yapın: kodlanmış çıktı &amp;lt; ve &amp;amp; gibi varlıklar içermeli, çözülmüş çıktı düz karakterler olarak okunmalıdır.</li><li>Çift kodlamaya dikkat edin. Girişiniz zaten &amp;amp; içeriyorsa ve yeniden kodlarsanız &amp;amp;amp; olur ve sayfada harfi harfine &amp;amp; görünür.</li><li>Çıktıyı panoya kopyalamak için <strong>Copy Result</strong> düğmesine tıklayın; düğme kısa süre “Copied!” ile onaylar.</li><li>Sonucu ait olduğu yere yapıştırın; web sayfası, şablon, CMS alanı, e-posta ya da belge ve amaçlandığı gibi göründüğünü doğrulamak için önizleyin.</li><li>Sonuç yanlış görünüyorsa çözmek isterken kodlayıp kodlamadığınızı ya da kaynağın zaten bir kez kodlanmış olup olmadığını denetleyin, sonra ters işlemi çalıştırıp karşılaştırın.</li></ol></div>
+<div class="faq"><h2>Sık Sorulan Sorular</h2><details><summary>HTML Kodlayıcı ücretsiz mi?</summary><p>Evet, tamamen ücretsizdir; kayıt yok ve ne kadar metin kodlayıp çözebileceğinize dair sınır yok. Projeniz ne kadar gerektiriyorsa kullanın.</p></details><details><summary>Kodum gizli mi?</summary><p>Evet. Kodlama ve çözme tarayıcınızda JavaScript ile yerel olarak olur. Metniniz ve kodunuz asla bir sunucuya yüklenmez, bu yüzden yayınlanmamış ya da müşteri işi için güvenlidir.</p></details><details><summary>Kodlayıcı hangi karakterleri çevirir?</summary><p>Tam beş: &amp; olur &amp;amp;, &lt; olur &amp;lt;, &gt; olur &amp;gt;, çift tırnak olur &amp;quot; ve tek tırnak olur &amp;#39;. Vurgulu ve İngilizce olmayan harfler dahil diğer bütün karakterler değişmeden geçer.</p></details><details><summary>Ve işareti neden önce çevrilir?</summary><p>Çünkü her varlık kendisi ve işaretiyle başlar. &lt; önce çevrilip sonra ve işaretleri kaçırılsaydı yeni &amp;lt;, &amp;amp;lt; olur ve yanlış görünürdü. &amp; işaretini önce kaçırmak her çeviriyi temiz ve tek tutar.</p></details><details><summary>Çözme gerçek HTML etiketlerine ne yapar?</summary><p>Çözme girişi HTML olarak ayrıştırır ve metnini döndürür, bu yüzden gerçek etiketler kaldırılır ve yalnızca metinleri kalır. Örneğin bir kelimenin çevresindeki kalın etiketi çözmek yalnızca kelimeyi döndürür, kodlanmış varlıklar ise görünür karakter olur.</p></details><details><summary>Çift kodlama nedir ve nasıl kaçınırım?</summary><p>Çift kodlama, zaten kodlanmış metni yeniden kodlamaktır; böylece &amp;lt;, &amp;amp;lt; olur ve ziyaretçiler “&lt;” yerine “&amp;lt;” görür. Metni çıktıladığınız anda bir kez kodlayarak ve kaynağın zaten kodlanmış olduğundan kuşku duyarsanız bir kez çözerek kaçının.</p></details><details><summary>Kodlama sitemi XSS saldırılarından korur mu?</summary><p>Kullanıcı girişini göstermeden önce kodlamak, siteler arası betiklemeye karşı temel savunmadır, çünkü kodlanmış köşeli ayraçlar etiket başlatamaz. Ama bağlam önemlidir: JavaScript, CSS ya da URL içindeki değerler kendi kodlamalarını ister ve bir miktar HTML'ye izin vermeniz gerektiğinde kodlama uygun bir temizleyicinin yerine geçmez.</p></details><details><summary>İngilizce olmayan metni varlıklara kodlamalı mıyım?</summary><p>Modern UTF-8 sayfada hayır. Sayfa UTF-8 bildiriyorsa Urduca, Arapça, Hintçe ve vurgulu Latince karakterler doğrudan yazılabilir. Varlıklar beş özel karakter için gerekir, olağan harfler için değil.</p></details><details><summary>Adlandırılmış ve sayısal varlıklar arasındaki fark nedir?</summary><p>Adlandırılmış varlıklar kelime kullanır; küçüktür işareti için &amp;lt; gibi. Sayısal varlıklar kod noktası kullanır; ondalıkta &amp;#60; ya da onaltılıkta &amp;#x3C; gibi. Tarayıcılar üç biçimi de anlar; bu kodlayıcı adlandırılmış biçimleri üretir, tek tırnak için &amp;#39; dahil.</p></details><details><summary>Bütün bir HTML dosyasını tek seferde kodlayabilir miyim?</summary><p>Evet, istediğiniz kadar yapıştırın. Dönüşüm basit metin değiştirmedir, bu yüzden işaretlemenin tam sayfası anında kodlanır. Sonucun kodu çalıştırmak için değil göstermek için olduğunu unutmayın.</p></details><details><summary>Çözülmüş metnim biçimlendirmesini neden yitiriyor?</summary><p>Çünkü çözme yalnızca metin içeriğini döndürür. Gerçek satır sonu karakterleri olan satır kırılmaları kalır ama etiketler, öznitelikler ve biçimlendirme atılır. İşaretlemeyi geri istiyorsanız gerçek HTML yerine varlık metnini çözün.</p></details><details><summary>Bu, URL ya da Base64 kodlamasından nasıl farklıdır?</summary><p>HTML kodlaması metni web sayfası içinde göstermeyi güvenli yapar. URL kodlaması metni web adresi içinde güvenli yapar ve Base64 ikili veriyi düz metin olarak gösterir. Farklı sorunları çözerler ve birbirlerinin yerine geçmezler.</p></details></div><div class="tool-guide"><h2>HTML Kodlayıcı — Tam Kılavuz</h2>
+<h3>HTML kodlaması ne anlama gelir?</h3>
+<p>HTML bir avuç karakteri metin yerine yönerge olarak kullanır. Küçüktür ve büyüktür işaretleri etiketleri başlatır ve bitirir, ve işareti karakter başvurusu başlatır ve tırnak işaretleri öznitelik değerlerini sınırlar. O karakterlerin sayfada görünür simgeler olarak görünmesini istediğinizde; kod örneği göstermek, matematik eşitsizliği basmak ya da kullanıcının yazdığını göstermek, varlık olarak yazılmalıdırlar: &lt; için &amp;lt;, &gt; için &amp;gt;, &amp; için &amp;amp;, çift tırnak için &amp;quot; ve tek tırnak için &amp;#39;.</p>
+<p>Kodlama o çeviridir ve çözme tersidir. Önemsiz görünür ve mekanik olarak öyledir ama yanlış yapmak iki klasik başarısızlık üretir: kod görünmek yerine işlenir, böylece öğreticinizin örnek etiketleri sayfada kaybolur ve metin kendi varlıklarını gösterir, böylece ziyaretçiler “&lt;div&gt;” yerine “&amp;lt;div&amp;gt;” okur. Bu araç iki yönü de anında, tarayıcınızda yapar.</p>
+<h3>Bu kodlayıcı nasıl çalışır?</h3>
+<p>Burada kodlama, kasıtlı sırada beş dikkatli değiştirmedir. Ve işareti önce değiştirilir, her &amp; işaretini &amp;amp; yapar. Ancak ondan sonra &lt;, &gt;, çift tırnak ve tek tırnak varlıklarıyla değiştirilir. Sıra önemlidir çünkü sonraki adımların getirdiği her varlık ve işaretiyle başlar; ve işaretleri sonra kaçırılsaydı o yeni varlıkların kendileri kaçırılır ve çıktı simgeler yerine harfi harfine görünürdü.</p>
+<p>Çözme tarayıcının kendi HTML ayrıştırıcısını kullanır: giriş geçici öğeye konur ve metin içeriği geri okunur. Bu, tarayıcının anladığı her varlığın; adlandırılmış, ondalık ve onaltılık, sayfanın işleyeceği gibi tam karakterine çevrildiği anlamına gelir. Girişteki gerçek etiketlerin işaretleme sayılarak kaldırıldığı ve yalnızca metinlerinin kaldığı anlamına da gelir; bütün belgeyi çözmeden önce bilinmesi gereken bir davranış.</p>
+<h3>Çalışılmış bir örnek</h3>
+<p>Öğretici yazdığınızı ve şu kod satırını göstermek istediğinizi varsayın: &lt;a href="shop?a=1&amp;b=2"&gt;Tom's "best" &lt;deal&gt;&lt;/a&gt;. Sayfaya olduğu gibi yapıştırılırsa tarayıcı gerçek bağlantı kurar, adresteki ve işareti yanlış okunabilir ve köşeli ayraç içindeki deal kelimesi bilinmeyen etiket sayılarak gizlenir. Okurlarınız öğretmek istediğiniz kod yerine tıklanabilir parça görür.</p>
+<p>Onu Encode HTML üzerinden geçirin, her özel karakter varlık olur: etiketler &amp;lt;a ... &amp;gt; olur, adresin ve işareti &amp;amp; olur, tırnaklar &amp;quot; ve kesme işareti &amp;#39; olur. Sayfaya konduğunda özgün kod gibi karakter karakter görünür, tamamen etkisiz kalırken. Kodlanmış hâli çözmek özgün satırı döndürür, kopyalamaya ve kullanmaya hazır.</p>
+<h3>Kod örnekleri ve teknik yazı göstermek</h3>
+<p>En yaygın günlük kullanım belgelendirmedir. Öğreticiler, blog yazıları, yardım merkezleri ve forum yanıtları sürekli HTML, XML ya da şablon kodunu okunabilir metin olarak göstermek zorundadır. Örneği bir kez kodlayıp sayfaya yapıştırmak, çevredeki CMS ne yaparsa yapsın her ayracın ve tırnağın kalmasını sağlar. Düzenleyicinin “kod” düğmesinin amacınızı doğru tahmin ettiğini ummaktan çok daha güvenilirdir.</p>
+<p>Aynısı kod dışında da geçerlidir. “5 &lt; 10” diyen ürün açıklaması, alıntılanmış maddeler içeren yasal not ya da eşitsizlikler içeren matematik çalışma kağıdının hepsi simgelerin metin sayılmasını ister. Karakterlerin tarayıcıya yönerge değil içerik olduğu her yerde kodlama doğru, sıkıcı, güvenilir çözümdür; sıkıcı altyapı için övgüdür.</p>
+<h3>Kullanıcı girişi, yorumlar ve XSS savunması</h3>
+<p>Ziyaretçiden gelen her metin; yorumlar, adlar, incelemeler, form alanları, başkalarına gösterilmeden önce kodlanmalıdır. Kodlama olmadan betik etiketi ya da hata işleyicili görsel etiketi içeren yorum sayfanızın parçası olur ve her okurun tarayıcısında çalışır. O, siteler arası betiklemedir; en eski ve hâlâ en yaygın web güvenlik açıklarından biri ve çıktı kodlaması birincil savunmasıdır.</p>
+<p>İlke, çıktıladığınız bağlam için çıktı anında kodlamaktır. Bu araç gösterilen metnin çoğunun yaşadığı HTML gövdesi ve tırnaklı öznitelik bağlamlarını kapsar. JavaScript dizgeleri, CSS ya da URL içine konan değerler gerçek uygulamalarda kendi bağlama özgü kodlamalarını ister ve kullanıcılara kasıtlı bir miktar HTML biçimlendirmesine izin verirseniz basit kodlama yerine özel temizleyici kitaplığı gerekir.</p>
+<h3>Öznitelikler, tırnaklar ve beş karakter</h3>
+<p>Köşeli ayraçlar tehlikeliyken tırnakları neden kodlayalım? Çünkü öznitelik değerleri tırnaklarla sarılır. Kaçırılmamış çift tırnak içeren başlık özniteliği özniteliği erken bitirir ve ardından gelen yeni öznitelikler olabilir; olay işleyicileri dahil. İki tırnak karakterini de kodlamak değeri tek ya da çift tırnaklı özniteliklerde aynı ölçüde güvenli yapar; dikkatli kodlayıcıların, bunun da, yalnızca üç yerine beş karakterin hepsini ele almasının nedeni budur.</p>
+<p>Tersine UTF-8 sayfada olağan harfleri, rakamları, noktalamayı ya da İngilizce olmayan yazıları kodlamaya gerek yoktur. Her şeyi sayısal varlıklara aşırı kodlamak kaynak kodu okunmaz yapar, sayfayı şişirir ve arama motorları ile ekran okuyucuları şaşırtabilir. Yapısal anlamı olan beş karakteri kodlayın, UTF-8 bildirin ve geri kalan her şeyi olduğu gibi yazın.</p>
+<h3>Çift kodlama: klasik tuzak</h3>
+<p>Çift kodlama zaten kodlanmış metin yeniden kodlandığında olur. &amp;lt; işaretinin ve işareti &amp;amp; olur, &amp;amp;lt; üretir; tarayıcı bunu sadakatle harfi harfine “&amp;lt;” metni olarak gösterir. Ziyaretçiler başlıklarda, menülerde ve ürün adlarında varlık çorbası görür ve hata çoğu kez kalır çünkü her adım tek başına doğru görünmüştür. Genellikle CMS, şablon ve geliştiricinin her biri “güvenli olmak için” kodladığında görünür.</p>
+<p>Çaresi disiplindir: metni ham saklayın, çıktıda tam bir kez kodlayın. Bilinmeyen durumda metin miras alırsanız bir kez çözüp sonucu inceleyin; varlıklar görünür kalırsa çift kodlanmıştır. Bu araç o adli iş için kullanışlıdır; kuşkulu dizgeyi yapıştırın, çözün ve onu üreten hattı nasıl düzelteceğinize karar vermeden önce gerçekte neye sahip olduğunuzu görün.</p>
+<h3>Adlandırılmış, ondalık ve onaltılık varlıklar</h3>
+<p>HTML karakter başvurusu yazmanın üç yolunu sunar. Adlandırılmış varlıklar akılda kalıcı kelime kullanır: &amp;lt;, &amp;gt;, &amp;amp;, &amp;quot;, &amp;copy;. Ondalık sayısal başvurular karakterin Unicode kod noktasını on tabanında kullanır, böylece küçüktür işareti &amp;#60; olur. Onaltılık başvurular on altı tabanını kullanır, &amp;#x3C;. Üç biçim de tarayıcılarda aynı işlenir ve buradaki çözücü her biçimi anlar, çünkü tarayıcının kendi ayrıştırıcısını kullanır.</p>
+<p>Beş yapısal karakter için adlandırılmış biçimler kaynak kodu okuyan insanlar için en açıktır; bu kodlayıcının onları üretmesinin nedeni budur. Tek tırnak istisnadır: adlandırılmış biçimi &amp;apos; XML ve modern HTML'de geçerlidir ama çok eski tarayıcılar desteklemiyordu, bu yüzden sayısal &amp;#39; güvenli gelenek oldu ve bu aracın verdiği odur.</p>
+<h3>HTML, XML, RSS ve e-posta şablonları</h3>
+<p>Aynı beş karakter web sayfalarının dışında önemlidir. XML, HTML'den daha katıdır: RSS beslemesinde, site haritasında ya da yapılandırma dosyasında ham ve işareti ya da küçüktür işareti bütün belgeyi geçersiz yapar ve besleme okuyucuları onu tümüyle reddedebilir. Başlıkları ve açıklamaları XML'e koymadan önce kodlamak klasik “başlık ve işareti içerdiği için besleme bozuldu” başarısızlığını önler.</p>
+<p>E-posta şablonları ek tuhaflıkları olan HTML'dir ve kişiselleştirme alanları; kesme işaretli müşteri adı, tırnaklı ürün başlığı, düzeni ya da izleme bağlantılarını bozmamaları için eklenmeden önce kodlanmalıdır. Bu bağlamların her birinde kural aynıdır: veri veridir, işaretleme işaretlemedir ve kodlama aralarındaki çittir.</p>
+<h3>Çözmenin geri getirebildikleri ve getiremedikleri</h3>
+<p>Giriş varlık metni olduğunda çözme kusursuzdur: &amp;lt;p&amp;gt;Hello&amp;lt;/p&amp;gt; özgün işaretlemenin tam karakterlerini döndürür, düzenleyiciye yapıştırmaya hazır. Sayfa kaynağından, e-posta başlığından ya da veritabanı dışa aktarımından kopyalanan varlık yoğun metni okumanın en hızlı yolu da budur; okunmaz başvurular akışını düzeltme okuması yapabileceğiniz kelimelere çevirir.</p>
+<p>Ama çözme işlenmiş HTML için geri alma düğmesi değildir. Tarayıcı girişi ayrıştırdığı için gerçek etiketler, öznitelikler, yorumlar ve biçimlendirme atılır ve yalnızca metin kalır; çözülmüş web sayfası düz metni olur, işlenmiş sayfadan kopyalamaya çok benzer. O, metin çıkarmak için yararlıdır ve işaretlemenizi geri beklediyseniz şaşırtıcıdır. İki işten hangisini istediğinizi bilin.</p>
+<h3>Kodlama temizlemek, şifrelemek ya da sıkıştırmak değildir</h3>
+<p>Üç karışıklığı gidermek gerekir. Kodlama şifreleme değildir: herkes varlıkları çözebilir, bu yüzden hiçbir şeyi gizlemez ve sır korumaz. Sıkıştırma değildir: kodlanmış metin daha uzundur, daha kısa değil. Ve temizlemek değildir: kodlama bütün işaretlemeyi etkisiz yapar, bu güvenlidir ama kördür; temizleyici ise kalın ve bağlantı gibi güvenli etiketlere seçerek izin verirken tehlikelileri kaldırır. İçeriğin metin olarak mı görünmesi yoksa biçimlendirilmiş HTML olarak mı işlenmesi gerektiğine göre seçin.</p>
+<p>Web adresleri için karakterleri yüzdeyle kaçıran URL kodlamasından ve keyfî veriyi metin alfabesinde gösteren Base64'ten de farklıdır. Birkaç bağlamdan yolculuk eden değer sırayla birkaç kodlama isteyebilir; HTML özniteliği içindeki bağlantı klasik durumdur ve her katman doğru sırada uygulanıp kaldırılmalıdır.</p>
+<h3>Gizlilik, sınırlar ve pratik notlar</h3>
+<p>İki yön de tamamen tarayıcınızda çalışır. Kodlayıcı birkaç satır JavaScript değiştirmedir; çözücü tarayıcının ayrıştırıcısını ödünç alır. Hiçbir şey yüklenmez, günlüğe yazılmaz ya da saklanmaz, bu yüzden yayınlanmamış kodu, müşteri şablonlarını ya da kişisel ayrıntı içeren metni güvenle işleyebilirsiniz. Copy Result düğmesi çıktıyı panonuza koyar ve kısa “Copied!” etiketiyle onaylar; dosya indirme yoktur, kaydetmek için düzenleyicinize yapıştırın.</p>
+<p>Olağan iş için pratik boyut sınırı yoktur; işaretlemenin tam sayfası anında kodlanır. Tek uyarı amaçtır: bu araç tam beş yapısal karakteri çevirir ve geri kalan her şeyi dokunulmadan bırakır, tasarım gereği. Eski sistem için ASCII olmayan her karakteri sayısal varlıklara çevirmeniz ya da kullanıcı içeriği için tam HTML temizleyicisine ihtiyacınız varsa, onlar farklı işler için farklı araçlardır.</p>
+<p>İki yön arasında kararsız kaldığınızda hızlı bir karar kuralı yardımcı olur. Metin okurlara görünecekse ve ayraçlarla tırnakları gözleriyle görmelerini istiyorsanız kodlayın. Elinizdeki metin varlıklarla doluysa ve ne anlama geldiğini okumak ya da kod olarak yeniden kullanmak istiyorsanız çözün. Her işlemden sonra sonucu gerçekten yaşayacağı tarayıcıda ya da düzenleyicide önizleyin, çünkü bağlamdaki küçük bir fark; sayfa gövdesi, öznitelik ya da e-posta şablonu, doğru görüneni değiştirebilir. Bir dakikalık önizleme, varlıklarını ziyaretçilere gösteren yayınlanmış bir sayfayı onarmaktan ucuzdur.</p>
+<p>İş önemli olduğunda herhangi bir dönüşümden önce özgün metnin bir kopyasını saklayın; kodlama ve çözme hızlı işlemlerdir ama temiz kaynağa dönmek, sırasını ya da projede her birinin nedenini artık kimsenin anımsamadığı iç içe dönüşüm katmanlarını çözmekten her zaman daha hızlıdır.</p>
+</div> <div class="related"><h2>İlgili Araçlar</h2><div class="grid"><a class="tool-card" href="./css-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-css-minifier"/></svg></div><h3>CSS Küçültücü</h3><p>Dosya boyutunu azaltmak için CSS kodunu küçültün veya okumayı kolaylaştırmak için güzelleştirin. Ücretsiz.</p></a><a class="tool-card" href="./js-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JS Küçültücü</h3><p>Temel küçültücüyle JavaScript dosyalarını küçültün; böylece dosyalar küçülür ve hızlı yüklenir. Ücretsiz.</p></a><a class="tool-card" href="./uuid-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-uuid-generator"/></svg></div><h3>UUID Oluşturucu</h3><p>Veritabanı ve API için tek tıklamayla çok sayıda sürüm-4 UUID oluşturun. Ücretsiz.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>İlgili Rehberler</h2><div class="grid"><a class="tool-card" href="../blog/how-to-html-encoder-online.html"><h3>Çevrimiçi ücretsiz HTML varlıkları nasıl kodlanır (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>&lt;, &gt;, &amp; ve tırnakları web sayfalarında kod göstermek için güvenli HTML varlıklarına dönüştürün. Kullanışlı varlık referans tablosuyla ücretsiz adım adım 2026 rehberi.</p></a><a class="tool-card" href="../blog/how-to-css-minifier-online.html"><h3>Çevrimiçi ücretsiz CSS nasıl küçültülür (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz CSS küçültmeyi öğrenin; böylece stil sayfaları küçülür ve siteler hızlanır. Önce/sonra örnekleriyle adım adım rehber ve güzelleştirme seçeneğinin ne zaman kullanılacağı.</p></a><a class="tool-card" href="../blog/how-to-js-minifier-online.html"><h3>Çevrimiçi ücretsiz JavaScript nasıl küçültülür (2026 rehberi) | Ücretsiz Gizlilik Araçları</h3><p>Çevrimiçi ücretsiz JavaScript küçültmeyi öğrenin. JS'den yorum ve boşluk kaldırmanın adım adım rehberi ve temel küçültücünün ne zaman yeterli olduğuna dair dürüst tavsiye.</p></a></div></div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
