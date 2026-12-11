@@ -59,7 +59,7 @@
           "name": "Is it really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
+            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. You can run the goal, like ratio and milestone calculations as many times as you like, for as many channels or videos as you want, without creating an account."
           }
         },
         {
@@ -67,7 +67,7 @@
           "name": "Is my data private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
+            "text": "Absolutely. All three calculators run locally in your browser, using only the numbers you type into the boxes. Nothing is uploaded to a server, nothing is stored by this site, and closing the tab removes the numbers from the page completely."
           }
         },
         {
@@ -75,7 +75,7 @@
           "name": "Where does the subscriber data come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "From the numbers you type in. This tool does not connect to YouTube, TikTok or any other service and cannot fetch a channel’s live count — it calculates from your own numbers."
+            "text": "From the numbers you type in yourself. This tool does not connect to YouTube, TikTok or any other service and cannot fetch a channel’s live count — it simply calculates days, percentages and milestones from the figures you provide, which keeps the results honest and private."
           }
         },
         {
@@ -83,7 +83,71 @@
           "name": "How is the next milestone picked?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the next round number above your current count — 1,000, 5,000, 10,000, 50,000, 100,000, 500,000, 1 million and so on."
+            "text": "It is the next round number above your current count from a fixed ladder: 100, 500, 1,000, 5,000, 10,000, 50,000, 100,000, 500,000, 1 million, 5 million, 10 million, 50 million and 100 million. Above 100 million, the next multiple of 100 million is used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the days to my goal calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool subtracts your current subscribers from your target, divides the gap by your new subscribers per day, and rounds the result up to whole days. It then adds those days to today’s date to show the estimated date you reach the goal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What daily growth number should I enter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use an average, not a peak. Take your subscriber gain over the last 14 to 28 days and divide it by the number of days. A single viral day makes the estimate far too optimistic, while a quiet week makes it too pessimistic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good like percentage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool grades 90% and above as excellent, 80% to 89% as good and healthy, 60% to 79% as average with room to improve, and below 60% as low. A low score often means the video reached viewers who were not its intended audience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the like-to-dislike ratio mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is your likes and dislikes reduced to the smallest whole numbers, so 90 likes and 10 dislikes become 9:1 — nine likes for every dislike. With zero dislikes the ratio shows as 1:0, and with zero likes it shows as 0:1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it say I already reached this goal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That message appears when your target is equal to or lower than your current subscriber count, because there is no gap left to close. Raise the target above your current count and click “Calculate Goal” again to get a days estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this for TikTok, Instagram or other platforms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The maths is platform-neutral: current followers, new followers per day and a target work the same for TikTok, Instagram, Facebook or a newsletter list. Only the labels say subscribers; the calculation itself does not depend on any platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my estimated date different from reality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the estimate assumes your daily growth stays exactly the same every day. Real growth speeds up after a popular video and slows down between uploads, and subscribers also unsubscribe. Recalculate with a fresh average whenever your pace changes noticeably."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do empty boxes break the calculation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An empty box is treated as zero. That is why an empty per-day box asks you to enter a gain above zero, and why empty like and dislike boxes ask you to enter the counts first instead of showing a misleading percentage."
           }
         }
       ]
@@ -103,9 +167,46 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-subscriber-like-counter"/></svg> Subscriber &amp; Like Counter</h1><p>Track your channel growth: how many days to your next subscriber goal, your like percentage, and your next milestone.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="subscriber-like-counter"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Enter your current subscribers and how many new subscribers you gain per day.</li><li>Enter your target subscriber count and click “Calculate Goal”.</li><li>Enter likes and dislikes to see your like percentage and ratio.</li><li>Check your next milestone to see how many more subscribers you need.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Where does the subscriber data come from?</summary><p>From the numbers you type in. This tool does not connect to YouTube, TikTok or any other service and cannot fetch a channel’s live count — it calculates from your own numbers.</p></details><details><summary>How is the next milestone picked?</summary><p>It is the next round number above your current count — 1,000, 5,000, 10,000, 50,000, 100,000, 500,000, 1 million and so on.</p></details></div>
-<div class="tool-guide"><h2>Complete Guide to Subscriber Goals and Like Ratios</h2><p>Two numbers tell you how a channel is doing: how fast subscribers arrive, and how many viewers bother to like. Divide the gap to your goal by your daily growth and you get the days left — that is the whole goal calculation, and it works for any channel size. The like ratio is even simpler: likes divided by likes plus dislikes. Above 90% is healthy; below 80% usually means the video reached the wrong audience. Milestones work the same way: the next round number is the goal, and the gap is what you still need. None of this needs a live connection — type your own numbers and the answers are honest, because they come from your channel, not from a guess.</p></div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./engagement-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-engagement-calculator"/></svg></div><h3>Engagement Rate Calculator</h3><p>Calculate the engagement rate of any post, Reel or video from likes, comments, shares and views.</p></a><a class="tool-card" href="./fake-follower-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Fake Follower Checker</h3><p>Spot fake followers and comment spam: paste a username or comment and check the warning signs.</p></a><a class="tool-card" href="./best-posting-time.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-best-posting-time"/></svg></div><h3>Best Posting Time</h3><p>Find the best times to post on Instagram, YouTube, TikTok and Facebook, by day and platform.</p></a></div></div>
+<div class="howto"><h2>How to use</h2><ol><li>Open your channel analytics and note three numbers: your current subscriber count, roughly how many new subscribers you gain on an average day, and the target you are aiming for.</li><li>In the Subscriber goal calculator, type your current subscribers in the first box. The page starts with 1,000 as an example, so replace it with your real count.</li><li>Type your average new subscribers per day in the second box. Use an average over the last two to four weeks, not your best single day, so the estimate stays honest.</li><li>Type your target subscriber count in the third box, then click the “Calculate Goal” button to see the days remaining, the estimated date and how many subscribers are still to go.</li><li>If the result says you already reached the goal, raise the target. If it asks for a daily gain above zero, your per-day box is empty or set to 0.</li><li>For the Like ratio calculator, open one video and copy its like and dislike counts into the Likes and Dislikes boxes. The example values are 90 likes and 10 dislikes.</li><li>Click “Calculate Like Ratio” to see the like percentage, the simplified like-to-dislike ratio and a short verdict, from excellent down to low.</li><li>For the Milestone tracker, type your current subscriber count again and click “Find Next Milestone” to see the next round number and exactly how many subscribers separate you from it.</li><li>Repeat the three calculations whenever your numbers change — after a video does well, at the end of each month, or before you announce a goal to your audience.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. You can run the goal, like ratio and milestone calculations as many times as you like, for as many channels or videos as you want, without creating an account.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All three calculators run locally in your browser, using only the numbers you type into the boxes. Nothing is uploaded to a server, nothing is stored by this site, and closing the tab removes the numbers from the page completely.</p></details><details><summary>Where does the subscriber data come from?</summary><p>From the numbers you type in yourself. This tool does not connect to YouTube, TikTok or any other service and cannot fetch a channel’s live count — it simply calculates days, percentages and milestones from the figures you provide, which keeps the results honest and private.</p></details><details><summary>How is the next milestone picked?</summary><p>It is the next round number above your current count from a fixed ladder: 100, 500, 1,000, 5,000, 10,000, 50,000, 100,000, 500,000, 1 million, 5 million, 10 million, 50 million and 100 million. Above 100 million, the next multiple of 100 million is used.</p></details><details><summary>How are the days to my goal calculated?</summary><p>The tool subtracts your current subscribers from your target, divides the gap by your new subscribers per day, and rounds the result up to whole days. It then adds those days to today’s date to show the estimated date you reach the goal.</p></details><details><summary>What daily growth number should I enter?</summary><p>Use an average, not a peak. Take your subscriber gain over the last 14 to 28 days and divide it by the number of days. A single viral day makes the estimate far too optimistic, while a quiet week makes it too pessimistic.</p></details><details><summary>What is a good like percentage?</summary><p>The tool grades 90% and above as excellent, 80% to 89% as good and healthy, 60% to 79% as average with room to improve, and below 60% as low. A low score often means the video reached viewers who were not its intended audience.</p></details><details><summary>What does the like-to-dislike ratio mean?</summary><p>It is your likes and dislikes reduced to the smallest whole numbers, so 90 likes and 10 dislikes become 9:1 — nine likes for every dislike. With zero dislikes the ratio shows as 1:0, and with zero likes it shows as 0:1.</p></details><details><summary>Why does it say I already reached this goal?</summary><p>That message appears when your target is equal to or lower than your current subscriber count, because there is no gap left to close. Raise the target above your current count and click “Calculate Goal” again to get a days estimate.</p></details><details><summary>Can I use this for TikTok, Instagram or other platforms?</summary><p>Yes. The maths is platform-neutral: current followers, new followers per day and a target work the same for TikTok, Instagram, Facebook or a newsletter list. Only the labels say subscribers; the calculation itself does not depend on any platform.</p></details><details><summary>Why is my estimated date different from reality?</summary><p>Because the estimate assumes your daily growth stays exactly the same every day. Real growth speeds up after a popular video and slows down between uploads, and subscribers also unsubscribe. Recalculate with a fresh average whenever your pace changes noticeably.</p></details><details><summary>Do empty boxes break the calculation?</summary><p>No. An empty box is treated as zero. That is why an empty per-day box asks you to enter a gain above zero, and why empty like and dislike boxes ask you to enter the counts first instead of showing a misleading percentage.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Subscriber &amp; Like Counter — Complete Guide</h2>
+<h3>What this counter actually does</h3>
+<p>This page holds three small calculators that answer the three questions creators ask most: how long until I reach my subscriber goal, how well liked is this video, and what is my next milestone. Each one takes numbers you type in and returns a clear answer — days and a date, a percentage and a ratio, or the next round number and the gap to it.</p>
+<p>Nothing here connects to YouTube, TikTok or any other platform. There is no channel lookup, no login and no live count, because the honest inputs are the numbers you can already see in your own analytics. You bring the figures; the tool does the arithmetic instantly, in your browser, as often as you need.</p>
+<h3>The subscriber goal formula, step by step</h3>
+<p>The goal calculation is one division. Subtract your current subscribers from your target to get the gap, then divide that gap by the new subscribers you gain per day. If you have 1,000 subscribers, gain 10 a day and aim for 2,000, the gap is 1,000 and the answer is 100 days. The result is always rounded up to whole days, because you cannot reach a goal in a fraction of a day in any meaningful sense.</p>
+<p>The tool also turns those days into a calendar date by adding them to today, and states how many subscribers are still to go. That date is what makes the number useful: “100 days” is abstract, but a date on the calendar is something you can plan uploads, announcements and celebrations around.</p>
+<h3>Choosing an honest daily growth number</h3>
+<p>Every estimate stands or falls on the per-day figure. The most common mistake is entering the gain from your best day ever — the day a video took off — and then wondering why the predicted date slides backwards. A daily average over the last two to four weeks is far more truthful, because it includes quiet days, upload days and everything between.</p>
+<p>If your channel is new and the numbers are small, even one or two subscribers a day is a real pace worth entering. If growth has clearly changed — a new series is working, or you have started posting Shorts — use only the recent period since the change, and recalculate again in a fortnight to see whether the new pace held.</p>
+<h3>Reading the goal result: days, date and gap</h3>
+<p>The result box gives three things: the number of days, the estimated date, and the remaining gap in subscribers. Read them together. The gap tells you the size of the job, the days tell you the wait at your current pace, and the date lets you judge whether that wait fits your plans — for example, whether you will cross 10,000 before a channel anniversary or a planned series launch.</p>
+<p>Two guard messages protect you from nonsense inputs. If your target is at or below your current count, the tool says you already reached the goal instead of showing zero or negative days. If your daily gain is zero or empty, it asks for a number above zero rather than dividing by nothing.</p>
+<h3>How the like percentage is worked out</h3>
+<p>The like percentage is likes divided by likes plus dislikes, multiplied by 100. Ninety likes and ten dislikes give 90 divided by 100, which is exactly 90.00%. The tool shows two decimal places, which matters when you compare videos that are close: 94.25% and 94.80% look identical as whole numbers but are not the same reception.</p>
+<p>Notice what the percentage ignores: views. A video with 90 likes from 200 views and a video with 90 likes from 20,000 views can share the same like percentage while meaning very different things. The like percentage measures approval among people who bothered to react, not how many viewers reacted at all — for that, an engagement rate is the better measure.</p>
+<h3>The like-to-dislike ratio and the verdict bands</h3>
+<p>Alongside the percentage, the tool reduces your likes and dislikes to their simplest ratio. It divides both numbers by their greatest common divisor, so 450 likes and 50 dislikes become 9:1, and 90 likes with 10 dislikes also become 9:1. Ratios are easy to say out loud — “nine likes for every dislike” — which is why creators quote them in community posts and sponsor decks.</p>
+<p>The verdict line uses fixed bands: 90% and above is excellent, 80% and above is good and healthy, 60% and above is average with room to improve, and anything below 60% is low. Edge cases behave sensibly too: zero dislikes gives a ratio of 1:0, zero likes gives 0:1, and both boxes empty asks you to enter the counts first.</p>
+<h3>What a low like ratio usually means</h3>
+<p>A low like percentage rarely means the video is simply bad. More often it means the video reached the wrong audience: a misleading title or thumbnail pulled in viewers who wanted something else, a topic shift surprised regular subscribers, or the video was recommended next to content whose audience disagrees with it. The dislike button is frequently a mismatch signal, not a quality verdict.</p>
+<p>Use the number diagnostically. Compare the video against your channel’s usual percentage rather than against an absolute ideal. If one video drops twenty points below your norm, look at its title, thumbnail and first thirty seconds. If every video sits in the sixties, the problem is probably positioning — who the channel is for — rather than any single upload.</p>
+<h3>Milestones: the ladder of round numbers</h3>
+<p>The milestone tracker uses a fixed ladder of round numbers: 100, 500, 1,000, 5,000, 10,000, 50,000, 100,000, 500,000, 1 million, 5 million, 10 million, 50 million and 100 million. Type your current count and it returns the first rung above you, plus exactly how many subscribers separate you from it. If you are past 100 million, it steps to the next multiple of 100 million.</p>
+<p>Round numbers matter out of proportion to their arithmetic. Viewers understand “almost 10,000” instantly, sponsors read them as proof of scale, and platforms attach real privileges to some of them — 1,000 subscribers, for example, is one of the familiar thresholds creators watch on the way to monetisation. Knowing your exact gap turns a vague hope into a countable distance.</p>
+<h3>A worked example from start to finish</h3>
+<p>Suppose a cooking channel has 8,400 subscribers, gains about 35 a day, and wants 10,000. The gap is 1,600; divided by 35 that is 45.7, rounded up to 46 days, with a date roughly six and a half weeks away. The milestone tracker independently confirms the same story: the next milestone above 8,400 is 10,000, and 1,600 subscribers are still to go.</p>
+<p>Now the latest video: 1,240 likes and 85 dislikes. The total reactions are 1,325, so the like percentage is 93.58% — excellent by the tool’s bands. The ratio reduces by a greatest common divisor of 5 to 248:17, roughly fifteen likes per dislike. Together the three answers say: growing steadily, well liked, and about six weeks from a five-figure milestone.</p>
+<h3>Planning content around a goal date</h3>
+<p>A predicted date is a planning tool. If the goal lands in 46 days, you can schedule your strongest series across those weeks, save a special video for the crossing, and tell your audience the target so they can help push you over it. Community posts that show the remaining gap — the exact number from the milestone tracker — routinely convert casual viewers into subscribers.</p>
+<p>Work backwards as well. If you want to reach the goal by a fixed date, divide the gap by the days available to find the daily pace you need, then compare it with your current average. If the required pace is double your real one, the honest options are more uploads, a different format, or a later date — not wishful arithmetic.</p>
+<h3>Common mistakes and how to avoid them</h3>
+<p>The first mistake is feeding the tool a single day’s spike as if it were a daily average; the second is forgetting that subscribers also leave, so the gain you enter should be your net gain after unsubscribes, which is what analytics reports. The third is comparing like percentages between a video with twelve reactions and one with twelve thousand — small samples swing wildly and mean little.</p>
+<p>Also remember what the tool cannot see. It does not know your upload schedule, your niche’s seasonality, or that a collaboration is coming next month. Treat the date as a straight-line projection from today’s pace, recalculate after every notable change, and never present the estimate to a sponsor as a guarantee.</p>
+<h3>Privacy, limits and honest expectations</h3>
+<p>Everything on this page runs in your browser. The numbers you type are never uploaded, stored or shared, and there is no account to create. That privacy is also the limit: because the tool never fetches live data, it only knows what you tell it, so keep your inputs fresh from your analytics if you want answers you can trust.</p>
+<p>Used that way, the three calculators form a small honest dashboard: a goal with a date, a reception score with a verdict, and a milestone with an exact gap. Check them monthly, celebrate the rungs as you pass them, and let the numbers guide your next upload rather than the other way round.</p>
+</div><div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./engagement-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-engagement-calculator"/></svg></div><h3>Engagement Rate Calculator</h3><p>Calculate the engagement rate of any post, Reel or video from likes, comments, shares and views.</p></a><a class="tool-card" href="./fake-follower-checker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-fake-follower-checker"/></svg></div><h3>Fake Follower Checker</h3><p>Spot fake followers and comment spam: paste a username or comment and check the warning signs.</p></a><a class="tool-card" href="./best-posting-time.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-best-posting-time"/></svg></div><h3>Best Posting Time</h3><p>Find the best times to post on Instagram, YouTube, TikTok and Facebook, by day and platform.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
 </main>
