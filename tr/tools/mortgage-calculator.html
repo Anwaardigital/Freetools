@@ -57,26 +57,98 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
+          "name": "Bu konut kredisi hesaplayıcısı ücretsiz mi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir."
+            "text": "Evet. Her hesaplama, her senaryo ve her karşılaştırma ücretsizdir; kayıt yok, hesap yok ve sayıları kaç kez çalıştırabileceğinize dair sınır yok."
           }
         },
         {
           "@type": "Question",
-          "name": "Verilerim güvende mi?",
+          "name": "Bu hesaplayıcı neyi içerir ve neyi dışarıda bırakır?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Rakamlarınız hiçbir sunucuya yüklenmez."
+            "text": "Yalnızca anapara ve faizi hesaplar: kredi tutarı, sabit aylık ödeme, tüm ödemelerin toplamı, toplam faiz ve faiz payı. Emlak vergisi, konut sigortası, özel konut kredisi sigortası (PMI) veya aidat (HOA) ücretlerini içermez; bu yüzden gerçek aylık faturanız gösterilen rakamdan yüksek olacaktır."
           }
         },
         {
           "@type": "Question",
-          "name": "Vergi ve sigorta dahil mi?",
+          "name": "Aylık ödeme nasıl hesaplanır?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hayır — bu yalnızca anapara ve faizi hesaplar. Emlak vergisi ve sigorta (PITI) ile aidat (HOA) ücretleri ekstradır ve konuma göre değişir."
+            "text": "Standart amortisman formülüyle: M = P × r(1+r)^n ÷ ((1+r)^n − 1); burada P kredi tutarıdır (ev fiyatı eksi peşinat), r aylık faiz oranıdır (yıllık oran 12'ye bölünür) ve n aylık ödeme sayısıdır (yıl × 12). Sabit oranlı bir kredi için ödeme her ay aynı kalır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Varsayılan sayılar ne gösterir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sayfa 300.000 dolarlık bir ev, 60.000 dolar peşinat, %6 faiz ve 30 yıllık süreyle açılır. Bu, ayda 1.438,92 dolara, toplam 518.011,65 dolar ödemeye ve 278.011,65 dolar faize mal olan 240.000 dolarlık bir kredidir; ödenen her şeyin %53,7'si faizdir. Herhangi bir sayıyı değiştirin ve sonuçlar anında güncellenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Daha büyük peşinat işleri nasıl değiştirir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peşinatın her ek doları borç almadığınız bir dolardır; bu yüzden aylık ödeme ve toplam faiz orantılı olarak düşer. Varsayılan örnekte peşinatı 60.000 dolardan 90.000 dolara çıkarmak krediyi 210.000 dolara ve ödemeyi ayda yaklaşık 1.259,06 dolara indirir. %20 veya daha fazla peşinat genellikle borç verenlerin küçük peşinatlara uyguladığı ek sigorta olan PMI'dan da kaçınır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "15 yıllık mı 30 yıllık konut kredisi mi daha iyi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bütçenize bağlıdır. %6 ile 240.000 dolarlık bir kredide 30 yıl ayda 1.438,92 dolara ve faizde 278.011,65 dolara mal olur; 15 yıl ayda 2.025,26 dolara ama faizde yalnızca 124.546,15 dolara mal olur; yaklaşık 153.000 dolar tasarruf. Daha kısa süre özsermayeyi daha hızlı inşa eder ve toplamda çok daha az maliyetlidir ama daha yüksek ödemenin aylık bütçenizde hâlâ yer bırakması gerekir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faiz oranı ne kadar fark yaratır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Büyük fark. 30 yılda 240.000 dolarlık bir kredide %5 ayda 1.288,37 dolara, %6 1.438,92 dolara ve %7 1.596,73 dolara mal olur. Her ek yüzde puanı ayda yaklaşık 150 dolar ve toplam faizde on binlerce ekler; bu yüzden borç verenleri karşılaştırmak ve başvurmadan önce kredi puanınızı iyileştirmek çok önemlidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faiz payı rakamı nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kredi boyunca ödeyeceğiniz tüm paranın ne kadarının borç alınan tutarın geri ödemesi yerine faiz olduğunu gösterir. Varsayılan 30 yıllık örnekte %53,7'dir; her ödemenin yarısından fazlası ortalama olarak borç verene gider. Süreyi kısaltmak veya oranı düşürmek payı keskin şekilde indirir; aynı örnekte 15 yılda %34,2'ye düşer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bunu sıfır faizli veya aile kredisi için kullanabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Faiz oranı olarak 0 girin ve hesaplayıcı kredi tutarını aylık ödeme sayısına böler, toplam faiz sıfır olur. Bu, aile kredileri, işveren avansları veya faiz alınmayan herhangi bir geri ödeme planı için kullanışlıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dolar dışındaki para birimlerinde çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aritmetik para birimi açısından tarafsızdır: fiyatınızı, peşinatınızı ve oranınızı rupi, dirhem, euro veya başka bir para birimiyle girin ve ödeme aynı para birimiyle çıkar. Yalnızca ekrandaki dolar işareti sabit kalır; bu yüzden sayıları okuyun ve sembolü zihinsel olarak kendinizinkiyle değiştirin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Erken ödemeler neden bu kadar çok faiz içerir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çünkü faiz hâlâ borçlu olunan bakiyeye uygulanır ve bu başlangıçta en büyüktür. İlk yıllarda her sabit ödemenin çoğu faizdir ve yalnızca birazı krediyi azaltır; sona yakın bakiye küçüktür, bu yüzden ödemenin çoğu anaparadır. Bu hesaplayıcı aydan aya program yerine toplamları gösterir ama faiz payı rakamı genel etkiyi ortaya çıkarır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerim gizli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Hesaplama tamamen tarayıcınızda çalışır. Ev fiyatınız, peşinatınız ve oranınız asla yüklenmez, sunucuda saklanmaz veya paylaşılmaz ve sayfayı kapattığınızda hiçbir şey kaydedilmez. Hesap oluşturmadan veya sayılarınızı bir borç verenin pazarlama listesine vermeden hassas bütçe senaryolarını test edebilirsiniz."
           }
         }
       ]
@@ -137,8 +209,46 @@ document.getElementById('mo-calc').addEventListener('click',calc);
 calc();
 })();
 </script>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li><strong>Ev fiyatını </strong> ve  <strong>peşinatınızı </strong> girin.</li><li><strong>Yıllık faiz oranını </strong> girin ve  <strong>kredi süresini </strong> seçin.</li><li><strong>Aylık ödemenizi</strong>, toplam faizi ve toplam maliyeti anında görün.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç, sınırsız, kayıtsız ve filigransız %100 ücretsizdir.</p></details><details><summary>Verilerim güvende mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Rakamlarınız hiçbir sunucuya yüklenmez.</p></details><details><summary>Vergi ve sigorta dahil mi?</summary><p>Hayır — bu yalnızca anapara ve faizi hesaplar. Emlak vergisi ve sigorta (PITI) ile aidat (HOA) ücretleri ekstradır ve konuma göre değişir.</p></details></div><div class="tool-guide"><h2>Konut Kredilerine İlişkin Tam Kılavuz</h2><p>Konut kredisi ödemesi iki bölümden oluşur:  <strong>anapara</strong>  (borç aldığınız tutarın geri ödemesi) ve <strong>faiz</strong>  (kredi verenin ücreti). İlk ödemeler çoğunlukla faizdir; sonrakiler çoğunlukla anapara. Formül M = P × r(1+r)^n ÷ ((1+r)^n − 1) olup burada P kredi tutarı, r aylık oran ve n ödeme sayısıdır.</p><p>İki seçim her şeyi değiştirir: <strong>Büyük bir peşinat</strong>  krediyi küçültür (ve küçük peşinatlarda ek sigorta olan PMI'yı kaldırabilir) ve <strong>daha kısa vade</strong>  (30 yıla karşı 15 yıl) aylık ödemeyi artırır ancak on binlerce faiz tasarrufu sağlayabilir. Örnek: %6 faizle 240.000 dolarlık bir kredi, 30 yılda ayda yaklaşık 1.439 dolara mal olurken 15 yılda ayda yaklaşık 2.026 dolar olur — toplam faiz ise yaklaşık 278.000 dolardan 125.000 dolara düşer. Bu hesaplayıcı yalnızca anapara ve faizi kapsar; gerçek aylık faturanız için yerel vergileri, sigortayı ve aidat (HOA) ücretlerini ekleyin.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./invoice-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg></div><h3>Fatura Oluşturucu</h3><p>Saniyeler içinde profesyonel faturalar oluşturun: öğeler, vergi ve indirim ekleyin, ardından yazdırın veya indirin. Ücretsiz.</p></a><a class="tool-card" href="./percentage-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Yüzde Hesaplayıcı</h3><p>Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li><strong>Ev fiyatını</strong> girin; herhangi bir peşinat düşülmeden önce mülk için ödemeyi beklediğiniz tam fiyat.</li><li><strong>Peşinatınızı</strong> girin: önceden ödeyeceğiniz nakit. Hesaplayıcı kredi tutarını bulmak için onu fiyattan çıkarır; bu yüzden daha büyük peşinat daha küçük kredi demektir.</li><li>Borç verenin teklif ettiği <strong>Yıllık faiz oranını (%)</strong> girin, örneğin 6 veya 6,25. Aylık değil yıllık oranı kullanın; hesaplayıcı sizin için dönüştürür.</li><li><strong>Kredi süresini</strong> seçin: 30, 20, 15 veya 10 yıl. Daha kısa süre daha yüksek aylık ödemeler ama kredinin ömrü boyunca çok daha az faiz demektir.</li><li>Yazarken anında güncellenen sonuçları okuyun: kredi tutarı, aylık ödeme, tüm ödemelerin toplamı, toplam faiz ve ödediğiniz her şeyin ne kadarının faiz olduğu.</li><li>Birkaç kutuyu aynı anda değiştirdikten sonra rakamları yenilemek için herhangi bir zamanda <strong>Hesapla</strong>'ya basın; gerçi herhangi bir kutuya yazmak zaten otomatik olarak yeniden hesaplar.</li><li>İkinci bir senaryo deneyin: peşinatı yükseltin veya süreyi kısaltın ve toplam faizin düştüğünü izleyin. İki veya üç senaryoyu karşılaştırmak, bu hesaplayıcının değerini kazandığı yerdir.</li><li>Eksik olanı hatırlayın: sonuç yalnızca anapara ve faizdir. Gerçek aylık fatura için emlak vergisi, konut sigortası, PMI ve aidat (HOA) ücretlerini kendiniz ekleyin.</li><li>Peşinatın ev fiyatından az olması gerektiği mesajını görürseniz iki sayınızı kontrol edin; bir konut kredisinin var olması için kredi tutarının sıfırın üzerinde olması gerekir.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bu konut kredisi hesaplayıcısı ücretsiz mi?</summary><p>Evet. Her hesaplama, her senaryo ve her karşılaştırma ücretsizdir; kayıt yok, hesap yok ve sayıları kaç kez çalıştırabileceğinize dair sınır yok.</p></details><details><summary>Bu hesaplayıcı neyi içerir ve neyi dışarıda bırakır?</summary><p>Yalnızca anapara ve faizi hesaplar: kredi tutarı, sabit aylık ödeme, tüm ödemelerin toplamı, toplam faiz ve faiz payı. Emlak vergisi, konut sigortası, özel konut kredisi sigortası (PMI) veya aidat (HOA) ücretlerini içermez; bu yüzden gerçek aylık faturanız gösterilen rakamdan yüksek olacaktır.</p></details><details><summary>Aylık ödeme nasıl hesaplanır?</summary><p>Standart amortisman formülüyle: M = P × r(1+r)^n ÷ ((1+r)^n − 1); burada P kredi tutarıdır (ev fiyatı eksi peşinat), r aylık faiz oranıdır (yıllık oran 12'ye bölünür) ve n aylık ödeme sayısıdır (yıl × 12). Sabit oranlı bir kredi için ödeme her ay aynı kalır.</p></details><details><summary>Varsayılan sayılar ne gösterir?</summary><p>Sayfa 300.000 dolarlık bir ev, 60.000 dolar peşinat, %6 faiz ve 30 yıllık süreyle açılır. Bu, ayda 1.438,92 dolara, toplam 518.011,65 dolar ödemeye ve 278.011,65 dolar faize mal olan 240.000 dolarlık bir kredidir; ödenen her şeyin %53,7'si faizdir. Herhangi bir sayıyı değiştirin ve sonuçlar anında güncellenir.</p></details><details><summary>Daha büyük peşinat işleri nasıl değiştirir?</summary><p>Peşinatın her ek doları borç almadığınız bir dolardır; bu yüzden aylık ödeme ve toplam faiz orantılı olarak düşer. Varsayılan örnekte peşinatı 60.000 dolardan 90.000 dolara çıkarmak krediyi 210.000 dolara ve ödemeyi ayda yaklaşık 1.259,06 dolara indirir. %20 veya daha fazla peşinat genellikle borç verenlerin küçük peşinatlara uyguladığı ek sigorta olan PMI'dan da kaçınır.</p></details><details><summary>15 yıllık mı 30 yıllık konut kredisi mi daha iyi?</summary><p>Bütçenize bağlıdır. %6 ile 240.000 dolarlık bir kredide 30 yıl ayda 1.438,92 dolara ve faizde 278.011,65 dolara mal olur; 15 yıl ayda 2.025,26 dolara ama faizde yalnızca 124.546,15 dolara mal olur; yaklaşık 153.000 dolar tasarruf. Daha kısa süre özsermayeyi daha hızlı inşa eder ve toplamda çok daha az maliyetlidir ama daha yüksek ödemenin aylık bütçenizde hâlâ yer bırakması gerekir.</p></details><details><summary>Faiz oranı ne kadar fark yaratır?</summary><p>Büyük fark. 30 yılda 240.000 dolarlık bir kredide %5 ayda 1.288,37 dolara, %6 1.438,92 dolara ve %7 1.596,73 dolara mal olur. Her ek yüzde puanı ayda yaklaşık 150 dolar ve toplam faizde on binlerce ekler; bu yüzden borç verenleri karşılaştırmak ve başvurmadan önce kredi puanınızı iyileştirmek çok önemlidir.</p></details><details><summary>Faiz payı rakamı nedir?</summary><p>Kredi boyunca ödeyeceğiniz tüm paranın ne kadarının borç alınan tutarın geri ödemesi yerine faiz olduğunu gösterir. Varsayılan 30 yıllık örnekte %53,7'dir; her ödemenin yarısından fazlası ortalama olarak borç verene gider. Süreyi kısaltmak veya oranı düşürmek payı keskin şekilde indirir; aynı örnekte 15 yılda %34,2'ye düşer.</p></details><details><summary>Bunu sıfır faizli veya aile kredisi için kullanabilir miyim?</summary><p>Evet. Faiz oranı olarak 0 girin ve hesaplayıcı kredi tutarını aylık ödeme sayısına böler, toplam faiz sıfır olur. Bu, aile kredileri, işveren avansları veya faiz alınmayan herhangi bir geri ödeme planı için kullanışlıdır.</p></details><details><summary>Dolar dışındaki para birimlerinde çalışır mı?</summary><p>Aritmetik para birimi açısından tarafsızdır: fiyatınızı, peşinatınızı ve oranınızı rupi, dirhem, euro veya başka bir para birimiyle girin ve ödeme aynı para birimiyle çıkar. Yalnızca ekrandaki dolar işareti sabit kalır; bu yüzden sayıları okuyun ve sembolü zihinsel olarak kendinizinkiyle değiştirin.</p></details><details><summary>Erken ödemeler neden bu kadar çok faiz içerir?</summary><p>Çünkü faiz hâlâ borçlu olunan bakiyeye uygulanır ve bu başlangıçta en büyüktür. İlk yıllarda her sabit ödemenin çoğu faizdir ve yalnızca birazı krediyi azaltır; sona yakın bakiye küçüktür, bu yüzden ödemenin çoğu anaparadır. Bu hesaplayıcı aydan aya program yerine toplamları gösterir ama faiz payı rakamı genel etkiyi ortaya çıkarır.</p></details><details><summary>Verilerim gizli mi?</summary><p>Evet. Hesaplama tamamen tarayıcınızda çalışır. Ev fiyatınız, peşinatınız ve oranınız asla yüklenmez, sunucuda saklanmaz veya paylaşılmaz ve sayfayı kapattığınızda hiçbir şey kaydedilmez. Hesap oluşturmadan veya sayılarınızı bir borç verenin pazarlama listesine vermeden hassas bütçe senaryolarını test edebilirsiniz.</p></details></div><div class="tool-guide">
+<h2>Konut Kredisi Hesaplayıcı — Tam Kılavuz</h2>
+<h3>Konut kredisi hesaplayıcısı nedir?</h3>
+<p>Bir konut kredisi hesaplayıcısı, her ev alıcısının önce sorduğu soruyu cevaplar: bu kadar borç alırsam, bu oranla, bu kadar süreyle, her ay ne öderim ve kredi bana toplamda neye mal olur? Ona dört sayı verirsiniz; ev fiyatı, peşinat, yıllık faiz oranı ve kredi süresi; o da kredi tutarını, anapara ve faizin sabit aylık ödemesini, tüm ödemelerin toplamını, toplam faizi ve paranızın ev sahipliği yerine faize giden payını döndürür.</p>
+<p>O beş rakam belirsiz bir endişeyi plana dönüştürür. Aylık ödeme, evin bütçenize uyup uymadığını söyler. Toplam faiz, borçlanmanın kendisinin neye mal olduğunu söyler; bu genellikle evden fazladır. Ve bir seferde bir sayıyı değiştirerek — daha büyük peşinat, daha kısa süre, daha düşük oran — bir borç verenle konuşmadan önce hangi kolun size en çok yardım ettiğini görebilirsiniz.</p>
+<h3>Bu hesaplayıcı nasıl çalışır</h3>
+<p>Dört girdi üstte durur: para cinsinden Ev fiyatı ve Peşinat, yıllık yüzde olarak Yıllık faiz oranı ve 30, 20, 15 veya 10 yıl seçeneği olarak Kredi süresi. Kredi tutarı basitçe fiyat eksi peşinattır. Sonuçlar aşağıda görünür ve bir kutuya yazdığınızda veya süreyi değiştirdiğinizde anında yeniden hesaplanır; Hesapla düğmesi de isteğe bağlı olarak onları yeniler. Sayfa zaten doldurulmuş çalışılmış bir örnekle açılır — 300.000 dolar fiyat, 60.000 dolar peşinat, 30 yılda %6 — böylece kendi sayılarınızı girmeden önce cevabın şeklini görebilirsiniz.</p>
+<p>Bilmekte fayda olan iki ayrıntı. Birincisi, peşinat ev fiyatına eşit veya ondan büyükse hesaplanacak kredi yoktur ve araç saçmalık göstermek yerine size bunu söyler. İkincisi, rakamlar yalnızca anapara ve faizdir; sonuçların altındaki notun söylediği gibi: emlak vergisi, konut sigortası, PMI ve aidat (HOA) ücretleri dahil değildir. Aylık rakamı ödemenizin çekirdeği sayın, sonra gerçek fatura için o yerel maliyetleri ekleyin.</p>
+<h3>Konut kredisi formülü, sade kelimelerle</h3>
+<p>Borç verenler amortisman denen standart bir formül kullanır: M = P × r(1+r)^n ÷ ((1+r)^n − 1). P borç alınan tutardır. r aylık faiz oranıdır; yıllık oran 100'e, sonra 12'ye bölünür. n toplam aylık ödeme sayısıdır; bu yüzden 30 yıllık bir kredinin n = 360'ı vardır. Formül, krediyi faizle birlikte son aya kadar tam ödeyen tek sabit aylık ödemeyi bulur; ne fazla ne eksik.</p>
+<p>Onu elle hesaplamanıza gerek yok; bu sayfa bunun için var. Ama şeklini anlamak sonuçları okumanıza yardım eder. Ödeme borç alınan tutarla ve oranla yükselir, süre uzadıkça düşer; ama toplam faiz ters yönde hareket eder, daha uzun süreyle büyür çünkü bakiye daha çok ay borçlu kalınır. Her konut kredisi kararı aylık rakam ile toplam rakam arasında bir takastır ve formül o takasın fiyatlandırıldığı yerdir.</p>
+<h3>Anapara ve faiz: her ödeme nereye gider</h3>
+<p>Her aylık ödemenin iki kısmı vardır. Anapara, borç aldığınız paranın geri ödemesidir; özsermaye denen sahipliğinizi inşa eden kısım. Faiz, borç verenin parasını kullanmanıza izin vermesinin ücretidir; her ay hâlâ borçlu olduğunuz bakiye üzerinden hesaplanır. Bakiye başlangıçta en büyük olduğu için erken ödemeler çoğunlukla faizdir; zamanla küçüldüğü için geç ödemeler çoğunlukla anaparadır. Sabit ödeme aynı kalır ama bileşenleri kredinin ömrü boyunca tamamen değişir.</p>
+<p>Uzun bir kredideki toplam faizin insanları şaşırtması bu yüzdendir. Varsayılan örnekte — 30 yılda %6 ile 240.000 dolar — toplam 518.011,65 dolar ödersiniz, bunun 278.011,65 doları faizdir: faiz tek başına borç alınan tutardan fazladır. Burada %53,7 olan faiz payı rakamı o hikâyeyi tek sayıda sıkıştırır. Bakiyeyi daha hızlı küçülten her şey — daha büyük peşinat, daha kısa süre, ek ödemeler — faizi keser çünkü uygulanacağı daha az bakiye vardır.</p>
+<h3>Peşinat: ilk kolunuz</h3>
+<p>Peşinat önceden ödediğiniz nakittir ve hesaplayıcı krediyi bulmak için onu fiyattan çıkarır. Etkisi doğrudan ve orantılıdır: %10 az borç alın, ödeme ve toplam faiz ikisi de yaklaşık %10 düşer. 30 yılda %6 ile 300.000 dolarlık bir evde 30.000 dolar peşinat (%10) ayda yaklaşık 1.618,79 dolara mal olan 270.000 dolarlık kredi bırakır; 90.000 dolar peşinat (%30) ise ayda yaklaşık 1.259,06 dolara mal olan 210.000 dolar bırakır. Aynı ev, aynı oran; her ay yaklaşık 360 dolar fark.</p>
+<p>Peşinatın hesaplayıcının göstermediği ikinci bir etkisi vardır: özel konut kredisi sigortası veya PMI. Borç verenler genellikle peşinat fiyatın %20'sinin altında olduğunda onu ister ve özsermayeniz o seviyeye ulaşana kadar aylık ücret ekler. %20'ye ulaşmak bu yüzden iki kez tasarruf sağlar; daha küçük kredi ve PMI yok. Takas nakittir: peşinatta kilitli para taşınma maliyetleri, onarımlar veya acil durum fonu için kullanılamaz; bu yüzden mümkün olan en büyük peşinat otomatik olarak en akıllıca değildir.</p>
+<h3>Süreyi seçmek: 10, 15, 20 veya 30 yıl</h3>
+<p>Süre menüsü dört uzunluk sunar ve onları karşılaştırmak bu sayfada yapabileceğiniz en öğretici şeydir. %6 ile 240.000 dolarlık krediyi alın. 30 yılda ödeme 1.438,92 dolar ve toplam faiz 278.011,65 dolardır. 20 yılda ödeme 1.719,43 dolara yükselir ama faiz 172.664,29 dolara düşer. 15 yılda ödeme 2.025,26 dolar ve faiz 124.546,15 dolardır. Desen tutarlıdır: her kısaltma aylık faturayı birkaç yüz yükseltirken toplam faizi on binlerce keser.</p>
+<p>Doğru olan aylık bütçenize ve diğer hedeflerinize bağlıdır. Daha uzun süre ödemeleri düşük ve esnek tutar; genellikle gönüllü ek ödeyebilirsiniz ama zor bir ayda gereken tutardan az ödeyemezsiniz. Daha kısa süre daha hızlı özsermaye inşasını ve çok daha düşük toplam maliyeti zorlar ve borç verenler genellikle onun için biraz daha düşük oranlar sunar. Sayılarınızı iki sürede çalıştırın ve karar vermeden önce aylık ve toplam iki rakama da bakın.</p>
+<h3>Faiz oranı: küçük sayılar, büyük sonuçlar</h3>
+<p>Oran sayfadaki en küçük sayı gibi görünür ve en büyüğü gibi davranır. 30 yılda 240.000 dolarda %5'ten %6'ya gitmek ödemeyi 1.288,37 dolardan 1.438,92 dolara yükseltir; %7'ye gitmek onu 1.596,73 dolara yükseltir. Bu, yüzde puanı başına ayda yaklaşık 150 dolardır ve 360 ödemede toplam faiz puan başına 50.000 dolardan fazla büyür. Çeyrek puan bile önemlidir: %6 yerine %6,25'te aynı kredi ayda yaklaşık 1.477,72 dolara mal olur; otuz yıl boyunca her ay yaklaşık 39 dolar fazla.</p>
+<p>İki ders çıkar. Birincisi, size sunulan oran alışverişe değer: birkaç borç verenden teklifler, daha iyi kredi puanı, daha büyük peşinat ve daha kısa süre hepsi onu iyileştirebilir ve hesaplayıcı bağlanmadan önce her iyileştirmeyi fiyatlandırmanıza izin verir. İkincisi, oranlar yüksek olduğunda süre ve peşinat kolları daha da önemlidir; çünkü faiz her ödemenin daha büyük payıdır. Oranı borç verenin teklif ettiği yıllık rakam olarak girin; araç onu sizin için aylık terimlere böler.</p>
+<h3>Hesaplayıcının dışarıda bıraktığı: vergi, sigorta, PMI ve HOA</h3>
+<p>Sonuç yalnızca anapara ve faizdir ve hesaplayıcının altındaki not bunu açıkça söyler. Gerçek bir aylık konut faturası genellikle emlak vergisi (genellikle borç veren tarafından aylık toplanır ve emanette tutulur), konut sigortası, peşinatınız %20'nin altındaysa özel konut kredisi sigortası ve geçerli olduğu yerde ev sahipleri derneği ücretlerini ekler. Birlikte bunlar burada gösterilen rakamın üzerine önemli bir tutar ekleyebilir ve konuma, mülke ve borç verene göre değişir; genel bir hesaplayıcının onları dürüstçe içerememesinin tam nedeni budur.</p>
+<p>Aracı iki adımda kullanın. Önce bütçenize yedek yerle uyan anapara ve faiz ödemesini bulun. Sonra borç verene veya emlakçıya yerel vergi, sigorta, PMI ve HOA rakamlarını sorun ve ekleyin. Toplam hâlâ rahatça uyuyorsa ev karşılanabilir; çekirdek ödeme sizi zaten geriyorsa ekler bütçeyi kıracaktır. Başlık ödemesiyle değil tam faturayla planlamak, alıcıların en yaygın konut kredisi hatasından kaçınma yoludur.</p>
+<h3>Çalışılmış örnek: bir sonucu satır satır okumak</h3>
+<p>Varsayılanları bırakın: ev fiyatı 300.000 dolar, peşinat 60.000 dolar, oran %6, süre 30 yıl. İlk sonuç satırı, kredi tutarı 240.000 dolar, fiyat eksi peşinattır; gerçekten borç alınan toplam. İkincisi, aylık ödeme 1.438,92 dolar, 360 ay boyunca her ay ödenecek sabit anapara ve faiz tutarıdır. Üçüncüsü, 360 ödemenin toplamı 518.011,65 dolar, o aylık rakamın çarpımıdır. Dördüncüsü, toplam faiz 278.011,65 dolar, toplam eksi borç alınan tutardır: kredinin kendisinin fiyatı.</p>
+<p>Beşinci satır, faiz payı %53,7, teslim ettiğiniz tüm paranın yarısından fazlasının faiz olduğunu söyler. Şimdi yalnızca süreyi 15 yıla değiştirin: ödeme 2.025,26 dolar olur, toplam faiz 124.546,15 dolara düşer ve faiz payı %34,2'ye iner. Başka hiçbir şey hareket etmedi ama kredi ayda yaklaşık 586 dolar fazla karşılığında yaklaşık 153.000 dolar ucuzladı. Sonuçları böyle okumak — bir seferde bir değişiklik — hesaplayıcıyı cevap makinesinden karar aracına dönüştürür.</p>
+<h3>Satın alma planlamak için senaryoları kullanmak</h3>
+<p>Bu sayfayı kullanmanın pratik yolu bütçenizden geriye doğrudur. Rahatça taşıyabileceğiniz aylık anapara ve faiz ödemesine karar verin, sonra sonuç uyana kadar fiyatı, peşinatı ve süreyi ayarlayın. Bir ev biraz ulaşılmazsa üç kolu sırayla test edin: tasarrufunuz varsa daha büyük peşinat, aylık rakam bağlayıcı kısıtsa daha uzun süre veya hiçbiri çalışmazsa daha düşük fiyat. Her test saniyeler sürer ve anında güncellenir; bu yüzden herhangi birini görmeden önce bütün bir ev aralığını keşfedebilirsiniz.</p>
+<p>Senaryolar sizi borç veren görüşmesine de hazırlar. %6'ya karşı %6,25'in size ayda yaklaşık 39 dolara mal olduğunu veya 20 yıllık sürenin aynı kredide 30 yıla karşı 100.000 dolardan fazla faiz tasarruf ettiğini bilerek varmak sizi daha zorlu bir müzakereci ve daha sakin bir borçlu yapar. En iyi iki veya üç senaryonuzu saklayın; sayılar not edecek kadar basittir ve gerçek bir teklifi onlarla satır satır karşılaştırın.</p>
+<h3>Konut kredisi hesaplayıcısı kullanırken yaygın hatalar</h3>
+<ul><li><strong>Ekleri unutmak:</strong> vergi, sigorta, PMI ve HOA gösterilen rakamın üzerinde durur. Tam fatura için bütçe yapın.</li><li><strong>Aylık oran girmek:</strong> kutu yıllık oranı ister. Aylık rakam yazmak krediyi neredeyse ücretsiz gösterir.</li><li><strong>Fiyatı krediyle karıştırmak:</strong> ödeme fiyat eksi peşinata dayanır. 60.000 dolar peşinatlı 300.000 dolarlık ev 240.000 dolarlık kredidir.</li><li><strong>Yalnızca aylık rakamla yargılamak:</strong> daha uzun süre ödemeyi düşürür ama toplam faizi ikiye katlayabilir. Her zaman ikisini de okuyun.</li><li><strong>Maksimuma gerilmek:</strong> ödeme bugün ancak uyuyorsa onarımlar, diğer borçlardaki oran değişiklikleri veya iş boşluğu onu kıracaktır. Pay bırakın.</li><li><strong>Peşinatın ikinci etkisini görmezden gelmek:</strong> %20'nin altında peşinat genellikle üstüne PMI demektir. %20'ye ulaşmak iki kez tasarruf sağlar.</li></ul>
+<p>Bu hataların çoğu hesaplayıcının gösterdiği ilk sayıyı bütün cevap saymaktan gelir. Beş sonuç satırı birlikte — özellikle toplam faiz ve faiz payı — daha tam hikâyeyi anlatır ve senaryoları karşılaştırmaya harcanan bir dakika yıllarca fazla ödemeyi önler.</p>
+<h3>Gizlilik, sınırlar ve konut kredilerinin kısa tarihi</h3>
+<p>Sayılarınız tarayıcınızdan asla ayrılmaz: hesaplama yerel olarak çalışır, hiçbir şey yüklenmez veya saklanmaz ve sayfayı kapatmak her şeyi atar. Sınırlar da aynı derecede açıktır. Araç bütün süre için sabit oran varsayar, dört standart süre sunar, aydan aya amortisman programı yerine toplamları gösterir ve vergi, sigorta, PMI ile HOA'yı dışarıda bırakır. Sonuçları dolar işaretiyle de biçimlendirir; aritmetiğin kendisi, sayıları kendinizinkiyle okursanız herhangi bir para birimi için çalışır. Kesin bir teklif için yalnızca borç verenin resmi teklifi önemlidir.</p>
+<p>İngilizce mortgage kelimesi “ölüm rehni” anlamına gelen Eski Fransızcadan gelir; borç ödendiğinde rehin ölürdü. Uzun vadeli, eşit ödemeli ev kredileri yirminci yüzyılda yaygınlaştı; bütün bakiyeyi bir kerede isteyen kısa kredilerin yerini aldı ve bu sayfanın arkasındaki amortisman formülü o öngörülebilir aylık ödemeleri mümkün kıldı. Hesaplayıcı, bir şey imzalamadan önce o eski, iyi test edilmiş aritmetiği ellerinize koyar.</p>
+</div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./loan-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-loan-calculator"/></svg></div><h3>Kredi ve Taksit Hesaplayıcı</h3><p>Aylık kredi ödemelerini, toplam faizi ve toplam ödenecek tutarı öğrenin. Ücretsiz.</p></a><a class="tool-card" href="./invoice-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-invoice-generator"/></svg></div><h3>Fatura Oluşturucu</h3><p>Saniyeler içinde profesyonel faturalar oluşturun: öğeler, vergi ve indirim ekleyin, ardından yazdırın veya indirin. Ücretsiz.</p></a><a class="tool-card" href="./percentage-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Yüzde Hesaplayıcı</h3><p>Her türlü yüzde problemini çözün: yüzde, değişim, artış veya azalış. Ücretsiz ve anında.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>
