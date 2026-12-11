@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Keyword Finder — Find Top Keywords & Density in Any Text | Free Privacy Tools</title>
+<meta name="description" content="Paste any text and find its top keywords: word frequency, keyword density %, 1-3 word phrases, word and sentence counts. Free, no signup — everything runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Keyword Finder — Find Top Keywords &amp; Density in Any Text | Free Privacy Tools">
+<meta property="og:description" content="Paste any text and find its top keywords: word frequency, keyword density %, 1-3 word phrases, word and sentence counts. Free, no signup — everything runs in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/keyword-finder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/keyword-finder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/keyword-finder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/keyword-finder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/keyword-finder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/keyword-finder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/keyword-finder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/keyword-finder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/keyword-finder.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.kw-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.kw-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.kw-stat b{display:block;font-size:22px;color:#2563eb}
+.kw-stat span{font-size:12px;color:var(--muted)}
+.kw-table{width:100%;border-collapse:collapse;margin:10px 0}
+.kw-table th,.kw-table td{border:1px solid var(--border);padding:7px 10px;text-align:left;font-size:14px}
+.kw-table th{background:#f8fafc}
+.kw-bar{height:8px;background:#e2e8f0;border-radius:4px;min-width:80px}
+.kw-bar i{display:block;height:100%;background:#2563eb;border-radius:4px}
+.kw-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.kw-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.kw-tabs .btn.on{background:#1d4ed8}
+body.dark .kw-stat{background:#0f172a}
+body.dark .kw-table th{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Keyword Finder",
+      "url": "https://freetools.anwaardigital.com/tools/keyword-finder.html",
+      "description": "Paste any text and find its top keywords: word frequency, keyword density %, 1-3 word phrases, word and sentence counts. Free, no signup — everything runs in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the keyword finder free?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Analysis, copying and CSV/TXT export are all free, with no sign-up and no limit on text length."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is my text uploaded anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The analysis runs entirely in your browser. Your text is never sent to a server, stored, or shared."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is keyword density?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Keyword density is how often a word appears, as a percentage of all the words in the text. If \"garden\" appears 10 times in a 500-word article, its density is 2%. The tool shows this for every keyword and for your focus keyword."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good keyword density?",
+          "acceptedAnswer": {"@type": "Answer", "text": "For most pages, 1% to 2% for the main keyword is a healthy range. Below 0.5% the page may not clearly signal its topic; above 3% it can read as forced and may look like keyword stuffing to search engines. Natural writing matters more than any exact number."}
+        },
+        {
+          "@type": "Question",
+          "name": "What are stopwords, and why remove them?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Stopwords are the small glue words of a language — \"the\", \"and\", \"of\", \"to\", \"in\" — that appear in every text and carry no topic meaning. Removing them leaves the words that actually say what the text is about. You can switch the filter off to see the raw counts."}
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the tool show 2-word and 3-word phrases?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Single words are often ambiguous — \"apple\" could be a fruit or a company. Two- and three-word phrases (\"apple pie recipe\", \"free keyword finder\") show the real topics and the phrases readers actually search for."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much text do I need for useful results?",
+          "acceptedAnswer": {"@type": "Answer", "text": "At least 100 to 200 words gives a meaningful picture; 500 words or more is better. Very short texts (a sentence or two) produce counts too small to interpret — the top word may appear only once."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work in other languages?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. The tokenizer reads letters from any alphabet, and the stopword filter switches to the language of the page you are on — Arabic, Hindi, Urdu, Turkish or Persian, as well as English."}
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"unique keywords\" mean?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It is the number of different meaningful words in the text after stopwords are removed. A high number means varied vocabulary; a low number means the text repeats a small set of words."}
+        },
+        {
+          "@type": "Question",
+          "name": "How is reading time calculated?",
+          "acceptedAnswer": {"@type": "Answer", "text": "At 200 words per minute, the average adult reading speed. A 1,000-word article takes about 5 minutes to read. It is a guide for readers, not a ranking factor."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check keyword stuffing with this tool?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. If one keyword has a density above 3% to 4%, or the same phrase dominates the top of the list far above everything else, the text is probably over-optimized. Rewrite sentences to use synonyms and related terms instead of repeating the same phrase."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export the results?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy results puts a plain-text summary on your clipboard, Download CSV saves a spreadsheet with keywords, counts and densities, and Download TXT saves the same list as a text file."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / SEO Tools / Keyword Finder</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg> Keyword Finder</h1><p>Paste any text and find the keywords hiding in it: top words by frequency, keyword density, two- and three-word phrases, plus word, sentence and reading-time counts. Free, private — everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="keyword-finder">
+<div class="field"><label for="kw-text">Your text</label><textarea id="kw-text" rows="9" placeholder="Paste your article, blog post, essay or product description here…"></textarea></div>
+<p class="mc-counts" id="kw-count"></p>
+<div class="row">
+<div class="field"><label for="kw-focus">Focus keyword (optional)</label><input type="text" id="kw-focus" placeholder="e.g. keyword finder"></div>
+<div class="field"><label for="kw-topn">Top keywords to show</label><select id="kw-topn"><option value="10">10</option><option value="20" selected>20</option><option value="30">30</option><option value="50">50</option></select></div>
+</div>
+<div class="row">
+<div class="field"><label for="kw-minlen">Minimum word length</label><select id="kw-minlen"><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option></select></div>
+<div class="field"><label>Options</label><div class="checks"><label><input type="checkbox" id="kw-stop" checked> Remove common stopwords (the, and, of…)</label></div></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="kw-analyze">Find keywords</button><button class="btn secondary" type="button" id="kw-sample">Try sample text</button><button class="btn secondary" type="button" id="kw-clear">Clear</button></div>
+<p class="kw-status" id="kw-status" aria-live="polite"></p>
+<div id="kw-results" style="display:none">
+<h3 style="margin-top:20px">Text statistics</h3>
+<div class="kw-stats" id="kw-stats"></div>
+<p class="mc-counts" id="kw-focus-out"></p>
+<div class="kw-tabs"><button class="btn on" type="button" id="kw-tab-words">Top keywords</button><button class="btn" type="button" id="kw-tab-bigrams">2-word phrases</button><button class="btn" type="button" id="kw-tab-trigrams">3-word phrases</button></div>
+<div id="kw-panel-words"><table class="kw-table"><thead><tr><th>#</th><th>Keyword</th><th>Count</th><th>Density</th><th>Share</th></tr></thead><tbody id="kw-words-body"></tbody></table></div>
+<div id="kw-panel-bigrams" style="display:none"><table class="kw-table"><thead><tr><th>#</th><th>Phrase</th><th>Count</th><th>Density</th><th>Share</th></tr></thead><tbody id="kw-bigrams-body"></tbody></table></div>
+<div id="kw-panel-trigrams" style="display:none"><table class="kw-table"><thead><tr><th>#</th><th>Phrase</th><th>Count</th><th>Density</th><th>Share</th></tr></thead><tbody id="kw-trigrams-body"></tbody></table></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="kw-copy" disabled>Copy results</button><button class="btn secondary" type="button" id="kw-csv" disabled>Download CSV</button><button class="btn secondary" type="button" id="kw-txt" disabled>Download TXT</button></div>
+</div>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste your text into the big box — an article, a blog post, an essay, a product description, or any page you want to check.</li><li>Type a <strong>focus keyword</strong> if you have one (for example, the phrase you want the page to rank for). The tool will count its occurrences and its density.</li><li>Choose how many top keywords to show (10 to 50) and the minimum word length. Short words like "it" and "we" are usually noise, so 3 letters is a good default.</li><li>Keep <strong>Remove common stopwords</strong> switched on. It filters out words like "the", "and" and "of" that appear everywhere and tell you nothing about the topic.</li><li>Press <strong>Find keywords</strong>. The statistics appear first: words, characters, sentences, paragraphs, unique keywords and reading time.</li><li>Read the <strong>Top keywords</strong> table: each word with its count, its density as a percentage of all words, and a bar showing its share.</li><li>Switch to <strong>2-word phrases</strong> and <strong>3-word phrases</strong> to find the repeated phrases in your text — these are often your real topic phrases.</li><li>Check the focus-keyword line: how many times your target phrase appears, and its density. Between 1% and 2% is a healthy range for most pages.</li><li>Use <strong>Copy results</strong> to paste the list into your notes, or <strong>Download CSV</strong> to open it in a spreadsheet.</li><li>Press <strong>Clear</strong> to analyze another text. Nothing you paste is uploaded or stored anywhere.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the keyword finder free?</summary><p>Yes. Analysis, copying and CSV/TXT export are all free, with no sign-up and no limit on text length.</p></details><details><summary>Is my text uploaded anywhere?</summary><p>No. The analysis runs entirely in your browser. Your text is never sent to a server, stored, or shared.</p></details><details><summary>What is keyword density?</summary><p>Keyword density is how often a word appears, as a percentage of all the words in the text. If "garden" appears 10 times in a 500-word article, its density is 2%. The tool shows this for every keyword and for your focus keyword.</p></details><details><summary>What is a good keyword density?</summary><p>For most pages, 1% to 2% for the main keyword is a healthy range. Below 0.5% the page may not clearly signal its topic; above 3% it can read as forced and may look like keyword stuffing to search engines. Natural writing matters more than any exact number.</p></details><details><summary>What are stopwords, and why remove them?</summary><p>Stopwords are the small glue words of a language — "the", "and", "of", "to", "in" — that appear in every text and carry no topic meaning. Removing them leaves the words that actually say what the text is about. You can switch the filter off to see the raw counts.</p></details><details><summary>Why does the tool show 2-word and 3-word phrases?</summary><p>Single words are often ambiguous — "apple" could be a fruit or a company. Two- and three-word phrases ("apple pie recipe", "free keyword finder") show the real topics and the phrases readers actually search for.</p></details><details><summary>How much text do I need for useful results?</summary><p>At least 100 to 200 words gives a meaningful picture; 500 words or more is better. Very short texts (a sentence or two) produce counts too small to interpret — the top word may appear only once.</p></details><details><summary>Does it work in other languages?</summary><p>Yes. The tokenizer reads letters from any alphabet, and the stopword filter switches to the language of the page you are on — Arabic, Hindi, Urdu, Turkish or Persian, as well as English.</p></details><details><summary>What does "unique keywords" mean?</summary><p>It is the number of different meaningful words in the text after stopwords are removed. A high number means varied vocabulary; a low number means the text repeats a small set of words.</p></details><details><summary>How is reading time calculated?</summary><p>At 200 words per minute, the average adult reading speed. A 1,000-word article takes about 5 minutes to read. It is a guide for readers, not a ranking factor.</p></details><details><summary>Can I check keyword stuffing with this tool?</summary><p>Yes. If one keyword has a density above 3% to 4%, or the same phrase dominates the top of the list far above everything else, the text is probably over-optimized. Rewrite sentences to use synonyms and related terms instead of repeating the same phrase.</p></details><details><summary>Can I export the results?</summary><p>Yes. Copy results puts a plain-text summary on your clipboard, Download CSV saves a spreadsheet with keywords, counts and densities, and Download TXT saves the same list as a text file.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Keyword Finder — Complete Guide</h2>
+<h3>What is a keyword finder?</h3>
+<p>A keyword finder reads a piece of text and tells you which words matter in it. It counts how often each word appears, turns those counts into percentages, and lists the winners — the words and phrases that define what the text is about. Writers use it to check whether their article really covers its topic; SEO specialists use it to check whether a page signals its subject clearly to search engines.</p>
+<p>The idea is simple: the words you repeat are the words your text is about. If an article about gardening mentions "soil" forty times and "tomatoes" thirty times, no reader doubts the subject. If it mentions "garden" twice in a thousand words, the subject is unclear — to readers and to Google alike.</p>
+<p>This tool does that counting instantly, in your browser, for any text you paste: articles, blog posts, essays, product pages, or a competitor's page you want to understand. It also counts sentences and paragraphs, finds two- and three-word phrases, and checks the density of one focus keyword you choose.</p>
+<h3>How keyword frequency works</h3>
+<p>Frequency is just a count. The tool splits your text into words, ignores punctuation and capital letters ("Garden" and "garden" are the same word), and counts each one. Then it divides each count by the total number of words to get a density percentage. A word that appears 20 times in 1,000 words has a density of 2%.</p>
+<p>Raw counts alone mislead: "the" is almost always the most common word in English, yet it says nothing about the topic. That is why the tool removes stopwords by default — the small glue words that appear in every text. What remains are the content words: nouns, verbs and adjectives that carry meaning.</p>
+<p>The ranking also favours words that repeat. A word that appears once is probably a detail; a word that appears twenty times is a theme. Reading the top of the list tells you the theme of the text in seconds, without reading the text itself.</p>
+<h3>Stopwords, explained</h3>
+<p>Every language has words that do the grammatical work and carry almost no meaning on their own: in English, "the", "and", "of", "to", "in", "is", "you", "that". They can make up half of all the words in a text. Counting them would drown the results in noise.</p>
+<p>This tool keeps a stopword list for each of its six languages and removes those words before counting. The list is deliberately short — only the most common glue words — so that real content words are never filtered by accident. If you want the raw picture, switch the filter off and the counts include everything.</p>
+<p>Note that stopword lists differ by language. The page you are on decides which list is used, so an Urdu article analyzed on the Urdu page is filtered with Urdu stopwords, and an English article on the English page with English ones.</p>
+<h3>Keyword density, and the 1–2% guide</h3>
+<p>Density answers the question "how much of this text is this word?" A main keyword at 1% to 2% means it appears once or twice in every hundred words — enough for readers and search engines to recognize the topic, without the repetition feeling forced.</p>
+<p>Below 0.5%, the topic signal is weak. The page may rank for nothing in particular, because nothing in the text says clearly what it is about. The fix is usually not to repeat the keyword mechanically, but to write more about the topic itself — more examples, more detail, more related terms.</p>
+<p>Above 3%, the text starts to sound unnatural, and search engines may treat it as keyword stuffing — the old trick of repeating a phrase to game rankings. Modern search engines reward natural language, synonyms and related terms far more than repetition. If your density is high, rewrite: use pronouns, synonyms and variations instead of the same phrase.</p>
+<p>Remember that density is a guide, not a rule. A short product description may legitimately repeat its product name often; a long guide may mention its topic rarely because it covers many sub-topics. Judge the number alongside the reading experience.</p>
+<h3>Why 2-word and 3-word phrases matter</h3>
+<p>Single words are often ambiguous. "Apple" could be a fruit, a company, or a record label. "Bank" could hold money or border a river. Two- and three-word phrases remove that ambiguity: "apple pie recipe" and "river bank erosion" are unmistakable.</p>
+<p>Phrases also match how people search. Nobody types a single word into Google and hopes for the best; they type "best budget laptop 2026" or "how to fix a leaking tap". The phrases in your text are the phrases you can rank for, so the phrase tables are often more useful than the single-word table.</p>
+<p>When you read the phrase tables, look for three things: your target phrase (is it there at all?), unexpected repeats (a phrase you did not realize you kept using), and filler phrases (wordy habits like "in order to" that add length without meaning).</p>
+<h3>Using the results for SEO</h3>
+<p>Start with the focus keyword. Enter the phrase you want the page to rank for and check its density. If it is under 0.5%, the page probably needs the phrase in the title, the first paragraph, and at least one heading. If it is over 3%, trim repetitions first.</p>
+<p>Next, read the top keywords. They should read like a summary of the page's subject. If the top words are off-topic — a repeated brand name, a place name, a word from a template — the page's signal is muddled, and search engines will struggle to place it.</p>
+<p>Then look at the phrases. The two- and three-word lists show what the page actually emphasizes. Compare them with the phrases your audience searches for. Missing phrases are content gaps: topics to add, sections to write, questions to answer.</p>
+<p>Finally, check the statistics. A page with very few sentences per paragraph may be hard to read; a page with a tiny unique-keyword count may be thin or repetitive. These numbers do not decide rankings, but they point at writing problems worth fixing.</p>
+<h3>A practical workflow for writers</h3>
+<p>Write the first draft without thinking about keywords at all — write for the reader, in natural language. Then paste the draft into this tool and read the top ten keywords. Do they match what the article is supposed to be about? If yes, the draft is on track. If no, the draft has drifted, and the keywords show you where.</p>
+<p>Now set your focus keyword and check its density. Add it to the introduction if it is missing, and to one subheading if it fits naturally. Do not force it into every paragraph; one natural mention per section is enough.</p>
+<p>Read the phrase tables for surprises. A repeated phrase you did not plan may be a better focus keyword than the one you chose — it is what you actually wrote about. And a filler phrase that appears ten times is an editing target: cut it, and the text gets tighter.</p>
+<p>Repeat the analysis after editing. Good editing usually lowers the density of the top keyword slightly (because you added variety) while raising the number of unique keywords. That is a healthy direction.</p>
+<h3>Common mistakes to avoid</h3>
+<ul>
+<li><strong>Chasing an exact density:</strong> there is no magic number. Natural, useful writing beats a perfectly tuned 1.5% every time.</li>
+<li><strong>Stuffing the keyword:</strong> repeating the same phrase in every sentence reads badly and can hurt rankings. Use synonyms and related words.</li>
+<li><strong>Ignoring phrases:</strong> the single-word table alone misses the real topics. Always check the 2-word and 3-word tabs.</li>
+<li><strong>Analyzing too little text:</strong> a 50-word product blurb gives counts too small to interpret. Combine related pages or write more first.</li>
+<li><strong>Forgetting stopwords:</strong> if you switch the filter off, "the" and "and" will top the list. That is expected — switch it back on for topic analysis.</li>
+<li><strong>Copying a competitor's density:</strong> a competitor's numbers describe their page, not yours. Borrow their topics, not their percentages.</li>
+</ul>
+<h3>Worked example</h3>
+<p>Take a 600-word article about home baking. The analysis shows "bread" 14 times (2.3%), "oven" 11 times (1.8%), "flour" 9 times (1.5%), and the phrase "sourdough starter" 6 times. The statistics are healthy: the topic is clear, the density is in range, and the phrase table shows a real sub-topic. The writer's next step is obvious — a section on keeping a sourdough starter alive, because the text already leans that way and readers searching for it will find the page.</p>
+<p>Now imagine the same article with "bread" at 6% and the phrase "best bread" repeated in every heading. The numbers flag the problem before any reader complains: the text is stuffed, and a rewrite with synonyms — loaf, bake, dough — will read better and rank better.</p>
+<h3>Keyword research vs keyword finding</h3>
+<p>These are different jobs. Keyword research finds new phrases people search for — it needs search data, volumes and competition figures, which no browser tool can invent. Keyword finding, what this tool does, analyzes text you already have: what it says, how often, and how clearly. Use research tools to choose topics, and this tool to check whether your writing actually covers them.</p>
+<p>Be wary of any free tool that claims to show search volumes or "keyword difficulty" from pasted text alone. Those numbers come from paid databases; a page that invents them is guessing. This tool shows only what can be honestly computed from your text: counts, densities and phrases.</p>
+<h3>Privacy</h3>
+<p>All analysis happens in your browser. Your text is tokenized and counted locally; it is never uploaded, logged, or stored. The stopword lists live in the page itself. Closing the page discards everything, including your focus keyword and the results. That makes the tool safe for drafts, client work, and unpublished articles — paste freely.</p>
+<h3>A short history of keyword analysis</h3>
+<p>Counting words is one of the oldest tricks in computing. Early search engines in the 1990s ranked pages almost entirely by term frequency — how often a word appeared — which is why early web pages repeated keywords in white text at the bottom. Search engines learned to discount that trick, and modern ranking weighs hundreds of signals, from links to user behaviour. But the basic question never changed: what is this page about? Counting the words still answers it faster than anything else — which is why writers and SEOs still start here.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Character Counter</h3><p>Get live character, line and whitespace-free counts for any text you type or paste. Useful for posts and forms with character limits. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./hashtag-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-hashtag-generator"/></svg></div><h3>Hashtag Generator</h3><p>Generate relevant hashtags for Instagram, YouTube, TikTok and Facebook from any topic. Copy them in one click.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+(function(){
+var S = {"stWords": "Words", "stChars": "Characters", "stCharsNoSpace": "Characters (no spaces)", "stSent": "Sentences", "stParas": "Paragraphs", "stUnique": "Unique keywords", "stRead": "Reading time (min)", "stAvg": "Avg word length", "noRows": "No results — try longer text or a shorter minimum word length.", "focusOut": "Focus keyword \"{k}\": {c} occurrences, density {d}%.", "focusHint": "Type a focus keyword above to check its density in your text.", "done": "Analysis complete: {n} words counted.", "empty": "Paste some text first, then press Analyze.", "cleared": "Text cleared.", "copied": "Results copied to the clipboard.", "copyFail": "Copy failed — select the table and copy it manually.", "csvDone": "keywords.csv downloaded.", "txtDone": "keywords.txt downloaded.", "typing": "Words typed: {n}", "copyHead": "Keyword analysis results", "copyBigrams": "Top 2-word phrases:", "copyTrigrams": "Top 3-word phrases:", "sample": "Keyword research is the foundation of search engine optimization. A good keyword finder helps writers discover which words and phrases appear most often in a text, and how often each keyword appears compared to the total number of words. When you understand keyword density, you can write content that search engines understand and readers enjoy. This keyword finder counts words, sentences and paragraphs, removes common stopwords, and lists the top keywords with their frequency and density. Use the results to check whether your main topic appears often enough, to find repeated phrases you did not notice, and to spot filler words that add nothing. Good content uses its main keywords naturally, in headings and in the first paragraph, without stuffing the same words into every sentence. Search engines reward clear writing, useful information and honest keyword use. A keyword finder is a simple tool, but it answers a question every writer asks: what is this text really about, and does the writing prove it?"};
+var LANG = document.documentElement.lang || 'en';
+var STOP = {
+en:"a an the and or but if then else when at by for with about against between into through during before after above below to from up down in out on off over under again further once here there all any both each few more most other some such no nor not only own same so than too very can will just should now is am are was were be been being have has had do does did would could shall may might must of as it its this that these those he she they we you i me him her us them my your his their our what which who whom how why where when".split(' '),
+ar:"من إلى في على عن بعد قبل مع دون ضد بين تحت فوق عند لدى منذ حتى لكن أو و ثم إذا أن إن ما لا لم لن ليس كان كانت يكون تكون هذا هذه ذلك تلك الذي التي الذين اللواتي هو هي هم هن نحن أنتم أنت أنا كما أيضا غير كل بعض جميع أي كلما حيث".split(' '),
+hi:"का की के को से ने में पर है हैं था थी थे होगा होंगे और या लेकिन फिर भी तो ही नहीं क्या कौन कब कहाँ कैसे यह वह ये वो जो जिस जिन मैंने हमने तुमने आपने उसका उसकी उनके मुझे हमें तुम्हें आपको अपना अपनी अपने सब कुछ कोई भी बहुत कम ज्यादा पहले बाद अब तब जब तक".split(' '),
+ur:"کا کی کے کو سے نے میں پر ہے ہیں تھا تھی تھے ہوگا ہوں اور یا لیکن پھر بھی تو ہی نہیں کیا کون کب کہاں کیسے یہ وہ جو جس جن میں نے ہم نے تم نے آپ نے اس کا اس کی ان کے مجھے ہمیں تمہیں آپ کو اپنا اپنی اپنے سب کچھ کوئی بھی بہت کم زیادہ پہلے بعد اب تب جب تک".split(' '),
+tr:"ve veya ama fakat ancak sonra önce için gibi kadar daha en çok az bir bu şu o ne kim nasıl nerede ne zaman ben sen o biz siz onlar benim senin onun bizim sizin onların de da ki mı mi mu mü ise değil çok hiç her şey kimse bazı bütün ise de".split(' '),
+fa:"و یا اما اگر بعد قبل برای با در از به که این آن ها اینها آنها من تو او ما شما ایشان را است هست بود باشد می شود شده چه کسی کجا کی چگونه همه هیچ خیلی کم زیاد نه بله تا وقتی چون پس هم نیز خود مال".split(' ')};
+var lastResult = null, lastText = '';
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('kw-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function wordsOf(text){
+  var m = text.toLowerCase().match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu);
+  return m || [];
+}
+function analyze(){
+  var text = $('kw-text').value;
+  var minLen = parseInt($('kw-minlen').value)||3;
+  var topN = parseInt($('kw-topn').value)||20;
+  var useStop = $('kw-stop').checked;
+  var words = wordsOf(text);
+  var stop = {};
+  if(useStop){ (STOP[LANG]||STOP.en).forEach(function(w){stop[w]=1;}); }
+  var total = words.length;
+  var chars = text.length;
+  var charsNoSpace = text.replace(/\s/g,'').length;
+  var sentences = (text.match(/[^.!?\n]+[.!?]+["'”)]?|[^.!?\n]+$/g)||[]).filter(function(s){return s.trim().length>0;}).length;
+  var paras = text.split(/\n\s*\n/).filter(function(p){return p.trim().length>0;}).length || (text.trim()?1:0);
+  var readMin = total/200;
+  var avgLen = total ? (words.reduce(function(a,w){return a+w.length;},0)/total) : 0;
+  var freq = {}, phrases2 = {}, phrases3 = {};
+  var kept = [];
+  words.forEach(function(w){ if(w.length>=minLen && !stop[w]) kept.push(w); });
+  kept.forEach(function(w){ freq[w]=(freq[w]||0)+1; });
+  function ngrams(arr,n,map){ for(var i=0;i+n<=arr.length;i++){ var g=arr.slice(i,i+n).join(' '); map[g]=(map[g]||0)+1; } }
+  ngrams(kept,2,phrases2); ngrams(kept,3,phrases3);
+  function top(map,n){ return Object.keys(map).map(function(k){return [k,map[k]];}).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0]);}).slice(0,n); }
+  var topWords = top(freq,topN), top2 = top(phrases2,10), top3 = top(phrases3,10);
+  var focus = $('kw-focus').value.trim().toLowerCase();
+  var focusCount = 0, focusDensity = 0;
+  if(focus && total){
+    var re = new RegExp('\\b'+focus.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','gi');
+    var fm = text.match(re); focusCount = fm?fm.length:0; focusDensity = focusCount/total*100;
+  }
+  lastResult = {total:total, chars:chars, charsNoSpace:charsNoSpace, sentences:sentences, paras:paras, readMin:readMin, avgLen:avgLen, topWords:topWords, top2:top2, top3:top3, focus:focus, focusCount:focusCount, focusDensity:focusDensity, unique:Object.keys(freq).length};
+  lastText = text;
+  renderStats(); renderTable('kw-words-body', topWords, total); renderTable('kw-bigrams-body', top2, total); renderTable('kw-trigrams-body', top3, total);
+  var fd = $('kw-focus-out');
+  if(focus){ fd.innerHTML = S.focusOut.replace('{k}',esc(focus)).replace('{c}',focusCount).replace('{d}',focusDensity.toFixed(2)); }
+  else fd.textContent = S.focusHint;
+  $('kw-results').style.display='block';
+  $('kw-copy').disabled=false; $('kw-csv').disabled=false; $('kw-txt').disabled=false;
+  status(total? S.done.replace('{n}',total) : S.empty, !total);
+}
+function renderStats(){
+  var r=lastResult;
+  $('kw-stats').innerHTML =
+    stat(r.total,S.stWords)+stat(r.chars,S.stChars)+stat(r.charsNoSpace,S.stCharsNoSpace)+
+    stat(r.sentences,S.stSent)+stat(r.paras,S.stParas)+stat(r.unique,S.stUnique)+
+    stat(r.readMin<1?'<1':r.readMin.toFixed(1),S.stRead)+stat(r.avgLen.toFixed(1),S.stAvg);
+  function stat(v,l){return '<div class="kw-stat"><b>'+v+'</b><span>'+l+'</span></div>';}
+}
+function renderTable(id, rows, total){
+  var tb=$(id); tb.innerHTML='';
+  if(!rows.length){ tb.innerHTML='<tr><td colspan="4">'+S.noRows+'</td></tr>'; return; }
+  var max = rows[0][1];
+  rows.forEach(function(r,i){
+    var tr=document.createElement('tr');
+    var dens = total? (r[1]/total*100):0;
+    tr.innerHTML='<td>'+(i+1)+'</td><td><strong>'+esc(r[0])+'</strong></td><td>'+r[1]+'</td><td>'+dens.toFixed(2)+'%</td><td><div class="kw-bar"><i style="width:'+Math.max(4,Math.round(r[1]/max*100))+'%"></i></div></td>';
+    tb.appendChild(tr);
+  });
+}
+function showTab(t){
+  ['words','bigrams','trigrams'].forEach(function(x){
+    $('kw-tab-'+x).classList.toggle('on', x===t);
+    $('kw-panel-'+x).style.display = x===t?'block':'none';
+  });
+}
+function copyText(){
+  if(!lastResult)return;
+  var lines=[S.copyHead];
+  lines.push(S.stWords+': '+lastResult.total+' | '+S.stChars+': '+lastResult.chars+' | '+S.stSent+': '+lastResult.sentences);
+  lines.push('');
+  lastResult.topWords.forEach(function(r,i){lines.push((i+1)+'. '+r[0]+' — '+r[1]+' ('+(r[1]/lastResult.total*100).toFixed(2)+'%)');});
+  lines.push(''); lines.push(S.copyBigrams);
+  lastResult.top2.forEach(function(r,i){lines.push((i+1)+'. '+r[0]+' — '+r[1]);});
+  lines.push(''); lines.push(S.copyTrigrams);
+  lastResult.top3.forEach(function(r,i){lines.push((i+1)+'. '+r[0]+' — '+r[1]);});
+  navigator.clipboard.writeText(lines.join('\n')).then(function(){status(S.copied);},function(){status(S.copyFail,true);});
+}
+function downloadFile(name, content, type){
+  var b=new Blob([content],{type:type}); var a=document.createElement('a');
+  a.href=URL.createObjectURL(b); a.download=name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+function exportCSV(){
+  if(!lastResult)return;
+  var rows=[['keyword','count','density %']];
+  lastResult.topWords.forEach(function(r){rows.push([r[0],r[1],(r[1]/lastResult.total*100).toFixed(2)]);});
+  rows.push([]); rows.push(['bigram','count','']);
+  lastResult.top2.forEach(function(r){rows.push([r[0],r[1],'']);});
+  rows.push([]); rows.push(['trigram','count','']);
+  lastResult.top3.forEach(function(r){rows.push([r[0],r[1],'']);});
+  var csv=rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"';}).join(',');}).join('\n');
+  downloadFile('keywords.csv',csv,'text/csv'); status(S.csvDone);
+}
+function exportTXT(){
+  if(!lastResult)return;
+  var lines=[S.copyHead, S.stWords+': '+lastResult.total, ''];
+  lastResult.topWords.forEach(function(r,i){lines.push((i+1)+'. '+r[0]+' — '+r[1]+' ('+(r[1]/lastResult.total*100).toFixed(2)+'%)');});
+  downloadFile('keywords.txt',lines.join('\n'),'text/plain'); status(S.txtDone);
+}
+$('kw-analyze').addEventListener('click',analyze);
+$('kw-text').addEventListener('input',function(){ $('kw-count').textContent = S.typing.replace('{n}', wordsOf(this.value).length); });
+$('kw-sample').addEventListener('click',function(){ $('kw-text').value=S.sample; $('kw-count').textContent=S.typing.replace('{n}',wordsOf(S.sample).length); analyze(); });
+$('kw-clear').addEventListener('click',function(){ $('kw-text').value=''; $('kw-focus').value=''; $('kw-results').style.display='none'; $('kw-count').textContent=''; $('kw-copy').disabled=true; $('kw-csv').disabled=true; $('kw-txt').disabled=true; status(S.cleared); });
+['words','bigrams','trigrams'].forEach(function(t){ $('kw-tab-'+t).addEventListener('click',function(){showTab(t);}); });
+$('kw-copy').addEventListener('click',copyText);
+$('kw-csv').addEventListener('click',exportCSV);
+$('kw-txt').addEventListener('click',exportTXT);
+})();
+</script>
+</body></html>

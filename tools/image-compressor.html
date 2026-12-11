@@ -70,14 +70,13 @@
             "@type": "Answer",
             "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
           }
-        }
-      ,
+        },
         {
           "@type": "Question",
           "name": "Will compression make my images look blurry?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the quality setting. At 80\u201385% quality, most photos are visually identical to the original while being 50\u201370% smaller. Heavy compression (below 60%) can introduce visible artifacts, especially in smooth gradients and fine text \u2014 always preview before downloading."
+            "text": "It depends on the quality setting. At 80–85% quality, most photos are visually identical to the original while being 50–70% smaller. Heavy compression (below 60%) can introduce visible artifacts, especially in smooth gradients and fine text — always preview before downloading."
           }
         },
         {
@@ -85,7 +84,7 @@
           "name": "Which format gives the smallest file size?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "WebP usually wins, often 25\u201335% smaller than an equivalent-quality JPEG. PNG is best for graphics with sharp edges and transparency but is larger for photos. If your audience uses modern browsers, converting to WebP at 80% quality is the sweet spot."
+            "text": "WebP usually wins, often 25–35% smaller than an equivalent-quality JPEG. PNG is best for graphics with sharp edges and transparency but is larger for photos. If your audience uses modern browsers, converting to WebP at 80% quality is the sweet spot."
           }
         },
         {
@@ -93,7 +92,7 @@
           "name": "Is there a limit on image size or number of images?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No \u2014 the tool is free with no limits, and because everything runs in your browser, large images never need to be uploaded anywhere. Very large images (50+ megapixels) may take a few seconds to process depending on your device."
+            "text": "No — the tool is free with no limits, and because everything runs in your browser, large images never need to be uploaded anywhere. Very large images (50+ megapixels) may take a few seconds to process depending on your device."
           }
         },
         {
@@ -101,7 +100,55 @@
           "name": "Does compression remove EXIF/metadata?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The compression process strips most metadata (camera settings, GPS location, thumbnails) since it re-encodes the pixels. This is actually a privacy bonus \u2014 compressed images won't leak your location \u2014 but keep an original copy if you need the metadata."
+            "text": "The compression process strips most metadata (camera settings, GPS location, thumbnails) since it re-encodes the pixels. This is actually a privacy bonus — compressed images won't leak your location — but keep an original copy if you need the metadata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best quality setting for website images?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most website photos, 80% quality in WebP or JPG is the sweet spot. The image looks identical to the original at normal viewing distance while the file is 50 to 70% smaller. Use 85% for hero images where quality matters most, and 70 to 75% for thumbnails and small images."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compress PNG images too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The tool accepts PNG input. Keep in mind that PNG uses lossless compression, so a photo saved as PNG will still be much larger than the same photo as JPG or WebP. For the smallest files, convert photographic PNGs to JPG or WebP; keep PNG only for logos, graphics and images that need transparency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will compression change my image dimensions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Compression only reduces the file size; the width and height in pixels stay exactly the same. If you also need a smaller image on screen, use our Image Resizer tool first to change the dimensions, then compress the resized image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compress images on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The compressor works in any modern mobile browser, including Chrome on Android and Safari on iPhone. Upload a photo from your phone, adjust the quality slider, and download the smaller file directly to your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much smaller will my images get?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the photo and the quality setting. At 80% quality, most phone photos shrink by 50 to 70% — a 6 MB photo becomes roughly 1.5 to 2 MB before resizing, and under 200 KB after resizing to web size. WebP output is typically another 25 to 35% smaller than JPG."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to compress my original photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, because the tool never changes your original file — it creates a new, smaller download. Even so, keep your originals archived. If you ever need a different size or a higher-quality version, you can compress the original again instead of working from the compressed copy."
           }
         }
       ]
@@ -122,7 +169,7 @@
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="image-compressor"></div>
 <div class="howto"><h2>How to use</h2><ol><li>Click the upload area or drag and drop your image (JPG, PNG or WebP) into the tool.</li><li>Move the quality slider to choose your compression level — lower values mean smaller files, higher values keep more detail.</li><li>Preview the compressed result side by side with the original and check the new file size.</li><li>Click Download to save the compressed image, ready to upload to your website or share.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Will compression make my images look blurry?</summary><p>It depends on the quality setting. At 80–85% quality, most photos are visually identical to the original while being 50–70% smaller. Heavy compression (below 60%) can introduce visible artifacts, especially in smooth gradients and fine text — always preview before downloading.</p></details><details><summary>Which format gives the smallest file size?</summary><p>WebP usually wins, often 25–35% smaller than an equivalent-quality JPEG. PNG is best for graphics with sharp edges and transparency but is larger for photos. If your audience uses modern browsers, converting to WebP at 80% quality is the sweet spot.</p></details><details><summary>Is there a limit on image size or number of images?</summary><p>No — the tool is free with no limits, and because everything runs in your browser, large images never need to be uploaded anywhere. Very large images (50+ megapixels) may take a few seconds to process depending on your device.</p></details><details><summary>Does compression remove EXIF/metadata?</summary><p>The compression process strips most metadata (camera settings, GPS location, thumbnails) since it re-encodes the pixels. This is actually a privacy bonus — compressed images won&#x27;t leak your location — but keep an original copy if you need the metadata.</p></details></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>Will compression make my images look blurry?</summary><p>It depends on the quality setting. At 80–85% quality, most photos are visually identical to the original while being 50–70% smaller. Heavy compression (below 60%) can introduce visible artifacts, especially in smooth gradients and fine text — always preview before downloading.</p></details><details><summary>Which format gives the smallest file size?</summary><p>WebP usually wins, often 25–35% smaller than an equivalent-quality JPEG. PNG is best for graphics with sharp edges and transparency but is larger for photos. If your audience uses modern browsers, converting to WebP at 80% quality is the sweet spot.</p></details><details><summary>Is there a limit on image size or number of images?</summary><p>No — the tool is free with no limits, and because everything runs in your browser, large images never need to be uploaded anywhere. Very large images (50+ megapixels) may take a few seconds to process depending on your device.</p></details><details><summary>Does compression remove EXIF/metadata?</summary><p>The compression process strips most metadata (camera settings, GPS location, thumbnails) since it re-encodes the pixels. This is actually a privacy bonus — compressed images won&#x27;t leak your location — but keep an original copy if you need the metadata.</p></details><details><summary>What is the best quality setting for website images?</summary><p>For most website photos, 80% quality in WebP or JPG is the sweet spot. The image looks identical to the original at normal viewing distance while the file is 50 to 70% smaller. Use 85% for hero images where quality matters most, and 70 to 75% for thumbnails and small images.</p></details><details><summary>Can I compress PNG images too?</summary><p>Yes. The tool accepts PNG input. Keep in mind that PNG uses lossless compression, so a photo saved as PNG will still be much larger than the same photo as JPG or WebP. For the smallest files, convert photographic PNGs to JPG or WebP; keep PNG only for logos, graphics and images that need transparency.</p></details><details><summary>Will compression change my image dimensions?</summary><p>No. Compression only reduces the file size; the width and height in pixels stay exactly the same. If you also need a smaller image on screen, use our Image Resizer tool first to change the dimensions, then compress the resized image.</p></details><details><summary>Can I compress images on my phone?</summary><p>Yes. The compressor works in any modern mobile browser, including Chrome on Android and Safari on iPhone. Upload a photo from your phone, adjust the quality slider, and download the smaller file directly to your device.</p></details><details><summary>How much smaller will my images get?</summary><p>It depends on the photo and the quality setting. At 80% quality, most phone photos shrink by 50 to 70% — a 6 MB photo becomes roughly 1.5 to 2 MB before resizing, and under 200 KB after resizing to web size. WebP output is typically another 25 to 35% smaller than JPG.</p></details><details><summary>Is it safe to compress my original photos?</summary><p>Yes, because the tool never changes your original file — it creates a new, smaller download. Even so, keep your originals archived. If you ever need a different size or a higher-quality version, you can compress the original again instead of working from the compressed copy.</p></details></div>
 <div class="tool-guide"><h2>Image Compressor — Complete Guide</h2>
 <p>Large images are the number one cause of slow websites. A single uncompressed photo from a modern phone can be 5–8 MB; a page with three of those takes seconds to load on mobile data, and visitors leave. The Image Compressor shrinks your files dramatically while keeping them looking sharp — all without uploading anything to a server.</p>
 <h3>How it works</h3>
@@ -138,6 +185,60 @@
 <p>Always compress a <em>copy</em> — keep your originals archived. Compress before resizing: shrinking a 4000px photo to 1200px first, then compressing, gives far better results than compressing the full-size file. For the absolute smallest files, convert to WebP (see our Image Converter) after compressing. If you batch-process many images, do them one at a time and spot-check each result at 100% zoom.</p>
 <h3>Why file size matters</h3>
 <p>Google uses page speed as a ranking factor, and Core Web Vitals penalize slow-loading pages. Halving your image weight can cut load times by seconds on 4G connections. Smaller images also save your visitors' mobile data and your hosting bandwidth — a genuine win for everyone, achieved in seconds with this free tool.</p></div>
+
+<div class="tool-guide"><h2>What Is Image Compression?</h2>
+<p>Image compression means making a picture file smaller without making the picture itself look worse. A photo straight from a modern phone can be 5 to 8 MB, and a page with three such photos takes several seconds to load on mobile data. Compressing those photos to a few hundred kilobytes each makes the page load almost instantly, saves your visitors mobile data, and costs you nothing in visible quality when it is done well.</p>
+<p>Compression works because most photos contain far more information than the human eye can actually see. A blue sky, for example, is made of thousands of slightly different shades of blue that look identical to us. A smart compressor replaces those near-identical shades with a single colour, and throws away fine detail in busy textures that our eyes cannot resolve anyway. The picture still looks the same; only the file gets smaller.</p>
+<p>This tool compresses images entirely in your browser. You upload a photo, move the quality slider, preview the result, and download a smaller JPG or WebP file. Nothing is uploaded to a server, there are no limits, and your original file is never changed.</p></div>
+<div class="tool-guide"><h2>Lossy vs Lossless: How Compression Works</h2>
+<p>There are two kinds of image compression, and the difference matters. Lossy compression, used by JPG and WebP, permanently discards some image data to make the file much smaller. The quality slider controls how much is discarded: at 85% quality you lose almost nothing visible, while at 50% you can start to see blocky patches and fuzzy edges. Lossless compression, used by PNG, squeezes the file without throwing anything away, so the picture is pixel-perfect — but the savings are much smaller, typically 10 to 30% instead of 50 to 70%.</p>
+<p>That trade-off is why most of the web runs on lossy formats. A photograph has so much smooth colour and fine texture that discarding a little of it is invisible, and the file becomes three to five times smaller. A logo or a screenshot, on the other hand, has sharp edges and flat colours where lossy compression shows up immediately — for those, PNG or a very high quality setting is the right choice.</p>
+<p>One important rule: never compress the same JPG file over and over again. Every time a JPG is saved, it loses a little more detail. Always compress from your original, highest-quality file, and keep that original safe. If you need a smaller version later, compress the original again instead of re-compressing the already compressed copy.</p></div>
+<div class="tool-guide"><h2>JPG vs PNG vs WebP: Which Format Should You Choose?</h2>
+<ul>
+<li><strong>JPG (JPEG):</strong> the universal photo format. It works everywhere — every browser, every phone, every app. Best for photographs and any image with smooth gradients. No transparency. A good default when you are unsure.</li>
+<li><strong>WebP:</strong> the modern replacement for JPG, made by Google. It produces files 25 to 35% smaller than JPG at the same visible quality, and it supports transparency. Every modern browser supports it, so it is the best choice for websites today. The only reason to avoid it is if your audience uses very old software.</li>
+<li><strong>PNG:</strong> the format for graphics, logos, screenshots and anything with sharp edges or text. It is lossless, so quality never drops, and it supports full transparency. But for photographs it produces huge files — a photo that is 200 KB as a JPG can be 2 MB as a PNG.</li>
+<li><strong>What about BMP and TIFF?</strong> These are old, uncompressed formats. They are fine for archiving and print work, but they are far too large for the web. Convert them to JPG or WebP before uploading anywhere.</li>
+</ul>
+<p>A simple rule of thumb: photographs go to JPG or WebP, graphics and logos stay PNG, and when in doubt for a website, choose WebP at 80% quality. That combination gives the smallest files that still look perfect to the human eye.</p></div>
+<div class="tool-guide"><h2>How to Compress an Image Step by Step</h2>
+<ol>
+<li><strong>Upload your image.</strong> Click the upload area or drag and drop a JPG, PNG or WebP file into the tool. The image loads instantly because it never leaves your device.</li>
+<li><strong>Choose your output format.</strong> Pick JPG for maximum compatibility or WebP for the smallest file size. If your image has transparency you want to keep, use PNG.</li>
+<li><strong>Move the quality slider.</strong> Start at 80%. This is the sweet spot for most photos: big savings with no visible difference. Move it down for smaller files or up for maximum quality.</li>
+<li><strong>Preview the result side by side.</strong> Compare the compressed image with the original and check the new file size. Zoom in to 100% and look at faces, text, and smooth areas such as skies — that is where compression artefacts appear first.</li>
+<li><strong>Download the compressed image.</strong> Save it with a clear name, for example product-photo-small.jpg, so you do not confuse it with the original.</li>
+<li><strong>Check it where it will be used.</strong> Open the compressed image on your website or in your post before publishing. What looks fine in a small preview can sometimes show artefacts at full size.</li>
+</ol></div>
+<div class="tool-guide"><h2>Choosing the Right Quality Setting</h2>
+<p>The quality slider is the heart of this tool, and picking the right value is a skill. Here is what each range is good for.</p>
+<ul>
+<li><strong>90–100%:</strong> near-perfect quality, modest savings. Use this for images that will be printed, or for portfolio photos where every detail matters. File sizes drop by 20 to 40%.</li>
+<li><strong>80–85%:</strong> the sweet spot for almost everything on the web. Photos look identical to the original at normal viewing distance, while files shrink by 50 to 70%. Use this for website images, blog photos, and product listings.</li>
+<li><strong>70–75%:</strong> good for thumbnails, social media posts and avatars, where the image is displayed small. Savings reach 70 to 80%, and artefacts are invisible at small sizes.</li>
+<li><strong>60% and below:</strong> only for very small images, previews, or situations where file size matters more than quality — for example, a placeholder image or a photo sent over a slow connection. Expect visible blockiness in skies and gradients.</li>
+</ul>
+<p>The best approach is to try 80% first and look at the result. If you cannot see any difference from the original, try 75% and compare again. Stop as soon as you notice any change. Two minutes of testing saves your visitors seconds of loading time on every single visit.</p></div>
+<div class="tool-guide"><h2>Compressing Images for Websites and Blogs</h2>
+<p>Large images are the number one cause of slow websites. Google measures page speed and uses it as a ranking factor: slow pages rank lower and lose visitors. A page that loads in two seconds keeps readers; a page that takes eight seconds loses most of them before they even see your content.</p>
+<p>The fix has two parts, and compression is the second one. First, resize the image to the size it will actually be displayed at. A photo shown at 800 pixels wide does not need to be 4000 pixels wide — resizing alone can cut the file by 80%. Then compress the resized image at 75 to 85% quality. Together, resizing and compressing can turn a 6 MB phone photo into a 120 KB web image that looks exactly the same on screen.</p>
+<p>Set yourself a simple budget: keep every image on a page under 200 KB, and the whole page under 1 MB of images. Your readers on slow mobile connections will feel the difference immediately, and search engines will reward the faster page.</p></div>
+<div class="tool-guide"><h2>Compressing Photos for Social Media and Online Shops</h2>
+<p>Social media apps compress your photos again when you upload them, which is why a photo that looked perfect on your phone can look soft or blocky after posting. The trick is to compress it yourself first, at a quality slightly higher than the platform will use. Your photo then survives the platform's second compression with much less damage.</p>
+<p>For online shops, compressed images do double duty. Product pages load faster, which means more sales — studies consistently show that even one extra second of loading time reduces conversions. And clean, fast product photos make a small shop look professional. Photograph products in daylight, resize them to about 1200 pixels wide, compress to WebP or JPG at 80%, and your whole catalogue will load in a blink.</p>
+<p>For profile pictures and avatars, you can be aggressive: the image is displayed at 100 pixels or less, so even 65% quality looks perfect. A tiny, fast-loading avatar is a small detail that makes your whole profile feel snappy.</p></div>
+<div class="tool-guide"><h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><strong>Compressing the same file twice:</strong> every JPG save loses detail. Always start from the original file, never from an already compressed copy.</li>
+<li><strong>Forgetting to resize first:</strong> compressing a 4000-pixel photo without resizing wastes most of the potential savings. Resize to display size first, then compress.</li>
+<li><strong>Using PNG for photographs:</strong> a photo saved as PNG can be ten times larger than the same photo as JPG, for no visible benefit. Save PNG for logos, graphics and screenshots.</li>
+<li><strong>Going too low on quality:</strong> below 60%, skies turn blocky, faces get patchy, and text becomes fuzzy. If the compressed image looks worse than the original at normal size, raise the quality.</li>
+<li><strong>Overwriting the original:</strong> never save the compressed file over your original photo. Keep the original archived so you can always make a different size or quality later.</li>
+<li><strong>Ignoring the preview:</strong> always compare the compressed result with the original before downloading. A ten-second check prevents publishing a damaged image.</li>
+</ul></div>
+<div class="tool-guide"><h2>Privacy: Your Photos Never Leave Your Device</h2>
+<p>Many online compressors upload your photos to their servers, where they can be stored or analysed. This tool does all of its work in your browser using the Canvas API: the image is read, compressed and downloaded by your own device. Your photos never travel over the network, so you can safely compress family photos, private documents, or unreleased product shots without worrying about who else might see them.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-resizer"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with aspect-ratio lock.</p></a><a class="tool-card" href="./image-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Converter</h3><p>Convert images between PNG, JPG, WebP and BMP formats.</p></a></div></div>
 </div>
 <div class="related-guides"><h2>Related guides</h2><div class="grid"><a class="tool-card" href="../blog/image-compression-guide.html"><h3>Image Compression Guide: Shrink Photos Without Losing Quality (2026) | Free Privacy Tools</h3><p>Compress images without visible quality loss. Complete 2026 guide: JPG vs WebP vs PNG, quality settings, resizing before compressing, and free browser tools — no signup.</p></a><a class="tool-card" href="../blog/how-to-resize-images-online.html"><h3>How to Resize Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to resize images online for free. Set exact pixel dimensions with or without aspect-ratio lock — in your browser, no signup, no uploads.</p></a><a class="tool-card" href="../blog/how-to-convert-images-online.html"><h3>How to Convert Images Online for Free (2026 Guide) | Free Privacy Tools</h3><p>Learn how to convert images online for free. Change between PNG, JPG, WebP and BMP in your browser — no signup, no uploads, with a plain-English format guide.</p></a></div></div>
