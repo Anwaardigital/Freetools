@@ -56,38 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Gerçekten ücretsiz mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız."
-          }
+                "@type": "Question",
+                "name": "Video sıkıştırıcı gerçekten ücretsiz mi?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Evet. Sıkıştırma tamamen ücretsizdir; kayıt gerekmez, çıktıda filigran yoktur ve bu sitenin kaç video sıkıştıracağınıza koyduğu sınır bulunmaz. Tek bedel, kodlama sırasında cihazınızın zamanıdır."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Verilerim gizli mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez."
-          }
+                "@type": "Question",
+                "name": "Videom bir sunucuya yükleniyor mu?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Videonuz, kendi cihazınızda çalışan FFmpeg motoruyla tarayıcınızın içinde sıkıştırılır. Dosya hiç yüklenmez; bu kişisel kayıtlar için önemlidir. Yalnızca motorun kendisi ilk kullanımda bir kez indirilir."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Çıktı neden MP4?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Çünkü MP4 her yerde çalışır. Chrome, Firefox, Edge ve modern Safari’de çalışır — ve YouTube, WhatsApp ve Telegram MP4 dosyalarını destekler."
-          }
+                "@type": "Question",
+                "name": "İlk sıkıştırma neden başlamak için uzun sürüyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "İlk kullanım, FFmpeg video motorunu, yaklaşık 30 MB, bir içerik dağıtım ağından indirir. Ondan sonra aynı oturumdaki sonraki sıkıştırmalar motor zaten yüklü olduğu için daha hızlı başlar. Yavaş bağlantı ilk başlangıcı yavaşlatır."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Video kalitesi düşer mi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Evet — sıkıştırma veri siler. “Düşük” kalite çok daha küçük ama biraz bulanık; “yüksek” çoğu kaliteyi korur ve dosya daha büyüktür. Sizin için önemli olanı seçin."
-          }
+                "@type": "Question",
+                "name": "Hangi kaliteyi seçeyim: 720p, 480p ya da 360p?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Video tam ekran izlenecekse 720p, iyi boyut tasarrufuyla günlük paylaşım için 480p ve dosyanın olabildiğince küçük olması gerekiyorsa, örneğin yavaş bağlantıda mesajlaşmak için, 360p seçin. Daha küçük yükseklik daha küçük dosya ve daha yumuşak görüntü demektir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Videom ne kadar küçülecek?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Aslına bağlıdır. Yüksek bit hızıyla kaydedilmiş bir telefon videosu 480p'de yarıya ya da daha çok küçülebilir; zaten ağır sıkıştırılmış bir video zar zor değişebilir. Sonuç satırı her zaman öncesi ve sonrası kesin boyutları gösterir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Çıktı neden her zaman MP4 dosyası?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Araç videoyu MP4 kabında H.264 olarak yeniden kodlar; neredeyse her yerde çalışan birleşim budur: tarayıcılar, telefonlar, WhatsApp, Telegram ve YouTube hepsi kabul eder. Hangi biçim girerse girsin uyumlu bir MP4 çıkar."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Sıkıştırılmış dosya daha küçük değilse ne olur?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "10 MB altındaki dosyalarda ilk sonuç daha küçük değilse araç otomatik olarak ikinci, daha güçlü bir geçiş dener. Yine de aslı yenemezse dürüstçe söyler — videonuz zaten çok sıkıştırılmıştır — ve 360p'yi deneyebilirsiniz."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Çok uzun bir videoyu sıkıştırabilir miyim?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sıkıştırabilirsiniz, ama kodlama cihazınızda çalışır; uzun ya da yüksek çözünürlüklü bir video, özellikle telefonda, uzun zaman ve çok bellek alabilir. Sekmeyi açık ve cihazı takılı tutun ya da videoyu önce parçalara bölün."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Sıkıştırma ses kalitesini de azaltır mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Biraz. Ses AAC olarak 720p için 96 kbps, 480p için 64 kbps ve 360p için 48 kbps hızında yeniden kodlanır. Konuşma üçünde de açık kalır; müzik en küçük ayarda zenginliğinin bir kısmını yitirir, bu boyutun bedelidir."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Video gerilecek ya da kırpılacak mı?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır. Görüntü hedef yüksekliğe orantılı ölçeklenir ve asıl boyutunun üstüne hiç büyütülmez. Genişlik çift sayıya ayarlanır; H.264 kodlayıcısı bunu ister, böylece videonun biçimi korunur."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Hangi giriş biçimleri destekleniyor?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Seçici genel olarak video dosyalarını kabul eder; MP4, WebM ve MOV yaygın durumlardır. Destek sonunda FFmpeg motorunun neyi çözebildiğine bağlıdır; bir dosya başarısız olursa önce MP4'e çevirmek ya da WebM kopyası denemek genellikle işe yarar."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Burada videoyu kırpabilir ya da düzenleyebilir miyim de?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hayır, bu araç yalnızca sıkıştırır: kırpmaz, kesmez, döndürmez, altyazı eklemez ve hızı değiştirmez. Boyut için burada sıkıştırın ve düzenleme için özel araçlar kullanın — örneğin bu sitedeki Video'dan MP3'e ses parçasını çıkarır."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -104,8 +168,50 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-compressor"/></svg> Video Sıkıştırıcı</h1><p>Videolarınızı tarayıcınızda küçültün. MP4’e yeniden kodlayın — yükleme yok, kayıt yok.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="video-compressor"></div>
-<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Cihazınızdan bir video dosyası seçin.</li><li>Kalite ayarını seçin (düşük = daha küçük dosya).</li><li>“Compress Video” düğmesine tıklayın ve kodlamanın bitmesini bekleyin.</li><li>Sıkıştırılmış MP4 videosunu indirin.</li></ol></div>
-<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Gerçekten ücretsiz mi?</summary><p>Evet — bu sitedeki her araç %100 ücretsizdir, limitsiz, kayıtsız ve filigransız.</p></details><details><summary>Verilerim gizli mi?</summary><p>Kesinlikle. Tüm işlemler tarayıcınızda yerel olarak yapılır. Dosyalarınız asla bir sunucuya yüklenmez.</p></details><details><summary>Çıktı neden MP4?</summary><p>Çünkü MP4 her yerde çalışır. Chrome, Firefox, Edge ve modern Safari’de çalışır — ve YouTube, WhatsApp ve Telegram MP4 dosyalarını destekler.</p></details><details><summary>Video kalitesi düşer mi?</summary><p>Evet — sıkıştırma veri siler. “Düşük” kalite çok daha küçük ama biraz bulanık; “yüksek” çoğu kaliteyi korur ve dosya daha büyüktür. Sizin için önemli olanı seçin.</p></details></div><div class="tool-guide"><h2>Video Sıkıştırma Tam Kılavuzu</h2><p>Videolar büyüktür çünkü her saniye onlarca görüntü saklar. Sıkıştırma, videoyu daha düşük bit hızında yeniden kodlar ve bazı ince detayları çok daha küçük bir boyutla değiştirir. 100 MB’lık bir dakikalık telefon videosu 10–20 MB olabilir ve telefonda aynı görünür. Bu araç bunu tarayıcınızda yapar — videonuz asla yüklenmez, bu da aile klipleri için önemlidir. Bir not: sıkıştırma yavaştır; 5 dakikalık bir videonun kodlanması iki dakika sürebilir. Ve her sıkıştırmada kalite biraz düşer, bu yüzden her zaman orijinalden sıkıştırın, sıkıştırılmış kopyadan değil.</p></div><div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./video-to-mp3.html" data-search="Videodan MP3’e Herhangi bir videodan sesi tarayıcınızda çıkarın — 128, 192 veya 320 kbps MP3. video to mp3"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-to-mp3"/></svg></div><h3>Videodan MP3’e</h3><p>Herhangi bir videodan sesi tarayıcınızda çıkarın — 128, 192 veya 320 kbps MP3.</p></a><a class="tool-card" href="./audio-trimmer.html" data-search="Ses Kırpıcı Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin. audio trimmer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-audio-trimmer"/></svg></div><h3>Ses Kırpıcı</h3><p>Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin.</p></a><a class="tool-card" href="./image-compressor.html" data-search="Görsel Sıkıştırıcı Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a></div></div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Asıl videonuzu güvenli tutun ve işi bir kopya üzerinde sayın: bu araç cihazınızdaki dosyayı hiç değiştirmez, yeni bir dosya oluşturur.</li><li>Seçim kutusuna tıklayın ya da bir videoyu üzerine sürükleyin. MP4, WebM ve MOV dosyaları olağandır; kutu genel olarak video dosyalarını kabul eder.</li><li>Hangi başlangıç noktasından sıkıştırdığınızı bilmek için kutunun altında gösterilen dosya adını ve boyutunu denetleyin.</li><li>Bir <strong>hedef kalite</strong> seçin: en iyi kalite için 720p, dengeli boyut için 480p ya da en küçük dosya için 360p.</li><li><strong>Videoyu Sıkıştır</strong> düğmesine tıklayın. İlk kullanımda video motoru (yaklaşık 30 MB) indirilir, bu yüzden başlangıç zaman alabilir.</li><li>İlerleme yüzdesini izleyin ve <strong>sekmeyi açık tutun</strong> — sıkıştırma cihazınızda çalışır ve sekme kapanırsa durur.</li><li>Bittiğinde sonuç satırını okuyun: asıl boyutu, sıkıştırılmış boyutu ve tasarruf yüzdesini gösterir.</li><li>İndirme kendiliğinden başlamadıysa <strong>Sıkıştırılmış videoyu indir</strong> düğmesini kullanın ve yeni dosyanın -compressed.mp4 ile bittiğine dikkat edin.</li><li>Göndermeden ya da bir şey silmeden önce indirilen MP4'ü bir kez oynatıp görüntüyü ve sesi denetleyin, özellikle 360p seçtiyseniz.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Video sıkıştırıcı gerçekten ücretsiz mi?</summary><p>Evet. Sıkıştırma tamamen ücretsizdir; kayıt gerekmez, çıktıda filigran yoktur ve bu sitenin kaç video sıkıştıracağınıza koyduğu sınır bulunmaz. Tek bedel, kodlama sırasında cihazınızın zamanıdır.</p></details><details><summary>Videom bir sunucuya yükleniyor mu?</summary><p>Hayır. Videonuz, kendi cihazınızda çalışan FFmpeg motoruyla tarayıcınızın içinde sıkıştırılır. Dosya hiç yüklenmez; bu kişisel kayıtlar için önemlidir. Yalnızca motorun kendisi ilk kullanımda bir kez indirilir.</p></details><details><summary>İlk sıkıştırma neden başlamak için uzun sürüyor?</summary><p>İlk kullanım, FFmpeg video motorunu, yaklaşık 30 MB, bir içerik dağıtım ağından indirir. Ondan sonra aynı oturumdaki sonraki sıkıştırmalar motor zaten yüklü olduğu için daha hızlı başlar. Yavaş bağlantı ilk başlangıcı yavaşlatır.</p></details><details><summary>Hangi kaliteyi seçeyim: 720p, 480p ya da 360p?</summary><p>Video tam ekran izlenecekse 720p, iyi boyut tasarrufuyla günlük paylaşım için 480p ve dosyanın olabildiğince küçük olması gerekiyorsa, örneğin yavaş bağlantıda mesajlaşmak için, 360p seçin. Daha küçük yükseklik daha küçük dosya ve daha yumuşak görüntü demektir.</p></details><details><summary>Videom ne kadar küçülecek?</summary><p>Aslına bağlıdır. Yüksek bit hızıyla kaydedilmiş bir telefon videosu 480p'de yarıya ya da daha çok küçülebilir; zaten ağır sıkıştırılmış bir video zar zor değişebilir. Sonuç satırı her zaman öncesi ve sonrası kesin boyutları gösterir.</p></details><details><summary>Çıktı neden her zaman MP4 dosyası?</summary><p>Araç videoyu MP4 kabında H.264 olarak yeniden kodlar; neredeyse her yerde çalışan birleşim budur: tarayıcılar, telefonlar, WhatsApp, Telegram ve YouTube hepsi kabul eder. Hangi biçim girerse girsin uyumlu bir MP4 çıkar.</p></details><details><summary>Sıkıştırılmış dosya daha küçük değilse ne olur?</summary><p>10 MB altındaki dosyalarda ilk sonuç daha küçük değilse araç otomatik olarak ikinci, daha güçlü bir geçiş dener. Yine de aslı yenemezse dürüstçe söyler — videonuz zaten çok sıkıştırılmıştır — ve 360p'yi deneyebilirsiniz.</p></details><details><summary>Çok uzun bir videoyu sıkıştırabilir miyim?</summary><p>Sıkıştırabilirsiniz, ama kodlama cihazınızda çalışır; uzun ya da yüksek çözünürlüklü bir video, özellikle telefonda, uzun zaman ve çok bellek alabilir. Sekmeyi açık ve cihazı takılı tutun ya da videoyu önce parçalara bölün.</p></details><details><summary>Sıkıştırma ses kalitesini de azaltır mı?</summary><p>Biraz. Ses AAC olarak 720p için 96 kbps, 480p için 64 kbps ve 360p için 48 kbps hızında yeniden kodlanır. Konuşma üçünde de açık kalır; müzik en küçük ayarda zenginliğinin bir kısmını yitirir, bu boyutun bedelidir.</p></details><details><summary>Video gerilecek ya da kırpılacak mı?</summary><p>Hayır. Görüntü hedef yüksekliğe orantılı ölçeklenir ve asıl boyutunun üstüne hiç büyütülmez. Genişlik çift sayıya ayarlanır; H.264 kodlayıcısı bunu ister, böylece videonun biçimi korunur.</p></details><details><summary>Hangi giriş biçimleri destekleniyor?</summary><p>Seçici genel olarak video dosyalarını kabul eder; MP4, WebM ve MOV yaygın durumlardır. Destek sonunda FFmpeg motorunun neyi çözebildiğine bağlıdır; bir dosya başarısız olursa önce MP4'e çevirmek ya da WebM kopyası denemek genellikle işe yarar.</p></details><details><summary>Burada videoyu kırpabilir ya da düzenleyebilir miyim de?</summary><p>Hayır, bu araç yalnızca sıkıştırır: kırpmaz, kesmez, döndürmez, altyazı eklemez ve hızı değiştirmez. Boyut için burada sıkıştırın ve düzenleme için özel araçlar kullanın — örneğin bu sitedeki Video'dan MP3'e ses parçasını çıkarır.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Video Sıkıştırıcı — Tam Kılavuz</h2>
+<h3>Video dosyaları neden bu kadar büyük</h3>
+<p>Bir video saniyede düzinelerce durağan resim artı bir ses parçasıdır; bu yüzden bir dakikalık telefon kaydı bile yüzlerce megabayt tutabilir. Kameralar cömertçe, yüksek çözünürlük ve yüksek bit hızıyla kaydeder; çünkü telefonda depolama ucuzdur ve öncelik kalitedir. Sorun o dosyayı göndermeye çalıştığınızda gelir: mesajlaşma uygulamaları boyut sınırları koyar, e-posta büyük ekleri reddeder ve yavaş bağlantılar yüklemeyi angaryaya çevirir.</p>
+<p>Sıkıştırma yanıttır ve sihir değildir: dosya, bazı bilgiler atıldığı için küçülür — daha az piksel ve her karenin daha yalın betimi. İyi yapılırsa kayıp, videonun gerçekte izleneceği ekranda zor fark edilir. Bu araç o yeniden kodlamayı tarayıcınızda yapar ve aslınızı el değmeden bırakarak size daha küçük bir MP4 verir. Kaynağınız ayrıntı bakımından ne kadar zenginse, kayıp görünmeden önce tasarruf alanı o kadar geniştir.</p>
+<h3>Sıkıştırma nasıl çalışır: kodlayıcılar ve bit hızı</h3>
+<p>H.264 gibi modern video kodlayıcıları her kareyi tam saklamaz. Ara sıra tam anahtar kareler ve aralarında yalnızca değişiklikleri saklarlar — hareket eden bir el, kayan bir arka plan. Saniyede kilobit ya da megabit ile ölçülen <em>bit hızı</em>, o değişiklikleri betimleme bütçesidir. Daha yüksek bit hızı ince ayrıntıyı ve hızlı hareketi korur; daha düşüğü kodlayıcıyı yaklaştırmaya zorlar, bu da yoğun sahnelerde önce yumuşaklık ve bloklaşma olarak görünür.</p>
+<p>Daha düşük çözünürlükte yeniden kodlamak iki kez yardım eder: betimlenecek daha az piksel ve kalan bütçe daha küçük bir görüntüye yayılır. 1080p telefon videosunu 480p'ye düşürmenin dosyayı bu denli dramatik küçültüp telefon ekranında saygın kalmasının nedeni budur. Buradaki üç hazır ayar, hedef yüksekliği bir kalite düzeyi ve ses bit hızıyla birleştirir; böylece sayıları ayarlamak yerine bir sonuç seçersiniz.</p>
+<p>Hareket üzerine pratik bir not: hızlı sahneler — spor, akan su, rüzgârda ağaç yaprakları, yürürken titreyen kamera — bit hızını durağan bir sahneden çok daha hızlı tüketir, çünkü her kare neredeyse her yerde öncekinden farklıdır. Bu yüzden titrek bir gezi videosu aynı ayarda daha uzun bir söyleşi videosundan büyük çıkabilir ve yumuşaklık önce harekette görünür. Videonuz hareketle doluysa ve netliği önemsiyorsanız olağandan yüksek bir ayar seçin ya da her kareyi ezmek yerine klibi sıkıştırmadan önce kısaltın.</p>
+<h3>Üç hazır ayar, dürüstçe açıklandı</h3>
+<p><strong>720p — en iyi kalite</strong> videoyu en çok 720 piksel yüksekliğe ölçekler, CRF 26'da kodlar ve sesi 96 kbps'de tutar. Tam ekran izlenecek ya da kalitenin göründüğü yere yüklenecek videolara uygundur. <strong>480p — dengeli</strong> CRF 28 ve 64 kbps ses kullanır; çoğu paylaşım için tatlı nokta budur, genellikle telefon aslının yarı boyutu ya da daha azı, görüntü mobilde temiz kalırken.</p>
+<p><strong>360p — en küçük</strong> CRF 30 ve 48 kbps ses kullanır; boyut keskinlikten önemli olduğunda: zayıf bağlantıyla göndermek, ek sınırına sığmak ya da konuşan kafa kayıtlarını arşivlemek. Videodaki metin — slaytlar, ekran kayıtları, görüntüye yakılmış altyazılar — 360p'de ilk acı çeker, bu yüzden ona güvenmeden önce sonucu denetleyin. Hiçbir hazır ayar, hedef yükseklikten zaten küçük bir videoyu büyütmez.</p>
+<h3>CRF: hazır ayarların ardındaki kalite düğmesi</h3>
+<p>CRF, Sabit Oran Faktörü, kabaca 0'dan (kayıpsız, kocaman) 51'e (çok kötü, küçücük) giden H.264 kalite ölçeğidir. Daha düşük, daha iyi kalite ve daha büyük dosya demektir. Bit hızını sabitlemek yerine CRF, kodlayıcının bitleri görüntünün karmaşık olduğu yerde harcamasına ve basit olduğu yerde biriktirmesine izin verir; durağan bir söyleşinin aynı ayarda bir futbol maçından çok daha küçük sıkışmasının nedeni budur.</p>
+<p>Buradaki hazır ayarlar CRF 26, 28 ve 30'da oturur — her adımın boyut ile ayrıntı arasında görünür bir alışveriş olduğu aralık. Bir sonuç asıldan küçük değilse ve dosya 10 MB altındaysa araç otomatik olarak sekiz puan daha yüksek CRF ile yeniden dener, çok daha güçlü bir sıkma, ve hangi çıktı küçükse onu tutar. O ikinci geçiş vardır çünkü zaten sıkıştırılmış videoların bazen hiç küçülmeden önce daha sert bir itişe gereksinimi olur.</p>
+<h3>Çözünürlük, en-boy oranı ve çift boyutlar</h3>
+<p>Burada ölçekleme orantılıdır: yükseklik hazır ayar değerinde sınırlanır, genişlik asıl en-boy oranını izler ve video hiç büyütülmez. Dikey telefon videosu dikey kalır, sinematik geniş video geniş kalır ve hiçbir şey kırpılmaz ya da gerilmez. Kaynağınız zaten 480p ise ve 720p hazır ayarını seçerseniz yükseklik 480 kalır — yalnızca kodlama kalitesi değişir.</p>
+<p>Bir teknik ayrıntı sizin için halledilir: H.264 çift genişlik ve yükseklik ister, bu yüzden genişlik ölçekleme sırasında en yakın çift sayıya yuvarlanır. Bu genişliği tek piksel değiştirebilir, uygulamada görünmezdir. Bunu bilmek, sıkıştırılmış bir dosyanın boyutlarının yalın bir hesaptan bir piksel neden farklı olabileceğini ve oynatıcıların çıktıdan neden hiç yakınmadığını açıklar.</p>
+<h3>Ses: dosyanın daha küçük yarısı</h3>
+<p>Ses, MP4 dosyalarında H.264'ün standart ortağı AAC olarak, hazır ayara göre 96, 64 ya da 48 kbps hızında yeniden kodlanır. Konuşma için — dersler, sesli notlar, söyleşiler — 48 kbps bile açık ve anlaşılır kalır. Müzik daha az bağışlayıcıdır: en küçük ayarda ziller ve stereo genişliği canlılığının bir kısmını yitirir, gerçi telefon hoparlörlerinde fark alçakgönüllüdür.</p>
+<p>Ses, bir videonun kocaman olmasının nedeni pek seyrek olur; 96 kbps sesin bir dakikası megabaytın çok altındadır. Ama uzun, çoğunlukla durağan bir kayıtta ses toplamın dikkat çekici bir payı olabilir; hazır ayarların onu görüntüyle birlikte aşağı indirmesinin nedeni budur. Ses görüntüden önemliyse ikisinden de ödün vermek yerine Video'dan MP3'e aracıyla ayrıca çıkarın.</p>
+<h3>Çıktı neden hızlı başlangıçlı MP4</h3>
+<p>Ne girerse girsin — MP4, WebM, MOV ya da motorun okuyabildiği başka bir kap — çıktı H.264 video ve AAC ses içeren bir MP4'tür. O eşleşme evrensel bir video biçimine en yakın şeydir: her modern tarayıcıda, Android ve iPhone'da çalışır ve WhatsApp, Telegram, YouTube ve e-posta istemcileri ek dönüşüm olmadan kabul eder.</p>
+<p>Dosya ayrıca dizin bilgisini dosyanın önüne koyan “hızlı başlangıç” düzeniyle yazılır. Oynatıcılar ve web siteleri o zaman tüm dosya inmeden önce, sonu beklemek yerine, oynatmaya başlayabilir. Paylaşılan videoları duyarlı hissettiren küçük bir ayrıntıdır ve boyut ya da kalitede hiçbir bedeli yoktur.</p>
+<h3>Ne kadar boyut tasarrufu beklenir</h3>
+<p>Beklentiler kaynağı izlemelidir. 1080p ya da 4K'da yeni bir telefon kaydı çok yüksek bit hızı taşır, bu yüzden 480p hazır ayarı onu genellikle yarıya ile beşte bire keser ve 360p daha ileri gider. Buna karşılık bir mesajlaşma uygulamasından indirilmiş video zaten bir kez sıkıştırılmıştır; yeniden sıkıştırmak az tasarruf sağlayabilir ve sonuç asıldan küçük değilse araç bunu açıkça söyler.</p>
+<p>Süre ayarlar kadar önemlidir: dosya boyutu bit hızı çarpı zamandır, bu yüzden alçakgönüllü bit hızında on dakikalık video hâlâ büyük dosyadır. Boyut sınırları katıysa videoyu kısaltmak kalitesini ezmeyi yener. Ve sonucu her zaman izleneceği boyutta değerlendirin — masaüstü monitörde kaba görünen bir 360p dosyası, gönderildiği telefonda pekâlâ iyi olabilir.</p>
+<p>Ayarı seçmeden önce videonun varış yerini düşünün, sonra değil. Zaten yeniden kodlayacak bir platforma yüklenecek bir videonun sizden sert sıkıştırmaya gereksinimi yoktur; yüklemesi kolay bir boyuta indirmek ve platformun kendi kopyalarını yapmasına bırakmak yeter. Ama doğrudan zayıf bağlantıdaki bir kişiye gönderilecek ya da sınırlı bir diskte aile arşivinde saklanacak bir videoda son boyut herkesin yaşayacağı şeydir. Varış yeri önceliğin keskinlik mi, boyut mu, gönderme hızı mı olduğunu belirler; doğru ayar o kararı izler, öncelemez.</p>
+<h3>Motor: tarayıcınızın içinde FFmpeg</h3>
+<p>Sıkıştırmayı, internetin video işlemesinin çoğunun ardındaki açık kaynak motorun aynısı olan FFmpeg yapar; bir tarayıcı sekmesinde çalışması için WebAssembly'ye derlenmiştir. İlk kullanımda motor — yaklaşık 30 MB — küçük bir yardımcı kitaplıkla birlikte bir içerik dağıtım ağından indirilir; ilk başlangıcın yavaş bağlantıda zaman alabilmesinin ve bir kez internet bağlantısı gerekmesinin nedeni budur.</p>
+<p>Yüklendikten sonra her şey cihazınızda olur: videonuz motorun bellek çalışma alanına yazılır, kodlanır ve geçici dosyalar sonra silinerek indirme olarak geri sunulur. Çalışırken ilerleme yüzde olarak bildirilir. Kodlamayı kendi işlemciniz yaptığı için hız cihazınıza bağlıdır — bir masaüstü eski bir telefondan çok önce bitirir.</p>
+<h3>Zaman, bellek ve çok uzun videolar</h3>
+<p>Kodlama ağır iştir. Kısa bir klip saniyeler ile bir dakika arasında biter; uzun, yüksek çözünürlüklü bir video birçok dakika ve önemli bellek alabilir, çünkü tüm dosya işlenirken tarayıcı çalışma alanında tutulur. Sekmeyi açık ve önde tutun, cihazı takılı tutun ve aynı anda başka sekmede ikinci sıkıştırma başlatmaktan kaçının.</p>
+<p>Bir video aşırı uzunsa parçalara bölüp her parçayı sıkıştırmak, sona yakın başarısız olan tek maraton kodlamadan daha güvenlidir. Daha küçük hazır ayar seçmek de hızlandırır, çünkü daha az piksel işlenir. Kocaman bir dosyada sekme yanıt vermez olursa bu, kodlayıcının işlemciyi doyurmasıdır; dosyanızın bir yere gönderildiğinin işareti değildir.</p>
+<h3>Biçimler, başarısızlıklar ve dürüst sınırlar</h3>
+<p>Dosya seçici genel olarak video dosyalarını kabul eder ve MP4, WebM, MOV gerçek durumların çoğunu kapsar. Altta destek, kabın içindeki kodlayıcılara bağlıdır: video kodlayıcısını motorun çözemediği bir dosya hatayla başarısız olur ve pratik çare önce standart MP4'e çevirmek ya da WebM kopyası denemektir. Buradaki hata iletisi “kodlanamadı” demektir, aslınızın zarar gördüğü anlamına hiç gelmez — o iki durumda da el değmemiştir.</p>
+<p>Bu araç kasıtlı olarak tek iş yapar. Kırpmaz, kesmez, döndürmez, sabitlemez, altyazı eklemez, hız değiştirmez ya da klipleri birleştirmez ve ince bit hızı denetimi yerine hazır ayarlar sunar. O odak onu güvenilir yapar: bir boyut-kalite noktası seçin ve uyumlu bir MP4 alın. Ses çıkarma ya da resim küçültme için aşağıdaki ilgili araçlar o komşu işleri kapsar.</p>
+<h3>Gizlilik ve akıllıca bir iş akışı</h3>
+<p>Videonuz hiç yüklenmez. Aile kayıtları, özel bilgi içeren ekran görüntüleri ya da yayınlanmamış iş için bu, kullanabildiğiniz araç ile kullanamadığınız arasındaki farktır: dosya diskinizden tarayıcı belleğine ve indirme olarak geri gider ve sunucuda hiçbir şey saklanmaz. Tek ağ trafiği ilk kullanımda motorun kendisini indirmektir.</p>
+<p>Güvenilir bir düzen: aslı saklayın, paylaşmak için 480p'de ya da saklamak için 720p'de bir kopya sıkıştırın, boyut raporunu okuyun, sonucu bir kez sesle oynatın ve ancak o zaman gönderin ya da arşivleyin. Dosyalarınızı asıllar ile sıkıştırılmış kopyalar karışmayacak biçimde adlandırın — araç çıktı adına zaten -compressed ekler. Asılları ancak küçük dosyanın her gelecek amaca hizmet ettiğinden emin olduğunuzda silin. Kuşkudaysanız aslı harici diskte tutmak, onarılamaz pişmanlıktan ucuzdur.</p>
+<p>Son olarak yinelenmeyecek bir anının tek kopyasını sıkıştırıp yer kazanmak için aslı silmeyin. Depolama ucuzdur, anılar değildir ve sıkıştırma geri dönüşsüz bir karardır çünkü atılan ayrıntı geri gelmez. Paylaşım kopyalarını cömertçe sıkıştırın ve asılları kameradan çıktığı gibi, yapabiliyorsanız iki yerde saklayın. Yıllar sonra bir dosyanın yirmi megabayt küçük olması umurunuzda olmayacak, ama ekranlar büyüdüğünde sevdiğiniz bir yüzün açık kalması olacak.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./video-to-mp3.html" data-search="Videodan MP3’e Herhangi bir videodan sesi tarayıcınızda çıkarın — 128, 192 veya 320 kbps MP3. video to mp3"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-video-to-mp3"/></svg></div><h3>Videodan MP3’e</h3><p>Herhangi bir videodan sesi tarayıcınızda çıkarın — 128, 192 veya 320 kbps MP3.</p></a><a class="tool-card" href="./audio-trimmer.html" data-search="Ses Kırpıcı Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin. audio trimmer"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-audio-trimmer"/></svg></div><h3>Ses Kırpıcı</h3><p>Ses kliplerini tarayıcınızda kırpın — başlangıç ve bitişi seçin, dinleyin, klibi indirin.</p></a><a class="tool-card" href="./image-compressor.html" data-search="Görsel Sıkıştırıcı Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz. image compressor"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a></div></div>
 </div>
 <p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
 </main>
