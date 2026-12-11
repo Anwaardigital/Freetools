@@ -56,54 +56,102 @@
       "@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
-          "name": "Is it really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks."
-          }
+                "@type": "Question",
+                "name": "Is this CSS minifier really free?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Minifying and beautifying are completely free, with no sign-up, no limit on how much CSS you paste, and no watermark added to the output. You can use it as many times a day as you like."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server."
-          }
+                "@type": "Question",
+                "name": "Is my CSS uploaded to a server?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. The minification runs entirely in your browser using JavaScript on this page. Your stylesheet is never sent anywhere, stored, or shared, which makes the tool safe for client work and unreleased designs."
+                }
         },
         {
-          "@type": "Question",
-          "name": "What does minification actually remove?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Minification strips everything the browser does not need: comments, whitespace, line breaks, trailing semicolons, and redundant units (0px becomes 0). It can also shorten hex colors (#ffffff becomes #fff) and merge duplicate rules. Your styles render identically — only the file gets smaller."
-          }
+                "@type": "Question",
+                "name": "What exactly does the minifier remove?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It removes all /* ... */ comments, removes spaces around { } : ; , and the combinators > + ~, deletes the last semicolon before each closing brace, and collapses every remaining run of whitespace to a single space. That is the complete list — nothing else is rewritten."
+                }
         },
         {
-          "@type": "Question",
-          "name": "How much smaller will my CSS get?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Typically 20–40% for hand-written CSS with comments and generous formatting. Heavily commented or spaced-out stylesheets can shrink by 50% or more. The tool shows your exact savings so you can verify."
-          }
+                "@type": "Question",
+                "name": "Does it shorten colours like #ffffff to #fff, or 0px to 0?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. This is a simple whitespace-and-comments minifier, so values are left exactly as you wrote them. #ffffff stays #ffffff and 0px stays 0px. Advanced build tools such as cssnano do those extra optimisations; this tool trades them for speed and predictability."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Is minified CSS still editable?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Technically yes, practically no — it becomes one long unreadable line. Always keep your original source file and treat the minified version as a build artifact. Edit the source, re-minify, redeploy."
-          }
+                "@type": "Question",
+                "name": "Can I upload a .css file instead of pasting?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No, there is no upload option. Open the file in any text editor, select all, copy, and paste into the box. For very large files you can minify section by section, although pasting a whole typical stylesheet at once works fine."
+                }
         },
         {
-          "@type": "Question",
-          "name": "Minify vs gzip — do I need both?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, they stack. Minification removes unnecessary characters; gzip/Brotli compression (done by your server) compresses what remains. Together they typically cut CSS transfer size by 70–85%. Minify first, then let the server compress."
-          }
+                "@type": "Question",
+                "name": "Does the tool show how many bytes I saved?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No, it does not display original size, minified size, or a percentage. To measure the saving, paste the before and after versions into a character counter, or check the file sizes in your editor or operating system after saving both."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "How much smaller will my CSS become?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hand-written CSS with comments and generous indentation typically shrinks by about 15 to 35 percent. A heavily commented teaching stylesheet can shrink more, while CSS that is already compact may barely change. The saving depends entirely on how much whitespace and commentary your source contains."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Is minified CSS still editable?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Technically yes, practically no. It becomes one long line that is painful to read and risky to change. Treat it as a build product: keep the readable source, edit that, and re-minify for every release instead of patching the minified file."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Do I still need gzip or Brotli if I minify?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, they stack. Minification removes characters the browser does not need; gzip or Brotli, applied by your server or CDN, then compresses what remains for transfer. Together they commonly cut the transferred size by 70 percent or more compared with the raw source file."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What does the Beautify CSS button do?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It does the opposite formatting job: it puts each declaration on its own line with indentation, so a cramped or minified stylesheet becomes readable again. Note that it also strips comments, so it cannot bring back comments that minification already removed."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can minifying break my layout?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It can in a few known cases. Spaces around + are removed, which makes calc(100% + 20px) invalid, and semicolons or braces inside quoted text or data URIs can be mangled. Always test the minified file against the original before deploying, especially if your CSS uses calc() heavily."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Are licence comments preserved?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Every comment is removed, including /*! ... */ licence banners that some minifiers keep. If a library you use requires its licence notice to stay in the file, paste that notice back at the top of the minified output yourself."
+                }
         }
-      ]
+]
     }
   ]
 }
@@ -120,19 +168,35 @@
 <div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-css-minifier"/></svg> CSS Minifier</h1><p>Minify CSS to shrink file size, or beautify it for readability. Useful for developers optimizing stylesheets for faster loads. Free, unlimited, private — works entirely in your browser.</p></div>
 <div class="ad-slot"><!-- AdSense code goes here --></div>
 <div class="tool-box" id="tool-root" data-tool="css-minifier"></div>
-<div class="howto"><h2>How to use</h2><ol><li>Paste your CSS code into the input box — or upload a .css file directly.</li><li>Toggle options: remove comments, strip unnecessary whitespace, and shorten color codes if you want maximum compression.</li><li>Click 'Minify CSS' and watch the output shrink — the tool shows original vs minified size and the percentage saved.</li><li>Copy the minified CSS or download it, then link it in your HTML in place of the original.</li></ol></div>
-<div class="faq"><h2>FAQ</h2><details><summary>Is it really free?</summary><p>Yes — every tool on this site is 100% free with no limits, no signup and no watermarks.</p></details><details><summary>Is my data private?</summary><p>Absolutely. All processing happens locally in your browser. Your files are never uploaded to any server.</p></details><details><summary>What does minification actually remove?</summary><p>Minification strips everything the browser does not need: comments, whitespace, line breaks, trailing semicolons, and redundant units (0px becomes 0). It can also shorten hex colors (#ffffff becomes #fff) and merge duplicate rules. Your styles render identically — only the file gets smaller.</p></details><details><summary>How much smaller will my CSS get?</summary><p>Typically 20–40% for hand-written CSS with comments and generous formatting. Heavily commented or spaced-out stylesheets can shrink by 50% or more. The tool shows your exact savings so you can verify.</p></details><details><summary>Is minified CSS still editable?</summary><p>Technically yes, practically no — it becomes one long unreadable line. Always keep your original source file and treat the minified version as a build artifact. Edit the source, re-minify, redeploy.</p></details><details><summary>Minify vs gzip — do I need both?</summary><p>Yes, they stack. Minification removes unnecessary characters; gzip/Brotli compression (done by your server) compresses what remains. Together they typically cut CSS transfer size by 70–85%. Minify first, then let the server compress.</p></details></div>
-<div class="tool-guide" style="margin:32px 0;padding:24px;background:#fafafa;border:1px solid #e5e7eb;border-radius:12px;line-height:1.75"><h2 style="margin-top:0"> Complete Guide to CSS Minification</h2><p>Every kilobyte of CSS delays your page's first paint — and unminified stylesheets ship with comments, indentation, and whitespace that exist purely for humans. Minification deletes all of it in milliseconds, for free, with zero visual change. This guide explains what happens under the hood, how minification fits into performance strategy, and the gotchas to avoid.</p>
-<h3>What minification changes (and what it does not)</h3>
-<p>A minifier is a safe, mechanical transform: it removes comments, collapses whitespace, drops the last semicolon in each rule block, strips units from zero values, shortens colors, and may merge adjacent identical selectors. It never reorders rules in ways that change the cascade, never renames your classes, and never alters a single rendered pixel. If your minified CSS looks different in the browser, the minifier has a bug — or your original CSS relied on something fragile like a missing semicolon that formatting was masking.</p>
-<h3>Where minification fits in web performance</h3>
-<p>CSS is render-blocking: browsers will not paint content until stylesheets download and parse. On a slow mobile connection, a 200 KB unminified stylesheet can cost a full second. Minification typically saves 20–40%, and combined with Brotli compression the total reduction reaches 70–85%. It is one of the highest-ROI optimisations in web development because it is fully automated — set it up once in your build and forget it. Other CSS performance wins to pair it with: removing unused CSS, splitting critical above-the-fold CSS inline, and deferring non-critical stylesheets.</p>
-<h3>Minify vs pretty-print vs source maps</h3>
-<p>Your workflow should keep three artifacts: the <strong>source</strong> (readable, commented, version-controlled), the <strong>minified build</strong> (what users download), and optionally a <strong>source map</strong> (.css.map) that lets browser devtools show you the original source while debugging the minified file. This tool produces the minified output; for ongoing projects, integrate minification into your build (Vite, webpack, and PostCSS all do it with one plugin) rather than minifying by hand each deploy.</p>
-<h3>Common gotchas</h3>
-<p><strong>Hacks and filters:</strong> ancient IE hacks can confuse naive minifiers — test in target browsers. <strong>Important comments:</strong> license headers (like /*! ... */) are conventionally preserved; check your minifier keeps them if legally required. <strong>Charset:</strong> if your CSS contains non-ASCII (content strings, font names), ensure the @charset "UTF-8" declaration survives as the very first bytes. <strong>Do not minify twice</strong> — it is idempotent but pointless, and double-processing occasionally mangles edge cases.</p>
-<h3>Privacy note</h3>
-<p>Your stylesheets may contain revealing class names or comments about unreleased features. Minification here runs 100% in your browser — your code never touches a server.</p></div>
+<div class="howto"><h2>How to use</h2><ol><li>Open your stylesheet and copy the CSS you want to shrink. This tool works by pasting text, so there is no file upload — select all in your editor, or copy just one section if you only want to test part of a large file.</li><li>Paste the code into the top box labelled "Paste CSS...". You can paste a whole stylesheet, including @media rules and @keyframes, not only simple class rules.</li><li>Before you click, scan the code for three things this simple minifier can damage: calc() expressions with + signs, long data URIs inside url(), and text inside quotes that contains semicolons or braces. If you find them, read the warning section in the guide below first.</li><li>Click <strong>Minify CSS</strong>. The result appears instantly in the lower box, usually as one long line with the comments and indentation gone.</li><li>Read through the output quickly. Check that your selectors are still there, that @media blocks still open and close correctly, and that nothing important — especially a licence comment you must keep — has disappeared.</li><li>Click <strong>Copy Result</strong> to copy the minified CSS to your clipboard. There is no download button and no size statistics, so paste it into your editor to save it and to compare character counts if you want the exact saving.</li><li>Save the result as a separate file, conventionally with .min.css at the end of the name, for example style.min.css. Never overwrite your only readable copy.</li><li>Point your HTML link tag at the minified file instead of the original, then reload the page and compare it carefully with the unminified version, ideally side by side on desktop and mobile widths.</li><li>Keep the original source file in your project and version control. When you need a change, edit the readable source and run it through the minifier again, rather than trying to edit the one-line output.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this CSS minifier really free?</summary><p>Yes. Minifying and beautifying are completely free, with no sign-up, no limit on how much CSS you paste, and no watermark added to the output. You can use it as many times a day as you like.</p></details><details><summary>Is my CSS uploaded to a server?</summary><p>No. The minification runs entirely in your browser using JavaScript on this page. Your stylesheet is never sent anywhere, stored, or shared, which makes the tool safe for client work and unreleased designs.</p></details><details><summary>What exactly does the minifier remove?</summary><p>It removes all /* ... */ comments, removes spaces around { } : ; , and the combinators &gt; + ~, deletes the last semicolon before each closing brace, and collapses every remaining run of whitespace to a single space. That is the complete list — nothing else is rewritten.</p></details><details><summary>Does it shorten colours like #ffffff to #fff, or 0px to 0?</summary><p>No. This is a simple whitespace-and-comments minifier, so values are left exactly as you wrote them. #ffffff stays #ffffff and 0px stays 0px. Advanced build tools such as cssnano do those extra optimisations; this tool trades them for speed and predictability.</p></details><details><summary>Can I upload a .css file instead of pasting?</summary><p>No, there is no upload option. Open the file in any text editor, select all, copy, and paste into the box. For very large files you can minify section by section, although pasting a whole typical stylesheet at once works fine.</p></details><details><summary>Does the tool show how many bytes I saved?</summary><p>No, it does not display original size, minified size, or a percentage. To measure the saving, paste the before and after versions into a character counter, or check the file sizes in your editor or operating system after saving both.</p></details><details><summary>How much smaller will my CSS become?</summary><p>Hand-written CSS with comments and generous indentation typically shrinks by about 15 to 35 percent. A heavily commented teaching stylesheet can shrink more, while CSS that is already compact may barely change. The saving depends entirely on how much whitespace and commentary your source contains.</p></details><details><summary>Is minified CSS still editable?</summary><p>Technically yes, practically no. It becomes one long line that is painful to read and risky to change. Treat it as a build product: keep the readable source, edit that, and re-minify for every release instead of patching the minified file.</p></details><details><summary>Do I still need gzip or Brotli if I minify?</summary><p>Yes, they stack. Minification removes characters the browser does not need; gzip or Brotli, applied by your server or CDN, then compresses what remains for transfer. Together they commonly cut the transferred size by 70 percent or more compared with the raw source file.</p></details><details><summary>What does the Beautify CSS button do?</summary><p>It does the opposite formatting job: it puts each declaration on its own line with indentation, so a cramped or minified stylesheet becomes readable again. Note that it also strips comments, so it cannot bring back comments that minification already removed.</p></details><details><summary>Can minifying break my layout?</summary><p>It can in a few known cases. Spaces around + are removed, which makes calc(100% + 20px) invalid, and semicolons or braces inside quoted text or data URIs can be mangled. Always test the minified file against the original before deploying, especially if your CSS uses calc() heavily.</p></details><details><summary>Are licence comments preserved?</summary><p>No. Every comment is removed, including /*! ... */ licence banners that some minifiers keep. If a library you use requires its licence notice to stay in the file, paste that notice back at the top of the minified output yourself.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>CSS Minifier — Complete Guide</h2>
+<p>CSS is written for two readers at once: the browser, which only needs selectors, properties and values, and the human developer, who needs indentation, blank lines and comments to understand the file months later. Minification serves the first reader. It deletes everything that exists only for humans, so the same styles travel in fewer bytes and the page can start painting sooner. This guide explains exactly what this tool removes, what it deliberately does not do, where its simple approach can bite, and how to use the result safely in a real project.</p>
+<h3>What CSS minification is</h3>
+<p>Minification is a mechanical shrinking of a text file that does not change what the file means. In CSS, the meaning lives in selectors, property names and values; the spaces, line breaks, indentation and comments around them are decoration for human readers. A minifier deletes that decoration. The browser receives exactly the same instructions, parses them slightly faster, and renders exactly the same page — the only difference is that fewer bytes crossed the network.</p><p>It helps to separate minification from two neighbours. Compression, such as gzip or Brotli, is done by the server during transfer and is undone by the browser automatically. Optimisation, such as deleting unused rules or merging duplicate selectors, changes the structure of the CSS itself. Minification is the safest of the three because, done correctly, it cannot change rendering at all.</p>
+<h3>Exactly what this tool removes</h3>
+<p>This tool is an honest, simple minifier built from a few text replacements, and it is worth knowing them precisely. First, every comment between /* and */ is deleted. Second, spaces around the characters { } : ; , &gt; + and ~ are removed, so <code>.card &gt; .title { color : red ; }</code> becomes <code>.card&gt;.title{color:red}</code>. Third, the final semicolon before a closing brace is dropped, because CSS does not require it. Finally, any remaining run of spaces, tabs and new lines collapses into one single space, and the result is trimmed.</p><p>That last step is why descendant selectors survive: the space in <code>nav a</code> is meaningful, and collapsing whitespace keeps one space there. It is also why the output is usually a single very long line. Nothing is renamed, reordered or recalculated, which makes the result easy to predict and easy to check against your source.</p>
+<h3>What this tool does not do</h3>
+<p>Knowing the limits prevents false expectations. This tool does not shorten hex colours, so #ffffff stays #ffffff instead of becoming #fff. It does not strip units from zero values, merge duplicate selectors, combine shorthand properties such as margin-top and margin-bottom into margin, or remove rules your pages no longer use. It does not accept file uploads, show size statistics, or offer option checkboxes — you paste, click, and copy.</p><p>None of that makes it weak; whitespace and comments are the bulk of the waste in most hand-written stylesheets, so removing them captures most of the easy saving. But if you need the extra optimisations, or source maps for debugging, a build-time tool such as cssnano through PostCSS, Vite or webpack is the right next step. Use this page for quick jobs, one-off files, and learning what minification actually looks like.</p>
+<h3>A worked example, before and after</h3>
+<p>Consider a small, normally formatted rule with a comment:</p><p><code>/* Main card */<br>.card {<br>&nbsp;&nbsp;margin: 0px auto;<br>&nbsp;&nbsp;padding: 16px 24px;<br>&nbsp;&nbsp;color: #ffffff;<br>}</code></p><p>After clicking Minify CSS, the output is:</p><p><code>.card{margin:0px auto;padding:16px 24px;color:#ffffff}</code></p><p>Notice what changed and what did not. The comment, indentation, line breaks and the spaces around the colon, semicolons and braces are gone, and the last semicolon was dropped. But 0px kept its unit and #ffffff kept all six digits, exactly as promised in the previous section. The single spaces inside <code>0px auto</code> and <code>16px 24px</code> remain, because values separated by spaces need them. If your own test output looks like this, the tool is behaving correctly.</p>
+<h3>Why smaller CSS makes pages feel faster</h3>
+<p>CSS is render-blocking: a browser will not paint the page until the stylesheets in the head have downloaded and been parsed, because painting first and styling later would show an ugly flash of unstyled content. Every kilobyte of CSS therefore sits directly on the path to the first thing your visitor sees. On a fast desktop connection that may be milliseconds; on a slow mobile connection, a bloated stylesheet can add a noticeable delay before anything appears.</p><p>Minification attacks that delay at almost no cost. There is no design change, no feature loss and no ongoing maintenance — just fewer bytes in a file the browser must fetch before it can draw. It will not rescue a page weighed down by huge images or heavy JavaScript, but as one line in a performance checklist it is close to free speed, which is why virtually every production website serves minified CSS.</p>
+<h3>How much you will save, and how to measure it</h3>
+<p>Expect roughly 15 to 35 percent from typical hand-written CSS. The more comments, blank lines and deep indentation your source has, the bigger the percentage; a stylesheet generated by a framework may already be compact and shrink very little. Anyone promising a fixed number without seeing your file is guessing, because the saving is exactly the proportion of your file that was whitespace and commentary.</p><p>This tool does not display statistics, so measure it yourself in seconds. Note the character count of your source in your editor, minify, then check the count of the output; or save both files and compare their sizes in your file manager. For the number that really matters — bytes over the network — open your browser developer tools, reload with the network tab open, and read the transferred size with server compression switched on.</p>
+<h3>Minification plus gzip or Brotli</h3>
+<p>Minification and compression are partners, not alternatives. Minification removes characters that carry no meaning; gzip or Brotli then finds repeated patterns in what is left — and CSS is full of repeated property names, braces and values, so it compresses extremely well. A stylesheet that minifies from 100 KB to 75 KB might transfer as only 15 to 20 KB after Brotli. Skipping either step leaves easy savings on the table.</p><p>The division of labour matters for your workflow. Minification is your job, done once before deployment, and the minified file is what you upload. Compression is the server's job, applied automatically to each response if your host or CDN has it enabled — most modern hosts do. If your transferred CSS still looks large in developer tools, check the Content-Encoding response header before blaming the minifier.</p>
+<h3>The Beautify button, and its limits</h3>
+<p>Sometimes you inherit the opposite problem: a minified stylesheet from a theme, a plugin or a previous developer, with no readable source anywhere. The Beautify CSS button reformats such code, placing each declaration on its own indented line and separating rules with blank lines, so you can read, search and edit it. It is a rescue tool for understanding code you did not write.</p><p>Understand its limits before relying on it. Beautifying cannot restore comments, because they were deleted, not hidden. It does not split grouped selectors, reorder properties, or add the explanatory structure a human author would have written. And because it works with the same simple text replacements, unusual constructs may format oddly. Treat the beautified output as a readable draft to clean up by hand, not as the original source magically recovered.</p>
+<h3>Watch out: calc(), strings and data URIs</h3>
+<p>Simple text replacement has known sharp edges, and honest guidance means naming them. The most important is calc(): CSS requires spaces around + and - inside calc(), so calc(100% + 20px) is valid but calc(100%+20px) is not — and this minifier removes spaces around +, which silently breaks such declarations. If your stylesheet uses calc() with addition, either keep those rules in a separate unminified file, fix the spacing by hand after minifying, or use a parser-based build tool instead.</p><p>The same caution applies to quoted text and embedded data. A semicolon or brace inside a content string, or the commas and semicolons inside a data URI in url(), can be treated as CSS punctuation and altered. Licence banners are comments, so they are deleted like any other comment. None of this is a reason to avoid minifying; it is a reason to diff, test and eyeball the output, which the next sections turn into a habit.</p>
+<h3>A safe workflow: source, minified file, testing</h3>
+<p>Keep two files and never confuse them. The source file, say style.css, is readable, commented and stored in version control; it is the only file you ever edit. The minified file, style.min.css, is a generated product that you upload and link from your HTML. Every change follows the same loop: edit the source, minify, replace the .min.css file, and test. Editing the minified file directly guarantees that the next regeneration wipes out your fix.</p><p>Testing deserves one minute, not zero. Reload key pages with the minified stylesheet and compare layout, spacing and responsive breakpoints against the original, checking especially anything built with calc(), grid or complex selectors. Because browsers cache CSS aggressively, give the file a version query string or a new name when you deploy an update, so returning visitors actually receive the new styles instead of a stale cached copy.</p>
+<h3>When a build tool is the better choice</h3>
+<p>This page is ideal for a single stylesheet, a quick experiment, a small site without a build step, or checking what minification does to a suspicious rule. A growing project eventually outgrows manual pasting. Build tools such as Vite, webpack or PostCSS with cssnano minify automatically on every deploy, shorten colours and zero units, merge safe duplicates, generate source maps so developer tools can show your original code, and hash filenames for perfect caching.</p><p>The decision is about scale and risk, not quality of intent. If you deploy CSS many times a week, work in a team, or rely heavily on calc() and modern syntax, automate with a real parser. If you maintain a handful of pages and update styles occasionally, pasting into this tool and testing the result is a perfectly professional workflow — the important thing is that visitors download minified CSS either way.</p>
+<h3>Privacy: your code never leaves the browser</h3>
+<p>Stylesheets can reveal more than colours: class names hint at unreleased features, comments may contain client names, internal URLs or honest notes never meant for the public. Pasting such a file into a random online tool deserves a moment of thought. Here, the minification code runs locally in your browser tab; the CSS you paste is not uploaded, logged or stored on any server.</p><p>That local design is also why the tool is instant and unlimited — there is no queue, no file-size cap imposed by a server, and no account to create. The flip side is responsibility: because nothing is saved for you, keep your own source file safe. Close the tab and the pasted text is gone, which is exactly the privacy behaviour you want from a developer utility.</p>
+</div>
 <div class="tut-box" style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 18px;margin:18px 0"><p style="margin:0"><strong>Step-by-step tutorial:</strong> New to this tool? Read our <a href="../blog/how-to-css-minifier-online.html">complete guide to minifying CSS online</a> — with practical examples.</p></div>
 <div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./html-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-html-encoder"/></svg></div><h3>HTML Encoder</h3><p>Encode or decode HTML entities safely.</p></a><a class="tool-card" href="./js-minifier.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-js-minifier"/></svg></div><h3>JS Minifier</h3><p>Basic JavaScript minifier for smaller files.</p></a><a class="tool-card" href="./uuid-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-uuid-generator"/></svg></div><h3>UUID Generator</h3><p>Generate version-4 UUIDs in bulk.</p></a></div></div>
 </div>
