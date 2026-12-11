@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ücretsiz Fotoğraf Sansürü — Fotoğrafın Bölümlerini Pikselleştir, Bulanıklaştır veya Karala | Ücretsiz Gizlilik Araçları</title>
+<meta name="description" content="Bir fotoğraftaki yüzleri, plakaları, belgeleri ve özel ayrıntıları pikselleştirme fırçası, bulanıklaştırma fırçası veya siyah bantla gizleyin. Ücretsiz, kayıtsız — fotoğraf cihazınızdan asla ayrılmaz.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ücretsiz Fotoğraf Sansürü — Fotoğrafın Bölümlerini Pikselleştir, Bulanıklaştır veya Karala | Ücretsiz Gizlilik Araçları">
+<meta property="og:description" content="Bir fotoğraftaki yüzleri, plakaları, belgeleri ve özel ayrıntıları pikselleştirme fırçası, bulanıklaştırma fırçası veya siyah bantla gizleyin. Ücretsiz, kayıtsız — fotoğraf cihazınızdan asla ayrılmaz.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/photo-censor.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/photo-censor.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/photo-censor.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/photo-censor.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/photo-censor.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/photo-censor.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/photo-censor.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/photo-censor.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+
+.ft-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.ft-canvas{max-width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:repeating-conic-gradient(#e2e8f0 0% 25%,#fff 0% 50%) 0 0/20px 20px;touch-action:none;cursor:crosshair;display:none}
+.ft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.ft-grid .field{margin:0}
+.ft-val{font-weight:700;color:#2563eb}
+.ft-info{font-size:14px;color:var(--muted);margin:8px 0}
+input[type=range]{width:100%}
+body.dark .ft-canvas{background:repeating-conic-gradient(#1e293b 0% 25%,#0f172a 0% 50%) 0 0/20px 20px}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Fotoğraf Sansürü",
+      "url": "https://freetools.anwaardigital.com/tr/tools/photo-censor.html",
+      "description": "Bir fotoğraftaki yüzleri, plakaları, belgeleri ve özel ayrıntıları pikselleştirme fırçası, bulanıklaştırma fırçası veya siyah bantla gizleyin. Ücretsiz, kayıtsız — fotoğraf cihazınızdan asla ayrılmaz.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Fotoğraf sansürü ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Pikselleştirme, bulanıklaştırma, siyah bantlar, geri alma ve PNG/JPG indirme tamamen ücretsizdir; kayıt yoktur, filigran yoktur ve kaç fotoğraf sansürleyebileceğinize dair sınır yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fotoğrafım bir yere yükleniyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Fotoğraf tamamen tarayıcınızda açılır ve düzenlenir. Asla bir sunucuya gönderilmez, saklanmaz veya paylaşılmaz — bu önemlidir, çünkü bütün amaç gizli ayrıntıların özel kalmasıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi sansür stili en güvenli: pikselleştirme, bulanıklaştırma mı siyah bant mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Düz bant en güvenlidir çünkü özgün pikseller tamamen değiştirilir. Güçlü pikselleştirme de çok güvenlidir. Hafif bulanıklık en zayıfıdır: metin ve yüzlerin zayıf bulanıklıkları bazen yazılımla kısmen geri çevrilebilir; bu yüzden hassas her şey için yüksek güç veya düz bant kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sansürlü alan sonradan kurtarılabilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Düz bant veya güçlü pikselleştirme kullandıysanız indirilen dosyadan hayır. Özgün pikseller dışa aktarılan görüntüde yok edilir, yalnızca çıkarılabilir bir katmanla kaplanmaz. Cihazınızdaki özgün fotoğrafın değişmeden var olduğunu unutmayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sansürlemek konum verilerini ve EXIF meta verilerini kaldırır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet, uygulamada. İndirme yeni çizilmiş bir görüntüdür; bu yüzden özgün dosyadan GPS konumu, cihaz modeli ve zaman damgaları gibi kamera EXIF verileri ona kopyalanmaz. Paylaşırken yararlı ek bir gizlilik katmanıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi fotoğraf biçimlerini açıp kaydedebilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tarayıcınızın gösterdiği biçimleri açabilirsiniz; genellikle JPG, PNG, WebP ve GIF sabit görüntüleri. PNG (kayıpsız, daha büyük dosya, ekran görüntüleri için en iyi) veya JPG (daha küçük dosya, fotoğraflar için en iyi) indirebilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir yüzü düzgün nasıl sansürlerim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pikselleştirme veya düz bantla fırçayı kullanın, fırçayı yüzden geniş yapın ve tanınabilir kenar kalmayacak şekilde saç çizgisinin ve çenenin ötesini boyayın. Kulakları, ayırt edici saçı ve giysileri de kontrol edin — insanlar çoğu zaman yüzden fazlasıyla tanınır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir ekran görüntüsünde metni nasıl gizlerim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Düz bantla dikdörtgen modunu kullanın ve özel metnin her satırının üzerine, ilk ve son karakterlerin biraz ötesine uzanan bir blok sürükleyin. Düz bantlar metin için bulanıklaştırmadan iyidir, çünkü bulanık harfler bazen tahmin edilebilir veya iyileştirilebilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir hatayı geri alabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Geri alma son vuruşu veya dikdörtgeni adım adım, son yirmi eylem için kaldırır. Sıfırlama özgün fotoğrafa döner ve yanlışlıkla bastıysanız o bile geri alınabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fotoğraf kalite kaybeder mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sansürlü alanlar bilerek değişir; fotoğrafın geri kalanı özgün çözünürlüğünü korur. PNG indirme kayıpsızdır. JPG indirme tüm görüntüyü hafifçe yeniden sıkıştırır; bu fotoğraflar için normaldir ve dosyayı küçük tutar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Telefonda çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Fırça dokunmayla çalışır ve sayfa küçük ekranlar için tasarlanmıştır. Küçük ayrıntılar için önce tarayıcıyı yakınlaştırın, böylece parmağınız tam olarak gizlemek istediğinizi kaplar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sansürlü bir fotoğrafı paylaşmadan önce ne kontrol etmeliyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İndirilen dosyayı tam boyutta açın ve sansürlü alanların kenarlarına, aynalara, pencerelere, gölgelere, isim rozetlerine, arka plandaki ekranlara ve gözlük ya da araba boyasındaki yansımalara bakın. Gizlilik sızıntılarının çoğu ana konudan değil, kimsenin fark etmediği ayrıntılardan gelir."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / Görüntü Araçları / Fotoğraf Sansürü</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-background-remover"/></svg> Fotoğraf Sansürü</h1><p>Bir fotoğrafın paylaşılmaması gereken bölümlerini gizleyin: yüzlerin, plakaların, ev numaralarının, belgelerin veya sohbet ekran görüntülerinin üzerini pikselleştirme fırçası, bulanıklaştırma fırçası ya da düz siyah bantla boyayın. Serbest alanlar için fırçayı, düzgün bloklar için dikdörtgen modunu kullanın, hataları geri alın ve sonucu PNG veya JPG olarak indirin. Her şey tarayıcınızda yerel olarak gerçekleşir.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="photo-censor">
+
+<div class="field"><label for="pc-file">Fotoğraf seçin</label><input type="file" id="pc-file" accept="image/*"></div>
+<p class="ft-info" id="pc-info">Henüz fotoğraf yüklenmedi. Yukarıdan bir fotoğraf seçin, sonra gizlemek istediğiniz bölümleri boyayın.</p>
+<canvas class="ft-canvas" id="pc-canvas"></canvas>
+<div class="ft-grid">
+<div class="field"><label for="pc-mode">Sansür stili</label><select id="pc-mode"><option value="pixelate">Pikselleştir (mozaik)</option><option value="blur">Bulanıklaştır</option><option value="black">Düz bant</option></select></div>
+<div class="field"><label for="pc-shape">Araç şekli</label><select id="pc-shape"><option value="brush">Fırça (serbest)</option><option value="rect">Dikdörtgen</option></select></div>
+<div class="field"><label for="pc-size">Fırça boyutu: <span class="ft-val" id="pc-size-val">60</span>px</label><input type="range" id="pc-size" min="10" max="300" step="5" value="60"></div>
+<div class="field"><label for="pc-strength">Güç (piksel / bulanıklık boyutu): <span class="ft-val" id="pc-strength-val">16</span></label><input type="range" id="pc-strength" min="4" max="60" step="1" value="16"></div>
+<div class="field"><label for="pc-color">Bant rengi</label><input type="color" id="pc-color" value="#000000"></div>
+<div class="field"><label for="pc-format">İndirme biçimi</label><select id="pc-format"><option value="png">PNG</option><option value="jpeg">JPG</option></select></div>
+</div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="pc-undo">Geri al</button>
+<button class="btn secondary" type="button" id="pc-reset">Fotoğrafı sıfırla</button>
+<button class="btn" type="button" id="pc-download">Sansürlü fotoğrafı indir</button>
+</div>
+<p class="ft-status" id="pc-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li><strong>Fotoğraf seçin</strong> düğmesine basın ve cihazınızdan görüntüyü seçin. Tarayıcınızda yerel olarak açılır ve asla hiçbir yere yüklenmez.</li><li>Bir <strong>sansür stili</strong> seçin: <strong>Pikselleştir</strong> alanı iri mozaik bloklara dönüştürür, <strong>Bulanıklaştır</strong> yumuşatır ve <strong>Düz bant</strong> düz bir renkle kaplar.</li><li><strong>Araç şeklini</strong> seçin. <strong>Fırça</strong> serbest boyar; yüzlere ve düzensiz şekillere uygundur. <strong>Dikdörtgen</strong> modu düzgün bir blok sürükler; belgelere, plakalara ve metin satırlarına uygundur.</li><li><strong>Fırça boyutunu</strong> tek vuruş hedefi küçük bir payla kaplayacak şekilde ayarlayın. Daha büyük fırça, boşluk bırakabilecek birkaç küçük vuruştan daha hızlı ve güvenlidir.</li><li><strong>Gücü</strong> ayarlayın: daha yüksek değerler daha büyük mozaik bloklar veya daha güçlü bulanıklık yapar. Yüzler ve metin için yüksek güç kullanın — zayıf bulanıklık bazen geri çevrilebilir.</li><li>Fare veya parmağınızla doğrudan fotoğrafı boyayın. Dikdörtgen modunda bir köşeden karşı köşeye sürükleyin ve sansürü uygulamak için bırakın.</li><li>Çok fazla veya çok az kaplarsanız son vuruşu kaldırmak için <strong>Geri al</strong>, özgünden yeniden başlamak için <strong>Fotoğrafı sıfırla</strong> düğmesine basın.</li><li>Gizlemeniz gereken ayrıntı küçükse, örneğin bir ekran görüntüsünde metin satırıysa, tarayıcınızı yakınlaştırın (Ctrl ve +). Buradaki hassasiyet kazara sızıntıları önler.</li><li>Keskin kenarların önemli olduğu ekran görüntüleri ve belgeler için <strong>PNG</strong>, daha küçük dosyanın daha önemli olduğu fotoğraflar için <strong>JPG</strong> seçin.</li><li><strong>Sansürlü fotoğrafı indir</strong> düğmesine basın, sonra indirilen dosyayı açıp paylaşmadan önce tam boyutta inceleyin. Kaçırdığınız bir şey için kenarları, yansımaları ve arka planları kontrol edin.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Fotoğraf sansürü ücretsiz mi?</summary><p>Evet. Pikselleştirme, bulanıklaştırma, siyah bantlar, geri alma ve PNG/JPG indirme tamamen ücretsizdir; kayıt yoktur, filigran yoktur ve kaç fotoğraf sansürleyebileceğinize dair sınır yoktur.</p></details><details><summary>Fotoğrafım bir yere yükleniyor mu?</summary><p>Hayır. Fotoğraf tamamen tarayıcınızda açılır ve düzenlenir. Asla bir sunucuya gönderilmez, saklanmaz veya paylaşılmaz — bu önemlidir, çünkü bütün amaç gizli ayrıntıların özel kalmasıdır.</p></details><details><summary>Hangi sansür stili en güvenli: pikselleştirme, bulanıklaştırma mı siyah bant mı?</summary><p>Düz bant en güvenlidir çünkü özgün pikseller tamamen değiştirilir. Güçlü pikselleştirme de çok güvenlidir. Hafif bulanıklık en zayıfıdır: metin ve yüzlerin zayıf bulanıklıkları bazen yazılımla kısmen geri çevrilebilir; bu yüzden hassas her şey için yüksek güç veya düz bant kullanın.</p></details><details><summary>Sansürlü alan sonradan kurtarılabilir mi?</summary><p>Düz bant veya güçlü pikselleştirme kullandıysanız indirilen dosyadan hayır. Özgün pikseller dışa aktarılan görüntüde yok edilir, yalnızca çıkarılabilir bir katmanla kaplanmaz. Cihazınızdaki özgün fotoğrafın değişmeden var olduğunu unutmayın.</p></details><details><summary>Sansürlemek konum verilerini ve EXIF meta verilerini kaldırır mı?</summary><p>Evet, uygulamada. İndirme yeni çizilmiş bir görüntüdür; bu yüzden özgün dosyadan GPS konumu, cihaz modeli ve zaman damgaları gibi kamera EXIF verileri ona kopyalanmaz. Paylaşırken yararlı ek bir gizlilik katmanıdır.</p></details><details><summary>Hangi fotoğraf biçimlerini açıp kaydedebilirim?</summary><p>Tarayıcınızın gösterdiği biçimleri açabilirsiniz; genellikle JPG, PNG, WebP ve GIF sabit görüntüleri. PNG (kayıpsız, daha büyük dosya, ekran görüntüleri için en iyi) veya JPG (daha küçük dosya, fotoğraflar için en iyi) indirebilirsiniz.</p></details><details><summary>Bir yüzü düzgün nasıl sansürlerim?</summary><p>Pikselleştirme veya düz bantla fırçayı kullanın, fırçayı yüzden geniş yapın ve tanınabilir kenar kalmayacak şekilde saç çizgisinin ve çenenin ötesini boyayın. Kulakları, ayırt edici saçı ve giysileri de kontrol edin — insanlar çoğu zaman yüzden fazlasıyla tanınır.</p></details><details><summary>Bir ekran görüntüsünde metni nasıl gizlerim?</summary><p>Düz bantla dikdörtgen modunu kullanın ve özel metnin her satırının üzerine, ilk ve son karakterlerin biraz ötesine uzanan bir blok sürükleyin. Düz bantlar metin için bulanıklaştırmadan iyidir, çünkü bulanık harfler bazen tahmin edilebilir veya iyileştirilebilir.</p></details><details><summary>Bir hatayı geri alabilir miyim?</summary><p>Evet. Geri alma son vuruşu veya dikdörtgeni adım adım, son yirmi eylem için kaldırır. Sıfırlama özgün fotoğrafa döner ve yanlışlıkla bastıysanız o bile geri alınabilir.</p></details><details><summary>Fotoğraf kalite kaybeder mi?</summary><p>Sansürlü alanlar bilerek değişir; fotoğrafın geri kalanı özgün çözünürlüğünü korur. PNG indirme kayıpsızdır. JPG indirme tüm görüntüyü hafifçe yeniden sıkıştırır; bu fotoğraflar için normaldir ve dosyayı küçük tutar.</p></details><details><summary>Telefonda çalışır mı?</summary><p>Evet. Fırça dokunmayla çalışır ve sayfa küçük ekranlar için tasarlanmıştır. Küçük ayrıntılar için önce tarayıcıyı yakınlaştırın, böylece parmağınız tam olarak gizlemek istediğinizi kaplar.</p></details><details><summary>Sansürlü bir fotoğrafı paylaşmadan önce ne kontrol etmeliyim?</summary><p>İndirilen dosyayı tam boyutta açın ve sansürlü alanların kenarlarına, aynalara, pencerelere, gölgelere, isim rozetlerine, arka plandaki ekranlara ve gözlük ya da araba boyasındaki yansımalara bakın. Gizlilik sızıntılarının çoğu ana konudan değil, kimsenin fark etmediği ayrıntılardan gelir.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Fotoğraf Sansürü — Tam Kılavuz</h2>
+<h3>Fotoğraf sansürü ne içindir</h3>
+<p>Fotoğraf sansürü, bir görüntünün seçili bölümlerini paylaşmadan önce gizler. Çocukların veya yoldan geçenlerin yüzleri, plakalar, ev numaraları, kimlik belgeleri, ekran görüntülerindeki banka ayrıntıları, özel sohbet mesajları, tıbbi mektuplar — bunların hepsi günlük fotoğraflarda görünür ve yayılırlarsa hepsi gerçek zarar verebilir.</p>
+<p>Bu araç onları gizlemenin üç yolunu verir: bir alanı mozaik bloklara dönüştüren pikselleştirme fırçası, yumuşatan bulanıklaştırma fırçası ve düz renkle değiştiren düz bant. Serbest boyarsınız veya dikdörtgenler sürüklersiniz, hataları geri alırsınız ve temiz bir PNG veya JPG indirirsiniz. Fotoğraf cihazınızda işlenir ve asla yüklenmez; bu önemlidir: hassas bir fotoğrafı hassas bölümlerini gizlemek için rastgele bir web sitesine göndermek amacı boşa çıkarırdı.</p>
+<p>Sansürlemek, değeri çok büyük küçük bir eylemdir. Bir fotoğrafın hikayesini — etkinliği, ürünü, şakayı — karede tesadüfen bulunan özel ayrıntıları paylaşmadan paylaşmanızı sağlar.</p>
+<h3>Pikselleştirme, bulanıklaştırma veya düz bant: stili seçmek</h3>
+<p>Her stil bilgiyi farklı gizler. Düz bant özgün pikselleri tamamen yok eder ve tek düz renkle değiştirir. Altında dosyada hiçbir şey kalmaz; bu onu belgeler, hesap numaraları, adresler ve her türlü metin için en güvenli seçim yapar.</p>
+<p>Pikselleştirme alanı büyük bloklara böler; her biri o bloğun ortalama rengiyle doldurulur. Yüzler ve plakalar tanınmaz olurken fotoğraf doğal görünmeye devam eder; haber yayınlarının kullanmasının nedeni budur. Bloklar ne kadar büyükse o kadar güvenlidir; güç kaydırıcısı blok boyutunu kontrol eder ve hassas malzeme için yukarı itmelisiniz.</p>
+<p>Bulanıklaştırma her pikseli komşularına yayar. Nazik ve fotoğrafik görünür ama hafif bulanıklık en zayıf korumadır: bulanık metin bazen keskinleştirilebilir veya tahmin edilebilir, bulanık yüzler bazen tanıma yazılımıyla eşleştirilebilir. Bulanıklaştırırsanız güçlü bulanıklaştırın — ya da daha iyisi, gerçekten gizli kalması gereken her şey için pikselleştirme veya düz bant kullanın.</p>
+<h3>Fırça modu: serbest sansürleme</h3>
+<p>Fırça, farenizin veya parmağınızın hareket ettiği her yeri, bir daire içinde seçili stili uygulayarak boyar. Yüzler, bedenler, dövmeler, eğri yüzeylerdeki logolar ve dikdörtgenin beceriksizce kaplayacağı her düzensiz şekil için doğru araçtır.</p>
+<p>Fırça boyutu hassasiyetten daha önemlidir. Hedeften açıkça geniş bir fırça seçin ve kenarların ötesinde payla boyayın: saç çizgisinin ötesinde, çenenin ötesinde, plakadan geniş. Kenardaki boşluklar en yaygın sansür başarısızlığıdır, çünkü tanınabilir bir yüz şeridi veya okunabilir yarım harf ayrıntıyı sızdırmaya yeter.</p>
+<p>Vuruşlar hareket ederken akıcı uygulanır ve tamamlanan her vuruş bir geri alma adımıdır. Bir noktayı kaçırırsanız üzerine yeniden boyayın; pikselleştirme veya bulanıklaştırmayı iki kez uygulamak alanı yalnızca daha güvenli yapar. Düz bantla ikinci geçiş kaplanan bölgeyi basitçe genişletir.</p>
+<h3>Dikdörtgen modu: belgeler ve metin için düzgün bloklar</h3>
+<p>Dikdörtgen modu düz kenarlı hedefler için yapılmıştır: ekran görüntülerinde metin satırları, kimlik belgelerindeki alanlar, plakalar, ev numaraları, isim rozetleri ve fiyat etiketleri. Bir köşeden karşı köşeye sürükleyin; kesikli bir ana hat bloğu önizler ve bırakmak sansürü tam oraya uygular.</p>
+<p>Dikdörtgeni her yandan içeriğin biraz ötesine uzatın. Metnin çoğu zaman çok sıkı bir kutudan dışarı bakan üst ve alt çıkıntıları ile soluk gölgeleri vardır ve görünür tek karakter bütün bir numaranın düzenini ortaya çıkarabilir. Ekranda birkaç milimetrelik pay hiçbir şeye mal olmaz.</p>
+<p>Belgeler için bütün sayfayı kaplamak yerine alan alan çalışın: adı, numarayı, adresi ve imzayı gizleyin ve amaç belgenin ne olduğunu kanıtlamaksa belge türünü görünür bırakın. Okuyucular kısmen görünür bir belgeye tamamen karalanmış bir dikdörtgenden daha çok güvenir ve özel hiçbir şey açıklamazsınız.</p>
+<h3>Güç: ne kadarı yeterli?</h3>
+<p>Güç kaydırıcısı pikselleştirme için mozaik blok boyutunu ve bulanıklaştırma için bulanıklık yarıçapını ayarlar. Evrensel güvenli bir sayı yoktur, çünkü ayrıntının boyutuna bağlıdır: fotoğrafın yarısını kaplayan bir yüz, kalabalıktaki uzak bir yüzden çok daha büyük bloklara ihtiyaç duyar.</p>
+<p>Pratik bir test: sansürledikten sonra fotoğrafı küçük resim boyutuna küçültün ve yeniden büyütün, bir şeyin hâlâ okunup okunamayacağını veya tanınıp tanınamayacağını sorun. Harflerin görünür şekilleri varsa, gözler veya ağız bulunabiliyorsa ya da plakanın karakterleri tahmin edilebiliyorsa gücü artırın ve yeniden boyayın.</p>
+<p>İzleyicilerin görüntüleri iyileştirebileceğini unutmayın. Yazılım zayıf bulanıklığı keskinleştirebilir ve sabırlı insanlar bulanık kelimeleri bağlamdan tahmin edebilir. Şüphedeyseniz düz bandı seçin. Daha az zarif görünebilir ama zarafet amaç değildir — gizlilik amaçtır.</p>
+<h3>Yüzleri ve insanları sansürlemek</h3>
+<p>Yüzler en yaygın sansür işidir: okul fotoğraflarındaki çocuklar, hiç onay vermemiş yoldan geçenler, hastalar, protestocular veya güvenliği tanınmamaya bağlı herkes. Yalnızca gözleri değil, bütün baş bölgesini kaplayın. Gözlerin üzerinde ince bant eski gazete hilesi işe yaramaz — saç, kulaklar, çene şekli ve bağlam insanları kolayca tanımlar.</p>
+<p>Yüzün ötesini düşünün. Ayırt edici giysiler, okul üniformaları, dövmeler, isim rozetleri, kişinin arkasındaki tanınabilir araba veya ev ve hatta fotoğrafın açıklaması onları tanımlayabilir. Risk gerçek olduğunda bunları da sansürleyin veya kırpın.</p>
+<p>Grup fotoğrafları için korunması gereken her kişiyi fırçayla ayrı ayrı sansürleyin. Tek büyük dikdörtgenden bir dakika uzun sürer ama fotoğraf bakması hoş kalır ve onay veren insanlar görünür kalır.</p>
+<h3>Belgeleri, ekran görüntülerini ve plakaları sansürlemek</h3>
+<p>Ekran görüntüleri fotoğraflardan daha çok sızdırır: sohbet adları, telefon numaraları, hesap bakiyeleri, adresler, sipariş numaraları ve ekranın üstündeki bildirim bantları. Herhangi bir ekran görüntüsünü paylaşmadan önce yalnızca ana içeriği değil, dört kenarı ve durum çubuğunu tarayın.</p>
+<p>Kimlik belgeleri, banka kartları ve mektuplar için her numara ve adın üzerinde dikdörtgen modunda düz bantlar kullanın. Kısmi gizleme — örneğin son dört haneyi göstermek — bazı hizmetlerin kullandığı bilinçli bir seçimdir ama yalnızca o hanelerin gösterilmesinin neden güvenli olduğunu anladığınızda yapın. Varsayılan olarak bütün alanı gizleyin.</p>
+<p>Plakalar aynı özeni hak eder. Ülke şeridi ve şehir ortaya çıkarabilecek satıcının çerçeve metni dahil bütün plakayı kaplayın. Plakadan biraz büyük bir dikdörtgen, ana hattını fırçayla izlemekten daha hızlı ve güvenlidir.</p>
+<h3>Meta veriler: görünmez sızıntı</h3>
+<p>Fotoğraflar EXIF denilen gizli veriler taşır: fotoğrafın çekildiği yerin GPS koordinatları, cihaz modeli ve tam zaman. Görünür pikselleri sansürlemek bu gizli katman hakkında hiçbir şey yapmaz ve birçok kişi, görünür içeriği tamamen güvenli bir fotoğrafla ev adresini ortaya çıkarmıştır.</p>
+<p>Bu araç fotoğrafınızı bir tuvale çizip yepyeni bir görüntü dışa aktardığı için özgün EXIF verileri indirmeye kopyalanmaz. Sansürlü dosya resmi ve esasen başka hiçbir şeyi taşımaz. Bu, indirmeyi boyadığınız alanların ötesinde bile özgünden paylaşmak için daha güvenli yapar.</p>
+<p>Yine de kendiniz eklediğiniz bağlam konusunda düşünceli olun: dosya adları, açıklamalar ve yayınladığınız hesap sizi GPS verileri kadar kesin bulabilir. Sansürlemek, mantıklı bir paylaşma alışkanlığının bir katmanıdır, bütünü değil.</p>
+<h3>PNG veya JPG: indirme biçimini seçmek</h3>
+<p>PNG kayıpsızdır: sansürlü alanın dışındaki her piksel tam korunur, bantların kenarları ustura keskinliğinde kalır ve ekran görüntüsünün başka yerindeki metin net kalır. Bedel dosya boyutudur; özellikle büyük fotoğraflar için. Ekran görüntüleri, belgeler ve grafikler için PNG seçin.</p>
+<p>JPG görüntüyü sıkıştırır ve keskin kenarların çevresinde hafif yumuşama bedeliyle çok daha küçük dosya üretir. Sosyal medyada veya mesajlaşma uygulamalarında paylaşılan sıradan fotoğraflar için — yüklemeleri zaten yeniden sıkıştırırlar — JPG pratik seçimdir ve kalite farkı görünmezdir.</p>
+<p>Her iki durumda sansürlü alanların kendileri iki biçimde de eşit yok edilir. Biçim seçimi fotoğrafın geri kalanının kalitesi ve boyutuyla ilgilidir, gizlemenin ne kadar güvenli olduğuyla asla ilgili değildir.</p>
+<h3>Geri alma, sıfırlama ve güvenli çalışma</h3>
+<p>Her vuruş ve dikdörtgen hatırlanır ve Geri alma son yirmi eylem boyunca geriye adım atar. Bu güvenli bir çalışma tarzını teşvik eder: önce cömertçe sansürleyin, sonra çok fazla kapladıysanız geri alıp daha düzgün yeniden yapın. Çok fazla kaplamak kozmetik bir sorundur; çok az kaplamak gizlilik sorunudur.</p>
+<p>Sıfırlama tuvali tek basışta özgün fotoğrafa döndürür ve sıfırlama bile geri alınabilir; bu yüzden denemek hiçbir şeye mal olmaz. Cihazınızdaki özgün dosya bunların hiçbiriyle değişmez; yalnızca indirilen kopya sansürünüzü taşır.</p>
+<p>Zihinsel olarak da teknik olarak da kopya üzerinde çalışın: özgünü özel bir klasörde tutun ve yalnızca indirilen sansürlü dosyayı paylaşın. Birçok sızıntı, birisi benzer adlarla dolu indirme klasöründen yanlış sürümü eklediğinde olur.</p>
+<h3>Özel ayrıntıları sızdıran yaygın hatalar</h3>
+<p><strong>Yalnızca gözlerin üzerinde bant:</strong> saç, kulaklar ve bağlam kişiyi hâlâ tanımlar. Bütün başı kaplayın.</p>
+<p><strong>Metinde zayıf bulanıklık:</strong> bulanık harfler tahmin edilebilir veya iyileştirilebilir. Kelimeler ve numaralar için düz bant kullanın.</p>
+<p><strong>Çok sıkı dikdörtgenler:</strong> karakter kenarları dışarı bakar. Her bloğu içeriğin ötesine uzatın.</p>
+<p><strong>Yansımaları unutmak:</strong> aynalar, pencereler, güneş gözlükleri ve araba boyası, çerçeve dışında sandığınız yüzleri ve plakaları yansıtır.</p>
+<p><strong>Arka planı görmezden gelmek:</strong> konunun arkasındaki ev numaraları, sokak tabelaları, ekranlar ve belgeler konumu ve kimliği sızdırır.</p>
+<p><strong>Özgünü yanlışlıkla paylaşmak:</strong> dosya adını kontrol edin ve göndermek üzere olduğunuz tam dosyayı tam boyutta açın.</p>
+<p><strong>Küçük resme güvenmek:</strong> küçük önizlemede görünmez ayrıntılar tam çözünürlükte okunabilir. İndirmeyi yakınlaştırarak inceleyin.</p>
+<h3>Gizlilik: yerel düzenleme burada neden önemli</h3>
+<p>Sansürleme aracı tam olarak sızmaması gereken fotoğrafları ele alır. Böyle bir araç fotoğrafınızı bir sunucuya yükleseydi, hassas özgün siz bir şey gizlemeden önce başka birinin bilgisayarında var olurdu — önlemeye çalıştığınız tam sonuç.</p>
+<p>Bu yüzden bu araç tamamen tarayıcınızda çalışır. Fotoğraf cihazınızdan okunur, sekmedeki bir tuvale boyanır ve tarayıcınızın indirmesiyle dışa aktarılır. Hiçbir sunucu özgünü, sansürlü sürümü veya aradaki hiçbir şeyi görmez. Sekmeyi kapatmak çalışma kopyasını atar.</p>
+<p>O yerel tasarım aynı zamanda hesap yok, kuyruk yok ve sınır yok demektir: bir fotoğrafı veya elli fotoğrafı tam çözünürlükte, ne zaman ihtiyacınız olursa sansürleyin. Gizlilik ve rahatlık burada aynı yönü gösterir.</p>
+<p>Yayınlamadan önce son bir ipucu: sansürlü fotoğrafı birkaç saniye başka birine gösterin ve ondan ne anlayabildiğini sorun. Taze bir göz, gözünüzün görmezden gelmeye alıştığı bir tabelayı, yansımayı veya arka plandaki adı çoğu zaman yakalar. Fotoğraf geniş yayılacaksa gerektiğinden daha cömert sansürleyin; aşırı sansürü yayınlamadan önce geri almak her zaman mümkündür, sızan ayrıntıyı kopyalar yayıldıktan sonra geri almak ise imkansızdır.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./background-remover.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-background-remover"/></svg></div><h3>Yapay zekâyla görsel arka plan kaldırıcı</h3><p>Tarayıcınızda ücretsiz yapay zekâyla herhangi bir görselin arka planını kaldırın. Gizli ve kayıtsız.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a><a class="tool-card" href="./watermark-adder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-watermark-adder"/></svg></div><h3>Filigran Ekleyici</h3><p>Görsellerinize tarayıcınızda metin filigranı ekleyin — metni, şeffaflığı ve konumu seçin ve indirin.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html.html">Resim Sıkıştırıcı</a><a href="./word-counter.html.html">Kelime Sayacı</a><a href="./password-generator.html.html">Şifre Oluşturucu</a><a href="./pdf-merger.html.html">PDF Birleştir</a><a href="./age-calculator.html.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"choose": "Fotoğraf seçin", "noImage": "Henüz fotoğraf yüklenmedi. Yukarıdan bir fotoğraf seçin, sonra gizlemek istediğiniz bölümleri boyayın.", "mode": "Sansür stili", "pixelate": "Pikselleştir (mozaik)", "blur": "Bulanıklaştır", "black": "Düz bant", "shape": "Araç şekli", "brush": "Fırça (serbest)", "rect": "Dikdörtgen", "brushSize": "Fırça boyutu", "strength": "Güç (piksel / bulanıklık boyutu)", "barColor": "Bant rengi", "format": "İndirme biçimi", "undo": "Geri al", "reset": "Fotoğrafı sıfırla", "download": "Sansürlü fotoğrafı indir", "info": "Fotoğraf: {w} × {h} piksel. Sansürlemek için fotoğrafı boyayın.", "loaded": "Fotoğraf yüklendi. Gizlemek istediğiniz her şeyi boyayın.", "badFile": "Bu dosya fotoğraf olarak açılamadı. JPG, PNG veya WebP görüntüsü deneyin.", "applied": "Sansür uygulandı. Boyamaya devam edin veya bitirdiğinizde indirin.", "tooSmall": "O dikdörtgen çok küçüktü — daha büyük bir alan sürükleyin.", "noUndo": "Henüz geri alınacak bir şey yok.", "undone": "Son vuruş geri alındı.", "resetDone": "Fotoğraf özgün haline sıfırlandı. Bunu da geri alabilirsiniz.", "noImageErr": "Önce bir fotoğraf seçin.", "downloadFail": "İndirme bu tarayıcıda oluşturulamadı.", "downloaded": "Sansürlü fotoğraf indirildi. Paylaşmadan önce bir kez daha kontrol edin."};
+function $(id){return document.getElementById(id);}
+var canvas=$('pc-canvas'), ctx=canvas.getContext('2d');
+var original=null, history=[], drawing=false, strokeSource=null, rectStart=null, lastPoint=null;
+function status(m,e){var s=$('pc-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function cloneCanvas(src){var c=document.createElement('canvas');c.width=src.width;c.height=src.height;c.getContext('2d').drawImage(src,0,0);return c;}
+$('pc-file').addEventListener('change',function(){
+  var f=this.files[0];if(!f)return;
+  var url=URL.createObjectURL(f), img=new Image();
+  img.onload=function(){
+    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+    ctx.drawImage(img,0,0);
+    original=cloneCanvas(canvas);history=[];canvas.style.display='block';
+    $('pc-info').textContent=S.info.replace('{w}',canvas.width).replace('{h}',canvas.height);
+    status(S.loaded);URL.revokeObjectURL(url);
+  };
+  img.onerror=function(){status(S.badFile,true);URL.revokeObjectURL(url);};
+  img.src=url;
+});
+$('pc-size').addEventListener('input',function(){$('pc-size-val').textContent=this.value;});
+$('pc-strength').addEventListener('input',function(){$('pc-strength-val').textContent=this.value;});
+function pos(ev){
+  var r=canvas.getBoundingClientRect();
+  return {x:(ev.clientX-r.left)*canvas.width/r.width, y:(ev.clientY-r.top)*canvas.height/r.height};
+}
+function applyEffect(x,y,w,h,shape){
+  var mode=$('pc-mode').value, strength=parseInt($('pc-strength').value)||16;
+  ctx.save();
+  ctx.beginPath();
+  if(shape==='circle'){ctx.arc(x+w/2,y+h/2,w/2,0,Math.PI*2);}
+  else{ctx.rect(x,y,w,h);}
+  ctx.clip();
+  if(mode==='black'){
+    ctx.fillStyle=$('pc-color').value;ctx.fillRect(x,y,w,h);
+  }else if(mode==='pixelate'){
+    var px=Math.max(2,Math.round(strength));
+    var sw=Math.max(1,Math.round(w/px)), sh=Math.max(1,Math.round(h/px));
+    var tmp=document.createElement('canvas');tmp.width=sw;tmp.height=sh;
+    tmp.getContext('2d').drawImage(strokeSource,x,y,w,h,0,0,sw,sh);
+    ctx.imageSmoothingEnabled=false;
+    ctx.drawImage(tmp,0,0,sw,sh,x,y,w,h);
+    ctx.imageSmoothingEnabled=true;
+  }else{
+    ctx.filter='blur('+strength+'px)';
+    var pad=strength*2;
+    ctx.drawImage(strokeSource,x-pad,y-pad,w+pad*2,h+pad*2,x-pad,y-pad,w+pad*2,h+pad*2);
+    ctx.filter='none';
+  }
+  ctx.restore();
+}
+function brushAt(p){
+  var size=parseInt($('pc-size').value)||60;
+  var scale=canvas.width/Math.max(1,canvas.getBoundingClientRect().width);
+  var d=size*scale;
+  applyEffect(p.x-d/2,p.y-d/2,d,d,'circle');
+}
+canvas.addEventListener('pointerdown',function(ev){
+  if(!original)return;
+  ev.preventDefault();canvas.setPointerCapture(ev.pointerId);
+  history.push(cloneCanvas(canvas));if(history.length>20)history.shift();
+  strokeSource=cloneCanvas(canvas);drawing=true;lastPoint=pos(ev);
+  if($('pc-shape').value==='rect'){rectStart=lastPoint;}
+  else brushAt(lastPoint);
+});
+canvas.addEventListener('pointermove',function(ev){
+  if(!drawing)return;
+  var p=pos(ev);
+  if($('pc-shape').value==='rect'){
+    ctx.drawImage(strokeSource,0,0);
+    ctx.save();ctx.strokeStyle='#2563eb';ctx.lineWidth=Math.max(2,canvas.width/400);
+    ctx.setLineDash([8,6]);
+    ctx.strokeRect(rectStart.x,rectStart.y,p.x-rectStart.x,p.y-rectStart.y);
+    ctx.restore();
+  }else{
+    var dist=Math.hypot(p.x-lastPoint.x,p.y-lastPoint.y);
+    var size=parseInt($('pc-size').value)||60;
+    var scale=canvas.width/Math.max(1,canvas.getBoundingClientRect().width);
+    var step=Math.max(2,size*scale/4);
+    var n=Math.max(1,Math.floor(dist/step));
+    for(var i=1;i<=n;i++){brushAt({x:lastPoint.x+(p.x-lastPoint.x)*i/n,y:lastPoint.y+(p.y-lastPoint.y)*i/n});}
+    lastPoint=p;
+  }
+});
+function endStroke(ev){
+  if(!drawing)return;drawing=false;
+  if($('pc-shape').value==='rect'&&rectStart){
+    var p=pos(ev);
+    var x=Math.min(rectStart.x,p.x),y=Math.min(rectStart.y,p.y);
+    var w=Math.abs(p.x-rectStart.x),h=Math.abs(p.y-rectStart.y);
+    ctx.drawImage(strokeSource,0,0);
+    if(w>3&&h>3){applyEffect(x,y,w,h,'rect');status(S.applied);}
+    else{history.pop();status(S.tooSmall,true);}
+    rectStart=null;
+  }else status(S.applied);
+}
+canvas.addEventListener('pointerup',endStroke);
+canvas.addEventListener('pointercancel',function(){drawing=false;});
+$('pc-undo').addEventListener('click',function(){
+  if(!history.length){status(S.noUndo,true);return;}
+  ctx.drawImage(history.pop(),0,0);status(S.undone);
+});
+$('pc-reset').addEventListener('click',function(){
+  if(!original){status(S.noImageErr,true);return;}
+  history.push(cloneCanvas(canvas));ctx.drawImage(original,0,0);status(S.resetDone);
+});
+$('pc-download').addEventListener('click',function(){
+  if(!original){status(S.noImageErr,true);return;}
+  var fmt=$('pc-format').value;
+  var out=canvas;
+  if(fmt==='jpeg'){
+    out=document.createElement('canvas');out.width=canvas.width;out.height=canvas.height;
+    var o=out.getContext('2d');o.fillStyle='#ffffff';o.fillRect(0,0,out.width,out.height);o.drawImage(canvas,0,0);
+  }
+  out.toBlob(function(b){
+    if(!b){status(S.downloadFail,true);return;}
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);
+    a.download='censored-photo.'+(fmt==='jpeg'?'jpg':'png');
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    status(S.downloaded);
+  },'image/'+fmt,0.92);
+});
+})();
+
+</script>
+</body></html>

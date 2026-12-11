@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ücretsiz Metin Farkı Denetleyicisi — İki Metni Satır Satır Karşılaştır | Ücretsiz Gizlilik Araçları</title>
+<meta name="description" content="İki metni karşılaştırın ve tam olarak neyin değiştiğini görün: eklenen ve silinen satırlar, kelime düzeyinde vurgulama, benzerlik yüzdesi ve istatistikler. Ücretsiz, özel, tarayıcınızda çalışır.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ücretsiz Metin Farkı Denetleyicisi — İki Metni Satır Satır Karşılaştır | Ücretsiz Gizlilik Araçları">
+<meta property="og:description" content="İki metni karşılaştırın ve tam olarak neyin değiştiğini görün: eklenen ve silinen satırlar, kelime düzeyinde vurgulama, benzerlik yüzdesi ve istatistikler. Ücretsiz, özel, tarayıcınızda çalışır.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.df-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.df-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.df-stat b{display:block;font-size:22px;color:#2563eb}
+.df-stat span{font-size:12px;color:var(--muted)}
+body.dark .df-stat{background:#0f172a}
+.df-result{border:1px solid var(--border);border-radius:10px;overflow:auto;margin:12px 0;font-family:monospace;font-size:14px;line-height:1.6}
+.df-line{padding:2px 10px;white-space:pre-wrap;word-break:break-word}
+.df-add{background:#dcfce7}.df-del{background:#fee2e2}.df-same{color:var(--muted)}
+body.dark .df-add{background:#14532d}body.dark .df-del{background:#7f1d1d}
+.df-add mark{background:#86efac;color:inherit;padding:0 1px;border-radius:2px}
+.df-del mark{background:#fca5a5;color:inherit;padding:0 1px;border-radius:2px}
+.df-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Metin Farkı Denetleyicisi",
+      "url": "https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html",
+      "description": "İki metni karşılaştırın ve tam olarak neyin değiştiğini görün: eklenen ve silinen satırlar, kelime düzeyinde vurgulama, benzerlik yüzdesi ve istatistikler. Ücretsiz, özel, tarayıcınızda çalışır.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bu metin farkı denetleyicisi ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Karşılaştırma, değiştirme ve farkı kopyalama tamamen ücretsizdir, kayıt gerekmez ve normal metin boyutlarında sınır yoktur. Her şey tarayıcınızda çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Metinlerim bir yere yükleniyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Karşılaştırma tamamen tarayıcınızda JavaScript ile gerçekleşir. Metinleriniz asla bir sunucuya gönderilmez, saklanmaz veya paylaşılmaz — sözleşmeler, taslaklar ve özel belgeler için güvenlidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Karşılaştırma nasıl çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Araç iki metni satırlara böler ve LCS algoritmasını kullanarak en uzun ortak satır dizisini bulur — Git gibi sürüm kontrol sistemlerinin arkasındaki fikirle aynı. Yalnızca ikinci metindeki satırlar eklemedir; yalnızca birincidekiler silmedir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Renkler ne anlama gelir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "+ işaretli yeşil satırlar değişen metinde eklendi. − işaretli kırmızı satırlar özgünden silindi. Gri satırlar ikisinde de aynıdır. Bir satır içindeki vurgulu kelimeler tam olarak hangi kelimelerin değiştiğini gösterir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Benzerlik yüzdesi nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Değişmeyen satırlara dayanır: eşleşen satır sayısının iki katı bölü iki metindeki toplam satırlar. %100 aynı demektir; %50 satırların yaklaşık yarısının eşleştiği anlamına gelir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boşlukları yok say ne yapar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Satırlar, boşluk ve sekme dizileri daraltıldıktan ve uçlar kırpıldıktan sonra karşılaştırılır, böylece yeniden girintilenmiş kod veya ekstra boşluklarla kopyalanmış metin değişmiş görünmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Harf büyüklüğünü yok say ne yapar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İki metin karşılaştırmadan önce küçük harfe çevrilir, böylece yalnızca büyük harf kullanımını etkileyen değişiklikler — \"Hello\"nun \"hello\" olması — fark olarak bildirilmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bu araçla kod karşılaştırabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Kod karşılaştırması ana kullanımlarından biridir. Girinti değiştiyse boşlukları yok say seçeneğini açın, kelime düzeyinde vurgulama her satırda tam olarak hangi belirteçlerin değiştiğini gösterecektir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ne kadar metin karşılaştırabilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Binlerce satır anında karşılaştırılır. Son derece büyük girdiler — satır sayılarının çarpımının yaklaşık dört milyonu aştığı — bir mesajla reddedilir, çünkü karşılaştırma tablosu tarayıcı için çok büyük olur. Bu tür dosyaları bölümler halinde karşılaştırın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sonucu kopyalayabilir veya paylaşabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Farkı kopyala, eklenen satırlar için +, silinenler için − ve değişmeyenler için iki boşluk ile düz metin sürümünü panonuza koyar; e-postaya, sohbete veya belgeye yapıştırmaya hazırdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Taşınan bir paragraf neden silinmiş ve eklenmiş görünür?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LCS algoritması satırları sırayla eşleştirir. Farklı bir yere taşınan paragraf sırayı bozmadan yeni konumunda eşleşemez, bu yüzden eski yerde silme ve yeni yerde ekleme olarak görünür — Git diff ile aynı davranış."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Türkçe, Urduca ve diğer dillerle çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Satırlar ve kelimeler yazı ne olursa olsun metin olarak karşılaştırılır — Türkçe, Urduca, Arapça, Hintçe, Farsça ve İngilizce, sağdan sola metin dahil hepsi çalışır."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / Metin Araçları / Metin Farkı Denetleyicisi</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg> Metin Farkı Denetleyicisi</h1><p>Bir metnin iki sürümünü yapıştırın ve her farkı görün: eklenen satırlar yeşil, silinenler kırmızı, değişen kelimeler vurgulu, ayrıca benzerlik puanı ve tam istatistikler. Ücretsiz ve özel — hiçbir şey yüklenmez.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="text-diff-checker">
+<div class="row">
+<div class="field"><label for="df-a">Özgün metin</label><textarea id="df-a" rows="10" placeholder="Birinci (özgün) metni buraya yapıştırın…"></textarea></div>
+<div class="field"><label for="df-b">Değişen metin</label><textarea id="df-b" rows="10" placeholder="İkinci (değişen) metni buraya yapıştırın…"></textarea></div>
+</div>
+<div class="field"><label>Seçenekler</label><div class="checks"><label><input type="checkbox" id="df-ws"> Boşluk farklarını yok say</label> <label><input type="checkbox" id="df-case"> Harf büyüklüğünü yok say</label></div></div>
+<div class="btn-row"><button class="btn" type="button" id="df-compare">Metinleri karşılaştır</button><button class="btn secondary" type="button" id="df-swap">Değiştir</button><button class="btn secondary" type="button" id="df-sample">Örnek dene</button><button class="btn secondary" type="button" id="df-clear">Temizle</button><button class="btn secondary" type="button" id="df-copy" disabled>Farkı kopyala</button></div>
+<p class="df-status" id="df-status" aria-live="polite"></p>
+<div id="df-out" style="display:none"><h3 style="margin-top:20px">İstatistikler</h3><div class="df-stats" id="df-stats"></div>
+<h3>Farklar</h3><div class="df-result" id="df-result"></div></div>
+</div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Birinci sürümü <strong>Özgün metin</strong> kutusuna yapıştırın — eski bir taslak, sözleşme, kod, deneme veya karşılaştırmak istediğiniz herhangi bir metin.</li><li>İkinci sürümü <strong>Değişen metin</strong> kutusuna yapıştırın. Satır sonları önemlidir: karşılaştırma satır satır çalışır, bu yüzden iki kutuda da aynı satır yapısını koruyun.</li><li>Ekstra boşluklar veya girinti değişiklik sayılmamalıysa <strong>Boşluk farklarını yok say</strong> seçeneğini işaretleyin — kod ve kopyalanmış metin için yararlıdır.</li><li>"Hello" ve "hello" aynı kelime sayılmalıysa <strong>Harf büyüklüğünü yok say</strong> seçeneğini işaretleyin.</li><li><strong>Metinleri karşılaştır</strong> düğmesine basın. Yeşil satırlar eklendi, kırmızı satırlar silindi ve gri satırlar değişmedi.</li><li>Değişen bir satırın içinde tam olarak değişen kelimeler <strong>vurgulanır</strong>, böylece uzun bir cümlede tek değişen kelimeyi görebilirsiniz.</li><li><strong>İstatistikleri</strong> okuyun: benzerlik yüzdesi, eklenen veya silinen satırlar ve kelimeler ve net karakter değişimi.</li><li>Karşılaştırmayı tersine çevirmek için <strong>Değiştir</strong>, sonucu + ve − işaretleriyle kopyalamak için <strong>Farkı kopyala</strong> veya yeniden başlamak için <strong>Temizle</strong> kullanın.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Bu metin farkı denetleyicisi ücretsiz mi?</summary><p>Evet. Karşılaştırma, değiştirme ve farkı kopyalama tamamen ücretsizdir, kayıt gerekmez ve normal metin boyutlarında sınır yoktur. Her şey tarayıcınızda çalışır.</p></details><details><summary>Metinlerim bir yere yükleniyor mu?</summary><p>Hayır. Karşılaştırma tamamen tarayıcınızda JavaScript ile gerçekleşir. Metinleriniz asla bir sunucuya gönderilmez, saklanmaz veya paylaşılmaz — sözleşmeler, taslaklar ve özel belgeler için güvenlidir.</p></details><details><summary>Karşılaştırma nasıl çalışır?</summary><p>Araç iki metni satırlara böler ve LCS algoritmasını kullanarak en uzun ortak satır dizisini bulur — Git gibi sürüm kontrol sistemlerinin arkasındaki fikirle aynı. Yalnızca ikinci metindeki satırlar eklemedir; yalnızca birincidekiler silmedir.</p></details><details><summary>Renkler ne anlama gelir?</summary><p>+ işaretli yeşil satırlar değişen metinde eklendi. − işaretli kırmızı satırlar özgünden silindi. Gri satırlar ikisinde de aynıdır. Bir satır içindeki vurgulu kelimeler tam olarak hangi kelimelerin değiştiğini gösterir.</p></details><details><summary>Benzerlik yüzdesi nedir?</summary><p>Değişmeyen satırlara dayanır: eşleşen satır sayısının iki katı bölü iki metindeki toplam satırlar. %100 aynı demektir; %50 satırların yaklaşık yarısının eşleştiği anlamına gelir.</p></details><details><summary>Boşlukları yok say ne yapar?</summary><p>Satırlar, boşluk ve sekme dizileri daraltıldıktan ve uçlar kırpıldıktan sonra karşılaştırılır, böylece yeniden girintilenmiş kod veya ekstra boşluklarla kopyalanmış metin değişmiş görünmez.</p></details><details><summary>Harf büyüklüğünü yok say ne yapar?</summary><p>İki metin karşılaştırmadan önce küçük harfe çevrilir, böylece yalnızca büyük harf kullanımını etkileyen değişiklikler — &quot;Hello&quot;nun &quot;hello&quot; olması — fark olarak bildirilmez.</p></details><details><summary>Bu araçla kod karşılaştırabilir miyim?</summary><p>Evet. Kod karşılaştırması ana kullanımlarından biridir. Girinti değiştiyse boşlukları yok say seçeneğini açın, kelime düzeyinde vurgulama her satırda tam olarak hangi belirteçlerin değiştiğini gösterecektir.</p></details><details><summary>Ne kadar metin karşılaştırabilirim?</summary><p>Binlerce satır anında karşılaştırılır. Son derece büyük girdiler — satır sayılarının çarpımının yaklaşık dört milyonu aştığı — bir mesajla reddedilir, çünkü karşılaştırma tablosu tarayıcı için çok büyük olur. Bu tür dosyaları bölümler halinde karşılaştırın.</p></details><details><summary>Sonucu kopyalayabilir veya paylaşabilir miyim?</summary><p>Evet. Farkı kopyala, eklenen satırlar için +, silinenler için − ve değişmeyenler için iki boşluk ile düz metin sürümünü panonuza koyar; e-postaya, sohbete veya belgeye yapıştırmaya hazırdır.</p></details><details><summary>Taşınan bir paragraf neden silinmiş ve eklenmiş görünür?</summary><p>LCS algoritması satırları sırayla eşleştirir. Farklı bir yere taşınan paragraf sırayı bozmadan yeni konumunda eşleşemez, bu yüzden eski yerde silme ve yeni yerde ekleme olarak görünür — Git diff ile aynı davranış.</p></details><details><summary>Türkçe, Urduca ve diğer dillerle çalışır mı?</summary><p>Evet. Satırlar ve kelimeler yazı ne olursa olsun metin olarak karşılaştırılır — Türkçe, Urduca, Arapça, Hintçe, Farsça ve İngilizce, sağdan sola metin dahil hepsi çalışır.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Metin Farkı Denetleyicisi — Tam Kılavuz</h2>
+<h3>Metin farkı denetleyicisi nedir?</h3><p>Metin farkı denetleyicisi bir metnin iki sürümünü karşılaştırır ve aralarında tam olarak neyin değiştiğini gösterir. İki sürümü yan yana okuyup gözlerinizle fark avlamak yerine — yavaş, yorucu ve hataya açık — araç avı sizin için yapar: eklenen satırlar yeşil görünür, silinen satırlar kırmızı ve aynı kalan satırlar arka planda solar. Geriye kalan, değişikliğin net ve dürüst bir resmidir.</p><p>Yazarlar bir editörün taslaklarında neyi değiştirdiğini görmek için fark denetleyicileri kullanır. Programcılar commit etmeden önce kod değişikliklerini gözden geçirmek için kullanır. Avukatlar ve işletme sahipleri sessizce değiştirilmiş bir maddeyi yakalamak için sözleşme sürümlerini karşılaştırır. Öğrenciler bir denemenin iki taslağı arasında neyin değiştiğini kontrol eder. Soru bu iki metin arasında ne farklı olduğunda fark en hızlı güvenilir yanıttır.</p><h3>Satır satır karşılaştırma nasıl çalışır</h3><p>Karşılaştırma her metni satırlara bölmekle başlar. Sonra araç iki metinde de aynı sırayla görünen en uzun satır dizisini arar — bilgisayar bilimciler buna en uzun ortak alt dizi veya LCS der. O eşleşen satırlar belgenin değişmeyen omurgasıdır. Özgünde o omurganın parçası olmayan her şey silinmiştir; değişen metinde parçası olmayan her şey eklenmiştir.</p><p>Bu, çoğu yazılımın arkasındaki sürüm kontrol sistemi Git tarafından ve on yıllardır Unix benzeri sistemlerle gelen diff komutu tarafından kullanılan aynı temel fikirdir. Algoritma sıraya saygı gösterdiği için yapıyı anlar: ortaya bir paragraf ekleyin, yalnızca o paragraf eklenmiş görünür, sonrasındaki her şey hâlâ eşleşir. Satır 1i satır 1le, satır 2yi satır 2yle kontrol eden naif bir karşılaştırma belgenin geri kalanının tamamını değişmiş bildirirdi.</p><h3>Değişen satırların içinde kelime düzeyinde vurgulama</h3><p>Yalnızca satır düzeyinde fark küçük ama önemli değişiklikleri gizleyebilir. Uzun bir cümlede tek kelime değişirse — bir fiyat, tarih, isim, sessizce eklenmiş bir olumsuzluk — satırın tamamı silinmiş ve eklenmiş görünür ve farkı hâlâ kendiniz bulmanız gerekir. Bu aracın bir düzey daha derine gitmesinin nedeni budur: silinen bir satır ve eklenen bir satır yan yana oturduğunda onları kelime kelime karşılaştırır ve yalnızca gerçekten değişen kelimeleri vurgular.</p><p>Aynı LCS yöntemi kelime düzeyinde yeniden çalışır, satırları kelimelere ve boşluklara böler. Yalnızca eski satırda bulunan kelimeler kırmızıyla vurgulanır; yalnızca yeni satırda bulunanlar yeşille. Değişen bir fiyat veya yer değiştiren bir isim, yoğun bir yasal veya teknik metin paragrafında bile anında göze çarpar.</p><h3>İstatistikleri okumak</h3><p>Farkın üzerinde istatistik paneli değişikliği sayısal olarak özetler. Benzerlik başlık sayısıdır: değişmeyen satırların iki katı bölü iki metindeki toplam satırlar, yüzde olarak. İki aynı metin %100 alır. Hafif bir düzenleme %95 alabilir. Tam bir yeniden yazım sıfıra yakın alır. Küçük bir ayarlamaya mı yoksa dönüşüme mi baktığınızı yargılamanın hızlı yoludur.</p><p>Eklenen ve silinen satırlar tüm satırları sayar, eklenen ve silinen kelimeler ise satırların içindeki düzenlemeleri yakalayarak tam metin boyunca kelime düzeyinde aynı karşılaştırmayı çalıştırır. Eklenen ve silinen karakterler net boyut değişimini gösterir — yeni metnin toplamda ne kadar uzun veya kısa olduğu. Birlikte bu sayılar pratik soruları yanıtlar: bu değişiklik ne kadar büyük ve çoğunlukla ekleme mi, çoğunlukla silme mi yoksa yeniden yazım mı?</p><h3>Boşlukları yok say: boşluklar sayılmamalı olduğunda</h3><p>Boşluk farkları bir farkta yanlış alarmların en yaygın kaynağıdır. Kod bir editör tarafından yeniden girintilenir, PDFden kopyalanan metin çift boşluk kazanır, satırın sonuna fazladan boşluk sızar — ve aniden düzinelerce satır değişmiş bildirilirken anlamlı hiçbir şey hareket etmemiştir. Boşlukları yok say seçeneği karşılaştırmadan önce boşluk ve sekme dizilerini bire daraltır ve satır uçlarını kırpar, böylece yalnızca gerçek içerik değişiklikleri kalır.</p><p>Yeniden biçimlendirilmiş kodu, farklı kaynaklardan yapıştırılan metni veya biçimler arasında dönüştürülen belgeleri karşılaştırırken açın. Boşlukların kendisi içerik olduğunda — şiir, biçimlendirilmiş tablolar veya bir dosyanın sekme mi boşluk mu kullandığını kontrol etmek — kapalı bırakın.</p><h3>Harf büyüklüğünü yok say: büyük harf sayılmamalı olduğunda</h3><p>Harf büyüklüğünü yok say seçeneği karşılaştırmadan önce iki metni küçük harfe çevirir, böylece "The" ve "the" veya "IBAN" ve "iban" aynı kelime sayılır. Bir belge büyük harf kullanımını değiştiren bir araçtan geçtiğinde, yeniden tasarlanmış başlıkları karşılaştırırken veya eldeki görev için büyüklüğü umursamadığınızda yararlıdır.</p><p>Boşluklar gibi bu da bir yargı kararıdır. Sözleşmeler ve kod için büyüklük önemli olabilir — totalden Totale yeniden adlandırılan bir değişken çoğu dilde gerçek bir değişikliktir. Düz yazı taslakları ve veri listeleri için büyüklüğü yok saymak genellikle gürültüyü kaldırır ve gerçekten gözden geçirmek istediğiniz değişiklikleri bırakır.</p><h3>Sözleşmeleri ve önemli belgeleri karşılaştırma</h3><p>Fark denetleyicisinin az kullanımı sözleşme karşılaştırmasından daha önemlidir. Karşı taraf revize edilmiş bir anlaşma döndürdüğünde değişiklikler nadiren tam olarak duyurulur. Burada yumuşatılmış bir madde, orada taşınmış bir son tarih, sessizce düşürülmüş bir sorumluluk sınırı — belgenin tamamını yeniden okumak ve özgünün hafızanıza güvenmek bu tür değişikliklerin kaymasının tam yoludur. İki sürümü fark denetleyicisine yapıştırmak her değişen satırı saniyeler içinde görünür kılar.</p><p>Kelime düzeyinde vurgulama burada özellikle değerlidir: ödeme koşulunda tek değişen sayı veya yükümlülükte silinen olumsuzluk renkte göze çarpar. Bu araç tamamen tarayıcınızda çalıştığı için sözleşme metni cihazınızdan asla ayrılmaz — bir yabancının sunucusuna yapıştırılmaması gereken gizli belgeler için önemli bir nokta.</p><h3>Kod ve yapılandırma dosyalarını karşılaştırma</h3><p>Programcılar farklarda yaşar. Commit etmeden önce gerçekte neyin değiştiğini gözden geçirmek geride bırakılan hata ayıklama ifadelerini, kazara düzenlemeleri ve yarım kalmış deneyleri yakalar. Bu denetleyici Git deposu dışında bir dosyanın iki sürümüne sahip olduğunuzda kullanışlıdır — bir sunucudan yapılandırma dosyası ve yerel kopyanız, bir forumdan parçacık ve uyarlanmış sürümünüz veya bir betiğin iki çalıştırmasından çıktı.</p><p>Kod için bir biçimlendirici her şeyi yeniden girintilediğinde boşlukları yok saymayı deneyin ve taşınan bir işlevin silme artı ekleme görüneceğini unutmayın. Farkı kopyala düğmesi tanıdık + ve − biçimini üretir; sohbete, sorun raporuna veya kod gözden geçirme yorumuna yapıştırmaya hazırdır.</p><h3>Denemeleri, makaleleri ve düzenlenmiş taslakları kontrol etme</h3><p>Yazarlar ve öğrenciler bir editörün, öğretmenin veya işbirlikçinin tam olarak neyi değiştirdiğini görebilir. Gönderdiğiniz taslağı özgün, döndürülen sürümü değişen metin olarak yapıştırın: yeniden yazılan her cümle, silinen paragraf ve eklenen öneri renkte görünür. Belirsiz geri bildirimi kabul edebileceğiniz, reddedebileceğiniz veya öğrenebileceğiniz somut bir düzenleme listesine dönüştürür.</p><p>Kendi revizyonlarınıza da yardımcı olur. Dünün taslağını bugünküyle karşılaştırarak yeniden yazımın zayıf bölümü gerçekten iyileştirdiğini — ve tutmayı amaçladığınız bir paragrafı kazara silmediğini — onaylayın. Benzerlik puanı hafif mi düzenlediğinizi yoksa ağır mı yeniden yazdığınızı bir bakışta söyler.</p><h3>Taşınan metin neden silinmiş ve eklenmiş görünür</h3><p>Yeni kullanıcılar bazen yalnızca taşınan bir paragraf iki kez göründüğünde şaşırır — bir kez kırmızı, bir kez yeşil. Bu bir hata değildir; sıraya saygı gösteren karşılaştırma böyle çalışır. LCS omurgası satırları sırayla eşleştirir, bu yüzden yeni bir konuma atlayan blok iki yerde de omurganın parçası olamaz. Algoritma dürüst minimumu bildirir: bu satırlar buradan ayrıldı ve bu satırlar oraya vardı.</p><p>Git ve her standart fark aracı aynı şekilde davranır. Yalnızca aynı içeriğin iki metinde de bir yerde var olup olmadığını bilmeniz gerekiyorsa bunun yerine satırların sıralanmış sürümlerini karşılaştırın. Ancak bir belgenin nasıl geliştiğini anlamak için — genellikle gerçek soru budur — silme artı ekleme görünümü doğru ve tanıdıktır.</p><h3>Sınırlar: çok büyük metinler</h3><p>LCS karşılaştırması boyutu bir metindeki satır sayısı çarpı diğerindeki sayı olan bir tablo oluşturur. Binlerce satır için bu iyi ve anlıktır. Muazzam girdiler için — her biri on bin satırlı iki dosya diyelim — tablo yüz milyon hücreye ihtiyaç duyardı, bu tarayıcı sekmesini dondurur veya çökertirdi. Bu araç takılmak yerine bu tür girdileri net bir mesajla reddeder.</p><p>Pratikte büyük dosyaları bölümler halinde karşılaştırın: bölüm bölüm veya değiştiğinden şüphelendiğiniz bölge. Düzenli olarak muazzam dosyaları farklandırıyorsanız Git veya özel bir fark uygulaması gibi masaüstü aracı doğru alettir. Belgeler, taslaklar, sözleşmeler ve günlük kod dosyaları için buradaki tarayıcı karşılaştırması fazlasıyla hızlıdır.</p><h3>Gizlilik: metinleriniz tarayıcıdan asla ayrılmaz</h3><p>İki metin, karşılaştırma ve sonuç yalnızca tarayıcı sekmenizde vardır. Hiçbir şey yüklenmez, sunucuda saklanmaz veya paylaşılmaz. Bu, denetleyiciyi farkın en önemli olduğu belgelerin kendileri için güvenli kılar: sözleşmeler, yayımlanmamış el yazmaları, özel yazışmalar, kimlik bilgilerine komşu yapılandırma dosyaları ve sınav materyali.</p><p>Sekmeyi kapatın, metinler gider. Bir şeyin ayrılmasının tek yolu Farkı kopyala düğmesine basıp kendiniz bir yere yapıştırmanızdır. Ücretsiz, özel ve anlık, böyle küçük günlük bir aracın tam olması gerekendir.</p><h3>Günlük hayattan pratik örnekler</h3><p>Küçük bir mağaza işlettiğinizi ve web sitenizde ürün açıklamasını ve fiyat listesini güncellediğinizi düşünün. Bir satırın yanlışlıkla silinmediğini kontrol etmek için sayfanın tamamını yeniden okumak yerine eski ve yeni sürümü buraya yapıştırın; değişen satırları, hareket eden fiyatları ve aynı kalan paragrafları anında göreceksiniz. Aynı şey göndermeden önce yeniden yazılan önemli bir e-posta, birkaç iş için güncellediğiniz özgeçmiş veya hafta sonunda yeniden düzenlediğiniz görev listesi için de geçerlidir. Her durumda fark, neyin değiştiğine dair belirsiz bir soruyu bir dakikada gözden geçirebileceğiniz ve hafızanıza, tahmininize veya iki metnin tamamını baştan sona yorucu şekilde yeniden okumaya güvenmeden güvenle karar verebileceğiniz kesin bir listeye dönüştürür.</p><p>Aynı yöntem öğrenci yanıtlarını modelle karşılaştıran öğretmenler, çeviri sırasında paragrafın düşmediğini kontrol eden çevirmenler ve onaylamadan önce toplantı notlarını gözden geçiren ekipler için de çalışır. Bir meslektaş planın, programın veya duyurunun revize edilmiş sürümünü paylaştığında fark, değişen tarih, düzeltilen telefon numarası veya silinen isim gibi gözün kaçırabileceği eklemeleri, silmeleri ve küçük düzenlemeleri gösterir. Her şey tarayıcınızda gerçekleştiği için hassas belgeleri güvenle karşılaştırabilir, sonra değişiklik özetini ekibinizle, müşterinizle veya öğretmeninizle hızlı ve net paylaşmanız gerekirse farkı bir mesaja veya rapora kopyalayabilirsiniz; ek çaba neredeyse hiç gerekmez ve sonuç herkes için açıktır.</p><p>Son bir ipucu: karşılaştırmayı önemli bir belge göndermeden veya güncelleme yayımlamadan önce alışkanlık haline getirin. Önceki sürümü saklayın, iki sürümü yapıştırın ve yalnızca renkli satırları okuyun; kazara silmeleri, değişen sayıları ve yinelenen cümleleri okuyucuya ulaşmadan yakalayacaksınız. Ekiple çalışıyorsanız kopyalanan farkı değişikliğin nedenini açıklayan kısa yorumla paylaşın, böylece herkes iki dosya açıp elle karşılaştırmadan ne olduğunu anlar. Bu gözden geçirmenin birkaç dakikası daha sonra saatlerce hata düzeltmeyi önler ve yayımladığınız sürümün küçük ve büyük tüm ayrıntılarıyla gerçekten amaçladığınız sürüm olduğuna güven verir; bu güven her seferinde işinize yarar.</p></div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Kelime Sayacı</h3><p>Yazarken kelimeleri, karakterleri, cümleleri ve okuma süresini canlı sayın. Ücretsiz.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>Karakter Sayacı</h3><p>Yazılan veya yapıştırılan herhangi bir metin için harflerin, satırların ve boşluksuz sayımın canlı sayısını alın. Ücretsiz.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>Harf Biçimi Dönüştürücü</h3><p>Metni tek tıklamayla büyük, küçük, başlık biçimi ve diğer stillere dönüştürün. Ücretsiz.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html.html">Resim Sıkıştırıcı</a><a href="./word-counter.html.html">Kelime Sayacı</a><a href="./password-generator.html.html">Şifre Oluşturucu</a><a href="./pdf-merger.html.html">PDF Birleştir</a><a href="./age-calculator.html.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+var S={"original": "Özgün metin", "changed": "Değişen metin", "phA": "Birinci (özgün) metni buraya yapıştırın…", "phB": "İkinci (değişen) metni buraya yapıştırın…", "options": "Seçenekler", "ignoreWs": "Boşluk farklarını yok say", "ignoreCase": "Harf büyüklüğünü yok say", "compare": "Metinleri karşılaştır", "swap": "Değiştir", "sample": "Örnek dene", "clear": "Temizle", "copyDiff": "Farkı kopyala", "stats": "İstatistikler", "result": "Farklar", "similarity": "Benzerlik", "linesAdded": "Eklenen satırlar", "linesRemoved": "Silinen satırlar", "linesSame": "Değişmeyen satırlar", "wordsAdded": "Eklenen kelimeler", "wordsRemoved": "Silinen kelimeler", "charsAdded": "Eklenen karakterler (net)", "charsRemoved": "Silinen karakterler (net)", "enterBoth": "Önce en az bir kutuya metin yapıştırın.", "tooBig": "Bu metinler tarayıcıda satır satır karşılaştırmak için çok büyük. Daha küçük bölümler deneyin.", "identical": "İki metin aynı (seçili seçeneklerle).", "done": "Karşılaştırma tamamlandı: {a} satır eklendi, {r} silindi, %{s} benzerlik.", "copied": "Fark panoya kopyalandı.", "copyFail": "Kopyalama başarısız — sonucu seçip elle kopyalayın.", "sampleA": "Hızlı kahverengi tilki tembel köpeğin üzerinden atlar.\nMağazamız sabah dokuzda açılır.\nElli doların üzerindeki tüm siparişlerde ücretsiz teslimat.\nDaha fazla bilgi için bize ulaşın.", "sampleB": "Hızlı kırmızı tilki tembel köpeğin üzerinden atlar.\nMağazamız sabah sekizde açılır.\nOtuz doların üzerindeki tüm siparişlerde ücretsiz teslimat.\nDaha fazla bilgi ve teklif için bugün bize ulaşın."};
+
+(function(){
+function $(id){return document.getElementById(id);}
+var lastDiff='';
+function norm(s){var v=s;if($('df-case').checked)v=v.toLowerCase();if($('df-ws').checked)v=v.replace(/\s+/g,' ').trim();return v;}
+function lcsOps(a,b){
+ var n=a.length,m=b.length;
+ if(n*m>4000000)return null;
+ var dp=[];for(var i=0;i<=n;i++){dp.push(new Int32Array(m+1));}
+ for(i=n-1;i>=0;i--)for(var j=m-1;j>=0;j--)dp[i][j]=(a[i]===b[j])?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+ var ops=[],x=0,y=0;
+ while(x<n&&y<m){if(a[x]===b[y]){ops.push(['same',x,y]);x++;y++;}
+  else if(dp[x+1][y]>=dp[x][y+1]){ops.push(['del',x,-1]);x++;}
+  else{ops.push(['add',-1,y]);y++;}}
+ while(x<n){ops.push(['del',x,-1]);x++;}
+ while(y<m){ops.push(['add',-1,y]);y++;}
+ return ops;}
+function words(s){return s.split(/\s+/).filter(function(w){return w.length;});}
+function wordDiffHTML(oldLine,newLine,side){
+ var a=oldLine.split(/(\s+)/),b=newLine.split(/(\s+)/);
+ var na=a.map(norm),nb=b.map(norm);
+ var ops=lcsOps(na,nb);if(!ops)return null;
+ var html='';
+ ops.forEach(function(op){
+  if(side==='del'&&(op[0]==='same'||op[0]==='del')){
+   var t=esc(a[op[1]]);html+=(op[0]==='del'&&a[op[1]].trim())?'<mark>'+t+'</mark>':t;}
+  if(side==='add'&&(op[0]==='same'||op[0]==='add')){
+   var t2=esc(b[op[2]]);html+=(op[0]==='add'&&b[op[2]].trim())?'<mark>'+t2+'</mark>':t2;}
+ });
+ return html;}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function compare(){
+ var A=$('df-a').value,B=$('df-b').value;
+ if(!A&&!B){$('df-status').textContent=S.enterBoth;return;}
+ var la=A?A.split('\n'):[],lb=B?B.split('\n'):[];
+ var ops=lcsOps(la.map(norm),lb.map(norm));
+ if(!ops){$('df-status').textContent=S.tooBig;return;}
+ var added=0,removed=0,same=0;
+ ops.forEach(function(o){if(o[0]==='add')added++;else if(o[0]==='del')removed++;else same++;});
+ var wa=words(A),wb=words(B);
+ var wops=lcsOps(wa.map(norm),wb.map(norm));
+ var wAdd=0,wDel=0;
+ if(wops)wops.forEach(function(o){if(o[0]==='add')wAdd++;else if(o[0]==='del')wDel++;});
+ var sim=(la.length+lb.length)?Math.round(200*same/(la.length+lb.length)):100;
+ var stats=[[sim+'%',S.similarity],[added,S.linesAdded],[removed,S.linesRemoved],[same,S.linesSame],[wAdd,S.wordsAdded],[wDel,S.wordsRemoved],[Math.max(0,B.length-A.length),S.charsAdded],[Math.max(0,A.length-B.length),S.charsRemoved]];
+ $('df-stats').innerHTML=stats.map(function(s){return '<div class="df-stat"><b>'+s[0]+'</b><span>'+esc(s[1])+'</span></div>';}).join('');
+ // pair consecutive del/add blocks for word-level highlight
+ var paired={};
+ for(var i=0;i<ops.length;i++){
+  if(ops[i][0]==='del'){var dels=[],adds=[],j=i;
+   while(j<ops.length&&ops[j][0]==='del'){dels.push(j);j++;}
+   var k=j;while(k<ops.length&&ops[k][0]==='add'){adds.push(k);k++;}
+   var pairs=Math.min(dels.length,adds.length);
+   for(var p=0;p<pairs;p++){paired[dels[p]]=ops[adds[p]][2];paired[adds[p]]=ops[dels[p]][1];}
+   i=k-1;}}
+ var html='',plain=[];
+ ops.forEach(function(o,idx){
+  if(o[0]==='same'){html+='<div class="df-line df-same">&nbsp;&nbsp;'+esc(la[o[1]])+'</div>';plain.push('  '+la[o[1]]);}
+  else if(o[0]==='del'){var inner=(idx in paired)?wordDiffHTML(la[o[1]],lb[paired[idx]],'del'):null;
+   html+='<div class="df-line df-del">- '+(inner!==null?inner:esc(la[o[1]]))+'</div>';plain.push('- '+la[o[1]]);}
+  else{var inner2=(idx in paired)?wordDiffHTML(la[paired[idx]],lb[o[2]],'add'):null;
+   html+='<div class="df-line df-add">+ '+(inner2!==null?inner2:esc(lb[o[2]]))+'</div>';plain.push('+ '+lb[o[2]]);}
+ });
+ $('df-result').innerHTML=html||'<div class="df-line df-same">'+esc(S.identical)+'</div>';
+ lastDiff=plain.join('\n');$('df-copy').disabled=false;$('df-out').style.display='block';
+ $('df-status').textContent=(added===0&&removed===0)?S.identical:S.done.replace('{a}',added).replace('{r}',removed).replace('{s}',sim);}
+$('df-compare').addEventListener('click',compare);
+$('df-swap').addEventListener('click',function(){var t=$('df-a').value;$('df-a').value=$('df-b').value;$('df-b').value=t;compare();});
+$('df-clear').addEventListener('click',function(){$('df-a').value='';$('df-b').value='';$('df-out').style.display='none';$('df-status').textContent='';$('df-copy').disabled=true;lastDiff='';});
+$('df-sample').addEventListener('click',function(){$('df-a').value=S.sampleA;$('df-b').value=S.sampleB;compare();});
+$('df-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText(lastDiff).then(function(){$('df-status').textContent=S.copied;},function(){$('df-status').textContent=S.copyFail;});});
+['df-ws','df-case'].forEach(function(id){$(id).addEventListener('change',function(){if($('df-out').style.display!=='none')compare();});});
+})();
+
+</script>
+</body></html>

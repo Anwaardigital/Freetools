@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI Content Checker — Estimate AI-Like Writing Patterns | Free Privacy Tools</title>
+<meta name="description" content="Paste any text and measure AI-like writing patterns: sentence uniformity, vocabulary diversity, repetition and punctuation. A free heuristic estimate — runs 100% in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free AI Content Checker — Estimate AI-Like Writing Patterns | Free Privacy Tools">
+<meta property="og:description" content="Paste any text and measure AI-like writing patterns: sentence uniformity, vocabulary diversity, repetition and punctuation. A free heuristic estimate — runs 100% in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/ai-content-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/ai-content-checker.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "AI Content Checker",
+      "url": "https://freetools.anwaardigital.com/tools/ai-content-checker.html",
+      "description": "Paste any text and measure AI-like writing patterns: sentence uniformity, vocabulary diversity, repetition and punctuation. A free heuristic estimate — runs 100% in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the AI content checker free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Checking, the signals table and copying the report are all free, with no sign-up and no limit on how many texts you check or how long they are."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my text uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every measurement runs in your browser with JavaScript. Your text is never sent to a server, stored, or shared, so it is safe for drafts and private documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can this tool prove a text was written by AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and no tool honestly can. It measures statistical patterns that AI text often shows. A high score means \"these patterns are present\", not \"a machine wrote this\". Always judge the content itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate is the score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a rough heuristic, not a laboratory test. It works best on longer, plain prose. Poetry, lists, technical manuals, translated text and heavily edited AI text can all score misleadingly in either direction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much text do I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least 20 words in 2 sentences to run at all, but 150 words or more for a score worth reading. With 300+ words the statistics settle down and the signals become much more meaningful."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does sentence-length uniformity mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It measures how much sentence lengths vary. Human writers mix short punches with long, winding sentences. AI models often produce sentences of very similar length, one after another, which feels smooth but flat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is vocabulary diversity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the share of different words in the text. If 300 words contain only 120 different words, diversity is 40%. Lower diversity — the same words recycled — is one pattern generated text often shows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do repeated phrases matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A three-word phrase that returns again and again (\"in the world of\", \"it is important to\") suggests templated writing. Humans repeat favourite phrases too, so this is a supporting signal, not a verdict."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can human writing score high?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Formal reports, legal writing, non-native writing with a limited vocabulary, and text written to a strict template can all look uniform and repetitive. A high score is a reason to read closely, not to accuse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI writing score low?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. AI text that was edited by a person, written with unusual prompts, or mixed with human paragraphs often loses the typical patterns. A low score does not prove a human wrote it either."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work in other languages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The measurements — sentence lengths, word diversity, repetition, punctuation — work in any language that uses spaces and sentence punctuation, including Arabic, Urdu, Hindi, Turkish and Persian. The formal-connector list is English-based, so that one signal matters less elsewhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do with a high score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Read the text yourself. Check facts, look for generic filler, ask the writer about their process, and compare with their known writing. Use the score as a prompt for questions, never as the final answer."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Text Tools / AI Content Checker</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg> AI Content Checker</h1><p>Paste any text and measure how strongly it shows the statistical patterns typical of AI-generated writing: uniform sentence lengths, limited vocabulary, repeated phrases and plain punctuation. Free, private — everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="ai-content-checker">
+<div class="field"><label for="ai-text">Your text</label><textarea id="ai-text" rows="10" placeholder="Paste the article, essay or paragraph you want to check here… (150+ words works best)"></textarea></div>
+<p class="mc-counts" id="ai-count"></p>
+<div class="btn-row"><button class="btn" type="button" id="ai-analyze">Check text</button><button class="btn secondary" type="button" id="ai-sample">Try sample text</button><button class="btn secondary" type="button" id="ai-clear">Clear</button></div>
+<p class="t-status" id="ai-status" aria-live="polite"></p>
+<div class="t-note"><strong>Important:</strong> this tool is a heuristic estimator, not proof. It measures statistical patterns in the text; it cannot know who or what wrote it. Human writing can score high and AI writing can score low. Never use the score alone to accuse anyone — read the text and check the facts yourself.</div>
+<div id="ai-results" style="display:none">
+<h3 style="margin-top:20px">Result</h3>
+<div class="t-stats"><div class="t-stat"><b class="t-score" id="ai-score">–</b><span>AI-like pattern score</span></div><div class="t-stat"><b id="ai-verdict" style="font-size:17px">–</b><span>Overall reading</span></div></div>
+<div class="t-bar" style="height:16px"><i id="ai-score-bar" style="width:0%"></i></div>
+<h3 style="margin-top:20px">Signals measured</h3>
+<table class="t-table"><thead><tr><th>Signal</th><th>Measured value</th><th>AI-like strength</th><th>What it means</th></tr></thead><tbody id="ai-signals"></tbody></table>
+<h3 style="margin-top:20px">Text statistics</h3>
+<div class="t-stats" id="ai-stats"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="ai-copy">Copy report</button></div>
+</div>
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Paste the text you want to check into the big box — an article, an essay, a product description, or any paragraph.</li><li>Use at least <strong>150 words</strong> if you can. Shorter texts give unstable numbers, and the tool will warn you about that.</li><li>Press <strong>Check text</strong>. The analysis runs instantly in your browser; nothing is uploaded anywhere.</li><li>Read the <strong>AI-like pattern score</strong> first: 0% means the patterns look very human, 100% means they look very machine-like.</li><li>Then read the <strong>signals table</strong>. Each row shows one measured pattern, its value, and how strongly it points toward AI-like writing.</li><li>Check the <strong>text statistics</strong> — words, sentences, average sentence length and unique words — to understand what the score is based on.</li><li>If the score is high, look at which signals drive it. Uniform sentences and repeated phrases are the usual suspects.</li><li>Compare with a text you know is human-written, for example your own writing, to see how the numbers differ.</li><li>Use <strong>Copy report</strong> to save the score and signals into your notes.</li><li>Press <strong>Clear</strong> to check another text. Remember the disclaimer: the score is an estimate, never proof.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the AI content checker free?</summary><p>Yes. Checking, the signals table and copying the report are all free, with no sign-up and no limit on how many texts you check or how long they are.</p></details><details><summary>Is my text uploaded anywhere?</summary><p>No. Every measurement runs in your browser with JavaScript. Your text is never sent to a server, stored, or shared, so it is safe for drafts and private documents.</p></details><details><summary>Can this tool prove a text was written by AI?</summary><p>No, and no tool honestly can. It measures statistical patterns that AI text often shows. A high score means &quot;these patterns are present&quot;, not &quot;a machine wrote this&quot;. Always judge the content itself.</p></details><details><summary>How accurate is the score?</summary><p>It is a rough heuristic, not a laboratory test. It works best on longer, plain prose. Poetry, lists, technical manuals, translated text and heavily edited AI text can all score misleadingly in either direction.</p></details><details><summary>How much text do I need?</summary><p>At least 20 words in 2 sentences to run at all, but 150 words or more for a score worth reading. With 300+ words the statistics settle down and the signals become much more meaningful.</p></details><details><summary>What does sentence-length uniformity mean?</summary><p>It measures how much sentence lengths vary. Human writers mix short punches with long, winding sentences. AI models often produce sentences of very similar length, one after another, which feels smooth but flat.</p></details><details><summary>What is vocabulary diversity?</summary><p>It is the share of different words in the text. If 300 words contain only 120 different words, diversity is 40%. Lower diversity — the same words recycled — is one pattern generated text often shows.</p></details><details><summary>Why do repeated phrases matter?</summary><p>A three-word phrase that returns again and again (&quot;in the world of&quot;, &quot;it is important to&quot;) suggests templated writing. Humans repeat favourite phrases too, so this is a supporting signal, not a verdict.</p></details><details><summary>Can human writing score high?</summary><p>Yes. Formal reports, legal writing, non-native writing with a limited vocabulary, and text written to a strict template can all look uniform and repetitive. A high score is a reason to read closely, not to accuse.</p></details><details><summary>Can AI writing score low?</summary><p>Yes. AI text that was edited by a person, written with unusual prompts, or mixed with human paragraphs often loses the typical patterns. A low score does not prove a human wrote it either.</p></details><details><summary>Does it work in other languages?</summary><p>The measurements — sentence lengths, word diversity, repetition, punctuation — work in any language that uses spaces and sentence punctuation, including Arabic, Urdu, Hindi, Turkish and Persian. The formal-connector list is English-based, so that one signal matters less elsewhere.</p></details><details><summary>What should I do with a high score?</summary><p>Read the text yourself. Check facts, look for generic filler, ask the writer about their process, and compare with their known writing. Use the score as a prompt for questions, never as the final answer.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>AI Content Checker — Complete Guide</h2>
+<h3>What is an AI content checker?</h3>
+<p>An AI content checker reads a piece of text and estimates how strongly it resembles machine-generated writing. It does not look at the meaning; it looks at the shape — how long the sentences are, how varied the vocabulary is, how often phrases repeat, and how plain the punctuation looks. Those shapes differ, on average, between human and AI writing, and the checker turns the difference into a score.</p>
+<p>This tool is honest about what it is: a heuristic estimator that runs in your browser. It applies the same measurements that writing researchers use when they describe "burstiness" and "perplexity" in plain form, without a server, without an account, and without pretending to certainty it does not have.</p>
+<h3>Why AI text has a recognisable shape</h3>
+<p>Language models are trained to predict likely next words. Likely words produce smooth, even, predictable text: sentences of similar length, safe vocabulary, familiar transitions like "moreover" and "in conclusion", and very few surprises. Nothing is wrong with that style — it is clear and readable — but it is statistically regular in a way human writing rarely is.</p>
+<p>Humans write unevenly. We start a sentence, change direction, throw in a three-word fragment. Then a long sentence that carries three ideas and a joke. We repeat a favourite word, forget a comma, ask a question. That irregularity is exactly what the signals in this tool measure.</p>
+<h3>Signal 1: sentence-length uniformity (burstiness)</h3>
+<p>Burstiness is the variation in sentence length. The tool measures the average sentence length and how far individual sentences stray from it. If almost every sentence is 18 to 22 words, the variation is low and the signal points toward AI-like writing. If lengths swing from 4 words to 40, the signal points toward a human.</p>
+<p>This is usually the strongest single signal, which is why it carries the most weight in the score. It is also the easiest to change: a human editor who splits and merges sentences quickly makes AI text look burstier, and a careful human writer can be naturally uniform.</p>
+<h3>Signal 2: vocabulary diversity</h3>
+<p>Vocabulary diversity, sometimes called the type-token ratio, divides the number of different words by the total number of words. A rich, varied text scores high; a text that recycles a small set of words scores low. Models tend to reuse safe, common words, so their diversity is often lower than a human writing on the same topic.</p>
+<p>Length matters here: the longer any text gets, the more words repeat, so diversity naturally falls. That is one more reason short samples mislead — compare texts of similar length when you can, and treat the number as a clue rather than a grade.</p>
+<h3>Signal 3: average sentence length</h3>
+<p>AI answers cluster around a comfortable middle: roughly 18 to 22 words per sentence. Very short sentences feel abrupt to a model; very long ones risk losing the thread. Human writing spreads wider — headlines, fragments, asides, and the occasional forty-word marathon all pull the average around.</p>
+<p>On its own this signal is weak, because plenty of good human prose also averages near twenty words. It earns its place as a supporting vote: when the average sits in the machine-typical band and the variation is also low, the two signals reinforce each other.</p>
+<h3>Signal 4: repeated phrases</h3>
+<p>The tool counts three-word phrases and checks how many of them appear more than once. Generated text loves stock transitions and repeated framings — "in today's fast-paced world", "it is important to note", "when it comes to". A text where the same trigrams keep returning is leaning on templates.</p>
+<p>Humans have verbal habits too, and technical writing must repeat its terms. So repetition is weighted moderately: it can push a borderline score upward, but it never decides the result alone. Look at which phrases repeat before drawing conclusions.</p>
+<h3>Signal 5: punctuation variety</h3>
+<p>Full stops and commas are the default punctuation of generated text. Humans reach for question marks, exclamation marks, dashes, brackets, colons and ellipses far more often, especially in informal or persuasive writing. The tool counts how many punctuation types appear and whether questions or exclamations show up at all.</p>
+<p>Genre matters: a legal contract written by a human is punctuation-poor, and a chatbot asked to sound excited will sprinkle exclamation marks everywhere. Read this signal together with the others, and with common sense about the kind of text in front of you.</p>
+<h3>Signal 6: sentence starters</h3>
+<p>How sentences begin is a quiet giveaway. Models often start consecutive sentences with the same safe words — "The", "This", "It", "Additionally" — while humans vary their openings more, starting with names, places, time phrases or questions. The tool measures the share of sentences that begin with a unique word.</p>
+<p>A low starter diversity does not prove anything by itself; school essays and instruction manuals start sentences uniformly too. But combined with uniform lengths, it paints the picture of writing produced from a pattern rather than a person thinking on the page.</p>
+<h3>Signal 7: formal connectors</h3>
+<p>Words like "moreover", "furthermore", "consequently", "nevertheless" and "in conclusion" are the connective tissue of generated essays. The tool counts a list of such formal connectors per hundred words. A dense cluster of them — several in a short text — is a recognisable machine habit.</p>
+<p>This list is English-based, so for Arabic, Urdu, Hindi, Turkish or Persian text this signal contributes little; the other six signals still apply. Even in English, academic human writing uses these connectors legitimately, which is why the weight is small.</p>
+<h3>How the score is calculated</h3>
+<p>Each signal is converted to a 0–100 "AI-like strength", then combined with weights: sentence uniformity counts most, then vocabulary diversity and repetition, then starters, average length, punctuation and connectors. The result is the headline score. Under 35 the patterns read mostly human; 35 to 55 is mixed; above 55 leans AI-like; above 75 the patterns are strongly machine-typical.</p>
+<p>The weights are a judgement call, openly shown in the signals table so you can disagree with them. If one signal is extreme and the rest are calm, trust the table more than the headline number. The table is the real output; the score is just its summary.</p>
+<h3>Common mistakes when using AI checkers</h3>
+<ul>
+<li><strong>Treating the score as proof:</strong> it is a pattern estimate. Accusing a student or employee on a score alone is unfair and often wrong.</li>
+<li><strong>Checking tiny samples:</strong> two sentences cannot carry reliable statistics. Use 150 words or more.</li>
+<li><strong>Ignoring genre:</strong> templates, manuals and formal reports look machine-like whoever wrote them.</li>
+<li><strong>Forgetting editing:</strong> AI text edited by a human, or human text polished by AI, sits in between by design.</li>
+<li><strong>Checking translated text:</strong> translation smooths out human irregularity and can raise the score.</li>
+<li><strong>Never reading the text:</strong> generic filler and factual errors tell you more than any percentage.</li>
+</ul>
+<h3>Privacy</h3>
+<p>Your text never leaves your device. The measurements run in JavaScript in your browser tab; there is no upload, no account and no storage. Closing the page discards everything. That matters when the text is a student's essay, a client draft or an unpublished article — you can check it without handing it to anyone.</p>
+<p>This is also why the tool is a heuristic rather than a giant neural detector: those need servers and your text. A transparent set of measurements you can inspect beats a black box you cannot, especially when the answer affects people.</p>
+<h3>A practical workflow for teachers and editors</h3>
+<p>Start by checking a text you trust — your own writing, or a published article from before AI tools existed — to learn what human scores look like for that genre. Then check the suspect text and compare signal by signal, not just the headline number. A formal report and a personal essay have different baselines, and comparing across genres misleads.</p>
+<p>If the score is high, use it to open a conversation, not to close one. Ask the writer to explain their argument, show drafts or notes, or rewrite a paragraph in front of you. Genuine authors can always talk about their choices; that conversation is worth more than any percentage this or any other checker produces.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time in real time. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./keyword-finder.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Keyword Finder</h3><p>Paste any text and find the keywords hiding in it: top words by frequency, keyword density, two- and three-word phrases, plus word, sentence and reading-time counts. Free, private — everything…</p></a><a class="tool-card" href="./text-summarizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>Text Summarizer</h3><p>Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose the length, copy the result, and see exactly how much…</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"tooShort": "Please paste at least 20 words in at least 2 sentences — shorter text cannot be measured.", "warnShort": "Done, but the text is short (under 150 words), so treat the score as a rough hint only.", "done": "Analysis complete. Remember: this is a heuristic estimate, not proof.", "cleared": "Text cleared.", "copied": "Report copied to the clipboard.", "copyFail": "Copy failed — select the result and copy it manually.", "typing": "Words typed: {n}", "vHuman": "Mostly human-like patterns", "vMixed": "Mixed patterns", "vAiLean": "Leans AI-like", "vAiStrong": "Strongly AI-like patterns", "sigUniform": "Sentence-length uniformity", "noteUniform": "AI text tends to keep sentences at a similar length; human writing varies more.", "sigTtr": "Vocabulary diversity", "noteTtr": "Share of different words. A smaller, repeated vocabulary looks more machine-like.", "sigAvgLen": "Average sentence length", "noteAvgLen": "AI answers often sit near 18–22 words per sentence, rarely very short or very long.", "sigRep": "Repeated phrases", "noteRep": "Three-word phrases that appear again and again suggest templated writing.", "sigPunct": "Punctuation variety", "notePunct": "Plain, full-stop-only punctuation is more typical of generated text.", "sigStarter": "Sentence starters", "noteStarter": "Starting many sentences with the same word is a machine-like habit.", "sigConn": "Formal connectors", "noteConn": "Words like moreover, furthermore and consequently per 100 words.", "stWords": "Words", "stSent": "Sentences", "stAvgSent": "Avg words / sentence", "stSd": "Sentence length spread", "stUnique": "Unique words", "stHapax": "Used-once words", "stAvgWord": "Avg word length", "stCommas": "Commas / sentence", "reportHead": "AI Content Checker — heuristic report", "scoreLabel": "AI-like pattern score", "disclaimerShort": "Note: heuristic estimate only — not proof of AI authorship.", "sample": "Artificial intelligence has transformed the way people work, learn, and communicate in the modern world. Moreover, these tools can generate text quickly and efficiently for many different purposes. Furthermore, businesses use them to write emails, reports, and marketing content every single day. Consequently, understanding how such text is produced has become increasingly important for everyone. Additionally, the quality of generated writing continues to improve with each new model release. Nevertheless, readers should always verify important facts before trusting any generated content completely. These tools help people write faster, and these tools help people work smarter every single day. Many people use these tools for emails, many people use these tools for reports, and many people use these tools for marketing content. The tools are fast, the tools are efficient, and the tools are easy for everyone to use. In conclusion, these systems are powerful helpers, but they are not a replacement for human judgement."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('ai-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function clamp(v){return Math.max(0,Math.min(100,v));}
+var CONNECTORS="moreover furthermore additionally consequently nevertheless nonetheless however therefore thus hence in conclusion in summary overall notably importantly significantly furthermore firstly secondly finally delving delve tapestry landscape realm crucial vital essential comprehensive robust seamless leverage utilize moreover furthermore".split(' ');
+var lastReport='';
+function wordsOf(t){return t.toLowerCase().match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu)||[];}
+function sentencesOf(t){
+  var m=t.replace(/\s+/g,' ').match(/[^.!?؟۔…]+[.!?؟۔…]+["'”’)]?|[^.!?؟۔…]+$/g)||[];
+  return m.map(function(s){return s.trim();}).filter(function(s){return wordsOf(s).length>=2;});
+}
+function analyze(){
+  var text=$('ai-text').value;
+  var words=wordsOf(text), sents=sentencesOf(text);
+  if(words.length<20||sents.length<2){status(S.tooShort,true);$('ai-results').style.display='none';return;}
+  var lens=sents.map(function(s){return wordsOf(s).length;});
+  var avg=lens.reduce(function(a,b){return a+b;},0)/lens.length;
+  var variance=lens.reduce(function(a,b){return a+(b-avg)*(b-avg);},0)/lens.length;
+  var sd=Math.sqrt(variance), cv=avg?sd/avg:0;
+  var uniq={}, hapax=0;
+  words.forEach(function(w){uniq[w]=(uniq[w]||0)+1;});
+  var uniqCount=Object.keys(uniq).length;
+  Object.keys(uniq).forEach(function(w){if(uniq[w]===1)hapax++;});
+  var ttr=uniqCount/words.length, hapaxRatio=uniqCount?hapax/uniqCount:0;
+  var avgWordLen=words.reduce(function(a,w){return a+w.length;},0)/words.length;
+  // repeated trigrams
+  var tri={}, triTotal=0, triRep=0;
+  for(var i=0;i+2<words.length;i++){var g=words[i]+' '+words[i+1]+' '+words[i+2];tri[g]=(tri[g]||0)+1;triTotal++;}
+  Object.keys(tri).forEach(function(g){if(tri[g]>1)triRep+=tri[g]-1;});
+  var repRatio=triTotal?triRep/triTotal:0;
+  // punctuation variety
+  var punctTypes=0; ['.',',','; ',':','!','?','—','-','(',')','"','…'].forEach(function(p){if(text.indexOf(p.trim())>=0)punctTypes++;});
+  var commas=(text.match(/,/g)||[]).length, commaPerSent=commas/sents.length;
+  var questions=(text.match(/[?؟]/g)||[]).length, excl=(text.match(/!/g)||[]).length;
+  // sentence starters diversity
+  var starters={}; sents.forEach(function(s){var w=wordsOf(s);if(w.length)starters[w[0]]=(starters[w[0]]||0)+1;});
+  var starterDiv=Object.keys(starters).length/sents.length;
+  // formal connectors
+  var connSet={}; CONNECTORS.forEach(function(w){connSet[w]=1;});
+  var connCount=words.filter(function(w){return connSet[w];}).length;
+  var connPer100=connCount/words.length*100;
+  // sub-scores: higher = more AI-like pattern
+  var sUniform=clamp(100-(cv-0.10)/0.45*100);            // low variation -> high
+  var sTtr=clamp((0.80-ttr)/0.45*100);                    // low diversity -> high
+  var sAvgLen=clamp(100-Math.abs(avg-20)/14*100);         // ~20 words/sentence -> high
+  var sRep=clamp(repRatio/0.12*100);                      // repeated phrases -> high
+  var sPunct=clamp(100-(punctTypes-2)/7*100-(questions+excl>0?15:0)); // plain punctuation -> high
+  var sStarter=clamp((0.95-starterDiv)/0.55*100);         // same starters -> high
+  var sConn=clamp(connPer100/1.6*100);                    // formal connectors -> high
+  var score=Math.round(sUniform*0.24+sTtr*0.18+sAvgLen*0.12+sRep*0.14+sPunct*0.10+sStarter*0.12+sConn*0.10);
+  var verdict=score<35?S.vHuman:(score<55?S.vMixed:(score<75?S.vAiLean:S.vAiStrong));
+  $('ai-score').textContent=score+'%';
+  $('ai-verdict').textContent=verdict;
+  $('ai-score-bar').style.width=score+'%';
+  $('ai-score-bar').style.background=score<35?'#16a34a':(score<55?'#f59e0b':'#dc2626');
+  var rows=[
+    [S.sigUniform,cv.toFixed(2),sUniform,S.noteUniform],
+    [S.sigTtr,Math.round(ttr*100)+'%',sTtr,S.noteTtr],
+    [S.sigAvgLen,avg.toFixed(1),sAvgLen,S.noteAvgLen],
+    [S.sigRep,(repRatio*100).toFixed(1)+'%',sRep,S.noteRep],
+    [S.sigPunct,String(punctTypes),sPunct,S.notePunct],
+    [S.sigStarter,Math.round(starterDiv*100)+'%',sStarter,S.noteStarter],
+    [S.sigConn,connPer100.toFixed(2),sConn,S.noteConn]
+  ];
+  $('ai-signals').innerHTML=rows.map(function(r){
+    return '<tr><td><strong>'+r[0]+'</strong></td><td>'+r[1]+'</td><td><div class="t-bar"><i style="width:'+Math.round(r[2])+'%"></i></div></td><td>'+r[3]+'</td></tr>';
+  }).join('');
+  var stats=[[words.length,S.stWords],[sents.length,S.stSent],[avg.toFixed(1),S.stAvgSent],[sd.toFixed(1),S.stSd],[uniqCount,S.stUnique],[Math.round(hapaxRatio*100)+'%',S.stHapax],[avgWordLen.toFixed(1),S.stAvgWord],[commaPerSent.toFixed(1),S.stCommas]];
+  $('ai-stats').innerHTML=stats.map(function(r){return '<div class="t-stat"><b>'+r[0]+'</b><span>'+r[1]+'</span></div>';}).join('');
+  lastReport=S.reportHead+'\n'+S.scoreLabel+': '+score+'% — '+verdict+'\n'+
+    rows.map(function(r){return r[0]+': '+r[1]+' ('+Math.round(r[2])+'/100)';}).join('\n')+'\n'+S.disclaimerShort;
+  $('ai-results').style.display='block';
+  status(words.length<150?S.warnShort:S.done, words.length<150);
+}
+$('ai-analyze').addEventListener('click',analyze);
+$('ai-text').addEventListener('input',function(){$('ai-count').textContent=S.typing.replace('{n}',wordsOf(this.value).length);});
+$('ai-sample').addEventListener('click',function(){$('ai-text').value=S.sample;$('ai-count').textContent=S.typing.replace('{n}',wordsOf(S.sample).length);analyze();});
+$('ai-clear').addEventListener('click',function(){$('ai-text').value='';$('ai-count').textContent='';$('ai-results').style.display='none';status(S.cleared);});
+$('ai-copy').addEventListener('click',function(){
+  if(!lastReport)return;
+  navigator.clipboard.writeText(lastReport).then(function(){status(S.copied);},function(){status(S.copyFail,true);});
+});
+})();
+
+</script>
+</body></html>

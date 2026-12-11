@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ücretsiz Ortalama Renk Bulucu — Herhangi Bir Görselden Ortalama ve Baskın Renkleri Alın | Ücretsiz Gizlilik Araçları</title>
+<meta name="description" content="Herhangi bir görseli yükleyin veya bırakın; ortalama rengini ve baskın renklerini HEX, RGB ve HSL kodlarıyla bulun. Kopyalamak için tıklayın, paleti indirin — ücretsiz, gizli, tarayıcınızda.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ücretsiz Ortalama Renk Bulucu — Herhangi Bir Görselden Ortalama ve Baskın Renkleri Alın | Ücretsiz Gizlilik Araçları">
+<meta property="og:description" content="Herhangi bir görseli yükleyin veya bırakın; ortalama rengini ve baskın renklerini HEX, RGB ve HSL kodlarıyla bulun. Kopyalamak için tıklayın, paleti indirin — ücretsiz, gizli, tarayıcınızda.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/average-color-finder.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/average-color-finder.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/average-color-finder.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/average-color-finder.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/average-color-finder.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/average-color-finder.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/average-color-finder.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Ortalama Renk Bulucu",
+      "url": "https://freetools.anwaardigital.com/tr/tools/average-color-finder.html",
+      "description": "Herhangi bir görseli yükleyin veya bırakın; ortalama rengini ve baskın renklerini HEX, RGB ve HSL kodlarıyla bulun. Kopyalamak için tıklayın, paleti indirin — ücretsiz, gizli, tarayıcınızda.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ortalama renk bulucu ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Renk çıkarma, kod kopyalama ve palet indirme ücretsizdir; kayıt gerekmez ve kaç görsel işlediğinize sınır yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Görselim bir yere yükleniyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Görsel tarayıcınızın içinde tuvale çizilir ve pikseller yerel okunur. Sunucuya hiçbir şey gönderilmez; bu yüzden özel fotoğraflar ve müşteri işi için güvenlidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Görselin ortalama rengi nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her pikselin ortalamasıdır: tüm kırmızı değerleri, tüm yeşil değerleri ve tüm mavi değerleri toplayın, sonra piksel sayısına bölün. Sonuç, görseli tamamen bulanıklaştırsanız olacağı tek renktir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Baskın renkler nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Baskın renkler görselin en büyük payını kaplayan renk aileleridir. Araç benzer pikselleri gruplar ve sekiz en büyük grubu listeler; her biri kendi ortalaması ve kapladığı görsel yüzdesiyle gösterilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ortalama neden gri veya çamurlu görünür?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çünkü karşıt renkler birbirini götürür. Mavi gökyüzü ve turuncu gün batımı olan fotoğraf, hiçbir renk gri olmasa da gri-kahverengiye ortalanır. Tam o zaman baskın renkler tek ortalamadan daha yararlıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi görsel biçimleri çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tarayıcınızın gösterebildiği her şey: çoğu tarayıcıda PNG, JPG, WebP, GIF, BMP ve AVIF. Animasyonlu GIFin ilk karesi kullanılır. Çok büyük görseller hız için küçültülerek örneklenir; bu sonucu neredeyse değiştirmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Saydam pikseller nasıl ele alınır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neredeyse tamamen saydam pikseller yok sayılır; bu yüzden saydam arka planlı logo, görünmez siyah veya beyazla karışım değil logonun kendisinin ortalamasını verir. Yarı saydam pikseller saklanan rengiyle sayılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HEX, RGB ve HSL ne demek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aynı rengi yazmanın üç yolu. HEX (#2563EB) web standardıdır, RGB kırmızı, yeşil ve mavi miktarlarını 0 ile 255 arasında listeler ve HSL ton, doygunluk ve açıklığı anlatır; elle ayarlaması daha kolaydır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yüklemek yerine görsel yapıştırabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Herhangi bir yerde görsel kopyalayın — ekran görüntüsü, tarayıcı resmi — sonra bu sayfada Ctrl+V basın. Yapıştırılan görsel bırakılan veya seçilen dosyayla tamamen aynı işlenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ortalama rengi ne için kullanabilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tasarımcılar yükleme yer tutucuları, görsellerin arkasında uyan arka planlar, kart ve başlık tema renkleri ve fotoğraf üzerinde rahat oturan metin renkleri seçmek için kullanır. Görselin genel tonunu anlatmanın hızlı yolu da budur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Büyük görseller neden küçültülerek örneklenir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "6000×4000 fotoğrafta 24 milyon piksel vardır; hepsini okumak yavaştır ve ortalamayı neredeyse hiç değiştirmez. Araç örneklemeden önce en uzun kenarı 300 piksele ölçekler; sonuçları doğru ve anında tutar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Paleti indirebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. TXT dosyası ortalama ve baskın renkleri HEX, RGB ve HSL kodlarıyla listeler. PNG her renk, HEX kodu ve payıyla görsel şerittir — müşteri veya ekiple paylaşmak için kullanışlı."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / Görsel Araçları / Ortalama Renk Bulucu</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg> Ortalama Renk Bulucu</h1><p>Herhangi bir görseli bırakın ve ortalama rengini ve baskın renklerini anında bulun; her biri için HEX, RGB ve HSL kodlarıyla. Kopyalamak için herhangi bir örneğe tıklayın veya tüm paleti indirin. Ücretsiz ve gizli — görsel tarayıcınızı asla terk etmez.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="average-color-finder">
+<div class="t-drop" id="av-drop" role="button" tabindex="0"><strong>Buraya görsel bırakın veya seçmek için tıklayın</strong><br>PNG, JPG, WebP, GIF — veya Ctrl+V ile görsel yapıştırın. Hiçbir şey yüklenmez.<input type="file" id="av-file" accept="image/*" style="display:none"></div>
+<p class="t-status" id="av-status" aria-live="polite"></p>
+<div id="av-results" style="display:none">
+<img id="av-preview" alt="" style="max-width:100%;max-height:320px;border-radius:12px;border:1px solid var(--border)">
+<p class="mc-counts" id="av-info"></p>
+<h3 style="margin-top:20px">Ortalama renk</h3>
+<div class="t-big" id="av-big" title="HEX kodunu kopyalamak için herhangi bir renge tıklayın." style="cursor:pointer"></div>
+<table class="t-table"><tbody id="av-avg-table"></tbody></table>
+<h3 style="margin-top:20px">Baskın renkler</h3>
+<p class="mc-counts">HEX kodunu kopyalamak için herhangi bir renge tıklayın.</p>
+<div class="t-swatches" id="av-swatches"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="av-txt">Paleti indir (TXT)</button><button class="btn secondary" type="button" id="av-png">Paleti indir (PNG)</button><button class="btn secondary" type="button" id="av-clear">Temizle</button></div>
+</div>
+<canvas id="av-canvas" style="display:none"></canvas>
+</div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>Görseli kesikli kutuya sürükleyin, dosya seçmek için kutuya tıklayın veya panodan görsel yapıştırmak için <strong>Ctrl+V</strong> basın.</li><li>Araç görseli tarayıcınızda tuval üzerinde örnekler. Görseliniz <strong>asla hiçbir yere yüklenmez</strong>.</li><li>Önce <strong>ortalama rengi</strong> okuyun: altında tabloda HEX, RGB ve HSL kodlarıyla tek büyük örnek.</li><li>Sonra <strong>baskın renklere</strong> bakın: görselin çoğunu kaplayan sekiz renk ailesi, her biri pay yüzdesiyle.</li><li><strong>HEX kodunu</strong> panoya kopyalamak için herhangi bir örneğe tıklayın — ortalama veya baskın.</li><li>Ortalama rengi arka plan, görsel yüklenirken yer tutucu veya resme uyan tema rengi olarak kullanın.</li><li>Tasarım, sunum veya görsel çevresinde web sitesi bölümü için palet oluşturmak üzere baskın renkleri kullanın.</li><li>Her kodu notlarınız veya kodunuz için metin dosyası olarak kaydetmek için <strong>Paleti indir (TXT)</strong> basın.</li><li>Paylaşabileceğiniz veya tasarıma bırakabileceğiniz görsel palet şeridi kaydetmek için <strong>Paleti indir (PNG)</strong> basın.</li><li><strong>Temizle</strong> basın ve tekrarlamak için başka görsel bırakın. Saydam pikseller yok sayılır, bu yüzden saydamlık üzerindeki logolar doğru çalışır.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Ortalama renk bulucu ücretsiz mi?</summary><p>Evet. Renk çıkarma, kod kopyalama ve palet indirme ücretsizdir; kayıt gerekmez ve kaç görsel işlediğinize sınır yoktur.</p></details><details><summary>Görselim bir yere yükleniyor mu?</summary><p>Hayır. Görsel tarayıcınızın içinde tuvale çizilir ve pikseller yerel okunur. Sunucuya hiçbir şey gönderilmez; bu yüzden özel fotoğraflar ve müşteri işi için güvenlidir.</p></details><details><summary>Görselin ortalama rengi nedir?</summary><p>Her pikselin ortalamasıdır: tüm kırmızı değerleri, tüm yeşil değerleri ve tüm mavi değerleri toplayın, sonra piksel sayısına bölün. Sonuç, görseli tamamen bulanıklaştırsanız olacağı tek renktir.</p></details><details><summary>Baskın renkler nedir?</summary><p>Baskın renkler görselin en büyük payını kaplayan renk aileleridir. Araç benzer pikselleri gruplar ve sekiz en büyük grubu listeler; her biri kendi ortalaması ve kapladığı görsel yüzdesiyle gösterilir.</p></details><details><summary>Ortalama neden gri veya çamurlu görünür?</summary><p>Çünkü karşıt renkler birbirini götürür. Mavi gökyüzü ve turuncu gün batımı olan fotoğraf, hiçbir renk gri olmasa da gri-kahverengiye ortalanır. Tam o zaman baskın renkler tek ortalamadan daha yararlıdır.</p></details><details><summary>Hangi görsel biçimleri çalışır?</summary><p>Tarayıcınızın gösterebildiği her şey: çoğu tarayıcıda PNG, JPG, WebP, GIF, BMP ve AVIF. Animasyonlu GIFin ilk karesi kullanılır. Çok büyük görseller hız için küçültülerek örneklenir; bu sonucu neredeyse değiştirmez.</p></details><details><summary>Saydam pikseller nasıl ele alınır?</summary><p>Neredeyse tamamen saydam pikseller yok sayılır; bu yüzden saydam arka planlı logo, görünmez siyah veya beyazla karışım değil logonun kendisinin ortalamasını verir. Yarı saydam pikseller saklanan rengiyle sayılır.</p></details><details><summary>HEX, RGB ve HSL ne demek?</summary><p>Aynı rengi yazmanın üç yolu. HEX (#2563EB) web standardıdır, RGB kırmızı, yeşil ve mavi miktarlarını 0 ile 255 arasında listeler ve HSL ton, doygunluk ve açıklığı anlatır; elle ayarlaması daha kolaydır.</p></details><details><summary>Yüklemek yerine görsel yapıştırabilir miyim?</summary><p>Evet. Herhangi bir yerde görsel kopyalayın — ekran görüntüsü, tarayıcı resmi — sonra bu sayfada Ctrl+V basın. Yapıştırılan görsel bırakılan veya seçilen dosyayla tamamen aynı işlenir.</p></details><details><summary>Ortalama rengi ne için kullanabilirim?</summary><p>Tasarımcılar yükleme yer tutucuları, görsellerin arkasında uyan arka planlar, kart ve başlık tema renkleri ve fotoğraf üzerinde rahat oturan metin renkleri seçmek için kullanır. Görselin genel tonunu anlatmanın hızlı yolu da budur.</p></details><details><summary>Büyük görseller neden küçültülerek örneklenir?</summary><p>6000×4000 fotoğrafta 24 milyon piksel vardır; hepsini okumak yavaştır ve ortalamayı neredeyse hiç değiştirmez. Araç örneklemeden önce en uzun kenarı 300 piksele ölçekler; sonuçları doğru ve anında tutar.</p></details><details><summary>Paleti indirebilir miyim?</summary><p>Evet. TXT dosyası ortalama ve baskın renkleri HEX, RGB ve HSL kodlarıyla listeler. PNG her renk, HEX kodu ve payıyla görsel şerittir — müşteri veya ekiple paylaşmak için kullanışlı.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Ortalama Renk Bulucu — Tam Kılavuz</h2>
+<h3>Ortalama renk bulucu nedir?</h3>
+<p>Ortalama renk bulucu tüm görseli onu tanımlayan renklere indirger. Ana sayı ortalamadır: her pikselin kırmızı, yeşil ve mavi değerleri toplanıp piksel sayısına bölünür. Yanında baskın renkler resmi gerçekten kaplayan birkaç renk ailesini gösterir; tasarımcının genellikle gerçekten istediği budur.</p>
+<p>Ona fotoğraf, logo, ekran görüntüsü veya sanat eseri verirsiniz; CSS, tasarım aracı veya belgeye yapıştırabileceğiniz kodlar döndürür. Her şey tarayıcınızda tuval üzerinde olur, bu yüzden görselin kendisi hiçbir yere gitmez.</p>
+<h3>Ortalama nasıl hesaplanır</h3>
+<p>Görsel gizli tuvale çizilir, en uzun kenarı 300 piksel olacak şekilde ölçeklenir. Sonra her piksel okunur: saydam pikseller atlanır ve kırmızı, yeşil, mavi kanalları ayrı toplanır. Her toplamı sayılan piksel sayısına bölmek ortalama rengi verir; HEX ve RGB kodları için tam sayılara yuvarlanır.</p>
+<p>Önce ölçeklemek bilinçli takastır: 24 megapiksellik fotoğraf ile 300 piksellik sürümünün ortalamaları 255te bir adımın kesri kadar farklıdır ama küçük sürüm milisaniyelerde okunur. Aynı cevabı anında alırsınız, telefonda bile.</p>
+<h3>Baskın renkler nasıl bulunur</h3>
+<p>Tek ortalama renkli görselin hikayesini gizler, bu yüzden araç pikselleri renk ailelerine de gruplar. Her kanal üst üç bitine indirgenir, 512 olası kova verir; aynı kovaya düşen pikseller yakın akrabadır. Kovalar sayılır, sekiz en büyüğü kazanır ve her biri kendi piksellerinin gerçek ortalaması ve görseldeki payıyla gösterilir.</p>
+<p>Buna nicemleme denir ve GIF paletleri ile görsel sıkıştırmanın arkasındaki aynı temel fikirdir. Sekiz renk pratik palet boyutudur: gökyüzü, ten, gölge ve vurguyu yakalamaya yeterli, tasarımda seçeneklerde boğulmadan kullanmaya yetecek kadar az.</p>
+<h3>Ortalama mı baskın mı: hangisini kullanmalı?</h3>
+<p>Tüm görseli temsil eden tek renk gerektiğinde ortalamayı kullanın: fotoğraf yüklenirken yer tutucu arka plan, ürün çekiminin arkasında yumuşak zemin veya kart için tema tonu. Tek tona bulanıklaştırılmış görseldir, bu yüzden her zaman uyum sağlar.</p>
+<p>Palet gerektiğinde baskın renkleri kullanın: logodan marka renkleri, fotoğraf çevresinde kurulan sunum için renk düzeni veya çizime uyan grafik renkleri. Pay yüzdeleri hangi renklerin önderlik ettiğini ve hangilerinin vurgu olduğunu söyler.</p>
+<h3>HEX, RGB ve HSL okumak</h3>
+<p>HEX rengi üç çift onaltılık basamak olarak yazar — #2563EB kırmızı 0x25, yeşil 0x63, mavi 0xEBdir. CSS, tasarım araçları ve marka kılavuzlarının beklediği biçim budur; bu yüzden örneğe tıklamak HEX kodunu kopyalar.</p>
+<p>RGB aynı miktarları ondalık söyler, kanal başına 0 ile 255. HSL rengi ton (renk çemberindeki açı), doygunluk (ne kadar canlı) ve açıklık (ne kadar parlak) olarak yeniden anlatır. HSL ayarlaması en kolaydır: tonu koruyun, açık ton için açıklığı yükseltin, gölge için düşürün.</p>
+<h3>Web tasarımında ortalama renkleri kullanmak</h3>
+<p>Klasik numara «bulanık açılış» yer tutucusudur: görsel kabının arka planını ortalama renge ayarlayın, düzen fotoğraf yüklenirken beyaz çakmak yerine kasıtlı görünür. Haber siteleri ve galeriler sayfaları daha hızlı hissettirmek için tam bunu kullanır.</p>
+<p>Ortalama renkler güvenli bölüm arka planları da yapar. Fotoğrafı kendi ortalamasıyla boyanmış, HSLde açılmış şeride koyun, kompozisyon bırakılmış değil tasarlanmış görünür. Görseller üzerindeki metin için yalnızca ortalamaya karşı değil baskın koyu veya açık renge karşı karşıtlığı denetleyin.</p>
+<h3>Fotoğraftan palet oluşturmak</h3>
+<p>En büyük paylara sahip iki veya üç baskın renkle başlayın — onlar temelinizdir. Sonra öne çıkan küçük paylı renk arayın; genellikle fotoğrafçının veya çizerin amaçladığı vurgudur ve düğmeler ile vurguları görsele bağlı hissettirir.</p>
+<p>PNG paletini indirin ve tasarım dosyanızın yanında tutun. Palet çamurlu hissedilirse payları hatırlayın: fotoğrafın %2sini kaplayan renk yine de tasarıma önderlik edebilir, yalnızca terfiye ihtiyacı var. Palet oluşturmak kürasyon, demokrasi değil.</p>
+<h3>Ortalamalar neden grileşir</h3>
+<p>Tamamlayıcı renkler birbirini nötrleştirir. Mavi gökyüzü artı turuncu ten artı yeşil çimen, fotoğrafta hiçbir yerde görünmeyen grimsi tona ortalanır. Bu matematiktir, hata değil: gökkuşağının ortalaması gridir.</p>
+<p>Ortalama soluk göründüğünde bunun yerine baskın listeye güvenin. Canlı görselden gerçekten tek temsilci renk gerektiğinde en büyük baskın rengi seçin — arkasında en büyük oyla resimden gerçek renktir.</p>
+<h3>Saydam görseller ve logolar</h3>
+<p>Logolar genellikle saydam arka planlı PNG olarak gelir. Saydam pikseller siyah sayılsaydı her logo ortalaması siyaha sürüklenirdi. Bu araç neredeyse sıfır opaklıklı pikselleri atlar, bu yüzden sanat eserinin kendisinin ortalamasını alırsınız.</p>
+<p>Bir uyarı: yarı saydam pikseller saklanan rengiyle sayılır, çünkü dosyanın taşıdığı renk verisi budur. Yumuşak gölge veya filigran için genellikle istediğiniz budur. Sonuç şaşırtırsa görseli önce beyaz veya siyah üzerinde düzleştirip karşılaştırın.</p>
+<h3>Pratik örnek</h3>
+<p>Plaj fotoğrafını alın: soluk kum, turkuaz deniz, mavi gökyüzü, kırmızı şemsiye. Ortalama yumuşak mavi-gri çıkar — hoş ve yükleme yer tutucusu olarak mükemmel. Baskın renkler gerçek hikayeyi anlatır: gökyüzü mavisi %34, kum %27, deniz yeşili %22, derin gölge %9 ve şemsiye kırmızısı yalnızca %2.</p>
+<p>Bu fotoğraf çevresinde sayfa kuran tasarımcı başlıklar için gökyüzü mavisini, bölüm arka planları için kumu alır ve o %2 kırmızıyı düğme ve bağlantılara terfi ettirir. Tek yükleme tüm düzeni üretti, kodlar yapıştırmaya hazır.</p>
+<h3>Kaçınılması gereken yaygın hatalar</h3>
+<ul>
+<li><strong>Ortalamayı palet kullanmak:</strong> tek çamurlu ton arka plandır, düzen değil — baskın renkleri kullanın.</li>
+<li><strong>Payları görmezden gelmek:</strong> %40ta baskın renk ve %3te biri farklı roller oynar; ona göre tasarlayın.</li>
+<li><strong>Karşıtlığı unutmak:</strong> ortalama renk üzerindeki metin göndermeden önce hâlâ karşıtlık denetimi ister.</li>
+<li><strong>Çerçeveli küçük resmi örneklemek:</strong> beyaz çerçeveler ve letterbox çubukları da pikseldir ve oy verir.</li>
+<li><strong>Baskı doğruluğu beklemek:</strong> ekran RGB ortalamaları tam CMYK baskı renklerine dönüşmez.</li>
+<li><strong>Özel görselleri rastgele sitelere yüklemek:</strong> bu araç yerel çalışır, bu yüzden hiç gerekmez.</li>
+</ul>
+<h3>Gizlilik</h3>
+<p>Görseliniz kendi tarayıcı sekmenizde tuval üzerinde işlenir. Yüklenmez, saklanmaz veya hiçbir yere gönderilmez — sayfayı kapatın ve gitti. Bu aracı yayımlanmamış ürün fotoğrafları, müşteri logoları, aile resimleri ve özel bilgi içeren ekran görüntüleri için güvenli yapar.</p>
+<p>Palet indirmeleri de yerel üretilir; metin dosyası veya tarayıcıda çizilmiş PNG olarak. Görseliniz hakkında hiçbir şey — ortalama rengi bile — paleti kendiniz paylaşmayı seçmedikçe cihazınızı terk etmez.</p>
+<h3>Tasarımcılar için pratik iş akışı</h3>
+<p>Müşteri fotoğraf gönderip uyan tasarım istediğinde görseli önce buraya bırakın. Arka planlar için ortalamayı, yapı için en üst iki baskın rengi ve düğmeler için küçük paylı vurguyu not edin. PNG paletini indirin ve proje klasörüne sabitleyin ki sonraki her karar kaynak görsele karşı denetlenebilsin.</p>
+<p>Kümedeki her kilit görsel için süreci tekrarlayın — ürün aralığı, galeri, kampanya — ve paletleri yan yana karşılaştırın. Birlikte ait görseller baskın aileleri paylaşır; aykırı palet genellikle çatışacak görsel demektir, düzene ulaşmadan yakalanır.</p>
+<p>Kodlar tam ama tartışması zor. Palet paylaşırken her HEX kodunu sade adla eşleştirin — «gökyüzü mavisi, #4A90D9» — müşteriler ve ekip arkadaşları basamakları yüksek sesle okumadan renkler hakkında konuşabilsin. Baskın paylar da yardım eder: «fotoğrafın çeyreğini kaplayan kum rengi» örneği herhangi bir koddan hızlı tanımlar.</p>
+<p>TXT paletini proje dosyalarıyla tutun. Aylar sonra biri web sitesinin neden o özel maviyi kullandığını sorduğunda palet dosyası kanıtla cevap verir: fotoğrafın kendisinden geldi, tahmin değil ölçüldü.</p>
+<p>Örnekleme sonucu verdiğiniz görsele bağlıdır. Görsel çerçeve, metin veya palette istemediğiniz bölümler içeriyorsa bırakmadan önce önemli alana kırpın. Büyük beyaz arka planda ürün fotoğrafı ürünün kendi renklerine baskın çıkacak baskın beyaz verir ve kırpmak bunu anında çözer.</p>
+<p>Ağır sıkıştırmaya da dikkat edin: düşük kaliteli JPGler kenarlar çevresinde baskın aileleri biraz kirleten renk haleleri taşır. Şüphedeyseniz yüksek kaliteli özgün sürümü örnekleyin; ortalama ve baskın renkler daha temiz ve gerçeğe yakın olur.</p>
+<p>Örnekleme sonucu verdiğiniz görsele bağlıdır. Görsel çerçeve, metin veya palette istemediğiniz bölümler içeriyorsa bırakmadan önce önemli alana kırpın. Büyük beyaz arka planda ürün fotoğrafı ürünün kendi renklerine baskın çıkacak baskın beyaz verir; kırpmak bunu anında çözer.</p>
+<p>Ağır sıkıştırmaya da dikkat edin: düşük kaliteli JPGler kenarlar çevresinde baskın aileleri biraz kirleten renk haleleri taşır. Şüphedeyseniz yüksek kaliteli özgün sürümü örnekleyin; ortalama ve baskın renkler daha temiz ve gerçeğe yakın olur.</p>
+<p>Çıkarılan palet başlangıçtır, tam sistem değil. Her renge rol atayın: başlık ve düğmeler için birincil, bölümler için arka plan, uyarı ve bağlantılar için vurgu. Sonra tonu sabit tutup HSL açıklığını ayarlayarak her rengin açık ve koyu basamaklarını yapın; tek kaynaktan uyumlu aile alırsınız.</p>
+<p>Rolleri ve kodları indirilen palet dosyasında veya yanında belgeleyin. Aylar sonra yeni tasarımcı katıldığında her rengin neden seçildiğini ve nerede kullanıldığını anlar; görmediği resme dağınık kodların ilişkisini tahmin etmek yerine.</p>
+<p>Ortalama doğru mu? Evet, küçültülmüş örnekleme sınırları içinde: tam görseldeki her pikseli hesaplamaktan fark genellikle kanal başına bir adımdan küçüktür. Baskın renkler doğası gereği yaklaşıktır çünkü yakın aileleri gruplar ama her ailenin ortalaması gerçek piksellerinden hesaplanır.</p>
+<p>Ekranların farklı olduğunu unutmayın: aynı renk telefonda, bilgisayarda ve kalibre ekranda biraz farklı görünür. Kodlar sayı olarak sabit ve tamdır, algı değişir. Renge duyarlı iş için paleti son onaydan önce birden çok cihazda denetleyin.</p>
+<p>Öğretmenler ortalama rengi bilgisayarların görselleri nasıl gördüğünü anlatmak için kullanır: sahne değil sayı ızgarası. Tanıdık görseli bırakmak ve baskın renklerini paylarıyla görmek piksel ve kanal fikrini saniyeler içinde somut yapar; karmaşık yazılım veya uzun el hesabı olmadan.</p>
+<p>Görsel araştırmada çok görselin paletlerini karşılaştırmak kalıpları ortaya çıkarır: bir dönemin kitap kapağı renkleri, rakip markaların görsel kimliği veya yıllar içinde fotoğraf zevkinin değişimi. Metin dosyası olarak indirilen palet bu karşılaştırmaları sonra saklanabilir ve sıralanabilir yapar.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>Renk Seçici</h3><p>Herhangi bir rengi görsel olarak seçin ve kopyalamak için anında HEX ve RGB değerlerini alın. Ücretsiz.</p></a><a class="tool-card" href="./hex-to-rgb.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hex-to-rgb"/></svg></div><h3>HEX - RGB Dönüştürücü</h3><p>HEX renk kodunu RGB değerine ve geriye anında dönüştürün. Ücretsiz.</p></a><a class="tool-card" href="./image-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-image-compressor"/></svg></div><h3>Görsel Sıkıştırıcı</h3><p>Kalite kaydırıcısıyla görsellerin boyutunu küçültün; JPG ve WebP çıktısıyla. Ücretsiz.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html.html">Resim Sıkıştırıcı</a><a href="./word-counter.html.html">Kelime Sayacı</a><a href="./password-generator.html.html">Şifre Oluşturucu</a><a href="./pdf-merger.html.html">PDF Birleştir</a><a href="./age-calculator.html.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"notImage": "O dosya görsel değil. Lütfen PNG, JPG, WebP veya GIF seçin.", "readFail": "Tarayıcı bu görselin piksellerini okuyamadı. Başka dosya deneyin.", "noPixels": "Bu görsel tamamen saydam görünüyor, bu yüzden ortalanacak renk yok.", "loadFail": "O görsel yüklenemedi. Hasarlı veya desteklenmeyen biçimde olabilir.", "info": "{name} — {w}×{h}px, {n} piksel örneklendi.", "copied": "{c} panoya kopyalandı.", "copyFail": "Kopyalama başarısız — kodu seçip elle kopyalayın.", "done": "Renkler çıkarıldı. HEX kodunu kopyalamak için herhangi bir örneğe tıklayın.", "txtHead": "Renk paleti", "avgLabel": "Ortalama", "domLabel": "Baskın", "txtDone": "color-palette.txt indirildi.", "pngDone": "color-palette.png indirildi.", "cleared": "Görsel temizlendi."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('av-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hex(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+var palette=[], avgColor=null, imgName='';
+function process(file){
+  if(!file)return;
+  if(file.type.indexOf('image/')!==0){status(S.notImage,true);return;}
+  imgName=file.name||'image';
+  var url=URL.createObjectURL(file), img=new Image();
+  img.onload=function(){
+    var maxSide=300, scale=Math.min(1,maxSide/Math.max(img.naturalWidth,img.naturalHeight));
+    var w=Math.max(1,Math.round(img.naturalWidth*scale)), h=Math.max(1,Math.round(img.naturalHeight*scale));
+    var cv=$('av-canvas');cv.width=w;cv.height=h;
+    var ctx=cv.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(img,0,0,w,h);
+    var data;
+    try{data=ctx.getImageData(0,0,w,h).data;}catch(e){status(S.readFail,true);URL.revokeObjectURL(url);return;}
+    var sr=0,sg=0,sb=0,n=0,buckets={};
+    for(var i=0;i<data.length;i+=4){
+      var r=data[i],g=data[i+1],b=data[i+2],a=data[i+3];
+      if(a<16)continue;
+      sr+=r;sg+=g;sb+=b;n++;
+      var key=(r>>5)+','+(g>>5)+','+(b>>5);
+      if(!buckets[key])buckets[key]={c:0,r:0,g:0,b:0};
+      var bk=buckets[key];bk.c++;bk.r+=r;bk.g+=g;bk.b+=b;
+    }
+    if(!n){status(S.noPixels,true);URL.revokeObjectURL(url);return;}
+    avgColor=[sr/n,sg/n,sb/n];
+    var dom=Object.keys(buckets).map(function(k){var bk=buckets[k];return{r:bk.r/bk.c,g:bk.g/bk.c,b:bk.b/bk.c,share:bk.c/n*100};})
+      .sort(function(a,b){return b.share-a.share;}).slice(0,8);
+    palette=[{r:avgColor[0],g:avgColor[1],b:avgColor[2],share:100,avg:true}].concat(dom);
+    $('av-preview').src=url;
+    $('av-info').textContent=S.info.replace('{name}',imgName).replace('{w}',img.naturalWidth).replace('{h}',img.naturalHeight).replace('{n}',n.toLocaleString());
+    var ah=hex(avgColor[0],avgColor[1],avgColor[2]);
+    $('av-big').style.background=ah;
+    $('av-big').onclick=function(){copy(ah);};
+    $('av-avg-table').innerHTML=
+      '<tr><th>HEX</th><td class="t-mono">'+ah+'</td></tr>'+
+      '<tr><th>RGB</th><td class="t-mono">rgb('+Math.round(avgColor[0])+', '+Math.round(avgColor[1])+', '+Math.round(avgColor[2])+')</td></tr>'+
+      '<tr><th>HSL</th><td class="t-mono">'+hsl(avgColor[0],avgColor[1],avgColor[2])+'</td></tr>';
+    $('av-swatches').innerHTML=dom.map(function(d){
+      var hx=hex(d.r,d.g,d.b);
+      return '<div class="t-swatch" data-hex="'+hx+'"><div class="chip" style="background:'+hx+'"></div><div class="meta"><strong class="t-mono">'+hx+'</strong><br><span class="t-mono">rgb('+Math.round(d.r)+', '+Math.round(d.g)+', '+Math.round(d.b)+')</span><br><span class="t-mono">'+hsl(d.r,d.g,d.b)+'</span><br>'+d.share.toFixed(1)+'%</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('#av-swatches .t-swatch'),function(el){
+      el.addEventListener('click',function(){copy(el.getAttribute('data-hex'));});
+    });
+    $('av-results').style.display='block';
+    status(S.done);
+  };
+  img.onerror=function(){status(S.loadFail,true);URL.revokeObjectURL(url);};
+  img.src=url;
+}
+var drop=$('av-drop'), fileInput=$('av-file');
+drop.addEventListener('click',function(){fileInput.click();});
+drop.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fileInput.click();}});
+fileInput.addEventListener('change',function(){process(fileInput.files[0]);fileInput.value='';});
+['dragover','dragenter'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add('over');});});
+['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('over');});});
+drop.addEventListener('drop',function(e){if(e.dataTransfer.files.length)process(e.dataTransfer.files[0]);});
+document.addEventListener('paste',function(e){
+  if(!e.clipboardData)return;
+  for(var i=0;i<e.clipboardData.items.length;i++){
+    if(e.clipboardData.items[i].type.indexOf('image/')===0){process(e.clipboardData.items[i].getAsFile());break;}
+  }
+});
+function download(name,blob){
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+$('av-txt').addEventListener('click',function(){
+  if(!palette.length)return;
+  var lines=[S.txtHead+' — '+imgName,''];
+  palette.forEach(function(p,i){
+    lines.push((p.avg?S.avgLabel:S.domLabel+' '+(i))+' '+hex(p.r,p.g,p.b)+'  rgb('+Math.round(p.r)+', '+Math.round(p.g)+', '+Math.round(p.b)+')  '+hsl(p.r,p.g,p.b)+(p.avg?'':'  '+p.share.toFixed(1)+'%'));
+  });
+  download('color-palette.txt',new Blob([lines.join('\n')],{type:'text/plain'}));
+  status(S.txtDone);
+});
+$('av-png').addEventListener('click',function(){
+  if(!palette.length)return;
+  var cols=palette, cw=160, ch=200, cv=document.createElement('canvas');
+  cv.width=cw*cols.length;cv.height=ch;
+  var ctx=cv.getContext('2d');
+  cols.forEach(function(p,i){
+    ctx.fillStyle=hex(p.r,p.g,p.b);ctx.fillRect(i*cw,0,cw,ch-52);
+    ctx.fillStyle='#ffffff';ctx.fillRect(i*cw,ch-52,cw,52);
+    ctx.fillStyle='#111827';ctx.font='bold 17px monospace';ctx.textAlign='center';
+    ctx.fillText(hex(p.r,p.g,p.b),i*cw+cw/2,ch-30);
+    ctx.font='13px monospace';ctx.fillStyle='#4b5563';
+    ctx.fillText(p.avg?S.avgLabel:p.share.toFixed(1)+'%',i*cw+cw/2,ch-10);
+  });
+  cv.toBlob(function(blob){download('color-palette.png',blob);status(S.pngDone);},'image/png');
+});
+$('av-clear').addEventListener('click',function(){
+  palette=[];avgColor=null;$('av-results').style.display='none';$('av-preview').removeAttribute('src');status(S.cleared);
+});
+})();
+
+</script>
+</body></html>

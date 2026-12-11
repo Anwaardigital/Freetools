@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Resistor Colour Code Calculator — 4, 5 &amp; 6 Band | Free Privacy Tools</title>
+<meta name="description" content="Decode any resistor colour code: pick the band colours for 4, 5 or 6 band resistors and get resistance, tolerance and temperature coefficient. Reverse mode turns a value into band colours. Free, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Resistor Colour Code Calculator — 4, 5 &amp; 6 Band | Free Privacy Tools">
+<meta property="og:description" content="Decode any resistor colour code: pick the band colours for 4, 5 or 6 band resistors and get resistance, tolerance and temperature coefficient. Reverse mode turns a value into band colours. Free, no signup.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/colour-code-tool.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/colour-code-tool.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/colour-code-tool.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.cc-svgwrap{text-align:center;margin:10px 0}
+.cc-svgwrap svg{max-width:520px;width:100%;height:auto}
+.cc-bands{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:14px 0}
+.cc-band{border:1px solid var(--border);border-radius:12px;padding:10px;background:#f8fafc}
+body.dark .cc-band{background:#0f172a}
+.cc-band h3{margin:0 0 8px;font-size:14px}
+.cc-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cc-chip{width:34px;height:34px;border-radius:8px;border:2px solid rgba(0,0,0,.25);cursor:pointer;padding:0}
+.cc-chip.on{outline:3px solid #2563eb;outline-offset:1px}
+.cc-result{border:1px solid var(--border);border-radius:12px;padding:14px;margin:14px 0;background:#f8fafc;text-align:center}
+body.dark .cc-result{background:#0f172a}
+.cc-result b{font-size:28px;color:#2563eb;display:block}
+.cc-result span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.cc-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.cc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.cc-tabs .btn.on{background:#1d4ed8}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Resistor Colour Code Calculator",
+      "url": "https://freetools.anwaardigital.com/tools/colour-code-tool.html",
+      "description": "Decode any resistor colour code: pick the band colours for 4, 5 or 6 band resistors and get resistance, tolerance and temperature coefficient. Reverse mode turns a value into band colours. Free, no signup.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the resistor colour code calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Decoding bands, the reverse value-to-bands mode, tolerance ranges and temperature coefficients are all free, with no sign-up and no limit on use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know which end to read a resistor from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Read from the end where the bands are grouped closest together, toward the band that stands apart with a bigger gap — that last band is usually gold or silver and marks the tolerance. On many resistors the first band also sits closer to the edge of the body than the tolerance band does."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between 4, 5 and 6 band resistors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four bands give two digits, a multiplier and a tolerance. Five bands give three digits, a multiplier and a tolerance, for tighter values. Six bands add a temperature coefficient band showing how much the value drifts with temperature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do gold and silver bands mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As a multiplier, gold means ×0.1 and silver means ×0.01, which is how values under 10 Ω are shown. As a tolerance, gold means ±5% and silver means ±10%. Gold and silver never appear as digit bands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does tolerance actually mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tolerance is how far the real resistance may be from the printed value. A 1 kΩ resistor with ±5% tolerance (gold band) may measure anywhere from 950 Ω to 1.05 kΩ and still be within specification. The calculator shows this range for every result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is ppm/K on a 6 band resistor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the temperature coefficient: how many parts per million the resistance changes for each degree kelvin (or Celsius) of temperature change. 100 ppm/K means a 10 kΩ resistor changes by about 1 Ω per degree — small, but important in precision circuits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can the reverse mode not show my exact value?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Colour bands can only express two or three significant digits, and manufacturers only make standard values (the E series). If you ask for 4.85 kΩ with four bands, the nearest showable value is 4.8 or 4.9 kΩ, and the tool tells you it has rounded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the standard resistor values (E12, E24)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are preferred number series spaced so that tolerance ranges just overlap. E12 has 12 values per decade (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82) and suits ±10% parts; E24 doubles that for ±5%; E96 has 96 values for ±1% precision parts. That is why you see 4.7 kΩ everywhere and never 4.8 kΩ in a ±5% box."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this for capacitors or inductors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some older capacitors and inductors use a similar colour code, but the units and conventions differ (picofarads, microhenries) and modern parts are usually printed with numbers instead. This calculator is designed and labelled for resistors in ohms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The colours on my resistor are hard to tell apart. Any tips?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brown, red and orange are the classic confusion, as are blue and violet. Compare the doubtful band with a known resistor under white light, or measure the part with a multimeter and use the reverse mode to confirm which colours that value should have. Heat-darkened resistors should be measured, not guessed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the band code tell me the power rating?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Colour bands give resistance, tolerance and sometimes temperature coefficient — never wattage. Power rating is judged from the physical size of the body or the datasheet. A small quarter-watt resistor and a chunky 2-watt one can carry identical bands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All decoding happens in your browser. No values, colours or results are sent to a server, stored, or shared."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Electronics Tools / Resistor Colour Code Calculator</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-contrast-checker"/></svg> Resistor Colour Code Calculator</h1><p>Read any resistor in seconds. Choose 4, 5 or 6 bands, tap the colours you see on the resistor, and get its resistance, tolerance range and temperature coefficient. Or switch to reverse mode: type the value you need and see exactly which band colours to look for. Free and private — everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="colour-code-tool">
+
+<div class="cc-tabs"><button class="btn on" type="button" id="cc-tab-fwd">Bands → Value</button><button class="btn" type="button" id="cc-tab-rev">Value → Bands</button></div>
+<div id="cc-panel-fwd">
+<div class="row"><div class="field"><label for="cc-count">Number of bands</label><select id="cc-count"><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option></select></div></div>
+<div class="cc-svgwrap"><svg viewBox="0 0 520 130" role="img" aria-label="Resistor">
+<line x1="10" y1="65" x2="120" y2="65" stroke="#94a3b8" stroke-width="6"/>
+<line x1="400" y1="65" x2="510" y2="65" stroke="#94a3b8" stroke-width="6"/>
+<rect x="120" y="25" width="280" height="80" rx="38" fill="#e7c99a" stroke="#b45309" stroke-width="2"/>
+<rect id="cc-svg-0" x="160" y="25" width="20" height="80" fill="#7c2d12"/>
+<rect id="cc-svg-1" x="200" y="25" width="20" height="80" fill="#000000"/>
+<rect id="cc-svg-2" x="240" y="25" width="20" height="80" fill="#dc2626"/>
+<rect id="cc-svg-3" x="280" y="25" width="20" height="80" fill="#c0c0c0" style="display:none"/>
+<rect id="cc-svg-4" x="320" y="25" width="20" height="80" fill="#d4af37"/>
+<rect id="cc-svg-5" x="360" y="25" width="20" height="80" fill="#7c2d12" style="display:none"/>
+</svg></div>
+<div class="cc-bands" id="cc-bands"></div>
+<div class="cc-result"><b id="cc-value" dir="ltr">—</b><span id="cc-detail"></span></div>
+</div>
+<div id="cc-panel-rev" style="display:none">
+<div class="row">
+<div class="field"><label for="cc-rev-val">Resistance value</label><input type="number" id="cc-rev-val" value="4.7" min="0" step="any" dir="ltr"></div>
+<div class="field"><label for="cc-rev-unit">Unit</label><select id="cc-rev-unit"><option value="1">Ω</option><option value="1000" selected>kΩ</option><option value="1000000">MΩ</option></select></div>
+<div class="field"><label for="cc-rev-count">Number of bands</label><select id="cc-rev-count"><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option></select></div>
+<div class="field"><label for="cc-rev-tol">Tolerance</label><select id="cc-rev-tol"><option value="brown">±1%</option><option value="red">±2%</option><option value="green">±0.5%</option><option value="blue">±0.25%</option><option value="violet">±0.1%</option><option value="grey">±0.05%</option><option value="gold" selected>±5%</option><option value="silver">±10%</option></select></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="cc-rev-go">Show band colours</button></div>
+<div class="cc-result"><b id="cc-rev-out" dir="ltr">—</b><span id="cc-rev-detail"></span></div>
+</div>
+<p class="cc-status" id="cc-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Count the coloured bands on your resistor and choose <strong>4, 5 or 6</strong> in the Number of bands box. Most everyday resistors have four bands; precision ones have five; six adds a temperature band.</li><li>Look at the resistor picture: bands are read from the end where they sit closest together, toward the band that stands apart — usually gold or silver. That separated band is the tolerance.</li><li>For each band in the tool, tap the colour chip that matches the band on your resistor. Only colours that are legal in that position are shown, so you cannot pick gold as a digit.</li><li>The value appears instantly below, in ohms, kilohms or megohms as appropriate — for example 4.7 kΩ.</li><li>Under the value you also see the tolerance and the real range the resistor may measure within: a 4.7 kΩ ±5% part can honestly measure anywhere from about 4.47 kΩ to 4.94 kΩ.</li><li>With six bands, the result also shows the temperature coefficient in ppm/K — how much the resistance drifts as the part heats up or cools down.</li><li>Need the opposite? Open the <strong>Value → Bands</strong> tab, type the resistance you want, choose the unit (Ω, kΩ or MΩ), the band count and the tolerance.</li><li>Press <strong>Show band colours</strong>. The tool names the bands in order and also updates the resistor picture on the first tab, so you can compare it with parts in your box.</li><li>If your exact value cannot be shown with bands, the tool says so and gives the nearest band value — resistors only come in standard steps.</li><li>Nothing is uploaded or saved. Your values never leave your browser.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the resistor colour code calculator free?</summary><p>Yes. Decoding bands, the reverse value-to-bands mode, tolerance ranges and temperature coefficients are all free, with no sign-up and no limit on use.</p></details><details><summary>How do I know which end to read a resistor from?</summary><p>Read from the end where the bands are grouped closest together, toward the band that stands apart with a bigger gap — that last band is usually gold or silver and marks the tolerance. On many resistors the first band also sits closer to the edge of the body than the tolerance band does.</p></details><details><summary>What is the difference between 4, 5 and 6 band resistors?</summary><p>Four bands give two digits, a multiplier and a tolerance. Five bands give three digits, a multiplier and a tolerance, for tighter values. Six bands add a temperature coefficient band showing how much the value drifts with temperature.</p></details><details><summary>What do gold and silver bands mean?</summary><p>As a multiplier, gold means ×0.1 and silver means ×0.01, which is how values under 10 Ω are shown. As a tolerance, gold means ±5% and silver means ±10%. Gold and silver never appear as digit bands.</p></details><details><summary>What does tolerance actually mean?</summary><p>Tolerance is how far the real resistance may be from the printed value. A 1 kΩ resistor with ±5% tolerance (gold band) may measure anywhere from 950 Ω to 1.05 kΩ and still be within specification. The calculator shows this range for every result.</p></details><details><summary>What is ppm/K on a 6 band resistor?</summary><p>It is the temperature coefficient: how many parts per million the resistance changes for each degree kelvin (or Celsius) of temperature change. 100 ppm/K means a 10 kΩ resistor changes by about 1 Ω per degree — small, but important in precision circuits.</p></details><details><summary>Why can the reverse mode not show my exact value?</summary><p>Colour bands can only express two or three significant digits, and manufacturers only make standard values (the E series). If you ask for 4.85 kΩ with four bands, the nearest showable value is 4.8 or 4.9 kΩ, and the tool tells you it has rounded.</p></details><details><summary>What are the standard resistor values (E12, E24)?</summary><p>They are preferred number series spaced so that tolerance ranges just overlap. E12 has 12 values per decade (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82) and suits ±10% parts; E24 doubles that for ±5%; E96 has 96 values for ±1% precision parts. That is why you see 4.7 kΩ everywhere and never 4.8 kΩ in a ±5% box.</p></details><details><summary>Can I use this for capacitors or inductors?</summary><p>Some older capacitors and inductors use a similar colour code, but the units and conventions differ (picofarads, microhenries) and modern parts are usually printed with numbers instead. This calculator is designed and labelled for resistors in ohms.</p></details><details><summary>The colours on my resistor are hard to tell apart. Any tips?</summary><p>Brown, red and orange are the classic confusion, as are blue and violet. Compare the doubtful band with a known resistor under white light, or measure the part with a multimeter and use the reverse mode to confirm which colours that value should have. Heat-darkened resistors should be measured, not guessed.</p></details><details><summary>Does the band code tell me the power rating?</summary><p>No. Colour bands give resistance, tolerance and sometimes temperature coefficient — never wattage. Power rating is judged from the physical size of the body or the datasheet. A small quarter-watt resistor and a chunky 2-watt one can carry identical bands.</p></details><details><summary>Is my data uploaded anywhere?</summary><p>No. All decoding happens in your browser. No values, colours or results are sent to a server, stored, or shared.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Resistor Colour Code Calculator — Complete Guide</h2>
+<h3>What is a resistor colour code?</h3>
+<p>A resistor colour code is a set of coloured bands painted around the body of a resistor that states its resistance value, its tolerance, and sometimes its temperature coefficient. It exists because resistors are small, cylindrical, and often mounted in any orientation — printing numbers tiny enough to fit would be hard to read and easy to rub off, while bands wrap all the way around and can be read from any side.</p>
+<p>The system was standardised in the early twentieth century and is now defined by IEC 60062. The same colour order is used worldwide, which is why a resistor pulled from a 1970s radio and one bought today speak the same language. Once you learn the ten digit colours, you can read almost any through-hole resistor at a glance.</p>
+<p>This calculator decodes 4, 5 and 6 band resistors and also works in reverse: give it a value and it tells you which bands to look for. The resistor picture updates as you tap, so you can hold your part next to the screen and compare directly.</p>
+<h3>The ten digit colours</h3>
+<p>Each colour stands for a digit from 0 to 9, always in rainbow order with black and white at the ends. Learning the sequence once unlocks every band position, because the same colours are reused for digits, multipliers, tolerance and temperature.</p>
+<ul>
+<li><strong>Black</strong> = 0, <strong>Brown</strong> = 1, <strong>Red</strong> = 2, <strong>Orange</strong> = 3, <strong>Yellow</strong> = 4</li>
+<li><strong>Green</strong> = 5, <strong>Blue</strong> = 6, <strong>Violet</strong> = 7, <strong>Grey</strong> = 8, <strong>White</strong> = 9</li>
+<li><strong>Gold</strong> and <strong>Silver</strong> are special: never digits, used only as multipliers (×0.1 and ×0.01) and tolerances (±5% and ±10%).</li>
+</ul>
+<p>A classic memory aid in English runs "Black Boys Race Our Young Girls But Violet Generally Wins" — the first letters follow the colour order. However you memorise it, the rainbow core (red, orange, yellow, green, blue, violet) is the part your eye already knows; black, brown at the start and grey, white at the end are the only additions.</p>
+<h3>Reading a 4 band resistor</h3>
+<p>The four-band code is the one you will meet most. The first two bands are digits, the third is a multiplier (how many zeros to add, in effect), and the fourth is the tolerance. Brown, black, red, gold reads as digits "1" and "0", multiplied by red (×100), tolerance gold (±5%): 10 × 100 = 1,000 Ω, or 1 kΩ ±5%.</p>
+<p>The multiplier band uses the same colour-to-digit table as a power of ten: black ×1, brown ×10, red ×100, orange ×1,000 (which turns ohms into kilohms), and so on up to white. Gold and silver extend the scale downward: gold ×0.1 and silver ×0.01 let the code express values like 4.7 Ω (yellow, violet, gold) or 0.47 Ω (yellow, violet, silver).</p>
+<p>Worked example: yellow, violet, red, gold. Digits 4 and 7 make 47; red multiplies by 100, giving 4,700 Ω = 4.7 kΩ; gold says the real part may measure ±5% either way, roughly 4.47 kΩ to 4.94 kΩ. That one value, 4.7 kΩ, is probably the most common resistor on Earth.</p>
+<h3>Reading 5 and 6 band resistors</h3>
+<p>Five-band resistors add a third digit band, so the value is read as three digits times the multiplier. Brown, black, black, red, brown is 100 × 100 = 10 kΩ with brown tolerance ±1%. The extra digit exists because ±1% and tighter parts need finer value steps — with only two digits, neighbouring values would be too far apart for the tolerance to cover.</p>
+<p>Six-band resistors add a final band for the temperature coefficient, measured in parts per million per kelvin (ppm/K). Brown means 100 ppm/K, red 50, orange 15, yellow 25, green 20, blue 10, violet 5 and grey just 1 ppm/K. The lower the number, the more stable the resistor stays as temperature changes.</p>
+<p>You will mostly meet five and six band parts in precision analogue circuits — measurement equipment, audio gear, voltage references — where both the exact value and its behaviour over temperature matter. For blinking an LED, four bands are plenty.</p>
+<h3>Tolerance, explained properly</h3>
+<p>Tolerance is a promise about manufacturing spread. A resistor marked 1 kΩ ±5% is guaranteed to measure between 950 Ω and 1,050 Ω when new; the maker sorted it into that bin. It does not mean the value wanders around inside that range during use — a given part has one fairly stable value somewhere in the window.</p>
+<p>The tolerance colours are: brown ±1%, red ±2%, green ±0.5%, blue ±0.25%, violet ±0.1%, grey ±0.05%, gold ±5% and silver ±10%. No tolerance band at all means ±20%, which you may see on very old parts. As tolerance tightens, price rises, which is why ±5% carbon film remains the default for general work.</p>
+<p>Design with tolerance in mind. If a circuit needs a ratio of two resistors to be accurate, two ±5% parts can be 10% apart in the worst case. Either choose tighter tolerance, measure and match parts yourself, or design the circuit so the exact value does not matter — often the smartest option.</p>
+<h3>Which way round do I read it?</h3>
+<p>Resistors have no polarity, but the bands do have a direction. The tolerance band is separated from the others by a slightly larger gap, and on many parts it is gold or silver — colours that never start a code. So: find the gold or silver band, put it on the right, and read left to right.</p>
+<p>Five and six band parts can be trickier because the tolerance band may be brown or red, which are also legal first digits. Use the gap: the digit bands cluster together, then a space, then tolerance (and temperature). The first band also tends to sit closer to the end of the body. If both directions give plausible values — brown-red-red could be 1.2 kΩ one way and 2.1 kΩ the other — measure it. A multimeter settles in two seconds what eyes argue about for minutes.</p>
+<p>One more sanity check: standard values. If one direction reads 4.7 kΩ (a standard E12 value) and the other reads 7.4 kΩ (not standard for ±5%), the first reading is almost certainly right.</p>
+<h3>Standard values and the E series</h3>
+<p>Resistors are not made in every value. They follow preferred-number series called E series, spaced logarithmically so each value’s tolerance window just touches the next. E12, for ±10% parts, has twelve values per decade: 10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82 — then repeat times ten. E24 doubles the count for ±5%, and E96 gives 96 values per decade for ±1% parts.</p>
+<p>This is why your parts box contains 4.7 kΩ and 5.6 kΩ but no 5.0 kΩ in ±5%: 5.0 would sit inside the tolerance windows of its neighbours, so making it would be pointless. When you design, pick the nearest standard value rather than insisting on a round number; the circuit almost never cares, and the part actually exists.</p>
+<p>The reverse mode of this calculator follows the same logic. Ask for a non-standard value and it shows the nearest bands that can exist, telling you plainly that it rounded — because a calculator that invents a 4.85 kΩ four-band resistor would send you hunting for a part nobody sells.</p>
+<h3>Worked examples</h3>
+<p>Example one, the LED resistor: red, red, brown, gold. Digits 2 and 2, multiplier brown ×10, so 220 Ω ±5%. This is the classic value for running a red LED from 5 V. Example two: orange, orange, orange, gold — 33 × 1,000 = 33 kΩ ±5%, a common pull-up or bias value. Example three: brown, black, green, gold — 10 × 100,000 = 1 MΩ ±5%, the sort of value you find at a transistor base or op-amp input.</p>
+<p>Example four, low value: yellow, violet, gold, gold. Digits 47, multiplier gold ×0.1, giving 4.7 Ω ±5% — the kind of resistor used for current sensing or speaker crossovers. Example five, precision: brown, black, black, brown, brown (five bands) — 100 × 10 = 1.00 kΩ ±1%. Notice how the third digit and brown tolerance announce a precision part before you even finish reading.</p>
+<p>Try each of these in the calculator, then flip to reverse mode and ask for the same values. Seeing the bands appear from the number, and the number from the bands, fixes the pattern in memory far faster than reading tables.</p>
+<h3>Colour bands versus printed and SMD codes</h3>
+<p>Surface-mount (SMD) resistors are flat chips, so bands make no sense on them; instead they carry a printed numeric code. A three-digit code works like the bands: "472" means 47 × 10² = 4.7 kΩ, and "100" means 10 × 10⁰ = 10 Ω. Four-digit codes give three digits plus multiplier for ±1% parts: "4701" is 4.70 kΩ. Letters appear too: "4R7" means 4.7 Ω, with R marking the decimal point.</p>
+<p>Larger through-hole resistors, especially power types, often print the value in plain text — "10K 5%" or "4R7" — because there is room. The colour code survives on small axial parts where print would be microscopic and orientation random.</p>
+<p>The underlying idea is identical everywhere: significant digits, then a multiplier, then tolerance. Learn it once with bands and you can read SMD codes, capacitor codes (104 = 100 nF) and inductor codes with the same mental move.</p>
+<h3>What the bands do not tell you</h3>
+<p>Colour bands say nothing about power rating. A tiny 0.25 W resistor and a fat 2 W resistor can wear identical bands, and fitting the small one where the big one belongs ends with a hot smell and a brown scorch mark. Judge wattage by body size and datasheet: roughly, a 6 mm body is 0.25 W, 9 mm is 0.5 W, and beyond that you are into 1 W and up — but always confirm for anything that runs warm.</p>
+<p>The bands also do not reveal the resistor material. Carbon film, metal film and wirewound parts can share values and tolerances while behaving differently in noise, stability and pulse handling. Metal film is the quiet, stable default for audio and measurement; wirewound handles power and surges but adds inductance.</p>
+<p>Finally, bands describe the part as manufactured, not as aged. Old carbon composition resistors drift upward in value over decades, sometimes far outside tolerance. In vintage equipment, measure before you trust — the bands tell you what the designer intended, the meter tells you what is actually there.</p>
+<h3>Measuring to confirm</h3>
+<p>A multimeter on its resistance range is the final authority. Measure the resistor out of circuit, or at least lift one leg, because other components in parallel will pull the reading down and mislead you. Hold the probes on the leads, not your fingers across both ends — your body is a resistor too, and at megohm values it matters.</p>
+<p>Expect the reading to land inside the tolerance window the calculator shows, not exactly on the nominal value. A 4.7 kΩ ±5% part reading 4.58 kΩ is perfectly healthy. One reading 5.3 kΩ is out of specification and should be replaced, whatever its bands claim.</p>
+<p>Combining both skills is the professional habit: read the bands to know what should be there, measure to know what is there, and investigate when the two disagree. The disagreement itself is diagnostic information about the circuit’s history.</p>
+<h3>Privacy and how this tool works</h3>
+<p>All decoding happens in your browser. The colour tables, the arithmetic and the resistor drawing are local JavaScript; no values or results are sent to a server, logged or stored. It works on a phone at the workbench just as well as on a desktop, which is where resistor questions usually happen.</p>
+<p>The tables follow IEC 60062, the international standard for resistor colour codes, including gold and silver multipliers and the six-band temperature coefficients. If you find a part whose bands this tool cannot express — a missing tolerance band, for instance — it is likely a very old ±20% component; measure it and treat the bands as a rough guide.</p>
+<p>No account, no installation, no datasheet PDF to dig through. Tap the colours, read the value, get back to building.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./unit-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-unit-converter"/></svg></div><h3>Unit Converter</h3><p>Convert length, weight, temperature, volume and more between metric and imperial units instantly.</p></a><a class="tool-card" href="./percentage-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Percentage Calculator</h3><p>Work out percentages, percentage increase and decrease, and percent of a number in seconds.</p></a><a class="tool-card" href="./random-number.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-random-number"/></svg></div><h3>Random Number Generator</h3><p>Generate random numbers in any range for draws, games, sampling and testing.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"band": "Band {n}", "roles": {"digit": "digit", "mult": "multiplier", "tol": "tolerance", "temp": "temperature coefficient"}, "colors": ["Black", "Brown", "Red", "Orange", "Yellow", "Green", "Blue", "Violet", "Grey", "White", "Gold", "Silver"], "tolText": "Tolerance ±{t}%", "rangeText": "actual value between {lo} and {hi}", "tempText": "temperature coefficient {t} ppm/K", "invalid": "Enter a resistance greater than zero.", "outOfRange": "That value is outside the range colour bands can show.", "revDetail": "{v} ±{t}%", "revApprox": "(nearest band value to {v})", "revTemp": "The sixth band shown is brown, 100 ppm/K — change it if your resistor specifies a different temperature coefficient.", "revDone": "Band colours shown above — the resistor picture on the first tab now matches too."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('cc-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+var COLORS=[
+ {id:'black',hex:'#000000',digit:0,mult:1,tol:null,temp:250},
+ {id:'brown',hex:'#7c2d12',digit:1,mult:10,tol:1,temp:100},
+ {id:'red',hex:'#dc2626',digit:2,mult:100,tol:2,temp:50},
+ {id:'orange',hex:'#f97316',digit:3,mult:1000,tol:null,temp:15},
+ {id:'yellow',hex:'#facc15',digit:4,mult:10000,tol:null,temp:25},
+ {id:'green',hex:'#16a34a',digit:5,mult:100000,tol:0.5,temp:20},
+ {id:'blue',hex:'#2563eb',digit:6,mult:1000000,tol:0.25,temp:10},
+ {id:'violet',hex:'#7c3aed',digit:7,mult:10000000,tol:0.1,temp:5},
+ {id:'grey',hex:'#6b7280',digit:8,mult:100000000,tol:0.05,temp:1},
+ {id:'white',hex:'#ffffff',digit:9,mult:1000000000,tol:null,temp:null},
+ {id:'gold',hex:'#d4af37',digit:null,mult:0.1,tol:5,temp:null},
+ {id:'silver',hex:'#c0c0c0',digit:null,mult:0.01,tol:10,temp:null}
+];
+function byId(id){for(var i=0;i<COLORS.length;i++)if(COLORS[i].id===id)return COLORS[i];return null;}
+function nameOf(c){return S.colors[COLORS.indexOf(c)];}
+var state={count:4,bands:['brown','black','red','gold','brown','brown']};
+function roles(){
+  if(state.count===4)return ['digit','digit','mult','tol'];
+  if(state.count===5)return ['digit','digit','digit','mult','tol'];
+  return ['digit','digit','digit','mult','tol','temp'];
+}
+function allowed(role){
+  return COLORS.filter(function(c){
+    if(role==='digit')return c.digit!==null;
+    if(role==='mult')return true;
+    if(role==='tol')return c.tol!==null;
+    if(role==='temp')return c.temp!==null;
+    return true;
+  });
+}
+function fmtOhms(v){
+  var units=[[1e9,'GΩ'],[1e6,'MΩ'],[1e3,'kΩ'],[1,'Ω']];
+  for(var i=0;i<units.length;i++){
+    if(v>=units[i][0]){
+      var n=v/units[i][0];
+      var txt=(Math.round(n*1000)/1000).toString();
+      return txt+' '+units[i][1];
+    }
+  }
+  return v+' Ω';
+}
+function compute(){
+  var r=roles(),digits='',mult=1,tol=null,temp=null;
+  r.forEach(function(role,i){
+    var c=byId(state.bands[i]);
+    if(role==='digit')digits+=c.digit;
+    if(role==='mult')mult=c.mult;
+    if(role==='tol')tol=c.tol;
+    if(role==='temp')temp=c.temp;
+  });
+  var value=parseInt(digits,10)*mult;
+  return {value:value,tol:tol,temp:temp};
+}
+function render(){
+  var r=roles();
+  var box=$('cc-bands');box.innerHTML='';
+  r.forEach(function(role,i){
+    var div=document.createElement('div');div.className='cc-band';
+    var h=document.createElement('h3');
+    h.textContent=S.band.replace('{n}',i+1)+' — '+S.roles[role]+': '+nameOf(byId(state.bands[i]));
+    div.appendChild(h);
+    var chips=document.createElement('div');chips.className='cc-chips';
+    allowed(role).forEach(function(c){
+      var b=document.createElement('button');
+      b.type='button';b.className='cc-chip'+(state.bands[i]===c.id?' on':'');
+      b.style.background=c.hex;b.title=nameOf(c);
+      b.setAttribute('aria-label',nameOf(c));
+      b.addEventListener('click',function(){state.bands[i]=c.id;render();});
+      chips.appendChild(b);
+    });
+    div.appendChild(chips);box.appendChild(div);
+    var svg=$('cc-svg-'+i);
+    if(svg){svg.style.display='';svg.setAttribute('fill',byId(state.bands[i]).hex);}
+  });
+  for(var i=r.length;i<6;i++){var svg2=$('cc-svg-'+i);if(svg2)svg2.style.display='none';}
+  var res=compute();
+  $('cc-value').textContent=fmtOhms(res.value);
+  var detail=S.tolText.replace('{t}',res.tol);
+  var lo=res.value*(1-res.tol/100),hi=res.value*(1+res.tol/100);
+  detail+=' · '+S.rangeText.replace('{lo}',fmtOhms(lo)).replace('{hi}',fmtOhms(hi));
+  if(res.temp!==null)detail+=' · '+S.tempText.replace('{t}',res.temp);
+  $('cc-detail').textContent=detail;
+}
+function showTab(rev){
+  $('cc-tab-fwd').classList.toggle('on',!rev);
+  $('cc-tab-rev').classList.toggle('on',rev);
+  $('cc-panel-fwd').style.display=rev?'none':'block';
+  $('cc-panel-rev').style.display=rev?'block':'none';
+}
+$('cc-tab-fwd').addEventListener('click',function(){showTab(false);});
+$('cc-tab-rev').addEventListener('click',function(){showTab(true);});
+$('cc-count').addEventListener('change',function(){
+  state.count=parseInt(this.value,10);
+  var defaults={4:['brown','black','red','gold'],5:['brown','black','black','red','brown'],6:['brown','black','black','red','brown','brown']};
+  var d=defaults[state.count];
+  for(var i=0;i<6;i++)if(d[i])state.bands[i]=d[i];
+  render();
+});
+$('cc-rev-go').addEventListener('click',function(){
+  var val=parseFloat($('cc-rev-val').value);
+  var unit=parseFloat($('cc-rev-unit').value);
+  var count=parseInt($('cc-rev-count').value,10);
+  var tolId=$('cc-rev-tol').value;
+  if(!(val>0)){status(S.invalid,true);return;}
+  var ohms=val*unit;
+  var ndig=(count===4)?2:3;
+  var exp=Math.floor(Math.log10(ohms))-(ndig-1);
+  if(exp<-2)exp=-2; if(exp>9)exp=9;
+  var sig=Math.round(ohms/Math.pow(10,exp));
+  var maxSig=Math.pow(10,ndig)-1;
+  if(sig>maxSig){sig=Math.round(sig/10);exp++;}
+  var digits=String(sig);
+  while(digits.length<ndig)digits='0'+digits;
+  var bandIds=[];
+  for(var i=0;i<ndig;i++)bandIds.push(COLORS[parseInt(digits[i],10)].id);
+  var multColor=null;
+  COLORS.forEach(function(c){if(Math.abs(Math.log10(c.mult)-exp)<0.001)multColor=c;});
+  if(!multColor){status(S.outOfRange,true);return;}
+  bandIds.push(multColor.id);
+  bandIds.push(tolId);
+  if(count===6)bandIds.push('brown');
+  var shown=sig*Math.pow(10,exp);
+  $('cc-rev-out').textContent=bandIds.map(function(id){return nameOf(byId(id));}).join(' · ');
+  var detail=S.revDetail.replace('{v}',fmtOhms(shown)).replace('{t}',byId(tolId).tol);
+  if(Math.abs(shown-ohms)/ohms>0.0001)detail+=' '+S.revApprox.replace('{v}',fmtOhms(ohms));
+  if(count===6)detail+=' '+S.revTemp;
+  $('cc-rev-detail').textContent=detail;
+  state.count=count;$('cc-count').value=String(count);
+  for(var j=0;j<bandIds.length;j++)state.bands[j]=bandIds[j];
+  render();status(S.revDone);
+});
+render();
+})();
+
+</script>
+</body></html>

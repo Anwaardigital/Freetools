@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مفت رنگ مکسر — تناسب کے ساتھ 2 سے 4 رنگ ملائیں، HEX، RGB اور HSL | مفت پرائیویسی ٹولز</title>
+<meta name="description" content="تناسب سلائیڈر کے ساتھ دو سے چار رنگ ملائیں اور ٹھیک ملے ہوئے HEX، RGB اور HSL کوڈ پائیں، ساتھ ہی گریڈینٹ پیش نظارہ اور CSS۔ مفت، نجی — براؤزر میں چلتا ہے۔">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مفت رنگ مکسر — تناسب کے ساتھ 2 سے 4 رنگ ملائیں، HEX، RGB اور HSL | مفت پرائیویسی ٹولز">
+<meta property="og:description" content="تناسب سلائیڈر کے ساتھ دو سے چار رنگ ملائیں اور ٹھیک ملے ہوئے HEX، RGB اور HSL کوڈ پائیں، ساتھ ہی گریڈینٹ پیش نظارہ اور CSS۔ مفت، نجی — براؤزر میں چلتا ہے۔">
+<meta property="og:url" content="https://freetools.anwaardigital.com/ur/tools/color-mixer.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/ur/tools/color-mixer.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/color-mixer.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/color-mixer.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/color-mixer.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/color-mixer.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/color-mixer.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "رنگ مکسر",
+      "url": "https://freetools.anwaardigital.com/ur/tools/color-mixer.html",
+      "description": "تناسب سلائیڈر کے ساتھ دو سے چار رنگ ملائیں اور ٹھیک ملے ہوئے HEX، RGB اور HSL کوڈ پائیں، ساتھ ہی گریڈینٹ پیش نظارہ اور CSS۔ مفت، نجی — براؤزر میں چلتا ہے۔",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "ur"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "کیا رنگ مکسر مفت ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جی ہاں۔ رنگ ملانا، کوڈ کاپی کرنا اور گریڈینٹ CSS کاپی کرنا سب مفت ہے، بغیر سائن اپ اور بغیر حد کہ آپ کتنے مرکب بناتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "یہاں رنگ ملانا کیسے کام کرتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ٹول آپ کے رنگوں کے سرخ، سبز اور نیلے چینلوں کا اوسط نکالتا ہے، تناسب سلائیڈر سے وزن شدہ۔ نیلے اور پیلے کے برابر حصے سرمئی سبز میں اوسط ہوتے ہیں — ٹھیک وہی جو اسکرین پر روشنی ملانا بناتا ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "نیلا جمع پیلا چمکیلا سبز کیوں نہیں دیتا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "کیونکہ اسکرینیں روشنی (RGB) ملاتی ہیں، پینٹ نہیں۔ پینٹ مرکب طول موج گھٹاتا ہے؛ روشنی مرکب جوڑتا ہے۔ نیلی روشنی جمع پیلی روشنی ہلکے سرمئی سبز کی طرف اوسط ہوتی ہے۔ پینٹ جیسے نتیجے کے لیے، قریبی رنگ ملائیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کتنے رنگ ملا سکتا ہوں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "دو سے چار کے درمیان۔ دو زیادہ تر مرکب ڈھانپتے ہیں؛ تین اور چار تب مدد کرتے ہیں جب اصل رنگ ملانا ہو یا بھرپور گریڈینٹ بنانا ہو۔ کسی رنگ کو اس کے ہٹائیں بٹن سے ہٹائیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تناسب سلائیڈر کیا کرتے ہیں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "وہ مرکب میں ہر رنگ کا حصہ مقرر کرتے ہیں۔ حصے معمول بنائے جاتے ہیں، اس لیے 75 اور 25 کا مطلب 75% اور 25% ہے، اور 2 اور 1 کا مطلب 66% اور 33% جیسا ہوگا۔ نتیجہ جدول استعمال کیے گئے ٹھیک وزن دکھاتی ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا منتخب کرنے کے بجائے HEX کوڈ لکھ سکتا ہوں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جی ہاں۔ #F59E0B جیسا چھ ہندسوں کا کوڈ یا #F90 جیسا چھوٹا تین ہندسوں کا کوڈ لکھیں، پھر Enter دبائیں یا دور کلک کریں۔ غلط کوڈ پیغام سے مسترد ہوتے ہیں اور پچھلا رنگ رکھا جاتا ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HEX، RGB اور HSL کیا ہیں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ایک ہی رنگ کی تین لکھاوٹیں: CSS اور ڈیزائن ٹول کے لیے HEX (#2563EB)، چینل مقدار 0–255 کے لیے RGB، اور رنگت، سیرابی و ہلکا پن کے لیے HSL — ایڈجسٹ کرنے کی سب سے آسان صورت جب ہلکا یا پھیکا نسخہ چاہیے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "گریڈینٹ پیش نظارہ کس لیے ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "یہ آپ کے رنگ ہموار CSS گریڈینٹ کے طور پر دکھاتا ہے، سطر ترتیب میں بائیں سے دائیں۔ گریڈینٹ CSS کاپی کرنا ٹھیک پس منظر اصول کلپ بورڈ پر رکھتا ہے، اسٹائل شیٹ میں چسپاں کرنے کے لیے تیار۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "بے ترتیب پیلیٹ کیا کرتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "یہ آپ کے رنگ بے ترتیب رنگوں اور بے ترتیب تناسبوں سے بدلتا ہے، سطروں کی وہی تعداد رکھتے ہوئے۔ یہ ان امتزاجوں کو دریافت کرنے کا تیز طریقہ ہے جو آپ نہ منتخب کرتے، پھر سلائیڈر سے انہیں نکھاریں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا پینٹ یا برانڈ رنگ ملا سکتا ہوں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آپ قریب آ سکتے ہیں: اپنے پاس کے رنگ ڈالیں، تناسب ایڈجسٹ کریں جب تک ملا ہوا HEX ہدف سے ملے۔ اسکرین RGB اور جسمانی پینٹ مختلف ہیں، اس لیے نتیجے کو اصل آزمائش کا آغاز نقطہ سمجھیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا کچھ اپ لوڈ ہوتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نہیں۔ ملانا آپ کے براؤزر میں سادہ حساب ہے۔ آپ کے رنگ اور پیلیٹ کبھی کہیں نہیں بھیجے جاتے، اور صفحہ بند کرنا انہیں پھینک دیتا ہے۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ہلکا رنگ یا سایہ کیسے بناؤں؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اپنا رنگ سفید سے ہلکے رنگ (ہلکا) یا کالے سے سائے (گہرا) کے لیے ملائیں، پھر تناسب سلائیڈ کریں جب تک ہلکا پن درست لگے۔ HSL سطر چلتے وقت ہلکا پن قدر کی تصدیق کرتی ہے۔"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> مفت پرائیویسی ٹولز</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">ہوم</a><a href="../index.html#tools">تمام ٹولز</a><a href="../about.html">ہمارے بارے میں</a><a href="../faq.html">اکثر پوچھے جانے والے سوالات</a><a href="../blog.html">بلاگ</a><a href="../contact.html">رابطہ کریں</a><a href="../privacy.html">پرائیویسی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">ہوم</a> / رنگوں کے ٹولز / رنگ مکسر</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-gradient-generator"/></svg> رنگ مکسر</h1><p>تناسب سلائیڈر کے ساتھ دو سے چار رنگ کسی تناسب میں ملائیں، اور ٹھیک ملا ہوا رنگ HEX، RGB اور HSL کے طور پر پائیں — گریڈینٹ پیش نظارہ اور چسپاں کرنے کے لیے تیار CSS کے ساتھ۔ مفت، نجی، اور سب کچھ آپ کے براؤزر میں چلتا ہے۔</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="color-mixer">
+<div id="cm-rows"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="cm-add">رنگ جوڑیں</button><button class="btn secondary" type="button" id="cm-random">بے ترتیب پیلیٹ</button></div>
+<p class="t-status" id="cm-status" aria-live="polite"></p>
+<h3 style="margin-top:20px">ملا ہوا رنگ</h3>
+<div class="t-big" id="cm-big" style="cursor:pointer" title="بڑے نمونے پر کلک کر کے اس کا HEX کوڈ کاپی کریں۔"></div>
+<table class="t-table"><tbody id="cm-table"></tbody></table>
+<h3 style="margin-top:20px">گریڈینٹ پیش نظارہ</h3>
+<div class="t-grad" id="cm-grad"></div>
+<p class="t-mono" id="cm-css" dir="ltr" style="font-size:13px"></p>
+<div class="btn-row"><button class="btn secondary" type="button" id="cm-copy-hex">HEX کاپی کریں</button><button class="btn secondary" type="button" id="cm-copy-rgb">RGB کاپی کریں</button><button class="btn secondary" type="button" id="cm-copy-css">گریڈینٹ CSS کاپی کریں</button></div>
+</div>
+<div class="howto"><h2>استعمال کا طریقہ</h2><ol><li>رنگ خانے سے پہلا رنگ منتخب کریں، یا اس کا <strong>HEX کوڈ</strong> (مثال #2563EB) متنی خانے میں لکھیں۔</li><li>دوسرا رنگ اسی طرح منتخب کریں۔ ملا ہوا نتیجہ نیچے فوراً تازہ ہوتا ہے۔</li><li>تناسب بدلنے کے لیے <strong>تناسب سلائیڈر</strong> کھینچیں — ایک رنگ کا 75% اور دوسرے کا 25% پہلے کی طرف جھکا مرکب دیتا ہے۔</li><li>تیسرا یا چوتھا رنگ ملانے کے لیے <strong>رنگ جوڑیں</strong> دبائیں۔ ہر نئے رنگ کو اپنا منتخب کنندہ اور سلائیڈر ملتا ہے۔</li><li>کسی سطر پر <strong>ہٹائیں</strong> دبا کر رنگ مرکب سے نکالیں (آپ ہمیشہ کم از کم دو رکھتے ہیں)۔</li><li>نتیجہ جدول پڑھیں: ملا ہوا رنگ <strong>HEX، RGB اور HSL</strong> کے طور پر، ساتھ ہی استعمال کیے گئے ٹھیک وزن۔</li><li>بڑے نمونے پر کلک کریں، یا <strong>HEX کاپی کریں</strong> / <strong>RGB کاپی کریں</strong>، کوڈ کلپ بورڈ پر رکھنے کے لیے۔</li><li><strong>گریڈینٹ پیش نظارہ</strong> جانچیں اپنے رنگ ایک دوسرے میں بہتے دیکھنے کے لیے، اور اس کا CSS ایک کلک میں کاپی کریں۔</li><li>خیالات میں پھنسے؟ تازہ رنگوں اور تناسبوں کے لیے <strong>بے ترتیب پیلیٹ</strong> دبائیں، پھر سلائیڈر ٹھیک کریں۔</li><li>سب کچھ آپ کے براؤزر میں چلتا ہے — کوئی اپ لوڈ نہیں، سائن اپ نہیں، اور آپ کے پیلیٹ آپ کے آلے پر رہتے ہیں۔</li></ol></div>
+<div class="faq"><h2>اکثر پوچھے جانے والے سوالات</h2><details><summary>کیا رنگ مکسر مفت ہے؟</summary><p>جی ہاں۔ رنگ ملانا، کوڈ کاپی کرنا اور گریڈینٹ CSS کاپی کرنا سب مفت ہے، بغیر سائن اپ اور بغیر حد کہ آپ کتنے مرکب بناتے ہیں۔</p></details><details><summary>یہاں رنگ ملانا کیسے کام کرتا ہے؟</summary><p>ٹول آپ کے رنگوں کے سرخ، سبز اور نیلے چینلوں کا اوسط نکالتا ہے، تناسب سلائیڈر سے وزن شدہ۔ نیلے اور پیلے کے برابر حصے سرمئی سبز میں اوسط ہوتے ہیں — ٹھیک وہی جو اسکرین پر روشنی ملانا بناتا ہے۔</p></details><details><summary>نیلا جمع پیلا چمکیلا سبز کیوں نہیں دیتا؟</summary><p>کیونکہ اسکرینیں روشنی (RGB) ملاتی ہیں، پینٹ نہیں۔ پینٹ مرکب طول موج گھٹاتا ہے؛ روشنی مرکب جوڑتا ہے۔ نیلی روشنی جمع پیلی روشنی ہلکے سرمئی سبز کی طرف اوسط ہوتی ہے۔ پینٹ جیسے نتیجے کے لیے، قریبی رنگ ملائیں۔</p></details><details><summary>کتنے رنگ ملا سکتا ہوں؟</summary><p>دو سے چار کے درمیان۔ دو زیادہ تر مرکب ڈھانپتے ہیں؛ تین اور چار تب مدد کرتے ہیں جب اصل رنگ ملانا ہو یا بھرپور گریڈینٹ بنانا ہو۔ کسی رنگ کو اس کے ہٹائیں بٹن سے ہٹائیں۔</p></details><details><summary>تناسب سلائیڈر کیا کرتے ہیں؟</summary><p>وہ مرکب میں ہر رنگ کا حصہ مقرر کرتے ہیں۔ حصے معمول بنائے جاتے ہیں، اس لیے 75 اور 25 کا مطلب 75% اور 25% ہے، اور 2 اور 1 کا مطلب 66% اور 33% جیسا ہوگا۔ نتیجہ جدول استعمال کیے گئے ٹھیک وزن دکھاتی ہے۔</p></details><details><summary>کیا منتخب کرنے کے بجائے HEX کوڈ لکھ سکتا ہوں؟</summary><p>جی ہاں۔ #F59E0B جیسا چھ ہندسوں کا کوڈ یا #F90 جیسا چھوٹا تین ہندسوں کا کوڈ لکھیں، پھر Enter دبائیں یا دور کلک کریں۔ غلط کوڈ پیغام سے مسترد ہوتے ہیں اور پچھلا رنگ رکھا جاتا ہے۔</p></details><details><summary>HEX، RGB اور HSL کیا ہیں؟</summary><p>ایک ہی رنگ کی تین لکھاوٹیں: CSS اور ڈیزائن ٹول کے لیے HEX (#2563EB)، چینل مقدار 0–255 کے لیے RGB، اور رنگت، سیرابی و ہلکا پن کے لیے HSL — ایڈجسٹ کرنے کی سب سے آسان صورت جب ہلکا یا پھیکا نسخہ چاہیے۔</p></details><details><summary>گریڈینٹ پیش نظارہ کس لیے ہے؟</summary><p>یہ آپ کے رنگ ہموار CSS گریڈینٹ کے طور پر دکھاتا ہے، سطر ترتیب میں بائیں سے دائیں۔ گریڈینٹ CSS کاپی کرنا ٹھیک پس منظر اصول کلپ بورڈ پر رکھتا ہے، اسٹائل شیٹ میں چسپاں کرنے کے لیے تیار۔</p></details><details><summary>بے ترتیب پیلیٹ کیا کرتا ہے؟</summary><p>یہ آپ کے رنگ بے ترتیب رنگوں اور بے ترتیب تناسبوں سے بدلتا ہے، سطروں کی وہی تعداد رکھتے ہوئے۔ یہ ان امتزاجوں کو دریافت کرنے کا تیز طریقہ ہے جو آپ نہ منتخب کرتے، پھر سلائیڈر سے انہیں نکھاریں۔</p></details><details><summary>کیا پینٹ یا برانڈ رنگ ملا سکتا ہوں؟</summary><p>آپ قریب آ سکتے ہیں: اپنے پاس کے رنگ ڈالیں، تناسب ایڈجسٹ کریں جب تک ملا ہوا HEX ہدف سے ملے۔ اسکرین RGB اور جسمانی پینٹ مختلف ہیں، اس لیے نتیجے کو اصل آزمائش کا آغاز نقطہ سمجھیں۔</p></details><details><summary>کیا کچھ اپ لوڈ ہوتا ہے؟</summary><p>نہیں۔ ملانا آپ کے براؤزر میں سادہ حساب ہے۔ آپ کے رنگ اور پیلیٹ کبھی کہیں نہیں بھیجے جاتے، اور صفحہ بند کرنا انہیں پھینک دیتا ہے۔</p></details><details><summary>ہلکا رنگ یا سایہ کیسے بناؤں؟</summary><p>اپنا رنگ سفید سے ہلکے رنگ (ہلکا) یا کالے سے سائے (گہرا) کے لیے ملائیں، پھر تناسب سلائیڈ کریں جب تک ہلکا پن درست لگے۔ HSL سطر چلتے وقت ہلکا پن قدر کی تصدیق کرتی ہے۔</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>رنگ مکسر — مکمل گائیڈ</h2>
+<h3>رنگ مکسر کیا ہے؟</h3>
+<p>رنگ مکسر دو یا زیادہ رنگوں کو ایک میں ملاتا ہے، آپ کے قابو شدہ تناسبوں میں، اور نتیجہ ٹھیک کوڈ کے طور پر بتاتا ہے۔ ڈیزائنر اسے برانڈ رنگوں کے درمیان درمیانی نقطہ تلاش کرنے، سخت رنگت نرم کرنے، یا وہ رنگ ملانے کے لیے استعمال کرتے ہیں جو وہ دیکھ سکتے ہیں لیکن نام نہیں دے سکتے۔ یہ مکسر تناسب سلائیڈر اور فوری HEX، RGB و HSL نتیجے کے ساتھ دو سے چار رنگ سنبھالتا ہے۔</p>
+<p>یہ آپ کے رنگ گریڈینٹ کے طور پر بھی پیش نظارہ کرتا ہے اور CSS دیتا ہے، کیونکہ مرکب اور گریڈینٹ رنگوں کے درمیان ایک ہی سفر کے دو منظر ہیں۔ سب کچھ آپ کے براؤزر میں حساب ہوتا ہے؛ کچھ اپ لوڈ نہیں ہوتا۔</p>
+<h3>ڈیجیٹل ملانا کیسے کام کرتا ہے</h3>
+<p>اسکرین پر، رنگ تین اعداد ہیں: سرخ، سبز اور نیلی روشنی، ہر ایک 0 سے 255۔ ملانے کا مطلب ان اعداد کا چینل بہ چینل اوسط، آپ کے تناسبوں سے وزن شدہ۔ #2563EB (37، 99، 235) کا آدھا جمع #F59E0B (245، 158، 11) کا آدھا ہے (141، 129، 123) — گرم سرمئی جو لفظی طور پر دونوں کے درمیان میں ہے۔</p>
+<p>یہ اضافی ملانا ہے، روشنی کی طبیعیات۔ یہ پینٹ ملانے سے مختلف ہے، جو تفریقی ہے: روغن طول موج جذب کرتے ہیں، اس لیے نیلا پینٹ جمع پیلا پینٹ سبز چھوڑتا ہے۔ کوئی غلط نہیں؛ وہ مختلف ذرائع ہیں، اور یہ ٹول ویسے ملاتا ہے جیسے اسکرینیں کرتی ہیں۔</p>
+<h3>کچھ مرکب میلے کیوں ہوتے ہیں</h3>
+<p>رنگ چکر پر مخالف رنگ — نیلا اور نارنجی، سرخ اور سبز — سرمئی کی طرف اوسط ہوتے ہیں، کیونکہ ان کے چینل منسوخ ہوتے ہیں۔ وہ میلاپن تب مفید ہے جب غیر جانبدار چاہیے، اور مایوس کن جب زندہ درمیانی نقطہ چاہیے۔</p>
+<p>زندہ مرکبوں کے لیے پڑوسی ملائیں: نیلا فیروزی سے، سرخ نارنجی سے، پیلا سبز سے۔ ان کے چینل منسوخ کرنے کے بجائے مضبوط کرتے ہیں، اور درمیانی نقطہ سیراب رہتا ہے۔ گریڈینٹ پیش نظارہ سفر ایمانداری سے دکھاتا ہے — درمیان سرمئی لگے تو مرکب بھی لگے گا۔</p>
+<h3>تناسب سلائیڈر اچھی طرح استعمال کرنا</h3>
+<p>تناسب حصے ہیں، مطلق نہیں۔ ٹول انہیں معمول بناتا ہے: 80 اور 40 پر سلائیڈر کا مطلب دو تہائی اور ایک تہائی ہے، ٹھیک 66 اور 33 جیسا۔ یہ آپ کو باقی دوبارہ متوازن کیے بغیر ایک سلائیڈر کھینچنے کے لیے آزاد کرتا ہے — نتیجے کے نیچے وزن سطر ہمیشہ سچے فیصد دکھاتی ہے۔</p>
+<p>چھوٹے تناسب تبدیلیاں کناروں کے قریب سب سے اہم ہیں۔ 50/50 سے 60/40 جانا نرم جھکاؤ ہے؛ 90/10 سے 100/0 جانا رنگ کا اثر مکمل ہٹاتا ہے۔ باریک ہلکے رنگوں کے لیے، جوڑا سفید یا کالا 25% سے نیچے رکھیں۔</p>
+<h3>ہلکے رنگ، سائے اور رنگتیں</h3>
+<p>ہلکا رنگ رنگ جمع سفید ہے: ہلکا، نرم، پیسٹل جھکا۔ سایہ رنگ جمع کالا ہے: گہرا اور بھاری۔ رنگت رنگ جمع سرمئی ہے: پرسکون، کم سیراب، اکثر زیادہ نفیس۔ تینوں ایک مرکب دور ہیں — سفید، کالا یا سرمئی دوسرا رنگ جوڑیں اور سلائیڈ کریں۔</p>
+<p>ایک برانڈ رنگ سے مکمل پیمانہ بنانا کلاسیکی استعمال ہے: پس منظر، سرحد، ہوور حالت اور متن کے لیے سفید سے 80/20، 60/40، 40/60 اور 20/80 ملائیں۔ HSL ہلکا پن قدریں تصدیق کرتی ہیں قدم برابر ہیں۔</p>
+<h3>تین اور چار رنگ ملانا</h3>
+<p>تیسرا رنگ مرکب کو سمت دینے دیتا ہے: نیلا جمع پیلا سرمئی سبز ہوا، لیکن تھوڑا خالص سبز جوڑنا اسے زندگی میں واپس کھینچتا ہے۔ چوتھا رنگ پیچیدہ اصل رنگتیں ملانے میں مدد کرتا ہے — جلد، لکڑی، پتھر — جو کبھی صرف دو روغن نہیں ہوتے۔</p>
+<p>ایک رنگ غالب رکھیں۔ جب چار رنگ برابر مشترکہ کریں، نتیجہ تقریباً ہمیشہ غیر جانبدار ہوتا ہے۔ ایک کو 50% یا زیادہ پر قیادت کرنے دیں اور باقی کو مصالحہ سمجھیں؛ وزن سطر آپ کو ایماندار رکھتی ہے کہ کون قیادت کر رہا ہے۔</p>
+<h3>نتیجہ پڑھنا: HEX، RGB، HSL</h3>
+<p>HEX وہ کوڈ ہے جو آپ سب سے زیادہ چسپاں کریں گے: CSS، ڈیزائن ٹول اور برانڈ شیٹ سب بولتے ہیں۔ RGB تب مفید ہے جب ٹول چینل قدریں مانگے، یا جب آپ ہاتھ سے آگے مرکب حساب کر رہے ہوں۔ HSL آپ کا ایڈجسٹمنٹ ڈائل ہے — وہی رنگت، ہلکے رنگ کے لیے زیادہ ہلکا پن، پرسکون نسخے کے لیے کم سیرابی۔</p>
+<p>کاپی بٹن HEX، RGB اور گریڈینٹ CSS ڈھانپتے ہیں۔ بڑے نمونے پر کلک کرنا HEX بھی کاپی کرتا ہے، کیونکہ وہی آپ نوے فیصد وقت لیتے ہیں۔</p>
+<h3>آپ کے مرکب سے گریڈینٹ</h3>
+<p>گریڈینٹ پیش نظارہ آپ کے رنگ سطر ترتیب میں بائیں سے دائیں رکھتا ہے اور ان کے درمیان ہموار ملاتا ہے۔ یہ آپ کے مرکب کا بصری ثبوت ہے: دو رنگ گریڈینٹ کا درمیان ٹھیک 50/50 مرکب ہے، اور مکمل پٹی درمیان کا ہر تناسب دکھاتی ہے۔</p>
+<p>گریڈینٹ CSS کاپی کرنا تیار پس منظر اصول دیتا ہے۔ بہاؤ غلط لگے تو رنگ ہٹا کر اور پھر جوڑ کر دوبارہ ترتیب دیں — صفحہ پس منظر کے لیے گہرا سے ہلکا عام طور پر ہلکا سے گہرا سے پرسکون پڑھتا ہے۔</p>
+<h3>ہدف رنگ ملانا</h3>
+<p>وہ رنگ ملانے کے لیے جو آپ دیکھ سکتے ہیں — تصویر میں لوگو، پینٹ نمونہ — اپنے پاس کے دو قریب ترین رنگوں سے شروع کریں، 50/50 ملائیں، اور HEX قدریں موازنہ کریں۔ پھر تناسب اس چینل کی طرف دھکیلیں جس کی کمی ہے: زیادہ سرخ چاہیے، سرخ رنگ کا حصہ بڑھائیں۔</p>
+<p>RGB سطر استعمال کر کے چینل بہ چینل کام کریں۔ یہ جلدی ملتا ہے: تین یا چار ایڈجسٹمنٹ عام طور پر ہدف کے چند قدموں کے اندر اترتی ہیں، جو زیادہ تر اسکرینوں پر آنکھ کے فیصلے سے قریب ہے۔</p>
+<h3>عملی مثال</h3>
+<p>ڈیزائنر کے پاس نیلا #2563EB بٹن ہے جو گرم فوٹوگرافی کے پاس بہت ٹھنڈا لگتا ہے۔ عنبر #F59E0B کا 25% ملانا اسے مدھم سلیٹ میں گرم کرتا ہے جو پھر بھی نیلا پڑھتا ہے لیکن تصاویر کے ساتھ آرام سے بیٹھتا ہے۔ اس دوران نیلے سے عنبر گریڈینٹ مرکزی پس منظر بنتا ہے۔</p>
+<p>ایک صفحہ، دو استعمال: انٹرفیس عنصر کے لیے مرکب، پس منظر کے لیے گریڈینٹ، اور دونوں کوڈ سیدھے اسٹائل شیٹ میں کاپی۔ یہی روزمرہ طریقہ کار ہے جس کے لیے یہ ٹول بنا ہے۔</p>
+<h3>ٹالنے کے قابل عام غلطیاں</h3>
+<ul>
+<li><strong>پینٹ رویہ توقع کرنا:</strong> اسکرینیں روشنی ملاتی ہیں؛ نیلا جمع پیلا زندہ سبز نہیں دے گا۔</li>
+<li><strong>مخالفوں کے برابر حصے:</strong> تکمیلی رنگ 50/50 پر سرمئی بناتے ہیں — تناسب جھکائیں یا تیسرا رنگ جوڑیں۔</li>
+<li><strong>وزن سطر نظر انداز کرنا:</strong> سلائیڈر اعداد حصے ہیں؛ معمول بنائے فیصد سچ ہیں۔</li>
+<li><strong>ایک اسکرین پر فیصلہ:</strong> رنگ نمائش کے درمیان بدلتے ہیں؛ اہم مرکب دوسرے آلے پر جانچیں۔</li>
+<li><strong>تضاد بھولنا:</strong> خوبصورت مرکب کو پھر بھی اوپر قابلِ مطالعہ متن چاہیے۔</li>
+<li><strong>غلط HEX لکھنا:</strong> چھ ہندسے استعمال کریں، یا تین — ٹول دوسرا کچھ مسترد کرتا ہے اور آپ کا رنگ رکھتا ہے۔</li>
+</ul>
+<h3>رازداری</h3>
+<p>آپ کے رنگ کبھی براؤزر نہیں چھوڑتے۔ ملانا آپ کے آلے پر حساب ہے؛ کوئی اپ لوڈ، اکاؤنٹ یا ذخیرہ نہیں، اور صفحہ بند کرنا پیلیٹ پھینک دیتا ہے۔ گاہک برانڈ رنگ اور غیر شائع شدہ ڈیزائن کام یہاں محفوظ ہیں۔</p>
+<p>کیونکہ سب مقامی ہے، کوئی حد بھی نہیں: جتنے امتزاج چاہیں ملائیں، جتنی بار چاہیں، مفت۔</p>
+<h3>برانڈ کام کے لیے عملی طریقہ کار</h3>
+<p>دو سرکاری برانڈ رنگوں سے شروع کریں اور انہیں 75/25، 50/50 اور 25/75 پر ملائیں۔ وہ تین درمیانی نقطے، ہر ایک کے ہلکے رنگ سمیت، عام طور پر ہر پس منظر، سرحد اور ہوور حالت ڈھانپتے ہیں جو ویب سائٹ کو چاہیے — سب ثابت طور پر برانڈ سے متعلق، کیونکہ وہ لفظی طور پر اسی سے بنے ہیں۔</p>
+<p>HEX کوڈ ان ناموں سے محفوظ کریں جو ان کا کردار بتائیں، صورت نہیں: برانڈ گہرا، برانڈ نرم، برانڈ نمایاں۔ جب پیلیٹ مہینوں بعد پھر دیکھا جائے، کردار نام اگلے ڈیزائنر کو بتاتے ہیں ہر مرکب کس لیے تھا، ٹھیک تناسب بھولنے کے بہت بعد۔</p>
+<p>مرکب تب تک مکمل نہیں جب تک اس پر متن قابلِ مطالعہ نہ ہو۔ پس منظر مرکب کالا جوڑ کر گہرا کریں، یا سفید سے ہلکا کریں، جب تک مرکزی متن تضاد رہنما اصول پاس کرے — پھر ٹھیک HEX درج کریں تاکہ قابلِ رسائی نسخہ ہی بھیجا جائے، قریبی چوک نہیں۔</p>
+<p>درمیانی رنگت مرکبوں سے محتاط رہیں: وہ کالے اور سفید دونوں متن کے لیے سب سے مشکل پس منظر ہیں۔ اگر 50/50 مرکب عجیب درمیان میں بیٹھے، تناسب جھکائیں جب تک وہ واضح ہلکا یا واضح گہرا ہونے کے لیے پابند ہو۔</p>
+<p>بہترین مرکب متعلقہ رنگوں سے شروع ہوتے ہیں: دو برانڈ رنگ، یا تصویر کا رنگ اور اس کا تکمیلی، یا ایک خاندان کی رنگتیں۔ مکمل بے ترتیب رنگ ملانا عام طور پر پھیکے غیر جانبدار دیتا ہے، جبکہ رنگ چکر پر قریبی رنگ زندہ درمیانی نقطے دیتے ہیں جو فوراً استعمال کے قابل ہیں۔</p>
+<p>کہاں سے شروع کریں نہ جانیں تو بے ترتیب پیلیٹ کئی بار استعمال کریں جب تک امتزاج نظر نہ پکڑے، پھر ایک رنگ مقرر کریں اور باقی اس کے آس پاس بدلیں۔ تدریجی مقرری کے ساتھ بے ترتیب تلاش الہام تلاش کرتے وقت منظم اندازے سے تیز ہے۔</p>
+</div>
+<div class="related"><h2>متعلقہ ٹولز</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>کلر پکر</h3><p>کوئی بھی رنگ بصری طور پر چنیں اور کاپی کے لیے فوراً HEX اور RGB ویلیوز حاصل کریں۔ مفت۔</p></a><a class="tool-card" href="./gradient-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>گریڈینٹ جنریٹر</h3><p>لائیو پری ویو اور کاپی کرنے کے قابل کوڈ کے ساتھ CSS گریڈینٹ ڈیزائن کریں۔ مفت۔</p></a><a class="tool-card" href="./random-color.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-color"/></svg></div><h3>بے ترتیب رنگ پیلیٹ</h3><p>ایک کلک میں خوبصورت بے ترتیب رنگ پیلیٹس بنائیں؛ کاپی کرنے کے لیے کسی بھی رنگ پر کلک کریں۔ مفت۔</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخری اپ ڈیٹ: 11 دسمبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> مفت پرائیویسی ٹولز</h4><p>90 مفت آن لائن ٹولز۔ بغیر سائن اپ — سب کچھ آپ کے براؤزر میں چلتا ہے۔</p></div>
+<div><h4>مقبول</h4><a href="./image-compressor.html.html">تصویر کمپریسر</a><a href="./word-counter.html.html">الفاظ کاؤنٹر</a><a href="./password-generator.html.html">پاس ورڈ جنریٹر</a><a href="./pdf-merger.html.html">PDF ضم کریں</a><a href="./age-calculator.html.html">عمر کیلکولیٹر</a></div>
+<div><h4>سائٹ</h4><a href="../index.html">ہوم</a><a href="../index.html#tools">تمام ٹولز</a><a href="../about.html">ہمارے بارے میں</a><a href="../faq.html">اکثر پوچھے جانے والے سوالات</a><a href="../blog.html">بلاگ</a><a href="../contact.html">رابطہ کریں</a><a href="../request.html">ٹول کی درخواست</a><a href="../privacy.html">پرائیویسی</a><a href="../terms.html">استعمال کی شرائط</a><a href="../disclaimer.html">دستبرداری</a></div>
+</div>
+<div class="foot-note">© 2026 مفت پرائیویسی ٹولز — تمام ٹولز آپ کے براؤزر میں 100% چلتے ہیں۔<br>تیار کردہ <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"colorLabel": "رنگ", "ratioLabel": "تناسب", "remove": "ہٹائیں", "badHex": "وہ درست HEX کوڈ نہیں ہے۔ #2563EB یا #36B جیسی صورت استعمال کریں۔", "maxColors": "آپ چار رنگ تک ملا سکتے ہیں۔ دوسرا جوڑنے سے پہلے ایک ہٹائیں۔", "randomDone": "بے ترتیب پیلیٹ لگایا گیا۔ سلائیڈر ذوق کے مطابق ایڈجسٹ کریں۔", "weightsLabel": "مرکب", "copied": "{c} کلپ بورڈ پر کاپی ہوا۔", "copyFail": "کاپی ناکام — کوڈ منتخب کر کے خود کاپی کریں۔"};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('cm-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hexOf(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function parseHex(h){
+  h=h.trim().replace(/^#/,'');
+  if(/^[0-9a-fA-F]{3}$/.test(h))h=h.split('').map(function(c){return c+c;}).join('');
+  if(!/^[0-9a-fA-F]{6}$/.test(h))return null;
+  return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)];
+}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+var colors=[{hex:'#2563EB',ratio:50},{hex:'#F59E0B',ratio:50}];
+var mixed=null;
+function render(){
+  var wrap=$('cm-rows');wrap.innerHTML='';
+  colors.forEach(function(c,i){
+    var row=document.createElement('div');row.className='t-colorrow';
+    row.innerHTML='<input type="color" value="'+c.hex+'" aria-label="'+S.colorLabel+' '+(i+1)+'">'+
+      '<input type="text" class="t-mono" dir="ltr" value="'+c.hex+'" maxlength="7" aria-label="HEX">'+
+      '<input type="range" min="0" max="100" value="'+c.ratio+'" aria-label="'+S.ratioLabel+'">'+
+      '<span class="t-mono" style="min-width:52px">'+c.ratio+'%</span>'+
+      (colors.length>2?'<button class="btn secondary" type="button">'+S.remove+'</button>':'');
+    var picker=row.querySelector('input[type=color]'), text=row.querySelector('input[type=text]'),
+        range=row.querySelector('input[type=range]'), pct=row.querySelector('span'),
+        rm=row.querySelector('button');
+    picker.addEventListener('input',function(){c.hex=picker.value.toUpperCase();text.value=c.hex;update();});
+    text.addEventListener('change',function(){
+      var p=parseHex(text.value);
+      if(!p){status(S.badHex,true);text.value=c.hex;return;}
+      c.hex=hexOf(p[0],p[1],p[2]);picker.value=c.hex;text.value=c.hex;status('');update();
+    });
+    range.addEventListener('input',function(){c.ratio=parseInt(range.value);pct.textContent=c.ratio+'%';update();});
+    if(rm)rm.addEventListener('click',function(){colors.splice(i,1);render();update();});
+    wrap.appendChild(row);
+  });
+  $('cm-add').disabled=colors.length>=4;
+}
+function update(){
+  var total=colors.reduce(function(a,c){return a+c.ratio;},0);
+  var weights=colors.map(function(c){return total?c.ratio/total:1/colors.length;});
+  var r=0,g=0,b=0;
+  colors.forEach(function(c,i){var p=parseHex(c.hex);r+=p[0]*weights[i];g+=p[1]*weights[i];b+=p[2]*weights[i];});
+  mixed={r:r,g:g,b:b,hex:hexOf(r,g,b),rgb:'rgb('+Math.round(r)+', '+Math.round(g)+', '+Math.round(b)+')',hsl:hsl(r,g,b)};
+  $('cm-big').style.background=mixed.hex;
+  $('cm-table').innerHTML=
+    '<tr><th>HEX</th><td class="t-mono">'+mixed.hex+'</td></tr>'+
+    '<tr><th>RGB</th><td class="t-mono">'+mixed.rgb+'</td></tr>'+
+    '<tr><th>HSL</th><td class="t-mono">'+mixed.hsl+'</td></tr>'+
+    '<tr><th>'+S.weightsLabel+'</th><td class="t-mono">'+colors.map(function(c,i){return c.hex+' '+Math.round(weights[i]*100)+'%';}).join(' + ')+'</td></tr>';
+  var grad='linear-gradient(90deg, '+colors.map(function(c){return c.hex;}).join(', ')+')';
+  $('cm-grad').style.background=grad;
+  $('cm-css').textContent='background: '+grad+';';
+  mixed.css='background: '+grad+';';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+$('cm-add').addEventListener('click',function(){
+  if(colors.length>=4){status(S.maxColors,true);return;}
+  var pool=['#16A34A','#DC2626','#9333EA','#0891B2','#DB2777'];
+  colors.push({hex:pool[Math.floor(Math.random()*pool.length)],ratio:50});
+  render();update();
+});
+$('cm-random').addEventListener('click',function(){
+  colors=colors.map(function(){return{hex:hexOf(Math.random()*255,Math.random()*255,Math.random()*255),ratio:20+Math.floor(Math.random()*61)};});
+  render();update();status(S.randomDone);
+});
+$('cm-big').addEventListener('click',function(){if(mixed)copy(mixed.hex);});
+$('cm-copy-hex').addEventListener('click',function(){if(mixed)copy(mixed.hex);});
+$('cm-copy-rgb').addEventListener('click',function(){if(mixed)copy(mixed.rgb);});
+$('cm-copy-css').addEventListener('click',function(){if(mixed)copy(mixed.css);});
+render();update();
+})();
+
+</script>
+</body></html>

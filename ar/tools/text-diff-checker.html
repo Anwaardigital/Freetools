@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدقق فروق نص مجاني — قارن نصين سطرًا بسطر | أدوات الخصوصية المجانية</title>
+<meta name="description" content="قارن نصين وشاهد بالضبط ما تغير: الأسطر المضافة والمحذوفة، وإبراز على مستوى الكلمة، ونسبة التشابه والإحصائيات. مجاني وخاص ويعمل في متصفحك.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مدقق فروق نص مجاني — قارن نصين سطرًا بسطر | أدوات الخصوصية المجانية">
+<meta property="og:description" content="قارن نصين وشاهد بالضبط ما تغير: الأسطر المضافة والمحذوفة، وإبراز على مستوى الكلمة، ونسبة التشابه والإحصائيات. مجاني وخاص ويعمل في متصفحك.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/text-diff-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/text-diff-checker.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.df-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.df-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.df-stat b{display:block;font-size:22px;color:#2563eb}
+.df-stat span{font-size:12px;color:var(--muted)}
+body.dark .df-stat{background:#0f172a}
+.df-result{border:1px solid var(--border);border-radius:10px;overflow:auto;margin:12px 0;font-family:monospace;font-size:14px;line-height:1.6}
+.df-line{padding:2px 10px;white-space:pre-wrap;word-break:break-word}
+.df-add{background:#dcfce7}.df-del{background:#fee2e2}.df-same{color:var(--muted)}
+body.dark .df-add{background:#14532d}body.dark .df-del{background:#7f1d1d}
+.df-add mark{background:#86efac;color:inherit;padding:0 1px;border-radius:2px}
+.df-del mark{background:#fca5a5;color:inherit;padding:0 1px;border-radius:2px}
+.df-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "مدقق فروق النص",
+      "url": "https://freetools.anwaardigital.com/ar/tools/text-diff-checker.html",
+      "description": "قارن نصين وشاهد بالضبط ما تغير: الأسطر المضافة والمحذوفة، وإبراز على مستوى الكلمة، ونسبة التشابه والإحصائيات. مجاني وخاص ويعمل في متصفحك.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل مدقق فروق النص هذا مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. المقارنة والتبديل ونسخ الفرق كلها مجانية، دون تسجيل ودون حد لأحجام النص العادية. كل شيء يعمل في متصفحك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل ترفع نصوصي إلى أي مكان؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. المقارنة تحدث بالكامل في متصفحك بلغة JavaScript. نصوصك لا ترسل أبدًا إلى خادم ولا تخزن ولا تشارك — آمن للعقود والمسودات والمستندات الخاصة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف تعمل المقارنة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تقسم الأداة النصين إلى أسطر وتجد أطول تسلسل مشترك من الأسطر بخوارزمية LCS — الفكرة نفسها خلف أنظمة التحكم بالإصدارات مثل Git. الأسطر في النص الثاني فقط إضافات؛ والأسطر في الأول فقط حذف."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا تعني الألوان؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "الأسطر الخضراء بعلامة + أضيفت في النص المتغير. الأسطر الحمراء بعلامة − حذفت من الأصلي. الأسطر الرمادية متطابقة في كليهما. الكلمات المبرزة داخل سطر تظهر بالضبط الكلمات التي تغيرت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما نسبة التشابه؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تعتمد على الأسطر دون تغيير: ضعف عدد الأسطر المتطابقة مقسومًا على مجموع الأسطر في النصين. 100٪ تعني متطابقين؛ 50٪ تعني تقريبًا نصف الأسطر تتطابق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يفعل تجاهل المسافات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تقارن الأسطر بعد ضغط سلاسل المسافات وعلامات الجدولة وتقليم الأطراف، لذا لا يظهر الكود المعاد إزاحته أو النص المنسوخ بمسافات زائدة كمتغير."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يفعل تجاهل حالة الأحرف؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يحول النصان إلى أحرف صغيرة قبل المقارنة، لذا لا تبلغ التغييرات التي تؤثر فقط في الكتابة بالأحرف الكبيرة — تحول \"Hello\" إلى \"hello\" — كفروق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني مقارنة الكود بهذه الأداة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. مقارنة الكود أحد استخداماتها الرئيسية. شغل تجاهل المسافات إذا تغيرت المسافة البادئة، وسيظهر الإبراز على مستوى الكلمة بالضبط الرموز التي تغيرت في كل سطر."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم نصًا يمكنني مقارنته؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آلاف الأسطر تقارن فورًا. المدخلات الضخمة جدًا — حيث يتجاوز حاصل ضرب عددي الأسطر نحو أربعة ملايين — ترفض برسالة، لأن جدول المقارنة سيكون كبيرًا جدًا للمتصفح. قارن مثل هذه الملفات في أقسام."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني نسخ النتيجة أو مشاركتها؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. نسخ الفرق يضع نسخة نصية عادية في حافظتك مع + للأسطر المضافة و− للمحذوفة ومسافتين لغير المتغيرة، جاهزة للصق في بريد أو محادثة أو مستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا تظهر فقرة منقولة كمحذوفة ومضافة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خوارزمية LCS تطابق الأسطر بالترتيب. فقرة نقلت إلى مكان مختلف لا تستطيع التطابق في موضعها الجديد دون كسر الترتيب، لذا تظهر حذفًا في المكان القديم وإضافة في الجديد — السلوك نفسه في Git diff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل مع العربية والأردية ولغات أخرى؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تقارن الأسطر والكلمات كنص مهما كان الخط — العربية والأردية والهندية والتركية والفارسية والإنجليزية كلها تعمل، بما في ذلك النص من اليمين إلى اليسار."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> أدوات الخصوصية المجانية</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">الرئيسية</a><a href="../index.html#tools">كل الأدوات</a><a href="../about.html">حول الموقع</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../blog.html">المدونة</a><a href="../contact.html">تواصل معنا</a><a href="../privacy.html">الخصوصية</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">الرئيسية</a> / أدوات النص / مدقق فروق النص</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg> مدقق فروق النص</h1><p>الصق نسختين من نص وشاهد كل فرق: الأسطر المضافة بالأخضر والمحذوفة بالأحمر والكلمات المتغيرة مبرزة، مع درجة تشابه وإحصائيات كاملة. مجاني وخاص — لا شيء يرفع.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="text-diff-checker">
+<div class="row">
+<div class="field"><label for="df-a">النص الأصلي</label><textarea id="df-a" rows="10" placeholder="الصق النص الأول (الأصلي) هنا…"></textarea></div>
+<div class="field"><label for="df-b">النص المتغير</label><textarea id="df-b" rows="10" placeholder="الصق النص الثاني (المتغير) هنا…"></textarea></div>
+</div>
+<div class="field"><label>الخيارات</label><div class="checks"><label><input type="checkbox" id="df-ws"> تجاهل فروق المسافات</label> <label><input type="checkbox" id="df-case"> تجاهل حالة الأحرف</label></div></div>
+<div class="btn-row"><button class="btn" type="button" id="df-compare">مقارنة النصين</button><button class="btn secondary" type="button" id="df-swap">تبديل</button><button class="btn secondary" type="button" id="df-sample">تجربة مثال</button><button class="btn secondary" type="button" id="df-clear">مسح</button><button class="btn secondary" type="button" id="df-copy" disabled>نسخ الفرق</button></div>
+<p class="df-status" id="df-status" aria-live="polite"></p>
+<div id="df-out" style="display:none"><h3 style="margin-top:20px">الإحصائيات</h3><div class="df-stats" id="df-stats"></div>
+<h3>الفروق</h3><div class="df-result" id="df-result"></div></div>
+</div>
+<div class="howto"><h2>كيفية الاستخدام</h2><ol><li>الصق النسخة الأولى في مربع <strong>النص الأصلي</strong> — مسودة قديمة أو عقد أو كود أو مقال أو أي نص تريد مقارنته.</li><li>الصق النسخة الثانية في مربع <strong>النص المتغير</strong>. فواصل الأسطر مهمة: المقارنة تعمل سطرًا بسطر، لذا حافظ على بنية الأسطر نفسها في المربعين.</li><li>حدد <strong>تجاهل فروق المسافات</strong> إذا لم يجب أن تحسب المسافات الزائدة أو المسافة البادئة تغييرات — مفيد للكود والنص المنسوخ.</li><li>حدد <strong>تجاهل حالة الأحرف</strong> إذا وجب اعتبار "Hello" و"hello" الكلمة نفسها.</li><li>اضغط <strong>مقارنة النصين</strong>. الأسطر الخضراء أضيفت والحمراء حذفت والرمادية دون تغيير.</li><li>داخل السطر المتغير <strong>تبرز</strong> الكلمات التي تغيرت بالضبط، لتكتشف كلمة واحدة متغيرة في جملة طويلة.</li><li>اقرأ <strong>الإحصائيات</strong>: نسبة التشابه والأسطر والكلمات المضافة أو المحذوفة وصافي تغير الأحرف.</li><li>استخدم <strong>تبديل</strong> لعكس المقارنة، و<strong>نسخ الفرق</strong> لنسخ النتيجة بعلامتي + و−، أو <strong>مسح</strong> للبدء من جديد.</li></ol></div>
+<div class="faq"><h2>الأسئلة الشائعة</h2><details><summary>هل مدقق فروق النص هذا مجاني؟</summary><p>نعم. المقارنة والتبديل ونسخ الفرق كلها مجانية، دون تسجيل ودون حد لأحجام النص العادية. كل شيء يعمل في متصفحك.</p></details><details><summary>هل ترفع نصوصي إلى أي مكان؟</summary><p>لا. المقارنة تحدث بالكامل في متصفحك بلغة JavaScript. نصوصك لا ترسل أبدًا إلى خادم ولا تخزن ولا تشارك — آمن للعقود والمسودات والمستندات الخاصة.</p></details><details><summary>كيف تعمل المقارنة؟</summary><p>تقسم الأداة النصين إلى أسطر وتجد أطول تسلسل مشترك من الأسطر بخوارزمية LCS — الفكرة نفسها خلف أنظمة التحكم بالإصدارات مثل Git. الأسطر في النص الثاني فقط إضافات؛ والأسطر في الأول فقط حذف.</p></details><details><summary>ماذا تعني الألوان؟</summary><p>الأسطر الخضراء بعلامة + أضيفت في النص المتغير. الأسطر الحمراء بعلامة − حذفت من الأصلي. الأسطر الرمادية متطابقة في كليهما. الكلمات المبرزة داخل سطر تظهر بالضبط الكلمات التي تغيرت.</p></details><details><summary>ما نسبة التشابه؟</summary><p>تعتمد على الأسطر دون تغيير: ضعف عدد الأسطر المتطابقة مقسومًا على مجموع الأسطر في النصين. 100٪ تعني متطابقين؛ 50٪ تعني تقريبًا نصف الأسطر تتطابق.</p></details><details><summary>ماذا يفعل تجاهل المسافات؟</summary><p>تقارن الأسطر بعد ضغط سلاسل المسافات وعلامات الجدولة وتقليم الأطراف، لذا لا يظهر الكود المعاد إزاحته أو النص المنسوخ بمسافات زائدة كمتغير.</p></details><details><summary>ماذا يفعل تجاهل حالة الأحرف؟</summary><p>يحول النصان إلى أحرف صغيرة قبل المقارنة، لذا لا تبلغ التغييرات التي تؤثر فقط في الكتابة بالأحرف الكبيرة — تحول &quot;Hello&quot; إلى &quot;hello&quot; — كفروق.</p></details><details><summary>هل يمكنني مقارنة الكود بهذه الأداة؟</summary><p>نعم. مقارنة الكود أحد استخداماتها الرئيسية. شغل تجاهل المسافات إذا تغيرت المسافة البادئة، وسيظهر الإبراز على مستوى الكلمة بالضبط الرموز التي تغيرت في كل سطر.</p></details><details><summary>كم نصًا يمكنني مقارنته؟</summary><p>آلاف الأسطر تقارن فورًا. المدخلات الضخمة جدًا — حيث يتجاوز حاصل ضرب عددي الأسطر نحو أربعة ملايين — ترفض برسالة، لأن جدول المقارنة سيكون كبيرًا جدًا للمتصفح. قارن مثل هذه الملفات في أقسام.</p></details><details><summary>هل يمكنني نسخ النتيجة أو مشاركتها؟</summary><p>نعم. نسخ الفرق يضع نسخة نصية عادية في حافظتك مع + للأسطر المضافة و− للمحذوفة ومسافتين لغير المتغيرة، جاهزة للصق في بريد أو محادثة أو مستند.</p></details><details><summary>لماذا تظهر فقرة منقولة كمحذوفة ومضافة؟</summary><p>خوارزمية LCS تطابق الأسطر بالترتيب. فقرة نقلت إلى مكان مختلف لا تستطيع التطابق في موضعها الجديد دون كسر الترتيب، لذا تظهر حذفًا في المكان القديم وإضافة في الجديد — السلوك نفسه في Git diff.</p></details><details><summary>هل يعمل مع العربية والأردية ولغات أخرى؟</summary><p>نعم. تقارن الأسطر والكلمات كنص مهما كان الخط — العربية والأردية والهندية والتركية والفارسية والإنجليزية كلها تعمل، بما في ذلك النص من اليمين إلى اليسار.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>مدقق فروق النص — الدليل الكامل</h2>
+<h3>ما مدقق فروق النص؟</h3><p>مدقق فروق النص يقارن نسختين من نص ويظهر بالضبط ما تغير بينهما. بدلًا من قراءة النسختين جنبًا إلى جنب والصيد عن الفروق بعينيك — بطيء ومتعب ومعرض للخطأ — تقوم الأداة بالصيد عنك: الأسطر المضافة تظهر بالأخضر والمحذوفة بالأحمر والتي بقيت كما هي تبهت في الخلفية. ما يبقى صورة واضحة وصادقة للتغيير.</p><p>يستخدم الكتاب مدققي الفروق لرؤية ما غيره محرر في مسودتهم. يستخدمها المبرمجون لمراجعة تغييرات الكود قبل الالتزام. يقارن المحامون وأصحاب الأعمال نسخ العقود لاكتشاف بند غير بهدوء. يتحقق الطلاب مما تغير بين مسودتين لمقال. كلما كان السؤال ما المختلف بين هذين النصين، كان الفرق أسرع إجابة موثوقة.</p><h3>كيف تعمل المقارنة سطرًا بسطر</h3><p>تبدأ المقارنة بتقسيم كل نص إلى أسطر. ثم تبحث الأداة عن أطول تسلسل أسطر يظهر في النصين بالترتيب نفسه — يسمي علماء الحاسوب هذا أطول تسلسل فرعي مشترك أو LCS. تلك الأسطر المتطابقة هي العمود الفقري دون تغيير للمستند. كل ما في الأصلي ليس جزءًا من ذلك العمود حذف؛ وكل ما في النص المتغير ليس جزءًا منه أضيف.</p><p>هذه الفكرة الأساسية نفسها التي يستخدمها Git، نظام التحكم بالإصدارات خلف معظم البرمجيات، وأمر diff الذي يشحن مع الأنظمة الشبيهة بـUnix منذ عقود. لأن الخوارزمية تحترم الترتيب، تفهم البنية: أدخل فقرة في الوسط فتظهر تلك الفقرة فقط كمضافة، بينما كل ما بعدها ما يزال يتطابق. مقارنة ساذجة تتحقق فقط من السطر 1 مقابل السطر 1 والسطر 2 مقابل السطر 2 ستبلغ عن بقية المستند كلها كمتغيرة.</p><h3>إبراز على مستوى الكلمة داخل الأسطر المتغيرة</h3><p>فرق مستوى السطر وحده قد يخفي تغييرات صغيرة لكن مهمة. إذا تغيرت كلمة واحدة داخل جملة طويلة — سعر أو تاريخ أو اسم أو كلمة نفي أدخلت بهدوء — يظهر السطر كله كمحذوف ومضاف، وما تزال عليك إيجاد الفرق بنفسك. لهذا تذهب هذه الأداة مستوى أعمق: عندما يجلس سطر محذوف وسطر مضاف جنبًا إلى جنب، تقارنهما كلمة بكلمة وتبرز فقط الكلمات التي تغيرت فعلًا.</p><p>طريقة LCS نفسها تعمل مجددًا على مستوى الكلمة، مقسمة الأسطر إلى كلمات ومسافات. الكلمات الموجودة فقط في السطر القديم تبرز بالأحمر؛ والموجودة فقط في الجديد بالأخضر. سعر متغير أو اسم مبدل يقفز فورًا، حتى في فقرة كثيفة من نص قانوني أو تقني.</p><h3>قراءة الإحصائيات</h3><p>فوق الفرق تلخص لوحة الإحصائيات التغيير رقميًا. التشابه هو الرقم الرئيسي: ضعف الأسطر دون تغيير مقسومًا على مجموع الأسطر في النصين، كنسبة مئوية. نصان متطابقان يسجلان 100٪. تحرير خفيف قد يسجل 95٪. إعادة كتابة كاملة تسجل قرب الصفر. إنها طريقة سريعة للحكم ما إذا كنت تنظر إلى تعديل صغير أو تحول.</p><p>الأسطر المضافة والمحذوفة تعد أسطرًا كاملة، بينما الكلمات المضافة والمحذوفة تجري المقارنة نفسها على مستوى الكلمة عبر النص الكامل، ملتقطة التحريرات داخل الأسطر. الأحرف المضافة والمحذوفة تظهر صافي تغير الحجم — كم النص الجديد أطول أو أقصر إجمالًا. معًا تجيب هذه الأرقام عن الأسئلة العملية: كم حجم هذا التغيير، وهل هو غالبًا إضافات أم حذف أم إعادة كتابة؟</p><h3>تجاهل المسافات: عندما لا يجب أن تحسب المسافات</h3><p>فروق المسافات هي المصدر الأكثر شيوعًا للإنذارات الكاذبة في فرق. يعاد إزاحة الكود بمحرر، ويكتسب نص منسوخ من PDF مسافات مزدوجة، وتتسلل مسافة زائدة إلى نهاية سطر — وفجأة تبلغ عشرات الأسطر كمتغيرة بينما لم يتحرك شيء ذو معنى. خيار تجاهل المسافات يضغط سلاسل المسافات وعلامات الجدولة إلى واحدة ويقلم نهايات الأسطر قبل المقارنة، لذا تبقى تغييرات المحتوى الحقيقية فقط.</p><p>شغله عند مقارنة كود أعيد تنسيقه أو نص لصق من مصادر مختلفة أو مستندات حولت بين تنسيقات. اتركه مغلقًا عندما تكون المسافات نفسها هي المحتوى — الشعر أو الجداول المنسقة أو التحقق ما إذا كان ملف يستخدم علامات جدولة أو مسافات.</p><h3>تجاهل حالة الأحرف: عندما لا يجب أن تحسب الكتابة الكبيرة</h3><p>خيار تجاهل حالة الأحرف يحول النصين إلى أحرف صغيرة قبل المقارنة، لذا تحسب "The" و"the" أو "IBAN" و"iban" الكلمة نفسها. هذا مفيد عندما مر مستند بأداة غيرت الكتابة الكبيرة، أو عند مقارنة عناوين أعيد تصميمها، أو عندما لا تهتم ببساطة بالحالة للمهمة الحالية.</p><p>مثل المسافات، إنه قرار تقديري. للعقود والكود قد تهم الحالة — متغير أعيدت تسميته من total إلى Total تغيير حقيقي في معظم اللغات. لمسودات النثر وقوائم البيانات، تجاهل الحالة يزيل عادة الضوضاء ويترك التغييرات التي تريد مراجعتها فعلًا.</p><h3>مقارنة العقود والمستندات المهمة</h3><p>قليل من استخدامات مدقق الفروق أهم من مقارنة العقود. عندما يعيد طرف مقابل اتفاقية منقحة، نادرًا ما تعلن التغييرات كاملة. بند لين هنا وموعد نهائي نقل هناك وسقف مسؤولية خفض بهدوء — قراءة المستند كله مجددًا والثقة بذاكرتك للأصلي هي بالضبط كيف تتسلل مثل هذه التغييرات. لصق النسختين في مدقق فروق يجعل كل سطر متغير مرئيًا في ثوانٍ.</p><p>الإبراز على مستوى الكلمة قيم خاصة هنا: رقم واحد متغير في شرط دفع أو كلمة نفي محذوفة في التزام تبرز باللون. لأن هذه الأداة تعمل بالكامل في متصفحك، نص العقد لا يغادر جهازك أبدًا — نقطة مهمة للمستندات السرية التي يجب ألا تلصق في خادم غريب.</p><h3>مقارنة الكود وملفات الإعدادات</h3><p>يعيش المبرمجون في الفروق. قبل الالتزام، مراجعة ما تغير فعلًا تلتقط عبارات تصحيح تركت خلفًا وتحريرات عرضية وتجارب نصف منتهية. هذا المدقق مفيد عندما لديك نسختان من ملف خارج مستودع Git — ملف إعدادات من خادم ونسختك المحلية، أو مقتطف من منتدى ونسختك المعدلة، أو مخرجات تشغيلين لنص برمجي.</p><p>للكود جرب تجاهل المسافات عندما أعاد منسق إزاحة كل شيء، وتذكر أن دالة منقولة ستظهر حذفًا زائد إضافة. زر نسخ الفرق ينتج تنسيق + و− المألوف، جاهزًا للصق في محادثة أو تقرير مشكلة أو تعليق مراجعة كود.</p><h3>فحص المقالات والمقالات والمسودات المحررة</h3><p>يستطيع الكتاب والطلاب رؤية بالضبط ما غيره محرر أو معلم أو متعاون. الصق مسودتك المقدمة كأصلي والنسخة المعادة كنص متغير: كل جملة أعيدت صياغتها وفقرة محذوفة واقتراح مدخل يظهر باللون. يحول ملاحظات غامضة إلى قائمة ملموسة من التحريرات تستطيع قبولها أو رفضها أو التعلم منها.</p><p>يساعد أيضًا في تنقيحاتك الخاصة. قارن مسودة الأمس بمسودة اليوم لتأكيد أن إعادة الكتابة حسنت فعلًا القسم الضعيف — ولم تحذف عرضًا فقرة قصدت الاحتفاظ بها. درجة التشابه تخبرك بنظرة ما إذا حررت بخفة أو أعدت الكتابة بثقل.</p><h3>لماذا يظهر النص المنقول كمحذوف ومضاف</h3><p>يفاجأ المستخدمون الجدد أحيانًا عندما تظهر فقرة نقلت ببساطة مرتين — مرة بالأحمر ومرة بالأخضر. هذا ليس خطأ؛ هكذا تعمل المقارنة المحترمة للترتيب. عمود LCS الفقري يطابق الأسطر بالتسلسل، لذا كتلة تقفز إلى موضع جديد لا تستطيع أن تكون جزءًا من العمود في المكانين. تبلغ الخوارزمية عن الحد الأدنى الصادق: هذه الأسطر غادرت هنا وهذه الأسطر وصلت هناك.</p><p>Git وكل أداة فرق قياسية تتصرف بالطريقة نفسها. إذا احتجت فقط معرفة ما إذا كان المحتوى نفسه موجودًا في مكان ما في النصين، قارن نسخًا مرتبة من الأسطر بدلًا من ذلك. لكن لفهم كيف تطور مستند — وهو عادة السؤال الحقيقي — عرض الحذف زائد الإضافة هو الصحيح والمألوف.</p><h3>الحدود: نصوص كبيرة جدًا</h3><p>مقارنة LCS تبني جدولًا حجمه عدد أسطر نص مضروبًا في عدد أسطر الآخر. لآلاف الأسطر هذا جيد وفوري. للمدخلات الضخمة — قل ملفين من عشرة آلاف سطر لكل منهما — سيحتاج الجدول مئة مليون خلية، ما سيجمد علامة تبويب المتصفح أو يعطلها. ترفض هذه الأداة مثل هذه المدخلات برسالة واضحة بدلًا من التعليق.</p><p>عمليًا قارن الملفات الكبيرة في أقسام: فصلًا بفصل، أو المنطقة التي تشك أنها تغيرت. إذا كنت تفرق ملفات ضخمة بانتظام فأداة سطح مكتب مثل Git أو تطبيق فرق مخصص هي الأداة الصحيحة. للمستندات والمسودات والعقود وملفات الكود اليومية، مقارنة المتصفح هنا أسرع من كافية.</p><h3>الخصوصية: نصوصك لا تغادر المتصفح أبدًا</h3><p>النصان والمقارنة والنتيجة موجودة فقط في علامة تبويب متصفحك. لا شيء يرفع أو يخزن على خادم أو يشارك. هذا يجعل هذا المدقق آمنًا للمستندات نفسها حيث يهم الفرق أكثر: العقود والمخطوطات غير المنشورة والمراسلات الخاصة وملفات الإعدادات المجاورة لبيانات الاعتماد ومواد الامتحان.</p><p>أغلق علامة التبويب فتختفي النصوص. الطريقة الوحيدة لمغادرة أي شيء هي ضغط نسخ الفرق ولصقه في مكان ما بنفسك. مجاني وخاص وفوري هو بالضبط ما يجب أن تكون عليه أداة يومية صغيرة كهذه.</p><h3>أمثلة عملية من الحياة اليومية</h3><p>تخيل أنك تدير متجرًا صغيرًا وعدلت وصف منتج وقائمة أسعار على موقعك. بدلًا من إعادة قراءة الصفحة كلها للتحقق من عدم حذف سطر بالخطأ، الصق النسخة القديمة والجديدة هنا وسترى فورًا الأسطر التي تغيرت والأسعار التي تحركت والفقرات التي بقيت كما هي. ينطبق الأمر نفسه على رسالة بريد مهمة أعيدت صياغتها قبل الإرسال، أو سيرة ذاتية حدثتها لعدة وظائف، أو قائمة مهام أعدت ترتيبها في نهاية الأسبوع. في كل حالة يحول الفرق سؤالًا غامضًا عما تغير إلى قائمة دقيقة تستطيع مراجعتها في دقيقة واحدة واتخاذ قرار بشأنها بثقة، دون الاعتماد على ذاكرتك أو تخمينك أو قراءة متعبة للنصين كاملين مرة أخرى من البداية إلى النهاية.</p><p>يعمل الأسلوب نفسه للمعلمين الذين يقارنون إجابات الطلاب بنموذج، والمترجمين الذين يتحققون من أن فقرة لم تسقط أثناء الترجمة، والفرق التي تراجع ملاحظات اجتماع قبل اعتمادها. عندما يشارك زميل نسخة منقحة من خطة أو جدول أو إعلان، يظهر الفرق الإضافات والحذف والتعديلات الصغيرة التي قد تفوتها العين، مثل تاريخ تغير أو رقم هاتف صحح أو اسم حذف. ولأن كل شيء يحدث في متصفحك، تستطيع مقارنة مستندات حساسة بأمان، ثم نسخ الفرق إلى رسالة أو تقرير إذا احتجت مشاركة ملخص التغييرات مع فريقك أو عميلك أو أستاذك بسرعة ووضوح تامين ودون أي جهد إضافي يذكر.</p><p>نصيحة أخيرة: اجعل المقارنة عادة قبل إرسال أي مستند مهم أو نشر أي تحديث. احتفظ بالنسخة السابقة، والصق النسختين، واقرأ الأسطر الملونة فقط؛ ستكتشف الحذف العرضي والأرقام المتغيرة والجمل المكررة قبل أن تصل إلى القارئ. وإذا كنت تعمل مع فريق، شارك الفرق المنسوخ مع تعليق قصير يشرح سبب التغيير، فيفهم الجميع ما حدث دون فتح ملفين ومقارنتهما يدويًا. دقائق قليلة من هذه المراجعة توفر ساعات من تصحيح الأخطاء لاحقًا، وتمنحك ثقة أن النسخة التي تنشرها هي فعلًا النسخة التي قصدتها بكل تفاصيلها الصغيرة والكبيرة على حد سواء في كل مرة.</p></div>
+<div class="related"><h2>أدوات ذات صلة</h2><div class="grid"><a class="tool-card" href="./word-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-word-counter"/></svg></div><h3>عداد الكلمات</h3><p>عد الكلمات والحروف والجمل ووقت القراءة في الوقت الحقيقي أثناء الكتابة. مجاني.</p></a><a class="tool-card" href="./character-counter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-character-counter"/></svg></div><h3>عداد الحروف</h3><p>احصل على عدد مباشر للحروف والأسطر ودون فراغات لأي نص تكتبه أو تلصقه. مجاني.</p></a><a class="tool-card" href="./case-converter.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-case-converter"/></svg></div><h3>محول حالة النص</h3><p>حول النص إلى أحرف كبيرة وصغيرة وحالة العناوين وغيرها بنقرة واحدة. مجاني.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخر تحديث: 11 ديسمبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> أدوات الخصوصية المجانية</h4><p>90 أداة مجانية على الإنترنت. دون تسجيل — كل شيء يعمل في متصفحك.</p></div>
+<div><h4>الشائعة</h4><a href="./image-compressor.html.html">ضغط الصور</a><a href="./word-counter.html.html">عداد الكلمات</a><a href="./password-generator.html.html">مولد كلمات المرور</a><a href="./pdf-merger.html.html">دمج PDF</a><a href="./age-calculator.html.html">حاسبة العمر</a></div>
+<div><h4>الموقع</h4><a href="../index.html">الرئيسية</a><a href="../index.html#tools">كل الأدوات</a><a href="../about.html">حول الموقع</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../blog.html">المدونة</a><a href="../contact.html">تواصل معنا</a><a href="../request.html">طلب أداة</a><a href="../privacy.html">الخصوصية</a><a href="../terms.html">شروط الاستخدام</a><a href="../disclaimer.html">إخلاء المسؤولية</a></div>
+</div>
+<div class="foot-note">© 2026 أدوات الخصوصية المجانية — جميع الأدوات تعمل 100% في متصفحك.<br>طُوّر بواسطة <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+var S={"original": "النص الأصلي", "changed": "النص المتغير", "phA": "الصق النص الأول (الأصلي) هنا…", "phB": "الصق النص الثاني (المتغير) هنا…", "options": "الخيارات", "ignoreWs": "تجاهل فروق المسافات", "ignoreCase": "تجاهل حالة الأحرف", "compare": "مقارنة النصين", "swap": "تبديل", "sample": "تجربة مثال", "clear": "مسح", "copyDiff": "نسخ الفرق", "stats": "الإحصائيات", "result": "الفروق", "similarity": "التشابه", "linesAdded": "أسطر مضافة", "linesRemoved": "أسطر محذوفة", "linesSame": "أسطر دون تغيير", "wordsAdded": "كلمات مضافة", "wordsRemoved": "كلمات محذوفة", "charsAdded": "أحرف مضافة (صافي)", "charsRemoved": "أحرف محذوفة (صافي)", "enterBoth": "يرجى لصق نص في مربع واحد على الأقل أولًا.", "tooBig": "هذان النصان كبيران جدًا للمقارنة سطرًا بسطر في المتصفح. جرب أقسامًا أصغر.", "identical": "النصان متطابقان (مع الخيارات المحددة).", "done": "اكتملت المقارنة: {a} سطر مضاف، {r} محذوف، تشابه {s}٪.", "copied": "تم نسخ الفرق إلى الحافظة.", "copyFail": "فشل النسخ — حدد النتيجة وانسخها يدويًا.", "sampleA": "الثعلب البني السريع يقفز فوق الكلب الكسول.\nيفتح متجرنا في التاسعة صباحًا.\nتوصيل مجاني لكل الطلبات فوق خمسين دولارًا.\nاتصل بنا لمزيد من المعلومات.", "sampleB": "الثعلب الأحمر السريع يقفز فوق الكلب الكسول.\nيفتح متجرنا في الثامنة صباحًا.\nتوصيل مجاني لكل الطلبات فوق ثلاثين دولارًا.\nاتصل بنا اليوم لمزيد من المعلومات والعروض."};
+
+(function(){
+function $(id){return document.getElementById(id);}
+var lastDiff='';
+function norm(s){var v=s;if($('df-case').checked)v=v.toLowerCase();if($('df-ws').checked)v=v.replace(/\s+/g,' ').trim();return v;}
+function lcsOps(a,b){
+ var n=a.length,m=b.length;
+ if(n*m>4000000)return null;
+ var dp=[];for(var i=0;i<=n;i++){dp.push(new Int32Array(m+1));}
+ for(i=n-1;i>=0;i--)for(var j=m-1;j>=0;j--)dp[i][j]=(a[i]===b[j])?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+ var ops=[],x=0,y=0;
+ while(x<n&&y<m){if(a[x]===b[y]){ops.push(['same',x,y]);x++;y++;}
+  else if(dp[x+1][y]>=dp[x][y+1]){ops.push(['del',x,-1]);x++;}
+  else{ops.push(['add',-1,y]);y++;}}
+ while(x<n){ops.push(['del',x,-1]);x++;}
+ while(y<m){ops.push(['add',-1,y]);y++;}
+ return ops;}
+function words(s){return s.split(/\s+/).filter(function(w){return w.length;});}
+function wordDiffHTML(oldLine,newLine,side){
+ var a=oldLine.split(/(\s+)/),b=newLine.split(/(\s+)/);
+ var na=a.map(norm),nb=b.map(norm);
+ var ops=lcsOps(na,nb);if(!ops)return null;
+ var html='';
+ ops.forEach(function(op){
+  if(side==='del'&&(op[0]==='same'||op[0]==='del')){
+   var t=esc(a[op[1]]);html+=(op[0]==='del'&&a[op[1]].trim())?'<mark>'+t+'</mark>':t;}
+  if(side==='add'&&(op[0]==='same'||op[0]==='add')){
+   var t2=esc(b[op[2]]);html+=(op[0]==='add'&&b[op[2]].trim())?'<mark>'+t2+'</mark>':t2;}
+ });
+ return html;}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function compare(){
+ var A=$('df-a').value,B=$('df-b').value;
+ if(!A&&!B){$('df-status').textContent=S.enterBoth;return;}
+ var la=A?A.split('\n'):[],lb=B?B.split('\n'):[];
+ var ops=lcsOps(la.map(norm),lb.map(norm));
+ if(!ops){$('df-status').textContent=S.tooBig;return;}
+ var added=0,removed=0,same=0;
+ ops.forEach(function(o){if(o[0]==='add')added++;else if(o[0]==='del')removed++;else same++;});
+ var wa=words(A),wb=words(B);
+ var wops=lcsOps(wa.map(norm),wb.map(norm));
+ var wAdd=0,wDel=0;
+ if(wops)wops.forEach(function(o){if(o[0]==='add')wAdd++;else if(o[0]==='del')wDel++;});
+ var sim=(la.length+lb.length)?Math.round(200*same/(la.length+lb.length)):100;
+ var stats=[[sim+'%',S.similarity],[added,S.linesAdded],[removed,S.linesRemoved],[same,S.linesSame],[wAdd,S.wordsAdded],[wDel,S.wordsRemoved],[Math.max(0,B.length-A.length),S.charsAdded],[Math.max(0,A.length-B.length),S.charsRemoved]];
+ $('df-stats').innerHTML=stats.map(function(s){return '<div class="df-stat"><b>'+s[0]+'</b><span>'+esc(s[1])+'</span></div>';}).join('');
+ // pair consecutive del/add blocks for word-level highlight
+ var paired={};
+ for(var i=0;i<ops.length;i++){
+  if(ops[i][0]==='del'){var dels=[],adds=[],j=i;
+   while(j<ops.length&&ops[j][0]==='del'){dels.push(j);j++;}
+   var k=j;while(k<ops.length&&ops[k][0]==='add'){adds.push(k);k++;}
+   var pairs=Math.min(dels.length,adds.length);
+   for(var p=0;p<pairs;p++){paired[dels[p]]=ops[adds[p]][2];paired[adds[p]]=ops[dels[p]][1];}
+   i=k-1;}}
+ var html='',plain=[];
+ ops.forEach(function(o,idx){
+  if(o[0]==='same'){html+='<div class="df-line df-same">&nbsp;&nbsp;'+esc(la[o[1]])+'</div>';plain.push('  '+la[o[1]]);}
+  else if(o[0]==='del'){var inner=(idx in paired)?wordDiffHTML(la[o[1]],lb[paired[idx]],'del'):null;
+   html+='<div class="df-line df-del">- '+(inner!==null?inner:esc(la[o[1]]))+'</div>';plain.push('- '+la[o[1]]);}
+  else{var inner2=(idx in paired)?wordDiffHTML(la[paired[idx]],lb[o[2]],'add'):null;
+   html+='<div class="df-line df-add">+ '+(inner2!==null?inner2:esc(lb[o[2]]))+'</div>';plain.push('+ '+lb[o[2]]);}
+ });
+ $('df-result').innerHTML=html||'<div class="df-line df-same">'+esc(S.identical)+'</div>';
+ lastDiff=plain.join('\n');$('df-copy').disabled=false;$('df-out').style.display='block';
+ $('df-status').textContent=(added===0&&removed===0)?S.identical:S.done.replace('{a}',added).replace('{r}',removed).replace('{s}',sim);}
+$('df-compare').addEventListener('click',compare);
+$('df-swap').addEventListener('click',function(){var t=$('df-a').value;$('df-a').value=$('df-b').value;$('df-b').value=t;compare();});
+$('df-clear').addEventListener('click',function(){$('df-a').value='';$('df-b').value='';$('df-out').style.display='none';$('df-status').textContent='';$('df-copy').disabled=true;lastDiff='';});
+$('df-sample').addEventListener('click',function(){$('df-a').value=S.sampleA;$('df-b').value=S.sampleB;compare();});
+$('df-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText(lastDiff).then(function(){$('df-status').textContent=S.copied;},function(){$('df-status').textContent=S.copyFail;});});
+['df-ws','df-case'].forEach(function(id){$(id).addEventListener('change',function(){if($('df-out').style.display!=='none')compare();});});
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Video Editor — Trim, Rotate &amp; Export Video in Browser | Free Privacy Tools</title>
+<meta name="description" content="Trim, rotate, flip, speed up and export video right in your browser. No upload, no signup, no watermark — your video never leaves your device.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Online Video Editor — Trim, Rotate &amp; Export Video in Browser | Free Privacy Tools">
+<meta property="og:description" content="Trim, rotate, flip, speed up and export video right in your browser. No upload, no signup, no watermark — your video never leaves your device.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/online-video-editor.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/online-video-editor.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/online-video-editor.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/online-video-editor.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/online-video-editor.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/online-video-editor.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/online-video-editor.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/online-video-editor.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/online-video-editor.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.ft-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.ft-video{width:100%;max-height:480px;background:#000;border-radius:10px;display:block}
+.ft-stage{overflow:hidden;border-radius:10px;background:#000}
+.ft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.ft-grid .field{margin:0}
+.ft-val{font-weight:700;color:#2563eb}
+.ft-progress{height:12px;background:#e2e8f0;border-radius:6px;overflow:hidden;margin:10px 0;display:none}
+.ft-progress i{display:block;height:100%;width:0;background:#2563eb;transition:width .2s}
+.ft-info{font-size:14px;color:var(--muted);margin:8px 0}
+input[type=range]{width:100%}
+body.dark .ft-progress{background:#1e293b}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Online Video Editor",
+      "url": "https://freetools.anwaardigital.com/tools/online-video-editor.html",
+      "description": "Trim, rotate, flip, speed up and export video right in your browser. No upload, no signup, no watermark — your video never leaves your device.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this online video editor really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Trimming, rotating, speed changes, frame snapshots and WebM export are all free, with no sign-up, no watermark and no limit on how many clips you make."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my video uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The file is opened directly in your browser and processed on your device. Nothing is uploaded, stored or shared, which is why the editor also works with private or sensitive footage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which video formats can I open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any format your browser can play: usually MP4 with H.264 video, WebM, and on some systems MOV. If a file will not load, its codec is probably not supported by the browser — converting it to MP4 (H.264) first almost always fixes it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What format is the exported clip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The export is a WebM file recorded in the browser (VP9 or VP8 video with Opus audio where supported). WebM plays in Chrome, Edge, Firefox and Android, and uploads fine to YouTube. A few older players and some iPhones may not open it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does export take as long as the clip itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The browser records the clip while it plays, frame by frame, instead of re-encoding it on a server. A 30-second trim takes about 30 seconds at 1x speed, or about 15 seconds at 2x. Keep the tab in front during export for a smooth result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the exported clip have sound?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Chrome, Edge and Firefox, yes — the audio track is recorded together with the picture. If your browser does not expose the audio track, the tool warns you before export finishes and the clip will be silent. Muting with the checkbox always produces a silent clip on purpose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I rotate a sideways phone video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Press Rotate 90° until the picture is upright. The rotation is applied to the snapshot and to the exported clip, and the output dimensions swap automatically for 90 and 270 degrees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How precise is the trimming?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The sliders move in 0.1-second steps and the player shows the exact frame at the trim start, so you can cut on a specific moment. Because export is a live recording, the first or last frame can differ by a fraction of a second from the slider position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a file size or length limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no limit set by the tool, but your device's memory is the real limit. Very large files (several gigabytes) or very long recordings may run slowly or fail on phones. For long videos, trim a short section first and export that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does changing speed change the pitch of voices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The browser adjusts playback speed the same way video players do, and most browsers keep voices understandable at 0.5x to 2x. Extreme speeds will sound unnatural, which is normal for any simple speed change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add text, music or transitions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in this tool. It is a focused editor for trimming, rotating, flipping, speed, volume and frame capture. For titles and music, export the trimmed clip here and finish it in a full editor app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did export fail or produce a silent clip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The usual causes are an unsupported browser (older Safari cannot record video this way), switching tabs during export, or a codec the browser cannot decode. Try a recent Chrome or Edge, keep the tab visible, and use an MP4 or WebM source file."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Video Tools / Online Video Editor</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-compressor"/></svg> Online Video Editor</h1><p>Edit a video without uploading it anywhere: trim the start and end, change playback speed, rotate or flip the picture, mute or set the volume, save a frame as a PNG photo, and export the trimmed clip as a WebM file. Everything runs locally in your browser — free, with no sign-up and no watermark.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="online-video-editor">
+
+<div class="field"><label for="ve-file">Choose a video file</label><input type="file" id="ve-file" accept="video/*"></div>
+<div class="ft-stage"><video class="ft-video" id="ve-video" controls playsinline preload="metadata"></video></div>
+<p class="ft-info" id="ve-info">No video loaded yet. Choose a video file above to begin.</p>
+<div class="ft-grid">
+<div class="field"><label for="ve-start">Trim start: <span class="ft-val" id="ve-start-val">0.0s</span></label><input type="range" id="ve-start" min="0" max="0" step="0.1" value="0"></div>
+<div class="field"><label for="ve-end">Trim end: <span class="ft-val" id="ve-end-val">0.0s</span></label><input type="range" id="ve-end" min="0" max="0" step="0.1" value="0"></div>
+<div class="field"><label for="ve-speed">Playback speed</label><select id="ve-speed"><option value="0.25">0.25x</option><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x</option></select></div>
+<div class="field"><label for="ve-volume">Volume: <span class="ft-val" id="ve-volume-val">100%</span></label><input type="range" id="ve-volume" min="0" max="100" step="1" value="100"></div>
+</div>
+<div class="checks" style="display:flex;gap:18px;flex-wrap:wrap;margin:8px 0">
+<label><input type="checkbox" id="ve-loop" checked> Loop the trimmed part</label>
+<label><input type="checkbox" id="ve-mute"> Mute</label>
+<label><input type="checkbox" id="ve-fliph"> Flip horizontally</label>
+<label><input type="checkbox" id="ve-flipv"> Flip vertically</label>
+</div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="ve-play-trim">Play trimmed part</button>
+<button class="btn secondary" type="button" id="ve-rotate">Rotate 90°</button>
+<button class="btn secondary" type="button" id="ve-snapshot">Save frame as PNG</button>
+<button class="btn" type="button" id="ve-export">Export trimmed clip (WebM)</button>
+<button class="btn secondary" type="button" id="ve-cancel" style="display:none">Cancel export</button>
+</div>
+<div class="ft-progress" id="ve-progress-wrap"><i id="ve-progress"></i></div>
+<p class="ft-status" id="ve-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Press <strong>Choose a video file</strong> and pick a video from your device. MP4 and WebM files work best; the file is opened locally and is never uploaded.</li><li>Check the line under the player: it shows the video's width, height and duration, so you know exactly what you are working with.</li><li>Drag the <strong>Trim start</strong> slider to where the clip should begin. The player jumps to that frame so you can see the exact starting picture.</li><li>Drag the <strong>Trim end</strong> slider to where the clip should finish. Keep <strong>Loop the trimmed part</strong> on and press <strong>Play trimmed part</strong> to watch only the selected section repeat.</li><li>Choose a <strong>playback speed</strong> from 0.25x to 2x. The export records at this speed, so 2x makes a clip half as long and 0.5x makes it twice as long.</li><li>If the video is sideways or upside down, press <strong>Rotate 90°</strong> until it looks right, and use the flip checkboxes for a mirror image.</li><li>Set the <strong>volume</strong> slider or tick <strong>Mute</strong> if the clip should be silent. Note that some browsers export without sound; the tool tells you if that happens.</li><li>To save one frame as a photo, pause the video on the frame you want and press <strong>Save frame as PNG</strong>. Rotation and flips are included in the picture.</li><li>Press <strong>Export trimmed clip</strong> and let the clip play through once while the progress bar fills. Do not switch tabs during export, or the recording may stutter.</li><li>When the download starts, your trimmed WebM clip is ready to share. To edit another section, move the sliders and export again — the original file is never changed.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this online video editor really free?</summary><p>Yes. Trimming, rotating, speed changes, frame snapshots and WebM export are all free, with no sign-up, no watermark and no limit on how many clips you make.</p></details><details><summary>Is my video uploaded to a server?</summary><p>No. The file is opened directly in your browser and processed on your device. Nothing is uploaded, stored or shared, which is why the editor also works with private or sensitive footage.</p></details><details><summary>Which video formats can I open?</summary><p>Any format your browser can play: usually MP4 with H.264 video, WebM, and on some systems MOV. If a file will not load, its codec is probably not supported by the browser — converting it to MP4 (H.264) first almost always fixes it.</p></details><details><summary>What format is the exported clip?</summary><p>The export is a WebM file recorded in the browser (VP9 or VP8 video with Opus audio where supported). WebM plays in Chrome, Edge, Firefox and Android, and uploads fine to YouTube. A few older players and some iPhones may not open it.</p></details><details><summary>Why does export take as long as the clip itself?</summary><p>The browser records the clip while it plays, frame by frame, instead of re-encoding it on a server. A 30-second trim takes about 30 seconds at 1x speed, or about 15 seconds at 2x. Keep the tab in front during export for a smooth result.</p></details><details><summary>Will the exported clip have sound?</summary><p>In Chrome, Edge and Firefox, yes — the audio track is recorded together with the picture. If your browser does not expose the audio track, the tool warns you before export finishes and the clip will be silent. Muting with the checkbox always produces a silent clip on purpose.</p></details><details><summary>Can I rotate a sideways phone video?</summary><p>Yes. Press Rotate 90° until the picture is upright. The rotation is applied to the snapshot and to the exported clip, and the output dimensions swap automatically for 90 and 270 degrees.</p></details><details><summary>How precise is the trimming?</summary><p>The sliders move in 0.1-second steps and the player shows the exact frame at the trim start, so you can cut on a specific moment. Because export is a live recording, the first or last frame can differ by a fraction of a second from the slider position.</p></details><details><summary>Is there a file size or length limit?</summary><p>There is no limit set by the tool, but your device&#x27;s memory is the real limit. Very large files (several gigabytes) or very long recordings may run slowly or fail on phones. For long videos, trim a short section first and export that.</p></details><details><summary>Does changing speed change the pitch of voices?</summary><p>The browser adjusts playback speed the same way video players do, and most browsers keep voices understandable at 0.5x to 2x. Extreme speeds will sound unnatural, which is normal for any simple speed change.</p></details><details><summary>Can I add text, music or transitions?</summary><p>Not in this tool. It is a focused editor for trimming, rotating, flipping, speed, volume and frame capture. For titles and music, export the trimmed clip here and finish it in a full editor app.</p></details><details><summary>Why did export fail or produce a silent clip?</summary><p>The usual causes are an unsupported browser (older Safari cannot record video this way), switching tabs during export, or a codec the browser cannot decode. Try a recent Chrome or Edge, keep the tab visible, and use an MP4 or WebM source file.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Online Video Editor — Complete Guide</h2>
+<h3>What this online video editor does</h3>
+<p>Most people do not need a full video studio. They need to cut the boring first ten seconds off a phone recording, turn a sideways clip upright, slow a moment down, or grab one good frame as a photo. This editor does exactly those jobs, in the browser, without installing software and without uploading the file anywhere.</p>
+<p>You open a video from your device, set a start and end point, optionally rotate, flip, change speed and volume, and export the result as a WebM clip. A separate button saves the current frame as a PNG image. There are no accounts, no watermarks, no export queues and no file-size limits imposed by a server — the only limits are your browser and your device.</p>
+<p>Because everything happens locally, the editor is safe for footage you would never send to a website: family videos, screen recordings with private information, or work clips. Closing the tab discards everything.</p>
+<h3>Why editing in the browser is different</h3>
+<p>Traditional online editors upload your video to their servers, process it there, and let you download the result. That means waiting for the upload, trusting a stranger's server with your footage, and often hitting a free-tier limit on length, resolution or watermarks.</p>
+<p>This editor uses two browser technologies instead. The video element plays your file directly from your disk, and the MediaRecorder API records the trimmed section while it plays, drawing each frame onto a canvas. Rotation, flips and speed are applied during that recording, so what you preview is what you export.</p>
+<p>The trade-off is honest: export takes as long as the clip plays, and the output is WebM rather than MP4 in most browsers. In return you get privacy, no upload wait, and no limits. For short clips — the most common editing job — that is usually the better bargain.</p>
+<h3>Trimming: cutting the start and end</h3>
+<p>Trimming is the heart of the editor. The start slider sets where your clip begins and the end slider sets where it finishes; everything outside that range is left out of the export. As you drag the start slider, the player jumps to that frame, so you can cut exactly on the moment the action begins instead of guessing from a timestamp.</p>
+<p>With looping switched on, pressing Play trimmed part repeats only the selected section. Watch it two or three times: a good trim starts a breath before the action and ends a breath after it, rather than cutting mid-word or mid-movement. If the loop feels abrupt, widen the range by a second on each side.</p>
+<p>The sliders move in steps of 0.1 seconds, which is precise enough for social clips, tutorials and family videos. Frame-perfect cutting for professional work still belongs in a desktop editor, but for everyday clips a tenth of a second is more than enough.</p>
+<h3>Playback speed: slow motion and fast forward</h3>
+<p>The speed menu runs from 0.25x to 2x. Slow speeds are useful for showing technique — a sports movement, a craft step, a repair — while 1.5x and 2x compress slow screen recordings, long walks and waiting time into something watchable.</p>
+<p>Speed is baked into the export, not just the preview. A 60-second section exported at 2x becomes a 30-second clip, and the export itself also finishes twice as fast because the recording follows playback. At 0.5x the opposite happens: the clip doubles in length and export takes twice as long, so use slow motion on short sections.</p>
+<p>Voices follow the speed change. Most browsers keep speech understandable between 0.5x and 2x, but music and voices at extreme speeds will sound stretched or hurried. If the sound matters, export at 1x and accept the original pace.</p>
+<h3>Rotate and flip: fixing sideways video</h3>
+<p>Phone videos are often recorded sideways when the phone was held vertically, or mirrored when a front camera saved a selfie view. The Rotate button turns the picture in 90-degree steps, and the two flip checkboxes mirror it horizontally or vertically.</p>
+<p>Rotation is not just a preview trick. The exported clip is recorded with the rotation applied, and its width and height swap automatically at 90 and 270 degrees, so a 1920×1080 sideways video becomes a proper 1080×1920 upright clip. Frame snapshots include the same rotation and flips.</p>
+<p>A horizontal flip is also a creative tool: it can make a subject face into the frame instead of out of it, or match the direction of movement between two clips. Just remember that any text visible in the scene will read backwards after a flip.</p>
+<h3>Volume, mute and the audio track</h3>
+<p>The volume slider and mute checkbox control what you hear in the preview. In browsers that expose the audio track to the recorder — Chrome, Edge and Firefox — the exported clip carries the sound with it. If you mute the preview, expect a silent export; that is the honest behaviour, and it is also a quick way to strip unwanted background noise or private conversation from a clip.</p>
+<p>Some browsers, notably older Safari versions, do not provide the audio track for recording at all. The editor detects this and tells you clearly instead of silently producing a mute file. If sound matters and you see that warning, switch to Chrome or Edge for the export.</p>
+<p>There is no audio editing beyond volume and mute: no fading, no music replacement, no noise removal. If a clip needs those, trim it here first, then finish the sound in a dedicated audio or video app.</p>
+<h3>Saving a frame as a PNG photo</h3>
+<p>Sometimes the best photo is hiding inside a video: a child's expression, a goal moment, a step in a tutorial. Pause the video on the exact frame — dragging the trim start slider is a precise way to hunt for it — and press Save frame as PNG.</p>
+<p>The snapshot is taken at the video's full resolution, with rotation and flips applied, and saved as a lossless PNG. That makes it suitable for thumbnails, blog illustrations and documentation screenshots where a compressed photo would look soft.</p>
+<p>One honest limit: a video frame is only as sharp as the video. Motion blur and compression in the source will show in the snapshot, especially from low-resolution recordings. A paused, well-lit frame from a 1080p or 4K video, however, makes a perfectly good still image.</p>
+<h3>Exporting: how the WebM recording works</h3>
+<p>When you press Export, the editor seeks to the trim start, starts recording the canvas and audio track, and plays the section through at your chosen speed. The progress bar shows how far the recording has gone. When playback reaches the trim end, recording stops and the WebM file downloads automatically.</p>
+<p>WebM is a modern, open format. It plays in Chrome, Edge, Firefox and on Android, and YouTube, Telegram and most social platforms accept it for upload. Some older desktop players and older iPhones cannot open WebM; if your audience uses those, convert the exported file to MP4 with a converter, or check whether your browser recorded MP4 instead — the editor uses MP4 automatically where the browser offers it.</p>
+<p>Keep the tab visible during export. Browsers slow down or pause background tabs, which can make the recording stutter or drop frames. On a phone, keep the screen on and avoid switching apps until the download starts. You can cancel at any time with the Cancel button; nothing is saved from a cancelled export.</p>
+<h3>Formats, codecs and file size</h3>
+<p>The editor can open whatever your browser can play. In practice that means MP4 files with H.264 video almost everywhere, WebM in Chromium and Firefox browsers, and MOV on some Apple systems. Files from cameras using HEVC/H.265 or professional codecs may refuse to load in some browsers even though the extension looks familiar — the codec inside matters, not the name.</p>
+<p>If a file will not open, convert it to MP4 (H.264) with any converter and try again. That single step fixes the great majority of 'unsupported file' problems, because H.264 is the one codec every modern browser decodes.</p>
+<p>Exported size depends on length, resolution and motion. The recorder uses a generous bitrate (about 8 megabits per second) to keep quality high, so a one-minute 1080p clip is roughly 60 MB. If you need a smaller file for sharing, run the exported clip through a video compressor afterwards.</p>
+<h3>Practical workflows</h3>
+<p>For a social clip: trim tightly, rotate if needed, export, and upload the WebM directly — most platforms re-encode uploads anyway, so the format is not a problem. For a tutorial: slow the tricky step to 0.5x, or speed the boring setup to 2x, and save frame snapshots for the written version.</p>
+<p>For family videos: trim the long empty start where the camera was being positioned, mute if the background conversation is private, and keep the original file untouched as your archive. The editor never modifies the source, so you can export several different trims from one recording.</p>
+<p>For work: screen recordings often need the first seconds (opening apps, typing passwords) removed before sharing. Trimming locally means the untrimmed original, with whatever it shows, never leaves your machine.</p>
+<h3>Common mistakes and how to avoid them</h3>
+<p><strong>Switching tabs during export:</strong> the recording follows playback, and background tabs are throttled. Stay on the tab until the download begins.</p>
+<p><strong>Trimming too tight:</strong> cutting exactly on the first word or movement feels abrupt. Leave about half a second of breathing room on each side.</p>
+<p><strong>Forgetting the mute state:</strong> if the preview is muted, the export is silent. Check the checkbox before exporting a clip that needs sound.</p>
+<p><strong>Expecting MP4:</strong> most browsers record WebM. It is a real, high-quality format, but warn recipients with old players, or convert afterwards.</p>
+<p><strong>Exporting a very long section on a phone:</strong> recording is real-time and memory-hungry. Trim short sections, or use a desktop for long videos.</p>
+<p><strong>Closing the tab mid-export:</strong> the recording exists only in memory until it downloads. Let it finish.</p>
+<h3>Privacy and safety</h3>
+<p>Your video is read from your device by your browser and processed in the tab. It is not uploaded to this site or any other server, not stored, and not shared. The exported clip and snapshots are generated locally and saved through your browser's normal download.</p>
+<p>This matters more than it sounds. Free online editors that upload your footage can keep copies, and their terms often allow broad use of uploaded content. A local editor removes that question entirely: if the file never leaves the device, nobody else can see it.</p>
+<p>As with any tool, keep your original file. Exports are new files; the source video on your disk is never changed, renamed or deleted by editing here.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./video-compressor.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-compressor"/></svg></div><h3>Video Compressor</h3><p>Compress videos right in your browser and download a smaller MP4 file. No upload, no watermark.</p></a><a class="tool-card" href="./video-to-mp3.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-video-to-mp3"/></svg></div><h3>Video to MP3</h3><p>Convert video files to MP3 audio in your browser. Extract the sound from any video.</p></a><a class="tool-card" href="./gif-maker.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>GIF Maker</h3><p>Turn photos into an animated GIF: upload images, arrange the frames, set the speed and size, preview the loop, then download it. Free, unlimited, private — everything runs in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"choose": "Choose a video file", "noVideo": "No video loaded yet. Choose a video file above to begin.", "start": "Trim start", "end": "Trim end", "speed": "Playback speed", "volume": "Volume", "loop": "Loop the trimmed part", "mute": "Mute", "flipH": "Flip horizontally", "flipV": "Flip vertically", "playTrim": "Play trimmed part", "rotate": "Rotate 90°", "snapshot": "Save frame as PNG", "export": "Export trimmed clip (WebM)", "cancel": "Cancel export", "loading": "Loading video…", "loaded": "Video loaded. Set the trim points, then export.", "info": "Video: {w} × {h} pixels, duration {d}.", "badFile": "This file could not be played. Your browser may not support its format or codec — try an MP4 (H.264) or WebM file.", "rotated": "Rotated to {r} degrees. The export will use this rotation.", "noVideoErr": "Choose a video file first.", "snapshotDone": "Frame saved as video-frame.png.", "snapshotFail": "The frame could not be saved in this browser.", "noExport": "Export is not supported in this browser. Please use a recent Chrome, Edge or Firefox on desktop or Android; Safari support for recording video in the browser is limited.", "badTrim": "The trim end must be after the trim start.", "noAudio": "Note: this browser did not provide the audio track, so the exported clip is silent.", "exporting": "Exporting… keep this tab open and let the clip play through.", "cancelled": "Export cancelled.", "exportDone": "Done — your trimmed clip has been downloaded.", "playFail": "Playback was blocked, so export stopped. Press play once, then export again."};
+function $(id){return document.getElementById(id);}
+var video=$('ve-video'), fileInput=$('ve-file'), startR=$('ve-start'), endR=$('ve-end');
+var rotation=0, exporting=false, cancelExport=false, objectUrl=null;
+function status(m,e){var s=$('ve-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function fmt(t){if(!isFinite(t))return '0.0s';var m=Math.floor(t/60),s=t-m*60;return (m?m+'m ':'')+s.toFixed(1)+'s';}
+function applyTransform(){
+  var sx=$('ve-fliph').checked?-1:1, sy=$('ve-flipv').checked?-1:1;
+  video.style.transform='rotate('+rotation+'deg) scale('+sx+','+sy+')';
+}
+function syncLabels(){
+  $('ve-start-val').textContent=fmt(parseFloat(startR.value));
+  $('ve-end-val').textContent=fmt(parseFloat(endR.value));
+  $('ve-volume-val').textContent=$('ve-volume').value+'%';
+}
+fileInput.addEventListener('change',function(){
+  var f=fileInput.files[0]; if(!f)return;
+  if(objectUrl)URL.revokeObjectURL(objectUrl);
+  objectUrl=URL.createObjectURL(f); video.src=objectUrl; rotation=0; applyTransform();
+  status(S.loading);
+});
+video.addEventListener('loadedmetadata',function(){
+  var d=video.duration||0;
+  startR.max=d; endR.max=d; startR.value=0; endR.value=d; syncLabels();
+  $('ve-info').textContent=S.info.replace('{w}',video.videoWidth).replace('{h}',video.videoHeight).replace('{d}',fmt(d));
+  status(S.loaded);
+});
+video.addEventListener('error',function(){ if(video.src) status(S.badFile,true); });
+startR.addEventListener('input',function(){
+  var s=parseFloat(startR.value), e=parseFloat(endR.value);
+  if(s>e-0.1){s=Math.max(0,e-0.1);startR.value=s;}
+  video.currentTime=s; syncLabels();
+});
+endR.addEventListener('input',function(){
+  var s=parseFloat(startR.value), e=parseFloat(endR.value);
+  if(e<s+0.1){e=s+0.1;endR.value=e;}
+  syncLabels();
+});
+video.addEventListener('timeupdate',function(){
+  if(exporting)return;
+  var s=parseFloat(startR.value), e=parseFloat(endR.value);
+  if(e>s && video.currentTime>=e){
+    if($('ve-loop').checked){video.currentTime=s;}
+    else{video.pause();video.currentTime=e;}
+  }
+});
+$('ve-speed').addEventListener('change',function(){video.playbackRate=parseFloat(this.value);});
+$('ve-volume').addEventListener('input',function(){video.volume=this.value/100;syncLabels();});
+$('ve-mute').addEventListener('change',function(){video.muted=this.checked;});
+$('ve-fliph').addEventListener('change',applyTransform);
+$('ve-flipv').addEventListener('change',applyTransform);
+$('ve-rotate').addEventListener('click',function(){rotation=(rotation+90)%360;applyTransform();status(S.rotated.replace('{r}',rotation));});
+$('ve-play-trim').addEventListener('click',function(){
+  if(!video.src){status(S.noVideoErr,true);return;}
+  video.currentTime=parseFloat(startR.value); video.play();
+});
+function drawFrame(canvas){
+  var vw=video.videoWidth, vh=video.videoHeight;
+  var swap=(rotation===90||rotation===270);
+  canvas.width=swap?vh:vw; canvas.height=swap?vw:vh;
+  var ctx=canvas.getContext('2d');
+  ctx.save();
+  ctx.translate(canvas.width/2,canvas.height/2);
+  ctx.rotate(rotation*Math.PI/180);
+  ctx.scale($('ve-fliph').checked?-1:1,$('ve-flipv').checked?-1:1);
+  ctx.drawImage(video,-vw/2,-vh/2,vw,vh);
+  ctx.restore();
+}
+function download(blob,name){
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+}
+$('ve-snapshot').addEventListener('click',function(){
+  if(!video.videoWidth){status(S.noVideoErr,true);return;}
+  var c=document.createElement('canvas');drawFrame(c);
+  c.toBlob(function(b){if(b){download(b,'video-frame.png');status(S.snapshotDone);}else status(S.snapshotFail,true);},'image/png');
+});
+$('ve-cancel').addEventListener('click',function(){cancelExport=true;});
+$('ve-export').addEventListener('click',function(){
+  if(exporting)return;
+  if(!video.videoWidth){status(S.noVideoErr,true);return;}
+  var test=document.createElement('canvas');
+  if(typeof MediaRecorder==='undefined'||!test.captureStream){status(S.noExport,true);return;}
+  var mime='';
+  var candidates=['video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm','video/mp4'];
+  for(var i=0;i<candidates.length;i++){if(MediaRecorder.isTypeSupported(candidates[i])){mime=candidates[i];break;}}
+  if(!mime){status(S.noExport,true);return;}
+  var s=parseFloat(startR.value), e=parseFloat(endR.value);
+  if(e-s<0.1){status(S.badTrim,true);return;}
+  var canvas=document.createElement('canvas');
+  drawFrame(canvas);
+  var scale=1, maxDim=1920;
+  if(Math.max(canvas.width,canvas.height)>maxDim){scale=maxDim/Math.max(canvas.width,canvas.height);}
+  var out=document.createElement('canvas');
+  out.width=Math.max(2,Math.round(canvas.width*scale/2)*2);
+  out.height=Math.max(2,Math.round(canvas.height*scale/2)*2);
+  var octx=out.getContext('2d');
+  var stream=out.captureStream(30);
+  var audioNote='';
+  try{
+    var vs=(video.captureStream?video.captureStream():(video.mozCaptureStream?video.mozCaptureStream():null));
+    if(vs){vs.getAudioTracks().forEach(function(t){stream.addTrack(t);});}
+    if(!stream.getAudioTracks().length)audioNote=' '+S.noAudio;
+  }catch(err){audioNote=' '+S.noAudio;}
+  var rec;
+  try{rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:8000000});}
+  catch(err){status(S.noExport,true);return;}
+  var chunks=[];
+  rec.ondataavailable=function(ev){if(ev.data&&ev.data.size)chunks.push(ev.data);};
+  exporting=true;cancelExport=false;
+  $('ve-export').disabled=true;$('ve-cancel').style.display='';
+  $('ve-progress-wrap').style.display='block';$('ve-progress').style.width='0%';
+  status(S.exporting+audioNote);
+  var wasMuted=video.muted;
+  rec.onstop=function(){
+    exporting=false;$('ve-export').disabled=false;$('ve-cancel').style.display='none';
+    $('ve-progress-wrap').style.display='none';video.pause();video.muted=wasMuted;
+    if(cancelExport){status(S.cancelled,true);return;}
+    var ext=mime.indexOf('mp4')>-1?'mp4':'webm';
+    download(new Blob(chunks,{type:mime.split(';')[0]}),'trimmed-video.'+ext);
+    status(S.exportDone+audioNote);
+  };
+  function frame(){
+    if(cancelExport){try{rec.stop();}catch(err){}return;}
+    drawFrame(canvas);
+    octx.drawImage(canvas,0,0,out.width,out.height);
+    var p=Math.min(100,Math.max(0,(video.currentTime-s)/(e-s)*100));
+    $('ve-progress').style.width=p.toFixed(0)+'%';
+    if(video.currentTime>=e||video.ended){try{rec.stop();}catch(err){}return;}
+    requestAnimationFrame(frame);
+  }
+  video.pause();video.currentTime=s;
+  var started=false;
+  function begin(){
+    if(started)return;started=true;
+    video.removeEventListener('seeked',begin);
+    rec.start(250);
+    video.play().then(function(){requestAnimationFrame(frame);},function(){status(S.playFail,true);try{rec.stop();}catch(err){}});
+  }
+  video.addEventListener('seeked',begin);
+  setTimeout(begin,600);
+});
+syncLabels();
+})();
+
+</script>
+</body></html>

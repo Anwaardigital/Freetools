@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Photo Editor Online — Filters, Crop, Resize &amp; Text | Free Privacy Tools</title>
+<meta name="description" content="Edit photos in your browser: brightness, contrast, saturation, grayscale, sepia and hue sliders, rotate, flip, crop presets, resize and text overlay. Free, no upload, no watermark.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Photo Editor Online — Filters, Crop, Resize &amp; Text | Free Privacy Tools">
+<meta property="og:description" content="Edit photos in your browser: brightness, contrast, saturation, grayscale, sepia and hue sliders, rotate, flip, crop presets, resize and text overlay. Free, no upload, no watermark.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/photo-editor.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/photo-editor.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/photo-editor.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/photo-editor.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/photo-editor.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/photo-editor.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/photo-editor.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/photo-editor.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/photo-editor.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.ft-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.ft-canvas{max-width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:repeating-conic-gradient(#e2e8f0 0% 25%,#fff 0% 50%) 0 0/20px 20px;display:none}
+.ft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.ft-grid .field{margin:0}
+.ft-val{font-weight:700;color:#2563eb}
+.ft-info{font-size:14px;color:var(--muted);margin:8px 0}
+input[type=range]{width:100%}
+.btn.on{background:#1d4ed8}
+body.dark .ft-canvas{background:repeating-conic-gradient(#1e293b 0% 25%,#0f172a 0% 50%) 0 0/20px 20px}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Photo Editor",
+      "url": "https://freetools.anwaardigital.com/tools/photo-editor.html",
+      "description": "Edit photos in your browser: brightness, contrast, saturation, grayscale, sepia and hue sliders, rotate, flip, crop presets, resize and text overlay. Free, no upload, no watermark.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this photo editor free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All filters, rotation, flipping, crop presets, resizing, text captions and PNG/JPG download are free, with no sign-up, no watermark and no limit on how many photos you edit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my photo uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The photo is opened and edited entirely in your browser, on your device. Nothing is uploaded, stored or shared, so private photos stay private."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What adjustments can I make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brightness, contrast, saturation, grayscale, sepia and hue shift sliders; rotate left and right; flip horizontally and vertically; centre-crop presets (original, 1:1, 4:3, 16:9, 9:16); resize to exact pixel dimensions; and text captions with size, colour and position controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the crop work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crop presets keep the centre of the photo and trim the edges to the chosen aspect ratio: 1:1 square, 4:3 classic photo, 16:9 widescreen, 9:16 vertical. Choose Original to remove the crop. For off-centre cropping, crop roughly here and fine-tune in a dedicated cropper."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will editing reduce my photo's quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The preview and PNG download keep full quality at the current dimensions. JPG download compresses the image; at quality 90 or above the difference is hard to see, while lower quality makes a much smaller file. Resizing smaller discards pixels permanently in the downloaded copy, so keep your original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between saturation 0 and grayscale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both remove colour. Saturation at 0 desaturates the image, while the grayscale slider blends towards a luminance-based black and white. In practice they look very similar; grayscale at 100% combined with a little contrast gives the classic monochrome look."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add text or a watermark caption?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Type a caption, set its size, colour and position (top, centre or bottom), and press Add text. The text is drawn with a dark outline so it stays readable on bright and dark photos. You can add multiple captions and remove them all with one button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I undo changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Undo steps back through your edits — slider changes, rotations, flips, crops, resizes and captions — and Reset returns everything to the original photo. The original file on your device is never modified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats can I open and save?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can open formats your browser displays, usually JPG, PNG, WebP and GIF stills. Downloads are PNG (lossless, larger) or JPG (smaller, quality adjustable). Transparent PNG areas become white in JPG, since JPG has no transparency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on phones and tablets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The editor is designed for touch screens and small displays, and all processing happens on the device. Very large photos (above roughly 8000 pixels on a side) may be slow on older phones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my edited photo look different on another screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Screens differ in brightness and colour calibration, and some apps apply their own enhancement. Edit conservatively — if a photo looks good at moderate slider values on your screen, it will look acceptable almost everywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a limit on photo size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Resizing accepts up to 8000 pixels per side. The practical limit is your device's memory: extremely large camera files may open slowly. If a photo will not load, resize it smaller first with an image resizer, then edit it here."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Image Tools / Photo Editor</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-cropper"/></svg> Photo Editor</h1><p>Edit a photo right in your browser: adjust brightness, contrast, saturation, grayscale, sepia and hue with sliders, rotate and flip, crop to 1:1, 4:3, 16:9 or 9:16, resize to exact pixels, and add a text caption. Undo any step, reset to the original, and download as PNG or JPG at your chosen quality. Your photo is never uploaded.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="photo-editor">
+
+<div class="field"><label for="pe-file">Choose a photo</label><input type="file" id="pe-file" accept="image/*"></div>
+<p class="ft-info" id="pe-info">No photo loaded yet. Choose a photo above to start editing.</p>
+<canvas class="ft-canvas" id="pe-canvas"></canvas>
+<div class="ft-grid"><div class="field"><label for="pe-brightness">Brightness: <span class="ft-val" id="pe-brightness-val">100</span></label><input type="range" id="pe-brightness" min="0" max="200" step="1" value="100"></div><div class="field"><label for="pe-contrast">Contrast: <span class="ft-val" id="pe-contrast-val">100</span></label><input type="range" id="pe-contrast" min="0" max="200" step="1" value="100"></div><div class="field"><label for="pe-saturation">Saturation: <span class="ft-val" id="pe-saturation-val">100</span></label><input type="range" id="pe-saturation" min="0" max="200" step="1" value="100"></div><div class="field"><label for="pe-grayscale">Grayscale: <span class="ft-val" id="pe-grayscale-val">0</span></label><input type="range" id="pe-grayscale" min="0" max="100" step="1" value="0"></div><div class="field"><label for="pe-sepia">Sepia: <span class="ft-val" id="pe-sepia-val">0</span></label><input type="range" id="pe-sepia" min="0" max="100" step="1" value="0"></div><div class="field"><label for="pe-hue">Hue shift: <span class="ft-val" id="pe-hue-val">0</span></label><input type="range" id="pe-hue" min="0" max="360" step="1" value="0"></div></div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="pe-rotl">Rotate left</button>
+<button class="btn secondary" type="button" id="pe-rotr">Rotate right</button>
+<button class="btn secondary" type="button" id="pe-fliph">Flip horizontally</button>
+<button class="btn secondary" type="button" id="pe-flipv">Flip vertically</button>
+</div>
+<div class="field"><label>Crop (centre crop)</label>
+<div class="btn-row" id="pe-crops">
+<button class="btn secondary on" type="button" data-crop="free">Original</button>
+<button class="btn secondary" type="button" data-crop="1:1">1:1</button>
+<button class="btn secondary" type="button" data-crop="4:3">4:3</button>
+<button class="btn secondary" type="button" data-crop="16:9">16:9</button>
+<button class="btn secondary" type="button" data-crop="9:16">9:16</button>
+</div></div>
+<div class="ft-grid">
+<div class="field"><label for="pe-width">Width (px)</label><input type="number" id="pe-width" min="1" max="8000"></div>
+<div class="field"><label for="pe-height">Height (px)</label><input type="number" id="pe-height" min="1" max="8000"></div>
+<div class="field"><label>Resize</label><div class="checks"><label><input type="checkbox" id="pe-lock" checked> Keep aspect ratio</label></div></div>
+<div class="field"><label for="pe-format">Download format</label><select id="pe-format"><option value="png">PNG</option><option value="jpeg">JPG</option></select></div>
+<div class="field"><label for="pe-quality">JPG quality: <span class="ft-val" id="pe-quality-val">92</span>%</label><input type="range" id="pe-quality" min="10" max="100" step="1" value="92"></div>
+</div>
+<div class="btn-row"><button class="btn secondary" type="button" id="pe-apply-size">Apply size</button></div>
+<div class="ft-grid">
+<div class="field"><label for="pe-text">Caption text</label><input type="text" id="pe-text" placeholder="Type your caption…"></div>
+<div class="field"><label for="pe-text-size">Text size: <span class="ft-val" id="pe-text-size-val">48</span>px</label><input type="range" id="pe-text-size" min="12" max="200" step="2" value="48"></div>
+<div class="field"><label for="pe-text-color">Text colour</label><input type="color" id="pe-text-color" value="#ffffff"></div>
+<div class="field"><label for="pe-text-pos">Text position</label><select id="pe-text-pos"><option value="bottom">Bottom</option><option value="center">Centre</option><option value="top">Top</option></select></div>
+</div>
+<div class="btn-row">
+<button class="btn secondary" type="button" id="pe-add-text">Add text</button>
+<button class="btn secondary" type="button" id="pe-clear-text">Remove all text</button>
+<button class="btn secondary" type="button" id="pe-undo">Undo</button>
+<button class="btn secondary" type="button" id="pe-reset">Reset</button>
+<button class="btn" type="button" id="pe-download">Download edited photo</button>
+</div>
+<p class="ft-status" id="pe-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Press <strong>Choose a photo</strong> and pick an image from your device. It opens locally in your browser and is never uploaded.</li><li>Move the <strong>brightness</strong> and <strong>contrast</strong> sliders first. Small changes — 105 to 115 — usually look more natural than dramatic ones.</li><li>Adjust <strong>saturation</strong> to make colours richer or calmer. Push it to 0 for a black-and-white look, or use the <strong>grayscale</strong> slider for the same effect with finer control.</li><li>Try <strong>sepia</strong> for a warm vintage tone, and <strong>hue shift</strong> to rotate all colours around the colour wheel for creative effects.</li><li>Use <strong>Rotate left/right</strong> for sideways photos and the <strong>flip</strong> buttons for mirror images. Remember that flipped text in the scene will read backwards.</li><li>Pick a <strong>crop preset</strong> — 1:1 for profile pictures, 16:9 for video thumbnails, 9:16 for phone wallpapers and stories. The centre of the photo is kept.</li><li>To <strong>resize</strong>, type a width or height in pixels. With <strong>Keep aspect ratio</strong> ticked, the other side follows automatically; then press <strong>Apply size</strong>.</li><li>Add a <strong>caption</strong>: type the text, choose its size, colour and position, and press <strong>Add text</strong>. You can add several captions; <strong>Remove all text</strong> clears them.</li><li>Made a mistake? <strong>Undo</strong> steps back through your changes, and <strong>Reset</strong> returns to the untouched original photo.</li><li>Choose <strong>PNG</strong> for lossless quality or <strong>JPG</strong> with a quality setting for a smaller file, then press <strong>Download edited photo</strong>.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is this photo editor free?</summary><p>Yes. All filters, rotation, flipping, crop presets, resizing, text captions and PNG/JPG download are free, with no sign-up, no watermark and no limit on how many photos you edit.</p></details><details><summary>Is my photo uploaded to a server?</summary><p>No. The photo is opened and edited entirely in your browser, on your device. Nothing is uploaded, stored or shared, so private photos stay private.</p></details><details><summary>What adjustments can I make?</summary><p>Brightness, contrast, saturation, grayscale, sepia and hue shift sliders; rotate left and right; flip horizontally and vertically; centre-crop presets (original, 1:1, 4:3, 16:9, 9:16); resize to exact pixel dimensions; and text captions with size, colour and position controls.</p></details><details><summary>How does the crop work?</summary><p>Crop presets keep the centre of the photo and trim the edges to the chosen aspect ratio: 1:1 square, 4:3 classic photo, 16:9 widescreen, 9:16 vertical. Choose Original to remove the crop. For off-centre cropping, crop roughly here and fine-tune in a dedicated cropper.</p></details><details><summary>Will editing reduce my photo&#x27;s quality?</summary><p>The preview and PNG download keep full quality at the current dimensions. JPG download compresses the image; at quality 90 or above the difference is hard to see, while lower quality makes a much smaller file. Resizing smaller discards pixels permanently in the downloaded copy, so keep your original.</p></details><details><summary>What is the difference between saturation 0 and grayscale?</summary><p>Both remove colour. Saturation at 0 desaturates the image, while the grayscale slider blends towards a luminance-based black and white. In practice they look very similar; grayscale at 100% combined with a little contrast gives the classic monochrome look.</p></details><details><summary>Can I add text or a watermark caption?</summary><p>Yes. Type a caption, set its size, colour and position (top, centre or bottom), and press Add text. The text is drawn with a dark outline so it stays readable on bright and dark photos. You can add multiple captions and remove them all with one button.</p></details><details><summary>Can I undo changes?</summary><p>Yes. Undo steps back through your edits — slider changes, rotations, flips, crops, resizes and captions — and Reset returns everything to the original photo. The original file on your device is never modified.</p></details><details><summary>What formats can I open and save?</summary><p>You can open formats your browser displays, usually JPG, PNG, WebP and GIF stills. Downloads are PNG (lossless, larger) or JPG (smaller, quality adjustable). Transparent PNG areas become white in JPG, since JPG has no transparency.</p></details><details><summary>Does it work on phones and tablets?</summary><p>Yes. The editor is designed for touch screens and small displays, and all processing happens on the device. Very large photos (above roughly 8000 pixels on a side) may be slow on older phones.</p></details><details><summary>Why does my edited photo look different on another screen?</summary><p>Screens differ in brightness and colour calibration, and some apps apply their own enhancement. Edit conservatively — if a photo looks good at moderate slider values on your screen, it will look acceptable almost everywhere.</p></details><details><summary>Is there a limit on photo size?</summary><p>Resizing accepts up to 8000 pixels per side. The practical limit is your device&#x27;s memory: extremely large camera files may open slowly. If a photo will not load, resize it smaller first with an image resizer, then edit it here.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Photo Editor — Complete Guide</h2>
+<h3>What this photo editor does</h3>
+<p>Most photo editing is small: a picture is a little dark, colours are a little flat, the horizon is sideways, or a square crop is needed for a profile. This editor handles those everyday jobs in the browser — six adjustment sliders, rotate and flip, crop presets, exact resizing and text captions — without installing an app and without uploading your photo to a stranger's server.</p>
+<p>Everything is non-destructive while you work. Sliders, rotations, crops and captions are settings applied to a preview; your original file is untouched, Undo steps back through changes, and Reset returns to the starting photo. Only the downloaded copy carries the edits.</p>
+<p>Because processing is local, there are no accounts, no watermarks, no export limits and no waiting for uploads. Open a photo, adjust it, download it — the whole job takes less time than signing up for a typical online editor.</p>
+<h3>Brightness and contrast: the first two sliders</h3>
+<p>Brightness shifts every pixel lighter or darker. It fixes underexposed indoor shots and dull scans, but pushing it far washes out highlights and turns blacks grey. A value between 105 and 120 rescues most dark photos; beyond that, the photo probably needs contrast as well.</p>
+<p>Contrast stretches the distance between dark and bright areas. A little extra contrast (105 to 115) makes photos look crisp and three-dimensional. Too much crushes shadow detail into pure black and blows bright areas to pure white, losing information that no later edit can recover.</p>
+<p>Use them together in small steps: brighten first until the subject is clearly visible, then add contrast until the image stops looking flat, then stop. The most common beginner mistake is editing until the photo looks dramatic on one screen and harsh on every other.</p>
+<h3>Saturation, grayscale and sepia: colour controls</h3>
+<p>Saturation controls colour intensity. Raising it to 115–130 makes landscapes, food and product photos look vivid; lowering it towards 70 gives a calm, muted, editorial feel. Skin tones are the canary: if faces turn orange or red, saturation has gone too far.</p>
+<p>Grayscale removes colour entirely for a black-and-white photograph. Monochrome suits portraits, architecture and street scenes, and it hides ugly colour casts from mixed lighting. Add a touch of contrast after converting — black-and-white images live on tonal separation, not colour.</p>
+<p>Sepia adds a warm brown tint associated with old photographs. A little (20–40%) warms a portrait pleasantly; full sepia is a deliberate vintage effect. Sepia over a grayscale base gives the classic antique look, because the brown replaces grey tones evenly.</p>
+<h3>Hue shift: rotating the colour wheel</h3>
+<p>Hue shift rotates every colour in the photo around the colour wheel by the chosen number of degrees. At 180 degrees, blues become oranges and greens become purples; at small values like 10–20 degrees, it gently corrects colour casts or shifts a scene's mood.</p>
+<p>This is a creative effect more than a correction. It can turn a daytime sky into a sunset palette, make product colours match a brand, or produce poster-like art from an ordinary snapshot. Skin, however, turns strange quickly — keep hue shifts small on photos with people.</p>
+<p>Hue combines interestingly with saturation: a hue-shifted photo at reduced saturation looks like a faded print, while high saturation makes it psychedelic. Experiment freely; Undo and Reset make every experiment free.</p>
+<h3>Rotate and flip: orientation fixes</h3>
+<p>Rotate turns the photo in 90-degree steps, fixing sideways phone pictures and scanned documents. The canvas dimensions swap automatically, and crops, resizing and captions all follow the new orientation.</p>
+<p>Flip mirrors the image horizontally or vertically. A horizontal flip makes a subject face into the frame instead of out of it, matches the direction of movement between two photos, or corrects a selfie that was saved mirrored. Vertical flip is rarer — reflections, abstract effects, and correcting upside-down scans combined with rotation.</p>
+<p>One warning: any text visible in the scene — signs, shirts, book covers — reads backwards after a horizontal flip. Check before sharing a flipped photo of anything with writing in it.</p>
+<h3>Crop presets: aspect ratios explained</h3>
+<p>Aspect ratio is the relationship between width and height, and every platform has a favourite. 1:1 square suits profile pictures and many social posts. 4:3 is the classic photo ratio of older cameras and tablets. 16:9 is widescreen — video thumbnails, presentations, desktop wallpapers. 9:16 is vertical — phone wallpapers, stories and reels covers.</p>
+<p>This editor centre-crops: it keeps the middle of the photo and trims the edges evenly to reach the chosen ratio. That works well when the subject is centred, which is true of most snapshots. If your subject is off to one side, the crop may cut it; in that case, use a dedicated cropper with a draggable frame.</p>
+<p>Cropping before resizing is the right order: choose the ratio first, then set exact pixels. Cropping discards pixels from the edges of the downloaded copy, so keep the original file if you might want a different crop later.</p>
+<h3>Resizing: exact pixels for exact jobs</h3>
+<p>Resizing sets the photo's dimensions in pixels. Websites, forms and marketplaces often demand exact sizes — a 1080×1080 product image, an 800-pixel-wide blog photo, a small avatar. Type the width or height, keep aspect ratio locked to avoid stretching, and apply.</p>
+<p>Making a photo smaller is safe and shrinks the file a lot: halving both dimensions quarters the pixel count. Making a photo bigger than its original does not add real detail; the browser stretches existing pixels, and the result looks soft. Upscale only slightly, if at all.</p>
+<p>Resize is also a privacy and speed tool. A full-resolution camera photo can be several megabytes and carries fine detail you may not want to share; a resized copy loads faster everywhere and reveals less. Combined with JPG quality, resizing is how you hit a target file size.</p>
+<h3>Text captions: labels, quotes and credits</h3>
+<p>Captions turn a photo into a message: a name on a product shot, a date on a family picture, a quote over a landscape, or a credit line on work you publish. Type the text, choose size and colour, pick top, centre or bottom position, and add it. A dark outline is drawn automatically so the text stays readable on any background.</p>
+<p>You can add several captions — a title at the top and a credit at the bottom, for example — and remove them all with one button. Each caption is part of the edit history, so Undo removes them one at a time if you change your mind.</p>
+<p>Keep captions short and large enough to read at the size the photo will actually be viewed, usually on a phone. If the text needs a paragraph, it belongs in the post text, not burned into the image.</p>
+<h3>PNG or JPG, and the quality slider</h3>
+<p>PNG is lossless and preserves transparency, making it right for graphics, screenshots, logos and photos you will edit again. Its files are large — a full-size photo can be many megabytes — which makes it slow to share.</p>
+<p>JPG is the photo format of the web: much smaller files with compression that, at quality 85–95, is nearly invisible. Lower quality (60–75) suits thumbnails and fast-loading pages. Transparent areas become white in JPG, because the format has no transparency.</p>
+<p>A practical rule: edit and archive in PNG if you must, but share JPG. Messaging apps and social platforms recompress uploads anyway, so sending them a huge PNG gains nothing and costs time and data.</p>
+<h3>A sensible editing workflow</h3>
+<p>Start with orientation: rotate and flip until the photo is upright and facing the right way. Then crop to the ratio your destination needs, because cropping changes what brightness and colour judgements make sense.</p>
+<p>Next, correct light: brightness, then contrast, in small steps. Then colour: saturation, or a deliberate grayscale or sepia conversion. Add hue effects only if you want a creative result, not a natural one.</p>
+<p>Resize near the end, once the picture looks right, and add captions last so text stays sharp at the final size. Download, then view the result at the size it will be seen — a phone screen for social posts — before deciding it is finished.</p>
+<h3>Common editing mistakes</h3>
+<p><strong>Over-editing:</strong> every slider at an extreme looks exciting for a minute and dated forever. Small adjustments age well.</p>
+<p><strong>Crushed blacks and blown whites:</strong> too much contrast destroys shadow and highlight detail permanently in the download.</p>
+<p><strong>Orange skin:</strong> saturation pushed until faces glow. Back off until skin looks like skin.</p>
+<p><strong>Stretching instead of cropping:</strong> resizing with aspect ratio unlocked distorts faces and circles. Keep it locked unless distortion is the point.</p>
+<p><strong>Upscaling small photos:</strong> enlarging beyond the original size adds softness, not detail.</p>
+<p><strong>Editing the only copy:</strong> always keep the original file; downloads are new files, so this is easy if you do not overwrite.</p>
+<p><strong>Tiny caption text:</strong> if it cannot be read on a phone, it is decoration, not communication.</p>
+<h3>Privacy: your photos stay on your device</h3>
+<p>Photos are among the most personal files people own, and many free online editors require uploading them to servers whose retention policies nobody reads. This editor runs entirely in your browser: the photo is read from your device, edited on a canvas in the tab, and exported through your browser's download.</p>
+<p>Nothing is uploaded, stored or shared, and closing the tab discards the working copy. As a bonus, the downloaded image is newly drawn, so camera EXIF data such as GPS location from the original file is not copied into it.</p>
+<p>Local editing is also simply faster: no upload wait, no queue, no account. For everyday photo fixes, the private way and the convenient way are the same way.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./image-cropper.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-cropper"/></svg></div><h3>Image Cropper</h3><p>Crop images to any rectangular region you choose with a simple selection. Useful for removing unwanted edges or focusing on the subject. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./image-resizer.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-image-converter"/></svg></div><h3>Image Resizer</h3><p>Resize images to exact pixel dimensions with an aspect-ratio lock to avoid distortion. Useful for profile pictures, banners and thumbnails. Free, unlimited, private — works entirely in your browser.</p></a><a class="tool-card" href="./grayscale-filter.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-grayscale-filter"/></svg></div><h3>Photo Filters</h3><p>Apply grayscale, sepia, invert, vintage and blur filters to photos with one click. Useful for giving your pictures a quick creative touch. Free, unlimited, private — works entirely in your browser.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"choose": "Choose a photo", "noImage": "No photo loaded yet. Choose a photo above to start editing.", "brightness": "Brightness", "contrast": "Contrast", "saturation": "Saturation", "grayscale": "Grayscale", "sepia": "Sepia", "hue": "Hue shift", "rotL": "Rotate left", "rotR": "Rotate right", "flipH": "Flip horizontally", "flipV": "Flip vertically", "crop": "Crop (centre crop)", "cropFree": "Original", "width": "Width", "height": "Height", "resize": "Resize", "lock": "Keep aspect ratio", "format": "Download format", "quality": "JPG quality", "applySize": "Apply size", "text": "Caption text", "textPh": "Type your caption…", "textSize": "Text size", "textColor": "Text colour", "textPos": "Text position", "posBottom": "Bottom", "posCenter": "Centre", "posTop": "Top", "addText": "Add text", "clearText": "Remove all text", "undo": "Undo", "reset": "Reset", "download": "Download edited photo", "info": "Current size: {w} × {h} pixels.", "loaded": "Photo loaded. Move the sliders to edit it.", "badFile": "This file could not be opened as a photo. Try a JPG, PNG or WebP image.", "cropDone": "Crop set to {r}. The centre of the photo is kept.", "badSize": "Enter a width and height between 1 and 8000 pixels.", "sizeDone": "Resized to {w} × {h} pixels.", "noText": "Type some caption text first.", "textAdded": "Text added to the photo.", "textCleared": "All text removed.", "noUndo": "Nothing to undo yet.", "undone": "Last change undone.", "resetDone": "All edits reset to the original photo.", "noImageErr": "Choose a photo first.", "downloadFail": "The download could not be created in this browser.", "downloaded": "Edited photo downloaded."};
+function $(id){return document.getElementById(id);}
+var canvas=$('pe-canvas'), ctx=canvas.getContext('2d');
+var img=null, history=[];
+var FILTERS=['brightness','contrast','saturation','grayscale','sepia','hue'];
+function defaults(){return {brightness:100,contrast:100,saturation:100,grayscale:0,sepia:0,hue:0,rotation:0,flipH:false,flipV:false,crop:'free',outW:0,outH:0,texts:[]};}
+var state=defaults();
+function status(m,e){var s=$('pe-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function pushHistory(){history.push(JSON.stringify(state));if(history.length>30)history.shift();}
+function cropRect(){
+  var w=img.naturalWidth,h=img.naturalHeight;
+  if(state.crop==='free')return {x:0,y:0,w:w,h:h};
+  var p=state.crop.split(':'), ratio=parseFloat(p[0])/parseFloat(p[1]);
+  var cw=w,ch=w/ratio;
+  if(ch>h){ch=h;cw=h*ratio;}
+  return {x:(w-cw)/2,y:(h-ch)/2,w:cw,h:ch};
+}
+function render(){
+  if(!img)return;
+  var cr=cropRect();
+  var swap=(state.rotation===90||state.rotation===270);
+  var baseW=swap?cr.h:cr.w, baseH=swap?cr.w:cr.h;
+  canvas.width=Math.max(1,Math.round(state.outW||baseW));
+  canvas.height=Math.max(1,Math.round(state.outH||baseH));
+  ctx.save();
+  ctx.filter='brightness('+state.brightness+'%) contrast('+state.contrast+'%) saturate('+state.saturation+'%) grayscale('+state.grayscale+'%) sepia('+state.sepia+'%) hue-rotate('+state.hue+'deg)';
+  ctx.translate(canvas.width/2,canvas.height/2);
+  ctx.rotate(state.rotation*Math.PI/180);
+  ctx.scale((state.flipH?-1:1)*canvas.width/baseW,(state.flipV?-1:1)*canvas.height/baseH);
+  ctx.drawImage(img,cr.x,cr.y,cr.w,cr.h,-cr.w/2,-cr.h/2,cr.w,cr.h);
+  ctx.restore();
+  ctx.save();ctx.filter='none';ctx.textAlign='center';
+  state.texts.forEach(function(t){
+    var size=t.size*canvas.width/1000;
+    ctx.font='bold '+size+'px Arial, sans-serif';
+    var y=t.pos==='top'?size*1.4:(t.pos==='center'?canvas.height/2:canvas.height-size*0.7);
+    ctx.lineWidth=Math.max(2,size/12);ctx.strokeStyle='rgba(0,0,0,0.65)';
+    ctx.strokeText(t.text,canvas.width/2,y);
+    ctx.fillStyle=t.color;ctx.fillText(t.text,canvas.width/2,y);
+  });
+  ctx.restore();
+  $('pe-info').textContent=S.info.replace('{w}',canvas.width).replace('{h}',canvas.height);
+}
+function syncControls(){
+  FILTERS.forEach(function(k){$('pe-'+k).value=state[k];$('pe-'+k+'-val').textContent=state[k];});
+  document.querySelectorAll('#pe-crops .btn').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-crop')===state.crop);});
+  if(state.outW)$('pe-width').value=state.outW;
+  if(state.outH)$('pe-height').value=state.outH;
+}
+$('pe-file').addEventListener('change',function(){
+  var f=this.files[0];if(!f)return;
+  var url=URL.createObjectURL(f), im=new Image();
+  im.onload=function(){
+    img=im;state=defaults();history=[];canvas.style.display='block';
+    $('pe-width').value=im.naturalWidth;$('pe-height').value=im.naturalHeight;
+    syncControls();render();status(S.loaded);URL.revokeObjectURL(url);
+  };
+  im.onerror=function(){status(S.badFile,true);URL.revokeObjectURL(url);};
+  im.src=url;
+});
+FILTERS.forEach(function(k){
+  var before=null;
+  function capture(){before=JSON.stringify(state);}
+  $('pe-'+k).addEventListener('pointerdown',capture);
+  $('pe-'+k).addEventListener('focus',capture);
+  $('pe-'+k).addEventListener('input',function(){
+    if(before===null)capture();
+    state[k]=parseInt(this.value);$('pe-'+k+'-val').textContent=this.value;render();
+  });
+  $('pe-'+k).addEventListener('change',function(){
+    if(before!==null&&before!==JSON.stringify(state)){history.push(before);if(history.length>30)history.shift();}
+    before=null;
+  });
+});
+function needImg(){if(!img){status(S.noImageErr,true);return false;}return true;}
+$('pe-rotl').addEventListener('click',function(){if(!needImg())return;pushHistory();state.rotation=(state.rotation+270)%360;state.outW=0;state.outH=0;render();});
+$('pe-rotr').addEventListener('click',function(){if(!needImg())return;pushHistory();state.rotation=(state.rotation+90)%360;state.outW=0;state.outH=0;render();});
+$('pe-fliph').addEventListener('click',function(){if(!needImg())return;pushHistory();state.flipH=!state.flipH;render();});
+$('pe-flipv').addEventListener('click',function(){if(!needImg())return;pushHistory();state.flipV=!state.flipV;render();});
+document.querySelectorAll('#pe-crops .btn').forEach(function(b){
+  b.addEventListener('click',function(){
+    if(!needImg())return;pushHistory();
+    state.crop=b.getAttribute('data-crop');state.outW=0;state.outH=0;
+    syncControls();render();status(S.cropDone.replace('{r}',state.crop));
+  });
+});
+$('pe-width').addEventListener('input',function(){
+  if($('pe-lock').checked&&img&&canvas.width){
+    var ratio=canvas.height/canvas.width;
+    $('pe-height').value=Math.max(1,Math.round((parseInt(this.value)||1)*ratio));
+  }
+});
+$('pe-height').addEventListener('input',function(){
+  if($('pe-lock').checked&&img&&canvas.height){
+    var ratio=canvas.width/canvas.height;
+    $('pe-width').value=Math.max(1,Math.round((parseInt(this.value)||1)*ratio));
+  }
+});
+$('pe-apply-size').addEventListener('click',function(){
+  if(!needImg())return;
+  var w=parseInt($('pe-width').value),h=parseInt($('pe-height').value);
+  if(!w||!h||w<1||h<1||w>8000||h>8000){status(S.badSize,true);return;}
+  pushHistory();state.outW=w;state.outH=h;render();status(S.sizeDone.replace('{w}',w).replace('{h}',h));
+});
+$('pe-quality').addEventListener('input',function(){$('pe-quality-val').textContent=this.value;});
+$('pe-text-size').addEventListener('input',function(){$('pe-text-size-val').textContent=this.value;});
+$('pe-add-text').addEventListener('click',function(){
+  if(!needImg())return;
+  var t=$('pe-text').value.trim();
+  if(!t){status(S.noText,true);return;}
+  pushHistory();
+  state.texts.push({text:t,size:parseInt($('pe-text-size').value),color:$('pe-text-color').value,pos:$('pe-text-pos').value});
+  render();status(S.textAdded);
+});
+$('pe-clear-text').addEventListener('click',function(){
+  if(!needImg())return;pushHistory();state.texts=[];render();status(S.textCleared);
+});
+$('pe-undo').addEventListener('click',function(){
+  if(!history.length){status(S.noUndo,true);return;}
+  state=JSON.parse(history.pop());syncControls();render();status(S.undone);
+});
+$('pe-reset').addEventListener('click',function(){
+  if(!needImg())return;pushHistory();state=defaults();
+  $('pe-width').value=img.naturalWidth;$('pe-height').value=img.naturalHeight;
+  syncControls();render();status(S.resetDone);
+});
+$('pe-download').addEventListener('click',function(){
+  if(!needImg())return;
+  var fmt=$('pe-format').value, out=canvas;
+  if(fmt==='jpeg'){
+    out=document.createElement('canvas');out.width=canvas.width;out.height=canvas.height;
+    var o=out.getContext('2d');o.fillStyle='#ffffff';o.fillRect(0,0,out.width,out.height);o.drawImage(canvas,0,0);
+  }
+  out.toBlob(function(b){
+    if(!b){status(S.downloadFail,true);return;}
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);
+    a.download='edited-photo.'+(fmt==='jpeg'?'jpg':'png');
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    status(S.downloaded);
+  },'image/'+fmt,parseInt($('pe-quality').value)/100);
+});
+})();
+
+</script>
+</body></html>

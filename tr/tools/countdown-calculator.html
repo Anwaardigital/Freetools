@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ücretsiz Geri Sayım Hesaplayıcı — Kalan Gün, Saat, Dakika ve Saniye | Ücretsiz Gizlilik Araçları</title>
+<meta name="description" content="Herhangi bir tarih ve saate canlı geri sayım yapın: kalan gün, saat, dakika ve saniye, isteğe bağlı ilerleme çubuğuyla. Herhangi bir tarihe gün, hafta, ay ve yıl ekleyin veya çıkarın. Ücretsiz, kayıtsız.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ücretsiz Geri Sayım Hesaplayıcı — Kalan Gün, Saat, Dakika ve Saniye | Ücretsiz Gizlilik Araçları">
+<meta property="og:description" content="Herhangi bir tarih ve saate canlı geri sayım yapın: kalan gün, saat, dakika ve saniye, isteğe bağlı ilerleme çubuğuyla. Herhangi bir tarihe gün, hafta, ay ve yıl ekleyin veya çıkarın. Ücretsiz, kayıtsız.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tr/tools/countdown-calculator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tr/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/countdown-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/countdown-calculator.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+
+.cd-boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.cd-box{border:1px solid var(--border);border-radius:12px;padding:16px 6px;background:#f8fafc;text-align:center}
+body.dark .cd-box{background:#0f172a}
+.cd-box b{display:block;font-size:34px;color:#2563eb;line-height:1.1}
+.cd-box span{font-size:12px;color:var(--muted)}
+.cd-bar{height:14px;background:#e2e8f0;border-radius:7px;overflow:hidden;margin:10px 0}
+.cd-bar i{display:block;height:100%;background:#2563eb;border-radius:7px;transition:width .5s}
+.cd-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.cd-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.cd-tabs .btn.on{background:#1d4ed8}
+.cd-result{border:1px solid var(--border);border-radius:12px;padding:14px;margin:14px 0;background:#f8fafc;text-align:center}
+body.dark .cd-result{background:#0f172a}
+.cd-result b{font-size:22px;color:#2563eb;display:block}
+.cd-result span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+@media(max-width:560px){.cd-box b{font-size:24px}}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Geri Sayım Hesaplayıcı",
+      "url": "https://freetools.anwaardigital.com/tr/tools/countdown-calculator.html",
+      "description": "Herhangi bir tarih ve saate canlı geri sayım yapın: kalan gün, saat, dakika ve saniye, isteğe bağlı ilerleme çubuğuyla. Herhangi bir tarihe gün, hafta, ay ve yıl ekleyin veya çıkarın. Ücretsiz, kayıtsız.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Geri sayım hesaplayıcı ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Canlı geri sayımlar, ilerleme çubuğu, paylaşılabilir metin ve süre ekleyip çıkarma hepsi ücretsizdir; kayıt gerekmez ve kullanım sınırı yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geri sayım kendiliğinden güncellenir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Bir hedef seçtiğinizde gün, saat, dakika ve saniye sayfayı yenilemeden her saniye güncellenir. Aygıtınızın saatini kullanır, bu yüzden doğru geri sayım için saatinizin doğru ayarlandığından emin olun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geri sayım sıfıra ulaştığında ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durum satırı etkinliğin geldiğini duyurur ve kutular yukarı saymaya başlar, hedeften bu yana ne kadar zaman geçtiğini gösterir. Bu, aynı sayfayı etkinlikten sonra \"geçen süre\" sayacı olarak yararlı yapar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Başlangıç tarihi ve ilerleme çubuğu ne içindir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beklemenin başladığı tarihi eklerseniz — ayırma günü, dönemin ilk günü, projeye başladığınız gün — çubuk toplam beklemenin yüzde kaçının zaten geçtiğini gösterir. %40’ın %41 olduğunu izlemek çoğu zaman ham günlerden daha güdüleyicidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geri sayım hangi saat dilimini kullanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sizinkini. Seçtiğiniz hedef aygıtınızın saat diliminde yorumlanır ve geri sayım o ana kadar kalan gerçek süreyi ölçer. Metni başka ülkedeki biriyle paylaşırsanız etkinlik için yerel saatinin farklı olabileceğini unutmayın — tarihi ve saat dilimini sözcüklerle de paylaşın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bugünkü bir saate geri sayabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Daha geç bir saatle bugünün tarihini seçin — toplantı, maç başlangıcı, vardiya sonu — gün kutusu sıfır gösterirken saat, dakika ve saniye aşağı akar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ay ve yıl eklemek ay sonlarını nasıl ele alır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Takvim birimleri takvimi izler: 31 Ocak’a bir ay eklemek çoğu tarayıcının tarih aritmetiğinde Mart başına iner (31 Ocak artı bir ay Şubat’ın sonunu aşar). Tam günün önemli olduğu son tarihler için ay sonu sonuçlarını yeniden denetleyin ve bunun yerine günlerle saymayı düşünün."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Şimdiden 90 gün sonraki tarihi bulabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Ekle / Çıkar sekmesinde başlangıç tarihini şimdi bırakın, 90 girin, Gün ve Ekle seçin, sonra hesaplayın. Sonucu tek düğmeyle geri sayıma da gönderebilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yaz saati uygulamasını hesaba katar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Geri sayım seçtiğiniz ana kadar geçen gerçek süreyi ölçer, bu yüzden saat değişimleri doğru ele alınır: saatlerin ileri atladığı günün gerçekten 23 saati vardır ve geri sayım bunu yansıtır. Süre sekmesinde gün eklemek aynı yerel saat zamanını korur; son tarihler genellikle bunu ister."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geri sayım bağlantısını kaydedebilir veya paylaşabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Araç bağlantı yerine paylaşılabilir metin iletisi kopyalar, böylece herhangi bir sohbete veya gönderiye yapıştırabilirsiniz. Tarihleriniz sunucuda saklanmaz; bu onları gizli tutar ama yer imi konacak bağlantı olmadığı anlamına gelir — sekmeyi açık tutun veya tarihi yeniden girin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gelecekte ne kadar uzağa geri sayabilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yıllar veya on yıllar sonrası iyi çalışır — emeklilikler, yıl dönümleri, çocuğun on sekizinci doğum günü. Gün kutusu yalnızca büyük bir sayı gösterir ve ilerleme çubuğu her aralıkta çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerim bir yere yükleniyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Tüm sayma ve tarih aritmetiği tarayıcınızda olur. Hiçbir etkinlik adı veya tarih sunucuya gönderilmez, kaydedilmez veya paylaşılmaz."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> Ücretsiz Gizlilik Araçları</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../privacy.html">Gizlilik</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Anasayfa</a> / Tarih ve Saat Araçları / Geri Sayım Hesaplayıcı</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pomodoro-timer"/></svg> Geri Sayım Hesaplayıcı</h1><p>Büyük güne ne kadar kaldı? Bir hedef tarih ve saat seçin ve geri sayımın gün, saat, dakika ve saniye olarak canlı aktığını izleyin. İlerleme çubuğu görmek için başlangıç tarihi ekleyin, arkadaşlar için paylaşılabilir ileti kopyalayın veya ikinci sekmeyi kullanarak herhangi bir tarihe süre ekleyip çıkarın. Ücretsiz ve gizli — her şey tarayıcınızda çalışır.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="countdown-calculator">
+
+<div class="cd-tabs"><button class="btn on" type="button" id="cd-tab-count">Geri Sayım</button><button class="btn" type="button" id="cd-tab-dur">Süre Ekle / Çıkar</button></div>
+<div id="cd-panel-count">
+<div class="row">
+<div class="field"><label for="cd-name">Etkinlik adı (isteğe bağlı)</label><input type="text" id="cd-name" placeholder="ör. Doğum günüm"></div>
+<div class="field"><label for="cd-target">Hedef tarih ve saat</label><input type="datetime-local" id="cd-target"></div>
+<div class="field"><label for="cd-start">Başlangıç tarihi (isteğe bağlı, ilerleme çubuğu için)</label><input type="datetime-local" id="cd-start"></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="cd-go">Geri sayımı başlat</button><button class="btn secondary" type="button" id="cd-copy">Paylaşılabilir metni kopyala</button></div>
+<div class="cd-boxes">
+<div class="cd-box"><b id="cd-d">0</b><span>Gün</span></div>
+<div class="cd-box"><b id="cd-h">0</b><span>Saat</span></div>
+<div class="cd-box"><b id="cd-m">0</b><span>Dakika</span></div>
+<div class="cd-box"><b id="cd-s">0</b><span>Saniye</span></div>
+</div>
+<div id="cd-progress-wrap" style="display:none"><div class="cd-bar"><i id="cd-bar" style="width:0%"></i></div><p class="mc-counts" id="cd-progress-text"></p></div>
+</div>
+<div id="cd-panel-dur" style="display:none">
+<div class="row">
+<div class="field"><label for="cd-base">Başlangıç tarih ve saati</label><input type="datetime-local" id="cd-base"></div>
+<div class="field"><label for="cd-amount">Miktar</label><input type="number" id="cd-amount" value="30" min="0" step="any"></div>
+<div class="field"><label for="cd-unit">Birim</label><select id="cd-unit"><option value="minutes">Dakika</option><option value="hours">Saat</option><option value="days" selected>Gün</option><option value="weeks">Hafta</option><option value="months">Ay</option><option value="years">Yıl</option></select></div>
+<div class="field"><label for="cd-dir">Yön</label><select id="cd-dir"><option value="1">Ekle</option><option value="-1">Çıkar</option></select></div>
+</div>
+<div class="btn-row"><button class="btn" type="button" id="cd-dur-go">Tarihi hesapla</button><button class="btn secondary" type="button" id="cd-dur-count">Bu tarihe geri say</button></div>
+<div class="cd-result"><b id="cd-dur-out">—</b><span id="cd-dur-detail"></span></div>
+</div>
+<p class="cd-status" id="cd-status" aria-live="polite"></p>
+
+</div>
+<div class="howto"><h2>Nasıl kullanılır</h2><ol><li>İsterseniz bir <strong>etkinlik adı</strong> yazın — doğum günü, sınav, düğün, ürün lansmanı. Durum satırında ve paylaşılabilir metinde görünür.</li><li><strong>Hedef tarih ve saati</strong> seçin. Geri sayım hemen başlar ve her saniye güncellenir: kalan gün, saat, dakika ve saniye.</li><li>İsteğe bağlı olarak bir <strong>başlangıç tarihi</strong> ekleyin — örneğin yolculuğu ayırttığınız veya çalışmaya başladığınız gün. Bir ilerleme çubuğu o zaman bekleme süresinin yüzde kaçının zaten geçtiğini gösterir.</li><li>"Yalnızca 12 gün, 4 saat ve 30 dakika kaldı…" gibi hazır bir iletiyi kopyalamak için <strong>Paylaşılabilir metni kopyala</strong> düğmesine basın ve sohbete, gönderiye veya e-postaya yapıştırın.</li><li>Sayfa açıkken hedef geçerse kutular sıfırdan yukarı saymayı sürdürür ve durum satırı etkinliğin geldiğini söyler, böylece ne kadar önce olduğunu da görebilirsiniz.</li><li>Bunun yerine tarih aritmetiği mi gerekiyor? <strong>Süre Ekle / Çıkar</strong> sekmesini açın.</li><li>Bir <strong>başlangıç tarih ve saati</strong> seçin, miktar girin, birim seçin — dakika, saat, gün, hafta, ay veya yıl — ve Ekle veya Çıkar seçin.</li><li>Sonuç tarih ve saatini hafta günüyle tam yazılı görmek için <strong>Tarihi hesapla</strong> düğmesine basın.</li><li>O sonucu doğrudan geri sayım sekmesine göndermek için <strong>Bu tarihe geri say</strong> düğmesine basın — "bugünden 90 gün" diye tanımlanan son tarihler için kullanışlıdır.</li><li>Hiçbir şey yüklenmez veya kaydedilmez. Tarihleriniz tarayıcınızdan hiç çıkmaz ve sayfayı kapatmak onları siler.</li></ol></div>
+<div class="faq"><h2>Sıkça Sorulan Sorular</h2><details><summary>Geri sayım hesaplayıcı ücretsiz mi?</summary><p>Evet. Canlı geri sayımlar, ilerleme çubuğu, paylaşılabilir metin ve süre ekleyip çıkarma hepsi ücretsizdir; kayıt gerekmez ve kullanım sınırı yoktur.</p></details><details><summary>Geri sayım kendiliğinden güncellenir mi?</summary><p>Evet. Bir hedef seçtiğinizde gün, saat, dakika ve saniye sayfayı yenilemeden her saniye güncellenir. Aygıtınızın saatini kullanır, bu yüzden doğru geri sayım için saatinizin doğru ayarlandığından emin olun.</p></details><details><summary>Geri sayım sıfıra ulaştığında ne olur?</summary><p>Durum satırı etkinliğin geldiğini duyurur ve kutular yukarı saymaya başlar, hedeften bu yana ne kadar zaman geçtiğini gösterir. Bu, aynı sayfayı etkinlikten sonra &quot;geçen süre&quot; sayacı olarak yararlı yapar.</p></details><details><summary>Başlangıç tarihi ve ilerleme çubuğu ne içindir?</summary><p>Beklemenin başladığı tarihi eklerseniz — ayırma günü, dönemin ilk günü, projeye başladığınız gün — çubuk toplam beklemenin yüzde kaçının zaten geçtiğini gösterir. %40’ın %41 olduğunu izlemek çoğu zaman ham günlerden daha güdüleyicidir.</p></details><details><summary>Geri sayım hangi saat dilimini kullanır?</summary><p>Sizinkini. Seçtiğiniz hedef aygıtınızın saat diliminde yorumlanır ve geri sayım o ana kadar kalan gerçek süreyi ölçer. Metni başka ülkedeki biriyle paylaşırsanız etkinlik için yerel saatinin farklı olabileceğini unutmayın — tarihi ve saat dilimini sözcüklerle de paylaşın.</p></details><details><summary>Bugünkü bir saate geri sayabilir miyim?</summary><p>Evet. Daha geç bir saatle bugünün tarihini seçin — toplantı, maç başlangıcı, vardiya sonu — gün kutusu sıfır gösterirken saat, dakika ve saniye aşağı akar.</p></details><details><summary>Ay ve yıl eklemek ay sonlarını nasıl ele alır?</summary><p>Takvim birimleri takvimi izler: 31 Ocak’a bir ay eklemek çoğu tarayıcının tarih aritmetiğinde Mart başına iner (31 Ocak artı bir ay Şubat’ın sonunu aşar). Tam günün önemli olduğu son tarihler için ay sonu sonuçlarını yeniden denetleyin ve bunun yerine günlerle saymayı düşünün.</p></details><details><summary>Şimdiden 90 gün sonraki tarihi bulabilir miyim?</summary><p>Evet. Ekle / Çıkar sekmesinde başlangıç tarihini şimdi bırakın, 90 girin, Gün ve Ekle seçin, sonra hesaplayın. Sonucu tek düğmeyle geri sayıma da gönderebilirsiniz.</p></details><details><summary>Yaz saati uygulamasını hesaba katar mı?</summary><p>Geri sayım seçtiğiniz ana kadar geçen gerçek süreyi ölçer, bu yüzden saat değişimleri doğru ele alınır: saatlerin ileri atladığı günün gerçekten 23 saati vardır ve geri sayım bunu yansıtır. Süre sekmesinde gün eklemek aynı yerel saat zamanını korur; son tarihler genellikle bunu ister.</p></details><details><summary>Geri sayım bağlantısını kaydedebilir veya paylaşabilir miyim?</summary><p>Araç bağlantı yerine paylaşılabilir metin iletisi kopyalar, böylece herhangi bir sohbete veya gönderiye yapıştırabilirsiniz. Tarihleriniz sunucuda saklanmaz; bu onları gizli tutar ama yer imi konacak bağlantı olmadığı anlamına gelir — sekmeyi açık tutun veya tarihi yeniden girin.</p></details><details><summary>Gelecekte ne kadar uzağa geri sayabilirim?</summary><p>Yıllar veya on yıllar sonrası iyi çalışır — emeklilikler, yıl dönümleri, çocuğun on sekizinci doğum günü. Gün kutusu yalnızca büyük bir sayı gösterir ve ilerleme çubuğu her aralıkta çalışır.</p></details><details><summary>Verilerim bir yere yükleniyor mu?</summary><p>Hayır. Tüm sayma ve tarih aritmetiği tarayıcınızda olur. Hiçbir etkinlik adı veya tarih sunucuya gönderilmez, kaydedilmez veya paylaşılmaz.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>Geri Sayım Hesaplayıcı — Tam Kılavuz</h2>
+<h3>Geri sayım hesaplayıcı nedir?</h3>
+<p>Geri sayım hesaplayıcı aldatıcı derecede basit bir soruyu yanıtlar: seçilen ana tam ne kadar kaldı? Ona bir hedef tarih ve saat verirsiniz, o da kalan aralığı gün, saat, dakika ve saniyeye böler, zamanı hareket ederken izleyebilmeniz için her saniye günceller. Ay uzunlukları, artık yıllar ve saat değişimleri boyunca elle yapmaya çalışana kadar önemsiz görünür — o zaman bir araç yerini kazanır.</p>
+<p>İnsanlar doğum günlerine, düğünlere, sınavlara, tatillere, ürün lansmanlarına, emekliliğe, bebeğin beklenen tarihine, sözleşme sonuna, maç başlangıcına geri sayar. Her durumda sayı duygusal iş yapar: belirsiz "yakında" veya "çok uzak"ı çevresinde plan yapabileceğiniz ve paylaşabileceğiniz somut bir şeye çevirir.</p>
+<p>Bu araç canlı geri sayımı yapar, başlangıç tarihinden isteğe bağlı ilerleme çubuğu ekler, paylaşılabilir ileti kopyalar ve herhangi bir tarihe süre — dakikadan yıla — eklemek veya çıkarmak için ikinci bir mod içerir. Her şey tarayıcınızda, kendi saatinizi ve saat diliminizi kullanarak çalışır.</p>
+<h3>Geri sayım matematiği nasıl çalışır</h3>
+<p>Perde arkasında her tarih ve saat tek sayıdır: 1970’teki sabit noktadan milisaniyeler, Unix çağı. Geri sayım geçerli sayıyı hedef sayıdan çıkarır, tam kalan aralığı milisaniye olarak verir. O aralık sonra 86.400 saniyelik tam günlere, tam saatlere, tam dakikalara ve aktığını gördüğünüz kalan saniyelere bölünür.</p>
+<p>Aritmetik geçen gerçek süre üzerinde çalıştığı için ay sonları, artık günler ve yaz saati değişimleri boyunca kendiliğinden doğrudur. Bahar saat değişimi boyunca geri sayım gerçekten bir saat yitirir, çünkü o saat yerel zamanda gerçekten yoktur. Takvim karelerini elle saymak bunu kaçırırdı; milisaniye çıkarma kaçıramaz.</p>
+<p>Bir sonuç: geri sayım yalnızca aygıtınızın saati kadar doğrudur. Telefonlar ve bilgisayarlar saatlerini normalde ağ zamanına eşler, bu yüzden bu nadiren sorundur — ama saatiniz elle beş dakika ileri ayarlanmışsa geri sayımınız sıfıra beş dakika erken ulaşır.</p>
+<h3>Beklemeyi görünür kılmak: ilerleme çubuğu</h3>
+<p>Ham kalan süre durağan gelebilir — kalan 80 gün bugün ve yarın aynı görünür. İlerleme çubuğu, toplam beklemenin zaten geçmiş kesrini göstererek bunu düzeltir. Araca başlangıç tarihini verin (ne zaman ayırttınız, kaydoldunuz veya başladınız), o da çubuğu ve yüzdeyi çizmek için geçen süreyi toplam süreye böler.</p>
+<p>İlerleme çerçevesi davranışı değiştirir. Sınava çalışan öğrenciler, birikimin büyüdüğünü izleyen biriktiriciler ve ürün gönderen ekipler hepsi "yolun %63’ündeyiz"e "37 gün kaldı"dan daha çok yanıt verir. Çubuk beklemeyi duvardan kısmen kat edilmiş yola çevirir.</p>
+<p>Başlangıç tarihini dürüstçe seçin. Geçmişte uzak bir başlangıç seçmek çubuğu rahatlatıcı ama anlamsız yapar; gerçek başlangıcı seçmek — beklemenin gerçekten başladığı gün — yüzdeyi doğru ve dolayısıyla güdüleyici tutar.</p>
+<h3>Etkinlikler ve kutlamalar için geri sayımlar</h3>
+<p>Doğum günleri, düğünler ve tatiller için geri sayım eğlencenin parçasıdır. Aileler kalan günleri buzdolabına koyar; çiftler sayıyı iletilerde paylaşır; çocuklar her sabah sorar ve tahminden daha iyi yanıtı hak eder. Paylaşılabilir metin düğmesi tam bunun için vardır: tek dokunuş kalan gün, saat ve dakikayla cümleyi kopyalar, aile sohbetine hazır.</p>
+<p>Hedefi yalnızca tarihe değil, önemli ana ayarlayın. Günün başında gece yarısına düğün geri sayımı, tören saatine olandan farklı hissettirir; uçuş kalkışına tatil geri sayımı, takvim tarihine olandan daha çok heyecan kurar. Araç bu nedenle tarihin yanında saati de kabul eder.</p>
+<p>Etkinlikten sonra sayfayı açık bırakın: sayaç yukarı çalışır ve büyük anın ne kadar önce olduğunu söyler — "düğünden bir hafta" iletileri ve bir şeyin tam ne zaman olduğunu dostça tartışmaları karara bağlamak için yararlıdır.</p>
+<h3>Son tarihler ve iş için geri sayımlar</h3>
+<p>İşte geri sayım planlama aracıdır. Sınav adayları kalan günleri kapsanacak konulara böler; proje ekipleri lansman tarihinden geriye çalışır; serbest çalışanlar günler bitince teslim son tarihinin saatler içinde yaklaştığını izler. "2 gün, 3 saat" görmek zihni "Cuma"nın yapmadığı biçimde yoğunlaştırır.</p>
+<p>Süre sekmesi planlama yanını destekler: sözleşme başlangıcına 90 gün ekleyip sonunu bulun, lansmandan iki hafta çıkarıp pazarlamanın ne zaman başlaması gerektiğini bulun, satın almaya altı ay ekleyip garantinin ne zaman bittiğini bulun. Sonra sonucu geri sayıma gönderin ve yaklaşmasını izleyin.</p>
+<p>Pratik ipucu: hedefi gerçek son tarih eksi kişisel tamponunuz olarak ayarlayın. Gönderim gece yarısı kapanıyor ama siz 18.00’e kadar bitirmek istiyorsanız 18.00’e geri sayın. Geri sayım o zaman yalnızca bilgilendirmek yerine sizi korur.</p>
+<h3>Süre eklemek ve çıkarmak</h3>
+<p>Tarih aritmetiğinin iki ailesi vardır. Sabit birimler — dakika, saat, gün, hafta — tam zaman aralıklarıdır: eklenen gün geçen terimlerle her zaman 24 saat sonradır, gerçi bu aracın takvim aritmetiğinde yaz saati değişimleri boyunca yerel saat zamanı aynı kalır. Takvim birimleri — ay ve yıl — takvimin düzensiz biçimini izler: ay 28 ile 31 gün olabilir ve yıl artık gün içerebilir.</p>
+<p>O düzensizlik klasik uç durumu yaratır: 31 Ocak artı bir ay. Şubat’ın 31’i yoktur, bu yüzden tarih aritmetiği Mart başına yuvarlanır. Sözleşmeler ve yasal son tarihler genellikle bunun için kendi kuralını tanımlar (çoğu zaman "ayın son günü"), bu yüzden yasal olarak bağlayıcı her şey için ay sonu sonuçlarını yalnızca hesaplayıcıya değil belgeye karşı doğrulayın.</p>
+<p>Çoğu günlük soru için — "şimdiden 45 gün sonra hangi tarih?", "bu 18 aylık garanti ne zaman biter?", "olaydan 3 hafta önce tarih neydi?" — süre sekmesi anında yanıt verir, hafta günü tam yazılı, böylece hafta sonlarını bir bakışta fark edersiniz.</p>
+<h3>Saat dilimleri ve geri sayımları paylaşmak</h3>
+<p>Geri sayım bir ana demirlenir ama insanlar o anı yerel saatlerde yaşar. Karaçi’de sabah 9 ürün lansmanı Londra’da sabah 5, New York’ta gece yarısıdır. Bu araç hedefinizi aygıtınızın saat diliminde yorumlar; bu kendi geri sayımınız için doğrudur — ama metni paylaşırken saat dilimini sözcüklerle ekleyin ki başka yerdeki okurlar yanıltılmasın.</p>
+<p>Başka ülkedeki etkinliğe geri sayıyorsanız — maç, canlı yayın, arama — etkinlik saatini önce yerel saatinize çevirin, sonra onu girin. Yabancı saat zamanını yerelmiş gibi girmek en yaygın geri sayım hatasıdır ve tam saat dilimi farkı kadar yanlış sayaç üretir.</p>
+<p>Geri sayım açıkken yolculuk etmek iyidir: hedef an hareket etmez, yalnızca yerel saat görüntünüz değişir ve kalan aralık doğru kalır.</p>
+<h3>Artık yıllar, ay uzunlukları ve öbür tuzaklar</h3>
+<p>Takvim gökbilimle görüşülmüş bir uzlaşmadır ve bu görünür. Aylar Şubat istisnasıyla 31 ve 30 gün değişir; artık yıllar çoğu yüzyıl yılını atlayarak yaklaşık her dört yılda bir 29 Şubat ekler. Şubat’ı geçen her el hesabı denetlenene kadar kuşkuludur.</p>
+<p>Geri sayım geçen milisaniyelerle çalışarak bu tuzaklardan kaçar ve süre sekmesi her ay uzunluğunu ve artık kuralını bilen tarayıcı takvim motorunu kullanır. Kalan tek tuzak insanidir: yanlış yılı girmek. Gelecek ay doğum gününe 400 gün gösteren geri sayım, yıl alanının bir kaymış olduğu anlamına gelir — ekran görüntüsünü paylaşmadan önce denetleyin.</p>
+<p>Benzer biçimde gece yarısı günün başlangıcına aittir, sonuna değil. Saat 00:00 ile "Cumartesi"ye geri saymak Cumartesi’nin ilk anını hedefler; bu duygu olarak Cuma gecesidir. Cumartesi akşamını demek istiyorsanız akşam saatini açıkça ayarlayın.</p>
+<h3>Geri sayımlar ve güdülenme</h3>
+<p>Ruhbilimciler görünür ilerlemenin çabayı uzak ödüllerden daha iyi sürdürdüğünü belirtir. İlerleme çubuklu geri sayım ikisini de verir: ödül tarihlidir ve ilerleme görünürdür. Serilerin, birikim termometrelerinin ve sınav geri sayımlarının çalışmasının nedeni budur — irade gücünü geri bildirime çevirirler.</p>
+<p>Etkiyi bilerek kullanın. Uzun beklemeyi kilometre taşlarına bölün ve son gün yerine sonrakine geri sayın: sonraki deneme sınavı, sonraki birikim kilometre taşı, sonraki proje denetim noktası. Daha kısa geri sayımlar biter ve bitmek iyi hissettirir; bu sonraki aralığı besler.</p>
+<p>Ama karşı durumu da sayın. Kaygılı beklemeler için — tıbbi sonuçlar, işverenden karar — akan saniye görüntüsü gerilimi büyütebilir. O durumlarda günleri ara sıra denetleyin ve sekmeyi kapatın; döndüğünüzde araç yine doğru olacaktır.</p>
+<h3>Kaçınılacak yaygın hatalar</h3>
+<ul>
+<li><strong>Yanlış yıl:</strong> klasik. Günler yaklaşık 365 çok veya az görünüyorsa her şeyden önce yılı denetleyin.</li>
+<li><strong>Gece yarısı karışıklığı:</strong> 00:00 seçilen günün başlangıcıdır. Akşam etkinliği için akşam saatini ayarlayın.</li>
+<li><strong>Yerel gibi girilen yabancı saat:</strong> öbür saat dilimlerindeki etkinlikleri önce yerel saatinize çevirin.</li>
+<li><strong>Yanlış aygıt saatine güvenmek:</strong> geri sayım saatinizi izler. Saniyeler önemliyse otomatik zamanı etkinleştirin.</li>
+<li><strong>Yasal tarihler için ay sonu aritmetiği:</strong> 31 Ocak artı bir ay Mart’a yuvarlanır. Sözleşme tarihlerini sözleşmenin kendi kuralına karşı doğrulayın.</li>
+<li><strong>An yerine tarihe saymak:</strong> uçuşun, törenin veya son tarihin saati vardır. Onu kullanın.</li>
+</ul>
+<h3>Çalışılmış örnekler</h3>
+<p>Örnek bir: 15 Haziran sabah 9’da sınav, çalışma 1 Nisan’da başladı. Sınavı hedef, 1 Nisan’ı başlangıç girin. Mayıs ortasında kutular 31 gün ve birkaç saat okuyabilirken çubuk çalışma döneminin yaklaşık %60’ının zaten gittiğini gösterir — kalan konuların kalan %40’a sığıp sığmadığının açık işareti.</p>
+<p>Örnek iki: bugünkü satın almadan 90 günlük iade penceresi. Süre sekmesinde son iade tarihini bulmak için şimdiye 90 gün ekleyin, sonra ona geri sayın. Sonuçtaki hafta günü, o tarih dükkânın kapalı olduğu Pazar’a inerse sizi uyarır — yolculuğu önceki Cuma’ya planlayın.</p>
+<p>Örnek üç: 31 Ağustos’tan 18 aylık garanti. 18 ay eklemek sonraki yılda Şubat sonuna iner ve tam gün artık yıllara bağlıdır. Hesaplayıcı ele alır; sizin işiniz yalnızca sayfa kapanmadan tarihi kalıcı bir yere not etmektir.</p>
+<h3>Gizlilik ve bu araç nasıl çalışır</h3>
+<p>Her şey tarayıcınızda çalışır. Geri sayım aygıtınızın saatini saniyede bir okur, ilerleme çubuğu basit bölmedir ve süre aritmetiği tarayıcının yerleşik takvimini kullanır. Hiçbir etkinlik adı, tarih veya sonuç sunucuya gönderilmez, kaydedilmez veya saklanmaz — sürpriz partiye geri sayım sürpriz kalır.</p>
+<p>Hiçbir şey kaydedilmediği için sayfayı kapatmak geri sayımı siler. Bu bilerek böyledir: hesap yok, izleme yok, önemli tarihlerinizin listesi başkasının bilgisayarında oturmuyor. Döndüğünüzde tarihi yeniden girmek saniyeler sürer.</p>
+<p>Herhangi bir aygıtta açın, anı seçin ve sayıların hareketini izleyin. Büyük gün her durumda geliyor — şimdi tam ne kadar hızlı olduğunu biliyorsunuz.</p>
+</div>
+<div class="related"><h2>İlgili araçlar</h2><div class="grid"><a class="tool-card" href="./date-duration.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-date-duration"/></svg></div><h3>Tarih Süresi Hesaplayıcı</h3><p>İki tarih arasındaki tam süreyi yıl, ay, hafta ve gün olarak bulun.</p></a><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Yaş Hesaplayıcı</h3><p>Doğum tarihinden yıl, ay ve gün olarak tam yaşı hesaplayın, sonraki doğum günü geri sayımıyla.</p></a><a class="tool-card" href="./pomodoro-timer.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-pomodoro-timer"/></svg></div><h3>Pomodoro Zamanlayıcı</h3><p>Kanıtlanmış Pomodoro tekniğiyle kısa aralarla 25 dakikalık oturumlarda odaklanın.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Son güncelleme: 11 Aralık 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Ücretsiz Gizlilik Araçları</h4><p>90 ücretsiz çevrimiçi araç. Kayıtsız — her şey tarayıcınızda çalışır.</p></div>
+<div><h4>Popüler</h4><a href="./image-compressor.html.html">Resim Sıkıştırıcı</a><a href="./word-counter.html.html">Kelime Sayacı</a><a href="./password-generator.html.html">Şifre Oluşturucu</a><a href="./pdf-merger.html.html">PDF Birleştir</a><a href="./age-calculator.html.html">Yaş Hesaplayıcı</a></div>
+<div><h4>Site</h4><a href="../index.html">Anasayfa</a><a href="../index.html#tools">Tüm Araçlar</a><a href="../about.html">Hakkımızda</a><a href="../faq.html">Sıkça Sorulan Sorular</a><a href="../blog.html">Blog</a><a href="../contact.html">Bize ulaşın</a><a href="../request.html">Araç Talebi</a><a href="../privacy.html">Gizlilik</a><a href="../terms.html">Kullanım Şartları</a><a href="../disclaimer.html">Sorumluluk Reddi</a></div>
+</div>
+<div class="foot-note">© 2026 Ücretsiz Gizlilik Araçları — tüm araçlar %100 tarayıcınızda çalışır.<br>Hazırlayan <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"defaultEvent": "etkinliğiniz", "passed": "{name} geldi — geri sayım sıfıra ulaştı.", "progress": "Bekleme süresinin %{p} kadarı geçti.", "pickTarget": "Önce bir hedef tarih ve saat seçin.", "running": "{date} tarihinde {name} için geri sayılıyor.", "share": "{name} ({date}) için yalnızca {d} gün, {h} saat ve {m} dakika kaldı!", "sharePassed": "{name}, {date} tarihindeydi.", "copied": "Paylaşılabilir metin kopyalandı — her yere yapıştırın.", "copyFail": "Kopyalama başarısız — metni seçip elle kopyalayın.", "pickBase": "Bir başlangıç tarihi seçin ve miktar girin.", "units": {"minutes": "dakika", "hours": "saat", "days": "gün", "weeks": "hafta", "months": "ay", "years": "yıl"}, "added": "{date} tarihinden {n} {unit} sonra", "subtracted": "{date} tarihinden {n} {unit} önce", "durDone": "Tarih hesaplandı."};
+var LANG = document.documentElement.lang || 'en';
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('cd-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+var timer=null,targetMs=null;
+function pad(n){return (n<10?'0':'')+n;}
+function toLocalInput(d){
+  return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'+pad(d.getHours())+':'+pad(d.getMinutes());
+}
+function fmtDate(d){
+  try{return d.toLocaleString(LANG,{weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'});}
+  catch(e){return d.toString();}
+}
+function tick(){
+  if(targetMs===null)return;
+  var now=Date.now();
+  var diff=targetMs-now;
+  var past=diff<0;
+  var abs=Math.abs(diff);
+  var sec=Math.floor(abs/1000);
+  var d=Math.floor(sec/86400),h=Math.floor(sec%86400/3600),m=Math.floor(sec%3600/60),s=sec%60;
+  $('cd-d').textContent=d;$('cd-h').textContent=h;$('cd-m').textContent=m;$('cd-s').textContent=s;
+  var name=$('cd-name').value.trim()||S.defaultEvent;
+  if(past)status(S.passed.replace('{name}',name));
+  var startVal=$('cd-start').value;
+  if(startVal){
+    var startMs=new Date(startVal).getTime();
+    if(targetMs>startMs){
+      var pct=Math.max(0,Math.min(100,(now-startMs)/(targetMs-startMs)*100));
+      $('cd-progress-wrap').style.display='block';
+      $('cd-bar').style.width=pct.toFixed(1)+'%';
+      $('cd-progress-text').textContent=S.progress.replace('{p}',pct.toFixed(1));
+    }else{$('cd-progress-wrap').style.display='none';}
+  }else{$('cd-progress-wrap').style.display='none';}
+}
+function startCountdown(){
+  var v=$('cd-target').value;
+  if(!v){status(S.pickTarget,true);return;}
+  targetMs=new Date(v).getTime();
+  if(isNaN(targetMs)){status(S.pickTarget,true);return;}
+  if(timer)clearInterval(timer);
+  tick();
+  timer=setInterval(tick,1000);
+  var name=$('cd-name').value.trim()||S.defaultEvent;
+  if(targetMs>Date.now())status(S.running.replace('{name}',name).replace('{date}',fmtDate(new Date(targetMs))));
+}
+function shareText(){
+  if(targetMs===null){status(S.pickTarget,true);return;}
+  var name=$('cd-name').value.trim()||S.defaultEvent;
+  var diff=targetMs-Date.now();
+  var text;
+  if(diff<=0){text=S.sharePassed.replace('{name}',name).replace('{date}',fmtDate(new Date(targetMs)));}
+  else{
+    var sec=Math.floor(diff/1000);
+    var d=Math.floor(sec/86400),h=Math.floor(sec%86400/3600),m=Math.floor(sec%3600/60);
+    text=S.share.replace('{name}',name).replace('{d}',d).replace('{h}',h).replace('{m}',m).replace('{date}',fmtDate(new Date(targetMs)));
+  }
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+    ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    ta.remove();status(ok?S.copied:S.copyFail,!ok);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){status(S.copied);},fallback);
+  }else fallback();
+}
+function showTab(dur){
+  $('cd-tab-count').classList.toggle('on',!dur);
+  $('cd-tab-dur').classList.toggle('on',dur);
+  $('cd-panel-count').style.display=dur?'none':'block';
+  $('cd-panel-dur').style.display=dur?'block':'none';
+}
+function calcDuration(){
+  var baseVal=$('cd-base').value;
+  var amount=parseFloat($('cd-amount').value);
+  var unit=$('cd-unit').value;
+  var dir=parseInt($('cd-dir').value,10);
+  if(!baseVal||isNaN(amount)){status(S.pickBase,true);return null;}
+  var d=new Date(baseVal);
+  var n=amount*dir;
+  if(unit==='minutes')d.setMinutes(d.getMinutes()+n);
+  else if(unit==='hours')d.setHours(d.getHours()+n);
+  else if(unit==='days')d.setDate(d.getDate()+n);
+  else if(unit==='weeks')d.setDate(d.getDate()+n*7);
+  else if(unit==='months')d.setMonth(d.getMonth()+n);
+  else if(unit==='years')d.setFullYear(d.getFullYear()+n);
+  $('cd-dur-out').textContent=fmtDate(d);
+  var unitName=S.units[unit];
+  $('cd-dur-detail').textContent=(dir>0?S.added:S.subtracted).replace('{n}',amount).replace('{unit}',unitName).replace('{date}',fmtDate(new Date(baseVal)));
+  status(S.durDone);
+  return d;
+}
+$('cd-tab-count').addEventListener('click',function(){showTab(false);});
+$('cd-tab-dur').addEventListener('click',function(){showTab(true);});
+$('cd-go').addEventListener('click',startCountdown);
+$('cd-copy').addEventListener('click',shareText);
+$('cd-dur-go').addEventListener('click',calcDuration);
+$('cd-dur-count').addEventListener('click',function(){
+  var d=calcDuration();
+  if(!d)return;
+  $('cd-target').value=toLocalInput(d);
+  showTab(false);
+  startCountdown();
+});
+var now=new Date();
+var week=new Date(now.getTime()+7*86400000);
+$('cd-target').value=toLocalInput(week);
+$('cd-base').value=toLocalInput(now);
+startCountdown();
+})();
+
+</script>
+</body></html>

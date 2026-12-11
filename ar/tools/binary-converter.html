@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محول نظام ثنائي مجاني — نص إلى ثنائي وثنائي إلى نص وقواعد الأعداد | أدوات الخصوصية المجانية</title>
+<meta name="description" content="حوّل النص إلى ثنائي والثنائي إلى نص مباشرة، إضافة إلى تحويل الأعداد العشرية والثنائية والثمانية والست عشرية بدعم الأعداد الكبيرة. مجاني وخاص في متصفحك.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="محول نظام ثنائي مجاني — نص إلى ثنائي وثنائي إلى نص وقواعد الأعداد | أدوات الخصوصية المجانية">
+<meta property="og:description" content="حوّل النص إلى ثنائي والثنائي إلى نص مباشرة، إضافة إلى تحويل الأعداد العشرية والثنائية والثمانية والست عشرية بدعم الأعداد الكبيرة. مجاني وخاص في متصفحك.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/ar/tools/binary-converter.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/ar/tools/binary-converter.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/binary-converter.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/binary-converter.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/binary-converter.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/binary-converter.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/binary-converter.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/binary-converter.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/binary-converter.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "محول النظام الثنائي",
+      "url": "https://freetools.anwaardigital.com/ar/tools/binary-converter.html",
+      "description": "حوّل النص إلى ثنائي والثنائي إلى نص مباشرة، إضافة إلى تحويل الأعداد العشرية والثنائية والثمانية والست عشرية بدعم الأعداد الكبيرة. مجاني وخاص في متصفحك.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل محول النظام الثنائي مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تحويل النص وتحويل قواعد الأعداد والنسخ كلها مجانية، دون تسجيل ودون حد طول للنص أو الأعداد التي تحوّلها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يُرفع نصي إلى أي مكان؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. كل التحويل يحدث في متصفحك بجافاسكريبت. نصك وأعدادك لا تُرسل أبدًا إلى خادم ولا تُحفظ ولا تُشارك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يصبح النص ثنائيًا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يُرمّز النص أولًا كبايتات UTF-8 — الترميز القياسي للويب — وكل بايت يُكتب ثمانية بت. الحرف H هو البايت 72، وهو 01001000 ثنائيًا. الأحرف غير الإنجليزية تستخدم بايتات أكثر ببساطة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا 8 بت لكل حرف؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ثمانية بت تصنع بايتًا واحدًا، وحدة التخزين الأساسية في الحاسوب، بـ256 قيمة ممكنة. حروف إنجليزية بسيطة تتسع في بايت لكل منها؛ الأردية والعربية والهندية والإيموجي تحتاج بايتين إلى أربعة في UTF-8، والأداة تعالج ذلك تلقائيًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا يجب أن يكون عدد البت من مضاعفات 8؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لأن النص يُحفظ في بايتات كاملة. إذا كان ثنائيك 20 بت مثلًا، لا يمكن تقسيمه إلى بايتات كاملة، لذا شيء فُقد أو أُضيف أثناء النسخ. تخبرك الأداة بالعدد الدقيق لتستطيع إصلاحه."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الفرق بين الثنائي والثماني والست عشري؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هي قواعد مختلفة لكتابة العدد نفسه. الثنائي يستخدم رقمين (0–1)، والثماني 8 (0–7)، والعشري 10، والست عشري 16 (0–9 وA–F). الست عشري شائع لأن رقمًا ست عشريًا واحدًا هو أربعة بت بالضبط."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم كبر عدد أستطيع تحويله؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "غير محدود عمليًا. محول الأعداد يستخدم حساب BigInt في جافاسكريبت، لذا عدد عشري من 200 رقم يتحول إلى ثنائي بدقة، رقمًا برقم، دون تقريب — بخلاف حساب الحاسبة العادي الذي يتوقف عن الدقة بعد نحو 16 رقمًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أستطيع تحويل أعداد سالبة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. ضع علامة ناقص في مقدمة القيمة في أي حقل وتعرض القواعد الأخرى العدد السالب نفسه. هذا شكل الإشارة والمقدار الرياضي، لا المكمل الثنائي، الذي يعتمد على عرض بت ثابت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما البتات المجمعة تحت الحقول؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "القيمة الثنائية مقسمة إلى مجموعات من أربعة بت، معدودة من اليمين. التجميع يجعل الثنائي الطويل مقروءًا ويتحول بعناية إلى ست عشري: كل مجموعة أربعة بت رقم ست عشري واحد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا يظهر نصي المفكوك خطأ؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "البايتات التي أدخلتها ليست UTF-8 صالحًا. يحدث ذلك حين نُسخ الثنائي ناقصًا، أو جاء من ملف لا نص، أو أُنتج بترميز مختلف. تحقق من المصدر وتأكد أن كل بايت كامل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل مع الأردية أو العربية أو الإيموجي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. لأن المحول يعمل على بايتات UTF-8، أي نص يستطيع متصفحك عرضه يتحول بصورة صحيحة — خط أردي وعربي وهندي وتركي وصيني وإيموجي مشمولة. الفك يعيد الأحرف الأصلية بالضبط."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "فيمَ يُستخدم الثنائي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "كل شيء رقمي: المعالجات تحفظ الأعداد ثنائيًا، والملفات بايتات بت، وبروتوكولات الشبكة تحزم البيانات في حقول بت. المبرمجون يقرؤون الثنائي والست عشري عند تصحيح الذاكرة والأذونات والألوان والصيغ منخفضة المستوى."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> أدوات الخصوصية المجانية</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">الرئيسية</a><a href="../index.html#tools">كل الأدوات</a><a href="../about.html">حول الموقع</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../blog.html">المدونة</a><a href="../contact.html">تواصل معنا</a><a href="../privacy.html">الخصوصية</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">الرئيسية</a> / أدوات المطورين / محول النظام الثنائي</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-base64"/></svg> محول النظام الثنائي</h1><p>حوّل النص إلى ثنائي والثنائي عائدًا إلى نص أثناء الكتابة، وبدّل الأعداد بين العشري والثنائي والثماني والست عشري — بما فيها أعداد كبيرة جدًا. مجاني وخاص، وكل شيء يعمل في متصفحك.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="binary-converter">
+<h3>نص ⇄ ثنائي</h3>
+<div class="field"><label for="bn-text">النص</label><textarea id="bn-text" rows="4" placeholder="اكتب أو الصق نصًا هنا — مثال: مرحبا"></textarea></div>
+<div class="field"><label for="bn-bintext">الثنائي (8 بت لكل بايت)</label><textarea id="bn-bintext" rows="4" class="t-mono" placeholder="01001000 01101001" dir="ltr"></textarea></div>
+<div class="row"><div class="field"><label>خيارات</label><div class="checks"><label><input type="checkbox" id="bn-spaces" checked> افصل البايتات بمسافات</label></div></div></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="bn-copy-text">نسخ النص</button><button class="btn secondary" type="button" id="bn-copy-bin">نسخ الثنائي</button><button class="btn secondary" type="button" id="bn-clear">مسح</button></div>
+<p class="t-status" id="bn-status" aria-live="polite"></p>
+<h3 style="margin-top:24px">محول قواعد الأعداد</h3>
+<div class="row">
+<div class="field"><label for="bn-dec">عشري (قاعدة 10)</label><input type="text" id="bn-dec" class="t-mono" dir="ltr" placeholder="255"></div>
+<div class="field"><label for="bn-bin">ثنائي (قاعدة 2)</label><input type="text" id="bn-bin" class="t-mono" dir="ltr" placeholder="11111111"></div>
+</div>
+<div class="row">
+<div class="field"><label for="bn-oct">ثماني (قاعدة 8)</label><input type="text" id="bn-oct" class="t-mono" dir="ltr" placeholder="377"></div>
+<div class="field"><label for="bn-hex">ست عشري (قاعدة 16)</label><input type="text" id="bn-hex" class="t-mono" dir="ltr" placeholder="FF"></div>
+</div>
+<p class="mc-counts" id="bn-numinfo"></p>
+<div class="btn-row"><button class="btn secondary" type="button" id="bn-copy-num">نسخ كل القيم</button></div>
+<p class="t-status" id="bn-numstatus" aria-live="polite"></p>
+</div>
+<div class="howto"><h2>كيفية الاستخدام</h2><ol><li>اكتب أو الصق نصًا في صندوق <strong>النص</strong>. يظهر شكله الثنائي فورًا في الصندوق أسفله، ثمانية بت لكل بايت.</li><li>أو الصق ثنائيًا في صندوق <strong>الثنائي</strong> وشاهده يُفك عائدًا إلى نص مقروء، مباشرة أثناء الكتابة.</li><li>أبقِ <strong>افصل البايتات بمسافات</strong> مفعّلًا للقراءة، أو أوقفه لتيار بت واحد متصل.</li><li>إذا كان الثنائي غير صالح — أحرف خاطئة، أو عدد بت ليس من مضاعفات ثمانية — تشرح الأداة بالضبط ما الخطأ.</li><li>استخدم <strong>نسخ النص</strong> أو <strong>نسخ الثنائي</strong> لوضع أي جانب في حافظتك.</li><li>للأعداد، اكتب في أي من الحقول الأربعة: <strong>عشري أو ثنائي أو ثماني أو ست عشري</strong>. الثلاثة الأخرى تتحدث فورًا.</li><li>الأعداد الكبيرة جدًا لا بأس بها — المحول يستخدم حساب الأعداد الصحيحة الكبيرة، لذا قيم أبعد بكثير من 64 بت تتحول بدقة.</li><li>اقرأ السطر تحت الحقول لطول البت وطول البايت والثنائي مجمعًا في أربعات لقراءة سهلة.</li><li>الأعداد السالبة تعمل أيضًا: ابدأ القيمة بعلامة ناقص في أي حقل.</li><li>اضغط <strong>نسخ كل القيم</strong> لنسخ العدد في القواعد الأربع دفعة واحدة. لا شيء تكتبه يغادر متصفحك.</li></ol></div>
+<div class="faq"><h2>الأسئلة الشائعة</h2><details><summary>هل محول النظام الثنائي مجاني؟</summary><p>نعم. تحويل النص وتحويل قواعد الأعداد والنسخ كلها مجانية، دون تسجيل ودون حد طول للنص أو الأعداد التي تحوّلها.</p></details><details><summary>هل يُرفع نصي إلى أي مكان؟</summary><p>لا. كل التحويل يحدث في متصفحك بجافاسكريبت. نصك وأعدادك لا تُرسل أبدًا إلى خادم ولا تُحفظ ولا تُشارك.</p></details><details><summary>كيف يصبح النص ثنائيًا؟</summary><p>يُرمّز النص أولًا كبايتات UTF-8 — الترميز القياسي للويب — وكل بايت يُكتب ثمانية بت. الحرف H هو البايت 72، وهو 01001000 ثنائيًا. الأحرف غير الإنجليزية تستخدم بايتات أكثر ببساطة.</p></details><details><summary>لماذا 8 بت لكل حرف؟</summary><p>ثمانية بت تصنع بايتًا واحدًا، وحدة التخزين الأساسية في الحاسوب، بـ256 قيمة ممكنة. حروف إنجليزية بسيطة تتسع في بايت لكل منها؛ الأردية والعربية والهندية والإيموجي تحتاج بايتين إلى أربعة في UTF-8، والأداة تعالج ذلك تلقائيًا.</p></details><details><summary>لماذا يجب أن يكون عدد البت من مضاعفات 8؟</summary><p>لأن النص يُحفظ في بايتات كاملة. إذا كان ثنائيك 20 بت مثلًا، لا يمكن تقسيمه إلى بايتات كاملة، لذا شيء فُقد أو أُضيف أثناء النسخ. تخبرك الأداة بالعدد الدقيق لتستطيع إصلاحه.</p></details><details><summary>ما الفرق بين الثنائي والثماني والست عشري؟</summary><p>هي قواعد مختلفة لكتابة العدد نفسه. الثنائي يستخدم رقمين (0–1)، والثماني 8 (0–7)، والعشري 10، والست عشري 16 (0–9 وA–F). الست عشري شائع لأن رقمًا ست عشريًا واحدًا هو أربعة بت بالضبط.</p></details><details><summary>كم كبر عدد أستطيع تحويله؟</summary><p>غير محدود عمليًا. محول الأعداد يستخدم حساب BigInt في جافاسكريبت، لذا عدد عشري من 200 رقم يتحول إلى ثنائي بدقة، رقمًا برقم، دون تقريب — بخلاف حساب الحاسبة العادي الذي يتوقف عن الدقة بعد نحو 16 رقمًا.</p></details><details><summary>هل أستطيع تحويل أعداد سالبة؟</summary><p>نعم. ضع علامة ناقص في مقدمة القيمة في أي حقل وتعرض القواعد الأخرى العدد السالب نفسه. هذا شكل الإشارة والمقدار الرياضي، لا المكمل الثنائي، الذي يعتمد على عرض بت ثابت.</p></details><details><summary>ما البتات المجمعة تحت الحقول؟</summary><p>القيمة الثنائية مقسمة إلى مجموعات من أربعة بت، معدودة من اليمين. التجميع يجعل الثنائي الطويل مقروءًا ويتحول بعناية إلى ست عشري: كل مجموعة أربعة بت رقم ست عشري واحد.</p></details><details><summary>لماذا يظهر نصي المفكوك خطأ؟</summary><p>البايتات التي أدخلتها ليست UTF-8 صالحًا. يحدث ذلك حين نُسخ الثنائي ناقصًا، أو جاء من ملف لا نص، أو أُنتج بترميز مختلف. تحقق من المصدر وتأكد أن كل بايت كامل.</p></details><details><summary>هل يعمل مع الأردية أو العربية أو الإيموجي؟</summary><p>نعم. لأن المحول يعمل على بايتات UTF-8، أي نص يستطيع متصفحك عرضه يتحول بصورة صحيحة — خط أردي وعربي وهندي وتركي وصيني وإيموجي مشمولة. الفك يعيد الأحرف الأصلية بالضبط.</p></details><details><summary>فيمَ يُستخدم الثنائي؟</summary><p>كل شيء رقمي: المعالجات تحفظ الأعداد ثنائيًا، والملفات بايتات بت، وبروتوكولات الشبكة تحزم البيانات في حقول بت. المبرمجون يقرؤون الثنائي والست عشري عند تصحيح الذاكرة والأذونات والألوان والصيغ منخفضة المستوى.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>محول النظام الثنائي — الدليل الكامل</h2>
+<h3>ما محول النظام الثنائي؟</h3>
+<p>يترجم محول النظام الثنائي بين الأشكال التي يقرؤها البشر والشكل الذي تحفظه الحواسيب. هذه الصفحة تؤدي المهمتين: تحوّل النص إلى ثنائي (وعائدًا)، وتحوّل الأعداد بين العشري والثنائي والثماني والست عشري. اكتب في أي صندوق فيتحدث الجانب الآخر فورًا، مع رسائل خطأ واضحة حين لا يمكن تحويل الإدخال.</p>
+<p>كل شيء يعمل محليًا في متصفحك، بما فيه حساب الأعداد الصحيحة الكبيرة للأعداد الضخمة. الطلاب يتحققون من واجباتهم والمبرمجون يصححون أنماط بت والفضوليون ببساطة يحصلون كلهم على إجابات دقيقة دون رفع أي شيء.</p>
+<h3>الثنائي في دقيقة واحدة</h3>
+<p>العشري يعدّ بالعشرات: كل موضع يساوي عشرة أضعاف ما على يمينه. الثنائي يعدّ بالاثنينات: المواضع تساوي 1 و2 و4 و8 و16 و32 و64 و128 وهكذا. العدد الثنائي 1010 يعني 8 + 2 = 10 عشريًا. هذا هو النظام كله — كل عدد وحرف وبكسل يُحفظ في النهاية هكذا.</p>
+<p>الحواسيب تستخدم الثنائي لأن الترانزستور يعمل أو لا يعمل بموثوقية، وحالتان تناسبان 1 و0 تمامًا. ثمانية بت تصنع بايتًا، القطعة القياسية: 256 قيمة ممكنة، تكفي لحرف أو قناة لون أو عدد صغير.</p>
+<h3>كيف يصبح النص ثنائيًا: UTF-8</h3>
+<p>قبل أن يصبح النص بتات، كل حرف يحتاج عددًا. يونيكود يعيّن كل حرف نقطة ترميز، وUTF-8 يرمّز نقاط الترميز تلك كبايت إلى أربعة بايتات. الحروف الإنجليزية تأخذ بايتًا واحدًا، لذا «Hi» هي 01001000 01101001. الحروف الأردية والعربية تأخذ بايتين، ومعظم الإيموجي أربعة.</p>
+<p>هذه الأداة ترمّز بمرمّز UTF-8 المدمج في المتصفح وتفك بمفكك صارم. الصرامة مهمة: إذا لم تكن البايتات UTF-8 صالحًا، تحصل على خطأ صادق بدل أحرف بديلة مشوشة تدّعي أنها نصك.</p>
+<h3>قراءة الثنائي باليد</h3>
+<p>قسّم التيار إلى بايتات ثمانية بت — خيار المسافات يفعل هذا لك. كل بايت عدد من 0 إلى 255: اجمع قيم المواضع حيث البت 1. ‏01001000 هي 64 + 8 = 72، ترميز H. بالممارسة، الحروف الشائعة تصبح مألوفة بالنظر.</p>
+<p>للأعداد لا النص، جمّع البتات في أربعات من اليمين. كل مجموعة رقم ست عشري واحد: 1111 هي F و1010 هي A. لذلك يفضل المبرمجون الست عشري لأنماط البت الطويلة — إنه ثنائي باختزال مضغوط دون فقدان.</p>
+<h3>العشري والثماني والست عشري</h3>
+<p>الثماني (قاعدة 8) يجمّع البتات في ثلاثات ويبقى اليوم في أذونات ملفات يونكس: chmod 755 ثماني. الست عشري (قاعدة 16) يجمّع البتات في أربعات ويظهر في الألوان (#2563EB) وعناوين الذاكرة وأكواد الأخطاء. العشري يبقى الافتراضي البشري.</p>
+<p>الحقول الأربعة في هذه الصفحة أربعة مناظر لعدد واحد. حرّر أيًا منها فيتبع البقية، لتستطيع الإحساس كيف يتمدد القيمة نفسها ثنائيًا وتنكمش ست عشريًا. سطر طول البت يخبرك كم تخزينًا تحتاج القيمة.</p>
+<h3>أعداد كبيرة دون تقريب</h3>
+<p>أعداد جافاسكريبت العادية تفقد دقة الأعداد الصحيحة بعد نحو 9 كوادريليون (2^53). محول مبني عليها يفسد القيم الكبيرة بصمت — الأرقام الأخيرة تتحول إلى ضوضاء. هذه الأداة تستخدم BigInt بدلًا منه، الذي يحتفظ بكل رقم دقيقًا مهما طال العدد.</p>
+<p>جرّب: الصق عددًا عشريًا من 60 رقمًا وحوّله إلى ثنائي، ثم انسخ الثنائي عائدًا. تحصل على عددك الأصلي رقمًا برقم. تلك الدقة مهمة لواجبات التشفير وقيم التجزئة والتحقق من معرفات يجب ألا تتغير ولو برقم واحد.</p>
+<h3>الأعداد السالبة والمكمل الثنائي</h3>
+<p>هذا المحول يعرض السالبات بعلامة ناقص — الإشارة والمقدار، الشكل الذي تستخدمه الرياضيات. الحواسيب داخليًا تفضل المكمل الثنائي، حيث -1 في ثمانية بت هي 11111111، لأنه يجعل دوائر الجمع أبسط. المأخذ: المكمل الثنائي يعتمد على العرض المختار، لذا -1 مختلفة في 8 و16 و32 بت.</p>
+<p>إذا كنت تدرس المكمل الثنائي، استخدم القيمة الموجبة هنا وطبّق قاعدة القلب وإضافة واحد عند عرضك المختار. عرض الثنائي المجمع يجعل ذلك التمرين سهل التحقق بالعين.</p>
+<h3>مثال عملي: «Hello»</h3>
+<p>اكتب Hello فيعرض صندوق الثنائي 01001000 01100101 01101100 01101100 01101111. خمسة حروف وخمسة بايتات وأربعون بت. لاحظ 01101100 تظهر مرتين — حرف l المزدوج — هكذا تبقى الأنماط المكررة في النص مرئية ثنائيًا.</p>
+<p>الآن احذف بتًا واحدًا. ترفض الأداة الفك وتخبرك أن العدد لم يعد من مضاعفات ثمانية. تلك الصراحة الصغيرة هي الفرق بين محول ولعبة: البيانات الحقيقية إما تتحول بدقة أو تشرح لماذا لا تستطيع.</p>
+<h3>الثنائي في الحوسبة اليومية</h3>
+<p>أذونات الملفات وأقنعة الشبكات الفرعية وأكواد الألوان وأعلام الميزات وترويسات البروتوكولات كلها أنماط بت ترتدي ملابس مختلفة. قناع شبكة فرعية 255.255.255.0 هو أربعة وعشرون بت 1 تليها ثمانية بت 0. لون مثل #F59E0B ثلاثة بايتات: أحمر 245 وأخضر 158 وأزرق 11.</p>
+<p>قراءة هذه بطلاقة مهارة برمجة أساسية، والتحويل باليد بضع مرات هو كيف تثبت. استخدم هذه الصفحة للتحقق من عملك اليدوي: حوّل وقارن واعثر أين انزلقت قيم مواضعك.</p>
+<h3>أخطاء شائعة يجب تجنبها</h3>
+<ul>
+<li><strong>نسيان الأصفار البادئة:</strong> بايت H هو 01001000 لا 1001000 — إسقاط الصفر يكسر حدود البايت.</li>
+<li><strong>خلط البت والبايت:</strong> 8 بت = بايت واحد؛ تيار 40 بت هو 5 أحرف لا 40.</li>
+<li><strong>توقع بايت لكل حرف:</strong> الأردية والعربية والهندية والإيموجي تستخدم بايتات UTF-8 متعددة لكل منها.</li>
+<li><strong>الوثوق بحاسبات مقربة:</strong> بعد 16 رقمًا، الحساب العادي يغيّر عددك بصمت.</li>
+<li><strong>خلط حروف الست عشري بالنص:</strong> في الست عشري، A–F أرقام تساوي 10–15.</li>
+<li><strong>لصق ثنائي بفواصل أسطر وسط بايت:</strong> المسافات لا بأس بها، البتات المفقودة لا.</li>
+</ul>
+<h3>للطلاب والمعلمين</h3>
+<p>تحويل الثنائي أساسي في صفوف علوم الحاسوب، وأسرع طريقة لتعلمه هي التحويل والتنبؤ والتحقق. اكتب كلمة وخمّن بايتها الأول ثم انظر. حوّل 255 و256 و1024 بين القواعد وشاهد طول البت ينمو بالضبط حين تُعبر قوة اثنين.</p>
+<p>المعلمون يستطيعون استخدام رسائل الخطأ لحظات تعليم: عدد بت ليس من مضاعفات ثمانية، أو UTF-8 غير صالح، يري الطلاب أن صيغ البيانات لها قواعد وأن الأدوات الجيدة تشرح الانتهاكات بدل إخفائها.</p>
+<h3>الخصوصية</h3>
+<p>نصك وأعدادك لا تغادر متصفحك أبدًا. التحويل جافاسكريبت صرف على جهازك؛ لا خادم ولا حساب ولا تخزين. الصق واجبات أو مقتطفات كود أو معرفات أو ملاحظات خاصة بحرية — إغلاق الصفحة يرمي كل شيء.</p>
+<p>ذلك التصميم المحلي هو أيضًا سبب عدم وجود حدود: لا طول نص أقصى ولا سقف حجم عدد ولا حصة يومية. الحد الوحيد ذاكرة جهازك، وهي أبعد بكثير من أي شيء ستلصقه هنا.</p>
+<h3>سير عمل عملي للمبرمجين</h3>
+<p>عند التصحيح، أبقِ هذه الصفحة مفتوحة بجانب كودك. الصق تيار بايت مشبوهًا من ملف سجل في صندوق الثنائي: إذا فُك إلى نص مقروء، بياناتك سليمة والعطل في مكان آخر؛ إذا أخطأ، وجدت فسادًا أو اقتطاعًا أو افتراض ترميز خاطئ.</p>
+<p>للأعلام والأذونات، اكتب القيمة العشرية في محول الأعداد واقرأ الثنائي المجمع. كل بت 1 مفتاح مشغّل. عدّ المفاتيح بصريًا أسرع وأوثق من الحساب الذهني، خاصة بعد ستة عشر بت.</p>
+<p>ثمانية بت تصنع بايتًا، و1024 بايت تصنع كيبيبايت، والنمط يستمر: كل خطوة تضرب في 1024 لأن 1024 هي 2 أس 10. لذلك قرص «500 GB» يعرض نحو 465 GiB في نظام تشغيل — العددان يعدّان بوحدات مختلفة، والثنائي يشرح الفجوة.</p>
+<p>سطر طول البت في محول الأعداد يجعل هذا ملموسًا. قيمة تحت 256 تتسع في بايت واحد؛ تحت 65,536 في اثنين. مشاهدة عدد البايت ينمو أثناء كتابة أعداد أكبر تعلّم أحجام التخزين أسرع من أي جدول تعريفات.</p>
+<p>جرّب تحويل اسمك إلى ثنائي ولاحظ كم بايتًا يأخذ كل حرف. ثم حوّل عمرك وسنة ميلادك بين القواعد الأربع وقارن طول كل تمثيل. هذه التمارين الصغيرة تثبّت الفكرة أسرع من قراءة التعريفات، لأنك ترى الأرقام تتغير أمامك فورًا.</p>
+<p>تمرين آخر: خذ عددًا عشريًا مثل 1000 وحوّله، ثم غيّر رقمًا واحدًا في ثنائيه ولاحظ كم يقفز العشري. تغيير بت عالٍ يحرّك القيمة بمئات، وتغيير بت منخفض يحرّكها بواحد أو اثنين. هكذا تفهم أوزان المواضع بيدك لا بعينك فقط.</p>
+<p>ألوان CSS الست عشرية مثل #2563EB ثلاثة بايتات مكتوبة بست عشري. أذونات لينكس مثل 755 ثمانية. عناوين الشبكات وأقنعتها ثنائية في جوهرها. رموز الأخطاء وعناوين الذاكرة في سجلات الأعطال ست عشرية. معرفة التحويل بينها مهارة يومية لأي مطور أو مسؤول أنظمة.</p>
+<p>حين تقابل قيمة غريبة في سجل أو إعداد، الصقها هنا في حقلها واقرأ بقية القواعد. غالبًا سيتضح معناها فورًا: نمط بت نظيف يعني أعلامًا، وعدد مستدير ثنائيًا يعني حدًا مقصودًا في التصميم.</p>
+<p>أكثر خطأ شيوعًا هو لصق ثنائي ناقص بتًا أو زائد مسافة في المنتصف. المسافات لا تضر، لكن البت المفقود يجعل العدد ليس من مضاعفات ثمانية وترفض الأداة الفك مع إخبارك بالعدد الحالي. قارن العدد بمضاعف الثمانية الأقرب لتعرف كم بتًا ينقص أو يزيد.</p>
+<p>الخطأ الثاني لصق ست عشري في حقل الثنائي أو العكس. رسائل الخطأ تسمي الحقل والقاعدة المتوقعة، فأعد اللصق في الحقل الصحيح. والثالث نسيان أن الحروف العربية تأخذ بايتين: ثنائي كلمة عربية قصيرة أطول مما يتوقع كثيرون، وهذا صحيح لا خطأ.</p>
+</div>
+<div class="related"><h2>أدوات ذات صلة</h2><div class="grid"><a class="tool-card" href="./base64.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-base64"/></svg></div><h3>ترميز وفك ترميز Base64</h3><p>رمز النص إلى Base64 أو أعد فك ترميز Base64 إلى نص مقروء. مجاني وخاص.</p></a><a class="tool-card" href="./hash-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-hash-generator"/></svg></div><h3>مولد التجزئة</h3><p>أنشئ تجزئة SHA-256 لأي نص محليا على جهازك. لا يتم إرسال أي شيء إلى أي مكان.</p></a><a class="tool-card" href="./url-encoder.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-url-encoder"/></svg></div><h3>ترميز وفك ترميز الروابط</h3><p>رمز الروابط بالنسبة المئوية للاستخدام الآمن، أو أعد فك ترميزها إلى نص مقروء. مجاني.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخر تحديث: 11 ديسمبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> أدوات الخصوصية المجانية</h4><p>90 أداة مجانية على الإنترنت. دون تسجيل — كل شيء يعمل في متصفحك.</p></div>
+<div><h4>الشائعة</h4><a href="./image-compressor.html.html">ضغط الصور</a><a href="./word-counter.html.html">عداد الكلمات</a><a href="./password-generator.html.html">مولد كلمات المرور</a><a href="./pdf-merger.html.html">دمج PDF</a><a href="./age-calculator.html.html">حاسبة العمر</a></div>
+<div><h4>الموقع</h4><a href="../index.html">الرئيسية</a><a href="../index.html#tools">كل الأدوات</a><a href="../about.html">حول الموقع</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../blog.html">المدونة</a><a href="../contact.html">تواصل معنا</a><a href="../request.html">طلب أداة</a><a href="../privacy.html">الخصوصية</a><a href="../terms.html">شروط الاستخدام</a><a href="../disclaimer.html">إخلاء المسؤولية</a></div>
+</div>
+<div class="foot-note">© 2026 أدوات الخصوصية المجانية — جميع الأدوات تعمل 100% في متصفحك.<br>طُوّر بواسطة <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"errChars": "الثنائي لا يمكن أن يحتوي إلا 0 و1 (إضافة إلى المسافات). أزل الأحرف الأخرى.", "errLength": "الثنائي فيه {n} بت، وهو ليس من مضاعفات 8. كل بايت حرف يحتاج 8 بت بالضبط.", "errUtf8": "تلك البايتات ليست نص UTF-8 صالحًا. تحقق أن الثنائي جاء من نص حقيقي.", "okText": "حُوّل {n} بايت إلى ثنائي.", "okBin": "فُك الثنائي عائدًا إلى نص.", "cleared": "مُسح.", "nothing": "لا شيء لنسخه بعد — اكتب شيئًا أولًا.", "copyFail": "فشل النسخ — حدّد النص وانسخه يدويًا.", "copiedText": "نُسخ النص إلى الحافظة.", "copiedBin": "نُسخ الثنائي إلى الحافظة.", "copiedNum": "نُسخت كل قيم العدد.", "err_dec": "العشري لا يمكن أن يحتوي إلا أرقام 0–9.", "err_bin": "الثنائي لا يمكن أن يحتوي إلا 0 و1.", "err_oct": "الثماني لا يمكن أن يحتوي إلا أرقام 0–7.", "err_hex": "الست عشري لا يمكن أن يحتوي إلا 0–9 وA–F.", "errBig": "تعذر تحليل ذلك العدد. تحقق من الأرقام وحاول مجددًا.", "numInfo": "{bits} بت، {bytes} بايت. الثنائي مجمعًا: ", "okNum": "حُوّل. حرّر أي حقل للتحويل مجددًا.", "lbl_dec": "عشري", "lbl_bin": "ثنائي", "lbl_oct": "ثماني", "lbl_hex": "ست عشري"};
+function $(id){return document.getElementById(id);}
+function status(id,m,e){var s=$(id);s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+var busy=false;
+function textToBinary(t,spaces){
+  var bytes=new TextEncoder().encode(t), parts=[];
+  for(var i=0;i<bytes.length;i++)parts.push(bytes[i].toString(2).padStart(8,'0'));
+  return parts.join(spaces?' ':'');
+}
+function binaryToText(b){
+  var clean=b.replace(/\s+/g,'');
+  if(!clean)return '';
+  if(/[^01]/.test(clean))throw new Error(S.errChars);
+  if(clean.length%8!==0)throw new Error(S.errLength.replace('{n}',clean.length));
+  var bytes=new Uint8Array(clean.length/8);
+  for(var i=0;i<bytes.length;i++)bytes[i]=parseInt(clean.substr(i*8,8),2);
+  return new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+}
+function fromText(){
+  if(busy)return;busy=true;
+  $('bn-bintext').value=textToBinary($('bn-text').value,$('bn-spaces').checked);
+  status('bn-status',$('bn-text').value?S.okText.replace('{n}',new TextEncoder().encode($('bn-text').value).length):'');
+  busy=false;
+}
+function fromBinary(){
+  if(busy)return;busy=true;
+  var v=$('bn-bintext').value;
+  if(!v.trim()){$('bn-text').value='';status('bn-status','');busy=false;return;}
+  try{
+    $('bn-text').value=binaryToText(v);
+    status('bn-status',S.okBin);
+  }catch(e){
+    status('bn-status',e.message===S.errChars||e.message.indexOf('8')>=0?e.message:S.errUtf8,true);
+  }
+  busy=false;
+}
+$('bn-text').addEventListener('input',fromText);
+$('bn-bintext').addEventListener('input',fromBinary);
+$('bn-spaces').addEventListener('change',fromText);
+function copyVal(id,msg){
+  var v=$(id).value;
+  if(!v){status('bn-status',S.nothing,true);return;}
+  navigator.clipboard.writeText(v).then(function(){status('bn-status',msg);},function(){status('bn-status',S.copyFail,true);});
+}
+$('bn-copy-text').addEventListener('click',function(){copyVal('bn-text',S.copiedText);});
+$('bn-copy-bin').addEventListener('click',function(){copyVal('bn-bintext',S.copiedBin);});
+$('bn-clear').addEventListener('click',function(){$('bn-text').value='';$('bn-bintext').value='';status('bn-status',S.cleared);});
+// number bases with BigInt
+var fields={dec:10,bin:2,oct:8,hex:16};
+function groupBits(b){return b.replace(/\B(?=(\d{4})+(?!\d))/g,' ');}
+function numChanged(src){
+  var raw=$('bn-'+src).value.trim().replace(/[\s_]/g,'').replace(/^0[xXbBoO]/,'');
+  if(!raw){
+    Object.keys(fields).forEach(function(k){if(k!==src)$('bn-'+k).value='';});
+    $('bn-numinfo').textContent='';status('bn-numstatus','');return;
+  }
+  var neg=false;
+  if(raw.charAt(0)==='-'){neg=true;raw=raw.slice(1);}
+  var valid={dec:/^[0-9]+$/,bin:/^[01]+$/,oct:/^[0-7]+$/,hex:/^[0-9a-fA-F]+$/}[src];
+  if(!valid.test(raw)){status('bn-numstatus',S['err_'+src],true);return;}
+  var val;
+  try{val=BigInt((src==='dec'?'':src==='bin'?'0b':src==='oct'?'0o':'0x')+raw);}catch(e){status('bn-numstatus',S.errBig,true);return;}
+  var sign=neg&&val!==0n?'-':'';
+  Object.keys(fields).forEach(function(k){
+    if(k===src)return;
+    var s=val.toString(fields[k]);
+    if(k==='hex')s=s.toUpperCase();
+    $('bn-'+k).value=sign+s;
+  });
+  var bits=val===0n?1:val.toString(2).length;
+  var bytes=Math.ceil(bits/8);
+  $('bn-numinfo').textContent=S.numInfo.replace('{bits}',bits).replace('{bytes}',bytes)+'  '+groupBits(val.toString(2));
+  status('bn-numstatus',S.okNum);
+}
+Object.keys(fields).forEach(function(k){
+  $('bn-'+k).addEventListener('input',function(){numChanged(k);});
+});
+$('bn-copy-num').addEventListener('click',function(){
+  var lines=[];
+  Object.keys(fields).forEach(function(k){if($('bn-'+k).value)lines.push(S['lbl_'+k]+': '+$('bn-'+k).value);});
+  if(!lines.length){status('bn-numstatus',S.nothing,true);return;}
+  navigator.clipboard.writeText(lines.join('\n')).then(function(){status('bn-numstatus',S.copiedNum);},function(){status('bn-numstatus',S.copyFail,true);});
+});
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free GPA Calculator — Semester &amp; Cumulative GPA on the 4.0 Scale | Free Privacy Tools</title>
+<meta name="description" content="Calculate your semester GPA and cumulative GPA on the 4.0 scale. Add courses with credits and letter grades or percentages, plan a target GPA, copy or print. Free, private, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free GPA Calculator — Semester &amp; Cumulative GPA on the 4.0 Scale | Free Privacy Tools">
+<meta property="og:description" content="Calculate your semester GPA and cumulative GPA on the 4.0 scale. Add courses with credits and letter grades or percentages, plan a target GPA, copy or print. Free, private, in your browser.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/tools/gpa-calculator.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/gpa-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/gpa-calculator.html">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.gpa-row{display:grid;grid-template-columns:2fr 1fr 1.2fr 1.2fr auto;gap:8px;margin:8px 0;align-items:end}
+.gpa-row input,.gpa-row select{width:100%}
+.gpa-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.gpa-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.gpa-stat b{display:block;font-size:24px;color:#2563eb}
+.gpa-stat span{font-size:12px;color:var(--muted)}
+.gpa-table{width:100%;border-collapse:collapse;margin:10px 0}
+.gpa-table th,.gpa-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.gpa-table th{background:#f8fafc}
+.gpa-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+body.dark .gpa-stat{background:#0f172a}
+body.dark .gpa-table th{background:#0f172a}
+@media(max-width:640px){.gpa-row{grid-template-columns:1fr 1fr}}
+@media print{header,footer,.ad-slot,.howto,.faq,.related,.btn-row{display:none!important}}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "GPA Calculator",
+      "url": "https://freetools.anwaardigital.com/tools/gpa-calculator.html",
+      "description": "Calculate your semester GPA and cumulative GPA on the 4.0 scale. Add courses with credits and letter grades or percentages, plan a target GPA, copy or print. Free, private, in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the GPA calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Unlimited courses, cumulative GPA, the target planner, copying and printing are all free, with no sign-up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every calculation runs in your browser. Your courses and grades are never sent to a server or stored."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is GPA calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each grade is turned into grade points (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0.0). Multiply each course's points by its credit hours to get quality points, add them up, and divide by the total credit hours. That weighted average is your GPA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between semester GPA and cumulative GPA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Semester GPA covers only the courses in one term. Cumulative GPA covers every course you have completed so far, weighted by credits, so early semesters still count. Universities use cumulative GPA for honours, probation and graduation checks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I enter percentages instead of letter grades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Switch any row to percentage mode and type 0–100. The tool converts it with the scale printed under the calculator: 93–100% = 4.0, 90–92% = 3.7, 87–89% = 3.3, 83–86% = 3.0, and so on. Your university's exact cut-offs may differ slightly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good GPA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a 4.0 scale, 3.5 and above is generally strong, 3.0–3.49 is solid, 2.5–2.99 is average, and below 2.0 usually means academic probation. Graduate programmes and competitive employers often look for 3.0 or higher, but expectations vary by field and country."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many credits should I enter for a course?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the credit hours printed in your course catalogue or transcript — commonly 3 for a lecture course, 1 for a lab, and 4 for a course with a lab. If your system uses units or ECTS instead, enter those numbers; the weighted average works the same way as long as you are consistent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the target GPA planner work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It works backwards: it takes your current quality points, adds the points you would need for the target over all credits (completed plus remaining), and divides the difference by the remaining credits. The result is the average grade points you must earn from now on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the planner say my target is impossible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because reaching it would require an average above 4.0 in the remaining credits — higher than straight A's. The target may still be reachable with more credits, a retaken course under a grade-replacement policy, or a slightly lower goal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do failed courses count?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An F earns 0.0 points but its credits still count in the divisor, which is why one failure hurts so much. If you retake the course, check your university's policy: some replace the old grade, others average both attempts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator support weighted GPA above 4.0?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It uses the standard unweighted 4.0 scale used by most universities. High-school weighted scales that give 5.0 for AP or honours classes are not included, because every school weights differently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save or print my result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Copy result puts a text summary on your clipboard for notes or email, and Print produces a clean page with your courses and both GPAs. Nothing is saved on a server."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../freetools-icon-192.png" alt=""> Free Privacy Tools</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">Home</a> / Education Tools / GPA Calculator</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../assets/tool-icons.svg#icon-percentage-calculator"/></svg> GPA Calculator</h1><p>Add your courses, credit hours and grades — by letter or by percentage — and see your semester GPA and cumulative GPA on the standard 4.0 scale instantly. Plan the average you need to reach a target GPA, then copy or print the result. Free and private: everything runs in your browser.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="gpa-calculator">
+
+<div id="gpa-rows"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="gpa-add">Add course</button><button class="btn secondary" type="button" id="gpa-sample">Try sample</button><button class="btn secondary" type="button" id="gpa-clear">Clear</button></div>
+<div class="row">
+<div class="field"><label for="gpa-prev">Previous cumulative GPA (optional)</label><input type="number" id="gpa-prev" min="0" max="4" step="0.01" placeholder="3.25"></div>
+<div class="field"><label for="gpa-prevcr">Credits already completed</label><input type="number" id="gpa-prevcr" min="0" step="1" placeholder="60"></div>
+</div>
+<div class="gpa-stats">
+<div class="gpa-stat"><b id="gpa-sem">—</b><span>Semester GPA</span></div>
+<div class="gpa-stat"><b id="gpa-cum">—</b><span>Cumulative GPA</span></div>
+<div class="gpa-stat"><b id="gpa-cr">0</b><span>Semester credits</span></div>
+<div class="gpa-stat"><b id="gpa-qp">0</b><span>Quality points</span></div>
+</div>
+<h3 style="margin-top:20px">Target GPA planner</h3>
+<div class="row">
+<div class="field"><label for="gpa-target">Target cumulative GPA</label><input type="number" id="gpa-target" min="0" max="4" step="0.01" placeholder="3.50"></div>
+<div class="field"><label for="gpa-rem">Credits remaining</label><input type="number" id="gpa-rem" min="0" step="1" placeholder="30"></div>
+</div>
+<p class="mc-counts" id="gpa-plan" aria-live="polite"></p>
+<div class="btn-row"><button class="btn" type="button" id="gpa-copy">Copy result</button><button class="btn secondary" type="button" id="gpa-print">Print</button></div>
+<p class="gpa-status" id="gpa-status" aria-live="polite"></p>
+<h3 style="margin-top:20px">4.0 grade scale used by this calculator</h3>
+<table class="gpa-table"><thead><tr><th>Letter grade</th><th>Grade points</th><th>Percentage range</th></tr></thead><tbody>
+<tr><td>A+ / A</td><td>4.0</td><td>93–100%</td></tr>
+<tr><td>A−</td><td>3.7</td><td>90–92%</td></tr>
+<tr><td>B+</td><td>3.3</td><td>87–89%</td></tr>
+<tr><td>B</td><td>3.0</td><td>83–86%</td></tr>
+<tr><td>B−</td><td>2.7</td><td>80–82%</td></tr>
+<tr><td>C+</td><td>2.3</td><td>77–79%</td></tr>
+<tr><td>C</td><td>2.0</td><td>73–76%</td></tr>
+<tr><td>C−</td><td>1.7</td><td>70–72%</td></tr>
+<tr><td>D+</td><td>1.3</td><td>67–69%</td></tr>
+<tr><td>D</td><td>1.0</td><td>60–66%</td></tr>
+<tr><td>F</td><td>0.0</td><td>0–59%</td></tr>
+</tbody></table>
+
+</div>
+<div class="howto"><h2>How to use</h2><ol><li>Type each course name in the first box. The name is only a label for your own record — it does not affect the maths.</li><li>Enter the <strong>credit hours</strong> for the course, usually 1 to 4. A 4-credit course counts twice as much as a 2-credit course, which is exactly how universities weigh it.</li><li>Choose how you want to enter the grade: <strong>letter grade</strong> (A+ to F) or <strong>percentage</strong> (0–100). You can mix the two in the same semester.</li><li>Pick the letter grade, or type the percentage. Percentages are converted with the standard scale shown under the calculator: 93–100% is an A worth 4.0 points, 90–92% an A− worth 3.7, and so on down to F below 60%.</li><li>Press <strong>Add course</strong> for more rows, or the × button to remove a row. Results update as you type — there is no calculate button to hunt for.</li><li>To include earlier semesters, enter your <strong>previous cumulative GPA</strong> and the <strong>credits already completed</strong>. The cumulative GPA box then combines old and new work correctly, weighted by credits.</li><li>Use the <strong>target GPA planner</strong>: type the cumulative GPA you want and how many credits you still have to take. It tells you the average grade points you must earn in those remaining credits.</li><li>If the planner says the target needs more than 4.0, it is mathematically impossible in that many credits — you need more credits, a lower target, or repeated courses where your university allows grade replacement.</li><li>Press <strong>Copy result</strong> to paste a plain-text summary into your notes or an email to an advisor, or <strong>Print</strong> for a clean paper copy.</li><li>Press <strong>Clear</strong> to start over. Nothing you type is uploaded or stored; closing the page discards everything.</li></ol></div>
+<div class="faq"><h2>FAQ</h2><details><summary>Is the GPA calculator free?</summary><p>Yes. Unlimited courses, cumulative GPA, the target planner, copying and printing are all free, with no sign-up.</p></details><details><summary>Is my data uploaded anywhere?</summary><p>No. Every calculation runs in your browser. Your courses and grades are never sent to a server or stored.</p></details><details><summary>How is GPA calculated?</summary><p>Each grade is turned into grade points (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0.0). Multiply each course&#x27;s points by its credit hours to get quality points, add them up, and divide by the total credit hours. That weighted average is your GPA.</p></details><details><summary>What is the difference between semester GPA and cumulative GPA?</summary><p>Semester GPA covers only the courses in one term. Cumulative GPA covers every course you have completed so far, weighted by credits, so early semesters still count. Universities use cumulative GPA for honours, probation and graduation checks.</p></details><details><summary>Can I enter percentages instead of letter grades?</summary><p>Yes. Switch any row to percentage mode and type 0–100. The tool converts it with the scale printed under the calculator: 93–100% = 4.0, 90–92% = 3.7, 87–89% = 3.3, 83–86% = 3.0, and so on. Your university&#x27;s exact cut-offs may differ slightly.</p></details><details><summary>What is a good GPA?</summary><p>On a 4.0 scale, 3.5 and above is generally strong, 3.0–3.49 is solid, 2.5–2.99 is average, and below 2.0 usually means academic probation. Graduate programmes and competitive employers often look for 3.0 or higher, but expectations vary by field and country.</p></details><details><summary>How many credits should I enter for a course?</summary><p>Use the credit hours printed in your course catalogue or transcript — commonly 3 for a lecture course, 1 for a lab, and 4 for a course with a lab. If your system uses units or ECTS instead, enter those numbers; the weighted average works the same way as long as you are consistent.</p></details><details><summary>How does the target GPA planner work?</summary><p>It works backwards: it takes your current quality points, adds the points you would need for the target over all credits (completed plus remaining), and divides the difference by the remaining credits. The result is the average grade points you must earn from now on.</p></details><details><summary>Why does the planner say my target is impossible?</summary><p>Because reaching it would require an average above 4.0 in the remaining credits — higher than straight A&#x27;s. The target may still be reachable with more credits, a retaken course under a grade-replacement policy, or a slightly lower goal.</p></details><details><summary>Do failed courses count?</summary><p>Yes. An F earns 0.0 points but its credits still count in the divisor, which is why one failure hurts so much. If you retake the course, check your university&#x27;s policy: some replace the old grade, others average both attempts.</p></details><details><summary>Does this calculator support weighted GPA above 4.0?</summary><p>No. It uses the standard unweighted 4.0 scale used by most universities. High-school weighted scales that give 5.0 for AP or honours classes are not included, because every school weights differently.</p></details><details><summary>Can I save or print my result?</summary><p>Yes. Copy result puts a text summary on your clipboard for notes or email, and Print produces a clean page with your courses and both GPAs. Nothing is saved on a server.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>GPA Calculator — Complete Guide</h2>
+<h3>What is a GPA?</h3>
+<p>GPA stands for grade point average: a single number that summarises your academic performance across many courses. Instead of a pile of letter grades, you get one figure on a scale that usually runs from 0.0 to 4.0. A 4.0 means straight A's; a 3.0 means a B average; a 2.0 means a C average.</p>
+<p>The number exists because courses are not equal. A four-credit chemistry course with a lab represents more work than a one-credit seminar, so it should move your average more. GPA handles this by weighting every grade by the course's credit hours. That weighting is the whole secret of the calculation, and it is why simply averaging your letter grades gives the wrong answer.</p>
+<p>Universities lean on GPA for decisions that need a quick, comparable measure: honours lists, academic probation, scholarship renewal, graduate admissions and sometimes job screening. Knowing your exact GPA — and how it will move with the grades you expect — lets you plan instead of guessing.</p>
+<h3>How the calculation works, step by step</h3>
+<p>First, each letter grade becomes grade points: A+ and A are 4.0, A− is 3.7, B+ is 3.3, B is 3.0, B− is 2.7, C+ is 2.3, C is 2.0, C− is 1.7, D+ is 1.3, D is 1.0 and F is 0.0. These are the values used by the great majority of institutions on the 4.0 scale.</p>
+<p>Second, multiply each course's points by its credit hours. The result is called quality points. An A in a 3-credit course earns 12 quality points; a B in a 4-credit course also earns 12. Same contribution, different route — the weighting makes them equal.</p>
+<p>Third, add all the quality points and divide by the total credit hours. That quotient is the GPA. Notice what this means in practice: improving a grade in a high-credit course helps you more than the same improvement in a low-credit course, so when time is short, protect the heavy courses first.</p>
+<h3>Semester GPA versus cumulative GPA</h3>
+<p>Semester GPA looks at one term only. It is the number that decides dean's-list eligibility for that term and the number you can change most quickly, because a single strong semester can be far above your history.</p>
+<p>Cumulative GPA includes every graded course you have ever completed at the institution, weighted by credits. It moves slowly, especially late in a degree, because each new semester is averaged against a large base of earlier credits. A student with 90 completed credits who earns a perfect 4.0 in 15 new credits moves a 3.00 cumulative only to about 3.14.</p>
+<p>This calculator shows both. Enter your previous cumulative GPA and completed credits, add this semester's courses, and the cumulative box blends them with correct weighting — not a simple average of the two GPAs, which would be wrong whenever the credit counts differ.</p>
+<h3>Letter grades, percentages and the 4.0 scale</h3>
+<p>Many students know their percentage marks but not the letter grade, especially outside the United States. The scale printed under this calculator maps percentages to points in the most common way: 93–100% is an A (4.0), 90–92% an A− (3.7), 87–89% a B+ (3.3), 83–86% a B (3.0), 80–82% a B− (2.7), 77–79% a C+ (2.3), 73–76% a C (2.0), 70–72% a C− (1.7), 67–69% a D+ (1.3), 60–66% a D (1.0), and below 60% an F (0.0).</p>
+<p>Treat the boundaries as a guide, not gospel. Some universities award an A from 90%, some use no plus/minus grades at all, and some countries convert marks on entirely different scales — Pakistan's HEC guidance, for example, is applied through each university's own conversion table. If your transcript already shows grade points, enter the closest letter grade; if it shows percentages, percentage mode is the honest route.</p>
+<p>A warning about averaging percentages: converting each course to points first, then weighting by credits, is not the same as averaging all your percentages and converting once. The calculator does it course by course, which is how registrars do it.</p>
+<h3>What counts as a good GPA?</h3>
+<p>Context matters, but rough bands help. A cumulative GPA of 3.5 or above is strong almost everywhere and typically qualifies for honours. Between 3.0 and 3.49 is a solid record that keeps most doors open, including many master's programmes. Between 2.5 and 2.99 is average — fine for graduation, but it may close competitive options. Below 2.0 usually triggers academic probation, and most universities will not graduate a student under 2.0.</p>
+<p>Employers vary. Some large firms screen at 3.0 for new graduates; many never ask once you have work experience. Graduate and professional schools care more, and they read transcripts course by course, so a rising trend — weak early semesters, strong later ones — is worth explaining in an application rather than hiding.</p>
+<p>The most useful comparison is with your own goal: the GPA your scholarship requires, the cut-off for the programme you want, or the honours band you are chasing. The planner below the calculator is built for exactly that question.</p>
+<h3>Using the target GPA planner</h3>
+<p>The planner answers the question students actually ask: what do I need from now on? Enter the cumulative GPA you want and the credits you still have to complete. The tool computes the average grade points required across those remaining credits.</p>
+<p>Read the answer honestly. A required average of 3.2 means mostly B+ and A− work — demanding but realistic. A required average of 3.9 means near-perfection in every remaining course; possible, but with no room for a single bad exam. Above 4.0 means the target cannot be reached in that many credits even with straight A's, and the plan itself must change: more credits, retakes, or a revised target.</p>
+<p>Try several scenarios. Because cumulative GPA moves slowly late in a degree, the same target is far easier with 60 credits remaining than with 15. Seeing that difference early — in your second year rather than your final semester — is the difference between a plan and a hope.</p>
+<h3>Worked example</h3>
+<p>Suppose this semester you take Calculus (4 credits, B+), English (3 credits, A), Physics (4 credits, B), History (3 credits, A−) and a 1-credit lab (A). Quality points: Calculus 4 × 3.3 = 13.2, English 3 × 4.0 = 12, Physics 4 × 3.0 = 12, History 3 × 3.7 = 11.1, lab 1 × 4.0 = 4. Total quality points 52.3 over 15 credits gives a semester GPA of 3.49.</p>
+<p>Now add history: you came into the semester with a 3.20 cumulative over 60 credits, which is 192 quality points. Combined, you have 244.3 points over 75 credits, a cumulative GPA of 3.26. Notice how a 3.49 semester lifted the cumulative by only 0.06 — the weight of the first 60 credits is doing exactly what the formula says it should.</p>
+<p>If your target is 3.50 with 30 credits left, the planner asks for (3.50 × 105 − 244.3) ÷ 30 = 4.11 points per credit — impossible. With 45 credits left it would need 3.83, still very hard. The honest options are a 3.40 target, retaking a weak course if policy allows replacement, or accepting that honours at 3.50 is out of reach and aiming at the strongest finish possible. Numbers like these are better learned from a calculator than from a rejection letter.</p>
+<h3>Common mistakes that distort GPA</h3>
+<ul><li><strong>Averaging letter grades without credits:</strong> an A in a 1-credit lab does not cancel a C in a 4-credit course. Weighting is not optional.</li><li><strong>Forgetting failed courses:</strong> an F adds credits to the divisor with zero points. Leaving it out flatters the result and misleads your planning.</li><li><strong>Averaging two GPAs directly:</strong> (3.2 + 3.49) ÷ 2 is not your cumulative unless both terms had identical credits. Always go back to quality points and credits.</li><li><strong>Using the wrong scale:</strong> some institutions cap A+ at 4.0, a few award 4.33, and some use a 5.0 or 10.0 scale. Check your transcript's legend before comparing numbers.</li><li><strong>Counting pass/fail or audited courses:</strong> these usually carry no grade points and should be left out entirely.</li><li><strong>Rounding too early:</strong> keep two decimals through the calculation; rounding each course first can shift the final GPA by a few hundredths — enough to matter at an honours boundary.</li></ul>
+<h3>Raising a GPA: what actually works</h3>
+<p>The mathematics points to a strategy. Because high-credit courses move the average most, they deserve first claim on your study time when a week gets crowded. Because cumulative GPA is a weighted average of everything, early semesters are the cheapest place to build a cushion — a strong first year makes later setbacks survivable.</p>
+<p>Retaking a failed or very weak course can be the single biggest lever, but only if your university replaces the grade. Under replacement, an F turned into a B removes zero points and adds 3.0 per credit; under averaging, both attempts count and the gain is roughly half. Read the policy before you register, and ask the registrar if it is ambiguous.</p>
+<p>Finally, protect against the catastrophic grade. The difference between a B and an A in one 3-credit course is small; the difference between a C and an F is enormous, because the F contributes nothing while still consuming credits. Turning in something passable everywhere beats perfection in four courses and a collapse in the fifth.</p>
+<h3>GPA around the world</h3>
+<p>The 4.0 scale dominates in the United States and is widely used in Pakistan, where most universities report semester and cumulative GPAs (SGPA and CGPA) on 4.0, with percentage conversions set by each institution under HEC guidance. Canada mixes 4.0, 4.33 and percentage systems by province and university.</p>
+<p>Elsewhere the picture differs: the United Kingdom uses honours classifications (First, Upper Second, Lower Second) based on percentage marks; much of Europe uses ECTS credits with local grading scales; India commonly reports CGPA on a 10-point scale; Australia uses a 7-point GPA at many universities. When applying abroad, admissions offices convert using their own tables — a 3.5 from one system is not automatically a 3.5 in another.</p>
+<p>This calculator deliberately sticks to the standard 4.0 scale with plus/minus grades, because it is the most widely recognised. If your institution uses a different scale, you can still use the tool for planning by entering the letter grade closest to your mark, but treat the result as an estimate.</p>
+<h3>Privacy</h3>
+<p>Your grades are your business. This calculator runs entirely in your browser: course names, credits and grades are never uploaded, logged or stored, and there is no account to create. The copy and print features work locally too. Close the page and everything you typed is gone. That makes it safe to use on a shared or campus computer — just remember to close the tab when you finish.</p>
+</div>
+<div class="related"><h2>Related tools</h2><div class="grid"><a class="tool-card" href="./percentage-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-percentage-calculator"/></svg></div><h3>Percentage Calculator</h3><p>Solve any percentage problem — of, change, increase, decrease — with our free percentage calculator. Instant answers. Try free now!.</p></a><a class="tool-card" href="./age-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-age-calculator"/></svg></div><h3>Age Calculator</h3><p>Calculate your exact age in years, months and days with our free age calculator — plus total days lived. Private, no signup needed. Try free now! Unlimited use.</p></a><a class="tool-card" href="./bmi-calculator.html"><div class="ticon"><svg aria-hidden="true"><use href="../assets/tool-icons.svg#icon-bmi-calculator"/></svg></div><h3>BMI Calculator</h3><p>Compute your Body Mass Index and see your health category with our free BMI calculator. Quick, private and no signup needed. Try free now! Unlimited use.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">Last updated: 11 December 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
+</div>
+<div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/features.js"></script>
+<script src="../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"course": "Course", "coursePh": "e.g. Calculus", "credits": "Credits", "mode": "Grade type", "modeLetter": "Letter grade", "modePct": "Percentage", "grade": "Grade", "remove": "Remove course", "planHint": "Enter a target GPA and remaining credits to see the average you need.", "planNeed": "To reach a cumulative GPA of {t}, you need to average {r} grade points over the next {c} credits.", "planImpossible": "A cumulative GPA of {t} would need an average of {r} — above the 4.0 maximum, so it is not reachable in that many credits.", "planAlready": "Good news: you are already at or above {t} even before the remaining credits — keep the average up to stay there.", "needCourse": "Add at least one course with credits first.", "copied": "Result copied to the clipboard.", "copyFail": "Copy failed — select the result and copy it manually.", "cleared": "Cleared. Start entering your courses.", "sampleDone": "Sample loaded — change any grade to see the GPA move.", "copyHead": "GPA result", "creditsL": "credits", "semL": "Semester GPA", "cumL": "Cumulative GPA", "qpL": "Quality points", "sample": [["Calculus", 4, "B+"], ["English", 3, "A"], ["Physics", 4, "B"], ["History", 3, "A-"], ["Physics Lab", 1, "A"]]};
+var GRADES = [['A+',4.0],['A',4.0],['A-',3.7],['B+',3.3],['B',3.0],['B-',2.7],['C+',2.3],['C',2.0],['C-',1.7],['D+',1.3],['D',1.0],['F',0.0]];
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('gpa-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function pctPoints(p){var bands=[[93,4.0],[90,3.7],[87,3.3],[83,3.0],[80,2.7],[77,2.3],[73,2.0],[70,1.7],[67,1.3],[60,1.0],[0,0.0]];
+  for(var i=0;i<bands.length;i++){if(p>=bands[i][0])return bands[i][1];}return 0;}
+function addRow(name,credits,grade){
+  var row=document.createElement('div');row.className='gpa-row';
+  var opts=GRADES.map(function(g){return '<option value="'+g[1]+'" data-letter="'+g[0]+'">'+g[0]+' ('+g[1].toFixed(1)+')</option>';}).join('');
+  row.innerHTML='<div class="field"><label>'+S.course+'</label><input type="text" class="g-name" placeholder="'+S.coursePh+'"></div>'+
+   '<div class="field"><label>'+S.credits+'</label><input type="number" class="g-cr" min="0" step="0.5" value="3"></div>'+
+   '<div class="field"><label>'+S.mode+'</label><select class="g-mode"><option value="letter">'+S.modeLetter+'</option><option value="pct">'+S.modePct+'</option></select></div>'+
+   '<div class="field"><label>'+S.grade+'</label><select class="g-grade">'+opts+'</select><input type="number" class="g-pct" min="0" max="100" step="0.1" placeholder="85" style="display:none"></div>'+
+   '<button class="btn secondary g-del" type="button" aria-label="'+S.remove+'">×</button>';
+  $('gpa-rows').appendChild(row);
+  if(name)row.querySelector('.g-name').value=name;
+  if(credits)row.querySelector('.g-cr').value=credits;
+  if(grade){var sel=row.querySelector('.g-grade');for(var i=0;i<sel.options.length;i++){if(sel.options[i].dataset.letter===grade)sel.selectedIndex=i;}}
+  row.querySelector('.g-mode').addEventListener('change',function(){
+    var pct=this.value==='pct';
+    row.querySelector('.g-grade').style.display=pct?'none':'';
+    row.querySelector('.g-pct').style.display=pct?'':'none';
+    calc();
+  });
+  row.querySelector('.g-del').addEventListener('click',function(){row.remove();calc();});
+  row.addEventListener('input',calc);row.addEventListener('change',calc);
+}
+function readRows(){
+  var out=[];
+  document.querySelectorAll('.gpa-row').forEach(function(row){
+    var cr=parseFloat(row.querySelector('.g-cr').value);
+    if(!(cr>0))return;
+    var pts, label;
+    if(row.querySelector('.g-mode').value==='pct'){
+      var p=parseFloat(row.querySelector('.g-pct').value);
+      if(isNaN(p))return;
+      p=Math.max(0,Math.min(100,p));pts=pctPoints(p);label=p+'%';
+    }else{
+      var sel=row.querySelector('.g-grade');pts=parseFloat(sel.value);label=sel.options[sel.selectedIndex].dataset.letter;
+    }
+    out.push({name:row.querySelector('.g-name').value.trim()||S.course,cr:cr,pts:pts,label:label});
+  });
+  return out;
+}
+var last=null;
+function calc(){
+  var rows=readRows();
+  var cr=0,qp=0;
+  rows.forEach(function(r){cr+=r.cr;qp+=r.cr*r.pts;});
+  var sem=cr?qp/cr:null;
+  var prev=parseFloat($('gpa-prev').value),prevCr=parseFloat($('gpa-prevcr').value);
+  var cum=sem,cumCr=cr,cumQp=qp;
+  if(!isNaN(prev)&&prevCr>0){cumQp=qp+prev*prevCr;cumCr=cr+prevCr;cum=cumCr?cumQp/cumCr:null;}
+  $('gpa-sem').textContent=sem===null?'—':sem.toFixed(2);
+  $('gpa-cum').textContent=cum===null?'—':cum.toFixed(2);
+  $('gpa-cr').textContent=cr;
+  $('gpa-qp').textContent=qp.toFixed(1);
+  last={rows:rows,sem:sem,cum:cum,cr:cr,qp:qp,cumCr:cumCr,cumQp:cumQp};
+  plan();
+}
+function plan(){
+  var el=$('gpa-plan');
+  var target=parseFloat($('gpa-target').value),rem=parseFloat($('gpa-rem').value);
+  if(isNaN(target)||!(rem>0)||!last||last.cumCr===0){el.textContent=S.planHint;return;}
+  var need=(target*(last.cumCr+rem)-last.cumQp)/rem;
+  if(need<=0)el.textContent=S.planAlready.replace('{t}',target.toFixed(2));
+  else if(need>4)el.textContent=S.planImpossible.replace('{t}',target.toFixed(2)).replace('{r}',need.toFixed(2));
+  else el.textContent=S.planNeed.replace('{t}',target.toFixed(2)).replace('{r}',need.toFixed(2)).replace('{c}',rem);
+}
+$('gpa-add').addEventListener('click',function(){addRow();calc();});
+$('gpa-sample').addEventListener('click',function(){
+  $('gpa-rows').innerHTML='';
+  S.sample.forEach(function(c){addRow(c[0],c[1],c[2]);});
+  $('gpa-prev').value='3.20';$('gpa-prevcr').value='60';
+  $('gpa-target').value='3.50';$('gpa-rem').value='30';
+  calc();status(S.sampleDone);
+});
+$('gpa-clear').addEventListener('click',function(){
+  $('gpa-rows').innerHTML='';addRow();addRow();addRow();
+  ['gpa-prev','gpa-prevcr','gpa-target','gpa-rem'].forEach(function(id){$(id).value='';});
+  calc();status(S.cleared);
+});
+$('gpa-copy').addEventListener('click',function(){
+  if(!last||!last.rows.length){status(S.needCourse,true);return;}
+  var lines=[S.copyHead];
+  last.rows.forEach(function(r){lines.push(r.name+' — '+r.cr+' '+S.creditsL+' — '+r.label+' ('+r.pts.toFixed(1)+')');});
+  lines.push(S.semL+': '+(last.sem===null?'—':last.sem.toFixed(2)));
+  lines.push(S.cumL+': '+(last.cum===null?'—':last.cum.toFixed(2)));
+  lines.push(S.creditsL+': '+last.cr+' | '+S.qpL+': '+last.qp.toFixed(1));
+  navigator.clipboard.writeText(lines.join('\n')).then(function(){status(S.copied);},function(){status(S.copyFail,true);});
+});
+$('gpa-print').addEventListener('click',function(){window.print();});
+['gpa-prev','gpa-prevcr','gpa-target','gpa-rem'].forEach(function(id){$(id).addEventListener('input',calc);});
+addRow();addRow();addRow();addRow();calc();
+})();
+
+</script>
+</body></html>

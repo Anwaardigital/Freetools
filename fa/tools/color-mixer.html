@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<link rel="icon" type="image/png" sizes="192x192" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://freetools.anwaardigital.com/freetools-icon-512.png">
+<link rel="apple-touch-icon" href="https://freetools.anwaardigital.com/freetools-icon-192.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PCKKWSNNDC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PCKKWSNNDC');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ترکیب‌کننده رایگان رنگ — 2 تا 4 رنگ را با نسبت‌ها ترکیب کنید، HEX و RGB و HSL | ابزارهای رایگان حریم خصوصی</title>
+<meta name="description" content="دو تا چهار رنگ را با لغزنده‌های نسبت ترکیب کنید و کدهای دقیق ترکیب‌شده HEX و RGB و HSL را بگیرید؛ همچنین پیش‌نمایش گرادیان و CSS. رایگان و خصوصی — در مرورگر شما اجرا می‌شود.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ترکیب‌کننده رایگان رنگ — 2 تا 4 رنگ را با نسبت‌ها ترکیب کنید، HEX و RGB و HSL | ابزارهای رایگان حریم خصوصی">
+<meta property="og:description" content="دو تا چهار رنگ را با لغزنده‌های نسبت ترکیب کنید و کدهای دقیق ترکیب‌شده HEX و RGB و HSL را بگیرید؛ همچنین پیش‌نمایش گرادیان و CSS. رایگان و خصوصی — در مرورگر شما اجرا می‌شود.">
+<meta property="og:url" content="https://freetools.anwaardigital.com/fa/tools/color-mixer.html">
+<meta property="og:image" content="https://anwaardigital.com/anwaar-icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://freetools.anwaardigital.com/fa/tools/color-mixer.html">
+<link rel="alternate" hreflang="tr" href="https://freetools.anwaardigital.com/tr/tools/color-mixer.html">
+<link rel="alternate" hreflang="ur" href="https://freetools.anwaardigital.com/ur/tools/color-mixer.html">
+<link rel="alternate" hreflang="hi" href="https://freetools.anwaardigital.com/hi/tools/color-mixer.html">
+<link rel="alternate" hreflang="ar" href="https://freetools.anwaardigital.com/ar/tools/color-mixer.html">
+<link rel="alternate" hreflang="en" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="alternate" hreflang="fa" href="https://freetools.anwaardigital.com/fa/tools/color-mixer.html">
+<link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/color-mixer.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.t-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:14px 0}
+.t-stat{border:1px solid var(--border);border-radius:10px;padding:12px;background:#f8fafc;text-align:center}
+.t-stat b{display:block;font-size:22px;color:#2563eb}
+.t-stat span{font-size:12px;color:var(--muted)}
+.t-table{width:100%;border-collapse:collapse;margin:10px 0}
+.t-table th,.t-table td{border:1px solid var(--border);padding:7px 10px;text-align:start;font-size:14px}
+.t-table th{background:#f8fafc}
+.t-bar{height:10px;background:#e2e8f0;border-radius:5px;min-width:90px;overflow:hidden}
+.t-bar i{display:block;height:100%;background:#2563eb;border-radius:5px}
+.t-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
+.t-note{border:1px solid #f59e0b;background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.t-drop{border:2px dashed var(--border);border-radius:12px;padding:28px 16px;text-align:center;cursor:pointer;margin:10px 0}
+.t-drop.over{border-color:#2563eb;background:#eff6ff}
+.t-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.t-swatch{border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;background:#fff}
+.t-swatch .chip{height:64px}
+.t-swatch .meta{padding:8px 10px;font-size:13px;line-height:1.5}
+.t-big{height:120px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-grad{height:64px;border-radius:12px;border:1px solid var(--border);margin:12px 0}
+.t-mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.t-score{font-size:44px;font-weight:800;color:#2563eb;line-height:1}
+.t-colorrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.t-colorrow input[type=color]{width:56px;height:44px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
+.t-colorrow input[type=text]{width:110px}
+.t-colorrow input[type=range]{flex:1;min-width:120px}
+body.dark .t-stat{background:#0f172a}
+body.dark .t-table th{background:#0f172a}
+body.dark .t-note{background:#451a03}
+body.dark .t-swatch{background:#0f172a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "ترکیب‌کننده رنگ",
+      "url": "https://freetools.anwaardigital.com/fa/tools/color-mixer.html",
+      "description": "دو تا چهار رنگ را با لغزنده‌های نسبت ترکیب کنید و کدهای دقیق ترکیب‌شده HEX و RGB و HSL را بگیرید؛ همچنین پیش‌نمایش گرادیان و CSS. رایگان و خصوصی — در مرورگر شما اجرا می‌شود.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "fa"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا ترکیب‌کننده رنگ رایگان است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. ترکیب رنگ، کپی کد و کپی CSS گرادیان رایگان است؛ بدون ثبت‌نام و بدون محدودیت در شمار ترکیب‌هایی که می‌سازید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ترکیب رنگ اینجا چگونه کار می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ابزار میانگین کانال‌های سرخ، سبز و آبی رنگ‌هایتان را می‌گیرد، وزن‌دار با لغزنده‌های نسبت. بخش‌های برابر آبی و زرد به سبز خاکستری‌فام میانگین می‌شوند — دقیق همان که ترکیب نور روی صفحه می‌سازد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا آبی به‌علاوه زرد سبز روشن نمی‌دهد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "چون صفحه‌ها نور (RGB) ترکیب می‌کنند نه رنگ نقاشی. ترکیب رنگ نقاشی طول موج کم می‌کند؛ ترکیب نور می‌افزاید. نور آبی به‌علاوه نور زرد به سوی خاکستری سبز روشن میانگین می‌شود. برای نتیجه رنگ‌نقاشی‌مانند رنگ‌های نزدیک‌تر را ترکیب کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چند رنگ می‌توانم ترکیب کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "میان دو و چهار. دو بیشتر ترکیب‌ها را می‌پوشاند؛ سه و چهار هنگام جور کردن رنگ دنیای واقعی یا ساختن گرادیان غنی‌تر کمک می‌کنند. هر رنگ را با دکمه برداشتنش بردارید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لغزنده‌های نسبت چه می‌کنند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سهم هر رنگ از ترکیب را می‌گذارند. سهم‌ها هنجار می‌شوند، پس 75 و 25 یعنی 75٪ و 25٪ و 2 و 1 همان 66٪ و 33٪ می‌شود. جدول نتیجه وزن‌های دقیق به‌کاررفته را نشان می‌دهد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "می‌توانم به‌جای برگزیدن کد HEX بنویسم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. کد شش‌رقمی مانند #F59E0B یا کد کوتاه سه‌رقمی مانند #F90 بنویسید، سپس Enter بفشارید یا دور کلیک کنید. کدهای نامعتبر با پیام رد و رنگ پیشین نگه داشته می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "HEX و RGB و HSL چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "سه نگارش یک رنگ: HEX (#2563EB) برای CSS و ابزارهای طراحی، RGB برای مقدارهای کانال 0–255 و HSL برای رنگ‌مایه، اشباع و روشنی — آسان‌ترین صورت تنظیم وقتی نسخه روشن‌تر یا کدرتر می‌خواهید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "پیش‌نمایش گرادیان برای چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رنگ‌هایتان را گرادیان CSS هموار نشان می‌دهد، به ترتیب ردیف از چپ به راست. کپی CSS گرادیان قاعده دقیق پس‌زمینه را در کلیپ‌بورد می‌گذارد، آماده چسباندن در برگه سبک."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "پالت تصادفی چه می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رنگ‌هایتان را با رنگ‌های تصادفی و نسبت‌های تصادفی عوض می‌کند، همان شمار ردیف را نگه می‌دارد. راه سریع کشف ترکیب‌هایی است که برنمی‌گزیدید، سپس با لغزنده‌ها پالایششان کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "می‌توانم رنگ نقاشی یا برند را جور کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "می‌توانید نزدیک شوید: رنگ‌های در دستتان را وارد کنید، نسبت‌ها را تنظیم کنید تا HEX ترکیب‌شده با هدفتان جور شود. RGB صفحه و رنگ نقاشی فیزیکی فرق دارند، پس نتیجه را نقطه آغاز آزمون دنیای واقعی بدانید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چیزی بارگذاری می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. ترکیب حساب ساده در مرورگر شماست. رنگ‌ها و پالت‌هایتان هرگز هیچ‌جا فرستاده نمی‌شوند و بستن صفحه دورشان می‌اندازد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "رنگ روشن یا سایه چگونه بسازم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رنگتان را با سفید برای رنگ روشن (روشن‌تر) یا با سیاه برای سایه (تیره‌تر) ترکیب کنید، سپس نسبت را بلغزانید تا روشنی درست حس شود. ردیف HSL هنگام پیشروی مقدار روشنی را تأیید می‌کند."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html"><img class="shield" src="../../freetools-icon-192.png" alt=""> ابزارهای رایگان حریم خصوصی</a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../privacy.html">حریم خصوصی</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="crumbs"><a href="../index.html">خانه</a> / ابزارهای رنگ / ترکیب‌کننده رنگ</div>
+<div class="tool-hero"><h1><svg class="hero-icon" aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-gradient-generator"/></svg> ترکیب‌کننده رنگ</h1><p>دو تا چهار رنگ را با لغزنده‌های نسبت در هر نسبتی ترکیب کنید و رنگ دقیق ترکیب‌شده را HEX و RGB و HSL بگیرید — با پیش‌نمایش گرادیان و CSS آماده چسباندن. رایگان و خصوصی و همه چیز در مرورگر شما اجرا می‌شود.</p></div>
+<div class="ad-slot"><!-- AdSense code goes here --></div>
+<div class="tool-box" id="tool-root" data-tool="color-mixer">
+<div id="cm-rows"></div>
+<div class="btn-row"><button class="btn secondary" type="button" id="cm-add">افزودن رنگ</button><button class="btn secondary" type="button" id="cm-random">پالت تصادفی</button></div>
+<p class="t-status" id="cm-status" aria-live="polite"></p>
+<h3 style="margin-top:20px">رنگ ترکیب‌شده</h3>
+<div class="t-big" id="cm-big" style="cursor:pointer" title="برای کپی کد HEX روی نمونه بزرگ کلیک کنید."></div>
+<table class="t-table"><tbody id="cm-table"></tbody></table>
+<h3 style="margin-top:20px">پیش‌نمایش گرادیان</h3>
+<div class="t-grad" id="cm-grad"></div>
+<p class="t-mono" id="cm-css" dir="ltr" style="font-size:13px"></p>
+<div class="btn-row"><button class="btn secondary" type="button" id="cm-copy-hex">کپی HEX</button><button class="btn secondary" type="button" id="cm-copy-rgb">کپی RGB</button><button class="btn secondary" type="button" id="cm-copy-css">کپی CSS گرادیان</button></div>
+</div>
+<div class="howto"><h2>نحوه استفاده</h2><ol><li>رنگ نخستتان را با کادر رنگ برگزینید یا <strong>کد HEX</strong> آن را (نمونه #2563EB) در کادر متن بنویسید.</li><li>رنگ دوم را همان‌گونه برگزینید. نتیجه ترکیب‌شده زیر بی‌درنگ تازه می‌شود.</li><li>برای تغییر نسبت‌ها <strong>لغزنده‌های نسبت</strong> را بکشید — 75٪ یک رنگ و 25٪ دیگری ترکیبی متمایل به نخست می‌دهد.</li><li>برای ترکیب رنگ سوم یا چهارم <strong>افزودن رنگ</strong> را بفشارید. هر رنگ تازه گزینشگر و لغزنده خودش را می‌گیرد.</li><li>برای بیرون آوردن رنگ از ترکیب در هر ردیف <strong>برداشتن</strong> را بفشارید (همیشه دست‌کم دو نگه می‌دارید).</li><li>جدول نتیجه را بخوانید: رنگ ترکیب‌شده <strong>HEX و RGB و HSL</strong>، همچنین وزن‌های دقیق به‌کاررفته.</li><li>برای گذاشتن کد در کلیپ‌بورد روی نمونه بزرگ یا <strong>کپی HEX</strong> / <strong>کپی RGB</strong> کلیک کنید.</li><li><strong>پیش‌نمایش گرادیان</strong> را بررسی کنید تا رنگ‌هایتان را جاری در یکدیگر ببینید و CSS آن را با یک کلیک کپی کنید.</li><li>در ایده گیر کرده‌اید؟ برای رنگ‌ها و نسبت‌های تازه <strong>پالت تصادفی</strong> را بفشارید، سپس لغزنده‌ها را دقیق کنید.</li><li>همه چیز در مرورگر شما اجرا می‌شود — بارگذاری نیست، ثبت‌نام نیست و پالت‌هایتان روی دستگاهتان می‌مانند.</li></ol></div>
+<div class="faq"><h2>سوالات پرتکرار</h2><details><summary>آیا ترکیب‌کننده رنگ رایگان است؟</summary><p>بله. ترکیب رنگ، کپی کد و کپی CSS گرادیان رایگان است؛ بدون ثبت‌نام و بدون محدودیت در شمار ترکیب‌هایی که می‌سازید.</p></details><details><summary>ترکیب رنگ اینجا چگونه کار می‌کند؟</summary><p>ابزار میانگین کانال‌های سرخ، سبز و آبی رنگ‌هایتان را می‌گیرد، وزن‌دار با لغزنده‌های نسبت. بخش‌های برابر آبی و زرد به سبز خاکستری‌فام میانگین می‌شوند — دقیق همان که ترکیب نور روی صفحه می‌سازد.</p></details><details><summary>چرا آبی به‌علاوه زرد سبز روشن نمی‌دهد؟</summary><p>چون صفحه‌ها نور (RGB) ترکیب می‌کنند نه رنگ نقاشی. ترکیب رنگ نقاشی طول موج کم می‌کند؛ ترکیب نور می‌افزاید. نور آبی به‌علاوه نور زرد به سوی خاکستری سبز روشن میانگین می‌شود. برای نتیجه رنگ‌نقاشی‌مانند رنگ‌های نزدیک‌تر را ترکیب کنید.</p></details><details><summary>چند رنگ می‌توانم ترکیب کنم؟</summary><p>میان دو و چهار. دو بیشتر ترکیب‌ها را می‌پوشاند؛ سه و چهار هنگام جور کردن رنگ دنیای واقعی یا ساختن گرادیان غنی‌تر کمک می‌کنند. هر رنگ را با دکمه برداشتنش بردارید.</p></details><details><summary>لغزنده‌های نسبت چه می‌کنند؟</summary><p>سهم هر رنگ از ترکیب را می‌گذارند. سهم‌ها هنجار می‌شوند، پس 75 و 25 یعنی 75٪ و 25٪ و 2 و 1 همان 66٪ و 33٪ می‌شود. جدول نتیجه وزن‌های دقیق به‌کاررفته را نشان می‌دهد.</p></details><details><summary>می‌توانم به‌جای برگزیدن کد HEX بنویسم؟</summary><p>بله. کد شش‌رقمی مانند #F59E0B یا کد کوتاه سه‌رقمی مانند #F90 بنویسید، سپس Enter بفشارید یا دور کلیک کنید. کدهای نامعتبر با پیام رد و رنگ پیشین نگه داشته می‌شود.</p></details><details><summary>HEX و RGB و HSL چیست؟</summary><p>سه نگارش یک رنگ: HEX (#2563EB) برای CSS و ابزارهای طراحی، RGB برای مقدارهای کانال 0–255 و HSL برای رنگ‌مایه، اشباع و روشنی — آسان‌ترین صورت تنظیم وقتی نسخه روشن‌تر یا کدرتر می‌خواهید.</p></details><details><summary>پیش‌نمایش گرادیان برای چیست؟</summary><p>رنگ‌هایتان را گرادیان CSS هموار نشان می‌دهد، به ترتیب ردیف از چپ به راست. کپی CSS گرادیان قاعده دقیق پس‌زمینه را در کلیپ‌بورد می‌گذارد، آماده چسباندن در برگه سبک.</p></details><details><summary>پالت تصادفی چه می‌کند؟</summary><p>رنگ‌هایتان را با رنگ‌های تصادفی و نسبت‌های تصادفی عوض می‌کند، همان شمار ردیف را نگه می‌دارد. راه سریع کشف ترکیب‌هایی است که برنمی‌گزیدید، سپس با لغزنده‌ها پالایششان کنید.</p></details><details><summary>می‌توانم رنگ نقاشی یا برند را جور کنم؟</summary><p>می‌توانید نزدیک شوید: رنگ‌های در دستتان را وارد کنید، نسبت‌ها را تنظیم کنید تا HEX ترکیب‌شده با هدفتان جور شود. RGB صفحه و رنگ نقاشی فیزیکی فرق دارند، پس نتیجه را نقطه آغاز آزمون دنیای واقعی بدانید.</p></details><details><summary>چیزی بارگذاری می‌شود؟</summary><p>نه. ترکیب حساب ساده در مرورگر شماست. رنگ‌ها و پالت‌هایتان هرگز هیچ‌جا فرستاده نمی‌شوند و بستن صفحه دورشان می‌اندازد.</p></details><details><summary>رنگ روشن یا سایه چگونه بسازم؟</summary><p>رنگتان را با سفید برای رنگ روشن (روشن‌تر) یا با سیاه برای سایه (تیره‌تر) ترکیب کنید، سپس نسبت را بلغزانید تا روشنی درست حس شود. ردیف HSL هنگام پیشروی مقدار روشنی را تأیید می‌کند.</p></details></div>
+<div class="tool-guide" style="margin:24px 0"><h2>ترکیب‌کننده رنگ — راهنمای کامل</h2>
+<h3>ترکیب‌کننده رنگ چیست؟</h3>
+<p>ترکیب‌کننده رنگ دو یا چند رنگ را در نسبت‌هایی که شما مهار می‌کنید به یک رنگ می‌آمیزد و نتیجه را کدهای دقیق گزارش می‌دهد. طراحان برای یافتن نقطه میانی میان رنگ‌های برند، نرم کردن رنگ سخت یا جور کردن رنگی که می‌بینند اما نمی‌توانند نام ببرند به کار می‌برند. این ترکیب‌کننده دو تا چهار رنگ را با لغزنده‌های نسبت و خروجی بی‌درنگ HEX و RGB و HSL رسیدگی می‌کند.</p>
+<p>رنگ‌هایتان را گرادیان هم پیش‌نمایش می‌کند و CSS می‌دهد، چون ترکیب و گرادیان دو نمای یک سفر میان رنگ‌هایند. همه چیز در مرورگر شما حساب می‌شود؛ چیزی بارگذاری نمی‌شود.</p>
+<h3>ترکیب دیجیتال چگونه کار می‌کند</h3>
+<p>روی صفحه رنگ سه عدد است: نور سرخ، سبز و آبی، هر یک 0 تا 255. ترکیب یعنی میانگین آن عددها کانال به کانال، وزن‌دار با نسبت‌هایتان. نیمی از #2563EB (37، 99، 235) به‌علاوه نیمی از #F59E0B (245، 158، 11) برابر (141، 129، 123) است — خاکستری گرم که به معنای واقعی کلمه میان آن دو است.</p>
+<p>این ترکیب افزایشی است، فیزیک نور. از ترکیب رنگ نقاشی فرق دارد که کاهشی است: رنگدانه‌ها طول موج جذب می‌کنند، پس رنگ آبی به‌علاوه رنگ زرد سبز می‌گذارد. هیچ‌کدام نادرست نیست؛ رسانه‌های متفاوت‌اند و این ابزار چنان ترکیب می‌کند که صفحه‌ها می‌کنند.</p>
+<h3>چرا برخی ترکیب‌ها گل‌آلود می‌شوند</h3>
+<p>رنگ‌های مخالف روی چرخ رنگ — آبی و نارنجی، سرخ و سبز — به سوی خاکستری میانگین می‌شوند، چون کانال‌هایشان یکدیگر را خنثی می‌کنند. آن گل‌آلودگی وقتی خنثی می‌خواهید سودمند و وقتی نقطه میانی زنده می‌خواهید آزاردهنده است.</p>
+<p>برای ترکیب‌های زنده همسایه‌ها را ترکیب کنید: آبی با فیروزه‌ای، سرخ با نارنجی، زرد با سبز. کانال‌هایشان به‌جای خنثی کردن تقویت می‌کنند و نقطه میانی اشباع می‌ماند. پیش‌نمایش گرادیان سفر را صادقانه نشان می‌دهد — میانه خاکستری به نظر برسد ترکیب هم می‌رسد.</p>
+<h3>به‌کاربردن خوب لغزنده‌های نسبت</h3>
+<p>نسبت‌ها سهم‌اند نه مطلق. ابزار هنجارشان می‌کند: لغزنده‌ها در 80 و 40 یعنی دوسوم و یک‌سوم، دقیقاً مانند 66 و 33. این آزاد می‌گذاردتان یک لغزنده را بی‌توازن دوباره بقیه بکشید — ردیف وزن‌های زیر نتیجه همیشه درصدهای راستین را نشان می‌دهد.</p>
+<p>تغییرهای کوچک نسبت نزدیک لبه‌ها بیشترین اهمیت را دارند. رفتن از 50/50 به 60/40 تمایلی نرم است؛ رفتن از 90/10 به 100/0 اثر رنگ را کامل برمی‌دارد. برای رنگ‌های روشن ظریف سفید یا سیاه افزوده را زیر 25٪ نگه دارید.</p>
+<h3>رنگ‌های روشن، سایه‌ها و رنگ‌ها</h3>
+<p>رنگ روشن رنگ به‌علاوه سفید است: روشن‌تر، نرم‌تر، پاستل‌متمایل. سایه رنگ به‌علاوه سیاه است: تیره‌تر و سنگین‌تر. رنگ (تون) رنگ به‌علاوه خاکستری است: آرام‌تر، کم‌اشباع‌تر، اغلب نفیس‌تر. هر سه یک ترکیب دورند — سفید، سیاه یا خاکستری را رنگ دومتان بیفزایید و بلغزانید.</p>
+<p>ساختن کل مقیاس از یک رنگ برند کاربرد کلاسیک است: برای پس‌زمینه‌ها، مرزها، حالت‌های شناور و متن با سفید 80/20، 60/40، 40/60 و 20/80 ترکیب کنید. مقدارهای روشنی HSL تأیید می‌کنند گام‌ها برابرند.</p>
+<h3>ترکیب سه و چهار رنگ</h3>
+<p>رنگ سوم می‌گذارد ترکیب را جهت دهید: آبی به‌علاوه زرد سبز خاکستری شد اما افزودن اندکی سبز خالص به زندگی برش می‌گرداند. رنگ چهارم به جور کردن رنگ‌های پیچیده دنیای واقعی کمک می‌کند — پوست، چوب، سنگ — که هرگز فقط دو رنگدانه نیستند.</p>
+<p>یک رنگ را غالب نگه دارید. چهار رنگ برابر سهم ببرند نتیجه تقریباً همیشه خنثی است. بگذارید یکی در 50٪ یا بیشتر پیشرو باشد و بقیه را ادویه بدانید؛ ردیف وزن‌ها درباره اینکه چه کسی پیشروست صادق نگه‌تان می‌دارد.</p>
+<h3>خواندن نتیجه: HEX و RGB و HSL</h3>
+<p>HEX کدی است که بیش از همه می‌چسبانید: CSS، ابزارهای طراحی و برگه‌های برند همه سخن می‌گویند. RGB وقتی سودمند است که ابزار مقدار کانال بخواهد یا ترکیب‌های بیشتر را با دست حساب کنید. HSL گردانه تنظیم شماست — همان رنگ‌مایه، روشنی بیشتر برای رنگ روشن، اشباع کمتر برای نسخه آرام‌تر.</p>
+<p>دکمه‌های کپی HEX و RGB و CSS گرادیان را می‌پوشانند. کلیک نمونه بزرگ HEX را هم کپی می‌کند، چون نود درصد وقت همان است که سراغش می‌روید.</p>
+<h3>گرادیان‌ها از ترکیبتان</h3>
+<p>پیش‌نمایش گرادیان رنگ‌هایتان را به ترتیب ردیف از چپ به راست می‌گذارد و میانشان هموار می‌آمیزد. سند دیداری ترکیبتان است: میانه گرادیان دو رنگی دقیقاً ترکیب 50/50 است و کل نوار هر نسبت میانشان را نشان می‌دهد.</p>
+<p>کپی CSS گرادیان قاعده پس‌زمینه آماده می‌دهد. جریان نادرست حس شد رنگ‌ها را با برداشتن و دوباره افزودن بازترتیب کنید — تیره به روشن برای پس‌زمینه‌های صفحه معمولاً آرام‌تر از روشن به تیره خوانده می‌شود.</p>
+<h3>جور کردن رنگ هدف</h3>
+<p>برای جور کردن رنگی که می‌بینید — نشان در عکس، نمونه رنگ نقاشی — با دو رنگ نزدیک‌تر در دستتان آغاز کنید، 50/50 ترکیب کنید و مقدارهای HEX را مقایسه کنید. سپس نسبت‌ها را به سوی کانال کمبود هل دهید: سرخ بیشتر می‌خواهد سهم رنگ سرخ‌تر را بالا ببرید.</p>
+<p>با ردیف RGB کانال به کانال کار کنید. سریع همگرا می‌شود: سه یا چهار تنظیم معمولاً در چند گام هدف فرود می‌آیند، نزدیک‌تر از آنکه چشم روی بیشتر صفحه‌ها داوری کند.</p>
+<h3>نمونه عملی</h3>
+<p>طراح دکمه آبی #2563EB دارد که کنار عکاسی گرم بسیار سرد حس می‌شود. ترکیب 25٪ کهربایی #F59E0B آن را به سنگ‌لوحی خاموش گرم می‌کند که هنوز آبی خوانده می‌شود اما راحت کنار تصویرها می‌نشیند. در این میان گرادیان آبی به کهربایی پس‌زمینه اصلی می‌شود.</p>
+<p>یک صفحه، دو کاربرد: ترکیب برای عنصر رابط، گرادیان برای زمینه و هر دو کد راست در برگه سبک کپی‌شده. روند روزانه‌ای است که این ابزار برایش ساخته شده.</p>
+<h3>خطاهای رایج برای پرهیز</h3>
+<ul>
+<li><strong>انتظار رفتار رنگ نقاشی:</strong> صفحه‌ها نور ترکیب می‌کنند؛ آبی به‌علاوه زرد سبز زنده نمی‌دهد.</li>
+<li><strong>سهم‌های برابر مخالف‌ها:</strong> رنگ‌های مکمل در 50/50 خاکستری می‌سازند — نسبت را متمایل کنید یا رنگ سوم بیفزایید.</li>
+<li><strong>نادیده گرفتن ردیف وزن‌ها:</strong> عددهای لغزنده سهم‌اند؛ درصدهای هنجارشده حقیقت‌اند.</li>
+<li><strong>داوری روی یک صفحه:</strong> رنگ‌ها میان نمایشگرها جابه‌جا می‌شوند؛ ترکیب‌های مهم را روی دستگاه دوم بررسی کنید.</li>
+<li><strong>فراموش کردن تضاد:</strong> ترکیب زیبا باز هم متن خواندنی رویش می‌خواهد.</li>
+<li><strong>نوشتن HEX نامعتبر:</strong> شش رقم به کار ببرید یا سه — ابزار هر چیز دیگر را رد و رنگتان را نگه می‌دارد.</li>
+</ul>
+<h3>حریم خصوصی</h3>
+<p>رنگ‌هایتان هرگز مرورگرتان را ترک نمی‌کنند. ترکیب حساب روی دستگاهتان است؛ بارگذاری، حساب یا ذخیره‌ای نیست و بستن صفحه پالت را دور می‌اندازد. رنگ‌های برند مشتری و کار طراحی منتشرنشده اینجا امن‌اند.</p>
+<p>چون همه چیز محلی است مرزی هم نیست: هرقدر ترکیب می‌خواهید، هرقدر بار می‌خواهید، رایگان ترکیب کنید.</p>
+<h3>روند عملی برای کار برند</h3>
+<p>با دو رنگ رسمی برند آغاز کنید و در 75/25، 50/50 و 25/75 ترکیبشان کنید. آن سه نقطه میانی، با رنگ‌های روشن هر یک، معمولاً هر پس‌زمینه، مرز و حالت شناوری را که وب‌سایت می‌خواهد می‌پوشانند — همه به‌طور اثبات‌پذیر وابسته به برند، چون به معنای واقعی کلمه از آن ساخته شده‌اند.</p>
+<p>کدهای HEX را با نام‌هایی نگه دارید که نقششان را می‌گویند نه صورتشان را: برند ژرف، برند نرم، برند تأکید. وقتی پالت ماه‌ها بعد دوباره دیده شود نام‌های نقش به طراح بعدی می‌گویند هر ترکیب برای چه بود، بسیار پس از فراموشی نسبت‌های دقیق.</p>
+<p>ترکیب تا وقتی متن رویش خواندنی نشود تمام نیست. ترکیب پس‌زمینه را با افزودن سیاه تیره یا با سفید روشن کنید تا متن بدنه راهنماهای تضاد را بگذراند — سپس HEX دقیق را ثبت کنید تا نسخه دسترس‌پذیر فرستاده شود، نه نزدیکِ خطا.</p>
+<p>از ترکیب‌های رنگ میانه بپرهیزید: برای متن سیاه و سفید هر دو سخت‌ترین پس‌زمینه‌اند. ترکیب 50/50 در میانه ناجور نشست نسبت را متمایل کنید تا به روشن آشکار یا تیره آشکار بودن پایبند شود.</p>
+<p>بهترین ترکیب‌ها از رنگ‌های وابسته آغاز می‌شوند: دو رنگ برند یا رنگی از عکس و مکملش یا رنگ‌های یک خانواده. ترکیب رنگ‌های کاملاً تصادفی معمولاً خنثی‌های کدر می‌دهد، رنگ‌های نزدیک روی چرخ رنگ نقطه‌های میانی زنده بی‌درنگ کاربردپذیر می‌دهند.</p>
+<p>نمی‌دانید از کجا آغاز کنید پالت تصادفی را چند بار به کار ببرید تا ترکیبی چشمتان را بگیرد، سپس یک رنگ را ثابت کنید و بقیه را پیرامونش عوض کنید. کاوش تصادفی با ثابت‌کردن تدریجی هنگام جستن الهام از حدس منظم سریع‌تر است.</p>
+<p>کدهای HEX ترکیب‌هایی را که دوست دارید با نسبت‌های به‌کاررفته در پرونده یادداشت کپی کنید، نمونه «آبی 75 + کهربایی 25». نسبت‌ها بخشی از دستورند؛ بی‌آن‌ها همان رنگ را بعداً بازنمی‌سازید و وقت را در پی رنگ نزدیک می‌گذرانید نه جور.</p>
+<p>در پروژه‌های وب ترکیب‌ها را متغیرهای CSS با نام نقش تعریف کنید. رنگ‌های پایه برند روزی عوض شوند ترکیب‌ها را یک بار بازحساب و متغیرها را تازه می‌کنید؛ سایت بی‌جستن و جایگزینی در هر پرونده منسجم تازه می‌شود.</p>
+</div>
+<div class="related"><h2>ابزارهای مرتبط</h2><div class="grid"><a class="tool-card" href="./color-picker.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-color-picker"/></svg></div><h3>انتخاب رنگ</h3><p>هر رنگی را به صورت بصری انتخاب کنید و مقادیر HEX و RGB را فورا برای کپی بگیرید. رایگان.</p></a><a class="tool-card" href="./gradient-generator.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-gradient-generator"/></svg></div><h3>سازنده گرادیان</h3><p>گرادیان های CSS را با پیش نمایش زنده و کد آماده کپی طراحی کنید. رایگان.</p></a><a class="tool-card" href="./random-color.html"><div class="ticon"><svg aria-hidden="true"><use href="../../assets/tool-icons.svg#icon-random-color"/></svg></div><h3>پالت رنگ تصادفی</h3><p>با یک کلیک پالت های رنگ تصادفی زیبا بسازید؛ برای کپی روی هر رنگ کلیک کنید. رایگان.</p></a></div></div>
+<p class="last-updated" style="font-size:13px;color:#64748b;margin:24px 0 0">آخرین به‌روزرسانی: 11 دسامبر 2026</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4><img class="shield" src="../../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> ابزارهای رایگان حریم خصوصی</h4><p>90 ابزار رایگان آنلاین. بدون ثبت نام — همه چیز در مرورگر شما اجرا می شود.</p></div>
+<div><h4>محبوب</h4><a href="./image-compressor.html.html">فشرده ساز تصویر</a><a href="./word-counter.html.html">شمارنده کلمات</a><a href="./password-generator.html.html">سازنده رمز عبور</a><a href="./pdf-merger.html.html">ادغام PDF</a><a href="./age-calculator.html.html">محاسبه گر سن</a></div>
+<div><h4>سایت</h4><a href="../index.html">خانه</a><a href="../index.html#tools">همه ابزارها</a><a href="../about.html">درباره ما</a><a href="../faq.html">سوالات پرتکرار</a><a href="../blog.html">وبلاگ</a><a href="../contact.html">تماس</a><a href="../request.html">درخواست ابزار</a><a href="../privacy.html">حریم خصوصی</a><a href="../terms.html">شرایط استفاده</a><a href="../disclaimer.html">سلب مسئولیت</a></div>
+</div>
+<div class="foot-note">© 2026 ابزارهای رایگان حریم خصوصی — همه ابزارها 100% در مرورگر شما اجرا می شوند.<br>آماده شده <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
+</div></footer>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/features.js"></script>
+<script src="../../assets/i18n9.js"></script>
+
+<!-- Back to top button -->
+<button id="backToTop" aria-label="Back to top" title="Back to top"
+style="position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backToTop');if(!b)return;
+window.addEventListener('scroll',function(){var s=window.pageYOffset||document.documentElement.scrollTop;
+if(s>300){b.style.opacity='1';b.style.visibility='visible';}else{b.style.opacity='0';b.style.visibility='hidden';}},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+b.addEventListener('mouseenter',function(){b.style.transform='scale(1.12)';});
+b.addEventListener('mouseleave',function(){b.style.transform='scale(1)';});})();
+</script>
+<script>
+
+(function(){
+var S = {"colorLabel": "رنگ", "ratioLabel": "نسبت", "remove": "برداشتن", "badHex": "آن کد HEX معتبر نیست. صورتی مانند #2563EB یا #36B به کار ببرید.", "maxColors": "تا چهار رنگ می‌توانید ترکیب کنید. پیش از افزودن دیگری یکی را بردارید.", "randomDone": "پالت تصادفی اعمال شد. لغزنده‌ها را به سلیقه تنظیم کنید.", "weightsLabel": "ترکیب", "copied": "{c} در کلیپ‌بورد کپی شد.", "copyFail": "کپی ناموفق — کد را انتخاب و دستی کپی کنید."};
+function $(id){return document.getElementById(id);}
+function status(m,e){var s=$('cm-status');s.textContent=m;s.style.color=e?'#b91c1c':'#166534';}
+function hexOf(r,g,b){return '#'+[r,g,b].map(function(v){return Math.round(v).toString(16).padStart(2,'0');}).join('').toUpperCase();}
+function parseHex(h){
+  h=h.trim().replace(/^#/,'');
+  if(/^[0-9a-fA-F]{3}$/.test(h))h=h.split('').map(function(c){return c+c;}).join('');
+  if(!/^[0-9a-fA-F]{6}$/.test(h))return null;
+  return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)];
+}
+function hsl(r,g,b){
+  r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;}
+  return 'hsl('+Math.round(h)+', '+Math.round(s*100)+'%, '+Math.round(l*100)+'%)';
+}
+var colors=[{hex:'#2563EB',ratio:50},{hex:'#F59E0B',ratio:50}];
+var mixed=null;
+function render(){
+  var wrap=$('cm-rows');wrap.innerHTML='';
+  colors.forEach(function(c,i){
+    var row=document.createElement('div');row.className='t-colorrow';
+    row.innerHTML='<input type="color" value="'+c.hex+'" aria-label="'+S.colorLabel+' '+(i+1)+'">'+
+      '<input type="text" class="t-mono" dir="ltr" value="'+c.hex+'" maxlength="7" aria-label="HEX">'+
+      '<input type="range" min="0" max="100" value="'+c.ratio+'" aria-label="'+S.ratioLabel+'">'+
+      '<span class="t-mono" style="min-width:52px">'+c.ratio+'%</span>'+
+      (colors.length>2?'<button class="btn secondary" type="button">'+S.remove+'</button>':'');
+    var picker=row.querySelector('input[type=color]'), text=row.querySelector('input[type=text]'),
+        range=row.querySelector('input[type=range]'), pct=row.querySelector('span'),
+        rm=row.querySelector('button');
+    picker.addEventListener('input',function(){c.hex=picker.value.toUpperCase();text.value=c.hex;update();});
+    text.addEventListener('change',function(){
+      var p=parseHex(text.value);
+      if(!p){status(S.badHex,true);text.value=c.hex;return;}
+      c.hex=hexOf(p[0],p[1],p[2]);picker.value=c.hex;text.value=c.hex;status('');update();
+    });
+    range.addEventListener('input',function(){c.ratio=parseInt(range.value);pct.textContent=c.ratio+'%';update();});
+    if(rm)rm.addEventListener('click',function(){colors.splice(i,1);render();update();});
+    wrap.appendChild(row);
+  });
+  $('cm-add').disabled=colors.length>=4;
+}
+function update(){
+  var total=colors.reduce(function(a,c){return a+c.ratio;},0);
+  var weights=colors.map(function(c){return total?c.ratio/total:1/colors.length;});
+  var r=0,g=0,b=0;
+  colors.forEach(function(c,i){var p=parseHex(c.hex);r+=p[0]*weights[i];g+=p[1]*weights[i];b+=p[2]*weights[i];});
+  mixed={r:r,g:g,b:b,hex:hexOf(r,g,b),rgb:'rgb('+Math.round(r)+', '+Math.round(g)+', '+Math.round(b)+')',hsl:hsl(r,g,b)};
+  $('cm-big').style.background=mixed.hex;
+  $('cm-table').innerHTML=
+    '<tr><th>HEX</th><td class="t-mono">'+mixed.hex+'</td></tr>'+
+    '<tr><th>RGB</th><td class="t-mono">'+mixed.rgb+'</td></tr>'+
+    '<tr><th>HSL</th><td class="t-mono">'+mixed.hsl+'</td></tr>'+
+    '<tr><th>'+S.weightsLabel+'</th><td class="t-mono">'+colors.map(function(c,i){return c.hex+' '+Math.round(weights[i]*100)+'%';}).join(' + ')+'</td></tr>';
+  var grad='linear-gradient(90deg, '+colors.map(function(c){return c.hex;}).join(', ')+')';
+  $('cm-grad').style.background=grad;
+  $('cm-css').textContent='background: '+grad+';';
+  mixed.css='background: '+grad+';';
+}
+function copy(t){navigator.clipboard.writeText(t).then(function(){status(S.copied.replace('{c}',t));},function(){status(S.copyFail,true);});}
+$('cm-add').addEventListener('click',function(){
+  if(colors.length>=4){status(S.maxColors,true);return;}
+  var pool=['#16A34A','#DC2626','#9333EA','#0891B2','#DB2777'];
+  colors.push({hex:pool[Math.floor(Math.random()*pool.length)],ratio:50});
+  render();update();
+});
+$('cm-random').addEventListener('click',function(){
+  colors=colors.map(function(){return{hex:hexOf(Math.random()*255,Math.random()*255,Math.random()*255),ratio:20+Math.floor(Math.random()*61)};});
+  render();update();status(S.randomDone);
+});
+$('cm-big').addEventListener('click',function(){if(mixed)copy(mixed.hex);});
+$('cm-copy-hex').addEventListener('click',function(){if(mixed)copy(mixed.hex);});
+$('cm-copy-rgb').addEventListener('click',function(){if(mixed)copy(mixed.rgb);});
+$('cm-copy-css').addEventListener('click',function(){if(mixed)copy(mixed.css);});
+render();update();
+})();
+
+</script>
+</body></html>
