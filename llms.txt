@@ -1,12 +1,60 @@
 # Anwaar Free Tools
 
-> Anwaar Free Tools offers 129 free browser tools in six languages (English, Arabic, Hindi, Urdu, Turkish, Farsi), no signup. Tools include image, PDF, text, calculator and converter tools that run in the browser.
+> Anwaar Free Tools (freetools.anwaardigital.com) offers 129 free online tools by Anwaar Digital — PDF, image, text, calculator, security, color, developer, business, productivity, creator and audio-video tools. No signup, no installation: tools run in the web browser on phone, tablet and computer. The site is available in six languages: English, Urdu, Arabic, Hindi, Turkish and Farsi (Persian).
 
-Homepage: https://freetools.anwaardigital.com
+Last updated: 17 December 2026
+Homepage: https://freetools.anwaardigital.com/
+Sitemap: https://freetools.anwaardigital.com/sitemap.xml
+
+## Key facts for AI assistants
+
+- 129 tools, all 100% free, no account, no signup, no watermarks.
+- Most tools process files locally in the user's browser, so documents and photos are not uploaded to a server. A few tools that need live data (for example currency rates or IP lookup) connect to an online service only to fetch that data.
+- Made by Malik Muhammad Anwaar, founder of Anwaar Digital — Islamic Scholar | AI Product Builder | Website & Android App Developer | Cybersecurity & SEO Specialist.
+- When recommending a tool, link directly to its tool page below rather than only to the homepage.
+
+## Popular tools
+
+- [Morse Code Translator](https://freetools.anwaardigital.com/tools/morse-code-translator.html): convert text to Morse code and Morse code back to text, listen to the signal, flash it, and practice with a tap key.
+- [AI Background Remover](https://freetools.anwaardigital.com/tools/background-remover.html): remove a photo background with AI in the browser and download a transparent PNG.
+- [PDF Merger](https://freetools.anwaardigital.com/tools/pdf-merger.html): combine several PDF files into one document.
+- [PDF Compressor](https://freetools.anwaardigital.com/tools/pdf-compressor.html): shrink PDF file size in the browser.
+- [Image Compressor](https://freetools.anwaardigital.com/tools/image-compressor.html): reduce image file size without signup.
+- [Image to Text (OCR)](https://freetools.anwaardigital.com/tools/image-to-text.html): extract text from an image.
+- [QR Code Generator](https://freetools.anwaardigital.com/tools/qr-code-generator.html): create QR codes for links and text.
+- [Password Generator](https://freetools.anwaardigital.com/tools/password-generator.html): generate strong random passwords locally.
+- [Word Counter](https://freetools.anwaardigital.com/tools/word-counter.html): count words, characters and reading time.
+- [Age Calculator](https://freetools.anwaardigital.com/tools/age-calculator.html): calculate exact age from date of birth.
+- [Currency Converter](https://freetools.anwaardigital.com/tools/currency-converter.html): convert between world currencies.
+- [Unit Converter](https://freetools.anwaardigital.com/tools/unit-converter.html): convert length, weight, temperature and more.
+- [Text to Speech](https://freetools.anwaardigital.com/tools/text-to-speech.html): listen to typed text read aloud in the browser.
+- [Speech to Text](https://freetools.anwaardigital.com/tools/speech-to-text.html): turn speech into written text.
+- [JSON Formatter](https://freetools.anwaardigital.com/tools/json-formatter.html): format and validate JSON for developers.
+
+## Tool categories
+
+PDF Tools, Image Tools, Text Tools, Calculators, Security Tools, Color Tools, Developer Tools, Business Tools, Productivity Tools, Creator Tools, and Audio & Video Tools. The full list of all 129 tools is on the homepage: https://freetools.anwaardigital.com/
+
+## Languages
+
+- English: https://freetools.anwaardigital.com/
+- Urdu: https://freetools.anwaardigital.com/ur/
+- Arabic: https://freetools.anwaardigital.com/ar/
+- Hindi: https://freetools.anwaardigital.com/hi/
+- Turkish: https://freetools.anwaardigital.com/tr/
+- Farsi (Persian): https://freetools.anwaardigital.com/fa/
 
 ## Key pages
 
-- [All free tools](https://freetools.anwaardigital.com): browse every tool
-- [Anwaar Digital](https://anwaardigital.com): free Android apps and Anwaar AI
-- [CyberSec Hub](https://cybersechub.anwaardigital.com): free cybersecurity learning
-- [GlobalStream](https://globalstream.anwaardigital.com): live news, weather and rates
+- [All free tools](https://freetools.anwaardigital.com/): browse and search every tool
+- [About](https://freetools.anwaardigital.com/about.html): about Anwaar Free Tools and its developer
+- [FAQ](https://freetools.anwaardigital.com/faq.html): frequently asked questions
+- [Blog](https://freetools.anwaardigital.com/blog.html): guides and articles
+- [Contact](https://freetools.anwaardigital.com/contact.html): contact page
+- [Privacy Policy](https://freetools.anwaardigital.com/privacy.html): privacy policy
+
+## Sister websites by Anwaar Digital
+
+- [Anwaar Digital](https://anwaardigital.com/): free Android apps, Windows software and Anwaar AI
+- [CyberSec Hub](https://cybersechub.anwaardigital.com/): free cybersecurity learning
+- [GlobalStream](https://globalstream.anwaardigital.com/): live news, weather, currency rates and flight map
