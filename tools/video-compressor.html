@@ -33,127 +33,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/video-compressor.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Video Compressor",
-      "url": "https://freetools.anwaardigital.com/tools/video-compressor.html",
-      "description": "Compress videos online for free. Reduce video size in your browser and download a smaller MP4 — no upload, no watermark.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-                "@type": "Question",
-                "name": "Is the video compressor really free?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Compression is completely free, with no sign-up, no watermark on the output, and no limit set by this site on how many videos you compress. The only cost is your device's time while it encodes."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is my video uploaded to a server?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Your video is compressed inside your browser by the FFmpeg engine running on your own device. The file is never uploaded, which matters for personal recordings. Only the engine itself is downloaded, once, on first use."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why does the first compression take so long to start?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The first use downloads the FFmpeg video engine, about 30 MB, from a content-delivery network. After that, later compressions in the same session start faster because the engine is already loaded. A slow connection makes the first start slower."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Which quality should I choose: 720p, 480p or 360p?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Choose 720p when the video will be watched full-screen, 480p for everyday sharing with a good size saving, and 360p when the file must be as small as possible, for example for messaging on a slow connection. Smaller height means a smaller file and a softer picture."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "How much smaller will my video get?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It depends on the original. A phone video recorded at a high bitrate can shrink by half or more at 480p, while a video that is already heavily compressed may barely change. The result line always shows the exact before-and-after sizes."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why is the output always an MP4 file?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The tool re-encodes video as H.264 in an MP4 container, the combination that plays almost everywhere: browsers, phones, WhatsApp, Telegram and YouTube all accept it. Whatever format goes in, a compatible MP4 comes out."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What if the compressed file is not smaller?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For files under 10 MB, the tool automatically tries a second, stronger pass when the first result is not smaller. If it still cannot beat the original, it tells you honestly — your video is already very compressed — and you can try 360p."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can I compress a very long video?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "You can, but encoding runs on your device, so a long or high-resolution video can take a long time and a lot of memory, especially on a phone. Keep the tab open and the device plugged in, or split the video into parts first."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does compression reduce the sound quality too?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Slightly. Audio is re-encoded as AAC at 96 kbps for 720p, 64 kbps for 480p and 48 kbps for 360p. Speech stays clear at all three; music loses some richness at the smallest setting, which is the trade for size."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Will the video be stretched or cropped?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. The picture is scaled down proportionally to the target height and never enlarged beyond its original size. The width is adjusted to an even number, which the H.264 codec requires, so the shape of the video is preserved."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Which input formats are supported?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The selector accepts video files generally, and MP4, WebM and MOV are the common cases. Support ultimately depends on what the FFmpeg engine can decode; if a file fails, converting it to MP4 first, or trying a WebM copy, usually works."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can I trim or edit the video here as well?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No, this tool only compresses: it does not trim, crop, rotate, add subtitles or change speed. Compress here for size, and use dedicated tools for editing — for example Video to MP3 on this site extracts the audio track."
-                }
-        }
-]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Video Compressor", "url": "https://freetools.anwaardigital.com/tools/video-compressor.html", "description": "Compress videos online for free. Reduce video size in your browser and download a smaller MP4 — no upload, no watermark.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the video compressor really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Compression is completely free, with no sign-up, no watermark on the output, and no limit set by this site on how many videos you compress. The only cost is your device's time while it encodes."}}, {"@type": "Question", "name": "Is my video uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your video is compressed inside your browser by the FFmpeg engine running on your own device. The file is never uploaded, which matters for personal recordings. Only the engine itself is downloaded, once, on first use."}}, {"@type": "Question", "name": "Why does the first compression take so long to start?", "acceptedAnswer": {"@type": "Answer", "text": "The first use downloads the FFmpeg video engine, about 30 MB, from a content-delivery network. After that, later compressions in the same session start faster because the engine is already loaded. A slow connection makes the first start slower."}}, {"@type": "Question", "name": "Which quality should I choose: 720p, 480p or 360p?", "acceptedAnswer": {"@type": "Answer", "text": "Choose 720p when the video will be watched full-screen, 480p for everyday sharing with a good size saving, and 360p when the file must be as small as possible, for example for messaging on a slow connection. Smaller height means a smaller file and a softer picture."}}, {"@type": "Question", "name": "How much smaller will my video get?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the original. A phone video recorded at a high bitrate can shrink by half or more at 480p, while a video that is already heavily compressed may barely change. The result line always shows the exact before-and-after sizes."}}, {"@type": "Question", "name": "Why is the output always an MP4 file?", "acceptedAnswer": {"@type": "Answer", "text": "The tool re-encodes video as H.264 in an MP4 container, the combination that plays almost everywhere: browsers, phones, WhatsApp, Telegram and YouTube all accept it. Whatever format goes in, a compatible MP4 comes out."}}, {"@type": "Question", "name": "What if the compressed file is not smaller?", "acceptedAnswer": {"@type": "Answer", "text": "For files under 10 MB, the tool automatically tries a second, stronger pass when the first result is not smaller. If it still cannot beat the original, it tells you honestly — your video is already very compressed — and you can try 360p."}}, {"@type": "Question", "name": "Can I compress a very long video?", "acceptedAnswer": {"@type": "Answer", "text": "You can, but encoding runs on your device, so a long or high-resolution video can take a long time and a lot of memory, especially on a phone. Keep the tab open and the device plugged in, or split the video into parts first."}}, {"@type": "Question", "name": "Does compression reduce the sound quality too?", "acceptedAnswer": {"@type": "Answer", "text": "Slightly. Audio is re-encoded as AAC at 96 kbps for 720p, 64 kbps for 480p and 48 kbps for 360p. Speech stays clear at all three; music loses some richness at the smallest setting, which is the trade for size."}}, {"@type": "Question", "name": "Will the video be stretched or cropped?", "acceptedAnswer": {"@type": "Answer", "text": "No. The picture is scaled down proportionally to the target height and never enlarged beyond its original size. The width is adjusted to an even number, which the H.264 codec requires, so the shape of the video is preserved."}}, {"@type": "Question", "name": "Which input formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "The selector accepts video files generally, and MP4, WebM and MOV are the common cases. Support ultimately depends on what the FFmpeg engine can decode; if a file fails, converting it to MP4 first, or trying a WebM copy, usually works."}}, {"@type": "Question", "name": "Can I trim or edit the video here as well?", "acceptedAnswer": {"@type": "Answer", "text": "No, this tool only compresses: it does not trim, crop, rotate, add subtitles or change speed. Compress here for size, and use dedicated tools for editing — for example Video to MP3 on this site extracts the audio track."}}]}]}
 </script>
 </head>
 <body>
@@ -213,7 +93,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

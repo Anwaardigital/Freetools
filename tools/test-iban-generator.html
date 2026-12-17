@@ -46,128 +46,7 @@ body.dark .ib-item{background:#0f172a}
 .ib-checks{margin:10px 0;font-size:14px;line-height:1.9}
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Test IBAN Generator",
-      "url": "https://freetools.anwaardigital.com/tools/test-iban-generator.html",
-      "description": "Generate valid-format test IBANs for Pakistan, UK, Germany, France, UAE, Saudi Arabia, Türkiye and more, with correct mod-97 check digits. Validate any IBAN free in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this test IBAN generator free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Generating and validating IBANs is completely free, with no sign-up and no limit. Everything runs in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are the generated IBANs real bank accounts?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. They are random numbers built to the correct format for each country, with correct mod-97 check digits. They do not belong to any person or bank, cannot receive money, and must only be used for testing software and forms."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why do developers need test IBANs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Payment forms, banking apps and accounting software validate IBAN format and checksum before accepting them. To test those screens you need numbers that pass validation — but using a real customer’s IBAN in testing is a privacy and safety problem. Test IBANs solve that."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is an IBAN?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "IBAN stands for International Bank Account Number. It is a standard format (ISO 13616) used in more than 80 countries: a 2-letter country code, 2 check digits, and a BBAN — the domestic bank and account number — whose length and structure each country defines."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the two check digits?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They are calculated with the mod-97 algorithm. The IBAN is rearranged, letters become numbers (A=10 to Z=35), and the whole number divided by 97 must leave remainder 1. This catches almost every typing mistake, such as swapped or wrong digits."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which countries are supported?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pakistan, the United Kingdom, Germany, France, the United Arab Emirates, Saudi Arabia, Türkiye, Switzerland, Spain, Italy, the Netherlands, Belgium, Qatar and Kuwait — each with its official length and BBAN pattern."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long is a Pakistani IBAN?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A Pakistani IBAN is 24 characters: PK, 2 check digits, a 4-letter bank code, and a 16-digit account number. For example, the format looks like PK36 SCBL 0000 0011 2345 6702."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does a valid IBAN mean the account exists?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Validation only proves the number is written correctly — right length, right structure, right checksum. It cannot tell you whether the account is open, closed, or belongs to the person who gave it to you. Only the bank can confirm that."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I validate an IBAN from a country not in the list?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can still paste it: the tool checks the basic format and the mod-97 checksum, which work for every IBAN country. Only the length and BBAN-structure checks are limited to the fourteen supported countries."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my IBAN sent to a server when I validate it?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Generation and validation happen entirely in your browser with JavaScript. Nothing you type or generate is uploaded, stored or shared."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does my real IBAN fail validation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The usual causes are a typing error, a missing or extra digit, or copying an old account number that is not an IBAN at all. Check the length for your country first, then re-copy the IBAN from your bank statement or app."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I generate IBANs in bulk?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — choose 5 or 10 from the dropdown and press Generate, then Copy all to get one IBAN per line, ready to paste into a spreadsheet, test database or seed file."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Test IBAN Generator", "url": "https://freetools.anwaardigital.com/tools/test-iban-generator.html", "description": "Generate valid-format test IBANs for Pakistan, UK, Germany, France, UAE, Saudi Arabia, Türkiye and more, with correct mod-97 check digits. Validate any IBAN free in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this test IBAN generator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Generating and validating IBANs is completely free, with no sign-up and no limit. Everything runs in your browser."}}, {"@type": "Question", "name": "Are the generated IBANs real bank accounts?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are random numbers built to the correct format for each country, with correct mod-97 check digits. They do not belong to any person or bank, cannot receive money, and must only be used for testing software and forms."}}, {"@type": "Question", "name": "Why do developers need test IBANs?", "acceptedAnswer": {"@type": "Answer", "text": "Payment forms, banking apps and accounting software validate IBAN format and checksum before accepting them. To test those screens you need numbers that pass validation — but using a real customer’s IBAN in testing is a privacy and safety problem. Test IBANs solve that."}}, {"@type": "Question", "name": "What is an IBAN?", "acceptedAnswer": {"@type": "Answer", "text": "IBAN stands for International Bank Account Number. It is a standard format (ISO 13616) used in more than 80 countries: a 2-letter country code, 2 check digits, and a BBAN — the domestic bank and account number — whose length and structure each country defines."}}, {"@type": "Question", "name": "What are the two check digits?", "acceptedAnswer": {"@type": "Answer", "text": "They are calculated with the mod-97 algorithm. The IBAN is rearranged, letters become numbers (A=10 to Z=35), and the whole number divided by 97 must leave remainder 1. This catches almost every typing mistake, such as swapped or wrong digits."}}, {"@type": "Question", "name": "Which countries are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Pakistan, the United Kingdom, Germany, France, the United Arab Emirates, Saudi Arabia, Türkiye, Switzerland, Spain, Italy, the Netherlands, Belgium, Qatar and Kuwait — each with its official length and BBAN pattern."}}, {"@type": "Question", "name": "How long is a Pakistani IBAN?", "acceptedAnswer": {"@type": "Answer", "text": "A Pakistani IBAN is 24 characters: PK, 2 check digits, a 4-letter bank code, and a 16-digit account number. For example, the format looks like PK36 SCBL 0000 0011 2345 6702."}}, {"@type": "Question", "name": "Does a valid IBAN mean the account exists?", "acceptedAnswer": {"@type": "Answer", "text": "No. Validation only proves the number is written correctly — right length, right structure, right checksum. It cannot tell you whether the account is open, closed, or belongs to the person who gave it to you. Only the bank can confirm that."}}, {"@type": "Question", "name": "Can I validate an IBAN from a country not in the list?", "acceptedAnswer": {"@type": "Answer", "text": "You can still paste it: the tool checks the basic format and the mod-97 checksum, which work for every IBAN country. Only the length and BBAN-structure checks are limited to the fourteen supported countries."}}, {"@type": "Question", "name": "Is my IBAN sent to a server when I validate it?", "acceptedAnswer": {"@type": "Answer", "text": "No. Generation and validation happen entirely in your browser with JavaScript. Nothing you type or generate is uploaded, stored or shared."}}, {"@type": "Question", "name": "Why does my real IBAN fail validation?", "acceptedAnswer": {"@type": "Answer", "text": "The usual causes are a typing error, a missing or extra digit, or copying an old account number that is not an IBAN at all. Check the length for your country first, then re-copy the IBAN from your bank statement or app."}}, {"@type": "Question", "name": "Can I generate IBANs in bulk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — choose 5 or 10 from the dropdown and press Generate, then Copy all to get one IBAN per line, ready to paste into a spreadsheet, test database or seed file."}}]}]}
 </script>
 </head>
 <body>
@@ -205,8 +84,8 @@ body.dark .ib-item{background:#0f172a}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>

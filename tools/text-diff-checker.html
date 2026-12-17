@@ -48,128 +48,7 @@ body.dark .df-add{background:#14532d}body.dark .df-del{background:#7f1d1d}
 .df-status{min-height:22px;font-size:14px;color:#166534;margin-top:10px}
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Text Diff Checker",
-      "url": "https://freetools.anwaardigital.com/tools/text-diff-checker.html",
-      "description": "Compare two texts and see exactly what changed: added and removed lines, word-level highlights, similarity percentage and statistics. Free, private, runs in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this text diff checker free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Comparing, swapping and copying the diff are all free, with no sign-up and no limit on normal text sizes. Everything runs in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are my texts uploaded anywhere?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The comparison happens entirely in your browser with JavaScript. Your texts are never sent to a server, stored, or shared — safe for contracts, drafts and private documents."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does the comparison work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The tool splits both texts into lines and finds the longest common sequence of lines using the LCS algorithm — the same idea behind version control systems like Git. Lines only in the second text are additions; lines only in the first are removals."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do the colours mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Green lines with a + sign were added in the changed text. Red lines with a − sign were removed from the original. Grey lines are identical in both. Highlighted words inside a line show exactly which words changed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the similarity percentage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is based on unchanged lines: twice the number of matching lines divided by the total lines in both texts. 100% means identical; 50% means roughly half the lines match."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does \"ignore whitespace\" do?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lines are compared after collapsing runs of spaces and tabs and trimming the ends, so re-indented code or text copied with extra spaces does not show up as changed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does \"ignore letter case\" do?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Both texts are lowercased before comparing, so changes that only affect capitalisation — \"Hello\" becoming \"hello\" — are not reported as differences."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I compare code with this tool?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Code comparison is one of its main uses. Turn on \"ignore whitespace\" if indentation changed, and the word-level highlighting will show exactly which tokens changed on each line."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much text can I compare?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Thousands of lines compare instantly. Extremely large inputs — where the line counts multiplied together exceed about four million — are refused with a message, because the comparison table would be too big for the browser. Compare such files in sections."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I copy or share the result?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Copy diff puts a plain-text version on your clipboard with + for added lines, − for removed lines and two spaces for unchanged lines, ready to paste into an email, chat or document."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does a moved paragraph show as removed and added?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The LCS algorithm matches lines in order. A paragraph moved to a different place cannot match in its new position without breaking the order, so it appears as a removal at the old place and an addition at the new place — the same behaviour as Git diff."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it work with Urdu, Arabic and other languages?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Lines and words are compared as text, whatever the script — Urdu, Arabic, Hindi, Turkish, Persian and English all work, including right-to-left text."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Text Diff Checker", "url": "https://freetools.anwaardigital.com/tools/text-diff-checker.html", "description": "Compare two texts and see exactly what changed: added and removed lines, word-level highlights, similarity percentage and statistics. Free, private, runs in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this text diff checker free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Comparing, swapping and copying the diff are all free, with no sign-up and no limit on normal text sizes. Everything runs in your browser."}}, {"@type": "Question", "name": "Are my texts uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The comparison happens entirely in your browser with JavaScript. Your texts are never sent to a server, stored, or shared — safe for contracts, drafts and private documents."}}, {"@type": "Question", "name": "How does the comparison work?", "acceptedAnswer": {"@type": "Answer", "text": "The tool splits both texts into lines and finds the longest common sequence of lines using the LCS algorithm — the same idea behind version control systems like Git. Lines only in the second text are additions; lines only in the first are removals."}}, {"@type": "Question", "name": "What do the colours mean?", "acceptedAnswer": {"@type": "Answer", "text": "Green lines with a + sign were added in the changed text. Red lines with a − sign were removed from the original. Grey lines are identical in both. Highlighted words inside a line show exactly which words changed."}}, {"@type": "Question", "name": "What is the similarity percentage?", "acceptedAnswer": {"@type": "Answer", "text": "It is based on unchanged lines: twice the number of matching lines divided by the total lines in both texts. 100% means identical; 50% means roughly half the lines match."}}, {"@type": "Question", "name": "What does \"ignore whitespace\" do?", "acceptedAnswer": {"@type": "Answer", "text": "Lines are compared after collapsing runs of spaces and tabs and trimming the ends, so re-indented code or text copied with extra spaces does not show up as changed."}}, {"@type": "Question", "name": "What does \"ignore letter case\" do?", "acceptedAnswer": {"@type": "Answer", "text": "Both texts are lowercased before comparing, so changes that only affect capitalisation — \"Hello\" becoming \"hello\" — are not reported as differences."}}, {"@type": "Question", "name": "Can I compare code with this tool?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Code comparison is one of its main uses. Turn on \"ignore whitespace\" if indentation changed, and the word-level highlighting will show exactly which tokens changed on each line."}}, {"@type": "Question", "name": "How much text can I compare?", "acceptedAnswer": {"@type": "Answer", "text": "Thousands of lines compare instantly. Extremely large inputs — where the line counts multiplied together exceed about four million — are refused with a message, because the comparison table would be too big for the browser. Compare such files in sections."}}, {"@type": "Question", "name": "Can I copy or share the result?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy diff puts a plain-text version on your clipboard with + for added lines, − for removed lines and two spaces for unchanged lines, ready to paste into an email, chat or document."}}, {"@type": "Question", "name": "Why does a moved paragraph show as removed and added?", "acceptedAnswer": {"@type": "Answer", "text": "The LCS algorithm matches lines in order. A paragraph moved to a different place cannot match in its new position without breaking the order, so it appears as a removal at the old place and an addition at the new place — the same behaviour as Git diff."}}, {"@type": "Question", "name": "Does it work with Urdu, Arabic and other languages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lines and words are compared as text, whatever the script — Urdu, Arabic, Hindi, Turkish, Persian and English all work, including right-to-left text."}}]}]}
 </script>
 </head>
 <body>
@@ -202,8 +81,8 @@ body.dark .df-add{background:#14532d}body.dark .df-del{background:#7f1d1d}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>

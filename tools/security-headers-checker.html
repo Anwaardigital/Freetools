@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/security-headers-checker.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Security Headers Checker",
-      "url": "https://freetools.anwaardigital.com/tools/security-headers-checker.html",
-      "description": "Check a website's HTTP security headers — HSTS, CSP, X-Frame-Options and more — with our free audit tool. Try free now! Unlimited use..",
-      "applicationCategory": "SecurityApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this security headers checker really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. It is completely free with no limits and no signup. Check your own site as often as you like, for example after every deployment or configuration change."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which headers does the tool check?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Exactly six: Strict-Transport-Security (HSTS), Content-Security-Policy (CSP), X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy. These are the widely recommended baseline headers for ordinary websites."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does a Pass mean the header is configured well?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The tool checks presence: a header that exists is marked Pass and its value is shown so you can judge its quality yourself. A weak value, such as a very short HSTS max-age or an overly permissive CSP, still passes, so always read the displayed value."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the score out of six mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is simply how many of the six checked headers were present in the response. It is a useful checklist, not a security grade: a site can score six out of six and still have other problems, and a low score means missing browser protections rather than a proven vulnerability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does the check work, and is it private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your browser sends the host name you entered to the free hackertarget.com header-lookup API, which fetches the site's response headers and returns them for display. Only the domain is sent — no page content or personal data — but the checked domain itself is visible to that service."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does the check fail for some sites?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The lookup service may be unable to reach the site, the domain may be misspelled, or the site may block automated requests or sit behind aggressive bot protection. Very large sites with strict protections sometimes refuse. Try again later, or test a staging copy of the site."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the single most important header?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Strict-Transport-Security (HSTS). It tells browsers to use HTTPS for every future visit, which defeats protocol-downgrade and SSL-stripping attacks. It is one line of configuration with enormous benefit — but test carefully, because a wrong HSTS setup with a long duration can lock visitors out of a broken HTTPS setup."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will adding these headers break my site?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most are safe one-liners: X-Content-Type-Options, Referrer-Policy and X-Frame-Options rarely break anything. Content-Security-Policy is the exception, since an overly strict policy blocks your own scripts, fonts or embeds. Deploy CSP in report-only mode first, watch for violations, then enforce it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where do I add security headers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In your server or CDN configuration — Nginx, Apache, Cloudflare or your hosting panel — so they are sent with every response site-wide. That is cleaner and more reliable than adding meta tags page by page, and one change then covers the whole site."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do security headers replace updates, a WAF or backups?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Headers are one layer of defence in depth: they harden how browsers behave when visiting your site. They do not patch vulnerable software, stop denial-of-service attacks or replace a web application firewall, strong passwords and regular backups."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "My site scored low — am I hacked?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A low score does not mean you are hacked. It means some browser-level protections are missing, which raises risk — for example clickjacking or MIME-sniffing attacks become easier. Add the missing headers, starting with HSTS and X-Content-Type-Options, and re-check."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How often should I re-check my headers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "After every major deployment, migration or CDN change, and otherwise every few months as routine hygiene. Headers can silently vanish during framework upgrades or hosting moves, and a two-minute check catches that regression before an attacker benefits from it."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Security Headers Checker", "url": "https://freetools.anwaardigital.com/tools/security-headers-checker.html", "description": "Check a website's HTTP security headers — HSTS, CSP, X-Frame-Options and more — with our free audit tool. Try free now! Unlimited use..", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this security headers checker really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free with no limits and no signup. Check your own site as often as you like, for example after every deployment or configuration change."}}, {"@type": "Question", "name": "Which headers does the tool check?", "acceptedAnswer": {"@type": "Answer", "text": "Exactly six: Strict-Transport-Security (HSTS), Content-Security-Policy (CSP), X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy. These are the widely recommended baseline headers for ordinary websites."}}, {"@type": "Question", "name": "Does a Pass mean the header is configured well?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tool checks presence: a header that exists is marked Pass and its value is shown so you can judge its quality yourself. A weak value, such as a very short HSTS max-age or an overly permissive CSP, still passes, so always read the displayed value."}}, {"@type": "Question", "name": "What does the score out of six mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is simply how many of the six checked headers were present in the response. It is a useful checklist, not a security grade: a site can score six out of six and still have other problems, and a low score means missing browser protections rather than a proven vulnerability."}}, {"@type": "Question", "name": "How does the check work, and is it private?", "acceptedAnswer": {"@type": "Answer", "text": "Your browser sends the host name you entered to the free hackertarget.com header-lookup API, which fetches the site's response headers and returns them for display. Only the domain is sent — no page content or personal data — but the checked domain itself is visible to that service."}}, {"@type": "Question", "name": "Why does the check fail for some sites?", "acceptedAnswer": {"@type": "Answer", "text": "The lookup service may be unable to reach the site, the domain may be misspelled, or the site may block automated requests or sit behind aggressive bot protection. Very large sites with strict protections sometimes refuse. Try again later, or test a staging copy of the site."}}, {"@type": "Question", "name": "What is the single most important header?", "acceptedAnswer": {"@type": "Answer", "text": "Strict-Transport-Security (HSTS). It tells browsers to use HTTPS for every future visit, which defeats protocol-downgrade and SSL-stripping attacks. It is one line of configuration with enormous benefit — but test carefully, because a wrong HSTS setup with a long duration can lock visitors out of a broken HTTPS setup."}}, {"@type": "Question", "name": "Will adding these headers break my site?", "acceptedAnswer": {"@type": "Answer", "text": "Most are safe one-liners: X-Content-Type-Options, Referrer-Policy and X-Frame-Options rarely break anything. Content-Security-Policy is the exception, since an overly strict policy blocks your own scripts, fonts or embeds. Deploy CSP in report-only mode first, watch for violations, then enforce it."}}, {"@type": "Question", "name": "Where do I add security headers?", "acceptedAnswer": {"@type": "Answer", "text": "In your server or CDN configuration — Nginx, Apache, Cloudflare or your hosting panel — so they are sent with every response site-wide. That is cleaner and more reliable than adding meta tags page by page, and one change then covers the whole site."}}, {"@type": "Question", "name": "Do security headers replace updates, a WAF or backups?", "acceptedAnswer": {"@type": "Answer", "text": "No. Headers are one layer of defence in depth: they harden how browsers behave when visiting your site. They do not patch vulnerable software, stop denial-of-service attacks or replace a web application firewall, strong passwords and regular backups."}}, {"@type": "Question", "name": "My site scored low — am I hacked?", "acceptedAnswer": {"@type": "Answer", "text": "A low score does not mean you are hacked. It means some browser-level protections are missing, which raises risk — for example clickjacking or MIME-sniffing attacks become easier. Add the missing headers, starting with HSTS and X-Content-Type-Options, and re-check."}}, {"@type": "Question", "name": "How often should I re-check my headers?", "acceptedAnswer": {"@type": "Answer", "text": "After every major deployment, migration or CDN change, and otherwise every few months as routine hygiene. Headers can silently vanish during framework upgrades or hosting moves, and a two-minute check catches that regression before an attacker benefits from it."}}]}]}
 </script>
 </head>
 <body>
@@ -203,7 +83,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

@@ -51,127 +51,7 @@
 @media(max-width:700px){.ts-row{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Text Summarizer",
-      "url": "https://freetools.anwaardigital.com/tools/text-summarizer.html",
-      "description": "Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose short, medium or long, see word counts, keywords and highlighted sentences. Free, no signup.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Does this summarizer use AI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. This tool does not use an AI model and it does not write new sentences. It scores the sentences you pasted by the important words they contain and picks the highest scoring ones. The summary is built only from your own sentences, in their original wording."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will the summary rewrite my text?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The summary keeps your sentences exactly as written, including their punctuation and wording. If a sentence in your text is unclear, it stays unclear in the summary. Nothing is paraphrased or replaced."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does the scoring work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "First the tool splits your text into sentences, taking care with abbreviations like Dr. and decimal numbers like 3.5. Then it counts how often each meaningful word appears, ignoring common words like the and of. Each sentence earns a score from the content words it contains, balanced against its length, with a small bonus for early sentences. The highest scoring sentences are picked and printed in their original order."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is extractive summarization?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Extractive summarization lifts whole sentences out of the original text, the way a reader might underline key lines in a printed page. It differs from the way a person usually summarizes, because a person often rewrites ideas in fresh words. Extraction has a clear advantage for honesty: every sentence in the result can be traced back to a line in your source, and the tool cannot invent a claim your text never made."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long should my summary be?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For a quick preview, short (about 15%) is enough. For study notes, medium (about 30%) keeps the supporting detail. For a careful read before a meeting, long (about 50%) keeps most of the argument. Below about 15 percent, summaries of ordinary articles often drop a main point. Above about 50 percent, you are keeping so much that reading the original may serve you better."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do the keyword chips mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The keyword chips list the content words your text repeats most, each with its count. They name the topic at a glance, and they explain the scoring in plain sight: when a sentence surprises you by appearing in the summary, the chips usually show why — it contains two or three of the frequent words."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the highlight view show?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It marks the picked sentences inside your original text. Highlights spread across the whole text suggest the summary covers each section. A long stretch with no highlights marks a section the summary ignores, which may be fine if that section is background, or a warning if it holds a conclusion."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I summarize text in another language?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can paste text in any language, but the scoring is tuned for English: the stopword list and the sentence splitter are built for English text. Other languages still get a result based on word frequency, but it may be less reliable, especially for languages that do not use full stops the same way."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there a text length limit?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Very long pastes are handled up to 100,000 characters. A longer paste is trimmed to that limit and the tool tells you plainly when trimming happens, so a summary never quietly ignores the end of your text. For anything longer, split the text into chapters or sections and summarize each part on its own."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I import a file instead of pasting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Press Import .txt / .md to choose a text or Markdown file up to 1 MB, or drag the file onto the text box. The file is read in your browser and is never uploaded. The tool does not open PDFs or Word documents — copy the text out first and paste it here."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my text private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Everything happens in your browser. The text you paste or import is scored on your own device and is not sent to any server, and no account is needed. Closing the page clears the text from the tool. Even so, think before pasting anything sensitive into any web page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does my summary miss a point I care about?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Word frequency is a clue to importance, not a measure of truth. A point made once, in different words, scores lower than a point repeated many times. Sarcasm, negation and careful qualifications can also mislead the scoring. When a point is missing, raise the sentence count by one or two, or summarize that section separately — the missing context often returns."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Text Summarizer", "url": "https://freetools.anwaardigital.com/tools/text-summarizer.html", "description": "Paste long text and get a shorter summary made from its most important original sentences, scored in your browser. Choose short, medium or long, see word counts, keywords and highlighted sentences. Free, no signup.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this summarizer use AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. This tool does not use an AI model and it does not write new sentences. It scores the sentences you pasted by the important words they contain and picks the highest scoring ones. The summary is built only from your own sentences, in their original wording."}}, {"@type": "Question", "name": "Will the summary rewrite my text?", "acceptedAnswer": {"@type": "Answer", "text": "No. The summary keeps your sentences exactly as written, including their punctuation and wording. If a sentence in your text is unclear, it stays unclear in the summary. Nothing is paraphrased or replaced."}}, {"@type": "Question", "name": "How does the scoring work?", "acceptedAnswer": {"@type": "Answer", "text": "First the tool splits your text into sentences, taking care with abbreviations like Dr. and decimal numbers like 3.5. Then it counts how often each meaningful word appears, ignoring common words like the and of. Each sentence earns a score from the content words it contains, balanced against its length, with a small bonus for early sentences. The highest scoring sentences are picked and printed in their original order."}}, {"@type": "Question", "name": "What is extractive summarization?", "acceptedAnswer": {"@type": "Answer", "text": "Extractive summarization lifts whole sentences out of the original text, the way a reader might underline key lines in a printed page. It differs from the way a person usually summarizes, because a person often rewrites ideas in fresh words. Extraction has a clear advantage for honesty: every sentence in the result can be traced back to a line in your source, and the tool cannot invent a claim your text never made."}}, {"@type": "Question", "name": "How long should my summary be?", "acceptedAnswer": {"@type": "Answer", "text": "For a quick preview, short (about 15%) is enough. For study notes, medium (about 30%) keeps the supporting detail. For a careful read before a meeting, long (about 50%) keeps most of the argument. Below about 15 percent, summaries of ordinary articles often drop a main point. Above about 50 percent, you are keeping so much that reading the original may serve you better."}}, {"@type": "Question", "name": "What do the keyword chips mean?", "acceptedAnswer": {"@type": "Answer", "text": "The keyword chips list the content words your text repeats most, each with its count. They name the topic at a glance, and they explain the scoring in plain sight: when a sentence surprises you by appearing in the summary, the chips usually show why — it contains two or three of the frequent words."}}, {"@type": "Question", "name": "What does the highlight view show?", "acceptedAnswer": {"@type": "Answer", "text": "It marks the picked sentences inside your original text. Highlights spread across the whole text suggest the summary covers each section. A long stretch with no highlights marks a section the summary ignores, which may be fine if that section is background, or a warning if it holds a conclusion."}}, {"@type": "Question", "name": "Can I summarize text in another language?", "acceptedAnswer": {"@type": "Answer", "text": "You can paste text in any language, but the scoring is tuned for English: the stopword list and the sentence splitter are built for English text. Other languages still get a result based on word frequency, but it may be less reliable, especially for languages that do not use full stops the same way."}}, {"@type": "Question", "name": "Is there a text length limit?", "acceptedAnswer": {"@type": "Answer", "text": "Very long pastes are handled up to 100,000 characters. A longer paste is trimmed to that limit and the tool tells you plainly when trimming happens, so a summary never quietly ignores the end of your text. For anything longer, split the text into chapters or sections and summarize each part on its own."}}, {"@type": "Question", "name": "Can I import a file instead of pasting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Press Import .txt / .md to choose a text or Markdown file up to 1 MB, or drag the file onto the text box. The file is read in your browser and is never uploaded. The tool does not open PDFs or Word documents — copy the text out first and paste it here."}}, {"@type": "Question", "name": "Is my text private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everything happens in your browser. The text you paste or import is scored on your own device and is not sent to any server, and no account is needed. Closing the page clears the text from the tool. Even so, think before pasting anything sensitive into any web page."}}, {"@type": "Question", "name": "Why does my summary miss a point I care about?", "acceptedAnswer": {"@type": "Answer", "text": "Word frequency is a clue to importance, not a measure of truth. A point made once, in different words, scores lower than a point repeated many times. Sarcasm, negation and careful qualifications can also mislead the scoring. When a point is missing, raise the sentence count by one or two, or summarize that section separately — the missing context often returns."}}]}]}
 </script>
 </head>
 <body>
@@ -269,7 +149,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

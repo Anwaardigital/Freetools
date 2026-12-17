@@ -33,123 +33,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/regex-tester.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Regex Tester",
-      "url": "https://freetools.anwaardigital.com/tools/regex-tester.html",
-      "description": "Test regular expressions with live match highlighting, capture groups and clear error messages. Free, private, runs fully in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-                "@type": "Question",
-                "name": "Is the regex tester really free?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Testing, highlighting and capture-group inspection are completely free, with no sign-up, no limit on how many patterns you try, and no watermark on anything you copy out."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is my pattern or test text uploaded anywhere?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. The pattern is compiled and run by JavaScript inside your own browser. Nothing you type is sent to a server, stored, or shared, so you can safely test patterns against private log lines or sample data."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Which regex flavor does this tool use?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It uses JavaScript regular expressions, the engine built into browsers and Node.js. Most everyday syntax — classes, quantifiers, groups, anchors and alternation — behaves the same in Python, PHP and other languages, but advanced features differ between flavors."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Do I include the slashes around my pattern?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Type only the pattern itself, for example \\b\\w+@\\w+\\.com\\b, and choose flags with the g, i and m checkboxes. Slashes typed into the box are treated as literal slash characters to match."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What do the g, i and m flags do?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "g (global) finds every match instead of stopping at the first. i makes matching case-insensitive, so [a-z] also matches capital letters. m (multiline) makes ^ and $ match at the start and end of each line, not only the whole text."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why does my pattern match nothing?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Usually a character is escaped wrongly, a quantifier is applied to the wrong item, or the test text does not contain what you expect. Simplify the pattern to its first part, confirm that matches, then add pieces back one at a time."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What are capture groups, and where do I see them?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Parentheses in a pattern capture the text they match. Under the highlighted result, each match lists Group 1, Group 2 and so on, with “(not matched)” for a group that took no part in that particular match."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can I test lookahead and lookbehind?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. JavaScript supports lookahead (?=...) and (?!...), and modern browsers also support lookbehind (?<=...) and (?<!...). Remember that some other languages and older Safari versions handle lookbehind differently or not at all."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why did matching stop after about 500 matches?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "To keep the page responsive, the global search stops after roughly 500 matches. If you need an exact count for a huge text, test a smaller sample here and run the final count in your own code."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does the dot match newline characters?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. In JavaScript the dot matches any character except line terminators, and this tester offers only the g, i and m flags, so there is no s (dotAll) switch. Use [\\s\\S] when you truly need to match across lines."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why is my pattern slow or freezing the page?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Nested quantifiers such as (a+)+ can cause catastrophic backtracking on text that almost matches. The browser runs the pattern on the page itself, so a bad pattern can hang the tab. Test with short text first and simplify repeated groups."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can I use the pattern in Python or PHP afterwards?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Usually yes for common patterns, but check flavor differences: JavaScript \\d is ASCII-only, Python 3 matches Unicode digits by default, and named-group syntax differs. Re-test the pattern in the target language before shipping it."
-                }
-        }
-]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Regex Tester", "url": "https://freetools.anwaardigital.com/tools/regex-tester.html", "description": "Test regular expressions with live match highlighting, capture groups and clear error messages. Free, private, runs fully in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the regex tester really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Testing, highlighting and capture-group inspection are completely free, with no sign-up, no limit on how many patterns you try, and no watermark on anything you copy out."}}, {"@type": "Question", "name": "Is my pattern or test text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The pattern is compiled and run by JavaScript inside your own browser. Nothing you type is sent to a server, stored, or shared, so you can safely test patterns against private log lines or sample data."}}, {"@type": "Question", "name": "Which regex flavor does this tool use?", "acceptedAnswer": {"@type": "Answer", "text": "It uses JavaScript regular expressions, the engine built into browsers and Node.js. Most everyday syntax — classes, quantifiers, groups, anchors and alternation — behaves the same in Python, PHP and other languages, but advanced features differ between flavors."}}, {"@type": "Question", "name": "Do I include the slashes around my pattern?", "acceptedAnswer": {"@type": "Answer", "text": "No. Type only the pattern itself, for example \\b\\w+@\\w+\\.com\\b, and choose flags with the g, i and m checkboxes. Slashes typed into the box are treated as literal slash characters to match."}}, {"@type": "Question", "name": "What do the g, i and m flags do?", "acceptedAnswer": {"@type": "Answer", "text": "g (global) finds every match instead of stopping at the first. i makes matching case-insensitive, so [a-z] also matches capital letters. m (multiline) makes ^ and $ match at the start and end of each line, not only the whole text."}}, {"@type": "Question", "name": "Why does my pattern match nothing?", "acceptedAnswer": {"@type": "Answer", "text": "Usually a character is escaped wrongly, a quantifier is applied to the wrong item, or the test text does not contain what you expect. Simplify the pattern to its first part, confirm that matches, then add pieces back one at a time."}}, {"@type": "Question", "name": "What are capture groups, and where do I see them?", "acceptedAnswer": {"@type": "Answer", "text": "Parentheses in a pattern capture the text they match. Under the highlighted result, each match lists Group 1, Group 2 and so on, with “(not matched)” for a group that took no part in that particular match."}}, {"@type": "Question", "name": "Can I test lookahead and lookbehind?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. JavaScript supports lookahead (?=...) and (?!...), and modern browsers also support lookbehind (?<=...) and (?<!...). Remember that some other languages and older Safari versions handle lookbehind differently or not at all."}}, {"@type": "Question", "name": "Why did matching stop after about 500 matches?", "acceptedAnswer": {"@type": "Answer", "text": "To keep the page responsive, the global search stops after roughly 500 matches. If you need an exact count for a huge text, test a smaller sample here and run the final count in your own code."}}, {"@type": "Question", "name": "Does the dot match newline characters?", "acceptedAnswer": {"@type": "Answer", "text": "No. In JavaScript the dot matches any character except line terminators, and this tester offers only the g, i and m flags, so there is no s (dotAll) switch. Use [\\s\\S] when you truly need to match across lines."}}, {"@type": "Question", "name": "Why is my pattern slow or freezing the page?", "acceptedAnswer": {"@type": "Answer", "text": "Nested quantifiers such as (a+)+ can cause catastrophic backtracking on text that almost matches. The browser runs the pattern on the page itself, so a bad pattern can hang the tab. Test with short text first and simplify repeated groups."}}, {"@type": "Question", "name": "Can I use the pattern in Python or PHP afterwards?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes for common patterns, but check flavor differences: JavaScript \\d is ASCII-only, Python 3 matches Unicode digits by default, and named-group syntax differs. Re-test the pattern in the target language before shipping it."}}]}]}
 </script>
 </head>
 <body>
@@ -265,7 +149,7 @@ run();
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

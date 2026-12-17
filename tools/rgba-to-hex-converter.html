@@ -55,128 +55,7 @@ body.dark .rgba-card{background:#0f172a}
 
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "RGBA to HEX Converter",
-      "url": "https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html",
-      "description": "Convert RGBA colours to HEX and back with sliders: HEX8 with alpha, HEX, CSS rgb(), rgba() and hsla() output, checkerboard preview and copy buttons. Free, no signup.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the RGBA to HEX converter free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Converting in both directions, all CSS outputs, copying, random colours and recent colours are free, with no sign-up and no limits."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is RGBA?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RGBA describes a colour with four numbers: Red, Green and Blue from 0 to 255, plus Alpha for opacity. In CSS, alpha is written from 0 (transparent) to 1 (solid); this tool shows it as a percentage, which most people find easier to think in."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is HEX8?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HEX8 is the eight-digit hex code: two digits each for red, green, blue and alpha, like #2563EBCC. The last pair, CC here, is the alpha channel — 80% opacity in this example. Modern browsers, Android and iOS all support HEX8."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is alpha converted between percent and hex?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Percent alpha is scaled to a byte from 0 to 255, then written in hexadecimal. 100% becomes FF, 80% becomes CC, 50% becomes 80 (127.5 rounds to 128), and 0% becomes 00. Converting back divides by 255, so some percentages round-trip with a tiny rounding difference."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I convert HEX to RGBA as well?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, the converter works both ways. Paste any 3, 4, 6 or 8 digit hex code and the sliders, preview and CSS outputs update to match, including the alpha channel when the code has one."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between rgb() and rgba() in CSS?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "rgb() sets a solid colour from red, green and blue. rgba() adds a fourth alpha value for transparency. Modern CSS also accepts the space-and-slash form rgb(37 99 235 / 0.8); the comma form this tool outputs works everywhere, including older browsers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why preview over a checkerboard?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A checkerboard is the standard way to show transparency: the more of the pattern shows through, the more transparent the colour is. Without it, a semi-transparent colour on a white page looks like a solid pale colour, which is misleading."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is HSL, and why show hsla()?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HSL describes colour by hue (the angle on the colour wheel), saturation and lightness, which many designers find easier to adjust than RGB: keep the hue, change lightness for shades. hsla() adds alpha. The tool converts your RGBA colour to hsla() so you can use whichever system your project prefers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are my colours saved or uploaded?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Everything runs in your browser. Recent colours are kept only in this tab's memory for the session and disappear when you close it; nothing is uploaded or stored on a server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does my colour look different on another screen or in print?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Screens vary in calibration and brightness, and print uses CMYK inks with a smaller colour range than screens. For brand-critical colours, test on the actual devices and materials your audience will use."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I make a colour lighter or darker?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quickest way is the hsla() output: raise lightness for a lighter shade, lower it for a darker one, keeping hue and saturation. In RGB terms, adding the same amount to all three channels lightens towards white, and scaling them down darkens towards black."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use these codes in Android, iOS and design tools?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. HEX and HEX8 are understood by Android (as #AARRGGBB in some contexts — note the alpha position differs), iOS colour pickers, Figma, Photoshop and every web browser. Check your platform's expected alpha position when using eight-digit codes outside CSS."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "RGBA to HEX Converter", "url": "https://freetools.anwaardigital.com/tools/rgba-to-hex-converter.html", "description": "Convert RGBA colours to HEX and back with sliders: HEX8 with alpha, HEX, CSS rgb(), rgba() and hsla() output, checkerboard preview and copy buttons. Free, no signup.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the RGBA to HEX converter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Converting in both directions, all CSS outputs, copying, random colours and recent colours are free, with no sign-up and no limits."}}, {"@type": "Question", "name": "What is RGBA?", "acceptedAnswer": {"@type": "Answer", "text": "RGBA describes a colour with four numbers: Red, Green and Blue from 0 to 255, plus Alpha for opacity. In CSS, alpha is written from 0 (transparent) to 1 (solid); this tool shows it as a percentage, which most people find easier to think in."}}, {"@type": "Question", "name": "What is HEX8?", "acceptedAnswer": {"@type": "Answer", "text": "HEX8 is the eight-digit hex code: two digits each for red, green, blue and alpha, like #2563EBCC. The last pair, CC here, is the alpha channel — 80% opacity in this example. Modern browsers, Android and iOS all support HEX8."}}, {"@type": "Question", "name": "How is alpha converted between percent and hex?", "acceptedAnswer": {"@type": "Answer", "text": "Percent alpha is scaled to a byte from 0 to 255, then written in hexadecimal. 100% becomes FF, 80% becomes CC, 50% becomes 80 (127.5 rounds to 128), and 0% becomes 00. Converting back divides by 255, so some percentages round-trip with a tiny rounding difference."}}, {"@type": "Question", "name": "Can I convert HEX to RGBA as well?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the converter works both ways. Paste any 3, 4, 6 or 8 digit hex code and the sliders, preview and CSS outputs update to match, including the alpha channel when the code has one."}}, {"@type": "Question", "name": "What is the difference between rgb() and rgba() in CSS?", "acceptedAnswer": {"@type": "Answer", "text": "rgb() sets a solid colour from red, green and blue. rgba() adds a fourth alpha value for transparency. Modern CSS also accepts the space-and-slash form rgb(37 99 235 / 0.8); the comma form this tool outputs works everywhere, including older browsers."}}, {"@type": "Question", "name": "Why preview over a checkerboard?", "acceptedAnswer": {"@type": "Answer", "text": "A checkerboard is the standard way to show transparency: the more of the pattern shows through, the more transparent the colour is. Without it, a semi-transparent colour on a white page looks like a solid pale colour, which is misleading."}}, {"@type": "Question", "name": "What is HSL, and why show hsla()?", "acceptedAnswer": {"@type": "Answer", "text": "HSL describes colour by hue (the angle on the colour wheel), saturation and lightness, which many designers find easier to adjust than RGB: keep the hue, change lightness for shades. hsla() adds alpha. The tool converts your RGBA colour to hsla() so you can use whichever system your project prefers."}}, {"@type": "Question", "name": "Are my colours saved or uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. Recent colours are kept only in this tab's memory for the session and disappear when you close it; nothing is uploaded or stored on a server."}}, {"@type": "Question", "name": "Why does my colour look different on another screen or in print?", "acceptedAnswer": {"@type": "Answer", "text": "Screens vary in calibration and brightness, and print uses CMYK inks with a smaller colour range than screens. For brand-critical colours, test on the actual devices and materials your audience will use."}}, {"@type": "Question", "name": "How do I make a colour lighter or darker?", "acceptedAnswer": {"@type": "Answer", "text": "The quickest way is the hsla() output: raise lightness for a lighter shade, lower it for a darker one, keeping hue and saturation. In RGB terms, adding the same amount to all three channels lightens towards white, and scaling them down darkens towards black."}}, {"@type": "Question", "name": "Can I use these codes in Android, iOS and design tools?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. HEX and HEX8 are understood by Android (as #AARRGGBB in some contexts — note the alpha position differs), iOS colour pickers, Figma, Photoshop and every web browser. Check your platform's expected alpha position when using eight-digit codes outside CSS."}}]}]}
 </script>
 </head>
 <body>
@@ -265,8 +144,8 @@ body.dark .rgba-card{background:#0f172a}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>

@@ -43,128 +43,7 @@ body.dark .ut-item{background:#0f172a}
 .ut-presets{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "UTM Link Builder",
-      "url": "https://freetools.anwaardigital.com/tools/utm-link-builder.html",
-      "description": "Build UTM tracking links for Facebook, Google Ads, WhatsApp and newsletters: source, medium, campaign, term and content, correctly encoded, with saved presets. Free, in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this UTM link builder free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Building, copying and saving presets are all free, with no sign-up. Everything runs in your browser."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are UTM parameters?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "UTM parameters are small tags added to the end of a URL — utm_source, utm_medium, utm_campaign, utm_term and utm_content — that tell analytics tools where a visitor came from. They were created for Urchin, the software that became Google Analytics, hence the name Urchin Tracking Module."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which UTM fields are required?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Source, medium and campaign are the standard trio and should always be filled. Term and content are optional: term records the paid keyword, content distinguishes links that share the same source, medium and campaign."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between source and medium?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Source is where the traffic comes from — facebook, google, whatsapp, newsletter. Medium is the type of channel — social, cpc, email, referral. Together they answer \"which place, through what kind of marketing?\""
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why should values be lowercase?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Analytics treats Facebook, facebook and FACEBOOK as three different sources, splitting your reports. Lowercase with underscores instead of spaces — spring_sale, not Spring Sale — keeps everything in one clean row."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the builder encode special characters?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Values are passed through encodeURIComponent, so spaces become %20 and characters like & or = inside a value cannot break the link or create fake extra parameters."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens to parameters already in my URL?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Existing non-UTM parameters are kept, and any old utm_* parameters are replaced by the new ones, so re-tagging a link never produces duplicates. The # fragment at the end is preserved too."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where do I see UTM results?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In Google Analytics 4, open Reports, then Acquisition, then Traffic acquisition. Session source, session medium and session campaign columns show your UTM values for every visit that arrived through a tagged link."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are my links or presets uploaded anywhere?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The builder runs entirely in your browser, and saved presets are stored in your browser’s localStorage on your device only. Nothing is sent to a server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use UTM links in WhatsApp and Facebook posts?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — that is one of their best uses, because social and messaging traffic often arrives in Analytics as vague \"direct\" or referral traffic. A tagged link tells you exactly which post or message brought each visitor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will UTM parameters hurt my SEO?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Search engines understand UTM parameters and generally ignore them for indexing, especially when your pages have canonical tags. The tagged URL is for sharing; your clean URL remains the one that ranks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many presets can I save?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "As many as your browser’s localStorage allows — in practice, hundreds of small presets. They stay on this device and browser; clearing site data removes them."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "UTM Link Builder", "url": "https://freetools.anwaardigital.com/tools/utm-link-builder.html", "description": "Build UTM tracking links for Facebook, Google Ads, WhatsApp and newsletters: source, medium, campaign, term and content, correctly encoded, with saved presets. Free, in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this UTM link builder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Building, copying and saving presets are all free, with no sign-up. Everything runs in your browser."}}, {"@type": "Question", "name": "What are UTM parameters?", "acceptedAnswer": {"@type": "Answer", "text": "UTM parameters are small tags added to the end of a URL — utm_source, utm_medium, utm_campaign, utm_term and utm_content — that tell analytics tools where a visitor came from. They were created for Urchin, the software that became Google Analytics, hence the name Urchin Tracking Module."}}, {"@type": "Question", "name": "Which UTM fields are required?", "acceptedAnswer": {"@type": "Answer", "text": "Source, medium and campaign are the standard trio and should always be filled. Term and content are optional: term records the paid keyword, content distinguishes links that share the same source, medium and campaign."}}, {"@type": "Question", "name": "What is the difference between source and medium?", "acceptedAnswer": {"@type": "Answer", "text": "Source is where the traffic comes from — facebook, google, whatsapp, newsletter. Medium is the type of channel — social, cpc, email, referral. Together they answer \"which place, through what kind of marketing?\""}}, {"@type": "Question", "name": "Why should values be lowercase?", "acceptedAnswer": {"@type": "Answer", "text": "Analytics treats Facebook, facebook and FACEBOOK as three different sources, splitting your reports. Lowercase with underscores instead of spaces — spring_sale, not Spring Sale — keeps everything in one clean row."}}, {"@type": "Question", "name": "Does the builder encode special characters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Values are passed through encodeURIComponent, so spaces become %20 and characters like & or = inside a value cannot break the link or create fake extra parameters."}}, {"@type": "Question", "name": "What happens to parameters already in my URL?", "acceptedAnswer": {"@type": "Answer", "text": "Existing non-UTM parameters are kept, and any old utm_* parameters are replaced by the new ones, so re-tagging a link never produces duplicates. The # fragment at the end is preserved too."}}, {"@type": "Question", "name": "Where do I see UTM results?", "acceptedAnswer": {"@type": "Answer", "text": "In Google Analytics 4, open Reports, then Acquisition, then Traffic acquisition. Session source, session medium and session campaign columns show your UTM values for every visit that arrived through a tagged link."}}, {"@type": "Question", "name": "Are my links or presets uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The builder runs entirely in your browser, and saved presets are stored in your browser’s localStorage on your device only. Nothing is sent to a server."}}, {"@type": "Question", "name": "Can I use UTM links in WhatsApp and Facebook posts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — that is one of their best uses, because social and messaging traffic often arrives in Analytics as vague \"direct\" or referral traffic. A tagged link tells you exactly which post or message brought each visitor."}}, {"@type": "Question", "name": "Will UTM parameters hurt my SEO?", "acceptedAnswer": {"@type": "Answer", "text": "No. Search engines understand UTM parameters and generally ignore them for indexing, especially when your pages have canonical tags. The tagged URL is for sharing; your clean URL remains the one that ranks."}}, {"@type": "Question", "name": "How many presets can I save?", "acceptedAnswer": {"@type": "Answer", "text": "As many as your browser’s localStorage allows — in practice, hundreds of small presets. They stay on this device and browser; clearing site data removes them."}}]}]}
 </script>
 </head>
 <body>
@@ -215,8 +94,8 @@ body.dark .ut-item{background:#0f172a}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>

@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/timestamp-converter.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Timestamp Converter",
-      "url": "https://freetools.anwaardigital.com/tools/timestamp-converter.html",
-      "description": "Convert Unix timestamps to dates and back with our free timestamp converter. Essential for developers. Try free now! Unlimited use..",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-                "@type": "Question",
-                "name": "Is the timestamp converter free?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Converting in both directions and getting the current timestamp are completely free, with no sign-up and no limit on use."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is my data private?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Every conversion runs in your browser using your device's clock and time zone. Nothing you type is uploaded, stored, or shared."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What exactly is a Unix timestamp?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It is the count of seconds since midnight at the start of 1 January 1970 in UTC, a moment called the Unix epoch. That single number represents an instant anywhere on Earth, with no time zone attached, which is why computers prefer it."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Seconds or milliseconds — how does the tool know?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "By size. Values below one trillion are treated as seconds and multiplied by a thousand; larger values are treated as milliseconds. A current timestamp is about 1.7 billion in seconds and 1.7 trillion in milliseconds, so the two are easy to tell apart."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why do I get both UTC and local time?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Because most timestamp confusion is a time zone mix-up. UTC is the universal reference that servers and logs usually use, while local time is what your clock showed. Seeing both lines together makes an offset obvious instead of mysterious."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What time zone does the date picker use?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Your device's local time zone. When you pick 9:00 in the picker, the tool converts 9:00 where you are, not 9:00 UTC. If you need a UTC-based value, adjust for your offset or convert and then check the UTC line by converting back."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What is the current timestamp useful for?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It gives you the present moment in seconds and milliseconds, which is handy for checking whether a token has expired, comparing against a log entry, setting a test value, or seeing how far a server's clock has drifted from yours."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can it handle dates before 1970?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Negative timestamps represent moments before the epoch, and the converter shows them correctly in seconds. Very old or very far future dates depend on your browser's date handling, but ordinary historical and future dates work fine."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why does my converted time differ from a colleague's?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Almost certainly the local line: each device shows its own time zone, so the same timestamp reads differently in Karachi, London and New York. The UTC line will match everywhere. Always compare UTC when two people debug the same value."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What does “Invalid timestamp” mean?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The field did not contain a usable number. Remove commas, spaces inside the number, quotation marks and units such as “s” or “ms”, then convert again. Date text like 2026-12-11 belongs in the date picker, not the timestamp field."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does a timestamp include leap seconds?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Unix time counts every day as exactly 86,400 seconds and ignores leap seconds, so it drifts slightly from strict astronomical time. For everyday computing, logs and APIs this is the expected behaviour and every system agrees on it."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What is the year 2038 problem?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Older systems stored timestamps in a signed 32-bit integer, which overflows in January 2038 and wraps to 1901. Modern systems use 64-bit values and are safe for billions of years. If an old device or database shows 1901 dates, this overflow is the likely cause."
-                }
-        }
-]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Timestamp Converter", "url": "https://freetools.anwaardigital.com/tools/timestamp-converter.html", "description": "Convert Unix timestamps to dates and back with our free timestamp converter. Essential for developers. Try free now! Unlimited use..", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the timestamp converter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Converting in both directions and getting the current timestamp are completely free, with no sign-up and no limit on use."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every conversion runs in your browser using your device's clock and time zone. Nothing you type is uploaded, stored, or shared."}}, {"@type": "Question", "name": "What exactly is a Unix timestamp?", "acceptedAnswer": {"@type": "Answer", "text": "It is the count of seconds since midnight at the start of 1 January 1970 in UTC, a moment called the Unix epoch. That single number represents an instant anywhere on Earth, with no time zone attached, which is why computers prefer it."}}, {"@type": "Question", "name": "Seconds or milliseconds — how does the tool know?", "acceptedAnswer": {"@type": "Answer", "text": "By size. Values below one trillion are treated as seconds and multiplied by a thousand; larger values are treated as milliseconds. A current timestamp is about 1.7 billion in seconds and 1.7 trillion in milliseconds, so the two are easy to tell apart."}}, {"@type": "Question", "name": "Why do I get both UTC and local time?", "acceptedAnswer": {"@type": "Answer", "text": "Because most timestamp confusion is a time zone mix-up. UTC is the universal reference that servers and logs usually use, while local time is what your clock showed. Seeing both lines together makes an offset obvious instead of mysterious."}}, {"@type": "Question", "name": "What time zone does the date picker use?", "acceptedAnswer": {"@type": "Answer", "text": "Your device's local time zone. When you pick 9:00 in the picker, the tool converts 9:00 where you are, not 9:00 UTC. If you need a UTC-based value, adjust for your offset or convert and then check the UTC line by converting back."}}, {"@type": "Question", "name": "What is the current timestamp useful for?", "acceptedAnswer": {"@type": "Answer", "text": "It gives you the present moment in seconds and milliseconds, which is handy for checking whether a token has expired, comparing against a log entry, setting a test value, or seeing how far a server's clock has drifted from yours."}}, {"@type": "Question", "name": "Can it handle dates before 1970?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Negative timestamps represent moments before the epoch, and the converter shows them correctly in seconds. Very old or very far future dates depend on your browser's date handling, but ordinary historical and future dates work fine."}}, {"@type": "Question", "name": "Why does my converted time differ from a colleague's?", "acceptedAnswer": {"@type": "Answer", "text": "Almost certainly the local line: each device shows its own time zone, so the same timestamp reads differently in Karachi, London and New York. The UTC line will match everywhere. Always compare UTC when two people debug the same value."}}, {"@type": "Question", "name": "What does “Invalid timestamp” mean?", "acceptedAnswer": {"@type": "Answer", "text": "The field did not contain a usable number. Remove commas, spaces inside the number, quotation marks and units such as “s” or “ms”, then convert again. Date text like 2026-12-11 belongs in the date picker, not the timestamp field."}}, {"@type": "Question", "name": "Does a timestamp include leap seconds?", "acceptedAnswer": {"@type": "Answer", "text": "No. Unix time counts every day as exactly 86,400 seconds and ignores leap seconds, so it drifts slightly from strict astronomical time. For everyday computing, logs and APIs this is the expected behaviour and every system agrees on it."}}, {"@type": "Question", "name": "What is the year 2038 problem?", "acceptedAnswer": {"@type": "Answer", "text": "Older systems stored timestamps in a signed 32-bit integer, which overflows in January 2038 and wraps to 1901. Modern systems use 64-bit values and are safe for billions of years. If an old device or database shows 1901 dates, this overflow is the likely cause."}}]}]}
 </script>
 </head>
 <body>
@@ -214,7 +94,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

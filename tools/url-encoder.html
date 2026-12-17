@@ -33,127 +33,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/url-encoder.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "URL Encoder / Decoder",
-      "url": "https://freetools.anwaardigital.com/tools/url-encoder.html",
-      "description": "Percent-encode URLs or decode them back to readable text with our free URL encoder. Safe links, instantly. Try free now! Unlimited use. No tracking, ever.",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-                "@type": "Question",
-                "name": "Is the URL encoder free?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Encoding, decoding and copying the result are completely free, with no sign-up, no limit on how often you use it, and no watermark added to the output."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is my text uploaded anywhere?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. The conversion runs entirely in your browser using JavaScript. Your text is never sent to a server, stored, or shared, so it is safe to paste private links and tokens you are checking."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What is percent-encoding?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Percent-encoding is the standard way to carry unsafe characters inside a URL. Each unsafe byte is written as a percent sign followed by two hexadecimal digits: a space becomes %20, a question mark becomes %3F, and an ampersand becomes %26."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does this tool encode a whole URL or one value?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It encodes one value. The tool uses the strict component rules, so structural characters such as / ? # & and = are encoded too. That is exactly right for a query value, but pasting a complete URL will encode its slashes and colons and it will no longer work as a link."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What is the difference between encodeURI and encodeURIComponent?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "In JavaScript, encodeURI is meant for a whole address and leaves : / ? # & untouched, while encodeURIComponent is meant for a single component and encodes those characters as well. This tool follows the encodeURIComponent behaviour, which is the safer choice for values placed inside a URL."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Why does a space become %20 and not +?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The plus sign means a space only in the old HTML form format used in some query strings. In a path, a fragment, or a value you build yourself, %20 is the correct and unambiguous encoding for a space, so that is what this tool produces."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does decoding turn + back into a space?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Decoding here follows the standard percent rules, so a plus sign stays a plus sign. If you copied a query string from an HTML form where + meant a space, replace the plus signs with spaces yourself after decoding."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What does “Error: invalid encoding” mean?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It means the text contains a percent sign that is not followed by two valid hexadecimal digits, or a byte sequence that is not valid UTF-8. A lone % or something like %2G will trigger it. Fix or remove the broken code and decode again."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can I encode Urdu, Arabic or emoji text?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Non-English characters are first converted to UTF-8 bytes and each byte is percent-encoded. The Urdu word for Urdu becomes a sequence beginning %D8%A7%D8%B1, and an emoji becomes four percent codes. Decoding restores the original characters exactly."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What is double encoding and how do I avoid it?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Double encoding happens when already-encoded text is encoded again: %20 becomes %2520, because the percent sign itself gets encoded. If your result contains %25 where you expected a space, decode once first, then encode the plain text a single time."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is encoding the same as encryption?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Percent-encoding is only a transport format that anyone can reverse in one click, as this page shows. It hides nothing and protects nothing, so never rely on it to keep a password, token, or private message secret."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Which characters are never encoded?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Letters, digits and the marks - _ . ! ~ * ' ( ) pass through unchanged, because they are safe in every part of a URL. Everything else, including spaces and reserved punctuation, is converted to percent codes by this tool."
-                }
-        }
-]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "URL Encoder / Decoder", "url": "https://freetools.anwaardigital.com/tools/url-encoder.html", "description": "Percent-encode URLs or decode them back to readable text with our free URL encoder. Safe links, instantly. Try free now! Unlimited use. No tracking, ever.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the URL encoder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Encoding, decoding and copying the result are completely free, with no sign-up, no limit on how often you use it, and no watermark added to the output."}}, {"@type": "Question", "name": "Is my text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion runs entirely in your browser using JavaScript. Your text is never sent to a server, stored, or shared, so it is safe to paste private links and tokens you are checking."}}, {"@type": "Question", "name": "What is percent-encoding?", "acceptedAnswer": {"@type": "Answer", "text": "Percent-encoding is the standard way to carry unsafe characters inside a URL. Each unsafe byte is written as a percent sign followed by two hexadecimal digits: a space becomes %20, a question mark becomes %3F, and an ampersand becomes %26."}}, {"@type": "Question", "name": "Does this tool encode a whole URL or one value?", "acceptedAnswer": {"@type": "Answer", "text": "It encodes one value. The tool uses the strict component rules, so structural characters such as / ? # & and = are encoded too. That is exactly right for a query value, but pasting a complete URL will encode its slashes and colons and it will no longer work as a link."}}, {"@type": "Question", "name": "What is the difference between encodeURI and encodeURIComponent?", "acceptedAnswer": {"@type": "Answer", "text": "In JavaScript, encodeURI is meant for a whole address and leaves : / ? # & untouched, while encodeURIComponent is meant for a single component and encodes those characters as well. This tool follows the encodeURIComponent behaviour, which is the safer choice for values placed inside a URL."}}, {"@type": "Question", "name": "Why does a space become %20 and not +?", "acceptedAnswer": {"@type": "Answer", "text": "The plus sign means a space only in the old HTML form format used in some query strings. In a path, a fragment, or a value you build yourself, %20 is the correct and unambiguous encoding for a space, so that is what this tool produces."}}, {"@type": "Question", "name": "Does decoding turn + back into a space?", "acceptedAnswer": {"@type": "Answer", "text": "No. Decoding here follows the standard percent rules, so a plus sign stays a plus sign. If you copied a query string from an HTML form where + meant a space, replace the plus signs with spaces yourself after decoding."}}, {"@type": "Question", "name": "What does “Error: invalid encoding” mean?", "acceptedAnswer": {"@type": "Answer", "text": "It means the text contains a percent sign that is not followed by two valid hexadecimal digits, or a byte sequence that is not valid UTF-8. A lone % or something like %2G will trigger it. Fix or remove the broken code and decode again."}}, {"@type": "Question", "name": "Can I encode Urdu, Arabic or emoji text?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Non-English characters are first converted to UTF-8 bytes and each byte is percent-encoded. The Urdu word for Urdu becomes a sequence beginning %D8%A7%D8%B1, and an emoji becomes four percent codes. Decoding restores the original characters exactly."}}, {"@type": "Question", "name": "What is double encoding and how do I avoid it?", "acceptedAnswer": {"@type": "Answer", "text": "Double encoding happens when already-encoded text is encoded again: %20 becomes %2520, because the percent sign itself gets encoded. If your result contains %25 where you expected a space, decode once first, then encode the plain text a single time."}}, {"@type": "Question", "name": "Is encoding the same as encryption?", "acceptedAnswer": {"@type": "Answer", "text": "No. Percent-encoding is only a transport format that anyone can reverse in one click, as this page shows. It hides nothing and protects nothing, so never rely on it to keep a password, token, or private message secret."}}, {"@type": "Question", "name": "Which characters are never encoded?", "acceptedAnswer": {"@type": "Answer", "text": "Letters, digits and the marks - _ . ! ~ * ' ( ) pass through unchanged, because they are safe in every part of a URL. Everything else, including spaces and reserved punctuation, is converted to percent codes by this tool."}}]}]}
 </script>
 </head>
 <body>
@@ -213,7 +93,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
