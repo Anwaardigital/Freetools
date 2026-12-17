@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/hash-generator.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Hash Generator",
-      "url": "https://freetools.anwaardigital.com/tools/hash-generator.html",
-      "description": "Generate SHA-256 hashes of any text locally with our free hash generator. Your data never leaves your browser. Try free now! Runs fully in your browser.",
-      "applicationCategory": "SecurityApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is this hash generator really free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Generating SHA-256 hashes and checksums is completely free with no limits and no signup. Hash as many pieces of text as you like."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is my text uploaded to a server?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The hash is computed by JavaScript inside your browser, on your own device. Your text is never sent anywhere, stored or logged."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What exactly does this tool output?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Two values: the SHA-256 hash of your text as 64 hexadecimal characters, and a simple 32-bit checksum shown in hexadecimal. It does not produce MD5 or SHA-1."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why is the SHA-256 always 64 characters long?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SHA-256 always produces 256 bits of output, whatever the input size. Written in hexadecimal, where each character carries 4 bits, that is exactly 64 characters."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I reverse a hash back into the original text?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Hashing is one-way by design. The only way to find matching text is to guess inputs and hash them until one matches, which is infeasible for strong, random text."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the same text always give the same hash?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, always. SHA-256 is deterministic: the same input produces the same output on every device, every time. That reliability is what makes hashes useful as fingerprints."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why did my hash change when I only added a space?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Because the space is part of the input. Hashes are deliberately hypersensitive, so a trailing space, newline or capital letter creates an entirely different fingerprint."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I hash a file with this tool?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, this tool hashes typed or pasted text only. For files, use a dedicated file-hash utility on your computer, which reads the file bytes directly."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is SHA-256 safe for storing passwords?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Not by itself. SHA-256 is fast and unsalted here, so attackers can guess billions of passwords per second. Real systems use slow, salted functions such as bcrypt or Argon2."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the simple checksum for?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is a tiny 32-bit fingerprint, handy for quick comparisons and spotting accidental changes. It collides easily, so never use it where security matters."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do Urdu, Arabic or emoji characters hash correctly?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Your text is first encoded as UTF-8 bytes, the standard encoding, so non-English text and emoji hash exactly as they would in other correct SHA-256 tools."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What hash does empty text produce?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The well-known SHA-256 of the empty string, beginning e3b0c442, and a checksum of 0. It is a handy test that the tool is working correctly."
-            }
-          }
-        ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Hash Generator", "url": "https://freetools.anwaardigital.com/tools/hash-generator.html", "description": "Generate SHA-256 hashes of any text locally with our free hash generator. Your data never leaves your browser. Try free now! Runs fully in your browser.", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this hash generator really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Generating SHA-256 hashes and checksums is completely free with no limits and no signup. Hash as many pieces of text as you like."}}, {"@type": "Question", "name": "Is my text uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The hash is computed by JavaScript inside your browser, on your own device. Your text is never sent anywhere, stored or logged."}}, {"@type": "Question", "name": "What exactly does this tool output?", "acceptedAnswer": {"@type": "Answer", "text": "Two values: the SHA-256 hash of your text as 64 hexadecimal characters, and a simple 32-bit checksum shown in hexadecimal. It does not produce MD5 or SHA-1."}}, {"@type": "Question", "name": "Why is the SHA-256 always 64 characters long?", "acceptedAnswer": {"@type": "Answer", "text": "SHA-256 always produces 256 bits of output, whatever the input size. Written in hexadecimal, where each character carries 4 bits, that is exactly 64 characters."}}, {"@type": "Question", "name": "Can I reverse a hash back into the original text?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hashing is one-way by design. The only way to find matching text is to guess inputs and hash them until one matches, which is infeasible for strong, random text."}}, {"@type": "Question", "name": "Does the same text always give the same hash?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, always. SHA-256 is deterministic: the same input produces the same output on every device, every time. That reliability is what makes hashes useful as fingerprints."}}, {"@type": "Question", "name": "Why did my hash change when I only added a space?", "acceptedAnswer": {"@type": "Answer", "text": "Because the space is part of the input. Hashes are deliberately hypersensitive, so a trailing space, newline or capital letter creates an entirely different fingerprint."}}, {"@type": "Question", "name": "Can I hash a file with this tool?", "acceptedAnswer": {"@type": "Answer", "text": "No, this tool hashes typed or pasted text only. For files, use a dedicated file-hash utility on your computer, which reads the file bytes directly."}}, {"@type": "Question", "name": "Is SHA-256 safe for storing passwords?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. SHA-256 is fast and unsalted here, so attackers can guess billions of passwords per second. Real systems use slow, salted functions such as bcrypt or Argon2."}}, {"@type": "Question", "name": "What is the simple checksum for?", "acceptedAnswer": {"@type": "Answer", "text": "It is a tiny 32-bit fingerprint, handy for quick comparisons and spotting accidental changes. It collides easily, so never use it where security matters."}}, {"@type": "Question", "name": "Do Urdu, Arabic or emoji characters hash correctly?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your text is first encoded as UTF-8 bytes, the standard encoding, so non-English text and emoji hash exactly as they would in other correct SHA-256 tools."}}, {"@type": "Question", "name": "What hash does empty text produce?", "acceptedAnswer": {"@type": "Answer", "text": "The well-known SHA-256 of the empty string, beginning e3b0c442, and a checksum of 0. It is a handy test that the tool is working correctly."}}]}]}
 </script>
 </head>
 <body>
@@ -217,7 +97,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

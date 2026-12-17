@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/ip-lookup.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "IP Lookup",
-      "url": "https://freetools.anwaardigital.com/tools/ip-lookup.html",
-      "description": "Look up any IP address or domain — city, region, country, ISP and timezone — with our free IP lookup tool. Try free now! Unlimited use..",
-      "applicationCategory": "SecurityApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the IP lookup free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Looking up your own address or any other IP address or domain is free, with no sign-up and no account. The lookup uses the free ipapi.co geolocation API, which can rate-limit very heavy use, so an occasional retry may be needed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where does the location data come from?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "When you press Look Up or My IP, your browser sends the address to ipapi.co, a public IP geolocation service, and displays the JSON answer it returns: city, region, country, organisation, timezone and coordinates. The data is not calculated on this page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the location exact?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. IP geolocation is approximate. Country results are usually right, city results are often close but can be off by tens of kilometres or point to a provider hub in another city. The coordinates are an approximate centre, never a GPS position."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does it show a different city from where I am?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Because the database records where your internet provider registers and routes that address block, not where you are sitting. Mobile networks, corporate networks and VPNs commonly exit through hubs in other cities, so a different city is normal."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between IPv4 and IPv6?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "IPv4 addresses look like 192.0.2.1, four number groups, and the supply of them has largely run out. IPv6 addresses look like 2001:db8::1, hexadecimal groups separated by colons, and provide vastly more addresses. This tool accepts both formats."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can someone find my exact home address from my IP?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. An IP address does not encode a street address, and geolocation databases only hold approximate area information from provider records. At most, someone sees a rough city area and the provider name, which is what this tool shows."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the tool look up my IP automatically?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Nothing is fetched when the page loads. A lookup happens only when you press My IP, which asks the service about the address your connection comes from, or Look Up, which asks about the address you typed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the ISP / Org row tell me?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It names the organisation that the address block is registered to — usually an internet provider, but sometimes a hosting company, a VPN provider, a university or a large company network. That helps judge what kind of connection an address belongs to."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why do some rows show a dash?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A dash means the geolocation database returned no value for that field, which happens for some address ranges, newly allocated blocks or addresses with incomplete records. The other rows are still usable, and the record may fill in over time."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I look up a domain instead of an IP address?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Type a domain name, with or without https:// in front, and the tool passes it to the service. The result describes the server address the domain resolves to, which shows where the site is hosted, not where its owner lives."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why did my lookup fail?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Common causes are a mistyped or private address such as 192.168.1.1, which has no public location, a temporary rate limit on the free API, or a lost internet connection. The tool shows the reason it received; wait a moment and try again."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is looking up an IP address private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Not completely, and this tool is honest about that: the address you look up is sent to ipapi.co, and that service also sees your own IP address, as any website does. Nothing else from your device is sent, and no account is involved."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "IP Lookup", "url": "https://freetools.anwaardigital.com/tools/ip-lookup.html", "description": "Look up any IP address or domain — city, region, country, ISP and timezone — with our free IP lookup tool. Try free now! Unlimited use..", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the IP lookup free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Looking up your own address or any other IP address or domain is free, with no sign-up and no account. The lookup uses the free ipapi.co geolocation API, which can rate-limit very heavy use, so an occasional retry may be needed."}}, {"@type": "Question", "name": "Where does the location data come from?", "acceptedAnswer": {"@type": "Answer", "text": "When you press Look Up or My IP, your browser sends the address to ipapi.co, a public IP geolocation service, and displays the JSON answer it returns: city, region, country, organisation, timezone and coordinates. The data is not calculated on this page."}}, {"@type": "Question", "name": "Is the location exact?", "acceptedAnswer": {"@type": "Answer", "text": "No. IP geolocation is approximate. Country results are usually right, city results are often close but can be off by tens of kilometres or point to a provider hub in another city. The coordinates are an approximate centre, never a GPS position."}}, {"@type": "Question", "name": "Why does it show a different city from where I am?", "acceptedAnswer": {"@type": "Answer", "text": "Because the database records where your internet provider registers and routes that address block, not where you are sitting. Mobile networks, corporate networks and VPNs commonly exit through hubs in other cities, so a different city is normal."}}, {"@type": "Question", "name": "What is the difference between IPv4 and IPv6?", "acceptedAnswer": {"@type": "Answer", "text": "IPv4 addresses look like 192.0.2.1, four number groups, and the supply of them has largely run out. IPv6 addresses look like 2001:db8::1, hexadecimal groups separated by colons, and provide vastly more addresses. This tool accepts both formats."}}, {"@type": "Question", "name": "Can someone find my exact home address from my IP?", "acceptedAnswer": {"@type": "Answer", "text": "No. An IP address does not encode a street address, and geolocation databases only hold approximate area information from provider records. At most, someone sees a rough city area and the provider name, which is what this tool shows."}}, {"@type": "Question", "name": "Does the tool look up my IP automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nothing is fetched when the page loads. A lookup happens only when you press My IP, which asks the service about the address your connection comes from, or Look Up, which asks about the address you typed."}}, {"@type": "Question", "name": "What does the ISP / Org row tell me?", "acceptedAnswer": {"@type": "Answer", "text": "It names the organisation that the address block is registered to — usually an internet provider, but sometimes a hosting company, a VPN provider, a university or a large company network. That helps judge what kind of connection an address belongs to."}}, {"@type": "Question", "name": "Why do some rows show a dash?", "acceptedAnswer": {"@type": "Answer", "text": "A dash means the geolocation database returned no value for that field, which happens for some address ranges, newly allocated blocks or addresses with incomplete records. The other rows are still usable, and the record may fill in over time."}}, {"@type": "Question", "name": "Can I look up a domain instead of an IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type a domain name, with or without https:// in front, and the tool passes it to the service. The result describes the server address the domain resolves to, which shows where the site is hosted, not where its owner lives."}}, {"@type": "Question", "name": "Why did my lookup fail?", "acceptedAnswer": {"@type": "Answer", "text": "Common causes are a mistyped or private address such as 192.168.1.1, which has no public location, a temporary rate limit on the free API, or a lost internet connection. The tool shows the reason it received; wait a moment and try again."}}, {"@type": "Question", "name": "Is looking up an IP address private?", "acceptedAnswer": {"@type": "Answer", "text": "Not completely, and this tool is honest about that: the address you look up is sent to ipapi.co, and that service also sees your own IP address, as any website does. Nothing else from your device is sent, and no account is involved."}}]}]}
 </script>
 </head>
 <body>
@@ -215,7 +95,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

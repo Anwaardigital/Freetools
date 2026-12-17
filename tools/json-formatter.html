@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/json-formatter.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "JSON Formatter",
-      "url": "https://freetools.anwaardigital.com/tools/json-formatter.html",
-      "description": "Beautify, minify and validate JSON data with our free JSON formatter. Catch syntax errors instantly. No signup. Try free now! Runs fully in your browser.",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this JSON formatter really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. It is completely free with no limits, no signup and no watermarks. Format, minify and validate as much JSON as you like, as often as you like, on phone or computer, without creating an account."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my JSON data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Everything runs locally in your browser with the built-in JSON parser. Your text is never uploaded to a server, stored, or logged, so it is safe to paste API responses and configuration files containing sensitive values."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What indentation does the formatter use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It uses two spaces per nesting level, the most widely used convention. Each object field and array item gets its own line, and nested structures step inward, which makes the shape of the data easy to scan without wasting horizontal space."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between Format and Minify?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Format adds line breaks and indentation so humans can read the data. Minify removes all unnecessary whitespace so the same data takes the fewest bytes, which suits API requests and storage. Both produce valid JSON carrying identical information."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does the tool say my JSON is invalid?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The usual causes are trailing commas, single quotes instead of double quotes, unquoted keys, comments, or values like undefined and NaN, none of which JSON allows. The error message after Invalid JSON points at the first problem; fix it and validate again."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can JSON contain comments or trailing commas?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Unlike JavaScript, strict JSON allows neither comments nor a comma after the last item in an object or array. If your source has them, remove them before validating, or the parser will reject the document."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does formatting change my data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The meaning stays the same, but the round-trip through a parser can normalise details: duplicate keys collapse to the last value, numbers are reprinted in standard form, and unicode escapes may become real characters. Keep the original if you need an exact byte-for-byte copy."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the Validate button actually check?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It checks syntax only — whether the text obeys JSON grammar. It cannot check meaning, such as whether a required field exists or a price has the right type. That kind of checking needs a JSON schema, which is a separate step."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I format a single value like a number or a string?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A bare number, a double-quoted string, true, false, null, or a top-level array are all valid JSON documents, and the tool will format, minify and validate them just like a full object."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why did my large number change after formatting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "JavaScript numbers cannot represent every integer exactly beyond about 9 quadrillion. Very large IDs can lose precision when parsed. If exact big integers matter, keep them as strings in the JSON so they pass through untouched."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I copy the formatted result?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Press the Copy button and the current contents of the result box are copied to your clipboard. Check the box first: if it shows an error message, that is what will be copied. The result box is read-only, so make edits in the input box above."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the formatter work offline?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Once the page has loaded, formatting, minifying and validating all happen locally with no network requests, so the tool keeps working without an internet connection and your data stays on your device."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "JSON Formatter", "url": "https://freetools.anwaardigital.com/tools/json-formatter.html", "description": "Beautify, minify and validate JSON data with our free JSON formatter. Catch syntax errors instantly. No signup. Try free now! Runs fully in your browser.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this JSON formatter really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free with no limits, no signup and no watermarks. Format, minify and validate as much JSON as you like, as often as you like, on phone or computer, without creating an account."}}, {"@type": "Question", "name": "Is my JSON data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everything runs locally in your browser with the built-in JSON parser. Your text is never uploaded to a server, stored, or logged, so it is safe to paste API responses and configuration files containing sensitive values."}}, {"@type": "Question", "name": "What indentation does the formatter use?", "acceptedAnswer": {"@type": "Answer", "text": "It uses two spaces per nesting level, the most widely used convention. Each object field and array item gets its own line, and nested structures step inward, which makes the shape of the data easy to scan without wasting horizontal space."}}, {"@type": "Question", "name": "What is the difference between Format and Minify?", "acceptedAnswer": {"@type": "Answer", "text": "Format adds line breaks and indentation so humans can read the data. Minify removes all unnecessary whitespace so the same data takes the fewest bytes, which suits API requests and storage. Both produce valid JSON carrying identical information."}}, {"@type": "Question", "name": "Why does the tool say my JSON is invalid?", "acceptedAnswer": {"@type": "Answer", "text": "The usual causes are trailing commas, single quotes instead of double quotes, unquoted keys, comments, or values like undefined and NaN, none of which JSON allows. The error message after Invalid JSON points at the first problem; fix it and validate again."}}, {"@type": "Question", "name": "Can JSON contain comments or trailing commas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Unlike JavaScript, strict JSON allows neither comments nor a comma after the last item in an object or array. If your source has them, remove them before validating, or the parser will reject the document."}}, {"@type": "Question", "name": "Does formatting change my data?", "acceptedAnswer": {"@type": "Answer", "text": "The meaning stays the same, but the round-trip through a parser can normalise details: duplicate keys collapse to the last value, numbers are reprinted in standard form, and unicode escapes may become real characters. Keep the original if you need an exact byte-for-byte copy."}}, {"@type": "Question", "name": "What does the Validate button actually check?", "acceptedAnswer": {"@type": "Answer", "text": "It checks syntax only — whether the text obeys JSON grammar. It cannot check meaning, such as whether a required field exists or a price has the right type. That kind of checking needs a JSON schema, which is a separate step."}}, {"@type": "Question", "name": "Can I format a single value like a number or a string?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A bare number, a double-quoted string, true, false, null, or a top-level array are all valid JSON documents, and the tool will format, minify and validate them just like a full object."}}, {"@type": "Question", "name": "Why did my large number change after formatting?", "acceptedAnswer": {"@type": "Answer", "text": "JavaScript numbers cannot represent every integer exactly beyond about 9 quadrillion. Very large IDs can lose precision when parsed. If exact big integers matter, keep them as strings in the JSON so they pass through untouched."}}, {"@type": "Question", "name": "How do I copy the formatted result?", "acceptedAnswer": {"@type": "Answer", "text": "Press the Copy button and the current contents of the result box are copied to your clipboard. Check the box first: if it shows an error message, that is what will be copied. The result box is read-only, so make edits in the input box above."}}, {"@type": "Question", "name": "Does the formatter work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once the page has loaded, formatting, minifying and validating all happen locally with no network requests, so the tool keeps working without an internet connection and your data stays on your device."}}]}]}
 </script>
 </head>
 <body>
@@ -205,7 +85,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

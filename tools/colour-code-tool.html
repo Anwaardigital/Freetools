@@ -54,128 +54,7 @@ body.dark .cc-result{background:#0f172a}
 
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Resistor Colour Code Calculator",
-      "url": "https://freetools.anwaardigital.com/tools/colour-code-tool.html",
-      "description": "Decode any resistor colour code: pick the band colours for 4, 5 or 6 band resistors and get resistance, tolerance and temperature coefficient. Reverse mode turns a value into band colours. Free, no signup.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the resistor colour code calculator free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Decoding bands, the reverse value-to-bands mode, tolerance ranges and temperature coefficients are all free, with no sign-up and no limit on use."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I know which end to read a resistor from?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Read from the end where the bands are grouped closest together, toward the band that stands apart with a bigger gap — that last band is usually gold or silver and marks the tolerance. On many resistors the first band also sits closer to the edge of the body than the tolerance band does."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between 4, 5 and 6 band resistors?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Four bands give two digits, a multiplier and a tolerance. Five bands give three digits, a multiplier and a tolerance, for tighter values. Six bands add a temperature coefficient band showing how much the value drifts with temperature."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do gold and silver bands mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "As a multiplier, gold means ×0.1 and silver means ×0.01, which is how values under 10 Ω are shown. As a tolerance, gold means ±5% and silver means ±10%. Gold and silver never appear as digit bands."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does tolerance actually mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tolerance is how far the real resistance may be from the printed value. A 1 kΩ resistor with ±5% tolerance (gold band) may measure anywhere from 950 Ω to 1.05 kΩ and still be within specification. The calculator shows this range for every result."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is ppm/K on a 6 band resistor?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is the temperature coefficient: how many parts per million the resistance changes for each degree kelvin (or Celsius) of temperature change. 100 ppm/K means a 10 kΩ resistor changes by about 1 Ω per degree — small, but important in precision circuits."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why can the reverse mode not show my exact value?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Colour bands can only express two or three significant digits, and manufacturers only make standard values (the E series). If you ask for 4.85 kΩ with four bands, the nearest showable value is 4.8 or 4.9 kΩ, and the tool tells you it has rounded."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the standard resistor values (E12, E24)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They are preferred number series spaced so that tolerance ranges just overlap. E12 has 12 values per decade (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82) and suits ±10% parts; E24 doubles that for ±5%; E96 has 96 values for ±1% precision parts. That is why you see 4.7 kΩ everywhere and never 4.8 kΩ in a ±5% box."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use this for capacitors or inductors?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Some older capacitors and inductors use a similar colour code, but the units and conventions differ (picofarads, microhenries) and modern parts are usually printed with numbers instead. This calculator is designed and labelled for resistors in ohms."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "The colours on my resistor are hard to tell apart. Any tips?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Brown, red and orange are the classic confusion, as are blue and violet. Compare the doubtful band with a known resistor under white light, or measure the part with a multimeter and use the reverse mode to confirm which colours that value should have. Heat-darkened resistors should be measured, not guessed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the band code tell me the power rating?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Colour bands give resistance, tolerance and sometimes temperature coefficient — never wattage. Power rating is judged from the physical size of the body or the datasheet. A small quarter-watt resistor and a chunky 2-watt one can carry identical bands."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data uploaded anywhere?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. All decoding happens in your browser. No values, colours or results are sent to a server, stored, or shared."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Resistor Colour Code Calculator", "url": "https://freetools.anwaardigital.com/tools/colour-code-tool.html", "description": "Decode any resistor colour code: pick the band colours for 4, 5 or 6 band resistors and get resistance, tolerance and temperature coefficient. Reverse mode turns a value into band colours. Free, no signup.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the resistor colour code calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Decoding bands, the reverse value-to-bands mode, tolerance ranges and temperature coefficients are all free, with no sign-up and no limit on use."}}, {"@type": "Question", "name": "How do I know which end to read a resistor from?", "acceptedAnswer": {"@type": "Answer", "text": "Read from the end where the bands are grouped closest together, toward the band that stands apart with a bigger gap — that last band is usually gold or silver and marks the tolerance. On many resistors the first band also sits closer to the edge of the body than the tolerance band does."}}, {"@type": "Question", "name": "What is the difference between 4, 5 and 6 band resistors?", "acceptedAnswer": {"@type": "Answer", "text": "Four bands give two digits, a multiplier and a tolerance. Five bands give three digits, a multiplier and a tolerance, for tighter values. Six bands add a temperature coefficient band showing how much the value drifts with temperature."}}, {"@type": "Question", "name": "What do gold and silver bands mean?", "acceptedAnswer": {"@type": "Answer", "text": "As a multiplier, gold means ×0.1 and silver means ×0.01, which is how values under 10 Ω are shown. As a tolerance, gold means ±5% and silver means ±10%. Gold and silver never appear as digit bands."}}, {"@type": "Question", "name": "What does tolerance actually mean?", "acceptedAnswer": {"@type": "Answer", "text": "Tolerance is how far the real resistance may be from the printed value. A 1 kΩ resistor with ±5% tolerance (gold band) may measure anywhere from 950 Ω to 1.05 kΩ and still be within specification. The calculator shows this range for every result."}}, {"@type": "Question", "name": "What is ppm/K on a 6 band resistor?", "acceptedAnswer": {"@type": "Answer", "text": "It is the temperature coefficient: how many parts per million the resistance changes for each degree kelvin (or Celsius) of temperature change. 100 ppm/K means a 10 kΩ resistor changes by about 1 Ω per degree — small, but important in precision circuits."}}, {"@type": "Question", "name": "Why can the reverse mode not show my exact value?", "acceptedAnswer": {"@type": "Answer", "text": "Colour bands can only express two or three significant digits, and manufacturers only make standard values (the E series). If you ask for 4.85 kΩ with four bands, the nearest showable value is 4.8 or 4.9 kΩ, and the tool tells you it has rounded."}}, {"@type": "Question", "name": "What are the standard resistor values (E12, E24)?", "acceptedAnswer": {"@type": "Answer", "text": "They are preferred number series spaced so that tolerance ranges just overlap. E12 has 12 values per decade (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82) and suits ±10% parts; E24 doubles that for ±5%; E96 has 96 values for ±1% precision parts. That is why you see 4.7 kΩ everywhere and never 4.8 kΩ in a ±5% box."}}, {"@type": "Question", "name": "Can I use this for capacitors or inductors?", "acceptedAnswer": {"@type": "Answer", "text": "Some older capacitors and inductors use a similar colour code, but the units and conventions differ (picofarads, microhenries) and modern parts are usually printed with numbers instead. This calculator is designed and labelled for resistors in ohms."}}, {"@type": "Question", "name": "The colours on my resistor are hard to tell apart. Any tips?", "acceptedAnswer": {"@type": "Answer", "text": "Brown, red and orange are the classic confusion, as are blue and violet. Compare the doubtful band with a known resistor under white light, or measure the part with a multimeter and use the reverse mode to confirm which colours that value should have. Heat-darkened resistors should be measured, not guessed."}}, {"@type": "Question", "name": "Does the band code tell me the power rating?", "acceptedAnswer": {"@type": "Answer", "text": "No. Colour bands give resistance, tolerance and sometimes temperature coefficient — never wattage. Power rating is judged from the physical size of the body or the datasheet. A small quarter-watt resistor and a chunky 2-watt one can carry identical bands."}}, {"@type": "Question", "name": "Is my data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. All decoding happens in your browser. No values, colours or results are sent to a server, stored, or shared."}}]}]}
 </script>
 </head>
 <body>
@@ -281,8 +160,8 @@ body.dark .cc-result{background:#0f172a}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>

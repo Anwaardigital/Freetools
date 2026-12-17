@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/html-encoder.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "HTML Encoder",
-      "url": "https://freetools.anwaardigital.com/tools/html-encoder.html",
-      "description": "Encode or decode HTML entities safely with our free HTML encoder. Protect your code from injection errors easily. Try free now! Runs fully in your browser.",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-                {
-                        "@type": "Question",
-                        "name": "Is the HTML Encoder free?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Yes, completely free with no signup and no limit on how much text you encode or decode. Use it as often as your project requires."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Is my code private?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Yes. Encoding and decoding happen locally in your browser with JavaScript. Your text and code are never uploaded to a server, so it is safe for unpublished or client work."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Which characters does the encoder convert?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Exactly five: & becomes &amp;, < becomes &lt;, > becomes &gt;, the double quote becomes &quot;, and the single quote becomes &#39;. All other characters, including accented and non-English letters, pass through unchanged."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Why is the ampersand converted first?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Because every entity itself begins with an ampersand. If < were converted first and then ampersands were escaped, the fresh &lt; would become &amp;lt; and display wrongly. Escaping & first keeps each conversion clean and single."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "What does decoding do to real HTML tags?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Decoding parses the input as HTML and returns its text, so real tags are removed and only their text remains. For example, decoding a bold tag around a word returns just the word, while encoded entities become visible characters."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "What is double encoding and how do I avoid it?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Double encoding means encoding text that was already encoded, so &lt; becomes &amp;lt; and visitors see “&lt;” instead of “<”. Avoid it by encoding once, at the moment you output text, and decoding once if you suspect the source is already encoded."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Does encoding protect my site from XSS attacks?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Encoding user input before displaying it is a core defence against cross-site scripting, because encoded angle brackets cannot start a tag. But context matters: values inside JavaScript, CSS or URLs need their own encoding, and encoding is not a substitute for a proper sanitiser when you must allow some HTML."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Should I encode non-English text into entities?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Not on a modern UTF-8 page. Urdu, Arabic, Hindi and accented Latin characters can be written directly when the page declares UTF-8. Entities are needed for the five special characters, not for ordinary letters."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "What is the difference between named and numeric entities?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Named entities use a word, like &lt; for the less-than sign. Numeric entities use a code point, like &#60; in decimal or &#x3C; in hexadecimal. Browsers understand all three forms; this encoder produces named forms, plus &#39; for the single quote."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Can I encode a whole HTML file at once?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Yes, paste as much as you like. The conversion is a simple text replacement, so a full page of markup encodes instantly. Just remember the result is for displaying the code, not for running it."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "Why does my decoded text lose its formatting?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Because decoding returns text content only. Line breaks that were actual newline characters survive, but tags, attributes and styling are discarded. If you need the markup back, decode entity text rather than real HTML."
-                        }
-                },
-                {
-                        "@type": "Question",
-                        "name": "How is this different from URL or Base64 encoding?",
-                        "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "HTML encoding makes text safe to display inside a web page. URL encoding makes text safe inside a web address, and Base64 represents binary data as plain text. They solve different problems and are not interchangeable."
-                        }
-                }
-        ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "HTML Encoder", "url": "https://freetools.anwaardigital.com/tools/html-encoder.html", "description": "Encode or decode HTML entities safely with our free HTML encoder. Protect your code from injection errors easily. Try free now! Runs fully in your browser.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the HTML Encoder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free with no signup and no limit on how much text you encode or decode. Use it as often as your project requires."}}, {"@type": "Question", "name": "Is my code private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Encoding and decoding happen locally in your browser with JavaScript. Your text and code are never uploaded to a server, so it is safe for unpublished or client work."}}, {"@type": "Question", "name": "Which characters does the encoder convert?", "acceptedAnswer": {"@type": "Answer", "text": "Exactly five: & becomes &amp;, < becomes &lt;, > becomes &gt;, the double quote becomes &quot;, and the single quote becomes &#39;. All other characters, including accented and non-English letters, pass through unchanged."}}, {"@type": "Question", "name": "Why is the ampersand converted first?", "acceptedAnswer": {"@type": "Answer", "text": "Because every entity itself begins with an ampersand. If < were converted first and then ampersands were escaped, the fresh &lt; would become &amp;lt; and display wrongly. Escaping & first keeps each conversion clean and single."}}, {"@type": "Question", "name": "What does decoding do to real HTML tags?", "acceptedAnswer": {"@type": "Answer", "text": "Decoding parses the input as HTML and returns its text, so real tags are removed and only their text remains. For example, decoding a bold tag around a word returns just the word, while encoded entities become visible characters."}}, {"@type": "Question", "name": "What is double encoding and how do I avoid it?", "acceptedAnswer": {"@type": "Answer", "text": "Double encoding means encoding text that was already encoded, so &lt; becomes &amp;lt; and visitors see “&lt;” instead of “<”. Avoid it by encoding once, at the moment you output text, and decoding once if you suspect the source is already encoded."}}, {"@type": "Question", "name": "Does encoding protect my site from XSS attacks?", "acceptedAnswer": {"@type": "Answer", "text": "Encoding user input before displaying it is a core defence against cross-site scripting, because encoded angle brackets cannot start a tag. But context matters: values inside JavaScript, CSS or URLs need their own encoding, and encoding is not a substitute for a proper sanitiser when you must allow some HTML."}}, {"@type": "Question", "name": "Should I encode non-English text into entities?", "acceptedAnswer": {"@type": "Answer", "text": "Not on a modern UTF-8 page. Urdu, Arabic, Hindi and accented Latin characters can be written directly when the page declares UTF-8. Entities are needed for the five special characters, not for ordinary letters."}}, {"@type": "Question", "name": "What is the difference between named and numeric entities?", "acceptedAnswer": {"@type": "Answer", "text": "Named entities use a word, like &lt; for the less-than sign. Numeric entities use a code point, like &#60; in decimal or &#x3C; in hexadecimal. Browsers understand all three forms; this encoder produces named forms, plus &#39; for the single quote."}}, {"@type": "Question", "name": "Can I encode a whole HTML file at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, paste as much as you like. The conversion is a simple text replacement, so a full page of markup encodes instantly. Just remember the result is for displaying the code, not for running it."}}, {"@type": "Question", "name": "Why does my decoded text lose its formatting?", "acceptedAnswer": {"@type": "Answer", "text": "Because decoding returns text content only. Line breaks that were actual newline characters survive, but tags, attributes and styling are discarded. If you need the markup back, decode entity text rather than real HTML."}}, {"@type": "Question", "name": "How is this different from URL or Base64 encoding?", "acceptedAnswer": {"@type": "Answer", "text": "HTML encoding makes text safe to display inside a web page. URL encoding makes text safe inside a web address, and Base64 represents binary data as plain text. They solve different problems and are not interchangeable."}}]}]}
 </script>
 </head>
 <body>
@@ -215,7 +95,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

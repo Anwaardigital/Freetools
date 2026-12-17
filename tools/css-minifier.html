@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/css-minifier.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "CSS Minifier",
-      "url": "https://freetools.anwaardigital.com/tools/css-minifier.html",
-      "description": "Minify or beautify CSS stylesheets with our free CSS minifier. Shrink file sizes and speed up your website instantly. Try free now!.",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-                "@type": "Question",
-                "name": "Is this CSS minifier really free?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Minifying and beautifying are completely free, with no sign-up, no limit on how much CSS you paste, and no watermark added to the output. You can use it as many times a day as you like."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is my CSS uploaded to a server?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. The minification runs entirely in your browser using JavaScript on this page. Your stylesheet is never sent anywhere, stored, or shared, which makes the tool safe for client work and unreleased designs."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What exactly does the minifier remove?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It removes all /* ... */ comments, removes spaces around { } : ; , and the combinators > + ~, deletes the last semicolon before each closing brace, and collapses every remaining run of whitespace to a single space. That is the complete list — nothing else is rewritten."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does it shorten colours like #ffffff to #fff, or 0px to 0?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. This is a simple whitespace-and-comments minifier, so values are left exactly as you wrote them. #ffffff stays #ffffff and 0px stays 0px. Advanced build tools such as cssnano do those extra optimisations; this tool trades them for speed and predictability."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can I upload a .css file instead of pasting?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No, there is no upload option. Open the file in any text editor, select all, copy, and paste into the box. For very large files you can minify section by section, although pasting a whole typical stylesheet at once works fine."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Does the tool show how many bytes I saved?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No, it does not display original size, minified size, or a percentage. To measure the saving, paste the before and after versions into a character counter, or check the file sizes in your editor or operating system after saving both."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "How much smaller will my CSS become?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Hand-written CSS with comments and generous indentation typically shrinks by about 15 to 35 percent. A heavily commented teaching stylesheet can shrink more, while CSS that is already compact may barely change. The saving depends entirely on how much whitespace and commentary your source contains."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Is minified CSS still editable?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Technically yes, practically no. It becomes one long line that is painful to read and risky to change. Treat it as a build product: keep the readable source, edit that, and re-minify for every release instead of patching the minified file."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Do I still need gzip or Brotli if I minify?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes, they stack. Minification removes characters the browser does not need; gzip or Brotli, applied by your server or CDN, then compresses what remains for transfer. Together they commonly cut the transferred size by 70 percent or more compared with the raw source file."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "What does the Beautify CSS button do?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It does the opposite formatting job: it puts each declaration on its own line with indentation, so a cramped or minified stylesheet becomes readable again. Note that it also strips comments, so it cannot bring back comments that minification already removed."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Can minifying break my layout?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It can in a few known cases. Spaces around + are removed, which makes calc(100% + 20px) invalid, and semicolons or braces inside quoted text or data URIs can be mangled. Always test the minified file against the original before deploying, especially if your CSS uses calc() heavily."
-                }
-        },
-        {
-                "@type": "Question",
-                "name": "Are licence comments preserved?",
-                "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Every comment is removed, including /*! ... */ licence banners that some minifiers keep. If a library you use requires its licence notice to stay in the file, paste that notice back at the top of the minified output yourself."
-                }
-        }
-]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "CSS Minifier", "url": "https://freetools.anwaardigital.com/tools/css-minifier.html", "description": "Minify or beautify CSS stylesheets with our free CSS minifier. Shrink file sizes and speed up your website instantly. Try free now!.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this CSS minifier really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Minifying and beautifying are completely free, with no sign-up, no limit on how much CSS you paste, and no watermark added to the output. You can use it as many times a day as you like."}}, {"@type": "Question", "name": "Is my CSS uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The minification runs entirely in your browser using JavaScript on this page. Your stylesheet is never sent anywhere, stored, or shared, which makes the tool safe for client work and unreleased designs."}}, {"@type": "Question", "name": "What exactly does the minifier remove?", "acceptedAnswer": {"@type": "Answer", "text": "It removes all /* ... */ comments, removes spaces around { } : ; , and the combinators > + ~, deletes the last semicolon before each closing brace, and collapses every remaining run of whitespace to a single space. That is the complete list — nothing else is rewritten."}}, {"@type": "Question", "name": "Does it shorten colours like #ffffff to #fff, or 0px to 0?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a simple whitespace-and-comments minifier, so values are left exactly as you wrote them. #ffffff stays #ffffff and 0px stays 0px. Advanced build tools such as cssnano do those extra optimisations; this tool trades them for speed and predictability."}}, {"@type": "Question", "name": "Can I upload a .css file instead of pasting?", "acceptedAnswer": {"@type": "Answer", "text": "No, there is no upload option. Open the file in any text editor, select all, copy, and paste into the box. For very large files you can minify section by section, although pasting a whole typical stylesheet at once works fine."}}, {"@type": "Question", "name": "Does the tool show how many bytes I saved?", "acceptedAnswer": {"@type": "Answer", "text": "No, it does not display original size, minified size, or a percentage. To measure the saving, paste the before and after versions into a character counter, or check the file sizes in your editor or operating system after saving both."}}, {"@type": "Question", "name": "How much smaller will my CSS become?", "acceptedAnswer": {"@type": "Answer", "text": "Hand-written CSS with comments and generous indentation typically shrinks by about 15 to 35 percent. A heavily commented teaching stylesheet can shrink more, while CSS that is already compact may barely change. The saving depends entirely on how much whitespace and commentary your source contains."}}, {"@type": "Question", "name": "Is minified CSS still editable?", "acceptedAnswer": {"@type": "Answer", "text": "Technically yes, practically no. It becomes one long line that is painful to read and risky to change. Treat it as a build product: keep the readable source, edit that, and re-minify for every release instead of patching the minified file."}}, {"@type": "Question", "name": "Do I still need gzip or Brotli if I minify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, they stack. Minification removes characters the browser does not need; gzip or Brotli, applied by your server or CDN, then compresses what remains for transfer. Together they commonly cut the transferred size by 70 percent or more compared with the raw source file."}}, {"@type": "Question", "name": "What does the Beautify CSS button do?", "acceptedAnswer": {"@type": "Answer", "text": "It does the opposite formatting job: it puts each declaration on its own line with indentation, so a cramped or minified stylesheet becomes readable again. Note that it also strips comments, so it cannot bring back comments that minification already removed."}}, {"@type": "Question", "name": "Can minifying break my layout?", "acceptedAnswer": {"@type": "Answer", "text": "It can in a few known cases. Spaces around + are removed, which makes calc(100% + 20px) invalid, and semicolons or braces inside quoted text or data URIs can be mangled. Always test the minified file against the original before deploying, especially if your CSS uses calc() heavily."}}, {"@type": "Question", "name": "Are licence comments preserved?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every comment is removed, including /*! ... */ licence banners that some minifiers keep. If a library you use requires its licence notice to stay in the file, paste that notice back at the top of the minified output yourself."}}]}]}
 </script>
 </head>
 <body>
@@ -205,7 +85,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

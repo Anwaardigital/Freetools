@@ -33,127 +33,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/image-to-text.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Image to Text (OCR)",
-      "url": "https://freetools.anwaardigital.com/tools/image-to-text.html",
-      "description": "Extract text from images with free OCR. Upload a photo or screenshot and copy the text — English and Urdu supported.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this image to text tool free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Extracting text, copying it and running the tool as many times as you like are all free, with no sign-up, no account and no watermark on the result."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is OCR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "OCR stands for optical character recognition: software that looks at the pixels of an image, recognises the shapes of letters and words, and turns them into real text you can copy, search and edit. It is how a photo of a book page becomes a paragraph in your notes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my image uploaded to a server?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The reading happens locally in your browser with the Tesseract OCR engine. The engine itself is downloaded once from a content delivery network the first time you use the tool, but your image never leaves your device, which makes the tool safe for documents, receipts and ID photos you would not want on someone else's server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which languages can it read?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Three options: English, Urdu, and English + Urdu together for mixed pages. Choose the option that matches your image. It does not offer Arabic, Hindi, Turkish or Persian recognition, even though this page itself is available in those languages — for those scripts the result will be poor or empty."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why is some of the extracted text wrong?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "OCR reads shapes, not meaning, so anything that distorts the shapes causes errors: blur, tilt, shadows, glare, low contrast, decorative fonts and handwriting. A clear, straight, well-lit image of printed text gives the best result. Always check the output before using it, especially numbers, names and dates, where one wrong character changes everything."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it work on handwriting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Poorly. Printed text works well, neat handwriting sometimes works, and messy handwriting rarely works. If you must try handwriting, use a sharp, straight photo, short lines and the correct language setting, and expect to correct the result by hand afterwards."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What kinds of images work best?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Screenshots and scans of printed text work best because the letters are crisp and evenly lit. Photos work well too when taken straight-on, in good light, with the text filling most of the frame. Curved book spines, wrinkled paper, reflections on glossy pages and text photographed at a steep angle all reduce accuracy."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does the first run take longer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The first time you press Extract Text, your browser downloads the OCR engine — about 10 MB — from a CDN, and the status line shows the loading progress. After that the engine is cached by the browser, so later runs start recognising much sooner. A slow connection makes that first download the slowest part of the whole process."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I extract text from a PDF or from several images at once?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. This tool reads one image at a time — a photo, screenshot or scan in an image format. For a PDF that already contains selectable text, use the PDF to Word tool instead. For a scanned PDF, save or screenshot each page as an image and run the pages through this tool one by one."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the status line mean while it works?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It reports the engine's progress: loading stages first, then recognising with a percentage. When it finishes it either confirms that text was extracted and reminds you to check it, or tells you no text was found and suggests a clearer photo with better lighting. If something fails, the error message appears there too."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I edit the extracted text in the box?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The result box is read-only, so you cannot type into it. Press Copy Text and paste the result into your own document, note or editor, where you can correct mistakes, restore line breaks and format it as you like. Copying first also protects the result if you run the tool again on another image."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What should I do if no text is found?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Retake or re-prepare the image: straighten it, move closer so the text is larger, improve the light, and remove shadows and glare. Check that the language setting matches the script in the image. If the text is very small in a large photo, crop to the text area and try again — the engine reads what you give it, so giving it less clutter helps."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Image to Text (OCR)", "url": "https://freetools.anwaardigital.com/tools/image-to-text.html", "description": "Extract text from images with free OCR. Upload a photo or screenshot and copy the text — English and Urdu supported.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this image to text tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Extracting text, copying it and running the tool as many times as you like are all free, with no sign-up, no account and no watermark on the result."}}, {"@type": "Question", "name": "What is OCR?", "acceptedAnswer": {"@type": "Answer", "text": "OCR stands for optical character recognition: software that looks at the pixels of an image, recognises the shapes of letters and words, and turns them into real text you can copy, search and edit. It is how a photo of a book page becomes a paragraph in your notes."}}, {"@type": "Question", "name": "Is my image uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The reading happens locally in your browser with the Tesseract OCR engine. The engine itself is downloaded once from a content delivery network the first time you use the tool, but your image never leaves your device, which makes the tool safe for documents, receipts and ID photos you would not want on someone else's server."}}, {"@type": "Question", "name": "Which languages can it read?", "acceptedAnswer": {"@type": "Answer", "text": "Three options: English, Urdu, and English + Urdu together for mixed pages. Choose the option that matches your image. It does not offer Arabic, Hindi, Turkish or Persian recognition, even though this page itself is available in those languages — for those scripts the result will be poor or empty."}}, {"@type": "Question", "name": "Why is some of the extracted text wrong?", "acceptedAnswer": {"@type": "Answer", "text": "OCR reads shapes, not meaning, so anything that distorts the shapes causes errors: blur, tilt, shadows, glare, low contrast, decorative fonts and handwriting. A clear, straight, well-lit image of printed text gives the best result. Always check the output before using it, especially numbers, names and dates, where one wrong character changes everything."}}, {"@type": "Question", "name": "Does it work on handwriting?", "acceptedAnswer": {"@type": "Answer", "text": "Poorly. Printed text works well, neat handwriting sometimes works, and messy handwriting rarely works. If you must try handwriting, use a sharp, straight photo, short lines and the correct language setting, and expect to correct the result by hand afterwards."}}, {"@type": "Question", "name": "What kinds of images work best?", "acceptedAnswer": {"@type": "Answer", "text": "Screenshots and scans of printed text work best because the letters are crisp and evenly lit. Photos work well too when taken straight-on, in good light, with the text filling most of the frame. Curved book spines, wrinkled paper, reflections on glossy pages and text photographed at a steep angle all reduce accuracy."}}, {"@type": "Question", "name": "Why does the first run take longer?", "acceptedAnswer": {"@type": "Answer", "text": "The first time you press Extract Text, your browser downloads the OCR engine — about 10 MB — from a CDN, and the status line shows the loading progress. After that the engine is cached by the browser, so later runs start recognising much sooner. A slow connection makes that first download the slowest part of the whole process."}}, {"@type": "Question", "name": "Can I extract text from a PDF or from several images at once?", "acceptedAnswer": {"@type": "Answer", "text": "No. This tool reads one image at a time — a photo, screenshot or scan in an image format. For a PDF that already contains selectable text, use the PDF to Word tool instead. For a scanned PDF, save or screenshot each page as an image and run the pages through this tool one by one."}}, {"@type": "Question", "name": "What does the status line mean while it works?", "acceptedAnswer": {"@type": "Answer", "text": "It reports the engine's progress: loading stages first, then recognising with a percentage. When it finishes it either confirms that text was extracted and reminds you to check it, or tells you no text was found and suggests a clearer photo with better lighting. If something fails, the error message appears there too."}}, {"@type": "Question", "name": "Can I edit the extracted text in the box?", "acceptedAnswer": {"@type": "Answer", "text": "The result box is read-only, so you cannot type into it. Press Copy Text and paste the result into your own document, note or editor, where you can correct mistakes, restore line breaks and format it as you like. Copying first also protects the result if you run the tool again on another image."}}, {"@type": "Question", "name": "What should I do if no text is found?", "acceptedAnswer": {"@type": "Answer", "text": "Retake or re-prepare the image: straighten it, move closer so the text is larger, improve the light, and remove shadows and glare. Check that the language setting matches the script in the image. If the text is very small in a large photo, crop to the text area and try again — the engine reads what you give it, so giving it less clutter helps."}}]}]}
 </script>
 </head>
 <body>
@@ -213,7 +93,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

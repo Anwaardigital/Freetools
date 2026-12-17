@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/js-minifier.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "JS Minifier",
-      "url": "https://freetools.anwaardigital.com/tools/js-minifier.html",
-      "description": "Compress JavaScript files with our free JS minifier. Smaller files mean faster-loading websites. No signup needed. Try free now! Runs fully in your browser.",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-              {
-                      "@type": "Question",
-                      "name": "Is it really free?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. Minify as many scripts as you like."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Is my data private?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Absolutely. All processing happens locally in your browser. Your code is never uploaded to any server, which makes the tool safe even for unreleased or commercial scripts."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "What exactly does this minifier remove?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "It removes block comments (/* ... */), line comments that occupy their own line, blank lines and indentation, and unnecessary spaces around operators and punctuation such as { } ( ) ; , = + - and similar symbols. It does not rename variables, remove dead code or restructure your program."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "How much smaller will my file get?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Typical savings are 20–40%, depending on how heavily commented and formatted the original is. A well-commented 100 KB file often drops to 60–70 KB. Combine minification with gzip or Brotli compression on your server, which shrinks text files by a further 60–70%, for the smallest possible download."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Can I upload a .js file or download the result?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "This tool is paste-in, copy-out: paste code into the top box, click Minify JS (basic), then use Copy Result and paste into your own .min.js file. There is no upload or download button, which keeps the tool simple and your code entirely on your device."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Are there options to keep comments or line breaks?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "No. The tool applies one conservative recipe — strip comments, collapse whitespace, tighten spacing — with no checkboxes to configure. If you need fine-grained control, licence-comment preservation or source maps, use a build tool such as Terser or esbuild in your project pipeline."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Is it safe to minify any JavaScript?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "It is safe for ordinary scripts, but it is a text-based minifier, not a full parser, so a few patterns need care: comment-like sequences inside strings, regular-expression literals, and code that relies on automatic semicolon insertion. Always test the minified file in a browser before deploying it, and keep your original source as the master copy."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Why did a // comment survive minification?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "By design, only line comments that stand on their own line are removed. A // comment trailing after code on the same line is left in place, because blindly deleting everything after // would also destroy web addresses and other text inside strings. Remove trailing comments yourself if you want them gone."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Should I minify during development?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "No — develop with readable, commented source files and minify only for production deployment. Debugging minified code is painful because everything sits on a few giant lines. If you need to debug production, use source maps from a proper build pipeline instead."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "What is the difference between minifying and obfuscating?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Minification only removes what the browser does not need; the logic, names and structure stay recognisable. Obfuscation deliberately scrambles names and control flow to make code hard to read. This tool minifies only — it offers no protection against someone reading your code, and neither does any client-side technique."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "Does minification make my code run faster?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Mainly it makes the code arrive faster: fewer bytes to download, especially on mobile networks, and slightly less parsing work. Once loaded, minified and original code run at the same speed, because the instructions are identical. For runtime speed, the algorithm matters, not the formatting."
-                      }
-              },
-              {
-                      "@type": "Question",
-                      "name": "When should I use Terser or esbuild instead?",
-                      "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Use a build tool when your project has many files or modules, when you want variable-name shortening and dead-code removal for an extra 10–20% saving, or when you need source maps. This online tool is ideal for quick one-off minification of a single small script without installing anything."
-                      }
-              }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "JS Minifier", "url": "https://freetools.anwaardigital.com/tools/js-minifier.html", "description": "Compress JavaScript files with our free JS minifier. Smaller files mean faster-loading websites. No signup needed. Try free now! Runs fully in your browser.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — every tool on this site is 100% free with no limits, no signup and no watermarks. Minify as many scripts as you like."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. All processing happens locally in your browser. Your code is never uploaded to any server, which makes the tool safe even for unreleased or commercial scripts."}}, {"@type": "Question", "name": "What exactly does this minifier remove?", "acceptedAnswer": {"@type": "Answer", "text": "It removes block comments (/* ... */), line comments that occupy their own line, blank lines and indentation, and unnecessary spaces around operators and punctuation such as { } ( ) ; , = + - and similar symbols. It does not rename variables, remove dead code or restructure your program."}}, {"@type": "Question", "name": "How much smaller will my file get?", "acceptedAnswer": {"@type": "Answer", "text": "Typical savings are 20–40%, depending on how heavily commented and formatted the original is. A well-commented 100 KB file often drops to 60–70 KB. Combine minification with gzip or Brotli compression on your server, which shrinks text files by a further 60–70%, for the smallest possible download."}}, {"@type": "Question", "name": "Can I upload a .js file or download the result?", "acceptedAnswer": {"@type": "Answer", "text": "This tool is paste-in, copy-out: paste code into the top box, click Minify JS (basic), then use Copy Result and paste into your own .min.js file. There is no upload or download button, which keeps the tool simple and your code entirely on your device."}}, {"@type": "Question", "name": "Are there options to keep comments or line breaks?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tool applies one conservative recipe — strip comments, collapse whitespace, tighten spacing — with no checkboxes to configure. If you need fine-grained control, licence-comment preservation or source maps, use a build tool such as Terser or esbuild in your project pipeline."}}, {"@type": "Question", "name": "Is it safe to minify any JavaScript?", "acceptedAnswer": {"@type": "Answer", "text": "It is safe for ordinary scripts, but it is a text-based minifier, not a full parser, so a few patterns need care: comment-like sequences inside strings, regular-expression literals, and code that relies on automatic semicolon insertion. Always test the minified file in a browser before deploying it, and keep your original source as the master copy."}}, {"@type": "Question", "name": "Why did a // comment survive minification?", "acceptedAnswer": {"@type": "Answer", "text": "By design, only line comments that stand on their own line are removed. A // comment trailing after code on the same line is left in place, because blindly deleting everything after // would also destroy web addresses and other text inside strings. Remove trailing comments yourself if you want them gone."}}, {"@type": "Question", "name": "Should I minify during development?", "acceptedAnswer": {"@type": "Answer", "text": "No — develop with readable, commented source files and minify only for production deployment. Debugging minified code is painful because everything sits on a few giant lines. If you need to debug production, use source maps from a proper build pipeline instead."}}, {"@type": "Question", "name": "What is the difference between minifying and obfuscating?", "acceptedAnswer": {"@type": "Answer", "text": "Minification only removes what the browser does not need; the logic, names and structure stay recognisable. Obfuscation deliberately scrambles names and control flow to make code hard to read. This tool minifies only — it offers no protection against someone reading your code, and neither does any client-side technique."}}, {"@type": "Question", "name": "Does minification make my code run faster?", "acceptedAnswer": {"@type": "Answer", "text": "Mainly it makes the code arrive faster: fewer bytes to download, especially on mobile networks, and slightly less parsing work. Once loaded, minified and original code run at the same speed, because the instructions are identical. For runtime speed, the algorithm matters, not the formatting."}}, {"@type": "Question", "name": "When should I use Terser or esbuild instead?", "acceptedAnswer": {"@type": "Answer", "text": "Use a build tool when your project has many files or modules, when you want variable-name shortening and dead-code removal for an extra 10–20% saving, or when you need source maps. This online tool is ideal for quick one-off minification of a single small script without installing anything."}}]}]}
 </script>
 </head>
 <body>
@@ -217,7 +97,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/contrast-checker.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Contrast Checker",
-      "url": "https://freetools.anwaardigital.com/tools/contrast-checker.html",
-      "description": "Check WCAG text contrast ratios for accessibility with our free contrast checker. Pass AA and AAA compliance easily. Try free now! Works on any device.",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this contrast checker really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. It is completely free with no limits, no sign-up and no watermark. You can test as many colour pairs as you like, and the ratio updates instantly on the same page while you move the pickers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The colours you pick are processed entirely in your browser. Nothing is uploaded, stored or logged, and there is no account. The calculation is simple arithmetic on two hex values, so the tool even keeps working offline after the page has loaded."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a contrast ratio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is a number from 1:1 to 21:1 describing how much brighter one colour is than the other. Identical colours give 1:1 and invisible text; pure black on pure white gives the maximum 21:1. This page opens with white on blue (#2563eb), which measures 5.17:1."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do WCAG AA and AAA mean here?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "WCAG is the Web Content Accessibility Guidelines. In this tool, AA for normal text passes at 4.5:1 or more, and the stricter AAA passes at 7:1 or more. AA is the level most laws and audits expect; AAA is the comfortable gold standard for body text."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the tool judge large text separately?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. It shows only the normal-text verdicts: AA at 4.5:1 and AAA at 7:1. WCAG itself allows large text (at least 18pt, or 14pt bold) to pass AA at 3:1, so a pair like #949494 on white at 3.03:1 shows FAIL here yet could be acceptable for a big headline. Judge headlines with that in mind."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does #777777 fail but #767676 pass on white?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Because the AA line is sharp. Mid-grey #777777 on white measures 4.48:1, just under 4.5, so it fails. One step darker, #767676, measures 4.54:1 and passes. If your grey text fails, darkening it by a single hex step is often all it takes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does swapping text and background change the ratio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The formula always divides the lighter colour by the darker one, so white text on blue and blue text on white both give 5.17:1. Readability can still feel different — light text on dark backgrounds blooms for some readers — which is why the live preview matters."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "My brand colours fail. What should I do?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You rarely need to abandon them. Darken the text shade or lighten the background tint in small steps until the pair passes; the result usually still reads as your brand. Reserve the original low-contrast pairing for large headlines or decoration, never for body copy, prices or form labels."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I type a hex code instead of picking?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "That depends on your browser's built-in colour panel, which this tool uses. Most desktop browsers show a hex field inside the picker where you can type a value such as #1e40af. On phones the panel may offer only sliders or a palette; in that case pick the closest colour and fine-tune by eye."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the tool suggest a nearest passing colour?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. It reports the ratio and the AA and AAA verdicts, and updates them live while you adjust either picker, but it does not propose a replacement shade. Nudging the darker colour darker, a little at a time, is the reliable manual method."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is passing AA enough for comfortable reading?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AA is a floor, not a comfort target. Body text at exactly 4.5:1 is legal but tiring for many readers, especially older eyes, small screens and bright sunlight. Where the design allows, aim nearer 7:1 for paragraphs; #595959 on white, at 7.00:1, is a good example of grey that reaches AAA."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What about text over photos or gradients?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Test the worst spot, not the average. This tool compares two solid colours, so pick the background colour from the brightest area behind the text if the text is light, or the darkest area if the text is dark. If that worst case passes, the rest will too; if not, add a dark overlay or solid panel behind the text."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Contrast Checker", "url": "https://freetools.anwaardigital.com/tools/contrast-checker.html", "description": "Check WCAG text contrast ratios for accessibility with our free contrast checker. Pass AA and AAA compliance easily. Try free now! Works on any device.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this contrast checker really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free with no limits, no sign-up and no watermark. You can test as many colour pairs as you like, and the ratio updates instantly on the same page while you move the pickers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The colours you pick are processed entirely in your browser. Nothing is uploaded, stored or logged, and there is no account. The calculation is simple arithmetic on two hex values, so the tool even keeps working offline after the page has loaded."}}, {"@type": "Question", "name": "What is a contrast ratio?", "acceptedAnswer": {"@type": "Answer", "text": "It is a number from 1:1 to 21:1 describing how much brighter one colour is than the other. Identical colours give 1:1 and invisible text; pure black on pure white gives the maximum 21:1. This page opens with white on blue (#2563eb), which measures 5.17:1."}}, {"@type": "Question", "name": "What do WCAG AA and AAA mean here?", "acceptedAnswer": {"@type": "Answer", "text": "WCAG is the Web Content Accessibility Guidelines. In this tool, AA for normal text passes at 4.5:1 or more, and the stricter AAA passes at 7:1 or more. AA is the level most laws and audits expect; AAA is the comfortable gold standard for body text."}}, {"@type": "Question", "name": "Does the tool judge large text separately?", "acceptedAnswer": {"@type": "Answer", "text": "No. It shows only the normal-text verdicts: AA at 4.5:1 and AAA at 7:1. WCAG itself allows large text (at least 18pt, or 14pt bold) to pass AA at 3:1, so a pair like #949494 on white at 3.03:1 shows FAIL here yet could be acceptable for a big headline. Judge headlines with that in mind."}}, {"@type": "Question", "name": "Why does #777777 fail but #767676 pass on white?", "acceptedAnswer": {"@type": "Answer", "text": "Because the AA line is sharp. Mid-grey #777777 on white measures 4.48:1, just under 4.5, so it fails. One step darker, #767676, measures 4.54:1 and passes. If your grey text fails, darkening it by a single hex step is often all it takes."}}, {"@type": "Question", "name": "Does swapping text and background change the ratio?", "acceptedAnswer": {"@type": "Answer", "text": "No. The formula always divides the lighter colour by the darker one, so white text on blue and blue text on white both give 5.17:1. Readability can still feel different — light text on dark backgrounds blooms for some readers — which is why the live preview matters."}}, {"@type": "Question", "name": "My brand colours fail. What should I do?", "acceptedAnswer": {"@type": "Answer", "text": "You rarely need to abandon them. Darken the text shade or lighten the background tint in small steps until the pair passes; the result usually still reads as your brand. Reserve the original low-contrast pairing for large headlines or decoration, never for body copy, prices or form labels."}}, {"@type": "Question", "name": "Can I type a hex code instead of picking?", "acceptedAnswer": {"@type": "Answer", "text": "That depends on your browser's built-in colour panel, which this tool uses. Most desktop browsers show a hex field inside the picker where you can type a value such as #1e40af. On phones the panel may offer only sliders or a palette; in that case pick the closest colour and fine-tune by eye."}}, {"@type": "Question", "name": "Does the tool suggest a nearest passing colour?", "acceptedAnswer": {"@type": "Answer", "text": "No. It reports the ratio and the AA and AAA verdicts, and updates them live while you adjust either picker, but it does not propose a replacement shade. Nudging the darker colour darker, a little at a time, is the reliable manual method."}}, {"@type": "Question", "name": "Is passing AA enough for comfortable reading?", "acceptedAnswer": {"@type": "Answer", "text": "AA is a floor, not a comfort target. Body text at exactly 4.5:1 is legal but tiring for many readers, especially older eyes, small screens and bright sunlight. Where the design allows, aim nearer 7:1 for paragraphs; #595959 on white, at 7.00:1, is a good example of grey that reaches AAA."}}, {"@type": "Question", "name": "What about text over photos or gradients?", "acceptedAnswer": {"@type": "Answer", "text": "Test the worst spot, not the average. This tool compares two solid colours, so pick the background colour from the brightest area behind the text if the text is light, or the darkest area if the text is dark. If that worst case passes, the rest will too; if not, add a dark overlay or solid panel behind the text."}}]}]}
 </script>
 </head>
 <body>
@@ -179,7 +59,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
