@@ -33,127 +33,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/barcode-generator.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Barcode Generator",
-      "url": "https://freetools.anwaardigital.com/tools/barcode-generator.html",
-      "description": "Generate barcodes for products, books and inventory: CODE128, EAN-13 and UPC. Download as SVG or PNG. Free, private, runs in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the barcode generator really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can generate as many barcodes as you need, in CODE128, EAN-13 and UPC, and download them as SVG or PNG with no signup, no watermark and no limit. There is no paid tier hiding the useful formats."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data private when I generate a barcode?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The barcode is drawn in your own browser by the open-source JsBarcode library, and your value is never sent to a server. The library itself loads from a content delivery network, which is why you need a connection the first time, but your codes stay on your device."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which barcode format should I choose?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Choose EAN-13 for products sold in shops in most of the world, UPC for retail in North America, and CODE128 for almost everything else: stock labels, asset tags, tickets, file boxes and internal tracking. CODE128 is the safest default when no retailer is dictating the format."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does EAN-13 accept 12 digits when the name says 13?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The thirteenth digit is a check digit calculated from the first twelve, so the tool can work it out for you. Enter 12 digits and the check digit is added automatically, or enter the full 13 if you already have them. The same applies to UPC, which accepts 11 digits and adds the twelfth."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a check digit and why does it matter?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A check digit is a final digit computed from all the others by a fixed formula. When a scanner reads the barcode, it recomputes the formula and compares, so a misread or mistyped digit is caught immediately instead of silently identifying the wrong product. It is the barcode's built-in proofreader."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I invent my own EAN-13 number for my product?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can generate the image, but for selling through shops you normally need a number issued through GS1, the organisation that allocates barcode prefixes by country and company, so your number cannot clash with another product. For internal use only, invented numbers are fine as long as they never leave your business."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I download SVG or PNG?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Download SVG for anything printed, such as labels and packaging, because it is a vector file that stays perfectly sharp at any size. Download PNG for documents, spreadsheets, online listings and presentations, where a ready-made picture is more convenient. Both contain the same barcode."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What bar width should I use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The default width of 2 is a good starting point for ordinary labels. Wider bars, up to 6, suit large labels scanned from further away, while width 1 fits tight spaces but is less forgiving of cheap printing. Whatever you choose, print a test at final size and scan it before a full run."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why did generation fail or show an error?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The usual causes are the wrong number of digits for EAN-13 or UPC, an empty value, or the barcode library failing to load because you are offline or a network filter blocked it. The message under the preview explains which, and the tool deliberately shows an error rather than a fake barcode that would not scan."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can CODE128 encode letters and symbols?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. CODE128 handles letters, digits and common symbols, which is why it is used for stock codes, serial numbers and locations that mix text and numbers. Keep the value reasonably short, because every extra character makes the barcode wider and harder to fit on a small label."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will the barcode scan from a phone screen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Usually yes, if the image is large, sharp and shown at full brightness, but printed labels scan more reliably than screens. For anything important, test with the actual scanner or phone app that will be used in real life, at the distance and lighting of real use."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use these barcodes commercially?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, the images you generate are yours to use on products, labels and documents. The only caution is numbering: retail numbers should come through GS1 so they are unique worldwide. The tool creates the barcode image; it does not register or allocate product numbers."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Barcode Generator", "url": "https://freetools.anwaardigital.com/tools/barcode-generator.html", "description": "Generate barcodes for products, books and inventory: CODE128, EAN-13 and UPC. Download as SVG or PNG. Free, private, runs in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the barcode generator really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can generate as many barcodes as you need, in CODE128, EAN-13 and UPC, and download them as SVG or PNG with no signup, no watermark and no limit. There is no paid tier hiding the useful formats."}}, {"@type": "Question", "name": "Is my data private when I generate a barcode?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The barcode is drawn in your own browser by the open-source JsBarcode library, and your value is never sent to a server. The library itself loads from a content delivery network, which is why you need a connection the first time, but your codes stay on your device."}}, {"@type": "Question", "name": "Which barcode format should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Choose EAN-13 for products sold in shops in most of the world, UPC for retail in North America, and CODE128 for almost everything else: stock labels, asset tags, tickets, file boxes and internal tracking. CODE128 is the safest default when no retailer is dictating the format."}}, {"@type": "Question", "name": "Why does EAN-13 accept 12 digits when the name says 13?", "acceptedAnswer": {"@type": "Answer", "text": "The thirteenth digit is a check digit calculated from the first twelve, so the tool can work it out for you. Enter 12 digits and the check digit is added automatically, or enter the full 13 if you already have them. The same applies to UPC, which accepts 11 digits and adds the twelfth."}}, {"@type": "Question", "name": "What is a check digit and why does it matter?", "acceptedAnswer": {"@type": "Answer", "text": "A check digit is a final digit computed from all the others by a fixed formula. When a scanner reads the barcode, it recomputes the formula and compares, so a misread or mistyped digit is caught immediately instead of silently identifying the wrong product. It is the barcode's built-in proofreader."}}, {"@type": "Question", "name": "Can I invent my own EAN-13 number for my product?", "acceptedAnswer": {"@type": "Answer", "text": "You can generate the image, but for selling through shops you normally need a number issued through GS1, the organisation that allocates barcode prefixes by country and company, so your number cannot clash with another product. For internal use only, invented numbers are fine as long as they never leave your business."}}, {"@type": "Question", "name": "Should I download SVG or PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Download SVG for anything printed, such as labels and packaging, because it is a vector file that stays perfectly sharp at any size. Download PNG for documents, spreadsheets, online listings and presentations, where a ready-made picture is more convenient. Both contain the same barcode."}}, {"@type": "Question", "name": "What bar width should I use?", "acceptedAnswer": {"@type": "Answer", "text": "The default width of 2 is a good starting point for ordinary labels. Wider bars, up to 6, suit large labels scanned from further away, while width 1 fits tight spaces but is less forgiving of cheap printing. Whatever you choose, print a test at final size and scan it before a full run."}}, {"@type": "Question", "name": "Why did generation fail or show an error?", "acceptedAnswer": {"@type": "Answer", "text": "The usual causes are the wrong number of digits for EAN-13 or UPC, an empty value, or the barcode library failing to load because you are offline or a network filter blocked it. The message under the preview explains which, and the tool deliberately shows an error rather than a fake barcode that would not scan."}}, {"@type": "Question", "name": "Can CODE128 encode letters and symbols?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. CODE128 handles letters, digits and common symbols, which is why it is used for stock codes, serial numbers and locations that mix text and numbers. Keep the value reasonably short, because every extra character makes the barcode wider and harder to fit on a small label."}}, {"@type": "Question", "name": "Will the barcode scan from a phone screen?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes, if the image is large, sharp and shown at full brightness, but printed labels scan more reliably than screens. For anything important, test with the actual scanner or phone app that will be used in real life, at the distance and lighting of real use."}}, {"@type": "Question", "name": "Can I use these barcodes commercially?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the images you generate are yours to use on products, labels and documents. The only caution is numbering: retail numbers should come through GS1 so they are unique worldwide. The tool creates the barcode image; it does not register or allocate product numbers."}}]}]}
 </script>
 </head>
 <body>
@@ -247,7 +127,7 @@ window.addEventListener('load',gen);
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup, no tracking — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

@@ -34,127 +34,7 @@
 <link rel="alternate" hreflang="x-default" href="https://freetools.anwaardigital.com/tools/age-calculator.html">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Age Calculator",
-      "url": "https://freetools.anwaardigital.com/tools/age-calculator.html",
-      "description": "Calculate your exact age in years, months and days with our free age calculator — plus total days lived. Private, no signup needed. Try free now! Unlimited use.",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is this age calculator really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The tool is completely free with no limits, no sign-up and no watermark. You can calculate as many birth dates as you like, for yourself or for other people, and the result is shown instantly on the same page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my date of birth private?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The calculation runs entirely in your browser using JavaScript date arithmetic. Your birth date is never uploaded, stored or logged, which matters because a date of birth is sensitive personal data. You can even disconnect from the internet after the page loads and it will still work."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What exactly does the result show?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Three things: your age today broken into completed years, months and days; the total number of days you have lived; and a countdown in days to your next birthday. For example, someone born on 15 June 2000 was 26 years, 5 months and 26 days old on 11 December 2026, with 9,675 days lived."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I calculate age as of a past or future date?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Not directly — this tool always calculates age as of today, using your device's current date, and it has only one birth-date field. Entering a future date as a “birth date” produces meaningless negative numbers, so do not use it that way. For a past or future reference date, count from today's result or use a date-difference tool."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does the years, months and days breakdown work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It works like subtraction on a calendar. The tool subtracts the birth year, month and day from today's, and borrows when needed: if today's day number is smaller than the birth day, it borrows the days of last month; if today's month is smaller than the birth month, it borrows twelve months from the year. That is why the months figure is always between 0 and 11."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is the total days lived counted?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is the straight difference between your birth date and now, divided into whole days. Because the birth date is read at midnight and “now” includes the current time, the count can differ by one day depending on your time zone and the time of day you calculate. Treat the last day as approximate rather than legally exact."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "I was born on 29 February. When does my age change?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In a non-leap year there is no 29 February, so the calendar rolls your birthday forward to 1 March. Someone born on 29 February 2000 therefore turned 26 on 1 March 2026 in this calculator, not on 28 February. Some legal systems use 28 February instead, so check the rule that applies to your document."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does my result differ by a day from another calculator?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Usually because of time zones and rounding. This tool compares your birth date at midnight with the current moment on your device, while another calculator may compare two midnights or count both end dates inclusively. A one-day difference in total days is normal; the years figure only changes on your birthday itself."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens on my birthday itself?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your years figure increases on the birthday, and the months and days reset to zero. The “next birthday in” countdown, however, already points to next year's birthday, so on the day itself it shows roughly a full year — about 365 days — rather than zero. That is expected behaviour, not an error."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use this for official forms and eligibility?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, as a reliable check: enter the birth date exactly as printed on the identity document and read the completed years. But remember that some authorities define “attained 18” or an age limit “as of” a fixed cut-off date, which this today-based tool cannot reproduce. For exams, licences and pensions, confirm the cut-off rule with the authority."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why did I get a strange result with negative days?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "This happens for birthdays on the 29th, 30th or 31st when the borrowed month is shorter. For example, someone born on 31 January checked on 1 March can briefly show a negative days figure, because February has fewer days than the borrowed amount. The years and total-days figures stay correct; re-check a day or two later for a clean breakdown."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it show weeks, hours or the weekday I was born?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The tool deliberately shows only the years-months-days breakdown, total days lived and days to the next birthday. You can derive the rest yourself: divide total days by seven for weeks (9,675 days is 1,382 weeks and 1 day) or multiply by 24 for approximate hours lived (232,200 hours in that example)."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Age Calculator", "url": "https://freetools.anwaardigital.com/tools/age-calculator.html", "description": "Calculate your exact age in years, months and days with our free age calculator — plus total days lived. Private, no signup needed. Try free now! Unlimited use.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this age calculator really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The tool is completely free with no limits, no sign-up and no watermark. You can calculate as many birth dates as you like, for yourself or for other people, and the result is shown instantly on the same page."}}, {"@type": "Question", "name": "Is my date of birth private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The calculation runs entirely in your browser using JavaScript date arithmetic. Your birth date is never uploaded, stored or logged, which matters because a date of birth is sensitive personal data. You can even disconnect from the internet after the page loads and it will still work."}}, {"@type": "Question", "name": "What exactly does the result show?", "acceptedAnswer": {"@type": "Answer", "text": "Three things: your age today broken into completed years, months and days; the total number of days you have lived; and a countdown in days to your next birthday. For example, someone born on 15 June 2000 was 26 years, 5 months and 26 days old on 11 December 2026, with 9,675 days lived."}}, {"@type": "Question", "name": "Can I calculate age as of a past or future date?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly — this tool always calculates age as of today, using your device's current date, and it has only one birth-date field. Entering a future date as a “birth date” produces meaningless negative numbers, so do not use it that way. For a past or future reference date, count from today's result or use a date-difference tool."}}, {"@type": "Question", "name": "How does the years, months and days breakdown work?", "acceptedAnswer": {"@type": "Answer", "text": "It works like subtraction on a calendar. The tool subtracts the birth year, month and day from today's, and borrows when needed: if today's day number is smaller than the birth day, it borrows the days of last month; if today's month is smaller than the birth month, it borrows twelve months from the year. That is why the months figure is always between 0 and 11."}}, {"@type": "Question", "name": "How is the total days lived counted?", "acceptedAnswer": {"@type": "Answer", "text": "It is the straight difference between your birth date and now, divided into whole days. Because the birth date is read at midnight and “now” includes the current time, the count can differ by one day depending on your time zone and the time of day you calculate. Treat the last day as approximate rather than legally exact."}}, {"@type": "Question", "name": "I was born on 29 February. When does my age change?", "acceptedAnswer": {"@type": "Answer", "text": "In a non-leap year there is no 29 February, so the calendar rolls your birthday forward to 1 March. Someone born on 29 February 2000 therefore turned 26 on 1 March 2026 in this calculator, not on 28 February. Some legal systems use 28 February instead, so check the rule that applies to your document."}}, {"@type": "Question", "name": "Why does my result differ by a day from another calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Usually because of time zones and rounding. This tool compares your birth date at midnight with the current moment on your device, while another calculator may compare two midnights or count both end dates inclusively. A one-day difference in total days is normal; the years figure only changes on your birthday itself."}}, {"@type": "Question", "name": "What happens on my birthday itself?", "acceptedAnswer": {"@type": "Answer", "text": "Your years figure increases on the birthday, and the months and days reset to zero. The “next birthday in” countdown, however, already points to next year's birthday, so on the day itself it shows roughly a full year — about 365 days — rather than zero. That is expected behaviour, not an error."}}, {"@type": "Question", "name": "Can I use this for official forms and eligibility?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as a reliable check: enter the birth date exactly as printed on the identity document and read the completed years. But remember that some authorities define “attained 18” or an age limit “as of” a fixed cut-off date, which this today-based tool cannot reproduce. For exams, licences and pensions, confirm the cut-off rule with the authority."}}, {"@type": "Question", "name": "Why did I get a strange result with negative days?", "acceptedAnswer": {"@type": "Answer", "text": "This happens for birthdays on the 29th, 30th or 31st when the borrowed month is shorter. For example, someone born on 31 January checked on 1 March can briefly show a negative days figure, because February has fewer days than the borrowed amount. The years and total-days figures stay correct; re-check a day or two later for a clean breakdown."}}, {"@type": "Question", "name": "Does it show weeks, hours or the weekday I was born?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tool deliberately shows only the years-months-days breakdown, total days lived and days to the next birthday. You can derive the rest yourself: divide total days by seven for weeks (9,675 days is 1,382 weeks and 1 day) or multiply by 24 for approximate hours lived (232,200 hours in that example)."}}]}]}
 </script>
 </head>
 <body>
@@ -179,7 +59,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
 <div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>

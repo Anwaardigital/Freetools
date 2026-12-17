@@ -65,128 +65,7 @@ body.dark .t-note{background:#451a03}
 body.dark .t-swatch{background:#0f172a}
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Average Color Finder",
-      "url": "https://freetools.anwaardigital.com/tools/average-color-finder.html",
-      "description": "Upload or drop any image to find its average color and dominant colors with HEX, RGB and HSL codes. Click to copy, download the palette — free, private, in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the average color finder free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Extracting colors, copying codes and downloading palettes are all free, with no sign-up and no limit on how many images you process."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my image uploaded anywhere?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The image is drawn onto a canvas inside your browser and the pixels are read locally. Nothing is sent to a server, which makes it safe for private photos and client work."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the average color of an image?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is the mean of every pixel: add up all the red values, all the green values and all the blue values, then divide by the number of pixels. The result is the single color the image would become if you blurred it completely."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are dominant colors?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dominant colors are the color families that cover the largest share of the image. The tool groups similar pixels together and lists the eight biggest groups, each shown as its own average with a percentage of the image it covers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does the average look grey or muddy?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Because opposite colors cancel out. A photo with blue sky and orange sunset averages toward grey-brown, even though neither color is grey. That is exactly when the dominant colors are more useful than the single average."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which image formats work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Anything your browser can display: PNG, JPG, WebP, GIF, BMP and AVIF in most browsers. The first frame of an animated GIF is used. Very large images are sampled down for speed, which barely changes the result."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are transparent pixels handled?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pixels that are almost fully transparent are ignored, so a logo with a transparent background gives the average of the logo itself, not a mix with invisible black or white. Semi-transparent pixels count at their stored color."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do HEX, RGB and HSL mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They are three ways to write the same color. HEX (#2563EB) is the web standard, RGB lists red, green and blue amounts from 0 to 255, and HSL describes hue, saturation and lightness, which is easier to adjust by hand."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I paste an image instead of uploading?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Copy an image anywhere — a screenshot, a browser picture — then press Ctrl+V on this page. The pasted image is processed exactly like a dropped or chosen file."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What can I use the average color for?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Designers use it for loading placeholders, matching backgrounds behind images, theme colors for cards and headers, and picking text colors that sit comfortably on a photo. It is also a quick way to describe an image's overall tone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why sample down large images?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A 6000×4000 photo has 24 million pixels; reading all of them is slow and changes the average by almost nothing. The tool scales the longest side to 300 pixels before sampling, keeping results accurate and instant."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I download the palette?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The TXT file lists the average and dominant colors with HEX, RGB and HSL codes. The PNG is a visual strip with each color, its HEX code and its share — handy for sharing with a client or team."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Average Color Finder", "url": "https://freetools.anwaardigital.com/tools/average-color-finder.html", "description": "Upload or drop any image to find its average color and dominant colors with HEX, RGB and HSL codes. Click to copy, download the palette — free, private, in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the average color finder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Extracting colors, copying codes and downloading palettes are all free, with no sign-up and no limit on how many images you process."}}, {"@type": "Question", "name": "Is my image uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The image is drawn onto a canvas inside your browser and the pixels are read locally. Nothing is sent to a server, which makes it safe for private photos and client work."}}, {"@type": "Question", "name": "What is the average color of an image?", "acceptedAnswer": {"@type": "Answer", "text": "It is the mean of every pixel: add up all the red values, all the green values and all the blue values, then divide by the number of pixels. The result is the single color the image would become if you blurred it completely."}}, {"@type": "Question", "name": "What are dominant colors?", "acceptedAnswer": {"@type": "Answer", "text": "Dominant colors are the color families that cover the largest share of the image. The tool groups similar pixels together and lists the eight biggest groups, each shown as its own average with a percentage of the image it covers."}}, {"@type": "Question", "name": "Why does the average look grey or muddy?", "acceptedAnswer": {"@type": "Answer", "text": "Because opposite colors cancel out. A photo with blue sky and orange sunset averages toward grey-brown, even though neither color is grey. That is exactly when the dominant colors are more useful than the single average."}}, {"@type": "Question", "name": "Which image formats work?", "acceptedAnswer": {"@type": "Answer", "text": "Anything your browser can display: PNG, JPG, WebP, GIF, BMP and AVIF in most browsers. The first frame of an animated GIF is used. Very large images are sampled down for speed, which barely changes the result."}}, {"@type": "Question", "name": "How are transparent pixels handled?", "acceptedAnswer": {"@type": "Answer", "text": "Pixels that are almost fully transparent are ignored, so a logo with a transparent background gives the average of the logo itself, not a mix with invisible black or white. Semi-transparent pixels count at their stored color."}}, {"@type": "Question", "name": "What do HEX, RGB and HSL mean?", "acceptedAnswer": {"@type": "Answer", "text": "They are three ways to write the same color. HEX (#2563EB) is the web standard, RGB lists red, green and blue amounts from 0 to 255, and HSL describes hue, saturation and lightness, which is easier to adjust by hand."}}, {"@type": "Question", "name": "Can I paste an image instead of uploading?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy an image anywhere — a screenshot, a browser picture — then press Ctrl+V on this page. The pasted image is processed exactly like a dropped or chosen file."}}, {"@type": "Question", "name": "What can I use the average color for?", "acceptedAnswer": {"@type": "Answer", "text": "Designers use it for loading placeholders, matching backgrounds behind images, theme colors for cards and headers, and picking text colors that sit comfortably on a photo. It is also a quick way to describe an image's overall tone."}}, {"@type": "Question", "name": "Why sample down large images?", "acceptedAnswer": {"@type": "Answer", "text": "A 6000×4000 photo has 24 million pixels; reading all of them is slow and changes the average by almost nothing. The tool scales the longest side to 300 pixels before sampling, keeping results accurate and instant."}}, {"@type": "Question", "name": "Can I download the palette?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The TXT file lists the average and dominant colors with HEX, RGB and HSL codes. The PNG is a visual strip with each color, its HEX code and its share — handy for sharing with a client or team."}}]}]}
 </script>
 </head>
 <body>
@@ -271,8 +150,8 @@ body.dark .t-swatch{background:#0f172a}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>

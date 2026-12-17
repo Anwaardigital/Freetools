@@ -65,128 +65,7 @@ body.dark .t-note{background:#451a03}
 body.dark .t-swatch{background:#0f172a}
 </style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Binary Converter",
-      "url": "https://freetools.anwaardigital.com/tools/binary-converter.html",
-      "description": "Convert text to binary and binary to text live, plus decimal, binary, octal and hex number conversion with big-number support. Free, private — runs in your browser.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "browserRequirements": "Requires JavaScript",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is the binary converter free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Text conversion, number-base conversion and copying are all free, with no sign-up and no length limit on the text or the numbers you convert."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my text uploaded anywhere?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. All conversion happens in your browser with JavaScript. Your text and numbers are never sent to a server, stored, or shared."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does text become binary?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The text is first encoded as UTF-8 bytes — the standard encoding of the web — and each byte is written as eight bits. The letter H is byte 72, which is 01001000 in binary. Characters beyond English simply use more bytes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why 8 bits per character?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Eight bits make one byte, the basic unit of computer storage, with 256 possible values. Plain English letters fit in one byte each; Urdu, Arabic, Hindi and emoji need two to four bytes in UTF-8, and the tool handles that automatically."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why must the bit count be a multiple of 8?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Because text is stored in whole bytes. If your binary has, say, 20 bits, it cannot be split into complete bytes, so something was lost or added while copying. The tool tells you the exact count so you can fix it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between binary, octal and hex?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They are different bases for writing the same number. Binary uses 2 digits (0–1), octal uses 8 (0–7), decimal uses 10, and hexadecimal uses 16 (0–9 and A–F). Hex is popular because one hex digit is exactly four bits."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How large a number can I convert?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Practically unlimited. The number converter uses JavaScript BigInt arithmetic, so a 200-digit decimal converts to binary exactly, digit for digit, with no rounding — unlike ordinary calculator arithmetic that stops being exact after about 16 digits."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I convert negative numbers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Put a minus sign at the front of the value in any field and the other bases show the same negative number. This is the mathematical sign-and-magnitude form, not two's complement, which depends on a fixed bit width."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the grouped bits under the fields?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The binary value split into groups of four bits, counted from the right. Grouping makes long binary readable and converts neatly to hex: each group of four bits is one hex digit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does my decoded text show an error?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The bytes you entered are not valid UTF-8. That happens when binary was copied incompletely, came from a file rather than text, or was produced with a different encoding. Check the source and make sure every byte is complete."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it work with Urdu, Arabic or emoji?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Because the converter works on UTF-8 bytes, any text your browser can display converts correctly — Urdu and Arabic script, Hindi, Turkish, Chinese, and emoji included. Decoding returns the exact original characters."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is binary used for?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Everything digital: processors store numbers in binary, files are bytes of bits, and network protocols pack data into bit fields. Programmers read binary and hex when debugging memory, permissions, colors and low-level formats."
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Binary Converter", "url": "https://freetools.anwaardigital.com/tools/binary-converter.html", "description": "Convert text to binary and binary to text live, plus decimal, binary, octal and hex number conversion with big-number support. Free, private — runs in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "author": {"@type": "Person", "name": "Malik Muhammad Anwaar", "jobTitle": "Founder, Anwaar Digital", "url": "https://anwaardigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Anwaar Digital", "url": "https://anwaardigital.com/", "founder": {"@type": "Person", "name": "Malik Muhammad Anwaar"}, "logo": "https://anwaardigital.com/anwaar-icon-512.png", "sameAs": ["https://anwaardigital.com/", "https://cybersechub.anwaardigital.com/", "https://globalstream.anwaardigital.com/", "https://github.com/Anwaardigital"]}, "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Anwaar Free Tools", "url": "https://freetools.anwaardigital.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the binary converter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Text conversion, number-base conversion and copying are all free, with no sign-up and no length limit on the text or the numbers you convert."}}, {"@type": "Question", "name": "Is my text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. All conversion happens in your browser with JavaScript. Your text and numbers are never sent to a server, stored, or shared."}}, {"@type": "Question", "name": "How does text become binary?", "acceptedAnswer": {"@type": "Answer", "text": "The text is first encoded as UTF-8 bytes — the standard encoding of the web — and each byte is written as eight bits. The letter H is byte 72, which is 01001000 in binary. Characters beyond English simply use more bytes."}}, {"@type": "Question", "name": "Why 8 bits per character?", "acceptedAnswer": {"@type": "Answer", "text": "Eight bits make one byte, the basic unit of computer storage, with 256 possible values. Plain English letters fit in one byte each; Urdu, Arabic, Hindi and emoji need two to four bytes in UTF-8, and the tool handles that automatically."}}, {"@type": "Question", "name": "Why must the bit count be a multiple of 8?", "acceptedAnswer": {"@type": "Answer", "text": "Because text is stored in whole bytes. If your binary has, say, 20 bits, it cannot be split into complete bytes, so something was lost or added while copying. The tool tells you the exact count so you can fix it."}}, {"@type": "Question", "name": "What is the difference between binary, octal and hex?", "acceptedAnswer": {"@type": "Answer", "text": "They are different bases for writing the same number. Binary uses 2 digits (0–1), octal uses 8 (0–7), decimal uses 10, and hexadecimal uses 16 (0–9 and A–F). Hex is popular because one hex digit is exactly four bits."}}, {"@type": "Question", "name": "How large a number can I convert?", "acceptedAnswer": {"@type": "Answer", "text": "Practically unlimited. The number converter uses JavaScript BigInt arithmetic, so a 200-digit decimal converts to binary exactly, digit for digit, with no rounding — unlike ordinary calculator arithmetic that stops being exact after about 16 digits."}}, {"@type": "Question", "name": "Can I convert negative numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Put a minus sign at the front of the value in any field and the other bases show the same negative number. This is the mathematical sign-and-magnitude form, not two's complement, which depends on a fixed bit width."}}, {"@type": "Question", "name": "What are the grouped bits under the fields?", "acceptedAnswer": {"@type": "Answer", "text": "The binary value split into groups of four bits, counted from the right. Grouping makes long binary readable and converts neatly to hex: each group of four bits is one hex digit."}}, {"@type": "Question", "name": "Why does my decoded text show an error?", "acceptedAnswer": {"@type": "Answer", "text": "The bytes you entered are not valid UTF-8. That happens when binary was copied incompletely, came from a file rather than text, or was produced with a different encoding. Check the source and make sure every byte is complete."}}, {"@type": "Question", "name": "Does it work with Urdu, Arabic or emoji?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Because the converter works on UTF-8 bytes, any text your browser can display converts correctly — Urdu and Arabic script, Hindi, Turkish, Chinese, and emoji included. Decoding returns the exact original characters."}}, {"@type": "Question", "name": "What is binary used for?", "acceptedAnswer": {"@type": "Answer", "text": "Everything digital: processors store numbers in binary, files are bytes of bits, and network protocols pack data into bit fields. Programmers read binary and hex when debugging memory, permissions, colors and low-level formats."}}]}]}
 </script>
 </head>
 <body>
@@ -275,8 +154,8 @@ body.dark .t-swatch{background:#0f172a}
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>91 free online tools. No signup — everything runs in your browser.</p></div>
-<div><h4>Popular</h4><a href="./image-compressor.html.html">Image Compressor</a><a href="./word-counter.html.html">Word Counter</a><a href="./password-generator.html.html">Password Generator</a><a href="./pdf-merger.html.html">PDF Merger</a><a href="./age-calculator.html.html">Age Calculator</a></div>
+<div><h4><img class="shield" src="../freetools-icon-192.png" alt="" style="width:22px;height:22px;vertical-align:-4px;margin-right:6px"> Free Privacy Tools</h4><p>129 free online tools. No signup — everything runs in your browser.</p></div>
+<div><h4>Popular</h4><a href="./image-compressor.html">Image Compressor</a><a href="./word-counter.html">Word Counter</a><a href="./password-generator.html">Password Generator</a><a href="./pdf-merger.html">PDF Merger</a><a href="./age-calculator.html">Age Calculator</a></div>
 <div><h4>Site</h4><a href="../index.html">Home</a><a href="../index.html#tools">All Tools</a><a href="../about.html">About</a><a href="../faq.html">FAQ</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../request.html">Request a Tool</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a><a href="../disclaimer.html">Disclaimer</a></div>
 </div>
 <div class="foot-note">© 2026 Free Privacy Tools — All tools run 100% in your browser.<br>Developed by <a href="https://anwaardigital.com/" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">Malik Anwaar</a></div>
