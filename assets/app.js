@@ -191,3 +191,30 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* Chaltay cards marquee patti: homepage par tool chips daayen se baayen chaltay hain */
+document.addEventListener('DOMContentLoaded', function () {
+  var hero = document.querySelector('.hero');
+  var cards = document.querySelectorAll('.tool-card');
+  if (!hero || !cards.length || document.querySelector('.marquee-wrap')) return;
+  var wrap = document.createElement('div');
+  wrap.className = 'marquee-wrap';
+  wrap.setAttribute('aria-label', 'Popular tools');
+  var track = document.createElement('div');
+  track.className = 'marquee-track';
+  var picked = [];
+  cards.forEach(function (c) { if (picked.length < 16) picked.push(c); });
+  function chip(c) {
+    var a = document.createElement('a');
+    a.className = 'marquee-chip';
+    a.href = c.getAttribute('href');
+    var h = c.querySelector('h3');
+    a.innerHTML = '<span class="dot"></span>';
+    a.appendChild(document.createTextNode(h ? h.textContent.trim() : 'Tool'));
+    return a;
+  }
+  picked.forEach(function (c) { track.appendChild(chip(c)); });
+  picked.forEach(function (c) { var d = chip(c); d.setAttribute('aria-hidden', 'true'); d.tabIndex = -1; track.appendChild(d); });
+  wrap.appendChild(track);
+  hero.parentNode.insertBefore(wrap, hero.nextSibling);
+});
