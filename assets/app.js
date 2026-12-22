@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.setAttribute('aria-label', 'Back to top');
     btn.title = 'Back to top';
     btn.innerHTML = '&#8593;';
-    btn.style.cssText = 'position:fixed;bottom:148px;right:16px;width:48px;height:48px;border-radius:50%;border:none;background:#2563eb;color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;';
+    btn.style.cssText = 'position:fixed;bottom:148px;right:16px;width:48px;height:48px;border-radius:50%;border:none;background:linear-gradient(135deg,#0b6e4f,#d9a514);color:#ffffff;font-size:22px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:9999;padding:0;';
     document.body.appendChild(btn);
     window.addEventListener('scroll', function () {
       var s = window.pageYOffset || document.documentElement.scrollTop;

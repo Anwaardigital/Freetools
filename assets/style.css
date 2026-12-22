@@ -281,3 +281,15 @@ body.dark input[type=text],body.dark input[type=number],body.dark input[type=dat
 .marquee-chip .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#0b6e4f,#d9a514);flex:0 0 auto}
 body.dark .marquee-chip{background:rgba(23,48,36,.8);color:#eef6f0}
 @media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+#backToTop{background:linear-gradient(135deg,#0b6e4f,#d9a514)!important}
+span[style*="color:#2563eb"]{color:#0b6e4f!important}
+/* Dev photo heading fix (2026-12-22): navy card par heading saaf parha jaye, dono mode */
+.dev-photo{background:rgba(255,255,255,.72);border:1px solid var(--border)}
+.dev-photo figcaption{color:#123528}
+.dev-photo figcaption span{color:#5b6f66}
+body.dark .dev-photo{background:#0f172a;border-color:rgba(217,165,20,.35)}
+body.dark .dev-photo figcaption{color:#f2cf6b}
+body.dark .dev-photo figcaption span{color:#cbd5e1}
+@media (prefers-color-scheme:dark){body:not(.dark) .dev-photo{background:rgba(255,255,255,.72)}body:not(.dark) .dev-photo figcaption{color:#123528}body:not(.dark) .dev-photo figcaption span{color:#5b6f66}}
+a[style*="color:#2563eb"]{color:#0b6e4f!important}
+body.dark a[style*="color:#2563eb"]{color:#f2cf6b!important}
