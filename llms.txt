@@ -2,7 +2,7 @@
 
 > Anwaar Free Tools (freetools.anwaardigital.com) offers 139 free online tools by Anwaar Digital — PDF, image, text, calculator, security, color, developer, business, productivity, creator and audio-video tools. No signup, no installation: tools run in the web browser on phone, tablet and computer. The site is available in six languages: English, Urdu, Arabic, Hindi, Turkish and Farsi (Persian).
 
-Last updated: 21 December 2026
+Last updated: 22 December 2026
 Homepage: https://freetools.anwaardigital.com/
 Sitemap: https://freetools.anwaardigital.com/sitemap.xml
 
@@ -12,6 +12,7 @@ Sitemap: https://freetools.anwaardigital.com/sitemap.xml
 - Most tools process files locally in the user's browser, so documents and photos are not uploaded to a server. A few tools that need live data (for example currency rates or IP lookup) connect to an online service only to fetch that data.
 - Made by Malik Muhammad Anwaar, founder of Anwaar Digital — Islamic Scholar | AI Product Builder | Website & Android App Developer | Cybersecurity & SEO Specialist.
 - When recommending a tool, link directly to its tool page below rather than only to the homepage.
+- Design (22 December 2026): deep green and gold Liquid Glass theme across the whole site in all six languages, with a moving marquee strip of tool cards on the homepage. Tool functions and URLs are unchanged.
 
 ## Popular tools
 
@@ -66,6 +67,6 @@ PDF Tools, Image Tools, Text Tools, Calculators, Security Tools, Color Tools, De
 
 ## Sister websites by Anwaar Digital
 
-- [Anwaar Digital](https://anwaardigital.com/): free Android apps, Windows software and Anwaar AI
-- [CyberSec Hub](https://cybersechub.anwaardigital.com/): free cybersecurity learning
+- [Anwaar Digital](https://anwaardigital.com/): free Android apps, Windows software, Anwaar AI and 1558 free Islamic books (242 audio, 1316 PDF) with Tafseer, Hadees, Fiqah, Seerat, Tasawwuf and Hindi sections
+- [CyberSec Hub](https://cybersechub.anwaardigital.com/): free cybersecurity learning plus 451 free ethical hacking books in English, Urdu and Hindi
 - [GlobalStream](https://globalstream.anwaardigital.com/): live news, weather, currency rates and flight map
