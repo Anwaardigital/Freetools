@@ -293,3 +293,6 @@ body.dark .dev-photo figcaption span{color:#cbd5e1}
 @media (prefers-color-scheme:dark){body:not(.dark) .dev-photo{background:rgba(255,255,255,.72)}body:not(.dark) .dev-photo figcaption{color:#123528}body:not(.dark) .dev-photo figcaption span{color:#5b6f66}}
 a[style*="color:#2563eb"]{color:#0b6e4f!important}
 body.dark a[style*="color:#2563eb"]{color:#f2cf6b!important}
+/* Direct answer block for AI citation (2026-12-23) */
+.direct-answer{background:rgba(11,110,79,.08);border:1px solid rgba(11,110,79,.3);border-inline-start:4px solid #d9a514;border-radius:14px;padding:14px 18px;margin:14px 0;font-size:16px;line-height:1.65;color:var(--ink)}
+body.dark .direct-answer{background:rgba(217,165,20,.1);border-color:rgba(217,165,20,.35)}
