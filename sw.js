@@ -1,5 +1,5 @@
 /* Free Privacy Tools Service Worker - PWA offline support */
-const CACHE_NAME = 'freetools-v2-139tools';
+const CACHE_NAME = 'freetools-v3-139tools';
 const urlsToCache = [
   '/Freetools/',
   '/Freetools/index.html',
@@ -29,6 +29,18 @@ self.addEventListener('activate', event => {
 });
 
 self.addEventListener('fetch', event => {
+  const url = new URL(event.request.url);
+  const networkFirst = event.request.mode === 'navigate' || /\.(?:html|js|css)$/.test(url.pathname);
+  if (networkFirst) {
+    event.respondWith(
+      fetch(event.request).then(response => {
+        const copy = response.clone();
+        caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        return response;
+      }).catch(() => caches.match(event.request))
+    );
+    return;
+  }
   event.respondWith(
     caches.match(event.request)
       .then(response => {
