@@ -1,5 +1,5 @@
 /* Free Privacy Tools Service Worker - PWA offline support */
-const CACHE_NAME = 'freetools-v1';
+const CACHE_NAME = 'freetools-v2-139tools';
 const urlsToCache = [
   '/Freetools/',
   '/Freetools/index.html',
