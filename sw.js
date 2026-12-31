@@ -1,9 +1,9 @@
 /* Free Privacy Tools Service Worker - PWA offline support */
-const CACHE_NAME = 'freetools-v3-139tools';
+const CACHE_NAME = 'freetools-v4-139tools';
 const urlsToCache = [
-  '/Freetools/',
-  '/Freetools/index.html',
-  '/Freetools/manifest.json'
+  '/',
+  '/index.html',
+  '/manifest.json'
 ];
 
 self.addEventListener('install', event => {

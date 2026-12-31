@@ -38,7 +38,7 @@ en: {
   nlPh:'Your email address', nlBtn:'Subscribe', nlDone:'Email saved on this device — email updates are coming soon!',
   ytTitle:'Our YouTube Channels', ytSub:'Learn, laugh and explore — subscribe for new videos every week',
   ytSubscribe:'Subscribe', footYouTube:'YouTube',
-  footTag:'91 free online tools. No signup — everything runs in your browser.',
+  footTag:'139 free online tools. No signup — everything runs in your browser.',
   footPopular:'Popular', footSite:'Site', footReq:'Request a Tool', footPrivacy:'Privacy Policy',
   useBadge:function (n) { return '' + n + ' tool uses on this device'; }
 },
@@ -56,7 +56,7 @@ ur: {
   nlPh:'آپ کا ای میل ایڈریس', nlBtn:'سبسکرائب کریں', nlDone:'ای میل اس ڈیوائس پر محفوظ ہو گئی — ای میل اپڈیٹس جلد آ رہی ہیں!',
   ytTitle:'ہمارے یوٹیوب چینلز', ytSub:'سیکھیں، ہنسیں اور دریافت کریں — ہر ہفتے نئی ویڈیوز کے لیے سبسکرائب کریں',
   ytSubscribe:'سبسکرائب', footYouTube:'یوٹیوب',
-  footTag:'90 مفت آن لائن ٹولز۔ کوئی سائن اپ نہیں — سب کچھ آپ کے براؤزر میں چلتا ہے۔',
+  footTag:'139 مفت آن لائن ٹولز۔ کوئی سائن اپ نہیں — سب کچھ آپ کے براؤزر میں چلتا ہے۔',
   footPopular:'مقبول', footSite:'سائٹ', footReq:'ٹول کی درخواست', footPrivacy:'پرائیویسی پالیسی',
   useBadge:function (n) { return 'اس ڈیوائس پر ' + n + ' ٹول استعمال'; }
 }};
